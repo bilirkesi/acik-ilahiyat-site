@@ -5524,6 +5524,50 @@
     return `<div class="locked"><div class="crest-lg">${crest()}</div><h1>Yalnızca üyelere</h1><p class="muted">${esc(CONFIG.issuer)} üyelerine açıktır.</p></div>`;
   }
   // ---- eklentiler: indirme ve kurulum (#/eklenti) ----
+  // ---- kaynaklar ve telif ------------------------------------------------------
+  // Her içerik türünün nereden geldiği ve kime ait olduğu. Yalnızca data.js'e bakar.
+  function viewSources() {
+    const repo = U.repoUrl || "";
+    const courses = COURSES.map((c) => {
+      const books = [...new Set(c.chapters.flatMap((ch) => (ch.lectures || []).filter((l) => l.type === "file").map((l) => l.title)))];
+      const vids = new Set(c.chapters.flatMap((ch) => (ch.lectures || []).filter((l) => l.type === "youtube").map((l) => l.url))).size;
+      const aof = c.chapters.some((ch) => ch.aofInfographic);
+      const items = [];
+      if (c.school || c.professor) items.push(`Ders: ${esc([c.course, c.professor, c.school].filter(Boolean).join(", "))}`);
+      if (books.length) items.push(`Kaynak belgeler (sitede yayımlanmaz, notlar bunlardan üretildi): ${esc(books.join("; "))}`);
+      if (vids) items.push(`${vids} ders videosu: YouTube'daki sahibinin kanalından gömülü oynatılır${c.playlist ? `, <a href="${esc(c.playlist)}" target="_blank" rel="noopener">oynatma listesi</a>` : ""}. Altyazılar yalnız not üretiminde kullanıldı.`);
+      if (aof) items.push("Ders infografikleri: üniversitenin yayımladığı özgün görseller, telif hakkı yayıncısına aittir.");
+      if (c.audio) items.push(`${Object.keys(c.audio).length} sesli özet: NotebookLM Audio Overview ile kaynaklardan üretildi.`);
+      if (c.okumaKaynak) {
+        const t = (c.okuma || []).map((m) => `${esc(m.baslik)}${m.yazar ? ` (${esc(m.yazar)})` : ""}${m.ceviri === "kitap" ? ", çeviri yazı kitaptan" : ""}`).join("; ");
+        items.push(`Okuma parçaları: ${esc(c.okumaKaynak)}. Metinler: ${t}.`);
+      }
+      return `<h3>${esc(c.subject)}</h3><ul>${items.map((x) => `<li>${x}</li>`).join("")}</ul>`;
+    }).join("");
+    return `<p class="crumbs"><a href="#/">Katalog</a> / Kaynaklar ve telif</p>
+      <p class="eyebrow">Hakkında</p>
+      <h1>Kaynaklar ve telif</h1>
+      <p class="lead">${esc(CONFIG.name)} gönüllü hazırlanan ücretsiz bir çalışma projesidir. Resmî bir kurum değildir; hiçbir üniversiteyle bağlantılı değildir ve onların onayını taşımaz. Tamamlama belgesi resmî bir belge değildir.</p>
+      <h2>İçerik türleri</h2>
+      <ul>
+        <li><b>Çalışma notları, özetler, quizler, kavram kartları, oyunlar, sesli özetler ve bölüm infografikleri</b>: NotebookLM (Google) ve Claude ile ders kaynaklarından üretildi. Hata içerebilir; sınav için ders kitabını esas al.</li>
+        <li><b>Ders kitapları ve özetleri</b>: sitede yayımlanmaz. Notlarda yalnızca konu ve sayfa atfı olarak geçer.</li>
+        <li><b>Çıkmış sınav soruları</b>: soruların hakları sınavı hazırlayan kuruma aittir. Burada kişisel çalışma ve tekrar amacıyla, cevap açıklamalarıyla birlikte sunulur.</li>
+        <li><b>Ders videoları</b>: YouTube'daki sahiplerinin kanallarından gömülü oynatılır; video dosyası bu sitede bulunmaz.</li>
+        <li><b>Kısa alıntılar</b>: sözlük örneklerinde ve notlarda kitaplardan yapılan kısa alıntılar sayfa numarasıyla gösterilir.</li>
+      </ul>
+      <h2>Dersler</h2>
+      ${courses}
+      <h2>Yazılım ve yazı tipleri</h2>
+      <ul>
+        <li>Site kodu: GNU GPL-3.0${repo ? ` (<a href="${esc(repo)}" target="_blank" rel="noopener">kaynak kod</a>)` : ""}. Bu lisans yalnız kodu kapsar; yukarıdaki üçüncü taraf içeriklerin hakları sahiplerindedir.</li>
+        <li>Notebook-Nest eklentisi: benju66/Notebook-Nest projesinin değiştirilmiş sürümü, GPL-3.0. Lisans metni zip dosyasının içindedir.</li>
+        <li>KaTeX: MIT lisansı. EB Garamond, Inter ve Noto Naskh Arabic yazı tipleri: SIL Open Font License 1.1.</li>
+      </ul>
+      <h2>Telif sahibi misiniz?</h2>
+      <p>Bir içeriğin kaldırılmasını veya atfın düzeltilmesini istiyorsanız ${repo ? `<a href="${esc(repo)}/issues" target="_blank" rel="noopener">GitHub üzerinden bildirin</a>` : "site sahibine bildirin"}; içerik incelenip hızla kaldırılır.</p>`;
+  }
+
   function viewExtension() {
     const rows = COURSES.filter((c) => c.notebook).map((c) =>
       `<li><a href="${esc(notebookEditUrl(c))}" target="_blank" rel="noopener">${esc(c.subject)}</a></li>`).join("");
@@ -8331,6 +8375,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     else if (parts[0] === "puan") { html = viewGrades(); bind = bindGrades; }
     else if (parts[0] === "meydan") { html = viewChallenge(query); bind = bindChallenge; }
     else if (parts[0] === "eklenti") html = viewExtension();
+    else if (parts[0] === "kaynaklar") html = viewSources();
     else if (parts[0] === "kavram") { html = viewKavram(query); bind = bindKavram; }
     else if (parts[0] === "notlarim") { html = viewMarks(query); bind = bindMarksPage; }
     else if (parts[0] === "harfler") { html = viewHarfler(query); bind = bindHarfler; }
