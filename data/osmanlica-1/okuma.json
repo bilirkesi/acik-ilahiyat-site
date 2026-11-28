@@ -922,6 +922,460 @@
      "not": "Makale Namık Kemal'in İbret gazetesinde yayımlanmıştır. Okuma parçası burada bitiyor."
     }
    ]
+  },
+  {
+   "id": "mevlid-vassaf",
+   "unite": 14,
+   "baslik": "Mevlid (Vesîletü’n-necât risâlesi)",
+   "yazar": "Hüseyin Vassâf (ö. 1929)",
+   "aciklama": "Vassâf'ın Mevlid risâlesinin başı: İbnülemin Mahmud Kemal'in takrîzi, Vassâf'ın ifâdesi, Süleyman Çelebi'nin hayatı, Mevlid'in yazılış sebebi ve nüshaları.",
+   "sayfalar": "362-378",
+   "ceviri": "claude",
+   "parcalar": [
+    {
+     "s": "362",
+     "ota": "بسم الله تیمناً بذكره الجلیل [*]",
+     "latin": "Bismi’llâh teyemmünen bi-zikrihi’l-celîl [*]",
+     "baslik": true
+    },
+    {
+     "s": "362",
+     "ota": "نام پاك محمدی، تشنیف آذان اهل ایمان ایتدكجه مشتاقان جمال احمدی حیات جاودانی بولور. بر وجود اقدسكه روح موجوداتدر، موجودات او وجود اقدسله قائمدر: « نبی عدمه وجودی علت / موجوده وجودی محض رحمت » یا حق، بزی « روح الحق » دن دور ایتمه..",
+     "latin": "Nâm-ı pâk-i Muhammedî teşnîf-i âzân-ı ehl-i îmân etdikçe müştâkān-ı cemâl-i Ahmedî hayât-ı câvidânî bulur. Bir vücûd-ı akdes ki rûh-ı mevcûdâtdır, mevcûdât o vücûd-ı akdesle kā’imdir: “Nebî, ‘ademe vücûdu ‘illet / mevcûda vücûdu mahz-ı rahmet.” Yâ Hak, bizi “Rûhu’l-Hak”dan dûr etme.."
+    },
+    {
+     "s": "362",
+     "ota": "تابشگاه حب الهی اولان بر وجود اعظم، بر نور مجسم كه عشقیله كریان كوزلر منظور خدادر. شوقیله وقف انین اولان قلبلر جلوه‌كه نور هدادر. یا منور النور، بزی نور چشممزدن مهجور ایتمه..",
+     "latin": "Tâbişgâh-ı hubb-ı İlâhî olan bir vücûd-ı a‘zam, bir nûr-ı mücessem ki ‘aşkıyla giryân gözler manzûr-ı Hudâ’dır. Şevkıyla vakf-ı enîn olan kalbler cilvegeh-i nûr-ı hüdâdır. Yâ Münevvire’n-nûr, bizi nûr-ı çeşmimizden mehcûr etme.."
+    },
+    {
+     "s": "362",
+     "ota": "فردوس برین، عشق اجمل الناس ایله منور اولان جناب صفا آیینندر. جحیم، محبت روح المحبه‌دن محروم اولان قلب ظلمت آكیندر. یا ودود، بزی صفای عشقله دلسیر ایله..",
+     "latin": "Firdevs-i berîn, ‘aşk-ı Ecmelü’n-nâs ile münevver olan cenâb-ı safâ-âyînlerdir. Cahîm, mahabbet-i Rûhu’l-mahabbe’den mahrûm olan kalb-i zulmet-âgînlerdir. Yâ Vedûd, bizi safâ-yı ‘aşkla dil-sîr eyle..",
+     "not": "\"آیینندر\" ve \"آكیندر\" yazımları \"-lerdir/-dir\" olarak tahmin edildi.",
+     "belirsiz": [
+      "آیینندر",
+      "آكیندر"
+     ]
+    },
+    {
+     "s": "362",
+     "ota": "حر كامل، سلطان انبیایه اسیر اولان مرد عاقلدر. اسیر حقیر، باب سید الكونیندن فك رقبه ایدن شخص غافلدر. یا مالك، بزی « سلطان سریرلی مع الله » ه ابدیاً اسیر ایله.",
+     "latin": "Hürr-i kâmil, Sultân-ı Enbiyâ’ya esîr olan merd-i ‘âkıldır. Esîr-i hakīr, bâb-ı Seyyidü’l-kevneyn’den fekk-i rakabe eden şahs-ı gāfildir. Yâ Mâlik, bizi “Sultân-ı Lî Ma‘a’llâh”a ebediyyen esîr eyle.",
+     "not": "\"لی مع الله\" (Benim Allah ile bir vaktim vardır) hadisine işaret.",
+     "belirsiz": [
+      "سریرلی"
+     ]
+    },
+    {
+     "s": "362",
+     "ota": "« ای مطلع آفتاب خلقت / ذاتكله بیلندی سر وحدت » « ظلمتده قالیردی یكسر اشیا / الله، سنی ایتمسیدی اسرا »",
+     "latin": "“Ey matla‘-ı âfitâb-ı hılkat / zâtınla bilindi sırr-ı vahdet.” “Zulmetde kalırdı yekser eşyâ / Allâh seni etmeseydi isrâ.”",
+     "not": "Beyitlerdeki \"اسرا\" kafiye gereği \"isrâ\" okundu; anlam \"izhâr\" olabilir.",
+     "belirsiz": [
+      "اسرا"
+     ]
+    },
+    {
+     "s": "362",
+     "ota": "[*] رجال ملكیه آره‌سنده ذوق و عرفانیله ممتاز و قدرت قلمیه‌سیله سرافراز اولان ابن الامین محمود كمال بك افندی برادر محترممك غایت عاشقانه یازلمش اولان شو تقریظ بلیغلرینی سرنامهٔ مباهات اتخاذ ایتدم.",
+     "latin": "[*] Ricâl-i mülkiyye arasında zevk u ‘irfânıyla mümtâz ve kudret-i kalemiyyesiyle ser-firâz olan İbnü’l-Emîn Mahmûd Kemâl Bey Efendi birâder-i muhteremimin gāyet ‘âşıkāne yazılmış olan şu takrîz-i belîğlerini ser-nâme-i mübâhât ittihâz etdim.",
+     "not": "Sayfa altı notu: bu takrizi İbnülemin Mahmud Kemal yazmıştır."
+    },
+    {
+     "s": "363",
+     "ota": "« معدوم اوله‌جقدی جمله مخلوق / خالق، سنی قیلمسیدی معشوق » « مجهول اوله‌جقدی علم و معلوم / حقدن اوله‌جقدی جمله محروم » « حقكده نه سویلسه‌م احقسك / الله بیلیر كه عین حقسك » « یا رب، بو سنك محمدكدر / محبوب كزین و امجدكدر »",
+     "latin": "“Ma‘dûm olacakdı cümle mahlûk / Hālık seni kılmasaydı ma‘şûk.” “Mechûl olacakdı ‘ilm ü ma‘lûm / Hakdan olacakdı cümle mahrûm.” “Hakkında ne söylesem ehaksın / Allâh bilir ki ‘ayn-ı Hak’sın.” “Yâ Rab, bu Senin Muhammed’indir / mahbûb-ı güzîn ü emcedindir.”"
+    },
+    {
+     "s": "363",
+     "ota": "« ای منبع جویبار رحمت / سندندر عنایت و حمایت » « مجرم ایسه‌ده كمال احقر / امید كمال رحمت ایلر » « اول عبد دخیلی ایتمه كمراه / شایستهٔ رحمت ایله، الله » « مطلوبمی ایلمه، امان، رد / سندن سنی ایسترم محمد »",
+     "latin": "“Ey menba‘-ı cûybâr-ı rahmet / sendendir ‘inâyet ü himâyet.” “Mücrim ise de Kemâl-i ahkar / ümmîd-i kemâl-i rahmet eyler.” “Ol ‘abd-i dahîli etme gümrâh / şâyeste-i rahmet eyle, Allâh.” “Matlûbumu eyleme, amân, redd / senden seni isterim, Muhammed.”",
+     "not": "İkinci kıtada şair \"Kemâl\" mahlasını kullanıyor."
+    },
+    {
+     "s": "363",
+     "ota": "صلوات الله و سلامه علیك یا سر الوجود و یا صاحب المقام المحمود",
+     "latin": "[Salavâtu’llâhi ve selâmuhû ‘aleyke yâ sırra’l-vücûd ve yâ sâhibe’l-makāmi’l-mahmûd.]"
+    },
+    {
+     "s": "363",
+     "ota": "امت مرحومه ایچنده محمود السیر بعض ذوات معززه واردر كه التفات حضرته نائلیتله كامور اولمشلردر. او كامورانِ كرامدن بری ده سلیمان چلبی حضرتلریدركه « سحرده باغه كلدی سیره جانان / نه‌لر سیر ایلدی بیدار اولانلر » حقیقتنه واقف اولان بر عاشق بیدار، بر مرد هشیاردر. چله‌كاه محبتده نه‌لر چكمشسه چكمش، نگاه التفاته كسب لیاقت ایتمش.",
+     "latin": "Ümmet-i merhûme içinde mahmûdü’s-siyer ba‘zı zevât-ı mu‘azzeze vardır ki iltifât-ı Hazret’e nâ’iliyyetle kâmkâr olmuşlardır. O kâmkârân-ı kirâmdan biri de Süleymân Çelebi Hazretleri’dir ki “Seherde bâğa geldi seyre cânân / neler seyr eyledi bîdâr olanlar” hakīkatine vâkıf olan bir ‘âşık-ı bîdâr, bir merd-i hüşyârdır. Çillegâh-ı mahabbetde neler çekmişse çekmiş, nigâh-ı iltifâta kesb-i liyâkat etmiş.",
+     "not": "\"كامور\" yazımı \"kâmkâr/kâmver\" (muradına ermiş) olarak okundu.",
+     "belirsiz": [
+      "كامور"
+     ]
+    },
+    {
+     "s": "363",
+     "ota": "روح الكائناتك — كائناته بخش حیات ایدر — ولادت سنیه‌سنی تصویر ایدن منظومهٔ فیض انگیزی، زمرهٔ مقبولینه داخل اولدیغنه بینهٔ مبینه‌در.",
+     "latin": "Rûhu’l-kâ’inât’ın, kâ’inâta bahş-ı hayât eder, vilâdet-i seniyyesini tasvîr eden manzûme-i feyz-engîzi, zümre-i makbûline dâhil olduğuna beyyine-i mübînedir."
+    },
+    {
+     "s": "363-364",
+     "ota": "عشق یار، آنك قلب مصفاسنی تجلی‌زار فیض و فتوح، كلك الهی نواسنه افاضهٔ روح ایتمشدركه او فیض فتوح هر قلبه، او آهی نوا هر قلمه نصیب اولماز.",
+     "latin": "‘Aşk-ı yâr, anın kalb-i musaffâsını tecellî-zâr-ı feyz ü fütûh, kilk-i İlâhî-nevâsına ifâza-i rûh etmişdir ki o feyz-i fütûh her kalbe, o âhî nevâ her kaleme nasîb olmaz.",
+     "not": "\"كلك الهی نواسنه\" \"kilk-i İlâhî-nevâsına\" (ilâhî sesli kalemine) diye okundu."
+    },
+    {
+     "s": "364",
+     "ota": "قبول عامه‌یه مظهریت، نه بیوك نعمتدر. او منظومهٔ مبجله، بش عصردنبری ممالك اسلامیه‌نك هر جهتنده میلیونلرله مؤمنین طرفندن كمال عشق و شوق ایله اوقونیور. روح ناظمه اتحاف فاتحه اولنیور. نه بیوك مظهریت، نه بیوك نعمت.",
+     "latin": "Kabûl-i ‘âmmeye mazhariyyet ne büyük ni‘metdir. O manzûme-i mübeccele beş ‘asırdan beri memâlik-i İslâmiyye’nin her cihetinde milyonlarla mü’minîn tarafından kemâl-i ‘aşk u şevk ile okunuyor. Rûh-ı nâzıma ithâf-ı Fâtiha olunuyor. Ne büyük mazhariyyet, ne büyük ni‘met."
+    },
+    {
+     "s": "364",
+     "ota": "بش یوز سنه‌دنبری بش یوز شاعر، منقبهٔ ولادته دائر بر منظومهٔ بدیعه یازدیلر. بو شاعرلرك اكثری، شاعریتجه احتمال كه سلیمان چلبی مرحومه فائقدر. فقط هانكیسنك اثری صفی مشار الیهك منظومه‌سی درجه‌سی رغبت اهل ایمانه نائل اولدی.",
+     "latin": "Beş yüz seneden beri beş yüz şâ‘ir, menkabe-i vilâdete dâ’ir bir manzûme-i bedî‘a yazdılar. Bu şâ‘irlerin ekseri, şâ‘iriyyetçe ihtimâl ki Süleymân Çelebi merhûma fâ’ikdır. Fakat hangisinin eser-i safîsi müşârun-ileyhin manzûmesi derecesi rağbet-i ehl-i îmâna nâ’il oldu?"
+    },
+    {
+     "s": "364",
+     "ota": "شاعریت بشقه، مظهریت ینه بشقه‌در. لسان حال، لسان قال ایله قابل قیاس دكلدر. او عاشق صادق — محصول عشقی اولان — اثر مقبولنی « وسیلة النجاة » عد ایتمكده هر وجهله حقلیدر. بو حقی، هر مسلم تسلیم ایدر. تقدیر حقیرانه‌مه كوره منظومهٔ شریفه، ادعیهٔ مأثوره‌دن معدوددر. « ما رآه المؤمنون حسناً فهو عند الله حسن ».",
+     "latin": "Şâ‘iriyyet başka, mazhariyyet yine başkadır. Lisân-ı hâl, lisân-ı kāl ile kābil-i kıyâs değildir. O ‘âşık-ı sâdık, mahsûl-i ‘aşkı olan eser-i makbûlünü “Vesîletü’n-necât” ‘add etmekde her vechle haklıdır. Bu hakkı her müslim teslîm eder. Takdîr-i hakīrâneme göre manzûme-i şerîfe ed‘iye-i me’sûreden ma‘dûddur. [“Mâ ra’âhu’l-mü’minûne hasenen fe-hüve ‘inda’llâhi hasen.”]",
+     "not": "Son cümle: \"Müminlerin güzel gördüğü şey Allah katında da güzeldir\" sözü."
+    },
+    {
+     "s": "364",
+     "ota": "یا حسین، سنی تكریم ایدرم كه مقبول سید الانبیاسك. یا وصاف، سنی تبریك ایدرم كه وصاف اصفیاسك. عشق محمدی، قلب پاككه اسالهٔ نور فیوض ایتدكجه ذكر و فكرك خدا، انیس روحك « مصطفی » اولیور. « چشم ژنك آلوده‌یه ایتمز تجلی بر زمان / نور پاك عشق آنجق دیدهٔ بینا آرار ».",
+     "latin": "Yâ Hüseyin, seni tekrîm ederim ki makbûl-i Seyyidü’l-enbiyâ’sın. Yâ Vassâf, seni tebrîk ederim ki vassâf-ı asfiyâsın. ‘Aşk-ı Muhammedî, kalb-i pâkine isâle-i nûr-ı füyûz etdikçe zikr ü fikrin Hudâ, enîs-i rûhun “Mustafâ” oluyor. “Çeşm-i jeng-âlûdeye etmez tecellî bir zamân / nûr-ı pâk-i ‘aşk ancak dîde-i bînâ arar.”"
+    },
+    {
+     "s": "365",
+     "ota": "… سر اعلاسنه مظهر، بر مرد عالی نظر اولدیغكی آثار مبروره‌ك اثبات ایدیور. از جمله بو رسالهٔ مباركه ذخر آخرت، بزه بر تحفهٔ گرانقیمتدركه « كمال » حقیر ایچون تبریك و تشكردن بشقه سویلیه‌جك سوز یوقدر. « فیض خدا یاورك اولسون سنك / نور هدی رهبرك اولسون سنك »",
+     "latin": "… sırr-ı a‘lâsına mazhar bir merd-i ‘âlî-nazar olduğunu âsâr-ı mebrûren isbât ediyor. Ez-cümle bu risâle-i mübâreke zuhr-i âhiret, bize bir tuhfe-i girân-kıymetdir ki “Kemâl”-i hakīr içün tebrîk ve teşekkürden başka söyleyecek söz yokdur. “Feyz-i Hudâ yâverin olsun senin / nûr-ı hüdâ rehberin olsun senin.”",
+     "not": "Önceki beytin ardından gelen cümlenin devamı."
+    },
+    {
+     "s": "365",
+     "ota": "فی ۱۰ ذی الحجه ۱۳۲۸ — ابن الامین محمود كمال",
+     "latin": "Fî 10 Zi’l-hicce 1328, İbnü’l-Emîn Mahmûd Kemâl",
+     "not": "Tarih: 13 Aralık 1910 civarı."
+    },
+    {
+     "s": "365",
+     "ota": "افاده",
+     "latin": "İfâde",
+     "baslik": true
+    },
+    {
+     "s": "365-366",
+     "ota": "بعد اداء ما وجب علینا: كچن سنه مولد شریف حقنده بالمناسبه صراط مستقیم جریدهٔ اسبوعیه‌سنده بر قاچ مقاله‌م مندرج ایدی. بروسه مبعوثی عرفای عصردن بروسه‌لی طاهر بك افندی ایله بر كون اثنای صحبتده بو مقاله‌لرك بعض علاوات و مطالعات درجیله بر رساله صورتنده نشری مستلزم فوائد اوله‌جغنی عاجزلرینه اخطار و كندی تدقیقاتلرینه دائر بعض معلومات دخی اعطا بیورملری اوزرینه بو تكلیفلرینی مع الممنونیه قبول ایلدم. مولد شریف منظومهٔ مرغوبه‌سنك بعض قیمت ناشناسان طرفندن تحریفنه جرأت اولنمشدركه بوكا نظر جواز ایله باقیله‌ماز. انك ایچون منظومهٔ مقبوله‌نك قیمت معنویه‌سندن بشقه تاریخ ادبیات عثمانیه نقطهٔ نظرنجه بر قیمت مخصوصه‌سی اولدیغندن بو حقایقی تبییناً علی قدر الاستطاعه بر قاچ سوز سویلنمك استدی. منظومهٔ شریفه‌نك اسمی « وسیلة النجاة » اولدیغندن رسالهٔ عاجزانه‌می ده بو اسمله تزیین ایتمكی و مشار الیه طاهر بك افندی نامنه عالم مطبوعاته اهدا ایلمكی موافق و نفس الامره مطابق بولدم. مطالعه‌سنه رغبت و تعمیم نشرینه خدمت ایدن ارباب عشق و محبته وسیلهٔ نجات اولمسنی تمنی ایدرم. و من الله التوفیق. عثمانزاده حسین وصاف",
+     "latin": "Ba‘de edâ’i mâ vecebe ‘aleynâ: Geçen sene Mevlid-i Şerîf hakkında bi’l-münâsebe Sırât-ı Müstakīm cerîde-i usbû‘iyyesinde birkaç makālem münderic idi. Bursa mebûsu ‘urefâ-yı ‘asırdan Bursalı Tâhir Bey Efendi ile bir gün esnâ-yı sohbetde bu makālelerin ba‘zı ‘ilâvât ve mutâla‘ât dercıyla bir risâle sûretinde neşri müstelzim-i fevâ’id olacağını ‘âcizlerine ihtâr ve kendi tedkīkātlarına dâ’ir ba‘zı ma‘lûmât dahi i‘tâ buyurmaları üzerine bu teklîflerini ma‘a’l-memnûniyye kabûl eyledim. Mevlid-i Şerîf manzûme-i merğûbesinin ba‘zı kıymet-nâşinâsân tarafından tahrîfine cür’et olunmuşdur ki buna nazar-ı cevâz ile bakılamaz. Anın içün manzûme-i makbûlenin kıymet-i ma‘neviyyesinden başka târîh-i edebiyyât-ı ‘Osmâniyye nokta-i nazarınca bir kıymet-i mahsûsası olduğundan bu hakāyıkı tebyînen ‘alâ kadri’l-istitâ‘a birkaç söz söylenmek istedi. Manzûme-i şerîfenin ismi “Vesîletü’n-necât” olduğundan risâle-i ‘âcizânemi de bu isimle tezyîn etmeği ve müşârun-ileyh Tâhir Bey Efendi nâmına ‘âlem-i matbû‘âta ihdâ eylemeği muvâfık ve nefsü’l-emre mutâbık buldum. Mutâla‘asına rağbet ve ta‘mîm-i neşrine hizmet eden erbâb-ı ‘aşk u mahabbete vesîle-i necât olmasını temennî ederim. Ve mina’llâhi’t-tevfîk. ‘Osmânzâde Hüseyin Vassâf"
+    },
+    {
+     "s": "366",
+     "ota": "ناظم مولدی سلیمان چلبی",
+     "latin": "Nâzım-ı Mevlid-i Süleymân Çelebi",
+     "baslik": true
+    },
+    {
+     "s": "366",
+     "ota": "هر نه زمان مولد شریف جمعیتنده بولنسه‌م نائل ذوق معنوی اولورم؛ بو سببله مولدی سلیمان چلبی حضرتلرینه قارشی قلبمده بیوك بر محبت واردر. بر وقتلر كرك ترجمهٔ حالی كرك منظومهٔ مرغوبه‌سی حقنده علی قدر الاستطاعه تدقیقات و تتبعاتده بولنمش ایدم. سلیمان چلبی (۱) حضرتلرینك تألیفنه خامه‌ران همت اولدقلری مولد شریف منظومهٔ مرغوبه‌سی فی الحقیقه تنظیر و تقلیدی غیر قابل آثار مقبوله‌دندركه هر درلو تعبیریله سهل ممتنعدر، سحر حلالدر. بشیوز سنه‌دنبری شعرای عثمانیه طرفندن ولادت حضرت رسالتپناهی حقنده لسان تركی اوزره لا یعد آثار بركزیده كشیدهٔ سلك تنظیم قیلنمش و فقط هیچ بری سلیمان چلبی‌نك منظومه‌سی كعبنه واره‌مامشدر.",
+     "latin": "Her ne zamân Mevlid-i Şerîf cem‘iyyetinde bulunsam nâ’il-i zevk-i ma‘nevî olurum; bu sebeble Mevlidî Süleymân Çelebi Hazretleri’ne karşı kalbimde büyük bir mahabbet vardır. Bir vakitler gerek tercüme-i hâli gerek manzûme-i merğûbesi hakkında ‘alâ kadri’l-istitâ‘a tedkīkāt ve tetebbu‘âtda bulunmuş idim. Süleymân Çelebi (1) Hazretleri’nin te’lîfine hâme-rân-ı himmet oldukları Mevlid-i Şerîf manzûme-i merğûbesi fi’l-hakīka tanzîr ve taklîdi gayr-ı kābil âsâr-ı makbûledendir ki her dürlü ta‘bîriyle sehl-i mümteni‘dir, sihr-i helâldir. Beş yüz seneden beri şu‘arâ-yı ‘Osmâniyye tarafından vilâdet-i Hazret-i Risâletpenâhî hakkında lisân-ı Türkî üzere lâ-yu‘add âsâr-ı bergüzîde keşîde-i silk-i tanzîm kılınmış ve fakat hiçbiri Süleymân Çelebi’nin manzûmesi ka‘bına varamamışdır."
+    },
+    {
+     "s": "367",
+     "ota": "او شرف و رغبتی آنجق او ناظم محترم قازاندی. خرابات مقدمه‌سنده بو منظومهٔ عاشقانه حقنده: « درت یوز سنه‌دنبرو افاضل / بر سوز دیمدی اكا مماثل / تنظیرینه چوق چالشدی یاران / قالدی ینه مثل بكر قرآن » محرردركه حقیقته بحق ترجماندر. سلیمان چلبی‌نك مظهریت واقعه‌سی كندینه خاص بر تجلی اثریدر. آنك منظومه‌سنی تنظیره چالشمق عادتا كوشش بی فائده قبیلندندر.",
+     "latin": "O şeref ü rağbeti ancak o nâzım-ı muhterem kazandı. Harâbât mukaddimesinde bu manzûme-i ‘âşıkāne hakkında: “Dört yüz seneden berü efâzıl / bir söz demedi ana mümâsil / tanzîrine çok çalışdı yârân / kaldı yine misl-i bikr-i Kur’ân” muharrerdir ki hakīkate bi-hakkın tercümândır. Süleymân Çelebi’nin mazhariyyet-i vâkı‘ası kendine hâss bir tecellî eseridir. Anın manzûmesini tanzîre çalışmak ‘âdetâ kûşiş-i bî-fâ’ide kabîlindendir.",
+     "not": "\"Harâbât\": Ziyâ Paşa'nın antolojisi."
+    },
+    {
+     "s": "366-367",
+     "ota": "(۱) حضرت ناظمك زماننده چلبی قوللانلدیغی تاریخاً آكلاشیلیور. اساساً چلبی كلمه‌سی بر درجه‌یه قدر خلاف قاعده اولمقله برابر او زمانك عرف ادبیسنه كوره تركمان دیلنده اسم باری معناسنی مفید اولان ( چلب ) كلمه‌سیله فارسی یای نسبیدن مركبدر. شو حالده چلبی دینلدكده شرع نبوی‌یی عالم، امور دین مصطفوی‌یی عارف، علم و عملده كامل اولان ذات اولدیغی آكلاشیلیر و چلبی صلاح اعمال و صفت علم و كمال ایله متصف اولان ذوات كرامه اطلاق اولنوركه ( مرد الهی ) معناسنه مستعملدر. عوام ناسك فرنكلره اطلاق ایتدكلری ( چلبی ) تعبیری ایسه بالطبع او معنادن بعیددر. بو چلبی شبهه یوقكه ( چلیپائی ) دن محرف اولدیغی آثار اسلافده كورلمكده‌در. ایشته بوندن آكلاشیلیركه اوللری ( چلبی ) تعبیری ارباب علم و دانشه بر وصف اتخاذ اولنمش؛ لامعی چلبی، محمود چلبی و سائره كبی. الیوم طرق علیه‌یه منسوب زمرهٔ متصوفینه ( دده ) تعبیر اولندیغی كبی سلیمان چلبی حضرتلرینه ( سلیمان دده ) دخی دینلمشدركه حضرت امیره طریقةً منسوبیتی سببیله‌در. والحاصل حضرت ناظم مكرمی بعض ارباب علم و دانش ( چلبی ) و بعض ارباب تصوف ( دده ) دیه توصیف ایتمش اولدقلرندن آثار اسلافده حضرتك نامی گاه ( سلیمان چلبی ) گاه ( سلیمان دده ) دیه یاد اولنمشدر.",
+     "latin": "(1) Hazret-i Nâzım’ın zamânında “çelebi” kullanıldığı târîhen añlaşılıyor. Esâsen çelebi kelimesi bir dereceye kadar hilâf-ı kā‘ide olmakla berâber o zamânın ‘örf-i edebîsine göre Türkmen dilinde ism-i Bârî ma‘nâsını müfîd olan (çeleb) kelimesiyle Fârisî yâ-yı nisbîden mürekkebdir. Şu hâlde çelebi denildikde şer‘-i Nebevî’yi ‘âlim, umûr-ı dîn-i Mustafavî’yi ‘ârif, ‘ilm ü ‘amelde kâmil olan zât olduğu añlaşılır ve çelebi salâh-ı a‘mâl ve sıfat-ı ‘ilm ü kemâl ile muttasıf olan zevât-ı kirâma ıtlâk olunur ki (merd-i İlâhî) ma‘nâsına müsta‘meldir. ‘Avâm-ı nâsın Frenklere ıtlâk etdikleri (çelebi) ta‘bîri ise bi’t-tab‘ o ma‘nâdan ba‘îddir. Bu çelebi, şübhe yok ki (çelîpâyî)den muharref olduğu âsâr-ı eslâfda görülmekdedir. İşte bundan añlaşılır ki evvelleri (çelebi) ta‘bîri erbâb-ı ‘ilm ü dânişe bir vasf ittihâz olunmuş; Lâmi‘î Çelebi, Mahmûd Çelebi ve sâ’ire gibi. Elyevm turuk-ı ‘aliyyeye mensûb zümre-i mutasavvıfîne (dede) ta‘bîr olunduğu gibi Süleymân Çelebi Hazretleri’ne (Süleymân Dede) dahi denilmişdir ki Hazret-i Emîr’e tarîkaten mensûbiyyeti sebebiyledir. Ve’l-hâsıl Hazret-i Nâzım-ı mükerremi ba‘zı erbâb-ı ‘ilm ü dâniş (çelebi) ve ba‘zı erbâb-ı tasavvuf (dede) diye tavsîf etmiş olduklarından âsâr-ı eslâfda Hazret’in nâmı gâh (Süleymân Çelebi) gâh (Süleymân Dede) diye yâd olunmuşdur.",
+     "not": "Sayfa altı notu. \"Hazret-i Emîr\": Emîr Buhârî'ye işaret.",
+     "belirsiz": [
+      "چلیپائی"
+     ]
+    },
+    {
+     "s": "367-368",
+     "ota": "مثلا امام بوصیرینك قصیدهٔ برده‌سی، ابن فارضك قصیدهٔ تائیه‌سی، شیخ خاقانی‌نك حلیهٔ سعادت منظومه‌سی، نابی دده‌نك معراجیه‌سی، شیخ غالبك حسن و عشقی، فضولینك لیلا و مجنونی، نشاطی‌نك حلیهٔ انبیاسی تنظیر اولنه‌میان آثار عالیه‌دندر. حضرات مشار الیهمك كندیلرینه مخصوص بر ذوق قلبیسی، بر نشئهٔ قلمیه‌سی، بر سانحهٔ بركزیده‌سی واردر.",
+     "latin": "Meselâ İmâm Bûsîrî’nin Kasîde-i Bürde’si, İbnü’l-Fârız’ın Kasîde-i Tâ’iyye’si, Şeyh Hākānî’nin Hilye-i Se‘âdet manzûmesi, Nâbî Dede’nin Mi‘râciyye’si, Şeyh Gālib’in Hüsn ü ‘Aşk’ı, Fuzûlî’nin Leylâ vü Mecnûn’u, Neşâtî’nin Hilye-i Enbiyâ’sı tanzîr olunamayan âsâr-ı ‘âliyedendir. Hazerât-ı müşârun-ileyhimin kendilerine mahsûs bir zevk-i kalbîsi, bir neş’e-i kalemiyyesi, bir sânihâ-i bergüzîdesi vardır."
+    },
+    {
+     "s": "368",
+     "ota": "سلیمان چلبی جداً عاشق رسولدر. فضیلت و معرفت ذاتیه‌سیله مشهوردر. نظم بدیعنده او قدر اسرار و حقایق، او قدر نكات و دقایق جمع ایلمشدركه انسان، نظر امعان ایله باقه‌جق اولورسه او عاشق صادق نبوینك عرفانه مفتون و وسعت تصویر و عظمت تخیله‌ده‌كی اقتدارینه حیران اولور. موضوعنك درجهٔ علویه‌سنی بیانده لسانك قاصر اولدیغی از جمله: « شش جهتدن اول منزه ذو الجلال / بی كم و كیف اكا كوستردی جمال » « بی حروف و لفظ و صوت اول پادشاه / ( مصطفی ) یه سویلدی بی اشتباه » ابیات لطیفه‌سنك طرز بیانده‌كی صنعت رقیقه طوغریسی حضرت ناظم محترمه مخصوصدر دینله‌بیلیر.",
+     "latin": "Süleymân Çelebi ciddên ‘âşık-ı Resûl’dür. Fazîlet ve ma‘rifet-i zâtiyyesiyle meşhûrdur. Nazm-ı bedî‘inde o kadar esrâr ve hakāyık, o kadar nikât ve dekāyık cem‘ eylemişdir ki insân nazar-ı im‘ân ile bakacak olursa o ‘âşık-ı sâdık-ı Nebevî’nin ‘irfânına meftûn ve vüs‘at-i tasvîr ve ‘azamet-i tahayyüldeki iktidârına hayrân olur. Mevzû‘unun derece-i ‘ulviyyesini beyânda lisânın kāsır olduğu, ez-cümle: “Şeş cihetden ol münezzeh Zü’l-celâl / bî-kem ü keyf ana gösterdi cemâl” “Bî-hurûf u lafz u savt ol Pâdişâh / (Mustafâ)’ya söyledi bî-iştibâh” ebyât-ı latîfesinin tarz-ı beyânındaki san‘at-i rakīka doğrusu Hazret-i Nâzım-ı muhtereme mahsûsdur denilebilir."
+    },
+    {
+     "s": "368",
+     "ota": "سلیمان چلبی، جنتمكان ییلدیرم بایزید خان زماننده یتشمشدر. لسان عثمانینك هنوز تشكل ایتدیكی بر زمانده منقبهٔ مبروكه‌یی نظمه موفق اولوشی، حقیقةً خوارق موفقیاتندن معدود اوله‌بیلیر.",
+     "latin": "Süleymân Çelebi, cennet-mekân Yıldırım Bâyezîd Hân zamânında yetişmişdir. Lisân-ı ‘Osmânî’nin henüz teşekkül etdiği bir zamânda menkabe-i mebrûkeyi nazma muvaffak oluşu hakīkaten havârik-ı muvaffakıyyâtından ma‘dûd olabilir."
+    },
+    {
+     "s": "368",
+     "ota": "تاریخ ادبیات عثمانیه‌ده بو منظومه عاشق پاشا دیوانندن صكره ایكنجیلكی احراز ایدر. عاشق پاشا دیوانی حقنده بروسه‌لی طاهر بك افندی طرفندن « تورك درنكی » نام رسالهٔ موقوته‌نك برنجی نومروسنه یازیلان بر مقالهٔ مهمه مطالعه اولنورسه بو منظومه‌نك قیمتی او زمان بر قات دها تعین ایدر.",
+     "latin": "Târîh-i edebiyyât-ı ‘Osmâniyye’de bu manzûme ‘Âşık Paşa Dîvânı’ndan sonra ikinciliği ihrâz eder. ‘Âşık Paşa Dîvânı hakkında Bursalı Tâhir Bey Efendi tarafından “Türk Derneği” nâm risâle-i mevkūtenin birinci numarasına yazılan bir makāle-i mühimme mutâla‘a olunursa bu manzûmenin kıymeti o zamân bir kat daha ta‘ayyün eder."
+    },
+    {
+     "s": "368-369",
+     "ota": "حضرت ناظم، شعرده عاشق پاشایه پیرو اولمشدر دینله‌بیلیر، شو حالده منظومهٔ جلیله‌سنك قیمت تاریخیه‌سی دخی واردركه آكا آخرك قلم قاریشدیرمه‌سی طوغریسی عفو اولنور قصورلردن دكلدر.",
+     "latin": "Hazret-i Nâzım, şi‘rde ‘Âşık Paşa’ya peyrev olmuşdur denilebilir, şu hâlde manzûme-i celîlesinin kıymet-i târîhiyyesi dahi vardır ki ana âharın kalem karışdırması doğrusu ‘afv olunur kusûrlardan değildir."
+    },
+    {
+     "s": "369",
+     "ota": "اقتدار شاعریت سلیمان چلبی‌یه بیوك پدری شیخ محمود مرحومدن انتقال ایتمشدر.",
+     "latin": "İktidâr-ı şâ‘iriyyet Süleymân Çelebi’ye büyük pederi Şeyh Mahmûd merhûmdan intikāl etmişdir."
+    },
+    {
+     "s": "369",
+     "ota": "سلطان اورخان حضرتلرینك شهزاده‌سی « سلیمان » پاشا بر آمال علوی فاتحانه اوزرینه بر مقدار غزاة كرام ایله ایلك دفعه روم ایلی‌یه كچدكلری زمان شیخ محمود تهنیهٔ غزا نیتیله شهزادهٔ مشار الیهه كوندردیكی دعانامه‌یه: « ولایت كوستروب خلقه صو یه سجاده صالمشسین / بقاسین روم ایلی‌نك دست تقوا ایله المشسین » بیتنی درج ایتمش و او زمانك شیوه‌سنه كوره الحق انشاد نظمه مقتدر اولدیغنی كوسترمشدر.",
+     "latin": "Sultân Orhan Hazretleri’nin şehzâdesi “Süleymân” Paşa bir âmâl-i ‘ulvî-i fâtihâne üzerine bir mikdâr guzât-ı kirâm ile ilk def‘a Rûmeli’ye geçdikleri zamân Şeyh Mahmûd tehniye-i gazâ niyyetiyle şehzâde-i müşârun-ileyhe gönderdiği du‘â-nâmeye: “Velâyet gösterip halka suya seccâde salmışsın / bakāsın Rûmeli’nin dest-i takvâ ile almışsın” beytini derc etmiş ve o zamânın şîvesine göre el-hak inşâd-ı nazma muktedir olduğunu göstermişdir.",
+     "not": "Beyitteki \"بقاسین\" yazımı \"bakāsın/yakasın\" diye iki türlü okunabilir.",
+     "belirsiz": [
+      "بقاسین"
+     ]
+    },
+    {
+     "s": "369",
+     "ota": "گلدستهٔ ریاض عرفانده شویله یازیلیدر: « سلیمان چلبی: سلیمان پاشا غازینك هم مشربی و احیاناً حلقهٔ بزمنه داخل اولوب مصاحبتیله شرف كسب ایدن همنام مؤدبی ایدی. بعده سلطان ییلدیرم خانك دیوان همایونلری امامی اولوب آستانهٔ حضرت امیره انتساب تامی اولمغین اشارت علیه‌لریله نیجه ایام جامع كبیرده مقتدای انام اولدی. كنه الاخبار صاحبی عالی‌دن منقولدركه لطیفی تذكره‌سنده مزبور الحاج عوض پاشا اولادندن عطائی‌نك برادریدر دیدیكی خطای فاحشدر. زیرا كه سلطان مراد دورنده اولمغله سنین متعدده‌یه توفیقی مشكلدر دیمشدر »",
+     "latin": "Güldeste-i Riyâz-ı ‘İrfân’da şöyle yazılıdır: “Süleymân Çelebi: Süleymân Paşa Gāzî’nin hem-meşrebi ve ahyânen halka-i bezmine dâhil olup musâhabetiyle şeref kesb eden hem-nâm mü’eddibi idi. Ba‘dehû Sultân Yıldırım Hân’ın Dîvân-ı Hümâyûnları imâmı olup âstâne-i Hazret-i Emîr’e intisâb-ı tâmmı olmağın işâret-i ‘aliyyeleriyle nice eyyâm Câmi‘-i Kebîr’de muktedâ-yı enâm oldu. Künhü’l-ahbâr sâhibi ‘Âlî’den menkūldür ki Latîfî tezkiresinde mezbûr el-Hâc ‘İvaz Paşa evlâdından ‘Atâ’î’nin birâderidir dediği hatâ-yı fâhişdir. Zîrâ ki Sultân Murâd devrinde olmağla sinîn-i müte‘addideye tevfîki müşkildir demişdir.”"
+    },
+    {
+     "s": "369-370",
+     "ota": "حضرت ناظم بروسه‌ده زینت‌ساز عالم شهود اولمشدر. بروسه‌ده تحصیل معرفتله زمانك فضلاسی صره‌سنه كچمش و زهد و تقواده ایلرو كیتمشدر. صلاح حالی، فضل و عرفانی شایع اولنجه سلطان اورخانك اوغلی مشار الیه سلیمان پاشا كندینه یارجان ایتدی، حتی بو دلالتله ییلدیرم خانك شرف صحبت و التفاتنه بیله نائل اولدی، نهایت دیوان همایونه امام اولوب خیلی زمان بو خدمتده بولندی، خاقان مشار الیهك داماد محترملری عارف اسرار صمدانی ( سید محمد شمس الدین البخاری ) قدس سره حضرتلرینك كه امیر سلطان [۱] نامیله معروف انامدر، بو صره‌ده شرف صحبت علیه‌لرینه نائل اوله‌رق بركات حسن نظر و تربیتی ایله پرورش‌یاب فیض و كمال و داخل زمرهٔ اهل حال اولمشلردر.",
+     "latin": "Hazret-i Nâzım Bursa’da zînet-sâz-ı ‘âlem-i şuhûd olmuşdur. Bursa’da tahsîl-i ma‘rifetle zamânın fuzalâsı sırasına geçmiş ve zühd ü takvâda ileru gitmişdir. Salâh-ı hâli, fazl u ‘irfânı şâyi‘ olunca Sultân Orhan’ın oğlu müşârun-ileyh Süleymân Paşa kendine yâr-ı cân etdi, hattâ bu delâletle Yıldırım Hân’ın şeref-i sohbet ve iltifâtına bile nâ’il oldu, nihâyet Dîvân-ı Hümâyûn’a imâm olup hayli zamân bu hidmetde bulundu. Hākān-ı müşârun-ileyhin dâmâd-ı muhteremleri ‘ârif-i esrâr-ı Samedânî (Seyyid Muhammed Şemseddîn el-Buhârî) kuddise sirruhû Hazretleri’nin ki Emîr Sultân [1] nâmıyla ma‘rûf-ı enâmdır, bu sırada şeref-i sohbet-i ‘aliyyelerine nâ’il olarak berekât-ı hüsn-i nazar ve terbiyeti ile perveriş-yâb-ı feyz ü kemâl ve dâhil-i zümre-i ehl-i hâl olmuşlardır."
+    },
+    {
+     "s": "370",
+     "ota": "[۱] امیر سلطان حضرتلری بخارادن مدینهٔ منوره‌یه كلوب شرفوقوع اولان بر اشارت پیغمبری اوزرینه بروسه‌یی تشریف بیورمشلردر. بالاخره ییلدیرم بایزیدك كریمه‌سی خوندی سلطانی تزوج ایدوب حضرت پادشاهه خدمات معنویه‌ده دخی بولنمشلردر. حق عالیلرنده یازلمش بر قاچ مناقبنامه واردركه بریسی مطبوعدر. امیر سلطان حضرتلری نوربخشیه طریقتنك پیر ثانیسیدر. پیر اول محمد نوربخشی البخاری حضرتلریدر. بو طریق حقنده معلومات آلمق ایستین اخوانك فاتح كتبخانه‌سنده‌كی ( تبیان الطرائق ) نام مهم اثره مراجعت بیورملری لازمدر. امیر سلطان حضرتلرینك تربه‌لری پك معمور و مزیندر. حق عالیلرنده یازیلان مدحیه‌لرك برنده « ای عالم ولایته سلطان اولان امیر / وی ملك رومه رحمت رحمان اولان امیر » دیكرنده « بو در سلطان قطب تخت و تاج ملك استغنا / فروغ شورش عشقی سراسر طوتدی افلاكی » بیتلرینی كورمشدم. ( انتقال امیر ) تركیبینك ناطق اولدیغی ۸۳۳ ده عالم بقایه رحلت بیوردیلر ( قدس الله سره ).",
+     "latin": "[1] Emîr Sultân Hazretleri Buhârâ’dan Medîne-i Münevvere’ye gelip şerefvukū‘ olan bir işâret-i Peygamberî üzerine Bursa’yı teşrîf buyurmuşlardır. Bi’l-âhire Yıldırım Bâyezîd’in kerîmesi Hundî Sultân’ı tezevvüc edip Hazret-i Pâdişâh’a hidemât-ı ma‘neviyyede dahi bulunmuşlardır. Hakk-ı ‘âlîlerinde yazılmış birkaç menâkıbnâme vardır ki birisi matbû‘dur. Emîr Sultân Hazretleri Nûrbahşiyye tarîkatinin pîr-i sânîsidir. Pîr-i evvel Muhammed Nûrbahşî el-Buhârî Hazretleri’dir. Bu tarîk hakkında ma‘lûmât almak isteyen ihvânın Fâtih Kütübhânesi’ndeki (Tibyânü’t-tarâ’ik) nâm mühim esere mürâca‘at buyurmaları lâzımdır. Emîr Sultân Hazretleri’nin türbeleri pek ma‘mûr ve müzeyyendir. Hakk-ı ‘âlîlerinde yazılan medhiyelerin birinde “Ey ‘âlem-i velâyete sultân olan Emîr / vey mülk-i Rûm’a rahmet-i Rahmân olan Emîr”, diğerinde “Budur sultân-ı kutb-ı taht u tâc-ı mülk-i istignâ / fürûg-ı şûriş-i ‘aşkı serâser tutdu eflâki” beytlerini görmüşdüm. (İntikāl-i Emîr) terkîbinin nâtık olduğu 833’de ‘âlem-i bekāya rihlet buyurdular (kuddise’llâhu sirrahû).",
+     "not": "Sayfa altı notu. \"İntikāl-i Emîr\" ebced hesabıyla 833 (1429) tarihini verir.",
+     "belirsiz": [
+      "شرفوقوع"
+     ]
+    },
+    {
+     "s": "371",
+     "ota": "ییلدیرم بایزید خانك ارتحالنده امیر سلطانك امرلریله بروسه‌ده اولو جامع شریفده آخر عمرلرینه قدر خدمت امامتی ایفا ایلمشدر.",
+     "latin": "Yıldırım Bâyezîd Hân’ın irtihâlinde Emîr Sultân’ın emirleriyle Bursa’da Ulu Câmi‘-i şerîfde âhir-i ‘ömürlerine kadar hidmet-i imâmeti îfâ eylemişdir.",
+     "not": "s. 370'teki paragrafın devamı."
+    },
+    {
+     "s": "371",
+     "ota": "حضرت ناظم حقنده ییلدیرمك اوغلی شهزاده سلیمان چلبی‌نك پك بیوك التفاتلر كوستردیكی و حتی كندینه ندیم خاص ایتدیكی سجل عثمانینك اوچنجی جلدنده محرردر.",
+     "latin": "Hazret-i Nâzım hakkında Yıldırım’ın oğlu Şehzâde Süleymân Çelebi’nin pek büyük iltifâtlar gösterdiği ve hattâ kendine nedîm-i hâss etdiği Sicill-i ‘Osmânî’nin üçüncü cildinde muharrerdir."
+    },
+    {
+     "s": "371",
+     "ota": "( راحت ارواح ) تركیبینك دلالتی وجهله سكز یوز یكرمی بش سنه‌سنده عزم عالم لاهوت ایلمشدر. كتاب عشق وجودلری بروسه‌ده چكركه‌یه یقین بر محلده احضار اولنان محفظهٔ قبره قونولمشدر. قدس سره العزیز. كراراً زیارتلریله مشرف اولدیغمدن طولایی متشكرم. قبر شریفلرینك اوزرنده دمیر پارمقلقدن بر قبه و اطرافنده شبكه اولوب مزار طاشنده شو عباره محكوكدر: ( منظومهٔ منقبهٔ ولادت نبویه علیه السلام و التحیه مؤلفی سلیمان افندی حضرتلرینك مرقد متبركیدر. علیه الرحمة و الغفران روح پرفتوح عالیلرینه لله تعالی الفاتحه )",
+     "latin": "(Râhat-ı ervâh) terkîbinin delâleti vechle sekiz yüz yirmi beş senesinde ‘azm-i ‘âlem-i lâhût eylemişdir. Kitâb-ı ‘aşk vücûdları Bursa’da Çekirge’ye yakın bir mahalde ihzâr olunan mahfaza-i kabre konulmuşdur. Kuddise sirruhu’l-‘azîz. Kirâren ziyâretleriyle müşerref olduğumdan dolayı müteşekkirim. Kabr-i şerîflerinin üzerinde demir parmaklıkdan bir kubbe ve etrâfında şebeke olup mezâr taşında şu ‘ibâre mahkûkdür: (Manzûme-i menkabe-i vilâdet-i nebeviyye ‘aleyhi’s-selâm ve’t-tahiyye mü’ellifi Süleymân Efendi Hazretleri’nin merkad-i müteberrikidir. ‘Aleyhi’r-rahme ve’l-gufrân. Rûh-ı pür-fütûh-ı ‘âlîlerine li’llâhi te‘âlâ el-Fâtiha.)",
+     "not": "\"Râhat-ı ervâh\" ebcedle 825 (1422).",
+     "belirsiz": [
+      "قبه"
+     ]
+    },
+    {
+     "s": "371",
+     "ota": "پالدرزاده تاریخنده سلسلهٔ نسب و طریقتلری بر وجه آتی كوسترلمشدر. سید محمد شمس الدین بخاری بن سید علی بن سید محمد بن سید حسین بن سید علی بن سید محمد بن سید المهدی ابن حسن العسكری ابن علی التقی بن محمد التقی بن علی الرضا بن موسی الكاظم بن جعفر الصادق بن محمد الباقر بن علی بن زین العابدین حضرت حسن ( رضی الله عنهم ). شیخلری سید عیسی انك شیخی سید علی انك شیخی سید محمد انك شیخی حسنی حسین انك شیخی حسن انك شیخی محمد قائم المنتظر انك شیخی حسن العسكری انك شیخی علی هادی تقی انك شیخی محمد جوادتقی انك شیخی امام جعفر الصادق بعده محمد باقر بعده امام زین العابدین بعده امام حسن رضی الله.",
+     "latin": "Pâlderzâde Târîhi’nde silsile-i neseb ve tarîkatleri ber-vech-i âtî gösterilmişdir. Seyyid Muhammed Şemseddîn Buhârî bin Seyyid ‘Alî bin Seyyid Muhammed bin Seyyid Hüseyin bin Seyyid ‘Alî bin Seyyid Muhammed bin Seyyid el-Mehdî ibn Hasan el-‘Askerî ibn ‘Alî et-Takī bin Muhammed et-Takī bin ‘Alî er-Rızâ bin Mûsâ el-Kâzım bin Ca‘fer es-Sâdık bin Muhammed el-Bâkır bin ‘Alî bin Zeynü’l-‘âbidîn Hazret-i Hasan (radıya’llâhu ‘anhüm). Şeyhleri Seyyid ‘Îsâ, anın şeyhi Seyyid ‘Alî, anın şeyhi Seyyid Muhammed, anın şeyhi Hasanî Hüseyin, anın şeyhi Hasan, anın şeyhi Muhammed Kā’im el-Muntazar, anın şeyhi Hasan el-‘Askerî, anın şeyhi ‘Alî Hâdî Takī, anın şeyhi Muhammed Cevâd Takī, anın şeyhi İmâm Ca‘fer es-Sâdık, ba‘dehû Muhammed Bâkır, ba‘dehû İmâm Zeynü’l-‘âbidîn, ba‘dehû İmâm Hasan radıya’llâhu ‘anh.",
+     "not": "s. 370'teki Emîr Sultân dipnotunun devamı. Silsile kitapta nasıl basıldıysa öyle yazıldı (ör. Zeynelâbidîn'in babası olarak Hz. Hasan, Hüseyin yerine).",
+     "belirsiz": [
+      "پالدرزاده",
+      "جوادتقی"
+     ]
+    },
+    {
+     "s": "372",
+     "ota": "منظومهٔ شریفه‌نك سبب تألیفی",
+     "latin": "Manzûme-i Şerîfe’nin Sebeb-i Te’lîfi",
+     "baslik": true
+    },
+    {
+     "s": "372",
+     "ota": "بروسه حقنده یازلمش گلدستهٔ ریاض عرفان ایله تذاكر قدیمهٔ شعرادن تذكرهٔ لطیفی‌ده شویله نقل اولونوركه: منقبهٔ مولد شریف منظومهٔ مباركه‌سنك ترتیب و تنظیمنه بر حادثهٔ غریبه سبب اولمشدر.",
+     "latin": "Bursa hakkında yazılmış Güldeste-i Riyâz-ı ‘İrfân ile tezâkir-i kadîme-i şu‘arâdan Tezkire-i Latîfî’de şöyle nakl olunur ki: Menkabe-i Mevlid-i Şerîf manzûme-i mübârekesinin tertîb ve tanzîmine bir hâdise-i garîbe sebeb olmuşdur."
+    },
+    {
+     "s": "372-373",
+     "ota": "بروسه‌ده علمی محدود واعظك بری اثنای وعظده استعیذ بالله ( لا نفرق بین احد من رسله ) آیت كریمه‌سنی تفسیر صره‌سنده ( بو آیت جلیله موجبنجه بن نبی آخر الزمانی سائرندن تفضیل ایتمم ) دیمسیله مستمعین میاننده فضلای عربدن بر ذات عالیقدر طرز افاده‌دن متأثر اوله‌رق دلائل قاطعه ایله واعظ مرقومی الزاماً « بو بابده ازالهٔ جهل ایده‌مامشسكز. علم تفسیرده پك چوق نقصانكز واردر. آیات كریمه‌نك ناسخندن منسوخندن، محكمندن متشابهندن غافلسكز؛ رسل بیننده فرق یوقدر دیمكدن مقصد الهی امر رسالت و خصوص نبوتده‌در. یوقسه مراتب فضیلتده دكلدر. اكر آیت كریمه‌نك معناسی من جمیع الوجوه دیمك اولسه‌یدی استعیذ بالله ( تلك الرسل فضلنا بعضهم علی بعض ) بیورولورمیدی » دیوب واعظی بحق اسكات ایلمشدر. كیفیت سلیمان چلبی‌نك سامعهٔ اطلاعنه واصل اولمسیله پك متأثر اولمش و افضل انبیا افندمز حضرتلرینك علو قدر رسالتپناهیلرندن باحث اولمق اوزره صورت ولادت نبویه‌لرینی و معجزات جلیلهٔ احمدیه‌لرینی مصور اولان منظومهٔ مقبوله‌یی عادتا ارتجال دینه‌جك درجه بر استعجال ایله تنظیم و شو عالم فانیده ابقای نامنه خدمت ایتمك اوزره كتبخانهٔ عشق و عرفانه یادكار اوله‌رق تودیع ایلمشدر.",
+     "latin": "Bursa’da ‘ilmi mahdûd vâ‘izın biri esnâ-yı va‘zda, este‘îzü bi’llâh, [“Lâ nüferriku beyne ehadin min rusülih”] âyet-i kerîmesini tefsîr sırasında “Bu âyet-i celîle mûcibince ben Nebiyy-i âhirü’z-zamânı sâ’irinden tafdîl etmem” demesiyle müstemi‘în miyânında fuzalâ-yı ‘Arab’dan bir zât-ı ‘âlî-kadr tarz-ı ifâdeden müte’essir olarak delâ’il-i kāti‘a ile vâ‘ız-ı merkūmu ilzâmen “Bu bâbda izâle-i cehl edememişsiniz. ‘İlm-i tefsîrde pek çok noksânınız vardır. Âyât-ı kerîmenin nâsihinden mensûhundan, muhkeminden müteşâbihinden gāfilsiniz; rusül beyninde fark yokdur demekden maksad-ı İlâhî emr-i risâlet ve husûs-ı nübüvvetdedir. Yoksa merâtib-i fazîletde değildir. Eğer âyet-i kerîmenin ma‘nâsı min-cemî‘i’l-vücûh demek olsaydı, este‘îzü bi’llâh, [“Tilke’r-rusulu faddalnâ ba‘dahum ‘alâ ba‘d”] buyrulur mıydı?” deyip vâ‘izı bi-hakkın iskât eylemişdir. Keyfiyyet Süleymân Çelebi’nin sâmi‘a-i ıttılâ‘ına vâsıl olmasıyla pek müte’essir olmuş ve Efdal-i Enbiyâ Efendimiz Hazretleri’nin ‘ulüvv-i kadr-i Risâletpenâhîlerinden bâhis olmak üzere sûret-i vilâdet-i nebeviyyelerini ve mu‘cizât-ı celîle-i Ahmediyyelerini musavver olan manzûme-i makbûleyi ‘âdetâ irticâl denecek derece bir isti‘câl ile tanzîm ve şu ‘âlem-i fânîde ibkā-yı nâmına hizmet etmek üzere kütübhâne-i ‘aşk u ‘irfâna yâdigâr olarak tevdî‘ eylemişdir.",
+     "not": "Âyetler: Bakara 2/285 ve 2/253."
+    },
+    {
+     "s": "373",
+     "ota": "صاحب ترجمه حقنده عالی مرحوم شو سطرلری یازییور: « سلیمان چلبی مولد نبی خدمتنی كندویه لازم ایتمش، الحق بر كتاب مستطاب ایلمشدركه لسان قلمده بیان رقمه كلسی بر ساعت سعیده‌ده وقوع بولوب بلكه اكثر كواكب برج شرفده اقترانه راست كلوب سال بسال نیجه بیك مجالس واجب الاجلالده اوقونور. الحق مؤثر ادالر ایله نظم ایلمشدر. نیجه مولد نبی منظوم دخی واردر، لكن بریسی نه اله آلنور نه كیمسه‌نك كوزینه طوقونور. سلیمان چلبی ایسه منقبهٔ مولد شریفی كویا كه تعلیم روح قدس ایله سویلمشدر ».",
+     "latin": "Sâhib-i tercüme hakkında ‘Âlî merhûm şu satırları yazıyor: “Süleymân Çelebi Mevlid-i Nebî hizmetini kendüye lâzım etmiş, el-hak bir kitâb-ı müstetâb eylemişdir ki lisân-ı kalemde beyân rakama gelmesi bir sâ‘at-i sa‘îdede vukū‘ bulup belki ekser-i kevâkib burc-ı şerefde iktirâna râst gelip sâl-be-sâl nice bin mecâlis-i vâcibü’l-iclâlde okunur. El-hak mü’essir edâlar ile nazm eylemişdir. Nice Mevlid-i Nebî manzûm dahi vardır, lâkin birisi ne ele alınur ne kimsenin gözüne dokunur. Süleymân Çelebi ise menkabe-i Mevlid-i Şerîf’i gûyâ ki ta‘lîm-i Rûhu’l-kudüs ile söylemişdir.”"
+    },
+    {
+     "s": "373",
+     "ota": "فی الحقیقه اویله‌در، بو یولده‌كی آثارك اك مقبولی اك بلیغیدر.",
+     "latin": "Fi’l-hakīka öyledir, bu yoldaki âsârın en makbûlü en belîğidir."
+    },
+    {
+     "s": "373-374",
+     "ota": "بروسه‌لی طاهر بك افندی بیوردیلركه: « اوغلم بو منظومه‌نك آدی ( وسیلة النجاة ) در. اوچیوز كسور سنه اول یازلمش بر نسخهٔ صحیحه المه كچدی، متداول نسخه‌لردن هم بیوك هم فرقلیدر، شو قدركه جمعیتلرده تیمناً اوقونمغه باشلانجه تفصیل مقال، مستمعینه باعث كلال اولمسون دیه اسلاف طرفندن تلخیص اولونمش؛ آنجاق او زمان تلخیص اولنان نسخه‌لر دخی بالآخره پك چوق تحریفاته اوغرامشدر. نسخهٔ صحیحه‌نك توحید بحثنده تكمیل اسماء حسنی مندرجدر. نسخ مطبوعه‌ده كوریلن وفات و داستان مقوله‌سی شیلر نسخهٔ صحیحه‌ده یوقدر، و سلیمان چلبی قطعیاً بویله شیلر یازمامشدر. یازمدیغی‌ده بوتون سخن‌سنجان شعرانك مسلمیدر. سویله‌دیكم نسخه‌نك نهایتنده: « اشبو كانی شهریكم شیرین ایدی / بیل ( وسیلة النجاة ) اولدی آدی / هم سكز یوز اون ایكی‌ده تاریخی / بروسه‌ده اولدی تمام بوای اخی / حقه حمد ایله ثنای بی حساب / اولدی حق عونیله كامل بو كتاب » بیتلری كورولور. روم ایلی و آناطولی‌ده كزدیكم یرلرك اكثرنده كسیك باش داستانلرینی و وفاتلر حقنده‌كی منظومه‌لری اوقودقلرینی كوررم. حالبوكه حضرت ناظمك اثری مولد شریفه و حین ولادتده ظهور ایدن بعض احوال خارق العادیه و معراج كزینه دائردر. حضرت نه یازمش ایسه مقبول پیغمبری اولمش، شو حالده مولد شریف جمعیتنده موضوع جمعیته مخالف شیلر اوقومق اصلا متناسب دكلدر »",
+     "latin": "Bursalı Tâhir Bey Efendi buyurdılar ki: “Oğlum, bu manzûmenin adı (Vesîletü’n-necât)dır. Üç yüz küsûr sene evvel yazılmış bir nüsha-i sahîha elime geçdi, mütedâvil nüshalardan hem büyük hem farklıdır, şu kadar ki cem‘iyyetlerde teyemmünen okunmağa başlanınca tafsîl-i makāl müstemi‘îne bâ‘is-i kelâl olmasun diye eslâf tarafından telhîs olunmuş; ancak o zamân telhîs olunan nüshalar dahi bi’l-âhire pek çok tahrîfâta uğramışdır. Nüsha-i sahîhanın tevhîd bahsinde tekmîl-i esmâ-i hüsnâ mündericdir. Nüsah-ı matbû‘ada görülen vefât ve destân makūlesi şeyler nüsha-i sahîhada yokdur, ve Süleymân Çelebi kat‘iyyen böyle şeyler yazmamışdır. Yazmadığı da bütün sühan-sencân şu‘arânın müsellemidir. Söylediğim nüshanın nihâyetinde: ‘İşbu kânî şehrîkim şîrîn idi / bil (Vesîletü’n-necât) oldu adı / hem sekiz yüz on ikide târîhi / Bursa’da oldu tamâm bu vây ahî / Hakka hamd ile senâ-yı bî-hisâb / oldu Hak ‘avniyle kâmil bu kitâb’ beytleri görülür. Rumeli ve Anadolu’da gezdiğim yerlerin ekserinde kesik baş destânlarını ve vefâtlar hakkındaki manzûmeleri okuduklarını görürüm. Hâlbuki Hazret-i Nâzım’ın eseri Mevlid-i Şerîf’e ve hîn-i vilâdetde zuhûr eden ba‘zı ahvâl-i hârikulâdeye ve Mi‘râc-ı güzîne dâ’irdir. Hazret ne yazmış ise makbûl-i Peygamberî olmuş, şu hâlde Mevlid-i Şerîf cem‘iyyetinde mevzû‘-ı cem‘iyyete muhâlif şeyler okumak aslâ mütenâsib değildir.”",
+     "not": "Hatime beyitlerindeki \"كانی شهریكم\" ve \"بوای اخی\" okumaları tahminîdir; 812 tarihi 1409-1410 yılına denk gelir.",
+     "belirsiz": [
+      "كانی شهریكم",
+      "بوای اخی"
+     ]
+    },
+    {
+     "s": "374",
+     "ota": "فی الحقیقه اویله‌در، زیرا بشیوز سنه‌در آیادی احترام امتده بولنان بو اثر كزینی بو وجهله تحریفه قالقشمق اثر جهل، اثر نادانیدر. بروسه‌لی رضا افندی مرحومك بوندن اون اوچ سنه اقدم نسخهٔ صحیحه‌سنی الده ایتدیكندن بحث ایله نشر ایلدیكی منظومه مطالعه اولنورسه الده بولنان نسخه‌لرك نه قدر یاكلش، نه قدر روحسز، نه قدر محرف اولدیغی اكلاشیلیر؛ افندی مرحوم بر حقیقت میدانه قویمقده‌دركه ارباب اذعان و انصاف آنی تسلیم ایدر:",
+     "latin": "Fi’l-hakīka öyledir, zîrâ beş yüz senedir eyâdî-i ihtirâm-ı ümmetde bulunan bu eser-i güzîni bu vechle tahrîfe kalkışmak eser-i cehl, eser-i nâdânîdir. Bursalı Rızâ Efendi merhûmun bundan on üç sene akdem nüsha-i sahîhasını ele etdiğinden bahs ile neşr eylediği manzûme mutâla‘a olunursa elde bulunan nüshaların ne kadar yañlış, ne kadar rûhsuz, ne kadar muharref olduğu añlaşılır; Efendi merhûm bir hakīkat meydâna koymakdadır ki erbâb-ı iz‘ân ve insâf anı teslîm eder:"
+    },
+    {
+     "s": "374-375",
+     "ota": "منظومهٔ شریفه‌نك اصلی تحریفاً نسخ مطبوعه‌ده تقدیم و تأخیر دخی وقوعه كتیرلمشدر. بریسی منظومه‌نك معراج فصلنك مبدأنده‌كی ( كل پروای عشق اودینه یانیجی ) بیتندن بدأ ایله ( ایردیلر اول كوكه بالاحترام ) بیتندن باشلایوب بوندن صكره اون برنجی بیت اولان ( اول كیجه طورمدی جولان ایلدی ) بیتنه قدر بری برینه متصل اون ایكی بیتك طاقمیله بو فصلدن آلنوب ( سویلشوركن جبرائیل ایله كلام ) بیتیله باشلایان ایكنجی فصلك بشنجی بیتی بولنان ( چونكه قوسین كوروب كچدی اوته ) بیتنك یاننه نقل اولنمسیدر. بو حالده حضرت جبرائیلك مقام خاصلری اولان سموات عالیاتك فوقنده بولنان سدرة المنتهی كویا تحت السما بولنمق و حضرت ناموس اكبرك ( لو دنوت انملة لاحترقت ) قول شریفلری ترجمه‌سی اولان « كر كچه‌م بر ذره دكاو ایلرو / یانارم باشدن ایاغه‌دك اولو » بیتی موجبنجه مرافقتدن معذرتلری ( سدرة المنتهی ) دن ایلرویه عائد اولمیوب ده كویا سمواتده عروجدن معذور اولدقلرینه شامل اولمق توهم اولنور. حالبوكه حقیقتی اویله دكلدر. بو تفریق و نقلی اختیار ایتملرینك سببی ایسه بداههً وارد اولوركه منظومهٔ مباركه‌نك اثنای قرائتنده توحید حضرت باری و بعض اوصاف جناب پیغمبری‌یه دائر اولان فصللر تلاوتیله مجالس مولد شریف خیلی امتداد ایتمش اولدیغی حالده قصهٔ معراجیه‌دن ده تیمناً بر نبذه یاد و ایراد ایلمك استنلدیكی و اختصار ایچون برنجی فصلی كچیلوب ده ایكنجیدن باشلانلدیغی تقدیرده اولیات معراج كزین و احوال سموات و ملائكه فصل اولده قالدیغندن فصل ثانیده آندن ده بحث اولنمش اولمق ملاحظه‌سیله فصل اولك بو حقایقی بیان ایدن سالف الذكر اون ایكی بیتنی اورادن آلوب بورایه علاوه ایتدكلری كورولیور. بر كره دقت بیورلسون، او بیتلر فصل ثانیده ماقبل و مابعدیله كسب ارتباط ایتمیور؛ صكره‌ده احادیث شریفه ایله ثابت بر حقیقتی آلت اوست ایتمك جرأتكارلغنده بولنلمش اولیوركه بو حالدن البته روح سرور كائناتك ده متأذی اوله‌جغنه شبهه ایتمامليدر.",
+     "latin": "Manzûme-i şerîfenin aslı tahrîfen nüsah-ı matbû‘ada takdîm ve te’hîr dahi vukū‘a getirilmişdir. Birisi manzûmenin Mi‘râc faslının mebde’indeki (Gel pervâ-yı ‘aşk odına yanıcı) beytinden bed’ ile (İrdiler ol göğe bi’l-ihtirâm) beytinden başlayıp bundan sonra on birinci beyt olan (Ol gece durmadı cevlân eyledi) beytine kadar biri birine muttasıl on iki beytin takımıyla bu fasıldan alınıp (Söyleşürken Cebrâ’îl ile kelâm) beytiyle başlayan ikinci faslın beşinci beyti bulunan (Çünki Kavseyn’i görüp geçdi öte) beytinin yanına nakl olunmasıdır. Bu hâlde Hazret-i Cebrâ’îl’in makām-ı hâsları olan semâvât-ı ‘âliyâtın fevkında bulunan Sidretü’l-müntehâ gûyâ taht-ı semâ bulunmak ve Hazret-i Nâmûs-ı Ekber’in [“Lev denevtü enmeleten la’htarakt”] kavl-i şerîfleri tercümesi olan “Ger geçem bir zerre denlü ilerü / yanaram başdan ayağa dek ulu” beyti mûcibince murâfakatden ma‘zeretleri (Sidretü’l-müntehâ)dan ileruya ‘â’id olmayıp da gûyâ semâvâtda ‘urûcdan ma‘zûr olduklarına şâmil olmak tevehhüm olunur. Hâlbuki hakīkati öyle değildir. Bu tefrîk ve nakli ihtiyâr etmelerinin sebebi ise bedâheten vârid olur ki manzûme-i mübârekenin esnâ-yı kırâ’atinde tevhîd-i Hazret-i Bârî ve ba‘zı evsâf-ı Cenâb-ı Peygamberî’ye dâ’ir olan fasıllar tilâvetiyle mecâlis-i Mevlid-i Şerîf hayli imtidâd etmiş olduğu hâlde kıssa-i Mi‘râciyye’den de teyemmünen bir nebze yâd ve îrâd eylemek istenildiği ve ihtisâr içün birinci faslı geçilip de ikinciden başlanıldığı takdîrde evveliyât-ı Mi‘râc-ı güzîn ve ahvâl-i semâvât ve melâ’ike fasl-ı evvelde kaldığından fasl-ı sânîde andan da bahs olunmuş olmak mülâhazasıyla fasl-ı evvelin bu hakāyıkı beyân eden sâlifü’z-zikr on iki beytini oradan alıp buraya ‘ilâve etdikleri görülüyor. Bir kere dikkat buyrulsun, o beytler fasl-ı sânîde mâ-kabl ve mâ-ba‘dıyla kesb-i irtibât etmiyor; sonra da ehâdîs-i şerîfe ile sâbit bir hakīkati alt üst etmek cür’etkârlığında bulunulmuş oluyor ki bu hâlden elbette rûh-ı Server-i kâ’inât’ın da müte’ezzî olacağına şübhe etmemelidir.",
+     "not": "Cebrâil'in \"Bir parmak ucu kadar yaklaşsam yanardım\" sözü Mevlid'de \"Ger geçem bir zerre denlü ilerü / yanaram...\" beytiyle karşılanır.",
+     "belirsiz": [
+      "اودینه یانیجی"
+     ]
+    },
+    {
+     "s": "376",
+     "ota": "غزی‌زاده شیخ عبد اللطیف [۱] افندی ( قبله‌نمای كعبة العشاق ) نام اثر مرغوبنده « صاحب ترجمه سلیمان چلبی‌نك كرامات علمیه و كونیه‌لرندن بحث اولندیغی كبی مقرب حضرت نبوی اولدیغنه‌ده محض توفیق و فیض الهام ایله یازلمش اولان اثر دلپذیری بر هاندر » دینلیور. نزد جلیل پیغمبریده مظهر قبول تام اولدیغنه؛ عصرلردنبرو بونجه منظومه‌لره حق رجحانه مالك اولمسیله قناعت حاصل اولور.",
+     "latin": "Gazzîzâde Şeyh ‘Abdü’l-Latîf [1] Efendi (Kıblenümâ-yı Ka‘betü’l-‘uşşâk) nâm eser-i merğûbunda “Sâhib-i tercüme Süleymân Çelebi’nin kerâmât-ı ‘ilmiyye ve kevniyyelerinden bahs olunduğu gibi mukarreb-i Hazret-i Nebevî olduğuna da mahz-ı tevfîk ve feyz-i ilhâm ile yazılmış olan eser-i dil-pezîri bir burhândır” deniliyor. Nezd-i celîl-i Peygamberî’de mazhar-ı kabûl-i tâm olduğuna, ‘asırlardan berü bunca manzûmelere hakk-ı rüchâna mâlik olmasıyla kanâ‘at hâsıl olur.",
+     "not": "\"بر هاندر\" \"bir burhândır\" diye okundu.",
+     "belirsiz": [
+      "بر هاندر"
+     ]
+    },
+    {
+     "s": "376",
+     "ota": "[۱] تفسیر و حدیث و تصوفده صاحب كمال اولان بو ذات عالی ۱۲۴۷ تاریخنده بروسه‌ده ترك عالم ناسوت ایلمشدر. مختصر ترجمهٔ حالیله اكثر آثاری بروسه‌لی طاهر بك افندینك ( مشایخ عثمانیه‌دن سكز ذاتك تراجم احوالی ) اسمنده‌كی رساله‌لرنده مندرجدر.",
+     "latin": "[1] Tefsîr ve hadîs ve tasavvufda sâhib-i kemâl olan bu zât-ı ‘âlî 1247 târîhinde Bursa’da terk-i ‘âlem-i nâsût eylemişdir. Muhtasar tercüme-i hâliyle ekser-i âsârı Bursalı Tâhir Bey Efendi’nin (Meşâyih-i ‘Osmâniyye’den Sekiz Zâtın Terâcim-i Ahvâli) ismindeki risâlelerinde mündericdir.",
+     "not": "Sayfa altı notu. 1247 = 1831."
+    },
+    {
+     "s": "376-377",
+     "ota": "سلیمان چلبی حضرتلرینك بو منظومهٔ مباركه‌سی از وقت ظرفنده شهرت‌كیر آفاق عالم اولوب هر طرفده تبركاً اوقونمغه باشلانمش و خشنودی جناب نبوی‌یی استجلابه وسیله اولمق امید شفاعتخواهانه‌سیله اختیار تكلفات اولنه كلمشدر. تاریخ لسان نقطهٔ نظرندن پك بیوك اهمیتی اولان بو منظومهٔ مقبوله‌نك علم و عرفان جهتندن ده آیریجه بر قیمت عظیمه‌سی واردر. زیرا هر بیتی یا بر آیت كریمه‌نك یاخود بر حدیث شریفك معناسنه اشارتدر. معالیات افكار اوزرنده اویله رنكین ابیاته تصادف اولنوركه انسان مست اولور. عظمت تخیلده حضرتك كوستردیكی اقتدار پك بیوكدر. بعضاً اویله ابیات غامضه‌یه تصادف اولونوركه آنك مضامیننه بحق وقوف آنجق كمال عرفانه موقوفدر. یوقاریده سویلندیكی وجهله بو منظومه سهل ممتنعدر. هر كس قلمی النه آلیر آلماز همان مثلنی یازیوریرم ظن ایدر فقط یازیله‌مدیغی امثال عدیده‌سیله ثابتدر. ارباب حقیقت معانیٔ ظاهره‌سندن باشقه رموزات كلامیه‌سندن ده درلو درلو معانیٔ غامضه استخراج ایدر چونكه تأویلات طریقیله عالم اسراردن بر چوق حقایقه تجلیكاه اولمشدر. بحث و تفصیلی صددنده بولوندیغمز منظومهٔ جلیله‌یی معارفمندان عصردن جبارزاده عارف بك افندی عارفانه بر صورتده شرح بیورمشلردر. كوكل آنكله عالم مطبوعاتك تزیین ایلدیكنی كورمك ایستر. عبد عاجز ده بر شرح ناچیز وجوده كتیردم؛ عنایت حقله نشری مصممدر. مقصدم، او ابیات لطیفه‌ده‌كی نكات و اسرار كلامیه‌یی بن آكلادم سزه‌ده آكلادییورم طرزنده معلومات فروشلق اولمیوب عقل قاصرانه‌مك یتدیكی مرتبه‌ده او ابیات مباركه‌نك نه كبی خزائن عرفانیه‌یی احتوا ایلدیكنی بیان ایله علو قدرینه لایق صورتده شرح و ایضاح اولنمسی ایچون ارباب عرفانه عرض نیاز ایتمكدر.",
+     "latin": "Süleymân Çelebi Hazretleri’nin bu manzûme-i mübârekesi az vakit zarfında şöhret-gîr-i âfâk-ı ‘âlem olup her tarafda teberrüken okunmağa başlanmış ve hoşnûdî-i Cenâb-ı Nebevî’yi isticlâbe vesîle olmak ümîd-i şefâ‘at-hâhânesiyle ihtiyâr-ı tekellüfât oluna gelmişdir. Târîh-i lisân nokta-i nazarından pek büyük ehemmiyyeti olan bu manzûme-i makbûlenin ‘ilm ü ‘irfân cihetinden de ayrıca bir kıymet-i ‘azîmesi vardır. Zîrâ her beyti ya bir âyet-i kerîmenin yâhud bir hadîs-i şerîfin ma‘nâsına işâretdir. Me‘âliyât-ı efkâr üzerinde öyle rengîn ebyâta tesâdüf olunur ki insân mest olur. ‘Azamet-i tahayyülde Hazret’in gösterdiği iktidâr pek büyükdür. Ba‘zan öyle ebyât-ı gāmızaya tesâdüf olunur ki anın mezâmînine bi-hakkın vukūf ancak kemâl-i ‘irfâna mevkūfdur. Yukarıda söylendiği vechle bu manzûme sehl-i mümteni‘dir. Her kes kalemi eline alır almaz hemen mislini yazıveririm zann eder, fakat yazılamadığı emsâl-i ‘adîdesiyle sâbitdir. Erbâb-ı hakīkat me‘ânî-i zâhiresinden başka rumûzât-ı kelâmiyyesinden de dürlü dürlü me‘ânî-i gāmıza istihrâc eder, çünki te’vîlât tarîkıyla ‘âlem-i esrârdan birçok hakāyıka tecellîgâh olmuşdur. Bahs ve tafsîli sadedinde bulunduğumuz manzûme-i celîleyi ma‘ârifmendân-ı ‘asırdan Cebbârzâde ‘Ârif Bey Efendi ‘ârifâne bir sûretde şerh buyurmuşlardır. Gönül anınla ‘âlem-i matbû‘âtın tezyîn eylediğini görmek ister. ‘Abd-i ‘âciz de bir şerh-i nâçîz vücûda getirdim; ‘inâyet-i Hakla neşri musammemdir. Maksadım, o ebyât-ı latîfedeki nikât ve esrâr-ı kelâmiyyeyi ben añladım size de añladıyorum tarzında ma‘lûmât-fürûşluk olmayıp ‘akl-ı kāsırânemin yetdiği mertebede o ebyât-ı mübârekenin ne gibi hazâ’in-i ‘irfâniyyeyi ihtivâ eylediğini beyân ile ‘ulüvv-i kadrine lâyık sûretde şerh ve îzâh olunması içün erbâb-ı ‘irfâna ‘arz-ı niyâz etmekdir.",
+     "belirsiz": [
+      "معالیات"
+     ]
+    },
+    {
+     "s": "377",
+     "ota": "بر انسان، بو منظومهٔ شریفه‌یی معانیٔ لطیفه‌سنه حصول اطلاعدن صكره اوقور ویا استماع ایلرسه قلبنده نشئهٔ كامله ظهوری شبهه‌سزدر. قولاق طولغونلغی ایله شویله‌جه دینله‌مك باشقه، اسرار معانی دقیقه‌سنه وقوف حاصل ایده‌رك دینله‌مك ینه باشقه‌در. شونی‌ده عرض ایتمك ایسترم‌كه: « ای خدادن لطف و احسان ایستین / مولد پاك رسول اللهه كل » قصیده‌سی هر نه قدر مولد كتابلرینك باش طرفنه یازلمش ایسه‌ده بونك ناظمی ۱۲۰۷ سنه‌سنده ارتحال دار بقا ایدن و شعرده ( والی ) تخلص ایلین قاضیعسكر عبد الرحمن افندی اولوب سلیمان چلبی‌نك اولمدیغی تذكرهٔ سالمده محرردر.",
+     "latin": "Bir insân bu manzûme-i şerîfeyi me‘ânî-i latîfesine husûl-i ıttılâ‘dan sonra okur veyâ istimâ‘ eylerse kalbinde neş’e-i kâmile zuhûru şübhesizdir. Kulak dolgunluğu ile şöylece dinlemek başka, esrâr-ı me‘ânî-i dakīkasına vukūf hâsıl ederek dinlemek yine başkadır. Şunu da ‘arz etmek isterim ki: “Ey Hudâ’dan lutf u ihsân isteyen / Mevlid-i pâk-i Resûlu’llâh’a gel” kasîdesi her ne kadar Mevlid kitâblarının baş tarafına yazılmış ise de bunun nâzımı 1207 senesinde irtihâl-i dâr-ı bekā eden ve şi‘rde (Vâlî) tahallus eyleyen kādî‘asker ‘Abdü’r-Rahmân Efendi olup Süleymân Çelebi’nin olmadığı Tezkire-i Sâlim’de muharrerdir."
+    },
+    {
+     "s": "378",
+     "ota": "طاهر بك افندینك بیان بیوردقلرینه كوره منظومهٔ شریفه بر وجه آتی آرناودجه و بوشناقجه و روجه‌یه ترجمه اولنمشدر: ( ترجمهٔ مولود علی لسان آرناوود ) مترجمی اولكونلی حافظ علی رضا افندی اولوب بو اثر ۱۲۹۵ ده طبع ایدلمشدر. یكیشهرلی حافظ صالح افندی طرفندن بوشناقجه‌یه ترجمه اولنه‌رق ۱۳۱۱ ده اسكوبده باصلمشدر. روجه‌یه ترجمه قیلنمشدر. اخیراً كردجه و چركسجه‌یه دخی ترجمه اولندیغی خبر آلدم. [۱]",
+     "latin": "Tâhir Bey Efendi’nin beyân buyurduklarına göre manzûme-i şerîfe ber-vech-i âtî Arnavudca ve Boşnakca ve Rusçaya tercüme olunmuşdur: (Tercüme-i Mevlûd ‘alâ lisân-ı Arnavud) mütercimi Ülgünlü Hâfız ‘Alî Rızâ Efendi olup bu eser 1295’de tab‘ edilmişdir. Yenişehirli Hâfız Sâlih Efendi tarafından Boşnakcaya tercüme olunarak 1311’de Üsküb’de basılmışdır. Rusçaya tercüme kılınmışdır. Ahîren Kürdce ve Çerkezceye dahi tercüme olunduğu haber aldım. [1]",
+     "not": "\"روجه‌یه\" \"Rusçaya\" diye okundu; \"یكیشهرلی\" yazımı da tahminîdir.",
+     "belirsiz": [
+      "روجه‌یه",
+      "یكیشهرلی"
+     ]
+    },
+    {
+     "s": "378",
+     "ota": "[۱] بوراده بالمناسبه شمدی‌یه قدر مولد شریف حقنده یازیلان آثارك باشلیجه‌لرینی و مؤلفلرینی ذكر ایتمك ایسترم: دیار بكرلی خواجه ابراهیم رأفت افندینك : ( مولود جدید ) — ادرنه مفتیسی مرحوم محمد فوزی افندینك : ( مولود و معراجیه ) — ارضرومی عثمان سراج الدین افندینك : ( مولود و معراجیه ) — شیخ شمسیٔ سیواسی حضرتلرینك : ( رسالهٔ مولود النبی مع مولود المعنوی ) — بكزاده مصطفی افندی — بالیكسرلی قول اوغلی — بروسه‌لی كتابجی مصطفی افندی — بروسه‌لی عاكف افندی — كشفیٔ صاروخانی — ازمیرلی حافظ احمد افندی ( تخمیس ) — بروسه‌لی اشرف زاده نجیب افندی — قره‌سیلی حسن بحری — مناسترلی رفعت بك — دارنده‌لی بقائی — آق شمس الدین زاده حمد الله چلبی — سلامی افندی",
+     "latin": "[1] Burada bi’l-münâsebe şimdiye kadar Mevlid-i Şerîf hakkında yazılan âsârın başlıcalarını ve mü’elliflerini zikr etmek isterim: Diyârbekirli Hâce İbrâhîm Re’fet Efendi’nin: (Mevlûd-ı Cedîd); Edirne müftüsü merhûm Mehmed Fevzî Efendi’nin: (Mevlûd ve Mi‘râciyye); Erzurumî ‘Osmân Sirâceddîn Efendi’nin: (Mevlûd ve Mi‘râciyye); Şeyh Şemsî-i Sivâsî Hazretleri’nin: (Risâle-i Mevlûdü’n-Nebî ma‘a Mevlûdi’l-Ma‘nevî); Beğzâde Mustafâ Efendi; Balıkesirli Kul Oğlu; Bursalı Kitâbcı Mustafâ Efendi; Bursalı ‘Âkif Efendi; Keşfî-i Sarûhânî; İzmirli Hâfız Ahmed Efendi (Tahmîs); Bursalı Eşrefzâde Necîb Efendi; Karesili Hasan Bahrî; Manastırlı Rif‘at Bey; Dârendeli Bekā’î; Akşemseddînzâde Hamdu’llâh Çelebi; Selâmî Efendi",
+     "not": "Sayfa altı notu. Okuma parçası burada bitiyor."
+    }
+   ]
+  },
+  {
+   "id": "vesiletun-necat",
+   "unite": 14,
+   "baslik": "Vesîletü’n-necât (Mevlid)",
+   "yazar": "Süleyman Çelebi (ö. 1422)",
+   "aciklama": "Mevlid'in baskı sayfalarından başlangıç: tevhid münâcâtı, vasiyet beyitleri, Nûr-ı Muhammedî bahsinin başı ve Arapça kaside.",
+   "sayfalar": "379-380",
+   "ceviri": "claude",
+   "parcalar": [
+    {
+     "s": "379",
+     "ota": "مولد النبی صلی الله تعالی علیه و سلم",
+     "latin": "Mevlidü’n-Nebî sallâ’llâhu te‘âlâ ‘aleyhi ve sellem",
+     "baslik": true
+    },
+    {
+     "s": "379",
+     "ota": "الله آدین ذكر ایده‌لم اولا / واجب اولدر جمله ایشده هر قوله / الله آدین هر كیم اول اوّل آكا / هر ایشی آسان ایده الله آكا",
+     "latin": "Allâh adın zikr idelüm evvelâ / vâcib oldur cümle işde her kula / Allâh adın her kim ola evvel aña / her işi âsân ide Allâh aña"
+    },
+    {
+     "s": "379",
+     "ota": "الله آدی اولسه هر ایشك اوكی / هركز ابتر اولمیه انك صوكی / هر نفسده الله آدین دی مدام / الله آدیله اولور هر ایش تمام",
+     "latin": "Allâh adı olsa her işin öñi / hergiz ebter olmaya anın soñı / Her nefesde Allâh adın di müdâm / Allâh adıyla olur her iş tamâm"
+    },
+    {
+     "s": "379",
+     "ota": "بر كز الله دیسه شوقله لسان / دوكیلور جمله كناه مثل خزان / اسم پاكه پاك اولور ذكر ایلین / هر مراده ایریشور الله دین",
+     "latin": "Bir kez Allâh dise şevkıla lisân / dökülür cümle günâh misl-i hazân / İsm-i pâke pâk olur zikr eyleyen / her murâda irişür Allâh diyen"
+    },
+    {
+     "s": "379",
+     "ota": "عشقله كل امدی الله ایده‌لم / درد ایله كوز یاشله آه ایده‌لم / اوله كیم رحمت قیله اول پادشاه / اول كریم و اول رحیم و اول اله",
+     "latin": "‘Aşkıla gel imdi Allâh idelüm / derd ile göz yaşıla âh idelüm / Ola kim rahmet kıla ol Pâdişâh / ol Kerîm ü ol Rahîm ü ol İlâh"
+    },
+    {
+     "s": "379",
+     "ota": "بر درر اول بر لكنه شك یوق درر / كرچه یاكلش سویلینلر چوق درر / جمله عالم یوغیكن اول وار ایدی / یارادلمشدن غنی جبار ایدی",
+     "latin": "Bir durur ol birliğine şek yok durur / gerçi yañlış söyleyenler çok durur / Cümle ‘âlem yoğ iken ol var idi / yaradılmışdan ganî Cebbâr idi"
+    },
+    {
+     "s": "379",
+     "ota": "وار ایكن اول یوق ایدی انس و ملك / عرش و فرش و آی و كون هم نه فلك / صنعیله بونلری اول وار ایلدی / بر لكینه جمله اقرار ایلدی",
+     "latin": "Var iken ol yok idi ins ü melek / ‘arş u ferş ü ay u gün hem nüh felek / Sun‘ıla bunları ol var eyledi / birliğine cümle ikrâr eyledi",
+     "not": "\"نه فلك\": dokuz felek (nüh felek)."
+    },
+    {
+     "s": "379",
+     "ota": "باری نه حاجت قیلالم سوزی چوق / بر درر اول كیم اندن ارتق تكری یوق / كر دیلرسز بوله‌سز اوددن نجات / عشقله درد ایله ایدك الصلات",
+     "latin": "Bâri ne hâcet kılalum sözi çok / bir durur ol kim andan artuk Tañrı yok / Ger dilerseñüz bulasız oddan necât / ‘aşkıla derd ile idüñ es-salât"
+    },
+    {
+     "s": "380",
+     "ota": "ای عزیزلر ایشته باشلادق سوزه / بر وصیت قیلاورز الا سزه / اول وصیت كیم دیرم هر كیم طوته / مسك كبی قوقوسی جانلرده توته",
+     "latin": "Ey ‘azîzler işte başladuk söze / bir vasiyyet kılavuz illâ size / Ol vasiyyet kim direm her kim tuta / misk gibi kokusı cânlarda tüte"
+    },
+    {
+     "s": "380",
+     "ota": "حق تعالی رحمت ایلیه اكا / كیم بنی اول بر دعا ایله آكا / هر كه دیلر بو دعاده بولنه / فاتحه احسان ایده سلیمان قولنه — لله الفاتحه مع الصلوات",
+     "latin": "Hak te‘âlâ rahmet eyleye aña / kim beni ol bir du‘â ile aña / Her ki diler bu du‘âda buluna / Fâtiha ihsân ide Süleymân kuluna. [Li’llâhi’l-Fâtiha ma‘a’s-salavât]"
+    },
+    {
+     "s": "380",
+     "ota": "حق تعالی چون یراتدی آدمی / قیلدی آدمله مزین عالمی / آدمه قیلدی فرشته‌لر سجود / هر اكا چوق قیلدی اول لطفی جود",
+     "latin": "Hak te‘âlâ çün yaratdı Âdem’i / kıldı Âdem’le müzeyyen ‘âlemi / Âdem’e kıldı firişteler sücûd / Hak aña çok kıldı ol lutf u cûd",
+     "not": "Dördüncü mısranın başı kitapta \"هر\" gibi görünüyor; yaygın okunuş \"Hak aña çok kıldı\" olduğundan o verildi.",
+     "belirsiz": [
+      "هر اكا"
+     ]
+    },
+    {
+     "s": "380",
+     "ota": "مصطفی نورین انك آلننده قودی / بیل حبیبم نوریدر بو نور دیدی / قیلدی اول نور انك آلننده قرار / قالدی انكله نیجه روزكار",
+     "latin": "Mustafâ nûrın anın alnına kodı / bil habîbim nûrıdır bu nûr didi / Kıldı ol nûr anın alnında karâr / kaldı anınla nice rûzgâr"
+    },
+    {
+     "s": "380",
+     "ota": "صكره حوا آلننه نقل ایتدی بیل / طوردی انده دخی نیجه آی و ییل / شیث طوغدی اكا نقل ایتدی نور / انك آلننده تجلی قیلدی نور",
+     "latin": "Soñra Havvâ alnına nakl itdi bil / durdı anda dahı nice ay u yıl / Şît doğdı aña nakl itdi nûr / anın alnında tecellî kıldı nûr"
+    },
+    {
+     "s": "380",
+     "ota": "ایردی ابراهیم و اسمعیله هم / سوز اوزانور كر قلانن دیر ایسم / اشبو رسمیله مسلسل متصل / تا اولنجه مصطفایه منتقل",
+     "latin": "İrdi İbrâhîm ü İsmâ‘îl’e hem / söz uzanur ger kalanın dir isem / İşbu resmile müselsel muttasıl / tâ olınca Mustafâ’ya müntakil"
+    },
+    {
+     "s": "380",
+     "ota": "كلدی چون اول رحمة للعالمین / واردی نور انده قرار ایتدی همین / كر دیلرسز بوله‌سز اوددن نجات / عشقله درد ایله ایدك الصلات",
+     "latin": "Geldi çün ol rahmeten li’l-‘âlemîn / vardı nûr anda karâr itdi hemîn / Ger dilerseñüz bulasız oddan necât / ‘aşkıla derd ile idüñ es-salât"
+    },
+    {
+     "s": "380",
+     "ota": "قصیدة الشریفه",
+     "latin": "el-Kasîdetü’ş-şerîfe",
+     "baslik": true
+    },
+    {
+     "s": "380",
+     "ota": "له النسب العالی لیس كمثله / حبیب نسیب محسن مكرم / جلیل بتاج المكرمات مخصص / جمیل بآلاء البهاء معمم / فما الكون الا حلة و محمد / طراز بانوار النبوة معلم / هو الاول المخصوص بالفضل و الهدی / هو الآخر المبعوث بالنشر و النصر",
+     "latin": "[Lehü’n-nesebü’l-‘âlî leyse ke-mislihî / habîbun nesîbun muhsinun mükerrem / celîlun bi-tâci’l-mekrumâti muhassasun / cemîlun bi-âlâ’i’l-behâ’i mu‘ammem / fe-me’l-kevnü illâ hulletün ve Muhammedun / tırâzun bi-envâri’n-nübüvveti mu‘allem / hüve’l-evvelü’l-mahsûsu bi’l-fazli ve’l-hüdâ / hüve’l-âhirü’l-meb‘ûsu bi’n-neşri ve’n-nasr]",
+     "not": "Arapça kaside. Anlamı kabaca: \"Yüce bir nesebi vardır, benzeri yoktur; sevgili, soylu, iyilik eden, ikram gören... Kâinat bir elbisedir, Muhammed ise onun nübüvvet nurlarıyla işlenmiş süsüdür. Fazilet ve hidayetle ayrılmış ilk odur, son gönderilen de odur.\" Okuma parçası burada bitiyor."
+    }
+   ]
   }
  ],
  "sozlukBag": {
@@ -1113,6 +1567,42 @@
    "صو": [
     "صو",
     "صویی"
+   ],
+   "آلوب": [
+    "آلوب"
+   ],
+   "بعده": [
+    "بعده"
+   ],
+   "تعليم": [
+    "تعلیم"
+   ],
+   "تقديم": [
+    "تقدیم"
+   ],
+   "عنايت": [
+    "عنایت"
+   ],
+   "كورمك": [
+    "كورمك"
+   ],
+   "متداول": [
+    "متداول"
+   ],
+   "معلوم": [
+    "معلوم"
+   ],
+   "ولايت": [
+    "ولایت"
+   ],
+   "امدى": [
+    "امدی"
+   ],
+   "ايش": [
+    "ایش"
+   ],
+   "جميل": [
+    "جمیل"
    ]
   }
  }
