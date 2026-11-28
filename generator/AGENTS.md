@@ -3,6 +3,7 @@
 ## Purpose
 - The `personal-university` opencode skill that rebuilds `site/` from a template plus course data.
 - Keeps the site builder self-contained so it can be reused for a different project.
+- The single source of truth for the skill. Installed skill folders hold only a pointer `SKILL.md` written by `scripts/link_skill.py`; never copy or edit generator files there.
 
 ## Ownership
 - `scripts/build.py` — the entry point. Copies `site-template/` into `site/`, injects `university.json` branding, bundles every course that has a `data/<slug>/manifest.json` into `site/data.js`, writes `index.html`, `manifest.webmanifest`, and `sw.js`, compresses chapter infographics, and zips each `extensions/<name>/` into `site/downloads/<name>.zip`.
@@ -15,6 +16,7 @@
   any NotebookLM run.
 - `build.py` sets `course.app` (`apps/<slug>.html`) only when `scripts/build_study_app.py` has already written that file; the course page shows its "Çalışma uygulaması" button from it. `build.py` never writes or deletes `site/apps/`.
 - `chapter_audio()` in `build.py` reads `data/<slug>/audio.json` and adds `course.audio` for MP3s that exist under `site/audio/<slug>/`; `offline_packs()` exposes them as the separate `<slug>-ses` pack.
+- `scripts/link_skill.py` — replaces an installed skill folder's copy with a pointer `SKILL.md` to this folder. Stops if a file there matches neither `generator/` now nor any git-history version (or `PRE_IMPORT_BLOBS`, the pre-PR #2 copy); moves the old copy to `.opencode/skill-backups/`, keeps `Install/`. `tests/test_link_skill.py`.
 - `scripts/okunus.py` — builds `data/<slug>/okunus.json` (Arabic-script → Latin reading) for tap-to-pronounce.
 - `site-template/` — the SPA source that becomes `site/`: `app.js`, `boot.js`, `index.html`, `styles.css`, `interactive.js`, `sw.js`, `manifest.webmanifest`, `favicon.svg`, `fonts/`, `icons/`, `vendor/`.
 - `site-template/vendor/katex/` — vendored KaTeX 0.16.9 (`katex.min.js`, `katex.min.css`, `contrib/auto-render.min.js`, 20 `fonts/*.woff2`, plus its MIT `LICENSE`). It is the only third-party code the site loads and it loads from our own origin, so the CSP keeps `script-src 'self'` and math still works offline. `scripts/vendor_katex.py` downloads and verifies it against pinned SHA-256 digests; `build.py` copies the folder to `site/vendor/` but keeps it out of the service-worker shell (`VENDOR_DIRS`, not `SHELL_DIRS`), because no content contains a formula and 550 KB of dead precache would be wasted.
