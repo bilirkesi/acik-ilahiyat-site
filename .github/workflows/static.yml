@@ -46,6 +46,12 @@ jobs:
         run: python -m pip install --quiet pillow
       # Artefakt kaynaklardan üretilir: bayat commit'li site/ yayına çıkamaz.
       # Pillow yoksa görsel sıkıştırma atlanır (build.py bunu tolere eder).
+      # CourseGraph (arama indeksi, kitap işaretleri, kavram-soru bağları) her yayında içerikten
+      # yeniden üretilir; bir içerik PR'ı grafı elle yenilemeyi unutsa da canlı site geride kalmaz.
+      # build.py coursegraph.js ve graphx.js'i korur, bu yüzden önce graf üretilir. Graf
+      # site/interactive.js'i node ile okur (ubuntu-latest'te kurulu).
+      - name: Rebuild CourseGraph
+        run: python -m coursegraph.watch --once
       - name: Build the site
         run: python generator/scripts/build.py .
       - name: Run the unittest suite

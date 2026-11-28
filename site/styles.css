@@ -1270,6 +1270,14 @@ main:focus, main:focus-visible { outline: none; }
 .conf-opt input:disabled + span { opacity: .75; cursor: default; }
 .conf-note { margin: .6rem 0 0; padding: .55rem .8rem; border-left: 3px solid var(--gold); background: var(--surface-2); font-size: .92rem; }
 .conf-note.hc { border-left-color: var(--bad); background: var(--bad-bg-2); }
+/* CourseGraph kitap işareti: soruda, bölümün ses/görselinde */
+.bk-flag { margin: .6rem 0 0; padding: .55rem .8rem; border-left: 3px solid var(--gold); background: var(--surface-2); font-size: .92rem; }
+.bk-flag.bk-duzeltme { border-left-color: var(--bad); background: var(--bad-bg-2); }
+.bk-flag p { margin: 0; }
+.bk-flag ul { margin: .35rem 0 0; padding-left: 1.1rem; }
+.bk-flag li { margin: .2rem 0; }
+.osm-links ul { padding-left: 1.1rem; }
+.osm-links li { margin: .3rem 0; }
 .conf-badge { font-size: .72rem; margin-right: .2rem; }
 
 /* #/sikcikan ve #/puan */

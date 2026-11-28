@@ -3,6 +3,7 @@
     "mode": "lectures",
     "subject": "İslam Mezhepleri Tarihi",
     "course": "İLH207U - İslam Mezhepleri Tarihi",
+    "vize_chapters": [1, 2, 3, 4, 5, 6],
     "professor": "Doç. Dr. Kadir Gömbeyaz",
     "school": "İstanbul Üniversitesi (e-Medrese yayını)",
     "note": "AÖF resmî kanalındaki Konu Anlatımı playlist'i NotebookLM tarafından alınamadı (çoğu videoda altyazı track'i yok). Yerine aynı dersin üniversite hocalısı Doç. Dr. Kadir Gömbeyaz'ın 10 derslik serisi kullanıldı; tüm videoların tr ve en altyazıları doğrulandı.",

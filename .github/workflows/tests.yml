@@ -34,3 +34,7 @@ jobs:
         # Discovered from the repository root: the tests import coursegraph/ and
         # generator/scripts/ by path, so they need that working directory.
         run: python -m unittest discover -s tests
+      # Commit'li coursegraph/index geride kaldıysa uyarır (yayın grafı zaten yeniden üretir;
+      # bu uyarı yereldeki MCP sunucusunun ve commit'li site/coursegraph.js'in tazeliği için).
+      - name: Check that CourseGraph is up to date
+        run: python -m coursegraph.watch --check || echo "::warning::CourseGraph bayat. python -m coursegraph.watch --once ile yeniden üretip commit et."

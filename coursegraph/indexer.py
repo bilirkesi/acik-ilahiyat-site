@@ -1,7 +1,8 @@
 """Ders kaynaklarından bilgi grafiği üretir.
 
-Kaynaklar: courses.json, universities.json, data/*/study_plan|quiz|exams,
-site/interactive.js, artifacts/catalog.json
+Kaynaklar: courses.json, universities.json, data/*/ (study_plan, quiz, exams, unit_quizzes,
+past_exams, flashcards, chat, audio, book_checks, okuma, sozluk), data/forecasts/,
+data/artifacts/catalog.json, site/interactive.js, site/assets/<slug>/ (görsel adları)
 Çıktı: coursegraph/index/graph.json (+ inverted index)
 """
 from __future__ import annotations
@@ -158,6 +159,8 @@ def _add_past_exams(g: GraphBuilder, slug: str, cid: str) -> dict[tuple[str, int
                 year=exam.get("year", ""),
                 num=q.get("n") or qi,
                 unit=unit,
+                unit_source=q.get("unit_source"),
+                correct=q.get("correct", ""),
                 keywords=kws,
                 question=stem,
                 options=q.get("options") or [],
@@ -239,27 +242,14 @@ def _add_unit_quizzes(g: GraphBuilder, slug: str, cid: str) -> None:
             g.edge(root, qid, "has_question")
 
 
-def _previous_artifacts() -> list[dict]:
-    """artifacts/catalog.json yalnızca yerel makinede (git dışı). Yoksa önceki indeksteki
-    artifact düğümlerini koru ki bulutta yeniden kurulum onları silmesin."""
-    path = INDEX_DIR / "graph.json"
-    if not path.exists():
-        return []
-    try:
-        old = load_json(path)
-    except (OSError, ValueError):
-        return []
-    return [n for n in old.get("nodes", []) if n.get("type") == "artifact"]
-
-
 def build() -> dict:
     g = GraphBuilder()
     courses = load_json(ROOT / "courses.json")
     unis = load_json(ROOT / "universities.json") if (ROOT / "universities.json").exists() else {}
     interactive = dump_interactive()
-    catalog_path = ROOT / "artifacts" / "catalog.json"
-    catalog = load_json(catalog_path) if catalog_path.exists() else None
-    old_artifacts = _previous_artifacts() if catalog is None else []
+    from . import extras
+
+    catalog = extras.load_catalog()
 
     # universities
     for uid, u in unis.items():
@@ -473,12 +463,15 @@ def build() -> dict:
                 if qid:
                     g.edge(f"chapter:{slug}:{i:02d}", qid, "cites_past_question")
 
-        # artifacts
-        for n in old_artifacts:
-            if n.get("course") == slug:
-                g.node(n["id"], "artifact", n.get("title", ""), **{k: v for k, v in n.items() if k not in ("id", "type", "title")})
-                g.edge(cid, n["id"], "has_artifact")
-        for art in catalog or []:
+        # bölüm kavramları, kart/Soru & Cevap, ses/görsel, kavram-soru bağları, kitap kontrolü
+        extras.add_chapter_concepts(g, slug, cid, panel)
+        extras.add_cards_and_qa(g, slug)
+        extras.add_media(g, slug)
+        extras.add_concept_questions(g, slug)
+        extras.add_book_checks(g, slug)
+
+        # artifacts (data/artifacts/catalog.json)
+        for art in catalog:
             if art.get("course") != slug:
                 continue
             aid = f"artifact:{slug}:{art['filename']}"
@@ -493,8 +486,9 @@ def build() -> dict:
             )
             g.edge(cid, aid, "has_artifact")
 
-    # concept co-occurrence: same term across courses (via fold title match not needed;
-    # link concepts that share tokens in definition with other concepts in same course - skip for simplicity)
+    # Osmanlıca okuma parçaları/sözlük ve diğer derslere bağlantı; dondurulmuş tahmin ve deneme
+    extras.add_ottoman(g)
+    extras.add_forecasts(g)
 
     # inverted index: token -> node ids
     inv: dict[str, list[str]] = defaultdict(list)
@@ -517,6 +511,32 @@ def build() -> dict:
     return graph
 
 
+def input_files() -> list[Path]:
+    """Grafın okuduğu dosyalar (bayatlık kontrolü için): yapılandırma, ders verisi, etkileşim
+    paketi, görsel adları ve grafı kuran kod."""
+    files = [ROOT / "courses.json", ROOT / "universities.json", ROOT / "site" / "interactive.js"]
+    files += sorted((ROOT / "data").rglob("*.json"))
+    files += sorted(Path(__file__).resolve().parent.glob("*.py"))
+    return [f for f in files if f.is_file()]
+
+
+def inputs_sha() -> str:
+    """Girdilerin içerik özeti. Satır sonları atılır: Windows (CRLF) ve Linux aynı özeti verir.
+    Görseller içerikleriyle değil adlarıyla girer (graf yalnızca adlarını okur)."""
+    import hashlib
+
+    h = hashlib.sha256()
+    for f in input_files():
+        h.update(f.relative_to(ROOT).as_posix().encode())
+        h.update(f.read_bytes().replace(b"\r\n", b"\n"))
+    assets = ROOT / "site" / "assets"
+    if assets.is_dir():
+        for f in sorted(assets.rglob("*")):
+            if f.is_file() and f.suffix in {".jpg", ".png"}:
+                h.update(f.relative_to(ROOT).as_posix().encode())
+    return h.hexdigest()[:16]
+
+
 def write_index(graph: dict | None = None) -> Path:
     INDEX_DIR.mkdir(parents=True, exist_ok=True)
     if graph is None:
@@ -528,6 +548,7 @@ def write_index(graph: dict | None = None) -> Path:
         "node_count": len(graph["nodes"]),
         "edge_count": len(graph["edges"]),
         "token_count": len(graph.get("inverted", {})),
+        "inputs_sha": inputs_sha(),
     }
     (INDEX_DIR / "meta.json").write_text(json.dumps(meta, indent=2), encoding="utf-8")
     return out

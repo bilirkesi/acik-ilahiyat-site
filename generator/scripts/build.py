@@ -187,6 +187,9 @@ def course_data(proj, slug):
             "kind": "lectures" if mode == "lectures" else "sources",
             "notebook": m["notebook_url"], "sourceCount": m["source_count"],
             "language": lang, "chapters": chapters, "quiz": questions}
+    # Varsayılan vize kapsamı (bölüm numaraları). Yoksa site bölümlerin ilk yarısını alır.
+    if c.get("vize_chapters"):
+        course["vizeChapters"] = [int(n) for n in c["vize_chapters"] if 1 <= int(n) <= len(chapters)]
     book_units = book_unit_images(proj, slug, out_dir)
     if book_units:
         course["bookUnits"] = book_units
@@ -453,7 +456,7 @@ def og_image(site, uni, data):
 
 # Kurulumda önbelleğe alınan uygulama kabuğu (görseller hariç; onlar ders paketlerinde).
 SHELL_FILES = ["index.html", "boot.js", "styles.css", "app.js", "data.js", "interactive.js", "coursegraph.js",
-               "past_exams.js", "unit_quizzes.js", "okuma.js", "manifest.webmanifest", "favicon.svg"]
+               "graphx.js", "past_exams.js", "unit_quizzes.js", "okuma.js", "manifest.webmanifest", "favicon.svg"]
 SHELL_DIRS = ["fonts", "icons"]
 # Kendi kaynağımızdan gelen üçüncü taraf dosyaları (KaTeX). Uygulama kabuğuna girmez:
 # içerikte formül yok, 550 KB'ı her kurulumda önbelleğe almak boşa yük olur. Yalnızca
@@ -519,6 +522,7 @@ if __name__ == "__main__":
     # coursegraph.js proje verisidir: site export üretir; yoksa boş stub.
     for name, stub in (
         ("coursegraph.js", "window.CG = { items: [], edges: {} };\n"),
+        ("graphx.js", "window.CGX = { v: 1, checks: [], q: {}, ch: {}, k: [] };\n"),
         ("past_exams.js", "window.PAST_EXAMS = {};\n"),
         ("unit_quizzes.js", "window.UNIT_QUIZZES = {};\n"),
         ("chat.js", "window.CHAT = {};\n"),
