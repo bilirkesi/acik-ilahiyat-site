@@ -1,6 +1,7 @@
 {
-  "generated_at": "2026-11-12T13:36:35Z",
-  "node_count": 2556,
-  "edge_count": 6784,
-  "token_count": 13931
+  "generated_at": "2026-11-28T23:49:09Z",
+  "node_count": 4064,
+  "edge_count": 9627,
+  "token_count": 20889,
+  "inputs_sha": "d2bd3cf095bfa95e"
 }

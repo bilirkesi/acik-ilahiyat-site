@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-12T13:36:36Z",
+  "generated_at": "2026-11-28T23:49:10Z",
   "courses": [
     {
       "course": "ataturk-ilkeleri-1",
@@ -20,7 +20,7 @@
         {
           "id": "graph-derived",
           "title": "ataturk-ilkeleri-1 kavram ağacı (graf)",
-          "nodes": 45,
+          "nodes": 173,
           "source": "coursegraph"
         }
       ]
@@ -44,7 +44,7 @@
         {
           "id": "graph-derived",
           "title": "islam-mezhepleri-tarihi kavram ağacı (graf)",
-          "nodes": 47,
+          "nodes": 135,
           "source": "coursegraph"
         }
       ]
@@ -62,7 +62,7 @@
         {
           "id": "graph-derived",
           "title": "osmanlica-1 kavram ağacı (graf)",
-          "nodes": 15,
+          "nodes": 143,
           "source": "coursegraph"
         }
       ]
@@ -86,7 +86,7 @@
         {
           "id": "graph-derived",
           "title": "turk-dili-1 kavram ağacı (graf)",
-          "nodes": 55,
+          "nodes": 189,
           "source": "coursegraph"
         }
       ]

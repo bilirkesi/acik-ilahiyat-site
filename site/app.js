@@ -9,6 +9,9 @@
   const INTERACTIVE = () => window.INTERACTIVE || {};
   const CG = () => window.CG || { items: [], edges: {} };
   const CHAT = () => window.CHAT || {};
+  // CourseGraph site katmanı (graphx.js): kitapla çelişen içerik işaretleri, kavram-soru bağları,
+  // Osmanlıca bağlantıları. Her sayfada yüklenir (küçük), sitenin kendi soru kimlikleriyle yazılır.
+  const CGX = () => window.CGX || { checks: [], q: {}, ch: {}, k: [] };
   const VERSION = (document.querySelector('meta[name="pu-version"]') || {}).content || "";
   const LAZY_BUNDLES = {
     interactive: "interactive.js",
@@ -17,6 +20,7 @@
     unit_quizzes: "unit_quizzes.js",
     chat: "chat.js",
     okuma: "okuma.js",
+    graphx: "graphx.js",
   };
   const loadedBundles = {};
   function ensureBundle(name) {
@@ -683,6 +687,46 @@
     </details>`;
   }
 
+  // ---- CourseGraph işaretleri: kitapla çelişen içerik (graphx.js) ----------------------------
+  // Graf, kitap kontrol notlarındaki düzeltmeleri (duzeltme) ve kitapta bulunmayan bilgileri
+  // (kitapta_yok) aynı bölümün quiz sorularına, kavram kartlarına ve NotebookLM ile üretilen
+  // ses/görsellere bağlar. İçerik yeniden üretilmez; yalnızca uyarı gösterilir.
+  const BK_LABEL = { duzeltme: "Kitapla çelişiyor", kitapta_yok: "Kitapta yok" };
+  const bkPage = (x) => (x.p ? ` <span class="bc-page">Kitap s. ${esc(x.p)}</span>` : "");
+  function bookFlagHtml(qid) {
+    const ids = (qid && CGX().q[qid]) || [];
+    if (!ids.length) return "";
+    const items = ids.map((i) => CGX().checks[i]).filter(Boolean);
+    const worst = items.some((x) => x.d === "duzeltme") ? "duzeltme" : "kitapta_yok";
+    return `<div class="bk-flag bk-${worst}" role="note"><p><b>${BK_LABEL[worst]}.</b> Bu soru, kitap kontrolünde ${worst === "duzeltme" ? "kitaptan farklı anlatıldığı" : "kitapta bulunmadığı"} görülen bir konuya değiyor. Sınavda kitaptaki hâli esas al:</p>
+      <ul>${items.map((x) => `<li>${esc(x.m)}${bkPage(x)} <a href="#/course/${esc(x.s)}/chapter/${x.c}">${x.c}. bölüm</a></li>`).join("")}</ul></div>`;
+  }
+  function mediaFlagHtml(c, n) {
+    const ids = ((CGX().ch[c.slug] || {})[String(n)]) || [];
+    if (!ids.length) return "";
+    const items = ids.map((i) => CGX().checks[i]).filter(Boolean);
+    const fix = items.filter((x) => x.d === "duzeltme").length, none = items.length - fix;
+    const what = [audioOf(c, n) ? "sesli ders" : "", c.chapters[n - 1] && (c.chapters[n - 1].image || c.chapters[n - 1].nlmInfographic) ? "NotebookLM görseli" : ""].filter(Boolean).join(" ve ");
+    if (!what) return "";
+    return `<p class="bk-flag bk-${fix ? "duzeltme" : "kitapta_yok"}" role="note" data-noprint><b>Kitap kontrolü:</b> bu bölümün ${what} aynı altyazı kaynaklarından üretildi; kontrol notlarındaki ${fix ? `${fix} düzeltme` : ""}${fix && none ? " ve " : ""}${none ? `${none} kitapta olmayan bilgi` : ""} burada da geçebilir. <a href="#kitap-kontrol" data-bc-open>Kitap kontrol notlarına git</a></p>`;
+  }
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest && e.target.closest("[data-bc-open]");
+    if (!b) return;
+    e.preventDefault();
+    const d = document.getElementById("kitap-kontrol");
+    if (d) { d.open = true; d.scrollIntoView({ behavior: "smooth", block: "start" }); }
+  });
+  // Osmanlıca bağlantıları: bu bölümün kavramlarının Osmanlıca okuma parçalarında ve sözlükte geçtiği yerler.
+  function osmanliLinksHtml(c, n) {
+    const rows = CGX().k.filter((k) => k.s === c.slug && k.c === n && (k.o || []).length);
+    if (!rows.length || !bySlug["osmanlica-1"]) return "";
+    const items = rows.flatMap((k) => k.o.map((o) => o.w
+      ? `<li><b>${esc(k.t)}</b>: sözlükte <span class="ota" lang="ota">${esc(o.w)}</span> (${esc(o.tr)}) <a href="#/harfler?mod=sozluk">Sözlükte aç</a></li>`
+      : `<li><b>${esc(k.t)}</b>: <a href="#/okuma/${esc(o.r)}">${esc(o.b)}</a>${o.p ? ` <span class="muted small">kitap s. ${esc(o.p)}</span>` : ""}</li>`)).join("");
+    return `<section class="osm-links"><h2>Osmanlıca'da bu bölüm</h2><p class="muted small">Bu bölümün kavramları Osmanlı Türkçesi okuma parçalarında da geçiyor. Okurken hem metni hem kavramı tekrar edersin.</p><ul>${items}</ul></section>`;
+  }
+
   function viewChapter(c, n) {
     const ch = c.chapters[n - 1];
     if (!ch) return viewNotFound();
@@ -703,6 +747,7 @@
       <h1>${esc(ch.title)}</h1>
       <p class="lead muted" style="font:1.15rem/1.6 var(--serif)">${esc(ch.summary)}</p>
       ${audioOf(c, n) ? `<div class="btn-row" data-noprint><button class="btn ghost" type="button" data-ap-jump>Sesli dersi dinle (${Math.max(1, Math.round(audioOf(c, n).dur / 60))} dk)</button></div>` : ""}
+      ${mediaFlagHtml(c, n)}
       ${ch.image ? `<figure class="figure">${imgTag(ch.image, ch.title + " infografiği", " data-zoom")}<figcaption><b>Şekil ${n}.</b> Yalnızca bu bölümün ${nounForm(c, "plAbl", 2)} ${c.notebook ? "NotebookLM ile üretildi" : "kullanıldı"}.</figcaption></figure>` : ""}
       ${aofFiguresHtml(ch, n, "figure")}
       ${bookUnitFiguresHtml(c, n, "figure")}
@@ -711,6 +756,7 @@
         <div>
           ${chapterReportHtml(c, n)}
           ${bookCheckHtml(ch)}
+          ${osmanliLinksHtml(c, n)}
           ${chapterCiteHtml(c, n)}
         </div>
         <aside>
@@ -873,6 +919,7 @@
     }
     if (conf === 1 && ok === false) box.insertAdjacentHTML("beforeend", `<p class="conf-note hc"><b>Emin olduğun bir yanlış.</b> Bunlar en değerli hatalar: doğrusunu şimdi dikkatle okursan kalıcı düzelir. Soru Hatalarım'da en üste alındı.</p>`);
     else if (conf === 0 && ok === true) box.insertAdjacentHTML("beforeend", `<p class="conf-note"><b>Tahminle doğru.</b> Bu soru bilinmiş sayılmaz; tekrar listesine erken gelecek.</p>`);
+    box.insertAdjacentHTML("beforeend", bookFlagHtml(q._qid));
     if (Array.isArray(q.chapterMeta) && q.chapterMeta.length) {
       const wrap = document.createElement("div");
       wrap.className = "solution-links";
@@ -2000,7 +2047,7 @@
         ${marksDeskHtml()}
         ${backupReminderHtml()}
       </div>
-      <div class="btn-row desk-links"><a class="btn ghost" href="#/karisik">Karışık test</a><a class="btn ghost" href="#/deneme">Deneme vizesi</a><a class="btn ghost" href="#/karisik?mod=deneme">Deneme sınavı</a><a class="btn ghost" href="#/analiz">Gelişim analizi</a><a class="btn ghost" href="#/sikcikan">Sık çıkan konular</a><a class="btn ghost" href="#/puan">Not hesaplayıcı</a><a class="btn ghost" href="#/oyunlar">Bulmaca ve kelime oyunları</a>${harfCourse() ? `<a class="btn ghost" href="#/harfler">Osmanlıca harf atölyesi</a>` : ""}</div>
+      <div class="btn-row desk-links"><a class="btn ghost" href="#/karisik">Karışık test</a><a class="btn ghost" href="#/deneme">Deneme vizesi</a><a class="btn ghost" href="#/karisik?mod=deneme">Deneme sınavı</a><a class="btn ghost" href="#/analiz">Gelişim analizi</a><a class="btn ghost" href="#/zayif">Zayıf kavramlar</a><a class="btn ghost" href="#/sikcikan">Sık çıkan konular</a><a class="btn ghost" href="#/puan">Not hesaplayıcı</a><a class="btn ghost" href="#/oyunlar">Bulmaca ve kelime oyunları</a>${harfCourse() ? `<a class="btn ghost" href="#/harfler">Osmanlıca harf atölyesi</a>` : ""}</div>
       ${resumeVideoHtml()}
       <h2>Bu hafta</h2>
       <div class="week-grid">
@@ -2097,7 +2144,10 @@
   const daysUntil = (s) => Math.round((parseDay(s) - dayStart(Date.now())) / DAY_MS);
   const fmtDate = (s) => { const t = parseDay(s); return `${fmtDay(dayKey(t))} ${new Date(t).getFullYear()}`; };
   const unitCount = (c) => c.chapters.length;
-  const defaultUnits = (c, scope) => Array.from({ length: scope === "vize" ? Math.ceil(unitCount(c) / 2) : unitCount(c) }, (_, i) => i + 1);
+  // Vize: courses.json vize_chapters (c.vizeChapters) varsa o, yoksa bölümlerin ilk yarısı. Final: hepsi.
+  const defaultUnits = (c, scope) => scope === "vize" && Array.isArray(c.vizeChapters) && c.vizeChapters.length
+    ? c.vizeChapters.slice()
+    : Array.from({ length: scope === "vize" ? Math.ceil(unitCount(c) / 2) : unitCount(c) }, (_, i) => i + 1);
   const nextPreset = () => EXAMS.find((e) => daysUntil(e.end || e.date) >= 0) || null;
 
   // Geçerli plan: kayıtlı seçim, yoksa takvimdeki ilk yaklaşan sınav. Geçmiş sınav seçiliyse bir sonrakine geçer.
@@ -2224,7 +2274,7 @@
           <label>Tarih <input name="date" type="date" value="${esc(p.exam === "ozel" ? p.date || "" : "")}" min="${todayKey()}"></label>
         </div>
         ${plan ? `<fieldset class="seg"><legend>Kapsam</legend>
-          <label class="seg-opt"><input type="radio" name="scope" value="vize"${plan.scope === "vize" ? " checked" : ""}><span><b>Vize</b><small>Varsayılan: ünitelerin ilk yarısı</small></span></label>
+          <label class="seg-opt"><input type="radio" name="scope" value="vize"${plan.scope === "vize" ? " checked" : ""}><span><b>Vize</b><small>Varsayılan: ünitelerin ilk yarısı${COURSES.some((c) => c.vizeChapters) ? ` (${COURSES.filter((c) => c.vizeChapters).map((c) => `${esc(c.subject)}: ${c.vizeChapters.length === c.chapters.length ? "tüm bölümler" : c.vizeChapters.join(", ")}`).join("; ")}, çıkmış vizelere göre)` : ""}</small></span></label>
           <label class="seg-opt"><input type="radio" name="scope" value="final"${plan.scope === "final" ? " checked" : ""}><span><b>Final</b><small>Tüm üniteler</small></span></label>
         </fieldset>
         <fieldset><legend>Dersler</legend><div class="chk-row">
@@ -2480,6 +2530,8 @@
       queue = due.concat(fresh);
     } else if (root.dataset.only) {
       queue = inScope(root.dataset.only) ? [root.dataset.only] : [];
+    } else if (root.dataset.ids) {
+      queue = shuffle(root.dataset.ids.split(",").filter(inScope));
     } else {
       queue = shuffle(openMistakes().filter(([id]) => inScope(id)).map(([id]) => id));
     }
@@ -2599,7 +2651,7 @@
       const tomorrow = Object.values(study.cards).filter((c) => c.due < addDays(dayStart(Date.now()), 2)).length;
       const left = openMistakes().filter(([id]) => inScope(id)).length;
       root.innerHTML = `<div class="result pass game-result">
-        <p class="eyebrow">${mode === "tekrar" ? "Tekrar oturumu bitti" : "Hata turu bitti"}</p>
+        <p class="eyebrow">${mode === "tekrar" ? "Tekrar oturumu bitti" : mode === "kavram" ? "Kavram turu bitti" : "Hata turu bitti"}</p>
         <h2>${tally.done} soru · ${tally.ok} doğru · ${tally.done ? pct(tally.ok / tally.done) : "0%"}</h2>
         <ul class="game-stats">
           <li><b>${mins} dk</b> süre</li>
@@ -3971,6 +4023,82 @@
       <p class="muted small">${sn >= 10 && sk / sn < 0.8 ? "Emin olduğun cevapların beşte birinden fazlası yanlış: bazı konuları bildiğini sanıyorsun. Hatalarım'daki \"Emin olduğun hata\" sorularına öncelik ver." : "Emin olup yanılmak en verimli öğrenme anlarından biridir: doğrusunu okuyunca kalıcı düzelir."}</p>`;
   }
 
+  // ---- #/zayif: zayıf kavram haritası ------------------------------------------------------
+  // CourseGraph her bölüm kavramını o kavramı soran sorulara bağlar (graphx.js k[].q). Kavramın
+  // zayıflığı, bu soruların cevap geçmişi (study.cards: doğru, yanlış, "eminken yanlış") ve kavram
+  // destesindeki kartın unutulma sayısıyla (study.kcards lapses) hesaplanır:
+  //   hata = yanlış + eminken yanlış + kart unutma, deneme = cevap + kart tekrarı,
+  //   zayıflık = (hata + 1) / (deneme + 2)  (az veride aşırı uç değer çıkmasın diye)
+  // Varsayılan olarak sınav planının kapsamındaki bölümler gösterilir.
+  function conceptStats(k) {
+    let right = 0, wrong = 0, sure = 0, seenQ = 0;
+    for (const id of k.q || []) {
+      const c = study.cards[id];
+      if (!c) continue;
+      seenQ++;
+      right += c.right || 0;
+      wrong += c.wrong || 0;
+      sure += c.sw || 0;
+    }
+    const kc = (study.kcards || {})[kId(k.s, k.c, k.t)];
+    const lapses = kc ? kc.lapses || 0 : 0, reps = kc ? kc.reps || 0 : 0;
+    const err = wrong + sure + lapses, tries = right + wrong + reps;
+    return { right, wrong, sure, lapses, reps, seenQ, tries, err, w: (err + 1) / (tries + 2) };
+  }
+  function viewZayif(query) {
+    const plan = activePlan();
+    const slug = bySlug[query.ders] ? query.ders : "";
+    const all = query.tum === "1";
+    const inScope = (k) => all || !plan || !plan.units[k.s] || plan.units[k.s].includes(k.c);
+    const rows = CGX().k.filter((k) => bySlug[k.s] && (!slug || k.s === slug) && inScope(k)).map((k) => ({ k, st: conceptStats(k) }));
+    const head = `<p class="crumbs"><a href="#/calisma">Çalışma masan</a> / Zayıf kavramlar</p>
+      <p class="eyebrow">Zayıf kavram haritası</p><h1>Hangi kavramda zayıfsın?</h1>
+      <p class="lead muted">Her bölüm kavramı, onu soran quiz ve çıkmış sınav sorularına bağlı. Bu soruların sonuçları, Eminim/Tahmin işaretlerin ve kavram kartlarındaki unutmaların birleşip kavram başına bir zayıflık puanı oluşturur. ${plan && !all ? `${plan.scope === "vize" ? "Vize" : "Final"} planının kapsamı gösteriliyor. <a href="#/zayif?tum=1${slug ? `&ders=${slug}` : ""}">Tüm bölümleri göster</a>.` : plan ? `<a href="#/zayif${slug ? `?ders=${slug}` : ""}">Yalnızca plan kapsamı</a>.` : ""}</p>`;
+    if (!CGX().k.length) return `${head}<p class="muted">Kavram haritası yüklenemedi. İnternete bağlanınca sayfayı yenile.</p>`;
+    const counts = {};
+    rows.forEach((r) => (counts[r.k.s] = (counts[r.k.s] || 0) + 1));
+    const chips = `<div class="chip-row filter-row"><a class="chip${slug ? "" : " active"}" href="#/zayif${all ? "?tum=1" : ""}">Tümü</a>${COURSES.filter((c) => counts[c.slug] || c.slug === slug).map((c) => `<a class="chip${c.slug === slug ? " active" : ""}" href="#/zayif?ders=${c.slug}${all ? "&tum=1" : ""}">${esc(c.subject)}</a>`).join("")}</div>`;
+    const tried = rows.filter((r) => r.st.tries >= 2 && r.st.err > 0).sort((a, b) => b.st.w - a.st.w || b.st.err - a.st.err);
+    const strong = rows.filter((r) => r.st.tries >= 3 && r.st.err === 0).length;
+    const untouched = rows.filter((r) => !r.st.tries && (r.k.q || []).length).sort((a, b) => (b.k.q || []).length - (a.k.q || []).length);
+    const bank = questionBank();
+    const line = (r) => {
+      const { k, st } = r;
+      const c = bySlug[k.s];
+      const qs = (k.q || []).filter((id) => bank.has(id));
+      const bits = [];
+      if (st.right + st.wrong) bits.push(`${st.right}/${st.right + st.wrong} doğru`);
+      if (st.sure) bits.push(`${st.sure} kez eminken yanlış`);
+      if (st.lapses) bits.push(`kartı ${st.lapses} kez unutuldu`);
+      return `<li>
+        <div><b>${esc(k.t)}</b> <span class="muted">${esc(c.subject)} · ${k.c}. bölüm</span>${(k.f || []).length ? ` <span class="bc-chip bc-duzeltme">kartı kitapla çelişiyor</span>` : ""}
+          <div class="muted small"><span class="acc-bar" style="--p:${Math.round((1 - st.w) * 100)}"><i></i></span> ${bits.join(" · ") || "veri az"}</div></div>
+        <div class="weak-actions">${qs.length ? `<button class="btn sm-mini" type="button" data-zq="${esc(qs.join(","))}">Soruları çöz (${qs.length})</button>` : ""}<a class="btn ghost sm-mini" href="#/kavram?ders=${k.s}&bolum=${k.c}&calis=1">Kavram kartları</a><a class="btn ghost sm-mini" href="#/course/${k.s}/chapter/${k.c}">Konu</a></div>
+      </li>`;
+    };
+    return `${head}${chips}
+      <div class="kpi-grid">
+        <div class="desk-card kpi"><span class="desk-k">Zayıf kavram</span><b>${tried.length}</b><span class="muted small">hatası olan kavram</span></div>
+        <div class="desk-card kpi"><span class="desk-k">Oturmuş</span><b>${strong}</b><span class="muted small">3+ denemede hatasız</span></div>
+        <div class="desk-card kpi"><span class="desk-k">Hiç denenmedi</span><b>${untouched.length}</b><span class="muted small">sorusu olan kavram</span></div>
+      </div>
+      <div id="session" data-mode="kavram" hidden></div>
+      <h2>En zayıf kavramlar</h2>
+      ${tried.length ? `<ol class="weak-list">${tried.slice(0, 25).map(line).join("")}</ol>` : `<p class="muted">Henüz hatalı kavram yok. Soru çözdükçe ve kavram kartlarını tekrar ettikçe burada en zayıf kavramların sıralanır.</p>`}
+      ${untouched.length ? `<h2>Hiç denemediğin kavramlar</h2><p class="muted small">Bu kavramları soran sorular var ama henüz hiçbirini çözmedin.</p><ol class="weak-list">${untouched.slice(0, 15).map(line).join("")}</ol>` : ""}`;
+  }
+  function bindZayif() {
+    document.querySelectorAll("[data-zq]").forEach((b) => {
+      b.onclick = () => {
+        const s = document.getElementById("session");
+        s.dataset.ids = b.dataset.zq;
+        s.hidden = false;
+        runSession(s);
+        s.scrollIntoView({ block: "start" });
+      };
+    });
+  }
+
   function viewAnalysis(query) {
     const range = [7, 30, 90].includes(+query.gun) ? +query.gun : 30;
     const cards = Object.entries(study.cards).filter(([id]) => bySlug[courseOfId(id)]);
@@ -4006,6 +4134,7 @@
       </div>
       <section class="desk-card chart-card"><h3>Günlük çalışma ve doğruluk</h3>${dailyChartSvg(range)}</section>
       <h2>En zayıf 10 konu</h2>
+      <p class="muted small">Kavram düzeyinde görmek için <a href="#/zayif">zayıf kavram haritası</a>.</p>
       ${weakest.length ? `<ol class="weak-list">${weakest.map((u) => `<li>
           <div><b>${esc(bySlug[u.slug].subject)} · Ünite ${u.unit}</b>${u.title ? ` <span class="muted">${esc(u.title)}</span>` : ""}
             <div class="muted small"><span class="acc-bar" style="--p:${Math.round(u.p * 100)}"><i></i></span> ${pct(u.p)} doğru · ${u.n} cevap · ${u.open} açık hata</div></div>
@@ -8615,7 +8744,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     cleanupPrint();
     const { parts, query } = parseLoc();
     if (query.duzenle != null) setEditor(query.duzenle !== "0");
-    const need = new Set();
+    const need = new Set(["graphx"]);
     const needExamData = () => { need.add("past_exams"); need.add("unit_quizzes"); };
     if (!parts.length) { /* katalog: yalnızca data.js */ }
     else if (parts[0] === "sinavlar") needExamData();
@@ -8629,6 +8758,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     else if (parts[0] === "oyunlar") { need.add("interactive"); if (parts[1]) needExamData(); }
     else if (parts[0] === "transcript" || parts[0] === "certificate" || parts[0] === "calisma") { /* data.js yeterli */ }
     else if (["tekrar", "hatalar", "karisik", "analiz", "plan", "puan", "meydan", "deneme"].includes(parts[0])) needExamData();
+    else if (parts[0] === "zayif") { needExamData(); need.add("interactive"); }
     else if (parts[0] === "sikcikan") { needExamData(); need.add("interactive"); }
     else if (parts[0] === "course" && bySlug[parts[1]]) {
       if (parts[2] === "chapter") { need.add("interactive"); need.add("past_exams"); }
@@ -8658,6 +8788,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     else if (parts[0] === "hatalar") { html = viewMistakes(query); bind = bindMistakes; }
     else if (parts[0] === "karisik") { html = viewMix(query); bind = bindMix; }
     else if (parts[0] === "analiz") { html = viewAnalysis(query); bind = () => {}; }
+    else if (parts[0] === "zayif") { html = viewZayif(query); bind = bindZayif; }
     else if (parts[0] === "plan") { html = viewPlan(); bind = bindPlan; }
     else if (parts[0] === "sikcikan") html = viewFrequent(query);
     else if (parts[0] === "puan") { html = viewGrades(); bind = bindGrades; }

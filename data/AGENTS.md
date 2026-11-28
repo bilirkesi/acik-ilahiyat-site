@@ -21,6 +21,7 @@
 - `data/<slug>/audio.json` — chapter audio overviews (`chapters[]`: `chapter`, `file`, `duration`, `bytes`, `generated`) written by `scripts/generate_chapter_audio.py`; the MP3s live in `site/audio/<slug>/`.
 - `data/<slug>/chat.json` — the question-answer corpus (`items[]`: `chapter`, `chapterTitle`, `q`, `a`, `sources`) written by `scripts/generate_chat.py` from the notebook's own sources; `scripts/export_chat_site.py` turns it into `site/chat.js`, which the `#/soru` page retrieves from. An item's `sources` should include the course's top-tier source; `scripts/check_chat_corpus.py` checks that and warns until the corpus is regenerated under the grounding rule.
 - `forecasts/` — not a course: `scripts/exam_forecast.py` output. `<exam-id>.json/.md` is the `#/sikcikan` forecast frozen before that exam (never edited afterwards), `<exam-id>-sonuc.json/.md` its comparison with the real questions, `backtest.json/.md` the leave-one-year-out test. A real exam added with `exam_forecast.py add` is a normal `past_exams.json` session with `forecast_exam: <exam-id>` (exam ids come from `university.json` `exams`).
+- `artifacts/catalog.json` — not a course: the NotebookLM artifact catalog (`course`, `category`, `type`, `filename`, `size`), the single source for CourseGraph's artifact nodes. Copy new entries from the PC's `artifacts/catalog.json` (CourseGraph merges that local file when it exists).
 - `_exam_schema.md` — the exam JSON field reference; keep it in sync with any schema change.
 
 ## Local Contracts

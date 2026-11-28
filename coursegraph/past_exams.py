@@ -352,22 +352,25 @@ UNIT_KEYWORDS: dict[int, list[str]] = {
         "nesefi", "ebû yûsuf", "ebu yusuf", "hanife", "hânife",
         "hâris", "muhâsıbî", "selefîlik", "selefîye",
     ],
+    # Ünite 5 (Şiîlik I, kitap s. 79-101): Şia'nın doğuşu, imamet, Keysâniyye, Zeydiyye, İsmâiliyye.
+    # Ünite 6 (Şiîlik II, kitap s. 102-127): İmâmiyye / İsnâaşeriyye (on iki imam, gaybet, takiyye, ric'at).
+    # Sınır data/islam-mezhepleri-tarihi/book_checks.json'daki bölüm-ünite-sayfa eşlemesinden alındı.
     5: [
-        "muhammire", "muhammere", "ehl-i beyt", "ehl beyt",
-        "on iki imam", "oniki imam", "imamet", "imamlarin masum",
-        "takiyye", "takıyye", "gaybet", "gayb", "kerbela", "kerbelâ",
-        "cemel", "tahkim", "kaysani", "muhtar", "zeydi", "zeydiyye",
-        "ismail", "ismâil", "vehbi ilim", "gizlilik donemi", "gizlilik",
+        "muhammire", "muhammere", "ehl-i beyt", "ehl beyt", "şîa", "şîa’", "şia'", "şiilik", "şiiliğ", "şii ",
+        "imamet", "kerbela", "kerbelâ",
+        "cemel", "tahkim", "kaysani", "keysani", "muhtar", "zeydi", "zeydiyye",
+        "ismail", "ismâil", "ismailiye", "ismailiyye", "ismailî", "gizlilik donemi", "gizlilik",
         "tenasuh", "teberra", "cemel vak", "cemel vaka", "duyular",
-        "ehl-i beyt", "ehl beyt", "masum", "imamlarin",
         "kader anlayisinda", "kader anlayışında", "cebriyye",
         "firka-i dalle", "fırka-i dâlle", "dalle",
+        "karmat", "karamita", "nizari", "nizâr", "mustali", "musta'li", "hafizi", "hâfızî",
+        "batini", "bâtinî", "mustazhir", "mustanşir", "fatimi", "fâtımî", "ubeydullah",
+        "sübustayn", "zeydiyye, kader",
     ],
     6: [
-        "zeydiyye", "ismailiye", "ismailiyye", "karmat", "karamita",
-        "nizari", "nizâr", "mustali", "musta'li", "hafizi", "hâfızî",
-        "batini", "bâtinî", "mustazhir", "mustanşir", "müstevlia",
-        "hakim bi", "sübustayn", "guyumiye", "zeydiyye, kader",
+        "on iki imam", "oniki imam", "isnaaşeriyye", "isnâaşeriyye", "imamiyye", "imâmiyye",
+        "caferi", "ca'feri", "takiyye", "takıyye", "gaybet", "gayb", "rec'at", "ricat", "beda",
+        "imamlarin masum", "masum", "imamlarin", "müstevlia", "guyumiye", "mut'a",
     ],
     7: [
         "nusayri", "nusayrilik", "durzi", "durzilik", "yezidi",
@@ -491,8 +494,41 @@ def unit_titles(slug: str) -> dict[int, str]:
     return course_unit_cfg(slug)["titles"]
 
 
+_BOOK_U2C: dict[str, dict[int, list[int]] | None] = {}
+
+
+def book_unit_chapters(slug: str) -> dict[int, list[int]] | None:
+    """data/<slug>/book_checks.json → ünite → bölüm eşlemesi (kitap sayfalarıyla kontrol edilmiş).
+
+    Kitap kontrolünde her bölümün hangi kitap ünitelerini ve sayfalarını kapsadığı yazılı
+    (`chapters[n].uniteler`). Bu dosya varsa elle yazılmış eşlemenin yerine geçer.
+    """
+    if slug in _BOOK_U2C:
+        return _BOOK_U2C[slug]
+    path = ROOT / "data" / slug / "book_checks.json"
+    out: dict[int, list[int]] | None = None
+    if path.exists():
+        import json
+
+        try:
+            bc = json.loads(path.read_text(encoding="utf-8-sig"))
+        except ValueError:
+            bc = {}
+        m: dict[int, list[int]] = {}
+        for key, entry in (bc.get("chapters") or {}).items():
+            for u in entry.get("uniteler") or []:
+                m.setdefault(int(u), []).append(int(key))
+        out = {u: sorted(set(v)) for u, v in m.items()} or None
+    _BOOK_U2C[slug] = out
+    return out
+
+
 def unit_to_chapters(slug: str) -> dict[int, list[int]]:
-    return course_unit_cfg(slug)["chapters"]
+    cfg = course_unit_cfg(slug)["chapters"]
+    book = book_unit_chapters(slug) if slug in COURSE_UNIT_CONFIGS else None
+    if not book:
+        return cfg
+    return {u: book.get(u, []) for u in sorted(set(cfg) | set(book))}
 
 
 def unit_keywords(slug: str) -> dict[int, list[str]]:
@@ -601,6 +637,79 @@ def load_past_exams(slug: str) -> list[dict]:
     return json.loads(path.read_text(encoding="utf-8-sig"))
 
 
+# AÖF ara sınavı tek oturumluk (20 soruluk) kitapçıkta soruları ünite sırasıyla dizer. Anahtar
+# kelime sınıflandırıcısı bu sırayı çoğunlukla tutturur; tutturduğu kitapçıkta sıradan sapan ve
+# sınıflandırılamayan sorular sıraya en az maliyetle uyan üniteye taşınır (unit_source="order").
+# Birden çok kitapçığın birleştiği 40-60 soruluk dosyalarda sıra yoktur; onlara dokunulmaz.
+ORDER_MAX_QUESTIONS = 25
+ORDER_MIN_MONOTONE = 0.75
+
+
+def _monotone_share(units: list[int | None]) -> float:
+    seq = [u for u in units if u]
+    if len(seq) < 6:
+        return 0.0
+    pairs = list(zip(seq, seq[1:]))
+    return sum(1 for a, b in pairs if b >= a) / len(pairs)
+
+
+def order_units(rows: list[dict], max_unit: int) -> list[int | None]:
+    """Sıra kısıtıyla (ünite numarası soru sırasıyla azalmaz) en az maliyetli ünite dizisi.
+
+    Maliyet: sınıflandırılmış soruda 1 - skor(u)/en_iyi_skor, sınıflandırılamayanda 0. Eşitlikte
+    sınıflandırıcının kendi seçimi, o da yoksa küçük ünite tercih edilir.
+    """
+    n = len(rows)
+    units = list(range(1, max_unit + 1))
+    INF = float("inf")
+
+    def cost(r: dict, u: int) -> float:
+        sc = r.get("unit_scores") or {}
+        if not sc or not r.get("unit"):
+            return 0.0
+        best = max(sc.values())
+        return 1.0 - sc.get(u, 0) / best + (0 if u == r["unit"] else 1e-6)
+
+    dp = [[INF] * len(units) for _ in range(n)]
+    back = [[0] * len(units) for _ in range(n)]
+    for j, u in enumerate(units):
+        dp[0][j] = cost(rows[0], u) + j * 1e-9
+    for i in range(1, n):
+        bi, bv = 0, INF
+        for j, u in enumerate(units):
+            if dp[i - 1][j] < bv:
+                bi, bv = j, dp[i - 1][j]
+            dp[i][j] = bv + cost(rows[i], u) + j * 1e-9
+            back[i][j] = bi
+    j = min(range(len(units)), key=lambda k: dp[n - 1][k])
+    out: list[int | None] = [None] * n
+    for i in range(n - 1, -1, -1):
+        out[i] = units[j]
+        j = back[i][j]
+    return out
+
+
+def _apply_order(rows: list[dict], slug: str) -> None:
+    if not rows or len(rows) > ORDER_MAX_QUESTIONS:
+        return
+    if any(r.get("unit_source") == "manual" for r in rows):
+        return
+    if _monotone_share([r.get("unit") for r in rows]) < ORDER_MIN_MONOTONE:
+        return
+    max_unit = max(unit_titles(slug)) if unit_titles(slug) else 0
+    if not max_unit:
+        return
+    titles = unit_titles(slug)
+    chapters = unit_to_chapters(slug)
+    for r, u in zip(rows, order_units(rows, max_unit)):
+        if u != r.get("unit"):
+            r["unit_keyword"] = r.get("unit")
+            r["unit"] = u
+            r["unit_source"] = "order"
+            r["unitTitle"] = titles.get(u)
+            r["chapters"] = list(chapters.get(u, []))
+
+
 def annotate_questions(slug: str) -> list[dict]:
     """past_exams.json sorularına unit + keywords ekler."""
     exams = load_past_exams(slug)
@@ -613,8 +722,10 @@ def annotate_questions(slug: str) -> list[dict]:
             stem = q.get("stem") or q.get("question") or ""
             opts = " ".join(o.get("text", "") for o in q.get("options") or [])
             unit, scores = classify_unit(stem, opts, slug=slug)
+            source = "keywords" if unit else None
             if q.get("unit"):  # elle verilmiş ünite (ör. Osmanlıca) tahminden önce gelir
                 unit = q["unit"]
+                source = "manual"
             kws = extract_keywords(stem)
             rows.append(
                 {
@@ -625,9 +736,11 @@ def annotate_questions(slug: str) -> list[dict]:
                     "unitTitle": titles.get(unit) if unit else None,
                     "chapters": list(chapters.get(unit, [])) if unit else [],
                     "unit_scores": scores,
+                    "unit_source": source,
                     "keywords": kws,
                 }
             )
+        _apply_order(rows, slug)
         out.append({**exam, "questions": rows})
     return out
 

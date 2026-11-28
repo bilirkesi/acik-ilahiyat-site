@@ -102,8 +102,12 @@ def chapter_count(slug: str, root: Path = ROOT) -> int:
 
 
 def scope_units(slug: str, scope: str, root: Path = ROOT) -> list[int]:
-    """app.js defaultUnits(): vize = ünitelerin ilk yarısı (yukarı yuvarlanır), final = hepsi."""
+    """app.js defaultUnits(): vize = courses.json `vize_chapters` ya da ünitelerin ilk yarısı
+    (yukarı yuvarlanır), final = hepsi."""
     n = chapter_count(slug, root)
+    fixed = ((read_json(root / "courses.json", {}) or {}).get(slug) or {}).get("vize_chapters")
+    if scope == "vize" and fixed:
+        return [int(u) for u in fixed if 1 <= int(u) <= n]
     k = math.ceil(n / 2) if scope == "vize" else n
     return list(range(1, k + 1))
 

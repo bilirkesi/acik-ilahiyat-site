@@ -190,6 +190,109 @@ def build_site_cg(g: CourseGraph | None = None) -> dict:
     }
 
 
+# ---- graphx.js: sitenin her sayfada kullandığı küçük graf katmanı ----------------------------
+# coursegraph.js yalnızca arama/özet sayfasında yüklenir (2 MB). Soru, ses ve kavram sayfalarının
+# ihtiyaç duyduğu graf bilgisi ayrı ve küçük bir pakette, sitenin kendi kimlikleriyle yazılır:
+#   checks[i] = { s, c, d, m, p }  kitapla çelişen (d="duzeltme") / kitapta olmayan (d="kitapta_yok") madde
+#   q[qid] = [i]                    işaretli soru (app.js _qid: f:/u:/p:)
+#   ch[slug][n] = [i]               bölümün NotebookLM sesi/görseli için işaretler
+#   k[j] = { s, c, t, q, f?, o? }   bölüm kavramı: soruları (qid), işaretleri, Osmanlıca bağlantıları
+OUT_X = ROOT / "site" / "graphx.js"
+
+
+def _site_qid(n: dict) -> str | None:
+    from .sitekeys import final_qid, past_qid, unit_quiz_qid
+
+    t, slug = n.get("type"), n.get("course", "")
+    if t == "quiz_question":
+        return final_qid(slug, n.get("question", ""))
+    if t == "unit_quiz_question" and n.get("unit"):
+        return unit_quiz_qid(slug, n["unit"], n.get("question", ""))
+    if t == "past_question" and n.get("exam_id"):
+        return past_qid(slug, n["exam_id"], int(n.get("num") or 0))
+    return None
+
+
+def build_site_extras(g: CourseGraph | None = None) -> dict:
+    if g is None:
+        g = CourseGraph()
+    nodes = g.nodes
+    out_by: dict[str, list[dict]] = {}
+    for e in g.edges:
+        out_by.setdefault(e["src"], []).append(e)
+
+    checks: list[dict] = []
+    check_idx: dict[str, int] = {}
+    for nid, n in nodes.items():
+        if n.get("type") == "book_check" and n.get("flag"):
+            check_idx[nid] = len(checks)
+            checks.append({"s": n["course"], "c": n["chapter"], "d": n["state"], "m": n.get("claim", ""), "p": n.get("page", "")})
+
+    q: dict[str, list[int]] = {}
+    ch: dict[str, dict[str, list[int]]] = {}
+    concept_flags: dict[str, list[int]] = {}
+    for cid_, i in check_idx.items():
+        for e in out_by.get(cid_, []):
+            dst = nodes.get(e["dst"]) or {}
+            if e["rel"] == "flags_question":
+                qid = _site_qid(dst)
+                if qid and i not in q.setdefault(qid, []):
+                    q[qid].append(i)
+            elif e["rel"] in ("flags_audio", "flags_infographic"):
+                for n_ in dst.get("chapters") or [dst.get("chapter")]:
+                    if n_:
+                        lst = ch.setdefault(dst["course"], {}).setdefault(str(n_), [])
+                        if i not in lst:
+                            lst.append(i)
+            elif e["rel"] == "flags_concept":
+                lst = concept_flags.setdefault(e["dst"], [])
+                if i not in lst:
+                    lst.append(i)
+
+    tests: dict[str, list[str]] = {}
+    for e in g.edges:
+        if e["rel"] == "tests_concept":
+            qid = _site_qid(nodes.get(e["src"]) or {})
+            if qid:
+                tests.setdefault(e["dst"], []).append(qid)
+
+    k = []
+    for nid, n in nodes.items():
+        if n.get("type") != "concept" or not n.get("chapters"):
+            continue
+        row = {"s": n["course"], "c": n["chapters"][0], "t": n["title"]}
+        if tests.get(nid):
+            row["q"] = sorted(set(tests[nid]))
+        if concept_flags.get(nid):
+            row["f"] = concept_flags[nid]
+        osm = []
+        for e in out_by.get(nid, []):
+            dst = nodes.get(e["dst"]) or {}
+            if e["rel"] == "ottoman_text":
+                osm.append({"r": dst["id"].split(":", 2)[2], "k": e.get("part"), "p": e.get("page", ""), "b": dst.get("title", "")})
+            elif e["rel"] == "ottoman_word":
+                osm.append({"w": dst.get("ota", ""), "tr": dst.get("title", "")})
+        if osm:
+            row["o"] = osm
+        if n.get("generic"):
+            row["g"] = 1
+        k.append(row)
+    k.sort(key=lambda r: (r["s"], r["c"], r["t"]))
+    return {"v": 1, "checks": checks, "q": q, "ch": ch, "k": k}
+
+
+def write_site_extras(data: dict | None = None) -> Path:
+    if data is None:
+        data = build_site_extras()
+    js = (
+        "/* CourseGraph site katmanı (kitap işaretleri, kavram-soru bağları, Osmanlıca). "
+        "python -m coursegraph.site_export ile üretilir. */\n"
+        "window.CGX = " + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";\n"
+    )
+    OUT_X.write_text(js, encoding="utf-8")
+    return OUT_X
+
+
 def write_site_cg(data: dict | None = None) -> Path:
     if data is None:
         data = build_site_cg()
@@ -205,6 +308,7 @@ def write_site_cg(data: dict | None = None) -> Path:
 
 
 if __name__ == "__main__":
+    write_site_extras()
     p = write_site_cg()
     data = json.loads(p.read_text(encoding="utf-8").split("window.CG = ", 1)[1].rsplit(";", 1)[0])
     print(f"wrote {p} items={len(data['items'])} edge_keys={len(data['edges'])}")
