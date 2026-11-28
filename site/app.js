@@ -16,6 +16,7 @@
     past_exams: "past_exams.js",
     unit_quizzes: "unit_quizzes.js",
     chat: "chat.js",
+    okuma: "okuma.js",
   };
   const loadedBundles = {};
   function ensureBundle(name) {
@@ -521,6 +522,7 @@
             <a class="btn ghost" href="#/course/${c.slug}/exams">Çıkmış / sınavlar</a>
             <a class="btn ghost" href="#/oyunlar?ders=${c.slug}">Bulmaca ve oyunlar</a>
             ${c.okunus ? `<a class="btn ghost" href="#/harfler">Harf atölyesi</a>` : ""}
+            ${(c.okuma || []).length ? `<a class="btn ghost" href="#/okuma">Okuma parçaları (${c.okuma.length})</a>` : ""}
             <a class="btn ghost" href="#/course/${c.slug}/sozluk">Sözlük destesi${glossDeck(c.slug).length ? ` (${glossDeck(c.slug).length})` : ""}</a>
             ${c.app ? `<a class="btn ghost" href="${esc(c.app)}" download>Çalışma uygulaması</a>` : ""}
           </div>
@@ -1565,7 +1567,7 @@
     v: 1, cards: {}, days: {}, frozen: [], goal: 20, newPerDay: 10, courses: null, goalDone: "",
     log: [], mocks: [], videos: {}, vrate: 1, listen: {}, lrate: 1, arate: 1, plan: null,
     kcards: {}, kdir: "kavram", games: {}, marks: {}, harf: null, gloss: {},
-    calib: { s: [0, 0], g: [0, 0] }, grades: {}, mix: null, nick: "", remind: null, confOff: false, aud: {},
+    calib: { s: [0, 0], g: [0, 0] }, grades: {}, mix: null, nick: "", remind: null, confOff: false, aud: {}, okuma: {},
   };
   function loadStudy() {
     let s = {};
@@ -3772,7 +3774,7 @@
         // kartları, video notları, sınav planı) korunur.
         // Varsayılan nesneler kopyalanır: STUDY_DEFAULTS paylaşılan referans olmasın.
         const clone = (v) => (v && typeof v === "object" ? JSON.parse(JSON.stringify(v)) : v);
-        for (const k of ["cards", "days", "frozen", "log", "mocks", "games", "calib", "grades", "harf", "aud"]) study[k] = clone(STUDY_DEFAULTS[k]);
+        for (const k of ["cards", "days", "frozen", "log", "mocks", "games", "calib", "grades", "harf", "aud", "okuma"]) study[k] = clone(STUDY_DEFAULTS[k]);
         saveStudy(); route(); return;
       }
       b.dataset.armed = "1";
@@ -6317,6 +6319,11 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       for (const [ch, r] of Object.entries(b.harf.L || {})) hs.L[ch] = big(hs.L[ch], r);
       hs.W = big(hs.W, b.harf.W);
     }
+    // Okuma parçaları: okunan paragraflar birleşir.
+    if (b.okuma && typeof b.okuma === "object") {
+      const ok = study.okuma || (study.okuma = {});
+      for (const [id, list] of Object.entries(b.okuma)) if (Array.isArray(list)) ok[id] = Array.from(new Set((ok[id] || []).concat(list))).sort((x, y) => x - y);
+    }
     // Ayarlar ve seçimler: bu cihaz hâlâ varsayılan değerdeyse yedekteki seçim gelir;
     // elle değiştirilmişse bu cihazınki korunur (yerel tercih, mergeRecord'in ölçek kuralı).
     // Bu alanlar önceden hiç aktarılmıyordu; yedek başka bir cihazda geri yüklendiğinde kayboluyordu.
@@ -7148,6 +7155,137 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     } catch (e) { /* özel mod */ }
   }
 
+  // ---- #/okuma: Osmanlıca okuma parçaları (data/<slug>/okuma.json → okuma.js) ----------------
+  // Kitaptaki görsel sayfalardan yazıya geçirilmiş Arap harfli metin + çeviri yazı. Paragrafa dokununca
+  // çeviri yazı cihazın Türkçe sesiyle okunur; sözlükte olan kelimeler işaretlidir.
+  const OKUMA = () => window.OKUMA || {};
+  const okCourse = () => COURSES.find((c) => (c.okuma || []).length);
+  const okWordKey = (w) => otaBare(otaKey(w.replace(/[،؛؟.,:;!?«»()\[\]﴾﴿"“”…–-]/g, "")));
+  // Sözlük kelimesi ↔ metindeki biçimleri: { "<biçim>": "<sözlük anahtarı>" }
+  function okBag(slug) {
+    const d = OKUMA()[slug];
+    const out = new Map();
+    for (const [k, forms] of Object.entries((d && d.sozlukBag && d.sozlukBag.kelimeler) || {}))
+      for (const f of forms) out.set(okWordKey(f), k);
+    return out;
+  }
+  // Sözlük kelimesinin geçtiği okuma parçaları: [{ m, p, i }]
+  function okUses(slug, key) {
+    const d = OKUMA()[slug], bag = okBag(slug), res = [];
+    if (!d) return res;
+    for (const m of d.metinler) m.parcalar.forEach((p, i) => {
+      if (p.ota.split(/\s+/).some((w) => bag.get(okWordKey(w)) === key)) res.push({ m, p, i });
+    });
+    return res;
+  }
+  // Uzun paragraf tek seferde okunursa bazı tarayıcılar yarıda keser: cümle cümle sıraya koy.
+  function okSay(text, onEnd) {
+    if (!("speechSynthesis" in window)) return;
+    if (lis && lis.playing) lisStop();
+    speechSynthesis.cancel();
+    const parts = [];
+    for (const s of sayText(text).split(/(?<=[.!?:;])\s+/)) {
+      if (parts.length && (parts[parts.length - 1] + " " + s).length < 220) parts[parts.length - 1] += " " + s;
+      else parts.push(s);
+    }
+    const v = trVoice();
+    parts.forEach((s, i) => {
+      const u = new SpeechSynthesisUtterance(s);
+      u.lang = "tr-TR"; u.rate = 0.85;
+      if (v) u.voice = v;
+      if (i === parts.length - 1 && onEnd) { u.onend = onEnd; u.onerror = onEnd; }
+      speechSynthesis.speak(u);
+    });
+  }
+  function okOtaHtml(ota, bag) {
+    return ota.split(/(\s+)/).map((w) => {
+      if (/^\s+$/.test(w) || !w) return w;
+      const k = bag.get(okWordKey(w));
+      return k ? `<button type="button" class="ok-w" data-ok-w="${esc(k)}">${esc(w)}</button>` : esc(w);
+    }).join("");
+  }
+
+  function viewOkuma(id, query) {
+    const c = okCourse();
+    const d = c && OKUMA()[c.slug];
+    if (!d) return viewNotFound();
+    const crumbs = `<p class="crumbs"><a href="#/">Katalog</a> / <a href="#/course/${c.slug}">${esc(c.subject)}</a> / <a href="#/harfler">Harf atölyesi</a> / ${id ? `<a href="#/okuma">Okuma parçaları</a> / ` : ""}`;
+    if (!id) {
+      const st = study.okuma || {};
+      return `${crumbs}Okuma parçaları</p>
+        <p class="eyebrow">${esc(c.subject)}</p><h1>Okuma parçaları</h1>
+        <p class="lead muted">${esc(d.kaynakKisa)} kitabındaki örnek metinler, kitaptaki görsel sayfalardan yazıya geçirildi. Her paragrafın Arap harfli hâli ve çeviri yazısı yan yana durur; paragrafa dokununca okunuşu sesli okunur. Altı çizili kelimeler sözlükte var.</p>
+        <ul class="ok-list">${d.metinler.map((m) => {
+          const seen = (st[m.id] || []).length;
+          return `<li><a href="#/okuma/${esc(m.id)}"><b>${esc(m.baslik)}</b><span>${m.unite}. ünite · ${esc(m.yazar)} · s. ${esc(m.sayfalar)}</span>
+            <span class="muted">${esc(m.aciklama || "")}</span>
+            <span class="ok-meta">${m.parcalar.filter((p) => !p.baslik).length} paragraf${seen ? ` · ${seen} paragraf okundu` : ""} · çeviri yazı: ${m.ceviri === "kitap" ? "kitaptan" : "Claude okuması, kitapta yok"}</span></a></li>`;
+        }).join("")}</ul>
+        <p class="muted small">${esc(d.not || "")} Kaynak: ${esc(d.kaynak)}.</p>`;
+    }
+    const m = d.metinler.find((x) => x.id === id);
+    if (!m) return viewNotFound();
+    const bag = okBag(c.slug);
+    const hide = query.gizle === "1";
+    const read = new Set(((study.okuma || {})[m.id]) || []);
+    const words = [...new Set(m.parcalar.flatMap((p) => p.ota.split(/\s+/).map((w) => bag.get(okWordKey(w))).filter(Boolean)))];
+    const i0 = d.metinler.indexOf(m);
+    const prev = d.metinler[i0 - 1], next = d.metinler[i0 + 1];
+    const body = m.parcalar.map((p, i) => p.baslik
+      ? `<h2 class="ok-h" id="p${i}"><span class="ota" lang="ota" dir="rtl">${esc(p.ota)}</span> <small>${esc(p.latin)}</small></h2>`
+      : `<section class="ok-p${read.has(i) ? " done" : ""}" id="p${i}" data-ok-i="${i}">
+          <p class="ok-ota ota" lang="ota" dir="rtl">${okOtaHtml(p.ota, bag)}</p>
+          <p class="ok-lat${hide ? " hidden-lat" : ""}" ${hide ? `tabindex="0" title="Okunuşu göster"` : ""}>${esc(p.latin)}</p>
+          ${p.not ? `<p class="ok-not muted">${esc(p.not)}</p>` : ""}
+          ${(p.belirsiz || []).length ? `<p class="ok-not warn">Emin olunamayan okuma: <span class="ota" lang="ota" dir="rtl">${p.belirsiz.map(esc).join("، ")}</span></p>` : ""}
+          <div class="ok-bar"><button type="button" class="btn ghost small" data-ok-say="${i}">Dinle</button><span class="muted">Kaynak: ${esc(d.kaynakKisa)} s. ${esc(p.s)}</span></div>
+        </section>`).join("");
+    return `${crumbs}${esc(m.baslik)}</p>
+      <p class="eyebrow">${m.unite}. ünite · ${esc(m.yazar)}</p><h1>${esc(m.baslik)}</h1>
+      <p class="muted">${esc(m.aciklama || "")} Kitapta s. ${esc(m.sayfalar)}; çeviri yazı ${m.ceviri === "kitap" ? `kitabın s. ${esc(m.ceviriSayfalar)} sayfalarından` : "Claude'un okuması (kitapta yok, emin olunamayan kelimeler işaretli)"}.</p>
+      <div class="chip-row filter-row">
+        <a class="chip${hide ? "" : " active"}" href="#/okuma/${esc(m.id)}">Okunuş açık</a>
+        <a class="chip${hide ? " active" : ""}" href="#/okuma/${esc(m.id)}?gizle=1">Önce kendim okuyayım</a>
+      </div>
+      ${hide ? `<p class="muted small">Okunuşlar gizli: Arap harfli metni oku, sonra okunuşa dokunup kontrol et.</p>` : ""}
+      ${words.length ? `<details class="ok-words"><summary>Bu metindeki sözlük kelimeleri (${words.length})</summary><p>${words.map((k) => `<button type="button" class="chip ok-w" data-ok-w="${esc(k)}"><span class="ota" lang="ota" dir="rtl">${esc(k)}</span> ${esc((c.sozluk[k] || {}).tr || "")}</button>`).join(" ")}</p><p class="muted small"><a href="#/harfler?mod=sozluk">Sözlüğün tamamı</a></p></details>` : ""}
+      <div class="ok-text">${body}</div>
+      <div class="btn-row">${prev ? `<a class="btn ghost" href="#/okuma/${esc(prev.id)}">← ${esc(prev.baslik)}</a>` : ""}<a class="btn ghost" href="#/okuma">Tüm parçalar</a>${next ? `<a class="btn" href="#/okuma/${esc(next.id)}">${esc(next.baslik)} →</a>` : ""}</div>`;
+  }
+
+  function bindOkuma(id) {
+    const c = okCourse();
+    const d = c && OKUMA()[c.slug];
+    const m = d && d.metinler.find((x) => x.id === id);
+    app.querySelectorAll("[data-ok-w]").forEach((b) => (b.onclick = (e) => {
+      e.stopPropagation();
+      const k = b.dataset.okW, s = (c.sozluk || {})[k] || {};
+      const r = (c.okunus || {})[k] || s.tr || "";
+      harfSay(r);
+      showToast(`${r}${s.tr && s.tr !== r ? " · " + s.tr : ""}`, "Sözlükte aç", () => { location.hash = "#/harfler?mod=sozluk&k=" + encodeURIComponent(k); });
+    }));
+    if (!m) return;
+    const mark = (i) => {
+      const st = study.okuma || (study.okuma = {});
+      const arr = st[m.id] || (st[m.id] = []);
+      if (!arr.includes(i)) { arr.push(i); saveStudy(); }
+    };
+    app.querySelectorAll("[data-ok-say]").forEach((b) => (b.onclick = () => {
+      const i = +b.dataset.okSay, sec = b.closest(".ok-p");
+      app.querySelectorAll(".ok-p.speaking").forEach((x) => x.classList.remove("speaking"));
+      sec.classList.add("speaking");
+      okSay(m.parcalar[i].latin, () => sec.classList.remove("speaking"));
+      mark(i); sec.classList.add("done");
+    }));
+    app.querySelectorAll(".ok-lat.hidden-lat").forEach((p) => {
+      const show = () => { p.classList.remove("hidden-lat"); const i = +p.closest(".ok-p").dataset.okI; mark(i); p.closest(".ok-p").classList.add("done"); };
+      p.onclick = show;
+      p.onkeydown = (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); show(); } };
+    });
+    const h = location.hash.match(/[?&]p=(\d+)/);
+    if (h) { const el = document.getElementById("p" + h[1]); if (el) { el.classList.add("flash"); setTimeout(() => el.scrollIntoView({ block: "center" }), 50); } }
+  }
+
   // ---- #/harfler: Osmanlıca harf atölyesi ------------------------------------------------
   // Harflerin dört yazılışı tarayıcının Arap yazısı şekillendirmesiyle üretilir: harfin önüne/arkasına
   // sıfır genişlikli birleştirici (ZWJ) konunca baş, orta ve son biçimi çizilir; ek dosya gerekmez.
@@ -7195,7 +7333,8 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     const tab = ["tani", "oku", "iz", "sozluk"].includes(query.mod) && (query.mod !== "sozluk" || c.sozluk) ? query.mod : "tablo";
     const st = harfStat();
     const tabs = [["tablo", "Harf tablosu"], ["tani", "Harfi tanı"], ["oku", "Kelime oku"], ["iz", "İz sür"]].concat(c.sozluk ? [["sozluk", "Sözlük"]] : [])
-      .map(([k, l]) => `<a class="chip${tab === k ? " active" : ""}" href="#/harfler${k === "tablo" ? "" : "?mod=" + k}">${l}</a>`).join("");
+      .map(([k, l]) => `<a class="chip${tab === k ? " active" : ""}" href="#/harfler${k === "tablo" ? "" : "?mod=" + k}">${l}</a>`).join("")
+      + (okCourse() ? `<a class="chip" href="#/okuma">Okuma parçaları</a>` : "");
     const head = `<p class="crumbs"><a href="#/">Katalog</a> / <a href="#/course/${c.slug}">${esc(c.subject)}</a> / Harf atölyesi</p>
       <p class="eyebrow">${esc(c.subject)}</p><h1>Harf atölyesi</h1>
       <div class="chip-row filter-row" role="tablist">${tabs}</div>`;
@@ -7220,7 +7359,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       const items = harfWords().sort((a, b) => a.r.localeCompare(b.r, "tr"));
       return `${head}<p class="muted">Kelime okuma alıştırmasındaki ${items.length} kelime: okunuşu, bugünkü Türkçe karşılığı ve kısa bir örnek. Arap harfli yazıya dokununca okunuşu sesli okunur. Kaynağı yazılı örnekler Ali Öztürk ve Reyhan Çorak'ın <i>Osmanlı Türkçesi</i> kitabından (İÜ AUZEF) alındı; diğer örnek cümleler alıştırma için yazıldı.</p>
         <label class="field hf-find"><span class="sr-only">Sözlükte ara</span><input type="search" placeholder="Kelime ya da anlam ara" data-hf-find></label>
-        <ul class="hf-dict">${items.map((x) => `<li data-hf-key="${esc((x.r + " " + x.s.tr + " " + x.s.anlam).toLocaleLowerCase("tr"))}">${harfInfo(x, true)}</li>`).join("")}</ul>`;
+        <ul class="hf-dict">${items.map((x) => `<li data-hf-key="${esc((x.r + " " + x.s.tr + " " + x.s.anlam).toLocaleLowerCase("tr"))}" data-hf-w="${esc(x.w)}">${harfInfo(x, true)}${okUsesHtml(x.w)}</li>`).join("")}</ul>`;
     }
     if (tab === "iz") {
       return `${head}<p class="muted">Soluk harfin üzerinden parmağınla ya da fareyle geç. Arap yazısı sağdan sola ve çoğunlukla yukarıdan aşağıya yazılır; noktaları en sona bırak.</p>
@@ -7247,7 +7386,25 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       <p class="hf-src muted">Kaynak: ${esc(s.kaynak)}</p>` : ""}`;
   }
 
+  // Sözlük kelimesinin okuma parçalarında geçtiği yerler (okuma.js yüklüyse).
+  function okUsesHtml(w) {
+    const c = okCourse();
+    if (!c || !window.OKUMA) return "";
+    const uses = okUses(c.slug, w);
+    if (!uses.length) return "";
+    const seen = new Set();
+    const links = uses.filter((u) => !seen.has(u.m.id + u.p.s) && seen.add(u.m.id + u.p.s)).slice(0, 4)
+      .map((u) => `<a href="#/okuma/${esc(u.m.id)}?p=${u.i}">${esc(u.m.baslik)} s. ${esc(u.p.s)}</a>`);
+    return `<p class="hf-src muted">Okuma parçalarında: ${links.join(", ")}${uses.length > 4 ? " …" : ""}</p>`;
+  }
+
   function bindHarfler() {
+    const want = (parseLoc().query || {}).k;
+    if (want) {
+      const li = [...app.querySelectorAll(".hf-dict > li")].find((x) => x.dataset.hfW === want);
+      // route() bind'den sonra sayfayı başa sarar: kaydırmayı bir sonraki kareye bırak.
+      if (li) { li.classList.add("flash"); setTimeout(() => li.scrollIntoView({ block: "center" }), 50); }
+    }
     app.querySelectorAll("[data-hf-say]").forEach((b) => (b.onclick = () => harfSay(b.dataset.hfSay)));
     const find = app.querySelector("[data-hf-find]");
     if (find) find.oninput = () => {
@@ -8134,7 +8291,9 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     else if (parts[0] === "ara") need.add("coursegraph");
     else if (parts[0] === "soru") need.add("chat");
     else if (parts[0] === "kavram") need.add("interactive");
-    else if (parts[0] === "notlarim" || parts[0] === "harfler") { /* data.js yeterli */ }
+    else if (parts[0] === "notlarim") { /* data.js yeterli */ }
+    else if (parts[0] === "harfler") { if (query.mod === "sozluk" && okCourse()) need.add("okuma"); }
+    else if (parts[0] === "okuma") need.add("okuma");
     else if (parts[0] === "oyunlar") { need.add("interactive"); if (parts[1]) needExamData(); }
     else if (parts[0] === "transcript" || parts[0] === "certificate" || parts[0] === "calisma") { /* data.js yeterli */ }
     else if (["tekrar", "hatalar", "karisik", "analiz", "plan", "puan", "meydan"].includes(parts[0])) needExamData();
@@ -8175,6 +8334,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     else if (parts[0] === "kavram") { html = viewKavram(query); bind = bindKavram; }
     else if (parts[0] === "notlarim") { html = viewMarks(query); bind = bindMarksPage; }
     else if (parts[0] === "harfler") { html = viewHarfler(query); bind = bindHarfler; }
+    else if (parts[0] === "okuma") { html = viewOkuma(parts[1] && safeDecode(parts[1]), query); bind = () => bindOkuma(parts[1] && safeDecode(parts[1])); }
     else if (parts[0] === "oyunlar") {
       const gc = bySlug[parts[1]];
       if (!parts[1]) html = viewGames(query);

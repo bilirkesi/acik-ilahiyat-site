@@ -188,6 +188,11 @@ def course_data(proj, slug):
     sozluk = d / "sozluk.json"
     if sozluk.exists():
         course["sozluk"] = json.loads(sozluk.read_text(encoding="utf-8"))
+    # Okuma parçaları: metinler okuma.js'e (ayrı paket), katalog için yalnız başlık listesi data.js'e.
+    okuma = d / "okuma.json"
+    if okuma.exists():
+        ok = json.loads(okuma.read_text(encoding="utf-8"))
+        course["okuma"] = [{"id": t["id"], "unite": t.get("unite"), "baslik": t["baslik"]} for t in ok.get("metinler", [])]
     audio = chapter_audio(proj, slug)
     if audio:
         course["audio"] = audio
@@ -195,6 +200,20 @@ def course_data(proj, slug):
     if (proj.root / "site" / "apps" / f"{slug}.html").exists():
         course["app"] = f"apps/{slug}.html"
     return course
+
+
+def write_okuma(root, site, order):
+    """data/<slug>/okuma.json (Osmanlıca okuma parçaları) -> site/okuma.js (window.OKUMA).
+
+    Uygulama kabuğuna girer: internetsiz de okunur. Metin yoksa boş nesne yazılır.
+    """
+    out = {}
+    for slug in order:
+        f = root / "data" / slug / "okuma.json"
+        if f.exists():
+            out[slug] = json.loads(f.read_text(encoding="utf-8"))
+    (site / "okuma.js").write_text("window.OKUMA = " + json.dumps(out, ensure_ascii=False, separators=(",", ":")) + ";\n",
+                                   encoding="utf-8")
 
 
 def chapter_audio(proj, slug):
@@ -421,7 +440,7 @@ def og_image(site, uni, data):
 
 # Kurulumda önbelleğe alınan uygulama kabuğu (görseller hariç; onlar ders paketlerinde).
 SHELL_FILES = ["index.html", "boot.js", "styles.css", "app.js", "data.js", "interactive.js", "coursegraph.js",
-               "past_exams.js", "unit_quizzes.js", "manifest.webmanifest", "favicon.svg"]
+               "past_exams.js", "unit_quizzes.js", "okuma.js", "manifest.webmanifest", "favicon.svg"]
 SHELL_DIRS = ["fonts", "icons"]
 # Kendi kaynağımızdan gelen üçüncü taraf dosyaları (KaTeX). Uygulama kabuğuna girmez:
 # içerikte formül yok, 550 KB'ı her kurulumda önbelleğe almak boşa yük olur. Yalnızca
@@ -469,6 +488,7 @@ if __name__ == "__main__":
                                   + json.dumps(chat_summary(proj.root, order), ensure_ascii=False) + ";\n"
                                   + "window.OFFLINE = " + json.dumps(offline, ensure_ascii=False)
                                   + ";\n")
+    write_okuma(proj.root, site, order)
     v = str(int(time.time()))
     shutil.copy2(TEMPLATE_DIR / "app.js", site / "app.js")
     shutil.copy2(TEMPLATE_DIR / "boot.js", site / "boot.js")
