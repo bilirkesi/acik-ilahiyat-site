@@ -1452,3 +1452,10 @@ html[data-ff="sans"] .notes, html[data-ff="sans"] .q .qt { font-family: var(--sa
 @keyframes ok-flash { 0%, 40% { box-shadow: 0 0 0 3px var(--gold); } 100% { box-shadow: none; } }
 @media (max-width: 480px) { .ok-ota { font-size: 1.3rem; line-height: 2; } .ok-p { padding: .75rem .8rem; } }
 @media print { .ok-bar, .chip-row { display: none !important; } .ok-lat.hidden-lat { filter: none; } }
+
+/* #/deneme: deneme vizesi */
+.vize-dist { display: grid; gap: .6rem; }
+.vize-row { margin: 0; line-height: 1.9; }
+.vize-row .chip { font-size: .8rem; }
+.vize-conf { margin: 1rem 0; }
+.grade-sim { margin: .1rem 0 .4rem; color: var(--muted); font-size: .8rem; }
