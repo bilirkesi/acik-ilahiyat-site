@@ -7,6 +7,7 @@
 ## Ownership
 - `test_indexer.py` — `fold`/`tokenize` (Turkish casing, diacritics, Arabic script) and `GraphBuilder` upsert/dedup.
 - `test_past_exams.py` — unit configs, keyword extraction, unit classification.
+- `test_exam_forecast.py` — `scripts/exam_forecast.py`: `norm`/vague-answer rules equal to `app.js`, unit shares, frequent answers and year half-life, the scorecard metrics, plain-text question input (refuses a question without an answer), `university.json` edits that touch only `forecast`, and the frozen `2026-guz-vize` snapshot (taken before the exam, vize scopes 1-3 / 1-4).
 - `test_graph.py` — `CourseGraph` query layer on a temporary fixture graph (search ranking, explore, impact, overview, chapter detail, missing-index error).
 - `test_quiz_data.py` — the quiz checker's own behavior on synthetic bad input, plus real-data integrity and `site/unit_quizzes.js` consistency.
 - `test_exports.py` — `chapter_meta`/`build_solution`, the unit-quiz export in a sandboxed `ROOT`, the `past_exams.js`/`unit_quizzes.js` bundle contracts, the OKF export's "a broken input leaves the bundle intact" guarantee, and the grounding helpers plus `audit_sources.audit`.

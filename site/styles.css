@@ -1262,6 +1262,12 @@ main:focus, main:focus-visible { outline: none; }
 .freq-main p.small { margin: .3rem 0 0; }
 .freq-bar { --p: 0; display: block; height: 8px; background: var(--gold-soft); border-radius: 4px; overflow: hidden; }
 .freq-bar i { display: block; height: 100%; width: calc(var(--p) * 1%); background: var(--navy-2); }
+.forecast-card { margin: 0 0 1.6rem; padding: .9rem 1rem; border: 1px solid var(--line); border-radius: 10px; }
+.forecast-card h2 { margin-top: 0; }
+.forecast-facts { padding-left: 1.1rem; margin: .4rem 0 .8rem; }
+.forecast-facts li { margin: .25rem 0; }
+.forecast-table { border-collapse: collapse; font-size: .92rem; }
+.forecast-table th, .forecast-table td { padding: .25rem .9rem .25rem 0; text-align: left; border-bottom: 1px solid var(--line); }
 .freq-answers { margin: 0 0 1rem; padding-left: 1.6rem; }
 .freq-answers li { margin: .35rem 0; }
 .ready-score { margin: 0 0 .4rem; }
