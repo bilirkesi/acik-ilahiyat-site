@@ -1,0 +1,679 @@
+{
+ "kaynak": "Ders kitabı (AÖF, Kitap.pdf); sayfa numaraları kitabın basılı sayfalarıdır",
+ "kapsam": "Bölümün çalışma kartları ve Soru & Cevap maddeleri kitapla karşılaştırıldı. Sesli ders, quiz ve NotebookLM infografikleri karşılaştırılmadı, yeniden üretilmedi.",
+ "tarih": "2026-11-28",
+ "chapters": {
+  "1": {
+   "uniteler": [
+    1
+   ],
+   "sayfalar": "2-21",
+   "maddeler": [
+    {
+     "durum": "dogru",
+     "metin": "Mezhep z-h-b kökünden gelir: 'izlenen yol, gidilen yer'. Terim olarak dinin anlaşılmasından doğan grupların kurumsallaşmış fikir ve pratikleridir. Din üst kimlik, mezhep alt kimliktir.",
+     "sayfa": "15, 19",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Mezhep (Lügat ve Terim Anlamı)"
+      },
+      {
+       "tur": "kart",
+       "metin": "Üst Kimlik ve Alt Kimlik Bağlamında Din ile Mezhep"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Fırka (çoğulu fırak) siyasî ve itikadî gruplar için yaygınlaşmıştır; terimin yerleşmesinde 73 fırka hadisi etkili olmuştur.",
+     "sayfa": "7",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Fırka"
+      },
+      {
+       "tur": "soru",
+       "metin": "Mezhep ve fırka kavramlarının kökeni nedir ve aralarındaki anlam farkı kaynaklarda nasıl açıklanmaktadır?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Mezhepler beşerî oluşumlardır, dinin yerine geçemez; kendilerini dinle özdeşleştirmeleri yanıltıcıdır.",
+     "sayfa": "19",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Din ile Mezhep Arasındaki Temel Fark"
+      },
+      {
+       "tur": "soru",
+       "metin": "Mezheplerin kaynağı ilahi midir yoksa beşeri midir ve bu durum mezhebin değerini düşürür mü?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Hz. Peygamber hayattayken vahiy ve onun önderliği ayrılıkları önledi; ciddi toplumsal ayrılıklar vefatından sonra ortaya çıktı.",
+     "sayfa": "15-16",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Hz. Peygamber döneminde mezheplerin bulunmayışının temel nedeni nedir?"
+      },
+      {
+       "tur": "soru",
+       "metin": "Hz. Peygamber'in vefatından sonra mezhepleşmenin ortaya çıkması neden kaçınılmaz ve doğal bir süreçtir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "İslam Mezhepleri Tarihi (İlmu Makâlâti'l-Fırak) inanç ve siyaset ekseninde oluşan fırkaları inceler; fıkıh mezheplerini doğrudan konu edinmez.",
+     "sayfa": "3",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Din ve Mezhep İlişkisi derslerinde ameli mezheplerin detaylı fıkhi içtihat usulleri kapsanmakta mıdır?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Bahâîlik, İslam kökenli olup bağımsız bir dine evrilen oluşum örneği olarak kitapta da geçer.",
+     "sayfa": "5-6",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "2. derse göre kurumsallaşan bir mezhep tarih boyunca hep aynı yapıda mı kalır?"
+      }
+     ]
+    },
+    {
+     "durum": "kitapta_yok",
+     "metin": "Videodaki dört aşamalı model (sivil inisiyatif, cemaatleşme, 'ikinci adam', kurumsallaşma) kitapta bu adlarla yok. Kitabın anlattığı süreç şöyle: farklı görüşteki müminler karizmatik bir âlim ya da siyasî önder etrafında 'dinî grup/cemaat' oluşturur (tefrikanın ilk merhalesi). Çoğu zaman bu noktada kalır, erir. Bazen büyür: cemaat sosyalleşir, kurumsallaşır, idari hiyerarşi geliştirir, kitaplar yazılır ve mezhep doğar.",
+     "sayfa": "16",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Sivil İnisiyatif Aşaması"
+      },
+      {
+       "tur": "kart",
+       "metin": "Cemaatleşme Aşaması"
+      },
+      {
+       "tur": "kart",
+       "metin": "İkinci Adam (Sistemleştirici Şahsiyet)"
+      },
+      {
+       "tur": "kart",
+       "metin": "Mezhepleşmede Kurumsallaşma"
+      },
+      {
+       "tur": "soru",
+       "metin": "Bir mezhep baştan planlanmış bir hareket olarak mı ortaya çıkar yoksa nasıl başlar?"
+      },
+      {
+       "tur": "soru",
+       "metin": "Cemaat aşamasındaki bir yapının müstakil bir mezhebe dönüşmesinde 'ikinci adam'ın rolü nedir?"
+      }
+     ]
+    },
+    {
+     "durum": "kitapta_yok",
+     "metin": "Süfyan es-Sevrî ve Taberî'nin mezheplerinin takipçisiz kalıp tarihe karışması örneği kitapta yok (Taberî kitapta yalnızca tarihçi olarak anılır).",
+     "sayfa": "8",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "2. derse göre kurumsallaşan bir mezhep tarih boyunca hep aynı yapıda mı kalır?"
+      }
+     ]
+    },
+    {
+     "durum": "eksik",
+     "metin": "Makâlât literatürü: ilk yazarlar çoğunlukla Mu'tezile kelamcılarıydı, Sünnî yazarlar hicri 4. asırdan itibaren ilgilendi. Eş'arî'nin Makâlâtü'l-İslâmiyyîn'i, Bağdâdî ve Şehristânî önemli isimlerdir.",
+     "sayfa": "7-10, 19"
+    },
+    {
+     "durum": "eksik",
+     "metin": "73 fırka hadisi eksenli tasnif en yaygın sistemdir ama henüz mezhepleşmemiş oluşumları mezhep gibi gösterdiği için yanıltıcıdır.",
+     "sayfa": "19"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Metot sorunları: klasik literatür sübjektif ve normatiftir; karşılaştırmalı okunmalı, mezhep kendi mensuplarının görüşlerinden tanınmalı. Mezheplerin gerçekdışı isnatları (uydurma hadis, uydurma silsile) ve internet kaynaklarının riskleri.",
+     "sayfa": "15, 19"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Mezhepler Tarihi'nin Dinler Tarihi, Din Fenomenolojisi ve Din Sosyolojisi ile ilişkisi.",
+     "sayfa": "5-7"
+    }
+   ]
+  },
+  "2": {
+   "uniteler": [
+    1,
+    2
+   ],
+   "sayfalar": "16-18, 22-35",
+   "maddeler": [
+    {
+     "durum": "dogru",
+     "metin": "İhtilaf tefrikaya (nefret ve ayrılığa) yol açmıyorsa hoş görülebilir, hatta bir zenginlik sayılabilir. Kur'an'ın yasakladığı fırkalaşmadır (Âl-i İmrân 3/103: 'ayrılmayın').",
+     "sayfa": "8, 16, 19",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "İhtilaf"
+      },
+      {
+       "tur": "kart",
+       "metin": "İftirak (Tefrika)"
+      },
+      {
+       "tur": "soru",
+       "metin": "İhtilaf ile iftirak arasındaki temel fark nedir ve Kur'an-ı Kerim bunlardan hangisini yasaklamaktadır?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Mezhepler genellikle kendilerini ehl-i hak, diğerlerini ehl-i bâtıl sayar. Mezhepler beşerîdir; mutlaklık iddiası ve kendini dinle özdeşleştirme onları tefrika odağına dönüştürür.",
+     "sayfa": "17, 19",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Hak Mezhep Söylemi"
+      },
+      {
+       "tur": "kart",
+       "metin": "Mezhepçilik"
+      },
+      {
+       "tur": "soru",
+       "metin": "Bir mezhebin kendisini \"hak mezhep\" olarak görmesi doğru mudur ve bu söylem ne zaman bir probleme dönüşür?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Psiko-sosyal faktörler: insanın tabiatı, nassların tabiatı, başka kültür ve medeniyetlerin etkisi. Örnek: bedevilerin sert mizacı Hariciliğin doğuşuna zemin hazırladı.",
+     "sayfa": "24-25, 33",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Psiko-Sosyal Faktörler"
+      },
+      {
+       "tur": "soru",
+       "metin": "İslam'da itikadi mezhepleşmeye zemin hazırlayan iki ana temel etken nedir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Sosyo-politik faktörler: halife seçimleri, Hz. Osman dönemindeki kargaşa, Cemel ve Sıffin. Bu olaylar kebire, kader-irade ve imamet tartışmalarını doğurdu.",
+     "sayfa": "27, 33",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Sosyo-Politik Faktörler"
+      },
+      {
+       "tur": "soru",
+       "metin": "Müslüman toplumun kendi iç bünyesinde yaşadığı siyasi krizler hangi temel itikadi meselelerin doğmasına neden olmuştur?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Mezhep ayrılıkları nassların (ayet ve hadis) yorumundaki görüş ayrılıklarından beslenmiştir; bütün mezhepler görüşlerini Kur'an'a dayandırmaya çalışmıştır.",
+     "sayfa": "25",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Hz. Peygamber'den sonra dini nasların otorite haline gelmesi itikadi ihtilafları nasıl etkilemiştir?"
+      },
+      {
+       "tur": "soru",
+       "metin": "Kur'an-ı Kerim'in 23 yıllık süreçte olaylar ve bağlamlar üzerine inmiş bir hitap olması anlamlandırma açısından ne tür bir sonuç doğurur?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Mu'tezilî düşüncenin doğuşunda iki paralel etken: iç siyasî-fikrî ihtilaflar (kebire, sıfatlar, Kur'an'ın mahlûk oluşu) ve dış felsefi etkiler (cevher, araz, hareket).",
+     "sayfa": "48",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Dış kültürlerden gelen zihinsel meydan okumalara karşı Müslüman alimlerin benimsediği iki temel yaklaşım nedir?"
+      }
+     ]
+    },
+    {
+     "durum": "kitapta_yok",
+     "metin": "Yuhanna ed-Dımeşkî'nin 'Allah'ın kelimesi' itirazı kitapta geçmiyor. Kitap, Kur'an'ın mahlûk olup olmadığı tartışmasını Mu'tezile ve 218/833'teki mihne üzerinden anlatır.",
+     "sayfa": "48-49",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Yuhanna el-Dımeşki"
+      },
+      {
+       "tur": "soru",
+       "metin": "Erken dönemde Hristiyanlıkla karşılaşma ve Yuhanna el-Dımeşki'nin itirazı hangi itikadi tartışmayı tetiklemiştir?"
+      }
+     ]
+    },
+    {
+     "durum": "kitapta_yok",
+     "metin": "'Mezhepçilik' ve 'mezhepsizlik' iki aşırı uç olarak kitapta işlenmiyor. Kitaptaki ilgili kavramlar ehl-i hak / ehl-i bâtıl, ehl-i istikâmet / ehl-i dalâlet, ehl-i bid'at, ehl-i hevâ ve ehl-i furkat'tır.",
+     "sayfa": "17-18",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Mezhepsizlik"
+      },
+      {
+       "tur": "soru",
+       "metin": "Mezhep istismarının iki aşırı ucu olan mezhepçilik ile mezhepsizlik arasındaki farklar nelerdir?"
+      },
+      {
+       "tur": "soru",
+       "metin": "Mezheplerden tamamen kurtulup doğrudan Kur'an ve sünnete dönme söyleminin getirdiği temel sakınca nedir?"
+      }
+     ]
+    },
+    {
+     "durum": "eksik",
+     "metin": "73 fırka hadisi ve fırka-i nâciye ('benim ve ashabımın yolu üzerine olanlar').",
+     "sayfa": "17"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Bid'at: sözlükte 'önceden olmayıp sonradan icat edilen şey'; itikatta Hz. Peygamber ve dört halife döneminde olmayan yeni fikir ve yorumlar. Sünnetin karşıtıdır; bu yüzden ehl-i sünnet diğerlerine ehl-i bid'at / mübtedia der.",
+     "sayfa": "18"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Yeni Müslüman olan halklar eski kültürel dokularını belli ölçüde korudu; İslam'ın coğrafi genişlemesiyle farklı din ve kültürlerin etkisi mezheplerin doğuşunu hazırladı.",
+     "sayfa": "33"
+    },
+    {
+     "durum": "eksik",
+     "metin": "İlk ayrılıkların siyasi temelli olması ve 'fırka' diye anılması sosyo-politik etkenin önemini gösterir.",
+     "sayfa": "33"
+    }
+   ]
+  },
+  "3": {
+   "uniteler": [
+    3
+   ],
+   "sayfalar": "36-44, 53",
+   "maddeler": [
+    {
+     "durum": "dogru",
+     "metin": "Haricîliğin doğuşu Sıffin'deki tahkim olayına bağlanır; tahkimi kabul ettiği için Hz. Ali'den ayrılanların fırkasıdır. Ad 'ayrılan, isyan eden' anlamındaki hâricûn'dan gelir; kendileri bunu Nisâ 4/100'e dayanarak 'Allah'a ve peygamberine hicret edenler' diye yorumlamıştır.",
+     "sayfa": "37-38",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Hariciler (Havaric)"
+      },
+      {
+       "tur": "soru",
+       "metin": "Haricilik hareketinin Sıffin Savaşı ve Tahkim Hadisesi ile olan tarihsel ilişkisi nedir?"
+      },
+      {
+       "tur": "soru",
+       "metin": "İslam tarihinde ortaya çıkan ilk siyasi ve itikadi fırka hangisidir ve bu fırkanın adı ne anlama gelmektedir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Adları: Muhakkime (hakemleri reddettikleri için), Harûriyye (Kûfe yakınındaki Harûrâ), Vehbiyye, Mârika ('dinden çıkmışlar'), Ehl-i şurât (canlarını ve mallarını Allah'a satanlar, Tevbe 9/111). Kendileri yalnızca 'ehl-i şurât' adını benimsemiştir.",
+     "sayfa": "37-38",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Muhakkime"
+      },
+      {
+       "tur": "kart",
+       "metin": "Ehl-i Şurat"
+      },
+      {
+       "tur": "kart",
+       "metin": "Haruriye"
+      },
+      {
+       "tur": "soru",
+       "metin": "Hariciler hakkında muhaliflerce kullanılan Haruriye ve Marika isimleri neyi ifade etmektedir?"
+      },
+      {
+       "tur": "soru",
+       "metin": "Haricilerin kendileri için benimsedikleri Muhakkime ve Şurat adlandırmalarının anlamları nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Ezârika, Nâfi' b. Ezrak'a nispet edilen ana Haricî fırkalardan biridir.",
+     "sayfa": "41",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Ezrika"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "İbâdiyye bugüne ulaşan tek Haricî fırkadır (Uman, Kuzey ve Doğu Afrika). Basra'da Ebû Ubeyde'nin yetiştirip gönderdiği 'hameletü'l-ilm' davetçileri mezhebi Mağrib, Yemen, Hadramut, Uman ve Horasan'a yaydı.",
+     "sayfa": "40-41, 53",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "İbaziyye"
+      },
+      {
+       "tur": "soru",
+       "metin": "Hariciliğin günümüze kadar ulaşan tek kolu olan İbaziyye'nin varlığını sürdürebilmesinde Ebu Ubeyde'nin rolü nedir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "İbâdiyye'ye göre büyük günah insanı dinden çıkarmaz; bu küfür 'nankörlük' anlamında nimet küfrüdür. Tövbe etmezse ahirette ebedî cezaya müstehak olur.",
+     "sayfa": "42",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Küfr-i Nimet"
+      },
+      {
+       "tur": "soru",
+       "metin": "İbaziyye mezhebinin büyük günah işleyenler hakkındaki küfr-i nimet anlayışı nedir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Haricîler kabile insanlarıydı, devlet disiplinine alışık değildi; çöl hayatındaki gibi haksızlığa doğrudan müdahale ediyorlardı.",
+     "sayfa": "41",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Hariciliği oluşturan kitlelerin sosyolojik ve kabilevi yapısı hareketin karakterini nasıl etkilemiştir?"
+      }
+     ]
+    },
+    {
+     "durum": "duzeltme",
+     "metin": "Kitap isti'razı Ezârika'ya özgü anlatmaz. Örnek, Hz. Ali döneminin ilk Haricîlerindendir: sahabeden Abdullah b. Habbâb ve hamile eşini sorguya çekip 'Ali müşriktir' demediği için öldürdüler. Bunun üzerine Nehrevân'da (38/658) Haricîlerin tamamına yakını öldürüldü.",
+     "sayfa": "39",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "İsti'raz"
+      },
+      {
+       "tur": "soru",
+       "metin": "Ezrika tarafından uygulanan isti'raz yöntemi nedir ve bu uygulamanın dini niteliği nasıl açıklanır?"
+      }
+     ]
+    },
+    {
+     "durum": "duzeltme",
+     "metin": "Kureyş şartının reddini kitap İbâdiyye üzerinden anlatır. İmamet için soy değil; mümin olmak, ilim, zühd ve adalet şarttır. 'Köle dahi olsa' ifadesi ve reddin 'kuzey Arap kabilesi olmaktan' kaynaklandığı yorumu kitapta yok.",
+     "sayfa": "42",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Haricilerin İmamet konusundaki temel görüşü nedir ve devlet başkanlığı için Kureyşli olma şartını neden reddetmişlerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "kitapta_yok",
+     "metin": "Nâfi' b. Ezrak'ın 'hicret' ve 'kaade' (oturanlar) anlayışı kitapta anlatılmıyor.",
+     "sayfa": "41",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Ezrika kolunun kurucusu Nafi b. el-Ezrak'ın geliştirdiği hicret ve kade anlayışı ne anlama gelmektedir?"
+      }
+     ]
+    },
+    {
+     "durum": "eksik",
+     "metin": "Hakemler: Iraklıların hakemi Ebû Mûsâ el-Eş'arî, Muâviye'nin hakemi Amr b. el-Âs. Harûrâ'da toplanan yaklaşık 12.000 kişi Şebes et-Temîmî'yi kumandan, Abdullah b. Kevvâ'yı imam seçti.",
+     "sayfa": "38"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Ana Haricî fırkaları: Muhakkime, Ezârika, Necedât (Necde b. Âmir), Sufriyye, Beyhesiyye, Acâride, Seâlibe ve İbâdiyye.",
+     "sayfa": "41, 53"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Nehrevân'dan kurtulanlar Uman, Kirman, Sicistan, el-Cezîre ve Yemen'e dağıldı; Nehrevân onlar için şehadet simgesi oldu. İbâdîler Kuzey Afrika'da Rüstemîler Devleti'ni kurdu.",
+     "sayfa": "39-40"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Bugün Uman'ın %40-45'i İbâdîdir; dünyadaki İbâdîlerin 2-3 milyon olduğu tahmin edilir.",
+     "sayfa": "43"
+    }
+   ]
+  },
+  "4": {
+   "uniteler": [
+    3,
+    4
+   ],
+   "sayfalar": "43-53, 57-60, 72-73",
+   "maddeler": [
+    {
+     "durum": "dogru",
+     "metin": "Mürcie adı 'ertelemek, ümit vermek' anlamındaki ircâdan gelir: büyük günah işleyenin hükmünü ahirete, Allah'a bırakırlar. 'Tâat küfre fayda vermez, günah imana zarar vermez' görüşü onlara nispet edilir. İlk Mürciî tavır Hz. Osman sonrası iç çatışmalarda tarafsız kalan sahabelerde (İbn Ömer, Sa'd b. Ebî Vakkâs vb.) görülür.",
+     "sayfa": "43-44",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Mürcie (İrcâ)"
+      },
+      {
+       "tur": "soru",
+       "metin": "Kebire (büyük günah) tartışması ilk olarak hangi fırkanın ortaya koyduğu görüşlerle gündeme gelmiştir ve Mürcie bu duruma nasıl bir tepki olarak doğmuştur?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Vâsıl b. Atâ, büyük günah işleyenin ne mümin ne kâfir olduğunu, iki konum arasında (el-menzile beyne'l-menzileteyn) fâsık olduğunu söyleyip Hasan el-Basrî'nin halkasından ayrıldı; Mu'tezile adı buna bağlanır.",
+     "sayfa": "48",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Mu'tezile"
+      },
+      {
+       "tur": "soru",
+       "metin": "Mu'tezile mezhebinin doğuşuna zemin hazırlayan Hasan el-Basri ile talebesi Vasıl b. Ata arasındaki tartışma nasıl gerçekleşmiştir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Usûl-i hamse: tevhid, adl, va'd ve vaîd, el-menzile beyne'l-menzileteyn, emr bi'l-ma'rûf nehy ani'l-münker. Esaslar Vâsıl ve Amr b. Ubeyd döneminde belirmiş, Ebü'l-Hüzeyl el-Allâf'ın el-Usûlü'l-hamse'siyle tamamlanmıştır.",
+     "sayfa": "48, 50",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Usûl-i Hamse"
+      },
+      {
+       "tur": "soru",
+       "metin": "Mu'tezile'nin Usul-i Hamse (beş esas) prensipleri nelerdir ve mezhebi sistemleştiren alim kimdir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Mihne: Me'mûn, vezir İbn Ebî Duâd'ın telkiniyle 218/833'te Kur'an'ın mahlûk olduğu görüşünü âlimlere zorla kabul ettirmeye başladı; Mu'tasım ve Vâsık döneminde sürdü, Mütevekkil 232/847'de sona erdirdi (yaklaşık 15 yıl). Ahmed b. Hanbel baskı ve işkenceye maruz kalan simge isimdir.",
+     "sayfa": "49, 57, 60",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Mihne Dönemi"
+      },
+      {
+       "tur": "soru",
+       "metin": "İslam tarihinde Mihne dönemi ne zaman ve nasıl başlamıştır, bu dönemin simge ismi kim olmuştur?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Kader meselesini ilk ortaya atan Ma'bed el-Cühenî (v. 80/699), sistemleştiren Geylân ed-Dımeşkî'dir. Kaderiyye görüşleri Mu'tezile'nin adl ilkesi içinde devam etti.",
+     "sayfa": "46, 53",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Kaderiyye"
+      },
+      {
+       "tur": "soru",
+       "metin": "Kader meselesinde Cebriyye ve Kaderiyye görüşleri nasıl ortaya çıkmıştır ve birbirlerinden farkları nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Kesb: kul fiilin kâsibi, Allah ise yaratıcısıdır; Ehl-i sünnetin Cebriyye ile Kaderiyye arasındaki orta yoludur.",
+     "sayfa": "72",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Kesp"
+      },
+      {
+       "tur": "soru",
+       "metin": "Ehl-i Sünnet'in insan fiilleri ve kader konusundaki 'kesp' anlayışı neleri ifade etmektedir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Ebû Hanîfe, amelin imanın zorunlu parçası olmadığı noktasında ilk Mürciîlerle aynı görüştedir; ama 'Mürciî' vasfını kesinlikle kabul etmez. Kitap ayrıca Mu'tezile, Haricîler ve Ehl-i hadisin muhaliflerine 'Mürciî' dediğini belirtir.",
+     "sayfa": "45-46",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Ebu Hanife'nin Mürcie olarak yaftalanmaya karşı duruşu ve imanın tanımına dair görüşü 6. derste nasıl açıklanmaktadır?"
+      }
+     ]
+    },
+    {
+     "durum": "duzeltme",
+     "metin": "'Sünnet Mürciesi' adı ve Şehristânî'ye dayandırılması kitapta yok. Kitap ayrımı Mürcie-i Hâlisa (halis Mürcie) ile Ebû Hanîfe gibi reycileri etkileyen 'diğer Mürcie' olarak yapar.",
+     "sayfa": "46",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Ebu Hanife'nin Mürcie olarak yaftalanmaya karşı duruşu ve imanın tanımına dair görüşü 6. derste nasıl açıklanmaktadır?"
+      }
+     ]
+    },
+    {
+     "durum": "duzeltme",
+     "metin": "Kitap, Mâtürîdî görüş olarak imanın artıp eksilmesini 'her an iman etmeye devam etmek, ya da imanda güç, itminan ve nurun artıp eksilmesi' diye açıklar; Mâtürîdîlerin imanda artış/eksilmeyi kabul etmemesi Selefiyye'nin eleştirdiği noktalardandır. Cebrail'in imanı benzetmesi kitapta yok.",
+     "sayfa": "73-74",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Mürcie'nin iman anlayışında imanın artması veya eksilmesi meselesi nasıl değerlendirilmektedir?"
+      }
+     ]
+    },
+    {
+     "durum": "duzeltme",
+     "metin": "Kitap tekfiri Ezârika'ya özgü anlatmaz; büyük günah tartışması Haricîlerin genelinin tahkimi kabul edenleri tekfiriyle başlar (bkz. 3. bölüm).",
+     "sayfa": "38-39, 43",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Kebire (büyük günah) tartışması ilk olarak hangi fırkanın ortaya koyduğu görüşlerle gündeme gelmiştir ve Mürcie bu duruma nasıl bir tepki olarak doğmuştur?"
+      }
+     ]
+    },
+    {
+     "durum": "kitapta_yok",
+     "metin": "Cebriyye'nin insanı rüzgârdaki yaprak/ağaca benzetmesi kitapta geçmiyor.",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Cebriyye"
+      },
+      {
+       "tur": "soru",
+       "metin": "Kader meselesinde Cebriyye ve Kaderiyye görüşleri nasıl ortaya çıkmıştır ve birbirlerinden farkları nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "kitapta_yok",
+     "metin": "Me'mûn'un Tarsus'tan yazdığı mektup ayrıntısı kitapta yok.",
+     "sayfa": "49",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "İslam tarihinde Mihne dönemi ne zaman ve nasıl başlamıştır, bu dönemin simge ismi kim olmuştur?"
+      }
+     ]
+    },
+    {
+     "durum": "kitapta_yok",
+     "metin": "Ta'tîl / teşbih-tecsîm / Sıfâtiyye üçlü sınıflaması ve sıfatların 'ne aynı ne gayrı' formülü bu ünitelerde geçmiyor. Kitap sıfatları inkâr fikrinin Ca'd b. Dirhem, Cehm b. Safvân, sonra Vâsıl çizgisiyle geldiğini anlatır.",
+     "sayfa": "51",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "İlahi sıfatlar tartışmasında Tatil, Teşbih/Tecsim ve Sıfatiyye yaklaşımları nasıl açıklanmaktadır?"
+      }
+     ]
+    },
+    {
+     "durum": "kitapta_yok",
+     "metin": "Neo-Mu'tezile'nin içtihat metodu kitapta yok. Kitap yalnızca 19-20. yüzyıl ihya hareketlerinin Mu'tezile'ye ilgisinden söz eder.",
+     "sayfa": "49-50",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "6. ve 7. derslerin kaynaklarında Mu'tezile'nin modern dönemdeki (Neo-Mu'tezile) içtihat metodolojisinin detayları ve günümüzdeki fıkhi hükümleri kapsanmakta mıdır?"
+      }
+     ]
+    },
+    {
+     "durum": "eksik",
+     "metin": "Mürcie iki grupta incelenir: Mürcie-i Hâlisa (amel imandan ayrı, ibadet önemsiz) ve mürtekib-i kebîreyi günahkâr mümin sayan, Ebû Hanîfe gibi reycileri etkileyen diğer Mürcie.",
+     "sayfa": "46"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Me'mûn, Bişr b. Mu'temir, Sümâme b. Eşres ve İbn Ebî Duâd'ın etkisiyle Mu'tezile'yi saray ideolojisi yaptı. Mu'tezile sonra Zemahşerî (el-Keşşâf) ile ve Zeydîlik/İmâmiyye içinde sürdü.",
+     "sayfa": "49"
+    }
+   ]
+  }
+ }
+}

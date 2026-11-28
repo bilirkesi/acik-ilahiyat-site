@@ -649,6 +649,40 @@
     </section>`;
   }
 
+  // Kitap kontrol notları: altyazı tabanlı kart ve Soru & Cevap içeriğinin ders kitabıyla karşılaştırması.
+  // Düzeltme, kitapta olmayan ve eksik kalan noktalar tam yazılır; doğrulananlar kısa listede durur.
+  const BC_GROUPS = [
+    ["duzeltme", "Düzeltmeler", "Kartta veya Soru & Cevap'ta kitaptan farklı anlatılan noktalar. Sınava kitaptaki hâliyle çalış."],
+    ["kitapta_yok", "Kitapta yok", "Altyazıda geçen ama kitapta bulunmayan bilgiler. Yanlış olmayabilir; sınavda kitaptakine öncelik ver."],
+    ["eksik", "Kitapta olup eksik kalanlar", "Kartlarda ve Soru & Cevap'ta yer almayan kitap bilgileri."],
+    ["dogru", "Kitapla doğrulananlar", ""],
+  ];
+  function bookCheckHtml(ch) {
+    const bc = ch.bookCheck;
+    if (!bc || !(bc.maddeler || []).length) return "";
+    const by = {};
+    bc.maddeler.forEach((m) => (by[m.durum] = by[m.durum] || []).push(m));
+    const count = (k) => (by[k] || []).length;
+    const label = { dogru: "doğrulandı", duzeltme: "düzeltme", kitapta_yok: "kitapta yok", eksik: "eksik" };
+    const chips = BC_GROUPS.filter(([k]) => count(k)).map(([k]) => `<span class="bc-chip bc-${k}">${count(k)} ${label[k]}</span>`).join("");
+    const pg = (m) => (m.sayfa ? ` <span class="bc-page">Kitap s. ${esc(m.sayfa)}</span>` : "");
+    const rel = (m) => (m.ilgili || []).length
+      ? `<div class="bc-rel">${m.ilgili.map((r) => `<span>${r.tur === "kart" ? "Kart" : "Soru & Cevap"}: ${esc(r.metin.length > 90 ? r.metin.slice(0, 87).trimEnd() + "…" : r.metin)}</span>`).join("")}</div>`
+      : "";
+    const groups = BC_GROUPS.filter(([k]) => count(k)).map(([k, title, hint]) => {
+      const items = by[k].map((m) => k === "dogru"
+        ? `<li>${esc(m.metin)}${pg(m)}</li>`
+        : `<li><p>${esc(m.metin)}${pg(m)}</p>${rel(m)}</li>`).join("");
+      return `<h3 class="bc-h bc-${k}">${title} <span class="muted">(${count(k)})</span></h3>${hint ? `<p class="muted small">${hint}</p>` : ""}<ul class="bc-list${k === "dogru" ? " bc-compact" : ""}">${items}</ul>`;
+    }).join("");
+    const units = (bc.uniteler || []).length ? `Kitap ${bc.uniteler.length > 1 ? "üniteleri" : "ünitesi"} ${bc.uniteler.join(", ")}` : "Ders kitabı";
+    return `<details class="bc-block" id="kitap-kontrol">
+      <summary><span class="bc-title">Kitap kontrol notları</span><span class="bc-chips">${chips}</span></summary>
+      <p class="muted small">${units}${bc.sayfalar ? `, s. ${esc(bc.sayfalar)}` : ""}. ${esc(bc.kapsam || "")}${bc.tarih ? ` Kontrol tarihi: ${esc(fmtDate(bc.tarih))}.` : ""}</p>
+      ${groups}
+    </details>`;
+  }
+
   function viewChapter(c, n) {
     const ch = c.chapters[n - 1];
     if (!ch) return viewNotFound();
@@ -676,6 +710,7 @@
       <div class="two-col">
         <div>
           ${chapterReportHtml(c, n)}
+          ${bookCheckHtml(ch)}
           ${chapterCiteHtml(c, n)}
         </div>
         <aside>
