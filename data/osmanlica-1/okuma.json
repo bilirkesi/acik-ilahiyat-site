@@ -625,10 +625,307 @@
      "not": "Sayfa altı notu. Okuma parçası burada bitiyor."
     }
    ]
+  },
+  {
+   "id": "ahlak-i-islamiyye",
+   "unite": 13,
+   "baslik": "Ahlâk-ı İslâmiyye",
+   "yazar": "Namık Kemâl (ö. 1888)",
+   "aciklama": "İslâm'ın ahlâkı arıtmadaki etkisini Avrupalı yazarlara karşı savunan makale; dört halife, sahâbe ve sonraki devirlerden fedakârlık örnekleri. İbret gazetesinden.",
+   "sayfalar": "332-348",
+   "ceviri": "claude",
+   "parcalar": [
+    {
+     "s": "332",
+     "ota": "اخلاق اسلامیه",
+     "latin": "Ahlâk-ı İslâmiyye",
+     "baslik": true
+    },
+    {
+     "s": "332",
+     "ota": "بر طاقم اوروپا مؤلفلری عجبا اسلامیتك تهذیب اخلاقجه تأثیراتنی نه ملاحظه ایله بعض مذاهبه مساوی كورمزلر؟ جهانده اسلامیتدن بشقه بر مذهب وارمیدركه احسانی عدله تشریك ایدرك اخلاقی وظیفهٔ حقوقیه دائره‌سنه ادخال ایتمش اولسون؟ جهانده اسلامیتدن بشقه بر مذهب وارمیدركه هر كسی مكسوباتنك لااقل قرقده برینی فقرایه تقسیم ایتمكه مجبور ایلسون؟",
+     "latin": "Bir takım Avrupa mü’ellifleri ‘aceba İslâmiyet’in tehzîb-i ahlâkça te’sîrâtını ne mülâhaza ile ba‘zı mezâhibe müsâvî görmezler? Cihânda İslâmiyet’den başka bir mezheb var mıdır ki ihsânı ‘adle teşrîk ederek ahlâkı vazîfe-i hukūkıyye dâ’iresine idhâl etmiş olsun? Cihânda İslâmiyet’den başka bir mezheb var mıdır ki her kesi meksûbâtının lâ-ekall kırkda birini fukarâya taksîm etmeğe mecbûr eylesün?",
+     "not": "Cümle soru biçiminde; \"görmezler\" yazımı \"كورمزلر\". Anlam: İslâm'ın ahlâkı arıtmadaki etkisini neden başka mezheplerle bir tutuyorlar?"
+    },
+    {
+     "s": "332",
+     "ota": "اكر بعض مورخلرك بحث ایتدیكی حسن اخلاق بر یاناغنه طوقات اوریلان آدمك او بر یاناغنی چویرمسندن و هر كسك عالمدن تجردله مغاره‌لره قپانمسندن عبارت ایسه اعتقادمزجه انلر مقتضای اخلاق دكل، نتائج عجز و فتور صایلق لازم كلیر. مكارم اخلاق ایسه عجزه‌كاری دكل، اصحاب اقتدار صفتیدر.",
+     "latin": "Eğer ba‘zı müverrihlerin bahs etdiği hüsn-i ahlâk bir yanağına tokat urulan âdemin öbür yanağını çevirmesinden ve her kesin ‘âlemden tecerrüdle mağaralara kapanmasından ‘ibâret ise i‘tikādımızca anlar muktezâ-yı ahlâk değil, netâ’ic-i ‘acz ü fütûr saymak lâzım gelir. Mekârim-i ahlâk ise ‘acze-kârî değil, ashâb-ı iktidâr sıfatıdır.",
+     "belirsiz": [
+      "صایلق",
+      "عجزه‌كاری"
+     ]
+    },
+    {
+     "s": "332",
+     "ota": "معلومدركه دلیل انسانه بیلمدیكنی اوكره‌دیر، تاریخ فكرك اونوتدیغی شیلری حفظ ایدر.",
+     "latin": "Ma‘lûmdur ki delîl insâna bilmediğini öğredir, târîh fikrin unutduğu şeyleri hıfz eder."
+    },
+    {
+     "s": "332",
+     "ota": "اسلامك بر كره مبادئ ظهوری دوشونلسون. قبل النبوه ابنای عرب ایچنده — سعد ابن ابی وقاص « رضی الله عنه » طرفندن سر عسكر ایرانه كوندریلن سفیر بلیغك تعبیری اوزره — عم‌زاده‌سنی اعدام ایله اموالنی یغما ایدنلر اك صالح و فاضل عد اولنورلر ایدی.",
+     "latin": "İslâm’ın bir kere mebâdî-i zuhûru düşünülsün. Kable’n-nübüvve ebnâ-yı ‘Arab içinde, Sa‘d ibn Ebî Vakkās (radıya’llâhu ‘anh) tarafından ser‘asker-i İrân’a gönderilen sefîr-i belîğin ta‘bîri üzere, ‘amm-zâdesini i‘dâm ile emvâlini yağmâ edenler en sâlih ve fâzıl ‘add olunurlar idi."
+    },
+    {
+     "s": "332-333",
+     "ota": "اخلاق و احوال قدیمه‌یی تصویرده مهارت كامله‌سی مسلم عالم اولان شاعر مشهور فردوسی عربك اقوام سائره نظرنده اولان قدرسزلكنی رستم لساندن شو صورتله بیان ایدر : « ز شیر شتر خوردن و سوسمار / عرب را بجایی رسید است كار / كه تاج كیانرا كنند آرزو، / تفو باد بر چرخ كردان تفو! »",
+     "latin": "Ahlâk ve ahvâl-i kadîmeyi tasvîrde mahâret-i kâmilesi müsellem-i ‘âlem olan şâ‘ir-i meşhûr Firdevsî ‘Arab’ın akvâm-ı sâ’ire nazarında olan kadirsizliğini Rüstem lisânından şu sûretle beyân eder: [“Zi şîr-i şütür hurden ü süsmâr / ‘Arab-râ be-câyî resîdest kâr / ki tâc-ı Keyân-râ künend ârzû / tüfû bâd ber çarh-ı gerdân tüfû!”]",
+     "not": "Farsça beyitler Şâhnâme'den. Anlamı: \"Deve sütü içip keler yemekten Arabın işi öyle bir yere vardı ki Keyânîlerin tacını arzu ediyorlar. Tüh o dönen feleğe, tüh!\""
+    },
+    {
+     "s": "333",
+     "ota": "اسلامیتك بویله بر قوم ایچندن تطهیر قلب و تزكیهٔ اخلاقجه كوستردیكی معجزهٔ بالغه نصل انكار قبول ایدر؟ حضرت صدیق « رضی الله عنه » بر خیلی ثروتلره مالك بولندیغی حالده كسب ایتدیكنی، ایده‌جكنی اخوان دین یولنه بذل ایچون اشد فقری اختیار ایلدی. مالك نه حكمی قالیركه هر دقیقه حیاتی اسلامیت و انسانیتك اك كوچك بر كاری اغورینه فدا ایدی.",
+     "latin": "İslâmiyet’in böyle bir kavm içinden tathîr-i kalb ve tezkiye-i ahlâkça gösterdiği mu‘cize-i bâliğa nasıl inkâr kabûl eder? Hazret-i Sıddîk (radıya’llâhu ‘anh) bir hayli servetlere mâlik bulunduğu hâlde kesb etdiğini, edeceğini ihvân-ı dîn yoluna bezl içün eşedd-i fakrı ihtiyâr eyledi. Mâlın ne hükmü kalır ki her dakīka-i hayâtı İslâmiyet ve insâniyetin en küçük bir kârı uğuruna fedâ idi."
+    },
+    {
+     "s": "333",
+     "ota": "كونده بر قاچ كره شهید اولورجه‌سنه اذیت كورور ایكن اعتقادنی كتم ایتمك شویله طورسون قیزغین قوملر، كسكین طاشلر اوزرنده بیله آواز بلند ایله اعلان ایتمكدن هیچ بر وقت كری طورمادی. غارده كیجه‌لرجه آیاقلرینی ییلانلر، عقربلر صوقدی. مقتدای مقدسنه فداكارلغنی اظهاردن حیا ایدرك بر كره اوف دیمدی.",
+     "latin": "Günde birkaç kere şehîd olurcasına ezâ görür iken i‘tikādını ketm etmek şöyle dursun kızgın kumlar, keskin taşlar üzerinde bile âvâz-ı bülend ile i‘lân etmekden hiçbir vakit geri durmadı. Gārda gecelerce ayaklarını yılanlar, ‘akrebler sokdu. Muktedâ-yı mukaddesine fedâkârlığını izhârdan hayâ ederek bir kere “of” demedi."
+    },
+    {
+     "s": "333-334",
+     "ota": "خلیفه اولدی. اولا خالقك كندینه اطاعتی، كندینك خالقه اطاعتیله مشروط اولدیغنی اعلان ایله محسود جهان اولان اویله بر مسندده بقاسنی عمومك اراده‌سنه براقدی. ارتحال رسالتپناهیدن صكره مكه ایله مدینه‌دن ماعدا بتون جزیرة العرب ارتداد ایتمش و مكه ایله مدینه‌ده بولنان اسلامك كافه‌سی‌ده بونلره قارشو مدارات ایله حركت اولنمسی رأینده بولنمش ایكن افراط رقتله متصف اولان قلب طاهری دنیالره صیغمه‌میان حمیت اسلامیه‌یی منفرداً استیعابه كفایت ایدرك وجودینك ضعفی سننك كمالیله برابر یالكز باشنه بتون جهانه قارشو طورمقدن چكنمدی. « جسممی یوز بیك پاره ایتسه‌لر پیغمبرمك بر امرینی بر دقیقه تعویق ایتمكلكمك احتمالی یوقدر » دیه‌رك اهل ارتداده اعلان جهاد ایلدی. بعون الله تعالی اسلامی قورتاردی. كندی مقام خلافتده بولندیغی حالده — اردوسیله مأمور اولدیغی غزایه كیدن — اسامة بن زیدك هضماً للنفس و تنبیهاً للخلق بر قاچ ساعت یالین آیاق ركابنده یوریدی. زمان وفاتنده اسلامی تشتتدن وقایه ایچون بر خلف تعیيننك لزومنی اجتهاد ایلدی. بو قدر اولادی، اقرباسی وار ایكن خارجدن فاروق اعظم حضرتلرینی اختیار ایتدی، و اختیارنی‌ده عباد اللهك حائز اولدیغی حق بیعته رعایةً اخطار و توصیه درجه‌سندن ایلری كتورمدی.",
+     "latin": "Halîfe oldu. Evvelâ halkın kendine itâ‘atinin, kendinin Hālık’a itâ‘atiyle meşrût olduğunu i‘lân ile mahsûd-ı cihân olan öyle bir mesnedde bekāsını ‘umûmun irâdesine bırakdı. İrtihâl-i Risâletpenâhî’den sonra Mekke ile Medîne’den mâ‘adâ bütün Cezîretü’l-‘Arab irtidâd etmiş ve Mekke ile Medîne’de bulunan İslâm’ın kâffesi de bunlara karşu müdârât ile hareket olunması re’yinde bulunmuş iken ifrât-ı rikkatle muttasıf olan kalb-i tâhiri dünyâlara sığmayan hamiyyet-i İslâmiyye’yi münferiden isti‘âbe kifâyet ederek vücûdunun za‘fı, sinninin kemâliyle berâber yalnız başına bütün cihâna karşu durmakdan çekinmedi. “Cismimi yüz bin pâre etseler Peygamberimin bir emrini bir dakīka ta‘vîk etmekliğimin ihtimâli yokdur” diyerek ehl-i irtidâda i‘lân-ı cihâd eyledi. Bi-‘avni’llâhi te‘âlâ İslâm’ı kurtardı. Kendi makām-ı hilâfetde bulunduğu hâlde, ordusuyla me’mûr olduğu gazâya giden Üsâme bin Zeyd’in hazmen li’n-nefs ve tenbîhen li’l-halk birkaç sâ‘at yalın ayak rikâbında yürüdü. Zamân-ı vefâtında İslâm’ı teşettütden vikāye içün bir halef ta‘yîninin lüzûmunu ictihâd eyledi. Bu kadar evlâdı, akrabâsı var iken hâricden Fârûk-ı A‘zam Hazretleri’ni ihtiyâr etdi ve ihtiyârını da ‘ibâdu’llâhın hâ’iz olduğu hakk-ı bey‘ate ri‘âyeten ihtâr ve tavsiye derecesinden ileri götürmedi.",
+     "not": "\"خالقك\" burada bağlamdan \"halkın\" diye okundu (Hālık'a itaat ile karşılaştırma). Yazım iki türlü okunabilir.",
+     "belirsiz": [
+      "خالقك"
+     ]
+    },
+    {
+     "s": "334",
+     "ota": "مدة العمر هیچ كیمسه هیچ بر فعلندن اینجینمه‌مش و فرد آفریده بر مشروع فعلنك او انموذج احسان الهی طرفندن رد اولندیغنی كورمه‌مش ایدی. دنیاده بر دین، تربیه ایتدیكی انسانی دها نه یاپار، تألیهمی ایدر؟",
+     "latin": "Müddetü’l-‘ömr hiç kimse hiçbir fi‘linden incinmemiş ve ferd-i âferîde bir meşrû‘ fi‘linin o nümûzec-i ihsân-ı İlâhî tarafından redd olunduğunu görmemiş idi. Dünyâda bir dîn, terbiye etdiği insânı daha ne yapar, te’lîh mi eder?"
+    },
+    {
+     "s": "334-335",
+     "ota": "حضرت فاروق « رضی الله عنه » ایمان جبلیسنی حضور نبویده اظهار ایتدی؛ بر خانه‌یه دكل بلكه بتون جهانه كنجایشی قابل اوله‌میان غیرت حق پسندانه‌سی طوپی قرق كشیدن عبارت اولان اخوان دینینك ایمان خفیلرینی بتون جهانه اعلان ایتدیرمدكجه سكونت بوله‌مادی؛ مدینه‌یه منفرداً هجرت ایدركن قلیجنی بلنه، كمانی بوینینه تعلیق ایدرك و عموم اهل خلاف حضورنده كعبهٔ مكرمه‌یی بر قاچ كره طواف ایلیه‌رك « بن كیدیورم، آرقه‌مدن كلن اولور ایسه دمی هدر، اولادی یتیمدر » قول متجلدانه‌سیله اغیارك چهرهٔ نخوتنی پایمال تحقیر ایتمدكجه یرندن حركت ایتمكه حمیت اسلامیه‌سی بر درلو قائل اوله‌مادی. حضرت صدیقك وصیتی و هیچ بر فرد مستثنی اولمامق اوزره عموم اسلامك بیعت و مطاوعتیله مقام خلافته كلدی، سكز سنه ایچنده اسلامك مقدارینی اون مثلندن زیاده تزیید ایلدی. امراسنك شجاعتی بر آدمی اسیر ایدرسه، كندی امرینك عدالتی یوز بیك كشی‌یی اسلامه ترغیب ایلیه‌رك دنیوی و اخروی هر درلو قید مشاقدن آزاد ایدردی.",
+     "latin": "Hazret-i Fârûk (radıya’llâhu ‘anh) îmân-ı cibillîsini huzûr-ı Nebevî’de izhâr etdi; bir hâneye değil belki bütün cihâna gencâyişi kābil olamayan gayret-i hak-pesendânesi topu kırk kişiden ‘ibâret olan ihvân-ı dîninin îmân-ı hafîlerini bütün cihâna i‘lân etdirmedikçe sükûnet bulamadı; Medîne’ye münferiden hicret ederken kılıcını beline, kemânı boynuna ta‘lîk ederek ve ‘umûm ehl-i hilâf huzûrunda Ka‘be-i Mükerreme’yi birkaç kere tavâf eyleyerek “Ben gidiyorum, arkamdan gelen olur ise demi heder, evlâdı yetîmdir” kavl-i mütecellidânesiyle ağyârın çehre-i nahvetini pâymâl-i tahkīr etmedikçe yerinden hareket etmeğe hamiyyet-i İslâmiyyesi bir dürlü kā’il olamadı. Hazret-i Sıddîk’ın vasiyyeti ve hiçbir ferd müstesnâ olmamak üzere ‘umûm İslâm’ın bey‘at ve mutâva‘atiyle makām-ı hilâfete geldi, sekiz sene içinde İslâm’ın mikdârını on mislinden ziyâde tezyîd eyledi. Ümerâsının şecâ‘ati bir âdemi esîr ederse, kendi emrinin ‘adâleti yüz bin kişiyi İslâm’a tergīb eyleyerek dünyevî ve uhrevî her dürlü kayd-ı meşâkdan âzâd ederdi.",
+     "belirsiz": [
+      "مشاقدن"
+     ]
+    },
+    {
+     "s": "335",
+     "ota": "قدسك فتحنه عزم ایتدیكی زمان بر دوه‌سی، بر ده كوله‌سی بولندی. یولده كیدر ایكن دوه‌یه بر ساعت كندی بینر و بر ساعتده عدالةً كوله‌سنی بیندیریردی. موعده واریلوب ده مظفریت آلایله قامه‌یه كیدلمك لازم كلدیكی صره‌ده نوبت ركوب كوله‌یه تصادف ایتدیكندن حضرت امیر المؤمنین مالك مفتوحنه دوه‌سنك یولارینی چكه‌رك و كوله‌سنك ركابنده یوروییه‌رك دخول ایلدی.",
+     "latin": "Kuds’ün fethine ‘azm etdiği zamân bir devesi, bir de kölesi bulundu. Yolda gider iken deveye bir sâ‘at kendi biner ve bir sâ‘atde ‘adâleten kölesini bindirirdi. Mev‘ide varılıp da muzafferiyet alayıyla kal‘aya gidilmek lâzım geldiği sırada nevbet-i rükûb köleye tesâdüf etdiğinden Hazret-i Emîrü’l-mü’minîn memâlik-i meftûhaya devesinin yularını çekerek ve kölesinin rikâbında yürüyerek duhûl eyledi.",
+     "not": "\"قامه‌یه\" yazımı belirsiz; bağlamdan \"kal‘aya (kaleye)\" okundu. \"مالك مفتوحنه\" de \"memâlik-i meftûhaya\" olarak düzeltilerek okundu.",
+     "belirsiz": [
+      "قامه‌یه",
+      "مالك مفتوحنه"
+     ]
+    },
+    {
+     "s": "335",
+     "ota": "بو تماشای بیمثالی كورنلر ایچون نمونهٔ امتثال اولمق اوزره عدل الهی بر یوزنده محسوس اوله‌بیله‌جك بر حالده ظهور ایتمش اولمسنه ذاهب اولمق قابل ایدی.",
+     "latin": "Bu temâşâ-yı bî-misâli görenler içün nümûne-i imtisâl olmak üzere ‘adl-i İlâhî yer yüzünde mahsûs olabilecek bir hâlde zuhûr etmiş olmasına zâhib olmak kābil idi.",
+     "not": "\"بر یوزنده\" yazılmış, \"yer yüzünde\" anlamında okundu."
+    },
+    {
+     "s": "336",
+     "ota": "قصر كسری‌یی ید غالبه‌سنك بر ضربه‌سیله زیر زمینه كچیرن خلیفهٔ اسلام طوپراغی دوشك و طاشی یاصدیق ایدرك مسجدلرده، صوقاقلرده یاتار ایدی. سعی ایچون معین اولان مدتده بر از خالی زمان بولورسه بیت المالدن آلدیغی بر لقمه اتمكی نفسنه حلال ایتمك ایچون بیت المالك دوه‌لرینه الیله قطران سورردی. زمان آسایشده كیجه‌لری آرقه‌سنه بر چوال اتمك و یا اون و یا اوت یوكلنه‌رك، صباحلره قدر مدینه‌نك اطرافنده طولاشه‌رق امدادینه یتیشه‌جك فقیر و غریب ارار ایدی.",
+     "latin": "Kasr-ı Kisrâ’yı yed-i gālibesinin bir darbesiyle zîr-i zemîne geçiren halîfe-i İslâm toprağı döşek ve taşı yasdık ederek mescidlerde, sokaklarda yatar idi. Sa‘y içün mu‘ayyen olan müddetde biraz hâlî zamân bulursa Beytü’l-mâl’den aldığı bir lokma etmeği nefsine helâl etmek içün Beytü’l-mâl’in develerine eliyle katrân sürerdi. Zamân-ı âsâyişde geceleri arkasına bir çuval etmek veyâ un veyâ ot yüklenerek, sabahlara kadar Medîne’nin etrâfında dolaşarak imdâdına yetişecek fakīr ve garîb arar idi."
+    },
+    {
+     "s": "336-337",
+     "ota": "بر كون صحراده صهیب رومی « رضی الله عنه » ك دیزینه یاصلانمش یاتار ایدی، فیروز نامنده بر اسیر حضورینه كله‌رك بعض شكایتلر ایتدی، آلدیغی جوابلردن شدتله منفعل اولدی. كیدركن سوء قصد ایما ایدر بر ایكی لقردی سویلدی. حضرت خلیفه « بو آدم بنی قتل ایتمك استر » بیوردی. یاننده بولنان ذوات — یا اویله‌درده نیچون مجازات ایتمزسكز دیدی. « نیتده قالان جنحه‌یه جزا یوقدر » یوللو جواب آلدیلر. نهایت فیروز حضرت خلیفه‌یی نمازده ایكن التیام قبول ایتمز صورتده مجروح ایتدی، اكابر مملكت بالین اضطرابنه طوپلاندیلر، ایچلرندن بری « یا امیر المؤمنین عبد الله كبی افاضل ناسدن بر ولد رشیدك وار سندن صكره خلافتی اكا حواله بیور، جمله‌مز طوع و رضا ایله بیعت ایده‌م » دیه‌جك اولدی. « قاتلك الله سنك بو سوزدن مقصودك رضای الهی دكلدر. هیچ زوجه‌سنك طلاقنه مقتدر اوله‌میان آدمی امور مسلمینه نصل توكیل ایده‌بیلیرم؟ آل و اولاد عمرك هیچ خلافته احتیاجی یوقدر. خلافت خیر ایدیسه اكا ایرشدك، شر ایدیسه بزدن مندفع اولدی. عمره خلافتدن ترتب ایده‌جك مسئولیت كندینه‌ده آلنه‌ده كفایت ایدر! » یوللو بر عتابدن بشقه جواب آله‌مادی.",
+     "latin": "Bir gün sahrâda Suheyb-i Rûmî’nin (radıya’llâhu ‘anh) dizine yaslanmış yatar idi, Fîrûz nâmında bir esîr huzûruna gelerek ba‘zı şikâyetler etdi, aldığı cevâblardan şiddetle mün‘afil oldu. Giderken sû’-i kasd îmâ eder bir iki lakırdı söyledi. Hazret-i Halîfe “Bu âdem beni katl etmek ister” buyurdu. Yanında bulunan zevât “Yâ öyle ise niçün mücâzât etmezsiniz?” dedi. “Niyyetde kalan cünhaya cezâ yokdur” yollu cevâb aldılar. Nihâyet Fîrûz Hazret-i Halîfe’yi namazda iken iltiyâm kabûl etmez sûretde mecrûh etdi, ekâbir-i memleket bâlîn-i ıztırâbına toplandılar, içlerinden biri “Yâ Emîre’l-mü’minîn, ‘Abdu’llâh gibi efâzıl-ı nâsdan bir veled-i reşîdin var, senden sonra hilâfeti ana havâle buyur, cümlemiz tav‘ u rızâ ile bey‘at edelim” diyecek oldu. “Kātelek’allâh! Senin bu sözden maksadın rızâ-yı İlâhî değildir. Hiç zevcesinin talâkına muktedir olamayan âdemi umûr-ı müslimîne nasıl tevkîl edebilirim? Âl ü evlâd-ı ‘Ömer’in hiç hilâfete ihtiyâcı yokdur. Hilâfet hayr idiyse ana erişdik, şerr idiyse bizden münderi‘ oldu. ‘Ömer’e hilâfetden terettüb edecek mes’ûliyet kendine de, âline de kifâyet eder!” yollu bir ‘itâbdan başka cevâb alamadı.",
+     "not": "\"یا اویله‌درده\" kısmı bozuk görünüyor; anlam \"öyle ise niçin cezalandırmıyorsunuz\" diye verildi.",
+     "belirsiz": [
+      "یا اویله‌درده"
+     ]
+    },
+    {
+     "s": "337",
+     "ota": "حقیقت حالده دخی نهی عن المنكر ایچون بر جكر پاره‌سنی حد شرعی التنده اتلاف ایدن اویله بر خلیفهٔ عادلدن آل و عشایرینی اشراف مسلمینه ترجیح ایتمك ذله‌سی نصل صادر اوله‌بیلسین؟ حضور سعادتنه داخل اولانلر پدرلرندن، برادرلرندن زیاده شفقت و مرحمت كوررلر و اجل ایكی دوداغی آره‌سنده اوطورور بر متغلب خونخوارك یاننه كیرنلردن زیاده هول و دهشتله چیقارلردی. بشقه بر مذهبك، بشقه بر عقیده‌نك تربیه ایتدیكی آدملر ایچنده بزه بر فاروق كوستره‌بیلیرمی؟",
+     "latin": "Hakīkat-i hâlde dahi nehy ‘ani’l-münker içün bir ciğer pâresini hadd-i şer‘î altında itlâf eden öyle bir halîfe-i ‘âdilden âl ü ‘aşâ’irini eşrâf-ı müslimîne tercîh etmek zellesi nasıl sâdır olabilsin? Huzûr-ı se‘âdetine dâhil olanlar pederlerinden, birâderlerinden ziyâde şefkat ve merhamet görürler ve ecel iki dudağı arasında oturur bir mütegallib-i hûnhârın yanına girenlerden ziyâde hevl ü dehşetle çıkarlardı. Başka bir mezhebin, başka bir ‘akīdenin terbiye etdiği âdemler içinde bize bir Fârûk gösterebilir mi?",
+     "not": "\"Bir ciğer pâresi\": Hz. Ömer'in had cezası uygulanan oğlu Ebû Şahme'ye işaret."
+    },
+    {
+     "s": "337",
+     "ota": "حضرت ذی النورین « رضی الله عنه » ك فتوحات جلیله و فضائل عظیمه‌سندن قطع نظر یالكز سراینده محصور اولدیغی زمان ابراز ایتدیكی مرحمت فوق العاده و مروت فداكارانه بر مذهبك قدسیت تربیه‌سنی اثباته كافیدر. عاصیلر دائما خلیفهٔ مظلومك قانی ایچمك ایسترلردی. حتی بر ایچم صویی منع ایده‌جك قدر تعذیبنه قیام ایدرلردی. خلیفهٔ شفیق ایسه طرفدارانی مقاتله‌دن منع ایتمكدن بشقه بر شی دوشنمز ایدی. هیچ تاریخلرده كندینی مخاطرهٔ موته دوشورن خصماسنك محافظهٔ حیاتنه حصر همت ایدرك ناصیه‌سنی ید مشیته تسلیم ایتمش طورمش بر بشقه حكمدار كورلمشمی؟",
+     "latin": "Hazret-i Zi’n-nûreyn’in (radıya’llâhu ‘anh) fütûhât-ı celîle ve fezâ’il-i ‘azîmesinden kat‘-ı nazar yalnız sarayında mahsûr olduğu zamân ibrâz etdiği merhamet-i fevka’l-‘âde ve mürüvvet-i fedâkârâne bir mezhebin kudsiyyet-i terbiyesini isbâta kâfîdir. ‘Âsîler dâ’imâ halîfe-i mazlûmun kanını içmek isterlerdi. Hattâ bir içim suyu men‘ edecek kadar ta‘zîbine kıyâm ederlerdi. Halîfe-i şefîk ise tarafdârânını mukāteleden men‘ etmekden başka bir şey düşünmez idi. Hiç târîhlerde kendini muhâtara-i mevte düşüren husamâsının muhâfaza-i hayâtına hasr-ı himmet ederek nâsiyesini yed-i meşiyyete teslîm etmiş durmuş bir başka hükümdâr görülmüş mü?"
+    },
+    {
+     "s": "338",
+     "ota": "بر مذهبك تهذیب اخلاقده اولان تأثیری طبیعت بشریه‌یی نزاهت ملكیه‌یه تحویل ایلسه دها مكمل بر انسان یتشدیره‌بیلمك قابلمیدر؟",
+     "latin": "Bir mezhebin tehzîb-i ahlâkda olan te’sîri tabî‘at-i beşeriyyeyi nezâhet-i melekiyyeye tahvîl eylese daha mükemmel bir insân yetişdirebilmek kābil midir?"
+    },
+    {
+     "s": "338",
+     "ota": "حضرت مرتضی « كرم الله وجهه » قریش، رسالتپناه افندمزه قصد ایتمك استدكلری زمان صباحلره قدر فراش سعادتده یاتدی. حضرت پیغمبر خانه‌نك اطرافنی طولاشان بر قاچ سیف عریان حفظ حیاته نگهبان ایمش كبی معتادی اولان خواب و آرامدن بیله محروم اولمادی.",
+     "latin": "Hazret-i Murtazâ (kerrema’llâhu vechehû), Kureyş Risâletpenâh Efendimiz’e kasd etmek istedikleri zamân sabahlara kadar firâş-ı se‘âdetde yatdı. Hazret-i Peygamber hânesinin etrâfını dolaşan birkaç seyf-i ‘üryân hıfz-ı hayâtına negehbân imiş gibi mu‘tâdı olan hâb u ârâmdan bile mahrûm olmadı."
+    },
+    {
+     "s": "338",
+     "ota": "هر غزاده اخوان مسلمیندن یاننده هر كیم بولنورسه سپری جناب كرارك وجودی ایدی. محاربه‌لرده یالكز صدرینه بر زره كییر و آرقه‌سنی كوره بیلن دشمننه خوننی حلال ایدردی. اولومی او درجه استصغار ایدردیكه اوزرینه یالین قلیچ كلن خصمنه بو جسارتك سببنی سؤال ایدرك معشوقه‌سنك نكاحنه كندی حیاتنی كابین طوتدقلرینی استماع ایدنجه انی بهره‌دار مراد ایتمك ایچون عقللره وله كتوره‌جك بر سكونتله كردنی سیف تعدیسنه تسلیم ایلدیكی كتب محاضراتده مشهوردر.",
+     "latin": "Her gazâda ihvân-ı müslimînden yanında her kim bulunursa siperi Cenâb-ı Kerrâr’ın vücûdu idi. Muhârebelerde yalnız sadrına bir zırh giyer ve arkasını görebilen düşmanına hûnunu helâl ederdi. Ölümü o derece istisgār ederdi ki üzerine yalın kılıç gelen hasmına bu cesâretin sebebini su’âl ederek ma‘şûkasının nikâhına kendi hayâtını kâbin tutduklarını istimâ‘ edince anı bahredâr-ı murâd etmek içün ‘akıllara veleh getirecek bir sükûnetle gerdenini seyf-i ta‘addîsine teslîm eylediği kütüb-i muhâdarâtda meşhûrdur.",
+     "not": "\"Kerrâr\": Hz. Ali'nin lakabı. Anlatılan, Hz. Ali'nin kendisini öldürmeyi sevgilisine mehir olarak vaat eden birine boynunu uzattığı rivayetidir."
+    },
+    {
+     "s": "338",
+     "ota": "بر زمان فترت ایچنده مقام خلافته شرف رسان اولدی. ایكی فرقهٔ اسلام اوزرینه قلیچ چكمك مجبوریتنده بولندی. حركات حربیه‌سنی دائما دفع صائله حصر ایلدی. هله شاملیلر نه وقت فرصت بولورلر ایسه اردوسنه بر طامله صو كوندرمه‌مكه چالیشیرلردی. كندی غلبه ایدر، « جناب حقك جانورلردن دریغ ایتمدیكی آبی بن انساندن نصل منع ایدرم » قول كریمانه‌سیله ایكی فرقه‌یی‌ده احسانیله سیراب ایلردی.",
+     "latin": "Bir zamân-ı fetret içinde makām-ı hilâfete şeref-resân oldu. İki fırka-i İslâm üzerine kılıç çekmek mecbûriyyetinde bulundu. Harekât-ı harbiyyesini dâ’imâ def‘-i sâ’ileye hasr eyledi. Hele Şâmlılar ne vakit fırsat bulurlar ise ordusuna bir damla su göndermemeğe çalışırlardı. Kendi galebe eder, “Cenâb-ı Hakk’ın cânavarlardan dirîğ etmediği âbı ben insândan nasıl men‘ ederim” kavl-i kerîmânesiyle iki fırkayı da ihsânıyla sîrâb eylerdi."
+    },
+    {
+     "s": "339",
+     "ota": "شاملیلر دائما پوصودن جانه قصد ایدر و فرقهٔ حق شهداسنك كهنه پاپوشلرینه وارنجه یغما ایلرلردی. كندیسی دائما غوغادن یوز چویرنلرك تعقیب اولنمامسیچون قطعی امرلر ویرر و مقتوللر اوزرنده نه قدر نقود و جواهر و لباس فاخر بولنورسه وارثلرینه تقسیم اولنمق ایچون خصم طرفنه كوندرردی.",
+     "latin": "Şâmlılar dâ’imâ pusudan câna kasd eder ve fırka-i hak şühedâsının köhne papuşlarına varınca yağmâ eylerlerdi. Kendisi dâ’imâ gavgādan yüz çevirenlerin ta‘kīb olunmaması içün kat‘î emirler verir ve maktûller üzerinde ne kadar nukūd ve cevâhir ve libâs-ı fâhir bulunursa vârislerine taksîm olunmak içün hasm tarafına gönderirdi."
+    },
+    {
+     "s": "339",
+     "ota": "برادرینك اعدایه التجا ایتمسنه قائل اولدی، ممنونیتنی استحصال ایچون بیت المالدن مخصص اولان یومیه‌سنی بر حبه تزییده بر درلو رضا كوسترمدی. خلافت اسلامیه كبی مسند استحقاقیسی اولان بر دولت عظمایی بر حكمك رأییله غائب ایده‌بیلمك مخاطره‌سنی اختیاردن قطعیا چكنمدی. شهادتنی موجب اولان یاره‌لرك جارحنی طوتدیلر، نفسی حقنده امر الهی صدورینه قدر لذیذ طعاملرله بسلنمسنی، راحت دوشكلرده یاتیرلمسنی امر ایلدی.",
+     "latin": "Birâderinin a‘dâya iltica etmesine kā’il oldu, memnûniyyetini istihsâl içün Beytü’l-mâl’den muhassas olan yevmiyyesini bir habbe tezyîde bir dürlü rızâ göstermedi. Hilâfet-i İslâmiyye gibi mesned-i istihkākīsi olan bir devlet-i ‘uzmâyı bir hakemin re’yiyle gā’ib edebilmek muhâtarasını ihtiyârdan kat‘iyyen çekinmedi. Şehâdetini mûcib olan yaraların cârihini tutdular, nefsi hakkında emr-i İlâhî sudûruna kadar lezîz ta‘âmlarla beslenmesini, râhat döşeklerde yatırılmasını emr eyledi.",
+     "not": "\"Birâderi\": Hz. Ali'nin kardeşi Akîl'in Muâviye tarafına geçmesi; \"hakem\": Sıffîn sonrası tahkim."
+    },
+    {
+     "s": "339",
+     "ota": "دنیاده بر دین انسان ایچون دها نه قدر فضائل حاصل ایده‌بیلیر؟",
+     "latin": "Dünyâda bir dîn insân içün daha ne kadar fezâ’il hâsıl edebilir?"
+    },
+    {
+     "s": "339-340",
+     "ota": "ظن اولنماسینكه اسلامده مكارم اخلاق بو اعاظم اربعه‌نك مخصوصاتندندر. اكابر اصحابدن هانكیسنك سجایای عالیه‌سی تصور اولنسه آره‌لرنده آنجق یلدیزلرك ضیاسنده اولان فرق قدر تفاوت كوریله‌بیلیر. جناب حسن اسلام آره‌سندن شمشیر اختلافی قالدیرمق ایچون واصل اولدیغی مسند خلافتدن كف ید ایتدی. امام حسین ظلمك دنیایی قاپلادیغی زمان یتمش كشیله بتون جهانه قارشو رفع رایات ایدرك و جریحه‌لرندن آقان خوناب شهادت ایچنده غوطه‌زن اقدام اوله‌رق شیرخوارینه وارنجه‌یه قدر — امام زین العابدیندن بشقه — كافهٔ اولاد و اقرباسیله برابر حق یولنه فدای جان ایتمك كبی بر همت خداپسندانه ابرازندن كری طورمادی. زبیر و طلحه رضی الله عنهما امارت مؤمنینه وصوللری بر محاربه‌نك ویره‌جكی نتیجه‌یه قالمش ایكن جناب مرتضی‌نك بر قاچ كلمه‌سنی ایشیتمكله نزاعدن كف ید ایده‌جك قدر قبول حق و اختیار انصافده قدرت كوستردیلر. ابو عبیده « رضی الله عنه » حمصی ضبط ایده‌رك اهالیسنك خراجنی آلدقدن صكره الجاآت حربیه ایله اورادن چكلمكه مجبور اولنجه خرستیانلری باشنه جمع ایله « بز شمدی سزك محافظه‌كزه مقتدر اوله‌مایه‌جغز، خراجكزده حقمز قالمادی. » كلام عادلانه‌سیله مال مأخوذی اعاده ایلدی.",
+     "latin": "Zann olunmasın ki İslâm’da mekârim-i ahlâk bu e‘âzım-ı erba‘anın mahsûsâtındandır. Ekâbir-i ashâbdan hangisinin secâyâ-yı ‘âliyesi tasavvur olunsa aralarında ancak yıldızların ziyâsında olan fark kadar tefâvüt görülebilir. Cenâb-ı Hasan İslâm arasından şemşîr-i ihtilâfı kaldırmak içün vâsıl olduğu mesned-i hilâfetden keff-i yed etdi. İmâm Hüseyin zulmün dünyâyı kapladığı zamân yetmiş kişiyle bütün cihâna karşu ref‘-i râyât ederek ve cerîhalarından akan hûnâb-ı şehâdet içinde gavta-zen-i ikdâm olarak şîrhârına varıncaya kadar, İmâm Zeynü’l-‘âbidîn’den başka, kâffe-i evlâd ve akrabâsıyla berâber hak yoluna fedâ-yı cân etmek gibi bir himmet-i Hudâ-pesendâne ibrâzından geri durmadı. Zübeyr ve Talha (radıya’llâhu ‘anhümâ) imâret-i mü’minîne vusûlleri bir muhârebenin vereceği netîceye kalmış iken Cenâb-ı Murtazâ’nın birkaç kelimesini işitmekle nizâ‘dan keff-i yed edecek kadar kabûl-i hak ve ihtiyâr-ı insâfda kudret gösterdiler. Ebû ‘Ubeyde (radıya’llâhu ‘anh) Hıms’ı zabt ederek ahâlîsinin harâcını aldıkdan sonra elcâ’ât-ı harbiyye ile oradan çekilmeğe mecbûr olunca Hıristiyanları başına cem‘ ile “Biz şimdi sizin muhâfazanıza muktedir olamayacağız, harâcınızda hakkımız kalmadı” kelâm-ı ‘âdilânesiyle mâl-i me’hûzu i‘âde eyledi."
+    },
+    {
+     "s": "340",
+     "ota": "عبد الرحمن ابن عوف « رضی الله عنه » جناب فاروقك خلافتی كندیلرینه وصیت ایتدیكی التی اصحاب شورادن ایكن مذاكره باشلار باشلاماز اك اول كندی نفسنی نامزدلكدن اخراج ایلدی.",
+     "latin": "‘Abdü’r-Rahmân ibn ‘Avf (radıya’llâhu ‘anh) Cenâb-ı Fârûk’un hilâfeti kendilerine vasiyyet etdiği altı ashâb-ı şûrâdan iken müzâkere başlar başlamaz en evvel kendi nefsini nâmzedlikden ihrâc eyledi."
+    },
+    {
+     "s": "340",
+     "ota": "سعد بن ابی وقاص و سعید بن زید عشرهٔ مبشره‌دن بولندقدن بشقه بری دولت كسرایی دست قهرمانه‌سیله زیر و زبر ایدن و دیكری روم اوزرینه اولان غزالرده وجودی بر اعانهٔ آسمانی حكمنده طوتیلان اجل مجاهدیندن ایكن بولندقلری عرش اعلای قربیته وجودلرینك دكل، نظرلرینك بیله اتصالی قابل اولمایانلر خلافت و امارت دعواسنه دوشدكلری زمان علائق دنیویه‌یه بر لطمهٔ تحقیر اوردیلر، لیاقت قدسیه‌لرینی خاطره بیله كتورمیه‌رك كوشهٔ انزوایی بیك سریر حكومته ترجیح ایتدیلر،",
+     "latin": "Sa‘d bin Ebî Vakkās ve Sa‘îd bin Zeyd ‘Aşere-i mübeşşere’den bulundukdan başka biri devlet-i Kisrâ’yı dest-i kahramânesiyle zîr ü zeber eden ve diğeri Rûm üzerine olan gazâlarda vücûdu bir i‘âne-i âsumânî hükmünde tutulan ecell-i mücâhidînden iken bulundukları ‘arş-ı a‘lâ-yı kurbiyyete vücûdlarının değil, nazarlarının bile ittisâli kābil olmayanlar hilâfet ve imâret da‘vâsına düşdükleri zamân ‘alâ’ik-ı dünyeviyyeye bir latma-i tahkīr urdular, liyâkat-i kudsiyyelerini hâtıra bile getirmeyerek köşe-i inzivâyı bin serîr-i hükûmete tercîh etdiler.",
+     "not": "Cümle kitapta virgülle bitiyor; s. 341 yeni paragrafla başlıyor."
+    },
+    {
+     "s": "341",
+     "ota": "خالد بن ولید « رضی الله عنه » دها زمان نبویده مأمور اولدیغی غزالره شیخین حضراتنی معیتده كتورمش و خلافت جناب صدیقیده عرب و عجم و رومه قارشو احراز ایتدیكی یوزلرجه غلبات عظیمه ایله عادتا جهانگیرلكه بر استعداد كامل كوسترمش ایكن لشكر اسلامك امارتندن منفصل اولدی، بالافتخار نفرلكی قبول ایلدی.",
+     "latin": "Hâlid bin Velîd (radıya’llâhu ‘anh) daha zamân-ı Nebevî’de me’mûr olduğu gazâlara Şeyhayn Hazerâtı’nı ma‘iyyetde götürmüş ve hilâfet-i Cenâb-ı Sıddîkī’de ‘Arab ve ‘Acem ve Rûm’a karşu ihrâz etdiği yüzlerce galebât-ı ‘azîme ile ‘âdetâ cihângîrliğe bir isti‘dâd-ı kâmil göstermiş iken leşker-i İslâm’ın imâretinden munfasıl oldu, bi’l-iftihâr neferliği kabûl eyledi.",
+     "not": "\"Şeyhayn\": Hz. Ebû Bekir ile Hz. Ömer."
+    },
+    {
+     "s": "341",
+     "ota": "بو مشاهیر جلیل القدر شویله طورسون، عنوان مفخرتلری او قدر معروف اولمایان اصحاب و تابعیندن او قدر مروتلر، متانتلر صادر اولمشدركه دوشونلدكجه عقله حیرت ویریر. « واقدی » ده مسطوردركه مصرك فتحنه مأمور اولان اسلام اردوسی اثنای عزیمتده بر ساحله اینر. غزات موحدین ایكندی نمازینه بدأ ایدرلر. او صره‌ده قرهٔیه بر كمی چارپار، ایچنده بعض اسلام یولجیلری بولنور. ساقه‌ده محافظه‌یه براقیلانلر بیچاره‌لرك امدادینه شتاب ایدرلر. او حالده ایسه كمینده بولنان بر دشمن اردوسی انتهاز فرصتله مجاهدین نمازك اوچنجی ركعتنی دها اتمام ایتمدن اوزرلرینه هجومه باشلارلر، آرقه‌ده بولنان صف همان بتون بتون تلف اولور، سائر صفلرده یدی سكز یرندن یاره‌لنمش مردلر بولنور. ینه بر قوجه اردو ایچنده فرد واحد نمازینی بوزماز، دردنجی ركعتی حضور قلب ایله اتمام ایتدكدن صكره سلاحه صاریلیرلر، دشمنی قهر و پریشان ایدرلر.",
+     "latin": "Bu meşâhîr-i celîlü’l-kadr şöyle dursun, ‘unvân-ı mefharetleri o kadar ma‘rûf olmayan ashâb ve tâbi‘înden o kadar mürüvvetler, metânetler sâdır olmuşdur ki düşünüldükçe ‘akla hayret verir. “Vâkıdî”de mestûrdur ki Mısır’ın fethine me’mûr olan İslâm ordusu esnâ-yı ‘azîmetde bir sâhile iner. Guzât-ı muvahhidîn ikindi namazına bed’ ederler. O sırada karaya bir gemi çarpar, içinde ba‘zı İslâm yolcuları bulunur. Sâkada muhâfazaya bırakılanlar bîçârelerin imdâdına şitâb ederler. O hâlde ise kemînde bulunan bir düşman ordusu intihâz-ı fırsatla mücâhidîn namazın üçüncü rek‘atini daha itmâm etmeden üzerlerine hücûma başlarlar, arkada bulunan saf hemen büsbütün telef olur, sâ’ir saflarda yedi sekiz yerinden yaralanmış merdler bulunur. Yine koca ordu içinde ferd-i vâhid namazını bozmaz, dördüncü rek‘ati huzûr-ı kalb ile itmâm etdikden sonra silâha sarılırlar, düşmanı kahr u perîşân ederler.",
+     "belirsiz": [
+      "قرهٔیه"
+     ]
+    },
+    {
+     "s": "341-342",
+     "ota": "محاضراتده مشهوردركه بر الشام غزواتنك برنده مجاهدیندن بر صاحب مروت مجروحینه صو طاشیر. ایچلرنده بر بیلدیكنه تصادف ایدر. صویی ویره‌جكی زمان دیكر بر مجروح آه ایلر. بونك اوزرینه بیلدیكی مجروح صویی الیله رد ایلیه‌رك آه ایدنه كتورمسنه اشارت ایدر. صو اكا كیدنجه دیكر بر مجروحك « واعطشاه » دیه فریادی ایشیدیلیر، بو ده اكا بارداغی كوندریر. صویی كتیرن ذات او اوچنجی مجروحی شهید اولمش بولور. ایكنجی مجروحك یاننه كلیر، باقاركه او ده وفات ایتمش؛ اندن صكره بیلدیكنه شتاب ایدر، كورركه او ده ارتحال ایلمش! او حیاتندن بر رمق قالمش ایكن حالنجه آب حیاتدن قیمتدار اولان بر ایچم صویی كندی ایچوب ده اخوانی عطشان براقمغه كوكلی قائل اولمیان مروتمندان الهی زماننده بتون ممالك اسلامیه یار و اغیاره كشاده بر مهمانخانهٔ عاطفت ایدی. اسخیا بولنوردیكه بیلده بر قاچ كره یوز بیك آلتونه مالك اولور، ینه اخشام محتاج قالیردی.",
+     "latin": "Muhâdarâtda meşhûrdur ki Berrü’ş-Şâm gazvelerinin birinde mücâhidînden bir sâhib-i mürüvvet mecrûhîne su taşır. İçlerinde bir bildiğine tesâdüf eder. Suyu vereceği zamân diğer bir mecrûh âh eyler. Bunun üzerine bildiği mecrûh suyu eliyle redd eyleyerek âh edene götürmesine işâret eder. Su ana gidince diğer bir mecrûhun “Vâ ‘atşâh!” diye feryâdı işidilir, bu da ana bardağı gönderir. Suyu getiren zât o üçüncü mecrûhu şehîd olmuş bulur. İkinci mecrûhun yanına gelir, bakar ki o da vefât etmiş; andan sonra bildiğine şitâb eder, görür ki o da irtihâl eylemiş! O, hayâtından bir ramak kalmış iken hâlince âb-ı hayâtdan kıymetdâr olan bir içim suyu kendi içip de ihvânını ‘atşân bırakmağa gönlü kā’il olmayan mürüvvetmendân-ı İlâhî zamânında bütün memâlik-i İslâmiyye yâr u ağyâra güşâde bir mihmânhâne-i ‘âtıfet idi. Ashiyâ bulunurdu ki yılda birkaç kere yüz bin altuna mâlik olur, yine akşam muhtâc kalırdı.",
+     "not": "\"بیلده\" yazımı \"yılda\" diye okundu.",
+     "belirsiz": [
+      "بیلده"
+     ]
+    },
+    {
+     "s": "342",
+     "ota": "بو مشرب فتوت یالكز مردان مؤمنینه منحصر ایدی ظن اولنماسین: مخدرات اسلام دخی ازواج و اخوانیله هم قدر و هم حال ایدیلر. یرموكده بولنان نسوان « خوله بنت الازور » ریاستنده كندیلرینه مخصوص بر فرقه تشكیل ایتدیلر، بر طرفدن: « نحن بنات طارق / تمشی علی التمادق / ان تقبلوا تعانق / او تدبروا تفارق / فراق غیر وامق » رجزیله دشمنه شیرانه حمله‌لر ایدر و بر طرفدن متاعب حرب ایله روگردان اولان مجاهدینك اوكنه طوره‌رق عودتنی یاننه وارلماز بر حریم حكمنه كتیریرلردی. بعض غزاتك « یرموكده قادینلردن كوردیكمز تضییق دشمندن چكمدك » دیدیكی تاریخلرده مشهوردر.",
+     "latin": "Bu meşreb-i fütüvvet yalnız merdân-ı mü’minîne munhasır idi zann olunmasın: muhadderât-ı İslâm dahi ezvâc ve ihvânıyla hem-kadr ve hem-hâl idiler. Yermük’de bulunan nisvân “Havle bint el-Ezver” riyâsetinde kendilerine mahsûs bir fırka teşkîl etdiler, bir tarafdan [“Nahnu benâtu Târık / temşî ‘ale’n-nemârık / in tukbilû nu‘ânık / ev tüdbirû nüfârık / firâka gayri vâmık”] receziyle düşmana şîrâne hamleler eder ve bir tarafdan metâ‘ib-i harb ile rû-gerdân olan mücâhidînin önüne durarak ‘avdetini yanına varılmaz bir harîm hükmüne getirirlerdi. Ba‘zı guzâtın “Yermük’de kadınlardan gördüğümüz tazyîki düşmandan çekmedik” dediği târîhlerde meşhûrdur.",
+     "not": "Arapça recez: \"Biz Târık'ın (sabah yıldızının) kızlarıyız, yastıklar üzerinde yürürüz. Gelirseniz kucaklarız, dönerseniz ayrılırız; sevmeyenin ayrılığıyla.\" Kitapta \"التمادق\" diye basılmış; rivayette \"النمارق\". Okunuş rivayetteki biçime göredir.",
+     "belirsiz": [
+      "التمادق"
+     ]
+    },
+    {
+     "s": "343",
+     "ota": "حتی قبل الاسلام جكرخوارلقله مشهور اولان « هند » بیله او محاربه‌ده زوجی ابو سفیانك مقابلهٔ عدودن یوز چویردیكنی كورنجه رهگذارینه شتاب ایدرك و آتنك دیزكیننه صاریله‌رق « عرضنی بوراده براقوب ده نره‌یه قاچیورسین؟ اسلام ایله محاربه‌یه كیتدیكك زمانلر بویله خیانتمی ایدردك؟ » كبی عصبیت انسانیه و حمیت مذهبیه‌سنه طوقونه‌جق بر طاقم تشجیعات ایله ینه میدان كارزاره چویرمشدی.",
+     "latin": "Hattâ kable’l-İslâm ciğerhârlıkla meşhûr olan “Hind” bile o muhârebede zevci Ebû Süfyân’ın mukābele-i ‘adüvden yüz çevirdiğini görünce rehgüzârına şitâb ederek ve atının dizginine sarılarak “‘Irzını burada bırakıp da nereye kaçıyorsun? İslâm ile muhârebeye gitdiğin zamânlar böyle hıyânet mi ederdin?” gibi ‘asabiyyet-i insâniyye ve hamiyyet-i mezhebiyyesine dokunacak bir takım teşcî‘ât ile yine meydân-ı kârzâra çevirmişdi."
+    },
+    {
+     "s": "343",
+     "ota": "بو خصائل عالیه یالكز اصحاب ایله قائم دكل، صكره‌دن كلن اشراف اسلامه دخی شامل ایدی. واقعا متأخرین حسناتك كثرت و علویتنجه بو درجه‌لره صعود ایده‌مدیلر. آنجق حق و عدل یولنه جلاد اوكنده، زندان ایچنده، طیاق آلتنده، شهید اولان ائمه‌نك، مجتهدینك، علمانك، صلحانك، اشرافك، اكابرك هر برندن بر بر وقعه نقل اولنمق ایستنلسه قاموس قدر بر كتاب وجوده كلیر!",
+     "latin": "Bu hasâ’il-i ‘âliye yalnız ashâb ile kā’im değil, sonradan gelen eşrâf-ı İslâm’a dahi şâmil idi. Vâkı‘â müte’ahhirîn hasenâtın kesret ve ‘ulviyyetince bu derecelere su‘ûd edemediler. Ancak hak ve ‘adl yoluna cellâd önünde, zindân içinde, dayak altında şehîd olan e’immenin, müctehidînin, ‘ulemânın, sulehânın, eşrâfın, ekâbirin her birinden birer vak‘a nakl olunmak istenilse Kāmûs kadar bir kitâb vücûda gelir!"
+    },
+    {
+     "s": "343-344",
+     "ota": "قدمای اسلام ظلم علیهنده ایكی یوز بیكدن زیاده شهید ویردیلر. اویله شهیدلركه بازوی جلادتلرینك قوتی اللرینه بند ایدیلن زنجیر تعدی‌یی آشندیرر و خون حمیتلرینك حرارتی كردنلرینه حواله اولنان شمشیر ظلمی اریدیردی! دیانت و جهاد و حق و عدله مصروف اولان جهتلرینك بالاده بر قاچ مثالی كوستریلن بو مكارم و فضائلك فیضی اك حكمسز عد اولنان مسائل عادیه‌ده دخی جاری ایدی.",
+     "latin": "Kudemâ-yı İslâm zulm ‘aleyhinde iki yüz binden ziyâde şehîd verdiler. Öyle şehîdler ki bâzû-yı celâdetlerinin kuvveti ellerine bend edilen zencîr-i ta‘addîyi aşındırır ve hûn-ı hamiyyetlerinin harâreti gerdenlerine havâle olunan şemşîr-i zulmü eridirdi! Diyânet ve cihâd ve hak ve ‘adle masrûf olan cihetlerinin bâlâda birkaç misâli gösterilen bu mekârim ve fezâ’ilin feyzi en hükümsüz ‘add olunan mesâ’il-i ‘âdiyyede dahi câri idi."
+    },
+    {
+     "s": "344",
+     "ota": "كتب اخلاقده موجود اولان حكایاتدندركه وقتیله اسكندریه‌ده اسلامك بر مسجدی یانار. وقعه خرستیانلردن بیلنیر؛ بر قاچ دلیقانلی بر یره طوپلانیرلر، انتقاماً خرستیانلر تصرفنده بولنان بر خانی احراق ایدرلر. والی بو جنحه‌نك فاعللرینی میدانه چیقاراماز؛ كندی ایسه ظلمه‌دن بر شی اولدیغندن مملكتده غیرت و شجاعتله معروف نه قدر كنج وار ایسه بر یره جمع ایدر، اوفاق اوفاق كاغدلرك كیمنه قتل، كیمنه قطع ید، كیمنه عفو یازار، طوتدیغی آدملر بیننده قرعه آتار. هر كس قرعه‌سنه اصابت ایدن جزایه منتظر ایكن صف آره‌سنده یان یانه تصادف ایدن ایكی كنج آدمك بری كاغدینه باقوب قتل یازلمش اولدیغنی كورنجه مأیوسانه بر آه ایده‌رك « اولدیكمه تأسف ایتمم، بر اختیار والده‌م وار، اكا كیم باقه‌جق؟ » دیردیمز یاننده‌كی دلیقانلی « برادر، بنم قرعه‌مه عفو تصادف ایتمش، دنیاده كیمسه‌م ده یوق، كل كاغدلری دكیشه‌لم » دیر! بریكی بو قدر اهمیتلی فداكارلغی قبولده تعذر ایدر، آره‌لرنده جریان ایدن محاوره‌یی اطرافدن ایشیدنلرك كوكوللرنده مركوز اولان فداكارلق میدانه چیقار: كیمی بیلدیكنك، كیمی بیلمدیكنك یولنه بذل جان داعیه‌سنده هر كس بر بریله مسابقته قیام ایدرلر. بو هنگامهٔ خردفرسا والی اولان ظالمك بیله قلب سنكینی اریدیر. او جوانمردانك جمله‌سنی بردن بولندقلری مهلكه‌دن آزاد ایدرلر.",
+     "latin": "Kütüb-i ahlâkda mevcûd olan hikâyâtdandır ki vaktiyle İskenderiyye’de İslâm’ın bir mescidi yanar. Vak‘a Hıristiyanlardan bilinir; birkaç delikanlı bir yere toplanırlar, intikāmen Hıristiyanlar tasarrufunda bulunan bir hânı ihrâk ederler. Vâlî bu cünhanın fâ‘illerini meydâna çıkaramaz; kendi ise zalemeden bir şey olduğundan memleketde gayret ve şecâ‘atle ma‘rûf ne kadar genç var ise bir yere cem‘ eder, ufak ufak kâğıdların kimine katl, kimine kat‘-ı yed, kimine ‘afv yazar, tutduğu âdemler beyninde kur‘a atar. Her kes kur‘asına isâbet eden cezâya muntazır iken saf arasında yan yana tesâdüf eden iki genç âdemin biri kâğıdına bakıp katl yazılmış olduğunu görünce me’yûsâne bir âh ederek “Öldüğüme te’essüf etmem, bir ihtiyâr vâlidem var, ana kim bakacak?” der demez yanındaki delikanlı “Birâder, benim kur‘ama ‘afv tesâdüf etmiş, dünyâda kimsem de yok, gel kâğıdları değişelim” der! Birinci bu kadar ehemmiyetli fedâkârlığı kabûlde te‘azzür eder, aralarında cereyân eden muhâvereyi etrâfdan işidenlerin gönüllerinde merkûz olan fedâkârlık meydâna çıkar: kimi bildiğinin, kimi bilmediğinin yoluna bezl-i cân dâ‘iyesinde her kes birbiriyle müsâbakate kıyâm ederler. Bu hengâme-i hıred-fersâ vâlî olan zâlimin bile kalb-i sengînini eridir. O cüvânmerdânın cümlesini birden bulundukları mehlikeden âzâd ederler.",
+     "not": "\"دیردیمز\" \"der demez\" diye okundu; son cümledeki \"ایدرلر\" kitapta çoğul.",
+     "belirsiz": [
+      "دیردیمز"
+     ]
+    },
+    {
+     "s": "345",
+     "ota": "افراد شویله طورسون، تربیهٔ تحكم و ملكات تغلبله متصف اولان حكام و امرا بیننده بیله اصحاب فضیلت كوریلوردیكه حاللری حمیت فرقه‌لرینك اك نامدار اولان مروتمندانه غبطه‌بخش اولوردی.",
+     "latin": "Efrâd şöyle dursun, terbiye-i tahakküm ve melekât-ı tagallüble muttasıf olan hükkâm ve ümerâ beyninde bile ashâb-ı fazîlet görülürdü ki hâlleri hamiyyet fırkalarının en nâmdâr olan mürüvvetmendâna gıbta-bahş olurdu."
+    },
+    {
+     "s": "345",
+     "ota": "معاویهٔ ثانی هوسات شباب و امراض نفسانیه‌نك اك قوتلی زماننده آلدیغی سوء تربیه‌نك بتون بتون خلافنی اظهار ایدرك واصل اولدیغی مسند خلافتی بالاستحقاق حاصل اولمدیغی ایچون دنیاده هیچ مثلی كورلمامش بر انصاف ایله ترك و رد ایلدی.",
+     "latin": "Mu‘âviye-i Sânî hevesât-ı şebâb ve emrâz-ı nefsâniyyenin en kuvvetli zamânında aldığı sû’-i terbiyenin büsbütün hilâfını izhâr ederek vâsıl olduğu mesned-i hilâfeti bi’l-istihkāk hâsıl olmadığı içün dünyâda hiç misli görülmemiş bir insâf ile terk ü redd eyledi."
+    },
+    {
+     "s": "345",
+     "ota": "تاریخلره دقت اولندیغی حالده اوائل اسلامده خلافته طالب بر كشی كوریلورسه حكومت آیاغنه كلدیكی حالده رد ایتمش هیچ اولماز ایسه اون ذاته تصادف اولنور.",
+     "latin": "Târîhlere dikkat olunduğu hâlde evâ’il-i İslâm’da hilâfete tâlib bir kişi görülürse hükûmet ayağına geldiği hâlde redd etmiş hiç olmaz ise on zâta tesâdüf olunur."
+    },
+    {
+     "s": "345",
+     "ota": "سلیمان اموی بو قدر اخوانی، اولادینی ترك ایتدی، خلافتی امتك سلامتی ایچون عمر بن عبد العزیزه براقدی.",
+     "latin": "Süleymân-ı Emevî bu kadar ihvânını, evlâdını terk etdi, hilâfeti ümmetin selâmeti içün ‘Ömer bin ‘Abdü’l-‘Azîz’e bırakdı."
+    },
+    {
+     "s": "345",
+     "ota": "عمر بن عبد العزیز او بار امانتك كندینه تحمیل اولنمامسی ایچون بلكه بر حریصك تحصیل سلطنته صرف ایده‌جكی همتلردن زیاده بذل اقدام ایلدی. عاقبت اهل بیعتك اصراریله مقام خلافته كلنجه زوجه‌سنك حلیاتنه قدر هر نه موجودی وار ایسه بیت الماله كوندردی. دنیاده بر قات اثوابدن بشقه بر شیئه مالك دكل ایدی. سند و بربرستان اهالیسنك یاریسی دینك شرفنی آنك عدالتندن استدلال ایله قبول اسلام ایتدیلر. هر بری بر فكر و اعتقاد ایله حال اختلالده بولنان التمش التمش بش قدر فرقهٔ مخالفه صیت انصافنی ایشیده‌رك علی العموم ترك سلاح ایلدیلر.",
+     "latin": "‘Ömer bin ‘Abdü’l-‘Azîz o bâr-ı emânetin kendine tahmîl olunmaması içün belki bir harîsin tahsîl-i saltanata sarf edeceği himmetlerden ziyâde bezl-i ikdâm eyledi. ‘Âkıbet ehl-i bey‘atin ısrârıyla makām-ı hilâfete gelince zevcesinin huliyyâtına kadar her ne mevcûdu var ise Beytü’l-mâl’e gönderdi. Dünyâda bir kat esvâbdan başka bir şey’e mâlik değil idi. Sind ve Berberistân ahâlîsinin yarısı dînin şerefini anın ‘adâletinden istidlâl ile kabûl-i İslâm etdiler. Her biri bir fikr ü i‘tikād ile hâl-i ihtilâlde bulunan altmış altmış beş kadar fırka-i muhâlife sît-i insâfını işiderek ‘ale’l-‘umûm terk-i silâh eylediler."
+    },
+    {
+     "s": "346",
+     "ota": "نهایت كندینی بر كوله تسمیم ایلدی، خائنی طوتدیلر، بالین موتنه كتیردیلر. اختیار ایتدیكی جنایتك سببنی سؤال ایدنجه كوله غرضكارلرك كندینی بیك آلتون ایله اطماع ایتدكلرینی سویلدی. خلیفه پاره‌یی كتیرتدی، بیت الماله كوندردی. كوله حقنده ایسه « هایدی بورادن كیت، شاید وفاتمدن صكره سنی قصاصاً اعدام ایدرلر » قولیله حضورندن طرد ایتمكدن بشقه بر معامله ایلمدی. مسلمه بن عبد الملك اوتوز سنه‌دن زیاده عساكر اسلامیه‌نك امارتنده بولندی، روم و اتراك قارشوسنده بر چوق محاربه قازانه‌رق، بر قاچ كره غالبانه بحر خزر اطرافنی طولاشه‌رق سلطنت امویه‌نك خارجاً تأمین بقاسنه سبب مستقل اولدی؛ عساكرك كافه‌سی زیر اداره‌سنده ایكن بر قاچ كره خلافتده تبدل وقوع بولدی، هیچ بر وقت اطاعت و بولندیغی حال ایله قناعتدن خارجه چیقمادی. حالبوكه نه وقت ایستمش اولسه‌یدی كندی ایچون خلافتی احراز ایتمك اسهل امور ایدی.",
+     "latin": "Nihâyet kendini bir köle tesmîm eyledi, hâ’ini tutdular, bâlîn-i mevtine getirdiler. İhtiyâr etdiği cinâyetin sebebini su’âl edince köle garazkârların kendini bin altun ile itmâ‘ etdiklerini söyledi. Halîfe pâreyi getirtdi, Beytü’l-mâl’e gönderdi. Köle hakkında ise “Haydi buradan git, şâyed vefâtımdan sonra seni kısâsen i‘dâm ederler” kavliyle huzûrundan tard etmekden başka bir mu‘âmele eylemedi. Mesleme bin ‘Abdü’l-Melik otuz seneden ziyâde ‘asâkir-i İslâmiyye’nin imâretinde bulundu, Rûm ve Etrâk karşusunda birçok muhârebe kazanarak, birkaç kere gālibâne Bahr-i Hazer etrâfını dolaşarak saltanat-ı Emeviyye’nin hâricen te’mîn-i bekāsına sebeb-i müstakil oldu; ‘asâkirin kâffesi zîr-i idâresinde iken birkaç kere hilâfetde tebeddül vukū‘ buldu, hiçbir vakit itâ‘at ve bulunduğu hâl ile kanâ‘atden hârice çıkmadı. Hâlbuki ne vakit istemiş olsaydı kendi içün hilâfeti ihrâz etmek eshel-i umûr idi.",
+     "not": "s. 345'teki Ömer bin Abdülaziz paragrafının devamı. \"Tesmîm\": zehirleme."
+    },
+    {
+     "s": "346",
+     "ota": "بنی امیه خاندان سلطنتی اشرافندن اندلس قطعه‌سنك فاتح ثانیسی حكمنده اولان المظفر نوبت خلافت كندینه كلمش ایكن طیب خاطرله سریر سلطنتی برادرزاده‌سی اولان عبد الرحمن ثالثه ترك ایتدی، كندی‌ده آنك خدمتنده بولندی.",
+     "latin": "Benî Ümeyye hânedân-ı saltanatı eşrâfından Endülüs kıt‘asının fâtih-i sânîsi hükmünde olan el-Muzaffer nevbet-i hilâfet kendine gelmiş iken tîb-i hâtırla serîr-i saltanatı birâder-zâdesi olan ‘Abdü’r-Rahmân-ı Sâlis’e terk etdi, kendi de anın hidmetinde bulundu."
+    },
+    {
+     "s": "346-347",
+     "ota": "موسی بن نصیركه طرابلس غربدن شمالاً اسپانیانك منتهاسنه و جنوباً قناریه اطه‌لری پیشگاهنه قدر ممتد اولان ممالك وسیعه‌نك فاتح صحیحی و حاكم مطلقی ایدی، خلیفه طرفندن بعض خصملرك القاآتیله تحقیراً عزل ایدیله‌رك شامه كتیرلدی، حتی اندلس والیسی بولنان مخدومی عبد العزیز دخی اعدام ایتدیرلمش و بر معتاد رأس مقطوعی مركز خلافته جلب ایتدیرلمشیدی. خلیفه موسی بن نصیری چاغردی، اوغلنك باشنی ابراز ایلدی. او قهرمان شیردل « امیر المؤمنین ایشلدیكك خیر دكلدر: زاهد و مجاهد بر آدمی بغیر حق اتلاف ایتدیرمشسك. » سوزندن بشقه بر كلمه تفوه ایتمدی. حضور خلیفه‌دن چیقنجه بعض مقربلری كندینی عصیانه تشویق ایتدیلر، « و الله افریقاده بر قاچ یوز بیك عسكرم و ایچلرنده سكسان بیك آزادلی كوله‌م واردركه سرورمله مسرور اولورلر، غضبمله غضبلنورلر فقط موسی ایچون عصیانه سبب اولمق احتمالك خارجنده‌در. » جوابنی آلدیلر.",
+     "latin": "Mûsâ bin Nusayr ki Trablusgarb’dan şimâlen İspanya’nın müntehâsına ve cenûben Kanarya adaları pîşgâhına kadar mümted olan memâlik-i vesî‘anın fâtih-i sahîhi ve hâkim-i mutlakı idi, halîfe tarafından ba‘zı hasımların ilkā’âtıyla tahkīren ‘azl edilerek Şâm’a getirildi, hattâ Endülüs vâlîsi bulunan mahdûmu ‘Abdü’l-‘Azîz dahi i‘dâm etdirilmiş ve bir mu‘tâd re’s-i maktû‘u merkez-i hilâfete celb etdirilmiş idi. Halîfe Mûsâ bin Nusayr’ı çağırdı, oğlunun başını ibrâz eyledi. O kahramân-ı şîrdil “Emîrü’l-mü’minîn, işlediğin hayr değildir: zâhid ve mücâhid bir âdemi bi-gayri hakkın itlâf etdirmişsin” sözünden başka bir kelime tefevvüh etmedi. Huzûr-ı halîfeden çıkınca ba‘zı mukarrebleri kendini ‘isyâna teşvîk etdiler, “Va’llâhi Afrika’da birkaç yüz bin ‘askerim ve içlerinde seksen bin âzâdlı kölem vardır ki sürûrumla mesrûr olurlar, gazabımla gazablanırlar, fakat Mûsâ içün ‘isyâna sebeb olmak ihtimâlin hâricindedir” cevâbını aldılar.",
+     "not": "\"بر معتاد رأس مقطوعی\" ifadesi kitapta böyle; \"mu‘tâd\" kelimesinin buradaki anlamı açık değil.",
+     "belirsiz": [
+      "معتاد"
+     ]
+    },
+    {
+     "s": "347",
+     "ota": "سندكی قوجه بر ملك عظیمك فاتحی اولان محمد بن القاسم یكرمی درت یكرمی بش یاشنده ایكن غدارانه بیك درلو اذیتله اعدام ایدیلدی نه اشكنجه آلتنده، نه ده جلاد اوكنده حیاتنه، اقبالنه ذره قدر تحسر ایلمدی یالكز آره صره: « اضاعونی و ای فتی اضاعوا / لیوم كریهة و سداد ثغر » بیتنی تكرار ایدرك دولت اسلامیه‌نك كندی كبی لازم الوجود بر عسكردن محروم اولدیغنه بیان اسف ایدردی.",
+     "latin": "Sind’deki koca bir mülk-i ‘azîmin fâtihi olan Muhammed bin el-Kāsım yirmi dört yirmi beş yaşında iken gaddârâne bin dürlü ezâ ile i‘dâm edildi; ne işkence altında, ne de cellâd önünde hayâtına, ikbâline zerre kadar tahassür eylemedi, yalnız ara sıra [“Edâ‘ûnî ve eyye fetâ edâ‘û / li-yevmi kerîhetin ve sidâdi sagr”] beytini tekrâr ederek devlet-i İslâmiyye’nin kendi gibi lâzımü’l-vücûd bir ‘askerden mahrûm olduğuna beyân-ı esef ederdi.",
+     "not": "Kitapta \"اذا عونی ... سفر\" gibi basılmış; doğrusu \"اضاعونی ... ثغر\" (\"Beni zayi ettiler; zor günde ve sınır boyunu korumada nasıl bir yiğidi zayi ettiler\"). Metin doğru biçimiyle yazıldı."
+    },
+    {
+     "s": "347-348",
+     "ota": "بویله كافهٔ امراض نفسانیه‌سنی بر مجاهدهٔ كاملانه ایله قهر ایدرك سراپا بر مجسم مروت كسلمش هر صنفدن بیكلرجه، میلیونلرجه اصحاب فضل و جلادتك بر ملتده و بر عصرده اجتماعنه تاریخلردن بشقه بر مثال كوسترلسون ده اندن صكره تربیهٔ اسلامیه‌یه تعرض اولنسون.",
+     "latin": "Böyle kâffe-i emrâz-ı nefsâniyyesini bir mücâhede-i kâmilâne ile kahr ederek serâpâ bir mücessem mürüvvet kesilmiş her sınıfdan binlerce, milyonlarca ashâb-ı fazl u celâdetin bir milletde ve bir ‘asırda ictimâ‘ına târîhlerden başka bir misâl gösterilsün de andan sonra terbiye-i İslâmiyye’ye ta‘arruz olunsun."
+    },
+    {
+     "s": "348",
+     "ota": "ارتحال پیغمبریدن تا حضرت ذی النورینك شهادتنه قدر یوز اللی میلیونه بالغ اولان اسلام آره‌سنده بر دفعه قتل نفس جنایتی وقوع بولمامشدر. اویله بر جنكاورلك زماننده مشرقده، مغربده نه قدر جنس وار ایسه همان بر نسبتندن مركب اولان اقوام اسلامیه‌نك بر كره بو تربیتنه دقت اولنسون ده اندن صكره اسلامیته مرجح بر مذهب اخلاق تحری اولنسون، یوقسه بر طرفدن حالا بورالرك اخلاقی اوروپایه نسبتله دها آز بوزولمش اولدیغی اعتراف اولنوب طورور ایكن بر طرفدن دخی تربیت اسلامیه‌یی ناقص عد ایلمك بو اعتقادده بولنانلرك تمیزسزلكندن ویا غرضكارلغندن بشقه بر شی اثبات ایده‌مز.",
+     "latin": "İrtihâl-i Peygamberî’den tâ Hazret-i Zi’n-nûreyn’in şehâdetine kadar yüz elli milyona bâliğ olan İslâm arasında bir def‘a katl-i nefs cinâyeti vukū‘ bulmamışdır. Öyle bir cenkâverlik zamânında meşrikde, mağribde ne kadar cins var ise hemen bir nisbetinden mürekkeb olan akvâm-ı İslâmiyye’nin bir kere bu terbiyetine dikkat olunsun da andan sonra İslâmiyet’e müreccah bir mezheb-i ahlâk taharrî olunsun, yoksa bir tarafdan hâlâ buraların ahlâkı Avrupa’ya nisbetle daha az bozulmuş olduğu i‘tirâf olunup durur iken bir tarafdan dahi terbiyet-i İslâmiyye’yi nâkıs ‘add eylemek bu i‘tikādda bulunanların temyîzsizliğinden veyâ garazkârlığından başka bir şey isbât edemez."
+    },
+    {
+     "s": "348",
+     "ota": "[ عبرت ] دن",
+     "latin": "[‘İbret]’den",
+     "not": "Makale Namık Kemal'in İbret gazetesinde yayımlanmıştır. Okuma parçası burada bitiyor."
+    }
+   ]
   }
  ],
  "sozlukBag": {
-  "not": "Sözlük kelimesi → metinde geçtiği biçimler (elle seçildi; eş yazımlı farklı kelimeler, örneğin او ev/o, ve çok sık geçen بو، شو، سن alınmadı).",
+  "not": "Sözlük kelimesi → metinde geçtiği biçimler (elle seçildi; eş yazımlı farklı kelimeler, örneğin او ev/o, اون on/un, عالم âlem/âlim, ve çok sık geçen بو، شو، سن alınmadı).",
   "kelimeler": {
    "آز": [
     "آز"
@@ -709,18 +1006,12 @@
    "وار": [
     "واركه"
    ],
-   "عالم": [
-    "عالم"
-   ],
    "احوال": [
     "احوال",
     "احوالی"
    ],
    "اللى": [
     "اللی"
-   ],
-   "اون": [
-    "اون"
    ],
    "ايكى": [
     "ایكی"
@@ -782,6 +1073,46 @@
    ],
    "اولدى": [
     "اولدی"
+   ],
+   "اخراج": [
+    "اخراج"
+   ],
+   "اوائل": [
+    "اوائل"
+   ],
+   "حكّام": [
+    "حكام"
+   ],
+   "دائماً": [
+    "دائما"
+   ],
+   "دخول": [
+    "دخول"
+   ],
+   "قتل": [
+    "قتل"
+   ],
+   "محاربه": [
+    "محاربه",
+    "محاربه‌ده",
+    "محاربه‌یه"
+   ],
+   "مسئوليت": [
+    "مسئولیت"
+   ],
+   "والى": [
+    "والی",
+    "والیسی"
+   ],
+   "نهى": [
+    "نهی"
+   ],
+   "ترْك": [
+    "ترك"
+   ],
+   "صو": [
+    "صو",
+    "صویی"
    ]
   }
  }
