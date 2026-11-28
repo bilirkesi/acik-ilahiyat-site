@@ -1,7 +1,7 @@
 {
  "kaynak": "Ali Öztürk, Reyhan Çorak: Osmanlı Türkçesi (İstanbul Üniversitesi AUZEF, İlahiyat Lisans Tamamlama)",
  "kaynakKisa": "Öztürk-Çorak",
- "not": "Arap harfli metin kitaptaki görsellerden okunarak yazıldı. Çeviri yazı kitaptan alındı; köşeli parantezli âyet okunuşları eklendi. Sayfa numaraları kitabın PDF'indeki baskı sayfasıdır.",
+ "not": "Arap harfli metin kitaptaki görsellerden okunarak yazıldı. 10-11. ünitelerde çeviri yazı kitaptan alındı; 12. üniteden itibaren kitapta çeviri yazı yok, okuma Claude'a aittir ve emin olunamayan kelimeler işaretlidir. Köşeli parantezli âyet ve Arapça okunuşları eklendi. Sayfa numaraları kitabın PDF'indeki baskı sayfasıdır.",
  "metinler": [
   {
    "id": "hulasatul-ihlas",
@@ -409,6 +409,222 @@
      "not": "Kitaptaki görseller “سنك منبع” kelimelerinde bitiyor; metnin sonu yalnızca kitabın çeviri yazısında var (s. 290-291)."
     }
    ]
+  },
+  {
+   "id": "tarih-i-din-i-islam",
+   "unite": 12,
+   "baslik": "Târîh-i Dîn-i İslâm",
+   "yazar": "Mahmud Esad (ö. 1918)",
+   "aciklama": "Peygamberimizin nesebi, doğumu, doğum gecesinde görülen alâmetler (Satîh kıssası), sünneti ve isimleri; İslâm tarihinin ilk devrini anlatan ders kitabından.",
+   "sayfalar": "305-316",
+   "ceviri": "claude",
+   "parcalar": [
+    {
+     "s": "305",
+     "ota": "تاریخ دین اسلام",
+     "latin": "Târîh-i Dîn-i İslâm",
+     "baslik": true
+    },
+    {
+     "s": "305",
+     "ota": "بسم الله الرحمن الرحیم",
+     "latin": "Bismi’llâhi’r-rahmâni’r-rahîm"
+    },
+    {
+     "s": "305",
+     "ota": "دور اول — عصر رسول الله صلی الله علیه وسلم",
+     "latin": "Devr-i evvel: ‘Asr-ı Resûlu’llâh sallâ’llâhu ‘aleyhi ve sellem",
+     "baslik": true
+    },
+    {
+     "s": "305",
+     "ota": "۱۷۵. تقسیم مسائل — تاریخ دین اسلامك منقسم اولدیغی ادواردن ( ۱ فقره ) دور اول، عصر رسول الله صلی الله علیه وسلمه عائد و ایكی مقصدی حاویدر. مقصد اول شارع اعظم علیه اكمل التحیات و ازكی التسلیمات افندمز حضرتلرینك سیر جلیله‌لرینی، یعنی زمان ولادت سنیه‌لرندن داربقایه ارتحال بیورمه‌لرینه قدر بالجمله احوال و وقایعی حاكی؛ مقصد ثانی، شریعت جلیلهٔ مصطفویه‌نك ایكی ركن اصلیسی اولان قرآن عظیم الشان ایله سنت سنیه‌دن باحثدر.",
+     "latin": "175. Taksîm-i mesâ’il: Târîh-i Dîn-i İslâm’ın munkasım olduğu edvârdan (1. fıkra) devr-i evvel, ‘asr-ı Resûlu’llâh sallâ’llâhu ‘aleyhi ve sellem’e ‘â’id ve iki maksadı hâvîdir. Maksad-ı evvel Şâri‘-i A‘zam ‘aleyhi ekmelü’t-tahiyyât ve ezke’t-teslîmât Efendimiz Hazretleri’nin siyer-i celîlelerini, ya‘nî zamân-ı vilâdet-i seniyyelerinden dâr-ı bekâya irtihâl buyurmalarına kadar bi’l-cümle ahvâl ve vekāyi‘i hâkî; maksad-ı sânî, şerî‘at-i celîle-i Mustafaviyye’nin iki rükn-i aslîsi olan Kur’ân-ı ‘azîmü’ş-şân ile sünnet-i seniyyeden bâhisdir."
+    },
+    {
+     "s": "305",
+     "ota": "سیر جلیلهٔ احمدیه ایكی قسمه منقسمدر. قسم اول ولادت نبویه‌دن هجرت محمدیه‌یه قدر اللی اوچ سنه‌لك وقایعی حاوی، قسم ثانی هجرت محمدیه‌دن ارتحاللرینه قدر اون سنه‌لك احوالی جامعدر.",
+     "latin": "Siyer-i celîle-i Ahmediyye iki kısma munkasımdır. Kısm-ı evvel vilâdet-i nebeviyyeden hicret-i Muhammediyye’ye kadar elli üç senelik vekāyi‘i hâvî, kısm-ı sânî hicret-i Muhammediyye’den irtihâllerine kadar on senelik ahvâli câmi‘dir."
+    },
+    {
+     "s": "306",
+     "ota": "قسم اول دخی یدی بابدر : باب اول ولادت نبویه‌دن خدیجه ایله ازدواجنه قدر، باب ثانی خدیجه ایله ازدواجندن بعثت مصطفویه‌یه قدر، باب ثالث زمان بعثتدن حبش مهاجرتنه قدر، باب رابع حبش مهاجرتندن عمر ایله حمزه‌نك اسلامنه قدر، باب خامس عمر ایله حمزه‌نك اسلامندن ابو طالب ایله خدیجه‌نك وفاتنه قدر، باب سادس ابو طالب ایله خدیجه‌نك وفاتندن برنجی عقبه بیعتنه قدر، باب سابع برنجی عقبه بیعتندن هجرت مصطفویه‌یه قدر وقوعاتی حاویدر.",
+     "latin": "Kısm-ı evvel dahi yedi bâbdır: Bâb-ı evvel vilâdet-i nebeviyyeden Hadîce ile izdivâcına kadar, bâb-ı sânî Hadîce ile izdivâcından bi‘set-i Mustafaviyye’ye kadar, bâb-ı sâlis zamân-ı bi‘setden Habeş muhâceretine kadar, bâb-ı râbi‘ Habeş muhâceretinden ‘Ömer ile Hamza’nın İslâm’ına kadar, bâb-ı hâmis ‘Ömer ile Hamza’nın İslâm’ından Ebû Tâlib ile Hadîce’nin vefâtına kadar, bâb-ı sâdis Ebû Tâlib ile Hadîce’nin vefâtından birinci ‘Akabe bî‘atine kadar, bâb-ı sâbi‘ birinci ‘Akabe bî‘atinden hicret-i Mustafaviyye’ye kadar vukū‘âtı hâvîdir."
+    },
+    {
+     "s": "307",
+     "ota": "ولادت نبویه‌دن ازدواجنه قدر",
+     "latin": "Vilâdet-i nebeviyyeden izdivâcına kadar",
+     "baslik": true
+    },
+    {
+     "s": "307",
+     "ota": "۱۷۶. نسب طاهر نبوی — فخر كائنات علیه اكمل التحیات افندمز حضرتلری بین العرب اك اصیل و قدیم بر عائله ایچنده ظهور ایتمشدر. سورهٔ توبه‌نك ۱۲۹ نجی آیتنده « لقد جاءكم رسول من انفسكم » قول كریمنك فتح فا ایله اولان قرائتنده بوكا اشارت واردر.",
+     "latin": "176. Neseb-i tâhir-i nebevî: Fahr-i kâ’inât ‘aleyhi ekmelü’t-tahiyyât Efendimiz Hazretleri beyne’l-‘Arab en asîl ve kadîm bir ‘â’ile içinde zuhûr etmişdir. Sûre-i Tevbe’nin 129’uncu âyetinde [Le-kad câ’ekum resûlun min enfesikum] kavl-i kerîminin feth-i fâ ile olan kırâ’atinde buna işâret vardır.",
+     "not": "Çeviri yazı Claude'a ait (kitapta yok). Âyet numarası asıl baskıda 129 yazılı; bugünkü mushaflarda 128. âyettir."
+    },
+    {
+     "s": "307",
+     "ota": "بونی مؤید بر حدیث شریفده دخی « انا انفسكم نسباً وصهراً وحسباً؛ لیس فی آبائی من لدن آدم سفاح، كلنا نكاح » وارد اولمشدركه « بن نسب و صهر و حسب جهتیله سزك انفسكزم؛ آدمدن بری اب و اجدادمده زنادن حاصل اولمش كیمسه اولمیوب جمله‌مز نكاحدن حاصل اولمشز » دیمكدر. بو حدیثی ابن مردویه روایت ایتمشدر.",
+     "latin": "Bunu mü’eyyid bir hadîs-i şerîfde dahi [Ene enfesukum neseben ve sıhran ve hasaben; leyse fî âbâ’î min ledun Âdeme sifâh, kullunâ nikâh] vârid olmuşdur ki “Ben neseb ve sıhr ve haseb cihetiyle sizin enfesinizim; Âdem’den beri âbâ vü ecdâdımda zinâdan hâsıl olmuş kimse olmayıp cümlemiz nikâhdan hâsıl olmuşuz.” demekdir. Bu hadîsi İbn Merdûye rivâyet etmişdir."
+    },
+    {
+     "s": "307",
+     "ota": "دیكر بر حدیث شریفده دخی « لم یلتق ابوای قط علی السفاح. لم یزل الله ینقلنی من الاصلاب الطیبة الی الارحام الطاهرة مصفی مهذبا. لا تتشعب شعبتان الا كنت فی خیرهما » وارد اولمشدركه : « بنم آنام و بابام اصلا سفاح جاهلیت اوزره ملاقی اولمادی. حق تعالی بنی مصفی و مهذب اولدیغم حالده اصلاب طیبه‌دن ارحام طاهره‌یه نقل ایده‌كلمشدر. نه وقت اجدادمدن ایكی قول آیرلسه بن اك شرفلی و خیرلی طرفده بولونوردم » دیمكدر. بو حدیثی ابو نعیم، ابن عباسدن روایت ایتمشدر ( مواهب ).",
+     "latin": "Dîğer bir hadîs-i şerîfde dahi [Lem yeltekı ebevâye kattu ‘ale’s-sifâh. Lem yezeli’llâhu yenkulunî mine’l-aslâbi’t-tayyibeti ile’l-erhâmi’t-tâhirati musaffen muhezzeben. Lâ teteşa‘‘abu şu‘betâni illâ kuntu fî hayrihimâ] vârid olmuşdur ki: “Benim anam ve babam aslâ sifâh-ı câhiliyyet üzere mülâkī olmadı. Hak Te‘âlâ beni musaffâ ve mühezzeb olduğum hâlde aslâb-ı tayyibeden erhâm-ı tâhireye nakl edegelmişdir. Ne vakit ecdâdımdan iki kol ayrılsa ben en şerefli ve hayırlı tarafda bulunurdum.” demekdir. Bu hadîsi Ebû Nu‘aym, İbn ‘Abbâs’dan rivâyet etmişdir (Mevâhib)."
+    },
+    {
+     "s": "307",
+     "ota": "عم النبی عباس بن عبد المطلب دخی حضرت پیغمبرك مدح و ثناسی حقنده انشاد ایتدیكی بر قصیده‌ده شویله سویلیور :",
+     "latin": "‘Ammü’n-Nebî ‘Abbâs bin ‘Abdi’l-Muttalib dahi Hazret-i Peygamber’in medh ü senâsı hakkında inşâd etdiği bir kasîdede şöyle söylüyor:"
+    },
+    {
+     "s": "308",
+     "ota": "من قبلها طبت فی الظلال وفی مستودع حین یخصف الورق / ثم هبطت البلاد لا بشر انت ولا مضغة ولا علق / بل نطفة تركب السفین وقد الجم نسراً واهله الغرق / تنتقل من صلب الی رحم اذا مضی عالم بدا طبق / حتی احتوی بیتك المهیمن فی خندق علیاء تحتها النطق / وانت لما ظهرت اشرقت الارض وضائت بنورك الافق / فنحن فی ذلك الضیاء وفی النور وسبل الرشاد نخترق",
+     "latin": "[Min kablihâ tıbte fi’z-zılâli ve fî / müstevda‘in hîne yuhsafu’l-varaku / Summe habatte’l-bilâde lâ beşerun / ente ve lâ mudğatun ve lâ ‘alaku / Bel nutfetun terkebu’s-sefîne ve kad / elcema nesran ve ehlehu’l-ğaraku / Tenkalu min sulbin ilâ rahimin / izâ madâ ‘âlemun bedâ tabaku / Hatte’htevâ beytuke’l-muheyminu min / Hındife ‘alyâ’e tahtehe’n-nutuku / Ve ente lemmâ zaharte eşrakati’l- / ardu ve dâ’et bi-nûrike’l-ufuku / Fe-nahnu fî zâlike’d-diyâ’i ve fi’n- / nûri ve subuli’r-reşâdi nahtariku]",
+     "not": "Arapça kaside; okunuş Claude'a ait. Asıl baskıda “فی خندق” yazılı (rivayetlerde “من خندف”).",
+     "belirsiz": [
+      "خندق"
+     ]
+    },
+    {
+     "s": "308-309",
+     "ota": "مآلی: « ای رسول اكرم! حضرت آدم و حوانك جنتده یاپراق ایله تستر ایتدكلری وقت سن اشجار جنتك كولكه‌لرنده صدر گزین عز و اجلال اوله‌رق بر مقام عالیده ودیعهٔ رحمانیه ایدك. آندن صوكره یر یوزینه هبوط ایتدك. لكن هنوز بشریت لباسنه بورونمه‌مش و مضغه و علقه حالنه كیرمه‌مش ایدك. بلكه قوم نوحك تعبد ایتدیكی نسر آدلو صنم ایله آنك متعبدلرینی طوفانك غرقاب ایتدیكی وقت سن بر نطفه اولدیغك حالده سفینهٔ نوحه راكب اولیوردك. بر عالم بو دنیادن چكوب یرینه دیكر بر سلاله كلدكجه سن صلب طاهردن رحم فاخره انتقال ایتمكده ایدك. تا كه خاندان جلیل العنوانكی شرف و شان احاطه ایتدی، بالجمله جبال و تلال آنك دوننده قالدی. سن ظهور ایتدیكك وقت روی زمین مستغرق انوار هدایت اولدی. آفاق سنك نور وجهكله استناره ایتدی. ایشته بز بو حزمهٔ ضیائیه ایچنده یوریورز، بو نور هدایت و طریق استقامتده قطع مسافه ایدییورز. »",
+     "latin": "Me’âli: “Ey Resûl-i Ekrem! Hazret-i Âdem ve Havvâ’nın cennetde yaprak ile tesettür etdikleri vakit sen eşcâr-ı cennetin gölgelerinde sadr-güzîn-i ‘izz ü iclâl olarak bir makām-ı ‘âlîde vedî‘a-i rahmâniyye idin. Andan sonra yer yüzüne hübût etdin. Lâkin henüz beşeriyyet libâsına bürünmemiş ve mudğa ve ‘alaka hâline girmemiş idin. Belki kavm-i Nûh’un ta‘abbüd etdiği Nesr adlu sanem ile anın müte‘abbidlerini tûfânın ğark-âb etdiği vakit sen bir nutfe olduğun hâlde sefîne-i Nûh’a râkib oluyordun. Bir ‘âlem bu dünyâdan çekilip yerine dîğer bir sülâle geldikçe sen sulb-i tâhirden rahim-i fâhire intikāl etmekde idin. Tâ ki hânedân-ı celîlü’l-‘unvânını şeref ü şân ihâta etdi, bi’l-cümle cibâl ü tilâl anın dûnunda kaldı. Sen zuhûr etdiğin vakit rûy-ı zemîn müstağrak-ı envâr-ı hidâyet oldu. Âfâk senin nûr-ı vechinle istināre etdi. İşte biz bu hüzme-i ziyâ’iyye içinde yürüyoruz, bu nûr-ı hidâyet ve tarîk-i istikāmetde kat‘-ı mesâfe ediyoruz.”"
+    },
+    {
+     "s": "309-310",
+     "ota": "فخر كائنات افندمز حضرتلرینك نسب سعادتلری بحث مخصوصنده ( ۱۲۰ فقره ) بر تفصیل بیان اولندیغندن بوراده خلاصةً دیرزكه : هجرتدن تقریباً ۲۷۹۳ سنه اول ابراهیم و اسماعیل علیهما السلام طرفندن بنا اولنان بیت اللهك خدمتی فی الاصل بنی اسماعیل یدنده ایكن جرهم قبیله‌سنه و بر آرالق بنی خزاعه‌یه كچمش ایدی. جد النبی قصی موقع اقتداره كله‌رك كعبه‌نك انختارلرینی خزاعه‌دن آلدی و بین القریش معتبر اولان مناصبی ذاتنده جمع ایتدی ( ۲۲، ۲۳ فقره‌لر ). آنك ولادت نبویه‌دن تقریبا طقسان سنه اول وقوع وفاتیله بو وظائف اولاد و احفادی بیننده تقسیم اولنمش ایسه‌ده جد النبی عبد المطلب بئر زمزمك صاحبی و قریشك رئیسی ایدی. عالیجناب و مهماننواز بر ذات اولوب ثروتنی بو اوغورده صرف ایلدی. پدری عبد الله بن عبد المطلب ایسه تجارت ایله مشتغل اولوب عبد المطلبك حیاتنده پك كنج وفات ایتدیكندن مقام ریاسته كچمدی و حضرت پیغمبره بیوك بر میراث براقمادی. ایشته مؤخراً صنادید مكه بو حالدن استفاده‌یه قالقشدیلر. حضرت پیغمبرك فقر حالنی انكار نبوتنه وسیله عد ایتدیلر.",
+     "latin": "Fahr-i kâ’inât Efendimiz Hazretleri’nin neseb-i se‘âdetleri bahs-i mahsûsunda (120. fıkra) bir tafsîl beyân olunduğundan burada hulâsaten deriz ki: Hicretden takrîben 2793 sene evvel İbrâhîm ve İsmâ‘îl ‘aleyhime’s-selâm tarafından binâ olunan Beytu’llâh’ın hidmeti fi’l-asl Benî İsmâ‘îl yedinde iken Cürhüm kabîlesine ve bir aralık Benî Huzâ‘a’ya geçmiş idi. Ceddü’n-Nebî Kusay mevki‘-i iktidâra gelerek Ka‘be’nin anahtarlarını Huzâ‘a’dan aldı ve beyne’l-Kureyş mu‘teber olan menâsıbı zâtında cem‘ etdi (22, 23. fıkralar). Anın vilâdet-i nebeviyyeden takrîben doksan sene evvel vukū‘-ı vefâtıyla bu vezâ’if evlâd ve ahfâdı beyninde taksîm olunmuş ise de ceddü’n-Nebî ‘Abdü’l-Muttalib Bi’r-i Zemzem’in sâhibi ve Kureyş’in re’îsi idi. ‘Âlîcenâb ve mihmân-nüvâz bir zât olup servetini bu uğurda sarf eyledi. Pederi ‘Abdu’llâh bin ‘Abdi’l-Muttalib ise ticâret ile müştagil olup ‘Abdü’l-Muttalib’in hayâtında pek genç vefât etdiğinden makām-ı riyâsete geçmedi ve Hazret-i Peygamber’e büyük bir mîrâs bırakmadı. İşte mu’ahharan sanâdîd-i Mekke bu hâlden istifâdeye kalkışdılar. Hazret-i Peygamber’in fakr hâlini inkâr-ı nübüvvetine vesîle ‘add etdiler.",
+     "not": "“انختارلرینی” (anahtarlarını) asıl baskıda böyle yazılı görünüyor.",
+     "belirsiz": [
+      "انختارلرینی"
+     ]
+    },
+    {
+     "s": "310",
+     "ota": "قریشك بو فكر سخیفی سورهٔ زخرفك اوتوز برنجی آیتنده حكایه ایدیله‌رك « وقالوا لولا نزل هذا القرآن علی رجل من القریتین عظیم » بیورلمشدركه : « اهل مكه، نه اولیدی بو قرآن ایكی بلده‌نك بیوكلرندن بر كیمسه‌یه انزال اولنه ایدی! دیدیلر » دیمكدر. یعنی اهل مكه نبوت و رسالتك اغنیایه ویریله‌جكی ظننده بولنمه‌لریله مكه شهرندن ولید بن مغیره‌یه، یاخود طائف شهرندن عروة بن مسعود ثقفی‌یه انزال اولنمسنی تمنی ایدرلردی.",
+     "latin": "Kureyş’in bu fikr-i sahîfi Sûre-i Zuhruf’un otuz birinci âyetinde hikâye edilerek [Ve kālû lev lâ nüzzile hâze’l-Kur’ânu ‘alâ racülin mine’l-karyeteyni ‘azîm] buyrulmuşdur ki: “Ehl-i Mekke, ne olaydı bu Kur’ân iki beldenin büyüklerinden bir kimseye inzâl oluna idi! dediler.” demekdir. Ya‘nî ehl-i Mekke nübüvvet ve risâletin ağniyâya verileceği zannında bulunmalarıyla Mekke şehrinden Velîd bin Muğîre’ye, yâhud Tâ’if şehrinden ‘Urve bin Mes‘ûd Sakafî’ye inzâl olunmasını temennî ederlerdi."
+    },
+    {
+     "s": "310",
+     "ota": "۱۷۷. زمان ولادتی — فخر كائنات محمد مصطفی علیه اكمل التحیات افندمز حضرتلرینك زمان ولادتی تعیینده اقوال عدیده وارد اولمش ایسه‌ده صحیحی فیل ییلنده یوم فیلدن اللی شو قدر كون صكره [۱] بشیوز یتمش برنجی سال میلادیسی نیسانك یكرمیسنه مصادف شهر ربیع الاولك اون ایكنجی بازار ایرتسی كیجه‌سی صباحه طوغری عبد الله بن عبد المطلب بن هاشم بن عبد مناف بن قصی بن كلابك صلبندن، آمنه بنت وهب بن نوفل بن عبد العزی بن زهره بن كلابك فراشندن دنیایه كلدی.",
+     "latin": "177. Zamân-ı vilâdeti: Fahr-i kâ’inât Muhammed Mustafâ ‘aleyhi ekmelü’t-tahiyyât Efendimiz Hazretleri’nin zamân-ı vilâdeti ta‘yîninde akvâl-i ‘adîde vârid olmuş ise de sahîhi Fîl yılında yevm-i Fîl’den elli şu kadar gün sonra [1] beş yüz yetmiş birinci sâl-i mîlâdîsi Nîsân’ın yirmisine musâdif şehr-i Rebî‘u’l-evvel’in on ikinci pazar ertesi gecesi sabâha doğru ‘Abdu’llâh bin ‘Abdi’l-Muttalib bin Hâşim bin ‘Abd-i Menâf bin Kusay bin Kilâb’ın sulbünden, Âmine bint Vehb bin Nevfel bin ‘Abdi’l-‘Uzzâ bin Zühre bin Kilâb’ın firâşından dünyâya geldi.",
+     "not": "Asıl baskıda nesep “وهب بن نوفل” diye yazılmış (yaygın rivayette Vehb bin Abdi Menâf)."
+    },
+    {
+     "s": "310",
+     "ota": "[۱] اصحاب فیلك مكه اوكنده هلاكی محرمك اون یدنجی بازار كونی وقوع بولمشدر. بخت نصرك بیك اوچیوز اون التنجی، غلبهٔ اسكندرك سكز یوز سكسان ایكنجی، كسرا نوشروانك قرقنجی سنه‌سنه مصادفدر.",
+     "latin": "[1] Ashâb-ı Fîl’in Mekke önünde helâki Muharrem’in on yedinci pazar günü vukū‘ bulmuşdur. Buhtunnasr’ın bin üç yüz on altıncı, galebe-i İskender’in sekiz yüz seksen ikinci, Kisrâ Nûşirevân’ın kırkıncı senesine musâdifdir.",
+     "not": "Sayfa altı notu."
+    },
+    {
+     "s": "311",
+     "ota": "۱۷۸. مكان ولادتی — اول حضرتك مولد مباركی اولان محل حقنده‌كی روایات هپ متحددر. حرم مكه‌ده شعب بنی هاشمده « محمد بن یوسف بزاز سرایی » دینمكله معروف اولان محلده دنیایه كلدی. مولد سعادتی اولان خانه زقاق المولدده بر كوشه‌ده واقع اولوب ارثاً كندوسنه انتقال ایتدی، آنی عم زاده‌سی عقیل بن ابی طالبه هبه ایلدی. آندن صكره اولادی اقامت ایتدیلر، نهایت حجاج بن یوسف ثقفینك برادری محمد بن یوسفه صاتدیلر. بر روایتده‌ده عقیل بشقه‌لرینه صاتمش و فتح مكه كونی مشتریلرینك النده بولنمش ایدی و تداول ایادی ایله ابن یوسفك النه كچدی. ابن یوسف تبركاً آنی « بیضاء » نامنده‌كی قصرینه علاوه ایلدی. دولت امویه‌نك افولیله دولت عباسیه‌نك ظهوری اوزرینه هارون رشیدك والده‌سی خیزران بیت اللهی زیارته كلدیكنده مولد نبی اولان خانه‌یی قصردن بالافراز بر مسجد بنا ایتدی.",
+     "latin": "178. Mekân-ı vilâdeti: O Hazret’in mevlid-i mübâreki olan mahal hakkındaki rivâyât hep müttehiddir. Harem-i Mekke’de Şi‘b-i Benî Hâşim’de “Muhammed bin Yûsuf Bezzâz Sarâyı” denmekle ma‘rûf olan mahalde dünyâya geldi. Mevlid-i se‘âdeti olan hâne Zukāku’l-Mevlid’de bir köşede vâki‘ olup irsen kendüsüne intikāl etdi, anı ‘amm-zâdesi ‘Akīl bin Ebî Tâlib’e hibe eyledi. Andan sonra evlâdı ikāmet etdiler, nihâyet Haccâc bin Yûsuf Sakafî’nin birâderi Muhammed bin Yûsuf’a satdılar. Bir rivâyetde de ‘Akīl başkalarına satmış ve feth-i Mekke günü müşterilerinin elinde bulunmuş idi ve tedâvül-i eyâdî ile İbn Yûsuf’un eline geçdi. İbn Yûsuf teberrüken anı “Beyzâ” nâmındaki kasrına ‘ilâve eyledi. Devlet-i Emeviyye’nin üfûlüyle Devlet-i ‘Abbâsiyye’nin zuhûru üzerine Hârûn Reşîd’in vâlidesi Hayzürân Beytu’llâh’ı ziyârete geldiğinde mevlid-i Nebî olan hâneyi kasrdan bi’l-ifrâz bir mescid binâ etdi.",
+     "belirsiz": [
+      "سرایی"
+     ]
+    },
+    {
+     "s": "311-312",
+     "ota": "۱۷۹. پدری عبد اللهك وفاتی — آمنه حامله اولدقدن صكره عبد المطلب اوغلی عبد اللهی قافله ایله و تجارت طریقیله شامه كوندرمش ایدی. قافله‌نك شامدن یثربه عودتنده عبد الله خسته‌لنه‌رك اوراده اقرباللرینك نزدنده قالدی. قافله مكه‌یه مواصلت ایدنجه عبد اللهك خسته‌لغنی عبد المطلبه بیلدیردیلر. اوده عبد اللهی كتورمك ایچون بیوك اوغلی حارثی یثربه كوندردی. حارثك یثربه وصولندن اول عبد الله وفات ایتمش ایدی، كلوب عبد المطلبه خبر ویردی. حین وفاتنده عبد الله دها یكرمی بش یاشنده بر نوجوان اولوب فخر كائنات افندمز رحم مادرده ایدی [۱]. وفاتندن عبد المطلب پك متأثر اولدی. صكره فخر كائنات افندمز دنیایه كلدكده عادتاً عبد الله عودت ایتمش قدر سویندی.",
+     "latin": "179. Pederi ‘Abdu’llâh’ın vefâtı: Âmine hâmile oldukdan sonra ‘Abdü’l-Muttalib oğlu ‘Abdu’llâh’ı kāfile ile ve ticâret tarîkıyla Şâm’a göndermiş idi. Kāfilenin Şâm’dan Yesrib’e ‘avdetinde ‘Abdu’llâh hastalanarak orada akrabalarının nezdinde kaldı. Kāfile Mekke’ye muvâsalat edince ‘Abdu’llâh’ın hastalığını ‘Abdü’l-Muttalib’e bildirdiler. O da ‘Abdu’llâh’ı getirmek içün büyük oğlu Hâris’i Yesrib’e gönderdi. Hâris’in Yesrib’e vusûlünden evvel ‘Abdu’llâh vefât etmiş idi, gelip ‘Abdü’l-Muttalib’e haber verdi. Hîn-i vefâtında ‘Abdu’llâh daha yirmi beş yaşında bir nev-civân olup Fahr-i kâ’inât Efendimiz rahm-i māderde idi [1]. Vefâtından ‘Abdü’l-Muttalib pek müte’essir oldu. Sonra Fahr-i kâ’inât Efendimiz dünyâya geldikde ‘âdetâ ‘Abdu’llâh ‘avdet etmiş kadar sevindi."
+    },
+    {
+     "s": "312",
+     "ota": "۱۸۰. لیلهٔ ولادتنده ظهوره كلن علائم — كتب سیرده ولادت نبویه كیجه‌سنده نیجه علائم وقوعه كلدیكی مندرجدركه بعضلری شودر: او كیجه‌نك صباحی كعبه‌ده‌كی بتلرك یوز اوستنه یره دوشدكلری كورلمش. مشهور ایوان كسرانك [۲] اون درت شرفه‌سی صارصلمش. بیك ییلدن بری مجوسیلرك ایران حكومتنده اصطخر آباد شهرنده یانمقده اولان آتشلری سونمش. ممالك ایرانیه‌ده واقع ساوه كولی یره كچمش. بیك سنه‌دن بری صویی كسلمش اولان سماوه دره‌سنده‌كی صولر فیضان ایدوب طاشمش. فرس قاضی القضاتی « موبدان » رؤیاسنده بر طاقم سرت و سركش دوه‌لرك بر بلوك عرب آتلرینی یده‌رك دجله‌یی كچوب عراق عجمه طاغلدقلرینی كورمش. كرك رؤیا و كرك علائم سائره بین العجم اهمیت كسب ایتدی. كسری نوشروان [۳] دوچار اضطراب اولدی. بونلرك نه‌یه علامت",
+     "latin": "180. Leyle-i vilâdetinde zuhûra gelen ‘alâ’im: Kütüb-i siyerde vilâdet-i nebeviyye gecesinde nice ‘alâ’im vukū‘a geldiği mündericdir ki ba‘zıları şudur: O gecenin sabâhı Ka‘be’deki putların yüz üstüne yere düşdükleri görülmüş. Meşhûr Îvân-ı Kisrâ’nın [2] on dört şerefesi sarsılmış. Bin yıldan beri Mecûsîlerin İrân hükûmetinde İstahrâbâd şehrinde yanmakda olan âteşleri sönmüş. Memâlik-i Îrâniyye’de vâki‘ Sâve gölü yere geçmiş. Bin seneden beri suyu kesilmiş olan Semâve deresindeki sular feyezân edip taşmış. Fürs kādî’l-kudâtı “Mûbedân” rü’yâsında bir takım sert ve serkeş develerin bir bölük ‘Arab atlarını yederek Dicle’yi geçip ‘Irâk-ı ‘Acem’e dağıldıklarını görmüş. Gerek rü’yâ ve gerek ‘alâ’im-i sâ’ire beyne’l-‘Acem ehemmiyet kesb etdi. Kisrâ Nûşirevân [3] dûçâr-ı ıztırâb oldu. Bunların neye ‘alâmet…",
+     "not": "Paragraf s. 313'te sürüyor."
+    },
+    {
+     "s": "312",
+     "ota": "[۱] بر روایتده عبد الله ولادت مصطفویه‌دن صكره وفات ایتمشدر. [۲] ملوك ساسانیه‌دن « قبل الهجره ۲۴۲ » وفات ایدن شاپور طرفندن بنا اولنمشدر. [۳] ساسانیانك یكرمنجیسیدر. اك اول كسری نامنی آلمش و اخلافنه ترك ایتمشدر.",
+     "latin": "[1] Bir rivâyetde ‘Abdu’llâh vilâdet-i Mustafaviyye’den sonra vefât etmişdir. [2] Mülûk-i Sâsâniyye’den “kable’l-hicre 242” vefât eden Şâpûr tarafından binâ olunmuşdur. [3] Sâsâniyân’ın yirminci(si)dir. En evvel Kisrâ nâmını almış ve ahlâfına terk etmişdir.",
+     "not": "Sayfa altı notları."
+    },
+    {
+     "s": "313",
+     "ota": "… اوله‌جغنی موبداندن صوردی. موبدان « عربستانده بر وقوعات اولسه كركدر » جوابیله كچشدیردی. نوشیروان ایرانه تابع حیره ملكی نعمان بن منذردن بر « عرافه » ایستدی. نعمان فراست و كهانتیله معروف و عبد المسیح لقبیله ملقب « نعمان بن عمرو بن حساف بن بقیلة الغسانی » یی ایرانك پایتختی اولان مداین شهرینه كوندردی. عبد المسیح ایسه اشبو علائمه بر معنی ویره‌میوب شام جهتلرنده « جابیه » دینلن محلده سطیح نامنده بر دایسی اولدیغنی و بونلرك معناسنی آنجق آنك كشف ایده‌بیله‌جكنی سویلدی. نوشیروان عبد المسیحی سطیحه كوندردی. كیتدیكنده سطیحی اولوم دوشكنده بولوب سلامنه جواب آله‌مادیغندن شو یولده غایت مؤثر بعض ابیات سویلمشدر :",
+     "latin": "… olacağını Mûbedân’dan sordu. Mûbedân “‘Arabistân’da bir vukū‘ât olsa gerekdir” cevâbıyla geçişdirdi. Nûşirevân İrân’a tâbi‘ Hîre meliki Nu‘mân bin Münzir’den bir “‘arrâfe” istedi. Nu‘mân, ferâset ve kehânetiyle ma‘rûf ve ‘Abdü’l-Mesîh lakabıyla mülakkab “Nu‘mân bin ‘Amr bin Hassâf bin Bukayle el-Gassânî”yi İrân’ın pâyitahtı olan Medâyin şehrine gönderdi. ‘Abdü’l-Mesîh ise işbu ‘alâ’ime bir ma‘nâ verememiş, Şâm cihetlerinde “Câbiye” denilen mahalde Satîh nâmında bir dayısı olduğunu ve bunların ma‘nâsını ancak anın keşf edebileceğini söyledi. Nûşirevân ‘Abdü’l-Mesîh’i Satîh’e gönderdi. Gitdiğinde Satîh’i ölüm döşeğinde bulup selâmına cevâb alamadığından şu yolda gāyet mü’essir ba‘zı ebyât söylemişdir:",
+     "not": "s. 312'deki 180. paragrafın devamı. \"عرافه\" kâhin/falcı anlamında; \"‘arrâfe\" okuması tahminîdir.",
+     "belirsiz": [
+      "عرافه",
+      "حساف"
+     ]
+    },
+    {
+     "s": "313",
+     "ota": "اصم ام یسمع غطریف الیمن / ام فارق ازلم به شاد العنن / یا فاصل الخطة اعیت من ومن / وكاشف الكربة الوجه الغضن / اتاك شیخ الحی من آل سنن / وامه من آل ذئب بن حجن / تحمله وجناء تهوی من وجن / حتی اتی عاری الجآجی والقطن",
+     "latin": "[Esammu em yesma‘u gıtrîfu’l-Yemen / em fâraka fe-ezlem bihi şe’vu’l-‘anen / yâ fâsıle’l-huttati a‘yet men ve men / ve kâşife’l-kurbeti ve’l-vechi’l-gadın / etâke şeyhu’l-hayyi min âli Senen / ve ümmühû min âli Zi’bi’bni Hacen / tahmilühû vecnâ’u tehvî min vecen / hattâ etâ ‘âriye’l-ce’âcî ve’l-katan]",
+     "not": "Arapça şiir. Kitapta harekesiz; okunuş Claude'a aittir ve rivayetlerdeki metne göre verilmiştir. İkinci mısradaki \"شاد العنن\" rivayetlerde \"شأو العنن\" diye geçer.",
+     "belirsiz": [
+      "شاد العنن",
+      "الغضن"
+     ]
+    },
+    {
+     "s": "313-314",
+     "ota": "« عجبا یمنك اولوسی صاغرمیدر، یوقسه ایشیدیورمی؟ یوقسه اولوب كیتدی‌ده بزلری بتون بتون مأیوس ایتدیمی؟ ای شیخ فاضل و حلال مشكل، بر پیرك و محترم بر جماعتك شیخی اولان همشیره‌زاده‌ك شاه عجم طرفندن كوندرلمش اولمسیله طاغ، دوز كیجه و كوندوز دیمیوب و یوللرده‌كی مهالك و مخاطراتی قید ایتمیوب فوق العاده سرعت ایله سكا كلدی. جمله بیلكیجلرك عاجز قالدیغی امور عظیمه‌یی سندن صوروب اوكرنمك ایستر » دیمش.",
+     "latin": "“‘Aceb, Yemen’in ulusu sağır mıdır, yoksa işidiyor mu? Yoksa ölüp gitdi de bizleri büsbütün me’yûs etdi mi? Ey şeyh-i fâzıl ve hallâl-i müşkil, bir pîrin ve muhterem bir cemâ‘atin şeyhi olan hemşîre-zâden Şâh-ı ‘Acem tarafından gönderilmiş olmasıyla dağ, düz, gece ve gündüz demeyip ve yollardaki mehâlik ve mehâtırâtı kayd etmeyip fevka’l-‘âde sür‘at ile sana geldi. Cümle bilgiçlerin ‘âciz kaldığı umûr-ı ‘azîmeyi senden sorup öğrenmek ister” demiş.",
+     "not": "Şiirin anlamı."
+    },
+    {
+     "s": "314",
+     "ota": "سطیح كوزلرینی آچوب شو سوزلری سویلدی : « عبد المسیح علی جمل مشیح. اتی الی سطیح. وقد اوفی علی الضریح. بعثك ملك ساسان. لارتجاس الایوان وخمود النیران ورؤیا الموبدان. رأی ابلا صعابا. تقود خیلا عرابا. قد قطعت دجلة وانتشرت فی بلادها. یا عبد المسیح اذا كثرت التلاوه وظهر صاحب الهراوه وخمدت نار فارس وفاض وادی السماوه وغاضت بحیرة ساوه. فلیس الشام لسطیح شاما. یملك منهم ملوك وملكات علی عدد الشرفات وكلما هو آت آت »",
+     "latin": "Satîh gözlerini açıp şu sözleri söyledi: [“‘Abdü’l-Mesîh ‘alâ cemelin müşîh, etâ ilâ Satîh, ve kad evfâ ‘ale’d-darîh. Be‘asek meliku Sâsân, li’rticâsi’l-îvân ve humûdi’n-nîrân ve ru’ye’l-Mûbedân. Ra’â iblen sı‘âben, tekūdu haylen ‘irâben, kad kata‘at Dicle ve’ntaşerat fî bilâdihâ. Yâ ‘Abde’l-Mesîh, izâ kesüreti’t-tilâve ve zahera sâhibu’l-hirâve ve hamedet nâru Fâris ve fâza vâdi’s-Semâve ve gādat buhayratu Sâve, fe-leyse’ş-Şâmu li-Satîhin Şâmen. Yemlikü minhüm mülûkün ve melikâtün ‘alâ ‘adedi’ş-şürüfât ve küllü mâ hüve âtin âtin.”]",
+     "not": "Arapça kısım kitapta harekesiz; okunuşu Claude'a aittir."
+    },
+    {
+     "s": "314-315",
+     "ota": "بو سوزلر قصص انبیاده شویله ترجمه ایدلمش : « عبد المسیح، سرعت ایله سطیحه كلدی. سطیح ایسه قبره كیرمك اوزره‌در. سنی ملك ساسان كوندردی. سراینك صارصلمسی، آتشكده‌نك سونمسی نه‌یه دلالت ایلدیكنی صوره‌یور. و برده موبدانك كوردیكی رؤیانك تعبیرینی ایستیوركه رؤیاسنده بر آلای سركش دوه‌لر بر بلوك عرب آتلرینی یده‌رك دجله‌یی كچوب مملكتنه طاغلدیغنی كورمشیدی. ای عبد المسیح! اول دم كه تلاوت چوغاله، و صاحب هراوه ظاهر اوله، و نار فارس سونه، و سماوه وادیسی طاشه، و ساوه كولی باته، شام آرتق سطیح ایچون شام دكلدر. بنی ساساندن ییقیلان شهنشینلرك عددنجه اون درت ملك و ملكه كلور و آرتق اوله‌جق اولور. »",
+     "latin": "Bu sözler Kısas-ı Enbiyâ’da şöyle tercüme edilmiş: “‘Abdü’l-Mesîh, sür‘at ile Satîh’e geldi. Satîh ise kabre girmek üzeredir. Seni Melik-i Sâsân gönderdi. Sarayının sarsılması, âteşkedenin sönmesi neye delâlet eylediğini soruyor. Ve bir de Mûbedân’ın gördüğü rü’yânın ta‘bîrini istiyor ki rü’yâsında bir alay serkeş develer bir bölük ‘Arab atlarını yederek Dicle’yi geçip memleketine dağıldığını görmüş idi. Ey ‘Abdü’l-Mesîh! O dem ki tilâvet çoğala, ve sâhib-i hirâve zâhir ola, ve nâr-ı Fâris söne, ve Semâve vâdîsi taşa, ve Sâve gölü bata, Şâm artık Satîh içün Şâm değildir. Benî Sâsân’dan yıkılan şehnişînlerin ‘adedince on dört melik ve melike gelür ve artık olacak olur.”",
+     "not": "\"هراوه\" (hirâve) asâ demektir; \"sâhib-i hirâve\" Hz. Peygamber'i işaret eder."
+    },
+    {
+     "s": "315",
+     "ota": "سطیح بو سوزی سویلیه‌رك وفات ایتدی. عبد المسیح مداینه كلوب ایشیتدكلرینی نوشیروانه سویلدی. نوشیروان ایسه كندوسنك زمان سلطنتنده بر فنالق ظهورندن قورقمقده ایدی. بو خبردن متسلی اولدی « بزم نسلمزدن اون درت حكمدار كلوب كیدنجه‌یه دكین نه‌لر اولور » دیدی. نوشیرواندن صكره كلن اكاسره ایسه ازوقتده بربرینی تعقیب ایده‌رك ایران ملكی اهل اسلام النه كچدی و اون دردنجی ملك یزدجرد حضرت عثمانك زمان خلافتنده فرار ایله مرو بلده‌سنده اختفا ایتدی و بر دكرمنجینك النده تلف اولدی.",
+     "latin": "Satîh bu sözü söyleyerek vefât etdi. ‘Abdü’l-Mesîh Medâyin’e gelip işitdiklerini Nûşirevân’a söyledi. Nûşirevân ise kendüsünün zamân-ı saltanatında bir fenalık zuhûrundan korkmakda idi. Bu haberden müteselli oldu, “Bizim neslimizden on dört hükümdâr gelip gidinceye değin neler olur” dedi. Nûşirevân’dan sonra gelen ekâsire ise az vakitde birbirini ta‘kīb ederek İrân mülkü ehl-i İslâm eline geçdi ve on dördüncü melik Yezdcerd Hazret-i ‘Osmân’ın zamân-ı hilâfetinde firâr ile Merv beldesinde ihtifâ etdi ve bir değirmencinin elinde telef oldu."
+    },
+    {
+     "s": "315",
+     "ota": "۱۸۱. ختانی و عقیقه جمعیتی — اهل سیردن بعضلری و از جمله حاكم، مستدركنده فخر كائنات افندمزك مختوناً یعنی سنتلی، و مسروراً یعنی كوبكی كسلمش طوغدیغنی و جدی عبد المطلبك بونكله تفاخر ایدوب « بو اوغلمك شانی بیوك اوله‌جقدر » دیدیكنی روایت ایدرلر. ذهبی ایسه بو خبرك صحتنی انكار ایتمكده‌در.",
+     "latin": "181. Hitânı ve ‘akīka cem‘iyyeti: Ehl-i siyerden ba‘zıları ve ez-cümle Hâkim, Müstedrek’inde Fahr-i kâ’inât Efendimiz’in mahtûnen ya‘nî sünnetli ve mesrûren ya‘nî göbeği kesilmiş doğduğunu ve ceddi ‘Abdü’l-Muttalib’in bununla tefâhur edip “Bu oğlumun şânı büyük olacakdır” dediğini rivâyet ederler. Zehebî ise bu haberin sıhhatini inkâr etmekdedir."
+    },
+    {
+     "s": "315-316",
+     "ota": "صاحب مواهب، ولید بن عباسدن نقلاً عبد المطلب طرفندن سنت ایتدیرلمش اولدیغنی بیان ایدیور. شویله‌كه: بین العرب بر چوجغك ولادتندن اعتباراً یدنجی كونی « عقیقه » یعنی ختان جمعیتی اجرا اولنور و بو مناسبتله نوزاده بر اسم ویریلور ایدی. فخر كائنات افندمز حضرتلرینك عقیقه جمعیتی مناسبتیله جدی عبد المطلب بیوك بر ضیافت ویردی. كوزل بر قصیده سویلدی. اول حضرتك ختانی اجرا ایتمكله برابر « محمد » دیه آد قویدی، « جناب حق سماده و ارضده محمود ایلسون » دیه ابراز تمنی ایلدی [۱].",
+     "latin": "Sâhib-i Mevâhib, Velîd bin ‘Abbâs’dan naklen ‘Abdü’l-Muttalib tarafından sünnet etdirilmiş olduğunu beyân ediyor. Şöyle ki: Beyne’l-‘Arab bir çocuğun vilâdetinden i‘tibâren yedinci günü “‘akīka” ya‘nî hitân cem‘iyyeti icrâ olunur ve bu münâsebetle nev-zâdeye bir isim verilür idi. Fahr-i kâ’inât Efendimiz Hazretleri’nin ‘akīka cem‘iyyeti münâsebetiyle ceddi ‘Abdü’l-Muttalib büyük bir ziyâfet verdi. Güzel bir kasîde söyledi. O Hazret’in hitânını icrâ etmekle berâber “Muhammed” diye ad koydu, “Cenâb-ı Hak semâda ve arzda mahmûd eylesün” diye ibrâz-ı temennî eyledi [1].",
+     "belirsiz": [
+      "عباسدن"
+     ]
+    },
+    {
+     "s": "316",
+     "ota": "۱۸۲. اسم جلیلی — حضرت پیغمبرك پك چوق اسملری وار ایسه‌ده اك مشهوری محمد و احمد اسملریدر. بونلرك مأخذ اشتقاقی ثنا معناسنه « حمد » اولدیغندن پك چوق ثنا اولنمش معناسنی افاده ایدرلر.",
+     "latin": "182. İsm-i celîli: Hazret-i Peygamber’in pek çok isimleri var ise de en meşhûru Muhammed ve Ahmed isimleridir. Bunların me’haz-ı iştikākı senâ ma‘nâsına “hamd” olduğundan pek çok senâ olunmuş ma‘nâsını ifâde ederler."
+    },
+    {
+     "s": "316",
+     "ota": "دیكر السنهٔ سامیه‌ده و بالخاصه لسان عبرانیده حمد كلمه‌سی آرزو ایتمك معناسنه كلور. او حالده محمد آرزو اولنمش، احمد اك زیاده آرزو اولنمش دیمك اولور.",
+     "latin": "Diğer elsine-i sâmiyyede ve bi’l-hâssa lisân-ı ‘İbrânî’de hamd kelimesi arzû etmek ma‘nâsına gelür. O hâlde Muhammed arzû olunmuş, Ahmed en ziyâde arzû olunmuş demek olur."
+    },
+    {
+     "s": "316",
+     "ota": "عهد عتیق كتابلرنده « حمدا » كلمه‌سی واردركه بو مأخذدن آلنمش و بنی اسرائیل طرفندن « مسیح » معناسنده استعمال اولنمشدر.",
+     "latin": "‘Ahd-i ‘Atîk kitâblarında “hemdâ” kelimesi vardır ki bu me’hazdan alınmış ve Benî İsrâ’îl tarafından “Mesîh” ma‘nâsında isti‘mâl olunmuşdur.",
+     "not": "Okunuş tahminîdir (\"hemdâ/hamdâ\").",
+     "belirsiz": [
+      "حمدا"
+     ]
+    },
+    {
+     "s": "316",
+     "ota": "[۱] بعض مورخلر حضرت پیغمبرك دیكر بر اسم ایله مسمی اولوب زمان بعثتده محمد اسمنی تخلص ایتدیكنی روایت ایتمكده‌لر ایسه‌ده موثوق دكلدر.",
+     "latin": "[1] Ba‘zı müverrihler Hazret-i Peygamber’in diğer bir isim ile müsemmâ olup zamân-ı bi‘setde Muhammed ismini tahallus etdiğini rivâyet etmekdeler ise de mevsûk değildir.",
+     "not": "Sayfa altı notu. Okuma parçası burada bitiyor."
+    }
+   ]
   }
  ],
  "sozlukBag": {
@@ -495,6 +711,77 @@
    ],
    "عالم": [
     "عالم"
+   ],
+   "احوال": [
+    "احوال",
+    "احوالی"
+   ],
+   "اللى": [
+    "اللی"
+   ],
+   "اون": [
+    "اون"
+   ],
+   "ايكى": [
+    "ایكی"
+   ],
+   "بش": [
+    "بش"
+   ],
+   "سكز": [
+    "سكز"
+   ],
+   "يدى": [
+    "یدی"
+   ],
+   "تداول": [
+    "تداول"
+   ],
+   "تمنّى": [
+    "تمنی"
+   ],
+   "جنّت": [
+    "جنتك"
+   ],
+   "جنتده": [
+    "جنتده"
+   ],
+   "شام": [
+    "شام",
+    "شامه",
+    "شامدن"
+   ],
+   "قاضى": [
+    "قاضی"
+   ],
+   "كتابلر": [
+    "كتابلرنده"
+   ],
+   "كلدى": [
+    "كلدی"
+   ],
+   "كلوب": [
+    "كلوب"
+   ],
+   "كيجه": [
+    "كیجه",
+    "كیجه‌سی",
+    "كیجه‌سنده",
+    "كیجه‌نك"
+   ],
+   "محرم": [
+    "محرمك"
+   ],
+   "مكّه": [
+    "مكه",
+    "مكه‌ده",
+    "مكه‌یه"
+   ],
+   "نيجه": [
+    "نیجه"
+   ],
+   "اولدى": [
+    "اولدی"
    ]
   }
  }
