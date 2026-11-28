@@ -1,7 +1,20 @@
 # Site generator (Personal University)
 
-This folder is a copy of the `personal-university` opencode skill that builds `site/`.
-It used to live only in `NotebookProjects/.opencode/skills/personal-university` on one machine.
+This folder is the `personal-university` skill that builds `site/`, and it is the **only** copy.
+Edit it here and open a PR; never edit an installed skill folder.
+
+An agent that loads the skill from its own folder (opencode on the owner's PC:
+`NotebookProjects/.opencode/skills/personal-university`) gets a one-file pointer `SKILL.md`
+that sends it here. Create or refresh that pointer from a checkout of this repo:
+
+```bash
+py -3 generator/scripts/link_skill.py            # default: ../.opencode/skills/personal-university
+py -3 generator/scripts/link_skill.py --dry-run  # only report
+```
+
+It refuses to run while the skill folder holds a file the repo never had (bring it into
+`generator/` first), moves the old copy to `.opencode/skill-backups/` instead of deleting it,
+and leaves the owner's `Install/` folder alone. After that, `git pull` updates the skill too.
 
 Rebuild the site from the repo root:
 
