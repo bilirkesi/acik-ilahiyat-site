@@ -1,0 +1,733 @@
+{
+ "kaynak": "Ders kitabı (AÖF, Kitap.pdf); sayfa numaraları kitabın basılı sayfalarıdır",
+ "kapsam": "Bölümün çalışma kartları ve Soru & Cevap maddeleri kitapla karşılaştırıldı. Sesli ders, quiz ve NotebookLM infografikleri karşılaştırılmadı, yeniden üretilmedi.",
+ "tarih": "2026-11-28",
+ "chapters": {
+  "1": {
+   "uniteler": [
+    1
+   ],
+   "sayfalar": "2-31",
+   "maddeler": [
+    {
+     "durum": "dogru",
+     "metin": "Gerileme paradigması Avrupa merkezci bir yaklaşımdır ve bugün tartışmalıdır; devlet askerî imparatorluktan bürokratik, modern bir devlete evrilmiştir.",
+     "sayfa": "3",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Gerileme Paradigması"
+      },
+      {
+       "tur": "soru",
+       "metin": "Osmanlı Devleti'nin 17. ve 18. yüzyıl tarihine yönelik 'gerileme paradigması' nedir ve modern tarih yazımında buna nasıl bakılmaktadır?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Şark Meselesi: 1774 Küçük Kaynarca sonrası Osmanlı'yı 'hasta adam' ilan edip paylaşma ve Türkleri Anadolu'dan atma planı. Bitişi Lozan'ın ardından 1936 Montrö'ye kadar uzatılabilir.",
+     "sayfa": "15, 24",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Şark Meselesi (Doğu Sorunu)"
+      },
+      {
+       "tur": "soru",
+       "metin": "'Şark Meselesi' (Doğu Sorunu) kavramı neyi ifade etmektedir ve kökeni ile temel amacı nedir?"
+      },
+      {
+       "tur": "soru",
+       "metin": "Şark Meselesi (Doğu Sorunu) tarihsel olarak ne zaman ve nasıl kesin olarak sona ermiştir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Ebubekir Ratib Efendi'nin 1791 Viyana elçiliğine dayanan 490 sayfalık Büyük Layihası; III. Selim'e sunulan 22 layihadan biridir.",
+     "sayfa": "8",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Ebubekir Ratib Efendi"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Gülhane Hatt-ı Hümayunu 3 Kasım 1839'da Mustafa Reşid Paşa tarafından okundu; can, mal, ırz ve namus güvenliği esas alındı.",
+     "sayfa": "11-12",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Gülhane Hatt-ı Hümayunu (Tanzimat Fermanı)"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "1703 Edirne Vakası (Feyzullah Efendi'nin katli, II. Mustafa'nın tahttan indirilmesi); hanedana alternatif olarak Kırım Hanedanı ve İbrahim Hanzadeler'in tartışılması; II. Osman'ın katli; Kösem Sultan'ın veraset sistemini değiştirmesi.",
+     "sayfa": "3-4",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Edirne Vakası (1703)"
+      },
+      {
+       "tur": "soru",
+       "metin": "17. yüzyılda Osmanlı Devleti'nde merkezi otoriteyi ve padişahın meşruiyetini sarsan temel siyasi krizler ve iç gelişmeler nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Ticaret yollarının değişmesi, Amerika gümüşü, tağşiş ve enflasyon; Celali isyanlarının yaklaşık yüz yıl sürmesi.",
+     "sayfa": "3, 5",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Tağşiş"
+      },
+      {
+       "tur": "soru",
+       "metin": "16. yüzyıldan itibaren dünya ticaret yollarının değişmesi ve gümüş akını Osmanlı ekonomisini ve toplumsal hayatını nasıl etkilemiştir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Ayni Ali Efendi (tımar ve zeametin dağılması), Koçi Bey'in IV. Murad'a layihası ve Kâtip Çelebi kitapta var.",
+     "sayfa": "5",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "16. ve 17. yüzyıllarda Osmanlı devlet adamı ve düşünürlerinin kaleme aldığı ıslahat risalelerinde hangi isimler ve eserler öne çıkmaktadır?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "II. Meşrutiyet kutlamaları sürerken Bosna-Hersek'in ilhakı, Bulgaristan'ın bağımsızlığı ve Girit'in ilhakı.",
+     "sayfa": "17",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "20. yüzyılın başında Bosna-Hersek'in Avusturya tarafından ilhakı ve Bulgaristan'ın bağımsızlığı Osmanlı Devleti'ni ve Avrupa siyasetini nasıl etkilemiştir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Bağdat demiryolunun Almanya'ya verilmesi ve Alman subayların orduda görev alması.",
+     "sayfa": "17",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Osmanlı Devleti'nin 19. yüzyılda uygulamak zorunda kaldığı 'denge politikası' nedir ve bu doğrultuda Almanya ile nasıl bir yakınlaşma kurulmuştur?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Rusya: I. Petro'dan beri Boğazlar ve sıcak denizler, 1853'te 'hasta adam' paylaşım önerisi. İngiltere: toprak bütünlüğünü savunma politikasından 1880'de vazgeçti, Reval'de (1908) Rusya ile anlaştı.",
+     "sayfa": "14-16",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Çarlık Rusyası'nın Şark Meselesi kapsamındaki temel dış politika hedefleri ve Osmanlı Devleti'ne karşı izlediği yöntemler nelerdir?"
+      },
+      {
+       "tur": "soru",
+       "metin": "İngiltere'nin 19. yüzyıl boyunca Osmanlı Devleti'ne yönelik izlediği dış politika nasıl bir değişim göstermiştir?"
+      }
+     ]
+    },
+    {
+     "durum": "duzeltme",
+     "metin": "Kartta Nizam-ı Cedit teriminin ilk kez 1717'de Rockfort'un raporunda kullanıldığı yazıyor. Kitaba göre terimi ilk kullanan yazar İbrahim Müteferrika'dır. Rockfort, 1717'de Üsküdar'da yeni bir ocak kurmaya girişen Fransız subaydır. (Kitabın kendi sorusu da 'Nizam-ı Cedit'i ilk dile getiren: İbrahim Müteferrika'.)",
+     "sayfa": "6-7, 26",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Nizam-ı Cedit"
+      }
+     ]
+    },
+    {
+     "durum": "kitapta_yok",
+     "metin": "Lütfi Paşa ve Asafname kitabın bu bölümünde geçmiyor. Kitabın andığı ıslahat düşünürleri Ayni Ali Efendi, Koçi Bey ve Kâtip Çelebi'dir.",
+     "sayfa": "5",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Asafnâme"
+      },
+      {
+       "tur": "soru",
+       "metin": "16. ve 17. yüzyıllarda Osmanlı devlet adamı ve düşünürlerinin kaleme aldığı ıslahat risalelerinde hangi isimler ve eserler öne çıkmaktadır?"
+      }
+     ]
+    },
+    {
+     "durum": "kitapta_yok",
+     "metin": "'Büyük devletler Osmanlı'yı paylaşmak için 100'den fazla plan yaptı' bilgisi kitapta geçmiyor.",
+     "sayfa": "15, 24",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "'Şark Meselesi' (Doğu Sorunu) kavramı neyi ifade etmektedir ve kökeni ile temel amacı nedir?"
+      }
+     ]
+    },
+    {
+     "durum": "eksik",
+     "metin": "Kitaba göre 17. yüzyıl 'Islahatlar Çağı', 18. yüzyıl 'Yenileşme Çağı'dır. 1923'teki değişim bir yıkılma değil, rejim değişimidir: hanedanlıktan ulus devlete geçiş.",
+     "sayfa": "3"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Fikir akımları ve temsilcileri: Osmanlıcılık (Namık Kemal), Türkçülük (Ziya Gökalp, Yusuf Akçura, Hüseyinzade Ali, Ömer Seyfettin), İslamcılık (Mehmet Âkif, Sait Halim Paşa, Said Nursi…), Batıcılık (Abdullah Cevdet, Kılıçzade Hakkı, Celal Nuri). Kartlarda ve soru-cevapta bu konu yok.",
+     "sayfa": "20-25"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Sened-i İttifak: II. Mahmut döneminde Alemdar Mustafa Paşa'nın ayanla imzaladığı belge (giriş, 7 madde, sonuç); taraflar padişah ve ayan.",
+     "sayfa": "10"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Kâtip sınıfının dört çağı: Çelebiler, Sefirler ve Reisülküttaplar, Münevverler, Kahramanlar.",
+     "sayfa": "6"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Mehmet Ali Paşa isyanı: Hünkâr İskelesi Antlaşması (18 Temmuz 1833) ve Nizip yenilgisi (24 Haziran 1839); Mısır ve Boğazlar meselesi uluslararası hâle geldi.",
+     "sayfa": "11"
+    }
+   ]
+  },
+  "2": {
+   "uniteler": [
+    2
+   ],
+   "sayfalar": "32-71",
+   "maddeler": [
+    {
+     "durum": "dogru",
+     "metin": "II. Meşrutiyet 23 Temmuz 1908'de ilan edildi; 1936'ya kadar '10 Temmuz Hürriyet Bayramı' adıyla ülkenin ilk resmî bayramı olarak kutlandı.",
+     "sayfa": "33, 35-36",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "İkinci Meşrutiyet"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "31 Mart Vakası (Rumi 31 Mart 1325 = 13 Nisan 1909): Hasan Fehmi'nin öldürülmesi ve cenazesine 30-40 bin kişinin katılması, IV. Avcı Taburunun şeriat talebiyle ayaklanması, isyancıların talepleri kitapla aynı.",
+     "sayfa": "33-34",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "31 Mart Vakası"
+      },
+      {
+       "tur": "soru",
+       "metin": "31 Mart İsyanı sırasında isyancıların Meclis-i Mebusan'a kabul ettirdiği temel talepler nelerdir?"
+      },
+      {
+       "tur": "soru",
+       "metin": "İkinci Meşrutiyet Dönemi'nde 31 Mart Vakası'nın patlak vermesine zemin hazırlayan temel iç siyasi gelişmeler nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Hareket Ordusu (Mahmut Şevket Paşa) 24 Nisan'da İstanbul'a girdi; örfî idare mahkemesi Derviş Vahdeti dahil 76 kişiyi idam ettirdi; 27 Nisan'da II. Abdülhamit tahttan indirildi.",
+     "sayfa": "34",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Hareket Ordusu"
+      },
+      {
+       "tur": "soru",
+       "metin": "31 Mart Vakası'nı bastırmak üzere kurulan Hareket Ordusu İstanbul'a nasıl hakim olmuş ve bu sürecin siyasi sonuçları ne olmuştur?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "İtalya'nın 28 Eylül 1911 notası (24 saat içinde boşaltma), Enver Bey ve Mustafa Kemal Bey gibi gönüllü subaylar.",
+     "sayfa": "36-37",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Trablusgarp Savaşı"
+      },
+      {
+       "tur": "soru",
+       "metin": "Trablusgarp Savaşı'nda Osmanlı Devleti'nin yaşadığı savunma zorlukları ve gönüllü subayların rolü nedir?"
+      },
+      {
+       "tur": "soru",
+       "metin": "İtalya'nın Trablusgarp'ı işgal etme gerekçeleri ve savaşı başlatma süreci nasıl gelişmiştir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Uşi Antlaşması (18 Ekim 1912): Trablusgarp ve Bingazi boşaltıldı, Rodos ve 12 Ada geçici olarak İtalya'da kaldı, padişahın Naibüssultan adlı temsilcisi kabul edildi.",
+     "sayfa": "37",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Uşi Antlaşması"
+      },
+      {
+       "tur": "soru",
+       "metin": "18 Ekim 1912 Uşi Antlaşması'nın temel şartları ve Osmanlı Devleti açısından sonuçları nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "23 Ocak 1913 Bâb-ı Âlî Baskını ile Mahmut Şevket Paşa sadrazam oldu; 11 Haziran 1913'teki suikasttan sonra İttihat ve Terakki tek başına iktidarı ele geçirdi.",
+     "sayfa": "36, 39",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Bâb-ı Âlî Baskını"
+      },
+      {
+       "tur": "soru",
+       "metin": "İttihat ve Terakki Cemiyeti'nin iktidarı tamamen ele geçirmesi ve tek parti yönetimi kurma süreci nasıl işlemiştir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Balkan ittifakı Rusya'nın öncülüğünde kuruldu; 75 bin tecrübeli asker terhis edilmişti. 30 Mayıs 1913 Londra Antlaşması ile batı sınırı Midye-Enez hattı oldu.",
+     "sayfa": "38-39",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Midye-Enez Hattı"
+      },
+      {
+       "tur": "soru",
+       "metin": "Birinci Balkan Savaşı'nın çıkış nedenleri ve Osmanlı ordusunun yenilgiye uğramasındaki iç etkenler nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "İkinci Balkan Savaşı'nda Edirne geri alındı. 29 Eylül 1913 İstanbul Antlaşması (Meriç sınırı), 14 Kasım 1913 Atina Antlaşması.",
+     "sayfa": "40",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "İkinci Balkan Savaşı nasıl başlamış ve savaş sonrasında imzalanan antlaşmalarla sınırlar nasıl şekillenmiştir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "İttihat ve Terakki 1889'da İbrahim Temo öncülüğünde kuruldu; 1902 Paris Kongresi'nde bölündü (Prens Sabahattin / Ahmet Rıza).",
+     "sayfa": "34-35",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "İttihat ve Terakki Cemiyeti'nin kuruluşu ve Paris Kongresi sonrasında yaşadığı bölünme nasıl gerçekleşmiştir?"
+      }
+     ]
+    },
+    {
+     "durum": "duzeltme",
+     "metin": "Kartta Osmanlı'nın İkinci Balkan Savaşı'nda 'Edirne ve Kırklareli'yi' geri aldığı yazıyor. Kitap yalnızca Edirne'nin geri alındığını söyler; Kırklareli adı geçmez.",
+     "sayfa": "40",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "İkinci Balkan Savaşı"
+      }
+     ]
+    },
+    {
+     "durum": "duzeltme",
+     "metin": "Uşi Antlaşması'nın kitaptaki ilk maddesi, Osmanlı'nın Trablusgarp ve Bingazi'yi boşaltıp bölgeye bağımsızlık vermesidir. Altyazı bu bağımsızlık şartını atlıyor.",
+     "sayfa": "37",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "18 Ekim 1912 Uşi Antlaşması'nın temel şartları ve Osmanlı Devleti açısından sonuçları nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "eksik",
+     "metin": "Bu ünite Birinci Dünya Savaşı'nı da kapsar, ama kartlarda ve soru-cevapta yoktur. Osmanlı 2 Ağustos 1914 Türk-Alman ittifakıyla hukuken bağlandı; Goeben (Yavuz) ve Breslau (Midilli) 29 Ekim 1914'te Sivastopol ve Odessa'yı bombaladı.",
+     "sayfa": "43-44"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Cepheler: Kafkas (Sarıkamış, Enver Paşa 2 Ocak 1915'te cepheyi terk etti), Kanal, Çanakkale (18 Mart 1915 deniz zaferi, 25 Nisan kara çıkarması), Irak, Suriye-Filistin, Hicaz-Yemen; müttefiklere yardım için Galiçya, Romanya, Makedonya.",
+     "sayfa": "44-53"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Taksim projeleri: Mac Mahon-Abdullah görüşmesi (23 Ekim 1914), 26 Nisan 1915 Londra Antlaşması, Sykes-Picot, St. Jean de Maurienne, Balfour Deklarasyonu.",
+     "sayfa": "55-56"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Wilson İlkeleri (8 Ocak 1918, 14 madde; Osmanlı'yı ilgilendiren 12. madde). Barış antlaşmaları: Versay (28 Haziran 1919), Saint-Germain, Neuilly, Trianon.",
+     "sayfa": "59-60, 67"
+    }
+   ]
+  },
+  "3": {
+   "uniteler": [
+    3
+   ],
+   "sayfalar": "72-111",
+   "maddeler": [
+    {
+     "durum": "dogru",
+     "metin": "Mondros Mütarekesi (30 Ekim 1918) 7. maddesi (stratejik nokta) ve 24. maddesi (altı vilayet) galiplere işgal hakkı verdi; işgallerde sürekli 7. madde bahane edildi.",
+     "sayfa": "73, 77, 83, 107",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Mondros Mütarekesi (7. ve 24. Maddeleri)"
+      },
+      {
+       "tur": "soru",
+       "metin": "Mondros Mütarekesi'nin hukuki niteliği ile İtilaf Devletleri'nin antlaşma sonrasında uyguladığı haksız işgaller arasındaki çelişki nedir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Kuvayı Milliye ilk olarak Ödemiş ve Ayvalık'ta kuruldu.",
+     "sayfa": "90",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Kuvayı Milliye"
+      },
+      {
+       "tur": "soru",
+       "metin": "Kuvayı Milliye (Milli Kuvvetler) birliklerinin doğuşu ve Millî Mücadele'ye sağladığı temel faydalar nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "İzmir'in 15 Mayıs 1919'da Yunanlılarca işgali ve ardından gelen mitingler.",
+     "sayfa": "82-86",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "İzmir'in İşgali (15 Mayıs 1919)"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Mütarekeden bir hafta sonra, 7 Kasım 1918'de Edirne'de Trakya-Paşaeli Müdafaa Heyet-i Osmaniyesi kuruldu ve Trakya-Paşaeli gazetesini çıkardı.",
+     "sayfa": "88",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Trakya-Paşaeli Müdafaa-i Hukuk Cemiyeti"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Vilayat-ı Şarkiye Müdafaa-i Hukuk Cemiyeti İstanbul merkezlidir ve Doğu Anadolu'da şubeler açarak Ermeni tehlikesine karşı çalıştı.",
+     "sayfa": "88, 96",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Vilayat-ı Şarkiye Müdafaa-i Hukuk Cemiyeti"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Amasya Genelgesi 21-22 Haziran 1919 gecesi yayımlandı: vatanın bütünlüğü ve milletin bağımsızlığı tehlikededir…",
+     "sayfa": "95",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Amasya Genelgesi (21-22 Haziran 1919)"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Erzurum Kongresi'nde 9 kişilik Heyet-i Temsiliye seçildi; başkanı Mustafa Kemal Paşa.",
+     "sayfa": "97",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Heyet-i Temsiliye"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Amasya Görüşmeleri (20-22 Ekim 1919): Bahriye Nazırı Salih Paşa ile 5 protokol; İstanbul Hükûmeti Heyet-i Temsiliyeyi resmen tanıdı.",
+     "sayfa": "101",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Amasya Görüşmeleri (20-22 Ekim 1919)"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Mütareke imzalandığında Mustafa Kemal Paşa Katma'daydı; İskenderun'a asker çıkarılmasına karşı çıktı.",
+     "sayfa": "75, 91",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Mustafa Kemal Paşa'nın Mondros Mütarekesi sonrasında Harbiye Nezareti ile yaşadığı telgraf trafiği ve İskenderun kararı nedir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "13 Kasım 1918'de İstanbul'a geldi, 'Geldikleri gibi giderler' dedi; altı ayda Padişahla dört kez görüştü, Minber gazetesini çıkardı; Şişli'deki evinde Ali Fuat, Kâzım Karabekir ve İsmet Beylerle görüştü.",
+     "sayfa": "92, 104",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Mustafa Kemal Paşa'nın İstanbul'da kaldığı altı aylık sürede yürüttüğü siyasi temaslar ve faaliyetler nelerdir?"
+      },
+      {
+       "tur": "soru",
+       "metin": "Mustafa Kemal Paşa'nın Şişli'deki evinde komutanlarla yaptığı toplantılarda belirlenen Millî Mücadele stratejisi nedir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Çanakkale Boğazı'nın işgali, filonun Karadeniz'e açılıp Kırım'a asker çıkarması, Batum'un İngilizlerce kontrolü (18 Aralık 1918); 13 Kasım 1918'de 61 parçalık filo İstanbul'da.",
+     "sayfa": "78-80",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "İtilaf Devletleri'nin Çanakkale Boğazı ve Karadeniz çevresindeki işgal hamleleri ile Kafkasya politikaları nasıl gelişmiştir?"
+      },
+      {
+       "tur": "soru",
+       "metin": "İtilaf Devletleri'nin İstanbul'u işgal etme gerekçeleri ve başkentin stratejik önemi Ünite 3 kaynaklarında nasıl açıklanmaktadır?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Ahmet İzzet Paşa'nın istifası ve Tevfik Paşa hükûmeti; ardından 4 Mart 1919'da Damat Ferit hükûmeti.",
+     "sayfa": "80, 93",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "İşgaller karşısında Osmanlı Hükümeti'nin izlediği tutum ve başkentte yaşanan siyasi gelişmeler nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "eksik",
+     "metin": "Millî Mücadele'nin ilk kurşunu 19 Aralık 1918'de Dörtyol'da Fransızlara karşı atıldı. Yunanlılara karşı ilk kurşunu İzmir'de Hasan Tahsin (Osman Nevres) attı.",
+     "sayfa": "76, 83"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Mustafa Kemal Paşa 19 Mayıs 1919'da 9. Ordu Müfettişi olarak 19 kişilik heyetle Samsun'a çıktı; 28 Mayıs 1919 Havza Genelgesi.",
+     "sayfa": "94, 104"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Erzurum Kongresi (23 Temmuz-7 Ağustos 1919) ve Sivas Kongresi (4-11 Eylül 1919). Sivas'ta manda reddedildi; beyannamenin ilk maddesi: millî sınırlar içindeki vatan parçaları bir bütündür.",
+     "sayfa": "97-100, 111"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Sultanahmet mitingleri dört kez yapıldı (23 Mayıs, 30 Mayıs, 10 Ekim 1919, 13 Ocak 1920); her birine 150-200 bin kişi katıldı.",
+     "sayfa": "86"
+    }
+   ]
+  },
+  "4": {
+   "uniteler": [
+    4
+   ],
+   "sayfalar": "112-153",
+   "maddeler": [
+    {
+     "durum": "dogru",
+     "metin": "Misak-ı Millî, son Osmanlı Mebusan Meclisinin 28 Ocak 1920 oturumunda kabul edildi; Millî Mücadele'nin bağımsızlık bildirisidir.",
+     "sayfa": "142",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Misak-ı Millî"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "TBMM 23 Nisan 1920'de, Hacı Bayram Camii'nde kılınan cuma namazının ardından, en yaşlı üye Sinop Mebusu Mehmet Şerif Bey'in konuşmasıyla açıldı.",
+     "sayfa": "117-118",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "23 Nisan 1920"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Meclis Hükûmeti sistemi ve kuvvetler birliği: Meclis Başkanı hem hükûmet hem devlet başkanıydı; bu durum 29 Ekim 1923'e kadar sürdü. İstiklal Mahkemeleri kararı 12 Eylül 1920'de alındı, ilk mahkeme 18 Eylül 1920'de kuruldu.",
+     "sayfa": "121",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Meclis Hükûmeti Sistemi"
+      },
+      {
+       "tur": "kart",
+       "metin": "Kuvvetler Birliği İlkesi"
+      },
+      {
+       "tur": "soru",
+       "metin": "Birinci TBMM'nin benimsediği Meclis Hükümeti sistemi ve 'Kuvvetler Birliği' ilkesinin idari ve yargısal işleyişi nasıldır?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Hıyanet-i Vataniye Kanunu (29 Nisan 1920) ve Nisâb-ı Müzakere Kanunu (5 Eylül 1920).",
+     "sayfa": "119, 152",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Hıyanet-i Vataniye Kanunu"
+      },
+      {
+       "tur": "kart",
+       "metin": "Nisâb-ı Müzakere Kanunu"
+      },
+      {
+       "tur": "soru",
+       "metin": "TBMM'nin meşruiyetini korumak ve hukuki altyapısını tesis etmek amacıyla çıkardığı ilk kanunlar nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "25 Nisan'da Geçici İcra Heyeti, 4 Mayıs 1920'de 11 üyeli ilk TBMM Hükûmeti (İcra Vekilleri Heyeti).",
+     "sayfa": "119, 121",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "İcra Vekilleri Heyeti"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Mebusan Meclisinde Müdafaa-i Hukuk Grubu yerine Felah-ı Vatan Grubu kuruldu.",
+     "sayfa": "114",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Felah-ı Vatan Grubu"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "I. TBMM'deki gruplar (Halk Zümresi, İstiklal, Islahat, Tesanüt, Yeşil Ordu…); 10 Mayıs 1921'de Birinci Müdafaa-i Hukuk Grubu kuruldu, İkinci Grup Temmuz 1922'de örgütlendi.",
+     "sayfa": "120",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Birinci Türkiye Büyük Millet Meclisi'nin toplumsal yapısındaki çokseslilik ve bünyesinde barındırdığı siyasi gruplar nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Zafer için 300.000'i muharip 450.000 kişilik kuvvet hesaplandı; lojistik destek dört ana grupta toplandı.",
+     "sayfa": "137",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Millî Mücadele'nin hedeflerine ulaşabilmesi için ihtiyaç duyulan lojistik destek hangi temel kaynaklardan ve yollardan temin edilmiştir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "'Meclis-i Müessisan' ifadesi Kâzım Karabekir ve Selahattin Paşaların tepkisini çekti; seçimlerin 15 gün içinde tamamlanması istendi.",
+     "sayfa": "117",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Mustafa Kemal Paşa'nın İstanbul'un işgalinden sonra Ankara'da açılacak meclis için yayımladığı genelgede kullandığı 'Meclis-i Müessisan' ifadesi komutanlar arasında nasıl karşılanmış ve süreç nasıl şekillenmiştir?"
+      }
+     ]
+    },
+    {
+     "durum": "duzeltme",
+     "metin": "Altyazıda Mustafa Kemal Paşa'nın 120 oyun 'tamamını oy birliğiyle' aldığı söyleniyor. Kitap: 120 oyun 110'unu alarak Meclis Reisi seçildi. Celalettin Arif Bey ise 109 oyla İkinci Reis oldu.",
+     "sayfa": "118",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "23 Nisan 1920'de açılan Türkiye Büyük Millet Meclisi'nin ilk günü yürütülen açılış merasimi ve meclis başkanlığı seçimleri nasıl gerçekleşmiştir?"
+      }
+     ]
+    },
+    {
+     "durum": "duzeltme",
+     "metin": "Altyazı Erzurum Kongresi'nde 'Misak-ı Millî sınırlarından' taviz verilmeyeceğinin ilan edildiğini söylüyor. Misak-ı Millî adı 28 Ocak 1920'de doğar. Erzurum'un kararları millî sınırlar içinde vatanın bütünlüğü, manda ve himayenin reddi ve millî meclisin toplanmasıdır.",
+     "sayfa": "97, 142",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Havza ve Amasya Genelgeleri ile Erzurum ve Sivas Kongreleri'nde alınan kararlar Millî Mücadele'nin temel ilke ve hedeflerini nasıl belirlemiştir?"
+      }
+     ]
+    },
+    {
+     "durum": "eksik",
+     "metin": "16 Mart 1920'de İstanbul resmen işgal edildi ve Meclis-i Mebusan basıldı. Bunun üzerine Ankara'da olağanüstü yetkili meclis kararı alındı.",
+     "sayfa": "115-116, 142"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Şeyhülislam Dürrizade Abdullah Efendi'nin 11 Nisan 1920 fetvası; Kuvayı İnzibatiye (Süleyman Şefik Paşa), Ali Fuat Paşa'nın birliklerince dağıtıldı.",
+     "sayfa": "122-123"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Anadolu Ajansı 6 Nisan 1920'de kuruldu. San Remo Konferansı 19-26 Nisan 1920'de toplandı.",
+     "sayfa": "127, 144"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Sevr Antlaşması 10 Ağustos 1920'de imzalandı ama hiçbir zaman yürürlüğe girmedi; şartları Türklere bağımsız bir devlet bırakmıyordu.",
+     "sayfa": "128-129"
+    }
+   ]
+  }
+ }
+}

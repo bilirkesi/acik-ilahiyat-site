@@ -169,6 +169,16 @@ def course_data(proj, slug):
             "aofInfographic": aof,
             "nlmInfographic": nlm_infographics.get(i),
         })
+    # Kitap kontrol notları (data/<slug>/book_checks.json): altyazı tabanlı kart ve Soru & Cevap içeriğinin
+    # ders kitabıyla karşılaştırması. Yalnız eklenir; mevcut içerik yeniden üretilmez. data.js'e gömülür (çevrimdışı).
+    checks = d / "book_checks.json"
+    if checks.exists():
+        bc = json.loads(checks.read_text(encoding="utf-8"))
+        meta = {k: bc[k] for k in ("kaynak", "kapsam", "tarih") if bc.get(k)}
+        for key, entry in (bc.get("chapters") or {}).items():
+            i = int(key)
+            if 1 <= i <= len(chapters) and entry.get("maddeler"):
+                chapters[i - 1]["bookCheck"] = {**meta, **entry}
     mode = c.get("mode", "lectures")
     # Dersin dili: site bu dili sesli okuma ve ekran okuyucu icin kullanir (İngilizce ders Türkçe okunmaz).
     lang = language_code(load_university(proj.root, slug))
