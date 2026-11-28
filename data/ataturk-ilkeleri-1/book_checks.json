@@ -728,6 +728,779 @@
      "sayfa": "128-129"
     }
    ]
+  },
+  "5": {
+   "uniteler": [
+    5
+   ],
+   "sayfalar": "154-193",
+   "maddeler": [
+    {
+     "durum": "dogru",
+     "metin": "Mondros'la terhis edilen askerler bedenen ve ruhen yorgun, bıkkın dönmüştü; Çanakkale ve Almanların komutasındaki Galiçya dışındaki bütün cephelerde ciddi asker, silah ve ikmal sıkıntısı yaşandı.",
+     "sayfa": "155",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Birinci Dünya Savaşı sonrasında Mondros Mütarekesi ile terhis edilen Osmanlı askerlerinin genel durumu ve Anadolu'daki direniş hareketlerinin başlaması kaynaklarda nasıl açıklanmaktadır?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Ali Fuat Paşa, Genelkurmay karşı çıkmasına rağmen 24 Ekim 1920'de Gediz Taarruzu'nu başlattı, başarısız oldu. Üç sonucu: Ali Fuat Paşa'nın Moskova elçiliğine atanması, Batı Cephesi'nin ikiye ayrılması ve en önemlisi düzenli orduya geçiş.",
+     "sayfa": "156",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Gediz Taarruzu"
+      },
+      {
+       "tur": "soru",
+       "metin": "Gediz Taarruzu ne zaman, kimin komutasında gerçekleşmiştir ve bu harekatın başarısızlıkla sonuçlanmasının ortaya çıkardığı üç temel sonuç nedir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Batı Cephesi'nin kuzey bölgesi Albay İsmet Bey'e, güney bölgesi Albay Refet Bey'e verildi; iki bölge de doğrudan Genelkurmay'a bağlandı.",
+     "sayfa": "156",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Gediz Taarruzu sonrasında ikiye ayrılan Batı Cephesi'nin yeni komuta yapısı nasıl düzenlenmiştir ve hangi komutanlar göreve getirilmiştir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Kütahya'daki Çerkez Ethem (Kuvayı Seyyare) ve Denizli'deki Demirci Efe düzenli orduya katılmak istemedi; Ethem'in tepkisi isyana dönüştü ve Yunan ordusu Uşak grubuyla Afyon, Bursa grubuyla Eskişehir yönünde ilerledi.",
+     "sayfa": "156-157",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Düzenli ordu kurma kararına karşı çıkan Çerkez Ethem ve Demirci Efe'nin tutumları ile Çerkez Ethem İsyanı'nın yarattığı askeri sonuçlar nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Kuvayı Milliye askerî disiplin ve hiyerarşiye sokulamadı; her grup kendi liderini dinledi, halka keyfî davranışlar oldu. Yine de düşmana zarar verdi ve caydırıcı rol oynadı.",
+     "sayfa": "156",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Kuvayı Milliye birliklerinin milli mücadeledeki olumlu hizmetleri nelerdir ve hangi sebeplerle düzenli orduya geçilmesi zorunlu hale gelmiştir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "2 Mayıs 1920'de Bakanlar Kurulu 11 vekille kuruldu. Genelkurmay Başkanlığı Bakanlığının başına Albay İsmet Bey, Millî Savunma Bakanlığına Korgeneral Fevzi Paşa getirildi; MSB, Harbiye ve Bahriye bakanlıklarının yerine geçti, karargâhı Ankara Atatürk Lisesi oldu. 4 Mayıs 1920 genelgesi, 15 Aralık 1920'deki 7 şube ve Ziraat Mektebi binası kitapla aynı.",
+     "sayfa": "157-158",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Erkân-ı Harbiye-i Umumiye Vekâleti"
+      },
+      {
+       "tur": "kart",
+       "metin": "Millî Savunma Bakanlığı"
+      },
+      {
+       "tur": "soru",
+       "metin": "1920 yılı sonlarında Başkomutanlık vekilliği konumundaki Genelkurmay Başkanlığı Bakanlığı'nın kadro yapısı ve çalışma binası nasıldır?"
+      },
+      {
+       "tur": "soru",
+       "metin": "2 Mayıs 1920'de kurulan Milli Savunma Bakanlığı'na kim atanmıştır ve bakanlığın üstlendiği temel görevler nelerdir?"
+      },
+      {
+       "tur": "soru",
+       "metin": "Milli Savunma Bakanlığı'nın Osmanlı idari yapısındaki hangi makamların yerini aldığı ve bu kurumların işlevini nasıl birleştirdiği kaynaklarda nasıl yer almaktadır?"
+      },
+      {
+       "tur": "soru",
+       "metin": "Türkiye Büyük Millet Meclisi Başkanı'nın 4 Mayıs 1920 tarihli genelgesinde ordunun emir ve komuta yetkisi hakkında hangi düzenleme ilan edilmiştir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Gümrü Antlaşması 3 Aralık 1920'de imzalandı; Ermenistan Sevr'i hükümsüz sayacak, ordusu sınırlandırılacaktı. Ermeniler daha önce Misak-ı Millî sınırları dışına atılmıştı.",
+     "sayfa": "160",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Gümrü Antlaşması"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Tekâlif-i Milliye emirleri 7-8 Ağustos 1921'de yayımlandı; her ilçede komisyon kuruldu, birçok malın %40'ına bedeli sonra ödenmek üzere el konuldu.",
+     "sayfa": "176-177",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Tekâlif-i Milliye Emirleri"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Büyük Taarruz 26 Ağustos, Başkomutanlık Meydan Muharebesi 30 Ağustos 1922. 'Ordular! İlk hedefiniz Akdeniz'dir. İleri!' emri 1 Eylül 1922'de verildi; Türk süvarileri 9 Eylül'de İzmir'e girdi.",
+     "sayfa": "179, 183",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Büyük Taarruz ve Başkomutanlık Meydan Muharebesi"
+      }
+     ]
+    },
+    {
+     "durum": "duzeltme",
+     "metin": "Düzenli orduya geçiş kararı ve Batı Cephesi'nin ikiye ayrılması 28 Kasım değil, 8 Kasım 1920'dir (Ali Fuat Paşa'nın Ankara'ya geldiği gün; Nutuk).",
+     "sayfa": "156",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Gediz Taarruzu sonrasında ikiye ayrılan Batı Cephesi'nin yeni komuta yapısı nasıl düzenlenmiştir ve hangi komutanlar göreve getirilmiştir?"
+      }
+     ]
+    },
+    {
+     "durum": "duzeltme",
+     "metin": "Kitap Irak'ta zafer kazanıldığını söylemez: düşmana üstünlük sağlanmasına rağmen ikmal sürdürülemediği için muharebeler zaferle sonuçlanamamıştır.",
+     "sayfa": "155",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "1912-1922 yılları arasında Türk ordusunun yaşadığı 10 yıllık savaş döneminde Çanakkale ve Galiçya haricindeki cephelerde yaşanan temel sıkıntılar nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "duzeltme",
+     "metin": "Kitaba göre Kuvayı Milliye düşmanın ilerleyişini durdurmakta başarı sağlayamadı; katkısı düşmanın istediği yeri rahatça işgal edemeyeceğini göstermektir.",
+     "sayfa": "156",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Kuvayı Milliye birliklerinin milli mücadeledeki olumlu hizmetleri nelerdir ve hangi sebeplerle düzenli orduya geçilmesi zorunlu hale gelmiştir?"
+      }
+     ]
+    },
+    {
+     "durum": "kitapta_yok",
+     "metin": "Gümrü'nün 'TBMM'nin ilk uluslararası antlaşması' olduğu ifadesi bu ünitede geçmiyor.",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Gümrü Antlaşması"
+      }
+     ]
+    },
+    {
+     "durum": "eksik",
+     "metin": "Birinci İnönü (6-11 Ocak 1921) düzenli ordunun Batı Cephesi'nde Yunanlılarla yaptığı ilk muharebedir: İsmet Bey'in 6.000 kişilik birliği 20.000 kişilik Yunan ordusunu durdurdu. Taarruz başladığında İsmet Bey Ethem isyanını bastırmak için Kütahya'daydı.",
+     "sayfa": "167"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Ethem, isyanı Yunanlılara bildirip onları taarruza teşvik etti. İkinci İnönü'den sonra İsmet Bey 31 Mart 1921'de tuğgeneral, Fevzi Paşa orgeneral oldu.",
+     "sayfa": "167, 172"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Başkomutanlık Kanunu 5 Ağustos 1921; Sakarya 23 Ağustos-13 Eylül 1921. Sakarya'dan sonra 19 Eylül 1921'de Mustafa Kemal'e Gazi unvanı ve Mareşal rütbesi verildi.",
+     "sayfa": "179, 193"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Gümrü'nün diğer maddeleri: Ermenistan'daki Müslümanların hakları korunacak, TBMM gerekirse Ermenistan topraklarında askerî faaliyette bulunabilecek. 5 Aralık 1920'de Ermenistan Ruslarca işgal edildi; doğu sınırı Moskova ve Kars antlaşmalarıyla kesinleşti.",
+     "sayfa": "160"
+    }
+   ]
+  },
+  "6": {
+   "uniteler": [
+    6
+   ],
+   "sayfalar": "194-219",
+   "maddeler": [
+    {
+     "durum": "dogru",
+     "metin": "Mudanya Mütarekesi 11 Ekim 1922'de imzalandı; Millî Mücadele'nin askerî safhası başarıyla bitti, Doğu Trakya (Edirne, Kırklareli, Tekirdağ) savaşsız kurtuldu. Kurtuluş Savaşı'nın zaferini gösteren ilk diplomatik belgedir.",
+     "sayfa": "196-197",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Mudanya Mütarekesi"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "İtilaf devletlerinin İstanbul Hükûmetini de davet etmesi üzerine Dr. Rıza Nur ve 78 arkadaşının önergesiyle 1 Kasım 1922'de saltanat halifelikten ayrılıp kaldırıldı. Tevfik Paşa 4 Kasım'da istifa etti, Vahdettin 17 Kasım'da Malaya zırhlısıyla Malta'ya gitti.",
+     "sayfa": "198-199",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Saltanatın Kaldırılması"
+      },
+      {
+       "tur": "soru",
+       "metin": "İtilaf Devletleri'nin İstanbul Hükümeti'ni Lozan Konferansı'na davet etmesi üzerine TBMM'de ne tür siyasi gelişmeler yaşanmış ve Saltanat nasıl kaldırılmıştır?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Yusuf Kemal Bey 24 Ekim 1922'de Hariciye Vekilliğinden istifa etti, yerine İsmet Paşa getirildi ve başdelege oldu (yardımcıları Dr. Rıza Nur, Hasan Saka).",
+     "sayfa": "200",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "İsmet Paşa"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "TBMM 20 Ekim 1922 notasıyla konferansın İzmir'de toplanmasını teklif etti; İtilaf devletleri tarafsız İsviçre'nin Lozan şehrini ve 13 Kasım 1922'yi seçti.",
+     "sayfa": "198",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Lozan Barış Konferansı'nın toplanma yeri ve tarihi nasıl belirlenmiş, TBMM ile İtilaf Devletleri arasında bu konuda ne tür görüş ayrılıkları yaşanmıştır?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Katılımcılar beş gruptu: çağrı yapanlar (İngiltere, Fransa, İtalya, Japonya), bütün görüşmelere katılanlar (Türkiye, Yunanistan, Romanya, Yugoslavya), gözlemci ABD, Boğazlar için çağrılanlar ve ticaret için katılanlar. İsmet Paşa açılışta Türkiye'nin egemen, bağımsız ve eşit haklara sahip devlet olarak kabulünü istedi.",
+     "sayfa": "200-201",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Lozan Barış Konferansı'na katılan devletler hangi gruplara ayrılmıştır ve açılış oturumunda İsmet Paşa'nın vurguladığı temel tezler nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "İtilaf devletleri Mondros'un, Türkler Mudanya'nın esas alınmasını istedi; İsmet Paşa Curzon'a 'Ben buraya Mondros'tan değil, Mudanya'dan geldim' dedi.",
+     "sayfa": "201",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Lozan Konferansı'nda tarafların bakış açıları arasındaki temel zıtlık nedir ve İsmet Paşa ile Lord Curzon arasındaki tartışma nasıl gelişmiştir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Kapitülasyonlar ve Osmanlı borçlarının tamamının ödenmesi konusunda uzlaşılamadı; İsmet Paşa 'Memleketimi esarete mahkûm eden bir belgeye imza koyamam' dedi ve görüşmeler 4 Şubat 1923'te kesildi.",
+     "sayfa": "203",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "4 Şubat 1923"
+      },
+      {
+       "tur": "soru",
+       "metin": "Lozan Konferansı'nın birinci döneminde müzakerelerin kesintiye uğramasına ve 4 Şubat 1923'te heyetlerin ayrılmasına yol açan temel sebepler nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Türkiye İktisat Kongresi 17 Şubat-4 Mart 1923'te İzmir'de toplandı; Kazım Karabekir başkanlığında 1135 üye katıldı, Misak-ı İktisadi kabul edildi.",
+     "sayfa": "204, 219",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Türkiye İktisat Kongresi"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "TBMM'nin 8 Mart 1923 tarihli tasarısına İtilaf devletleri 28 Mart'ta olumlu yanıt verdi; ikinci dönem 23 Nisan 1923'te Uşi'deki Şato Oteli'nde başladı. Fransa ve İtalya savaş tazminatı isteğinden vazgeçti.",
+     "sayfa": "205",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Lozan Konferansı'nın ikinci dönemi ne zaman başlamış ve bu dönemde daha çok hangi konular üzerinde durulmuştur?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Yunanistan'dan tazminat istenmedi, Karaağaç savaş tazminatı sayıldı. İsmet Paşa'nın Ankara'nın olumsuz yanıtına rağmen bunu kabul etmesi Rauf Bey hükûmetiyle ilişkiyi kopma noktasına getirdi; görüşmeler 17 Temmuz 1923'te tamamlandı.",
+     "sayfa": "205-206",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Karaağaç"
+      },
+      {
+       "tur": "soru",
+       "metin": "Lozan Barış Antlaşması'nın imzalanması öncesinde İsmet Paşa ile Ankara Hükümeti (Rauf Bey) arasında yaşanan gerginlik nasıl çözülmüştür?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Lozan 24 Temmuz 1923'te Lozan Üniversitesine ait Rumine Sarayı'nda imzalandı; 143 madde ve 17 ekten oluşur. İmzacılar Türkiye, İngiltere, Fransa, İtalya, Japonya, Yunanistan, Romanya ve Yugoslavya; ABD gözlemci olduğu için imzalamadı.",
+     "sayfa": "206",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "24 Temmuz 1923"
+      },
+      {
+       "tur": "soru",
+       "metin": "Lozan Barış Antlaşması hangi tarihte, nerede imzalanmıştır ve antlaşmanın hukuki yapısı ile imzalayan devletler hangileridir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Haber 101 pare topla duyuruldu, Kurban Bayramı'na denk geldi. Onaydan altı hafta sonra 6 Ekim 1923'te Şükrü Naili Paşa komutasındaki Türk askeri İstanbul'a girdi. Atatürk Lozan'ı 'büyük bir suikastın çöküşünü anlatan bir belge' olarak niteledi.",
+     "sayfa": "206, 211",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Lozan Barış Antlaşması'nın Türk halkı tarafından karşılanması ve İstanbul'un işgalden kurtulması süreci nasıl gerçekleşmiştir?"
+      },
+      {
+       "tur": "soru",
+       "metin": "Lozan Barış Antlaşması'nın Türkiye Cumhuriyeti açısından tarihi önemi nedir ve Atatürk bu antlaşmayı nasıl değerlendirmiştir?"
+      }
+     ]
+    },
+    {
+     "durum": "duzeltme",
+     "metin": "Kitaba göre birinci dönemde sınır meseleleri çözülmemişti: Şubat 1923 başında Musul (Irak sınırı), Karaağaç (Doğu Trakya sınırı), mali-ekonomik konular ve kapitülasyonlar hâlâ açıktı. Birinci dönemde ilerleme daha çok Boğazlar konusundaydı.",
+     "sayfa": "202",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Lozan Konferansı'nın ikinci dönemi ne zaman başlamış ve bu dönemde daha çok hangi konular üzerinde durulmuştur?"
+      }
+     ]
+    },
+    {
+     "durum": "eksik",
+     "metin": "Konferans İngiltere'deki hükûmet değişikliği yüzünden bir hafta gecikti: 20 Kasım 1922'de Mont Bénon Gazinosu'nda açıldı, görüşmeler 21 Kasım'da Uşi Şatosu'nda başladı. Görüşme dili Fransızcaydı.",
+     "sayfa": "200-201"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Lozan 23 Ağustos 1923'te II. TBMM tarafından onaylandı, 6 Haziran 1924'te yürürlüğe girdi. Boğazlar hükümleri Misak-ı Millî'ye aykırı olarak egemenliği kısıtladı; Musul sorunu çözülemedi.",
+     "sayfa": "205-208"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Mudanya'dan sonra İngiltere'de hükûmet değişti, Lloyd George prestij kaybıyla düştü. Mudanya'da Yunanistan'ı İngiltere temsil etti.",
+     "sayfa": "196-197"
+    }
+   ]
+  },
+  "7": {
+   "uniteler": [
+    7
+   ],
+   "sayfalar": "220-253",
+   "maddeler": [
+    {
+     "durum": "dogru",
+     "metin": "Mustafa Kemal 8 Nisan 1923'te Müdafaa-i Hukuk Grubu adına dokuz maddelik 'Millî Umdeler Beyannamesi'ni açıkladı; Dokuz Umde Halk Fırkasının temel ilkeleri oldu.",
+     "sayfa": "222, 238",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Dokuz Umde"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Terakkiperver Cumhuriyet Fırkası 17 Kasım 1924'te kuruldu: genel başkan Kazım Karabekir, genel sekreter Ali Fuat Paşa, ikinci başkanlar Adnan Adıvar ve Rauf Bey (Refet Bele de istifa edenler arasında). Programın 6. maddesi dinî inançlara saygı; serbest ekonomi, tek dereceli seçim ve yabancı sermayenin teşviki. Şeyh Sait İsyanı'yla irtibat gerekçesiyle 5 Haziran 1925'te kapatıldı; yaklaşık altı buçuk ay çalıştı, vekilleri 1927'ye kadar mecliste kaldı.",
+     "sayfa": "229-230",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Terakkiperver Cumhuriyet Fırkası"
+      },
+      {
+       "tur": "soru",
+       "metin": "Terakkiperver Cumhuriyet Fırkası mecliste ne kadar süre faaliyet göstermiş ve partinin kapatılma gerekçesi kaynaklarda nasıl ifade edilmiştir?"
+      },
+      {
+       "tur": "soru",
+       "metin": "Terakkiperver Cumhuriyet Fırkası'nın kurucuları kimlerdir ve parti programındaki 6. madde ile ekonomi anlayışı kaynaklarda nasıl açıklanmaktadır?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "İsmet İnönü 4 Mart 1925'te Takrir-i Sükûn Kanunu'nu kabul ettirdi; Doğu'da ve Ankara'da İstiklal Mahkemeleri kuruldu.",
+     "sayfa": "231-232",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Takrir-i Sükûn Kanunu"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Serbest Cumhuriyet Fırkası 12 Ağustos 1930'da Ali Fethi Okyar başkanlığında kuruldu; Mustafa Kemal laikliğe bağlılık ve halkı kavgaya sürüklememe istedi, Nuri Conker, Tahsin Uzer ve Makbule Atadan partiye güven vermek için katıldı. Fethi Bey 17 Kasım 1930'da partiyi feshetti.",
+     "sayfa": "234-236",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Serbest Cumhuriyet Fırkası"
+      },
+      {
+       "tur": "soru",
+       "metin": "Serbest Cumhuriyet Fırkası Genel Başkanı Ali Fethi Okyar'ın hükümete yönelttiği temel ekonomik eleştiriler ve partinin kapanış süreci nasıl gerçekleşmiştir?"
+      },
+      {
+       "tur": "soru",
+       "metin": "Serbest Cumhuriyet Fırkası'nın kurulma fikir süreci, Mustafa Kemal Paşa'nın Ali Fethi Bey'e telkin ettiği temel ilkeler ve partiye güven kazandırmak için atılan adımlar nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Mustafa Kemal 1919-1927'yi anlatan Nutuk'u CHF'nin 15-23 Ekim 1927'deki II. Kurultayı'nda okudu.",
+     "sayfa": "238",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Büyük Nutuk"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Reşit Galip köylüyü borçtan kurtarmayı ve büyük araziyi bölüp köylüye vermeyi savundu; Yusuf Akçura 1925 Darülfünun konuşmasında 'ıslahat-ı arziye' istedi.",
+     "sayfa": "241",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "1930'lu yıllarda gündeme oturan toprak reformu konusunda Reşit Galip ve Yusuf Akçura'nın ileri sürdüğü temel görüşler nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Atatürk 1 Kasım 1936 konuşmasında her çiftçinin toprak sahibi olması gerektiğini söyledi ama büyük toprak sahiplerine değinmedi; 1 Kasım 1937'de büyük çiftlik arazilerinin sınırlandırılmasını istedi.",
+     "sayfa": "241",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Atatürk Dönemi Toprak Reformu Çalışmaları"
+      },
+      {
+       "tur": "soru",
+       "metin": "Atatürk'ün 1936 ve 1937 yıllarındaki TBMM açılış konuşmalarında toprak reformu ve büyük çiftlik arazileri hakkındaki tutumu nasıl değişip şekillenmiştir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "1923-1933'te 22.233 aileye 731.450 dönüm devlet arazisi verildi; ayrıca 1.287 aileye 346.076 dönüm istimlak edilen arazi bedeli 20 yılda ödenmek üzere dağıtıldı.",
+     "sayfa": "241",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Cumhuriyet'in ilk yıllarında Türk iktisadının temelini oluşturan tarım ve köy kalkınması doğrultusunda köylüye arazi dağıtımı hakkında ne tür veriler bulunmaktadır?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "1926'da müfettiş Hamdi Bey rapor hazırladı; merkezi Diyarbakır olan Birinci Genel Müfettişliğin başına İbrahim Tali Öngören getirildi. Şükrü Kaya, Öngören ve Hüsrev Gerede'nin de raporları var.",
+     "sayfa": "242",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Birinci Genel Müfettişlik"
+      },
+      {
+       "tur": "soru",
+       "metin": "Doğu ve Güneydoğu Anadolu'da feodal yapının ve bölgesel isyanların giderilmesine yönelik hazırlanan raporlar ve kurulan Birinci Genel Müfettişlik hakkında ne söylenebilir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Dersim'de isyan 1937 Mart'ında başladı; 3 Mayıs 1937'de uçakların da kullanıldığı harekât başladı; Seyit Rıza 10 Eylül 1937'de teslim oldu; 11 idam, 35 ağır hapis cezası verildi.",
+     "sayfa": "242",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "1937 yılında Dersim bölgesinde patlak veren isyanın gelişimi, Seyit Rıza'nın ültimatomu ve askeri harekatın sonuçları kaynaklarda nasıl anlatılmaktadır?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Atatürk-İnönü anlaşmazlığı: Nyon metni, Bomonti ve Gazi Orman Çiftliği bira fabrikaları, Dizbağı Nişanı haberi, Hatay. Celal Bayar Atatürk döneminin son başbakanıdır; atama 1 Kasım 1937'de meclise bildirildi.",
+     "sayfa": "243-244",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Celal Bayar (1937)"
+      },
+      {
+       "tur": "soru",
+       "metin": "Mustafa Kemal Atatürk ile İsmet İnönü arasında 1930'lu yıllarda yaşanan temel fikir ayrılıkları nelerdir ve İnönü'nün istifası süreci nasıl gelişmiştir?"
+      }
+     ]
+    },
+    {
+     "durum": "duzeltme",
+     "metin": "Kitap İnönü'nün istifası için iki tarih veriyor: s. 244'te 20 Eylül 1937, s. 243 ve kronolojide 25 Ekim 1937 (Bayar 20 Eylül'de başbakan vekili olmuştu). Sınavda kronolojideki 25 Ekim 1937 tarihine dikkat et.",
+     "sayfa": "243-244, 252",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Mustafa Kemal Atatürk ile İsmet İnönü arasında 1930'lu yıllarda yaşanan temel fikir ayrılıkları nelerdir ve İnönü'nün istifası süreci nasıl gelişmiştir?"
+      }
+     ]
+    },
+    {
+     "durum": "duzeltme",
+     "metin": "Şükrü Kaya müfettiş değil İçişleri Bakanıdır; raporu bakan olarak hazırlamıştır.",
+     "sayfa": "242",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Doğu ve Güneydoğu Anadolu'da feodal yapının ve bölgesel isyanların giderilmesine yönelik hazırlanan raporlar ve kurulan Birinci Genel Müfettişlik hakkında ne söylenebilir?"
+      }
+     ]
+    },
+    {
+     "durum": "kitapta_yok",
+     "metin": "Fethi Okyar'ın 'demiryolu yapımının tek kuşağa yüklenmesi', aşırı vergi ve paranın değer kaybı eleştirileri kitapta bu ayrıntıyla geçmiyor; kitap yalnız ekonomi ve demiryolu politikalarını yanlış bulduğunu söyler.",
+     "sayfa": "234",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Serbest Cumhuriyet Fırkası Genel Başkanı Ali Fethi Okyar'ın hükümete yönelttiği temel ekonomik eleştiriler ve partinin kapanış süreci nasıl gerçekleşmiştir?"
+      }
+     ]
+    },
+    {
+     "durum": "eksik",
+     "metin": "Halifelik 3 Mart 1924'te Şeyh Saffet Efendi ve 53 arkadaşının teklifiyle kaldırıldı; Şer'iye ve Evkaf Vekâleti de kaldırıldı.",
+     "sayfa": "228"
+    },
+    {
+     "durum": "eksik",
+     "metin": "SCF 1930 yerel seçimlerinde 502 belediyeden 22'sini kazandı. Partinin adını 7 Ağustos'ta Mustafa Kemal koydu; programı 11 maddeydi.",
+     "sayfa": "234-236"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Menemen Olayı'nda yedek subay öğretmen Kubilay şehit edildi; olay laik uygulamaların toplumda benimsenmesinin önemini gösterdi.",
+     "sayfa": "236"
+    },
+    {
+     "durum": "eksik",
+     "metin": "İstiklal Mahkemeleri 7 Mart 1927'de kapandı. İki dereceli seçim 1945'e kadar sürdü; ilk tek dereceli seçim 1945'te yapıldı.",
+     "sayfa": "231, 250"
+    }
+   ]
+  },
+  "8": {
+   "uniteler": [
+    8
+   ],
+   "sayfalar": "254-295",
+   "maddeler": [
+    {
+     "durum": "dogru",
+     "metin": "'Yurtta sulh, cihanda sulh' ilk kez 20 Nisan 1931 seçim beyannamesinde dile getirildi; CHF'nin genel siyasetini ifade eder.",
+     "sayfa": "256",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Yurtta Sulh, Cihanda Sulh"
+      },
+      {
+       "tur": "soru",
+       "metin": "Atatürk dönemi Türk dış politikasının genel ruhunu yansıtan temel ilkeler ve bu dönemin genel hedefleri kaynaklarda nasıl özetlenmektedir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Birinci Dünya Savaşı sonrası düzenden memnun olmayan Almanya, İtalya, Japonya revizyonist; memnun olanlar anti-revizyonist bloktaydı. Türkiye statükoyu koruma çizgisinde kaldı.",
+     "sayfa": "257-258",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "1930'lu yıllarda uluslararası alanda beliren 'revizyonist' ve 'anti-revizyonist' bloklaşma karşısında Türkiye nasıl bir dış politika çizgisi benimsemiştir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Musul Lozan'da çözülemedi; 1924'te Haliç Konferansı'nda (Fethi Okyar-Sir Percy Cox) görüşüldü, 20 Eylül 1924'ten itibaren Milletler Cemiyetine taşındı. Türkiye halk oylaması istedi; komisyon raporu (16 Temmuz 1925) Musul'un Irak'a bırakılmasını önerdi. 5 Haziran 1926 Ankara Antlaşması'yla Musul Irak'ta kaldı, Türkiye 25 yıl Irak petrol gelirlerinin %10'unu aldı.",
+     "sayfa": "261-263",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Musul Meselesi"
+      },
+      {
+       "tur": "soru",
+       "metin": "Musul Meselesi'nin Lozan Barış Konferansı'nda ve sonrasındaki ikili görüşmelerde çözülememesi üzerine Milletler Cemiyeti süreci nasıl işlemiştir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Kellogg-Briand Paktı 27 Ağustos 1928'de Paris'te imzalandı; Türkiye çekince koymadan katıldı, TBMM 19 Ocak 1929'da onayladı.",
+     "sayfa": "266, 269",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Kellogg-Briand Paktı"
+      },
+      {
+       "tur": "soru",
+       "metin": "Türkiye'nin Kellogg-Briand Paktı'na katılma süreci ve bu paktın Türk dış politikası açısından önemi nedir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "ABD ile 6 Ağustos 1923'te Genel Antlaşma imzalandı, ama Ermeni lobisi ve misyonerler yüzünden Kongre gerekli 2/3 çoğunluğu sağlayamadı. 17 Şubat 1927 belgesiyle ilişkiler kuruldu; 1931'de afyon işleme fabrikaları kapatılarak gerilim azaltıldı.",
+     "sayfa": "269",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Lozan sonrasında Türkiye ile Amerika Birleşik Devletleri arasındaki diplomatik ilişkilerin gelişimi ve ABD Kongresi'nin tutumu nasıl şekillenmiştir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Atatürk'ün isteğiyle Türkiye başvurmadı, davet edildi: 6 Temmuz 1932'de İspanya'nın teklifi ve Yunanistan'ın desteğiyle davet kararı alındı, 18 Temmuz 1932'de 43 üyenin oybirliğiyle Milletler Cemiyetine girdi.",
+     "sayfa": "274",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Milletler Cemiyeti'ne Üyelik (1932)"
+      },
+      {
+       "tur": "soru",
+       "metin": "Türkiye'nin Milletler Cemiyeti'ne üye olma süreci ve Atatürk'ün bu konudaki özel şartı nasıl gerçekleşmiştir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Türk-Yunan yakınlaşması 30 Ekim 1930 antlaşmalarıyla başladı; 14 Eylül 1933 Samimi Dostluk Paktı imzalandı. Venizelos 12 Ocak 1934'te Atatürk'ü Nobel Barış Ödülü'ne aday gösterdi.",
+     "sayfa": "268, 281",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Balkan Antantı'nın kurulmasına giden süreçte Türkiye ile Yunanistan arasındaki diplomatik yakınlaşma ve Eleftherios Venizelos'un tarihi teklifi nedir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Balkan Antantı 9 Şubat 1934'te Türkiye, Yunanistan, Romanya ve Yugoslavya arasında imzalandı; taraflar birbirinin sınırlarını korumayı üstlendi. Arnavutluk ve Bulgaristan dışında kaldı. Öncesinde 1930 Atina, 1931 İstanbul, 1932 Bükreş, 1933 Selanik Balkan Konferansları yapıldı.",
+     "sayfa": "281-282",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Balkan Antantı (9 Şubat 1934)"
+      },
+      {
+       "tur": "soru",
+       "metin": "9 Şubat 1934 tarihinde imzalanan Balkan Antantı'na hangi devletler katılmış, hangi devletler antantın dışında kalmayı tercih etmiştir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "İtalya'nın Habeşistan'ı işgali (3 Ekim 1935) gibi gelişmeler üzerine Türkiye 11 Nisan 1936 notasıyla Boğazlar rejiminin değiştirilmesini istedi. Montrö Sözleşmesi 20 Temmuz 1936'da imzalandı; uluslararası komisyon kaldırıldı, Boğazlarda Türk egemenliği sağlandı.",
+     "sayfa": "258, 282-283",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Montrö Boğazlar Sözleşmesi (20 Temmuz 1936)"
+      },
+      {
+       "tur": "soru",
+       "metin": "20 Temmuz 1936 tarihinde imzalanan Montrö Boğazlar Sözleşmesi'nin Türkiye'ye sağladığı temel askeri ve hukuki kazanımlar nelerdir?"
+      },
+      {
+       "tur": "soru",
+       "metin": "Montrö Boğazlar Sözleşmesi'nin toplanmasını gerekli kılan uluslararası güvenlik krizleri ve Türkiye'nin diplomatik girişimleri nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Sâdâbât Paktı 8 Temmuz 1937'de Tahran'da Sâdâbât Sarayı'nda Türkiye, İran, Irak ve Afganistan arasında imzalandı; İtalya tehlikesine karşı bölgesel iş birliğiydi.",
+     "sayfa": "284-285",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Sâdâbât Paktı (8 Temmuz 1937)"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "İskenderun Sancak Meclisi 2 Eylül 1938'de devletin adını Hatay Devleti yaptı; Fransa 23 Haziran 1939 antlaşmasıyla katılımı kabul etti; Hatay Millet Meclisi 29 Haziran 1939'da Türkiye'ye katılma kararı aldı.",
+     "sayfa": "277, 294",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Hatay Meselesi"
+      }
+     ]
+    },
+    {
+     "durum": "kitapta_yok",
+     "metin": "Balkan Antantı'nın 'Atina'da imzalandığı' ve tarafların 'birbirinden habersiz siyasi yükümlülük altına girmeme' taahhüdü bu ünitede geçmiyor.",
+     "sayfa": "282",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "9 Şubat 1934 tarihinde imzalanan Balkan Antantı'na hangi devletler katılmış, hangi devletler antantın dışında kalmayı tercih etmiştir?"
+      }
+     ]
+    },
+    {
+     "durum": "eksik",
+     "metin": "Atatürk 9 Eylül 1923'te CHP'yi kurdu. Ekonomide İzmir İktisat Kongresi'ndeki Misak-ı İktisadi çerçevesinde hareket edildi.",
+     "sayfa": "259-260"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Türk-İran: 22 Nisan 1926 Tahran Güvenlik ve Dostluk Antlaşması, 15 Haziran 1928 ek protokol. Türk-Afgan Dostluk ve İş Birliği Antlaşması 25 Mayıs 1928'de Amanullah Han'ın Ankara ziyaretinde imzalandı.",
+     "sayfa": "272-273, 294"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Sovyet Rusya 1934 Balkan Paktı'na karşı çıktı ve ilişkiler gerilemeye başladı; I. Beş Yıllık Plan Rus uzmanlarca hazırlanmıştı. Türkiye 1937 Nyon Konferansı'nda İngiltere'yi destekledi.",
+     "sayfa": "275, 280"
+    }
+   ]
   }
  }
 }

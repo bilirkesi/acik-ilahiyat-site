@@ -674,6 +674,432 @@
      "sayfa": "49"
     }
    ]
+  },
+  "5": {
+   "uniteler": [
+    5,
+    6
+   ],
+   "sayfalar": "79-86, 102-127",
+   "maddeler": [
+    {
+     "durum": "dogru",
+     "metin": "Şîa Arapça ş-y-ʿa kökünden 'taraftar, yardımcı, destekleyen' demektir. İlk dönemde Şîatü Ali yanında Şîatü Osman da kullanıldı; terim olarak imâmet konusunda kendine özgü görüşleri olan fırkanın adı oldu.",
+     "sayfa": "79-83",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Şîa (Lügat ve Terim Anlamı)"
+      },
+      {
+       "tur": "soru",
+       "metin": "Şia kavramının sözlük ve terim anlamları nedir ve Şiiliğin ortaya çıkışındaki temel mesele \"8- İslam Toplumunun Temel Ayrılığı: Şia ve İmâmet\" dersinde nasıl açıklanmaktadır?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Şîa'ya göre imâmet nass ve tayinle olur; imamlar Peygamber'in vasîsidir. Nass ve tayin, vasîlik, masumiyet fikirleri Musâ Kâzım döneminde belirginleşti.",
+     "sayfa": "81, 106",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "İmâmet Doktrini"
+      },
+      {
+       "tur": "kart",
+       "metin": "Nass ve Tayin"
+      },
+      {
+       "tur": "soru",
+       "metin": "Şia düşüncesinde İmamet anlayışının Nübüvvet ile ilişkisi ve imamların temel nitelikleri 8. derste nasıl tanımlanmaktadır?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "İmâmiyye'ye göre imamın en önemli özelliği ismettir (günahsızlık); Ehl-i Sünnet bunu yalnız Peygamber'e ait sayar.",
+     "sayfa": "121",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "İsmet (İmamların Masumluğu)"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "11. imam Hasan el-Askerî 260/874'te ölünce oğlu Muhammed gaybete çekildi. Gaybet-i Suğrâ 68 yıl sürdü (260-328/874-940); imam cemaatle dört sefir aracılığıyla ilişki kurdu. Ardından Gaybet-i Kübrâ başladı; Mehdi kıyamete yakın zuhur edecektir.",
+     "sayfa": "113-114",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Gaybet (Gaybet-i Kübrâ)"
+      },
+      {
+       "tur": "soru",
+       "metin": "12. İmam'ın gaybete girmesi ile başlayan Gaybet-i Suğra (Süfera dönemi) ve Gaybet-i Kübra süreçleri 8. derse göre nasıl gerçekleşmiştir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Adları: on iki imam nedeniyle İsnâaşeriyye, imama inanmayı iman şartı saydıkları için İmâmiyye, Cafer Sâdık'ın görüşlerine dayandıkları için Caferiyye, 12. imamı bekledikleri için Ashâbu'l-intizâr, ayrıca Kâimiyye.",
+     "sayfa": "104",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "İsnâaşeriyye (Caferiyye)"
+      },
+      {
+       "tur": "soru",
+       "metin": "12 İmam Şiiliğinin (İsnaaşeriyye) Caferiyye, İmamiyye ve Ashabü'l-İntizar olarak da anılmasının sebepleri 8. derste nasıl açıklanmaktadır?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Takiyye inancı gizlemektir. Bedâ, Allah'ın bir şeyin olacağını bildirmişken aksinin zuhur etmesidir; rec'at, bedâ ve takiyye itikadî konulara eklenmiş meselelerdir.",
+     "sayfa": "85, 122",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Takiyye"
+      },
+      {
+       "tur": "soru",
+       "metin": "Şia'nın inanç esasları arasında yer alan Takiyye, Beda ve Recat kavramları 8. derse göre ne anlama gelmektedir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Hüseyin 61/680 Muharrem'in onuncu günü Kerbela'da şehit edildi. Kerbela'dan sonraki Tevvâbûn ve Muhtar hareketleri Şiîliğin doğuşunu hazırladı.",
+     "sayfa": "105, 111",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Kerbelâ Olayı"
+      },
+      {
+       "tur": "soru",
+       "metin": "Hz. Ali ve soyuna verilen siyasi desteğin itikadi bir mezhebe evrilmesinde Kerbela Olayı ve Tevvabun hareketinin rolü 8. derse göre nedir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Caferîlikte abdestte ayaklar meshedilir, mest üzerine mesh caiz değildir; ezana 'Aliyyün veliyyullah' eklenir; beş vakit namaz üç vakitte cem edilir; secde genellikle Kerbela toprağından 'mühür' üzerine yapılır. Mut'a nikâhı meşru sayılır; ahbârî-usûlî ayrışması vardır.",
+     "sayfa": "91, 116, 124",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "12 İmam Şiiliğinin ameli ve fıkhi konularda Ehl-i Sünnet'ten ayrıldığı temel uygulamalar 8. derse göre nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "İmâmiyye akidelerini ilk kez Büveyhîler (320-454/932-1062) döneminde serbestçe yazdı; Kütüb-i Erbaa'nın üçü bu dönemde toplandı, Müfîd, Murtazâ ve Tûsî bu dönemde yaşadı; Muharrem ayinleri bu dönemde başladı.",
+     "sayfa": "117",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Büveyhiler döneminin 12 İmam Şiiliğinin tarihi ve teolojisindeki önemi 8. derste nasıl anlatılmaktadır?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Zeyd b. Ali, Ebû Bekir ve Ömer hakkındaki olumlu cevabı üzerine kendisini terk edenlere 'râfeztumûnî' (beni terk ettiniz) dedi; onlara Râfizî denildi. Muhalifler İmâmiyye'yi Râfıza diye andı.",
+     "sayfa": "89, 104",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Şia için muhalifleri tarafından kullanılan \"Rafıza\" ismi ne anlama gelir ve bu ismin kaynağı ders kaynaklarında neye dayandırılmaktadır?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Kitap Şiîliğin İbn Sebe ile Hz. Osman döneminde başladığı iddiasının önemli sorunlar taşıdığını, Şiîliği Arap, Fars, Yahudi veya Hristiyan unsurlardan yalnız birine bağlamanın doğru olmadığını söyler.",
+     "sayfa": "83, 86, 99",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Şiiliğin kökeni ve İbn Sebe figürü hakkında \"8- İslam Toplumunun Temel Ayrılığı: Şia ve İmâmet\" dersinde hangi değerlendirmeler yapılmaktadır?"
+      }
+     ]
+    },
+    {
+     "durum": "duzeltme",
+     "metin": "Kitaba göre rec'at, 12. imamın dönüşü değil; Allah'ın ölenlerin bir bölümünü (imanda en üstün ve fesatta en aşağı olanları) kıyametten önce dünyaya döndüreceği inancıdır. 12. imamın Mehdi olarak zuhuru gaybet doktrinidir. Ehl-i Sünnet rec'ati kabul etmez.",
+     "sayfa": "113, 122",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Şia'nın inanç esasları arasında yer alan Takiyye, Beda ve Recat kavramları 8. derse göre ne anlama gelmektedir?"
+      }
+     ]
+    },
+    {
+     "durum": "kitapta_yok",
+     "metin": "Bedâ için Muhtar es-Sakafî örneği kitapta geçmiyor.",
+     "sayfa": "85",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Şia'nın inanç esasları arasında yer alan Takiyye, Beda ve Recat kavramları 8. derse göre ne anlama gelmektedir?"
+      }
+     ]
+    },
+    {
+     "durum": "kitapta_yok",
+     "metin": "12. imamın 5 yaşında olduğu ve 'Abbasîlerin baskısından korunmak için' saklandığı bilgisi kitapta yok; kitap varlığına dair yeterli tarihî delil olmadığını da belirtir.",
+     "sayfa": "113",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "12. İmam'ın gaybete girmesi ile başlayan Gaybet-i Suğra (Süfera dönemi) ve Gaybet-i Kübra süreçleri 8. derse göre nasıl gerçekleşmiştir?"
+      }
+     ]
+    },
+    {
+     "durum": "kitapta_yok",
+     "metin": "Gadîr-i Hum gününün bayram olarak kutlanmaya başlaması kitapta geçmiyor; kitap Büveyhîler döneminden yalnız Muharrem ayinlerini anar.",
+     "sayfa": "117",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Büveyhiler döneminin 12 İmam Şiiliğinin tarihi ve teolojisindeki önemi 8. derste nasıl anlatılmaktadır?"
+      }
+     ]
+    },
+    {
+     "durum": "eksik",
+     "metin": "Şîa'nın üç ana kolu Zeydiyye, İsmâiliyye ve İmâmiyye'dir. Sebeiyye, Keysâniyye gibi ğulât fırkaları; Şeyhiyye, Bâbîlik, Bahâîlik de ğâlî özellik taşır.",
+     "sayfa": "79, 85-86"
+    },
+    {
+     "durum": "eksik",
+     "metin": "İmâmiyye 1501'de Safevîlerle ilk kez resmî devlet mezhebi oldu. Irak nüfusunun yaklaşık %60'ı Şiîdir; Necef, Kerbela, Samarra, Kâzımeyn imam türbeleri oradadır.",
+     "sayfa": "103, 117"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Gaybet döneminde liderlik boşluğu için genel nâiblik ve Humeynî'nin velâyet-i fakîh nazariyesi geliştirildi.",
+     "sayfa": "113"
+    }
+   ]
+  },
+  "6": {
+   "uniteler": [
+    5
+   ],
+   "sayfalar": "86-101",
+   "maddeler": [
+    {
+     "durum": "dogru",
+     "metin": "Zeyd b. Ali (Ali Zeynelâbidîn'in oğlu) Hişâm b. Abdülmelik döneminde Kûfe'de isyan etti (hazırlık 121/739). Ebû Bekir ve Ömer hakkındaki olumlu cevabı üzerine bir kısım taraftarı onu terk etti; yanında kalanlar Zeydiyye adını aldı.",
+     "sayfa": "87-89",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Zeyd b. Ali"
+      },
+      {
+       "tur": "soru",
+       "metin": "Zeydiyye mezhebinin doğuş hikayesi ve ismi kaynaklarda nasıl açıklanmaktadır?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Efdal-mefdûl nazariyesi: en faziletli (Ali) dururken daha az faziletli birinin imâmeti caizdir; bu sayede Ebû Bekir ve Ömer'in hilâfeti meşru sayılır.",
+     "sayfa": "89, 92",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Efdal ve Mefdûl Nazariyesi"
+      },
+      {
+       "tur": "soru",
+       "metin": "Zeydiyye'deki \"meftulün imameti\" ilkesi ne anlama gelir ve bu anlayış Hz. Ebubekir ile Hz. Ömer'in hilafetine nasıl yansımıştır?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Zeydiyye'de imam Fatıma'dan, Hasan veya Hüseyin soyundan olmalı, âlim ve zâhid olmalı, kılıcını çekip açıkça mücadeleye atılmalıdır. İmamda ismet sıfatı yoktur; ismet yalnız peygamberlere hastır.",
+     "sayfa": "88-89, 92",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Zeydiyye'de İmamet Şartları"
+      },
+      {
+       "tur": "soru",
+       "metin": "Zeydiyye'nin İmamet anlayışında gaip ve masum imam inancı var mıdır, bir kimsenin imam olabilmesi için hangi şartlar aranır?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Zeydîler Abbasîlerin zayıflamasından yararlanarak kuzeyde Taberistan'da, güneyde Yemen'de iki devlet kurdu; Yemen Zeydîliği günümüze kadar sürdü.",
+     "sayfa": "90",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Zeydiyye mezhebi tarihsel süreçte hangi coğrafyalarda devletler kurmuştur ve günümüz Yemen'indeki durumu nasıl değerlendirilmektedir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Zeydiyye itikatta el-menzile beyne'l-menzileteyn hariç Mu'tezile'nin beş esasından dördünü benimser; amelde Ebû Hanife'ye yakındır.",
+     "sayfa": "87, 90-91",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Zeydiyye mezhebinin Mutezile ile ilişkisi ve Ehl-i Sünnet'e yakın ameli çizgisi 9. derste nasıl açıklanmaktadır?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "İsmâiliyye, imâmetin Musâ Kâzım'ın değil Cafer Sâdık'ın büyük oğlu İsmail'in ve soyunun hakkı olduğunu savunanlardır. Ta'lîmiyye, Bâtıniyye, Melâhide ve Seb'iyye adlarıyla da anılır; Karmatîler ve Fâtımîler bu çizgidendir.",
+     "sayfa": "86, 93-94",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "İsmâiliyye"
+      },
+      {
+       "tur": "soru",
+       "metin": "İsmailiyye mezhebi adını nereden almaktadır ve kaynaklarda bu grup için hangi farklı isimler kullanılmaktadır?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "'Her zâhirin bir bâtını vardır': zâhir peygambere göre değişir, bâtın değişmez; bâtın ancak imamın öğretmesiyle (ta'lîm) anlaşılır.",
+     "sayfa": "96-97",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Zâhir ve Bâtın Ayrımı"
+      },
+      {
+       "tur": "soru",
+       "metin": "İsmailiyye'deki Batıni tevil metodu nedir ve dinin zahiri hükümleriyle ilişkisi nasıl kurulmaktadır?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "İlk İsmâilîlere göre din tarihi yedi devirdir; ilk altı devrin nâtıkları Âdem, Nuh, İbrahim, Musa, İsa ve Muhammed'dir. Yedinci ve son devri Kâim-Mehdî olarak beklenen Muhammed b. İsmail başlatacaktır.",
+     "sayfa": "97",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Yedi Devir (Hareketi Seb'iyye) Anlayışı"
+      },
+      {
+       "tur": "soru",
+       "metin": "İsmailiyye düşüncesindeki \"Yedi Devir\" anlayışı neyi ifade etmektedir ve dönemlerin peygamberleri kimlerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Fâtımî halifesi Mustansır (ö. 487/1094) ölünce küçük oğlu Ahmed, kayınpederi ordu komutanı Efdal'in yardımıyla el-Müsta'lî adıyla imamlığını ilan etti ve Nizâr'ı İskenderiye'de hapiste öldürttü; İsmâiliyye Nizâriyye ve Müsta'liyye olarak ikiye ayrıldı. Hasan Sabbah 483/1090'da Alamut kalesini aldı.",
+     "sayfa": "95",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Nizâriyye ve Musta'liyye Bölünmesi"
+      },
+      {
+       "tur": "soru",
+       "metin": "İsmailiyye mezhebinde Nizariler ve Musta'liler bölünmesi nasıl gerçekleşmiştir ve Hasan Sabbah'ın bu süreçteki yeri nedir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Ağa Han unvanı, 46. Nizârî imamı Hasan Ali Şah'a Kaçar hükümdarı Feth Ali Şah'ın kızıyla evlenip saraya intisap etmesinden sonra verildi; kitapta 49. imam Kerim Şah 1957'den beri 4. Ağa Han olarak geçer.",
+     "sayfa": "96",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Ağa Han"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Müsta'lîlerin çoğu Hindistan'da Bohralar adıyla yaşar ve başları dâî mutlaktır; Müsta'lîler zâhirî ibadetlere bağlıdır. Nizârîler Asya, Afrika ve Batı'da cemaatler hâlinde yaşar.",
+     "sayfa": "96-97",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Günümüzde Nizariler ile Musta'liler hangi coğrafyalarda yaşamaktadır ve dini ibadet anlayışları arasındaki temel fark nedir?"
+      }
+     ]
+    },
+    {
+     "durum": "duzeltme",
+     "metin": "Kitap dışı güncel bilgi: Kerim Ağa Han (4. Ağa Han, 49. imam) Şubat 2025'te vefat etti; yerine oğlu Rahim Ağa Han 50. imam ve 5. Ağa Han oldu. Sınavda kitaptaki bilgi (49. imam Kerim) sorulabilir.",
+     "sayfa": "96",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Ağa Han"
+      },
+      {
+       "tur": "soru",
+       "metin": "Günümüzde Nizariler ile Musta'liler hangi coğrafyalarda yaşamaktadır ve dini ibadet anlayışları arasındaki temel fark nedir?"
+      }
+     ]
+    },
+    {
+     "durum": "duzeltme",
+     "metin": "Kitaba göre Taberistan Zeydîliği Büveyhîlerce yıkılmadı: en-Nâsır li'l-Hak el-Utrûş'un ölümüne (305/917) kadar sürdü, sonra Abbasîler ve bağlı emirliklerin baskısıyla Gilân ve Deylemân'a çekilip zayıfladı, 10/16. asırda İsnâaşeriyye'ye zemin hazırlayarak ortadan kalktı.",
+     "sayfa": "90",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Zeydiyye mezhebi tarihsel süreçte hangi coğrafyalarda devletler kurmuştur ve günümüz Yemen'indeki durumu nasıl değerlendirilmektedir?"
+      }
+     ]
+    },
+    {
+     "durum": "kitapta_yok",
+     "metin": "İsmail'in azatlısı el-Mübârek'e nispetle 'Mübârekiyye' adı ve 'Hamdan Karmat' açıklaması bu ünitede geçmiyor.",
+     "sayfa": "93-94",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "İsmailiyye mezhebi adını nereden almaktadır ve kaynaklarda bu grup için hangi farklı isimler kullanılmaktadır?"
+      }
+     ]
+    },
+    {
+     "durum": "eksik",
+     "metin": "İlk dönem müelliflerinden Makdisî ve Mesûdî, Zeydiyye'yi ilk üç halifeyi kabul ettiği için Şîa dışında saymıştır. Zeydîlere göre mut'a nikâhı neshedilmiştir; takiyye yasak, bedâ mümkün değildir; mest üzerine mesh caizdir.",
+     "sayfa": "87, 91"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Muhammed b. İsmail (muhtemelen ö. 179/795) ilk gizli (mestûr) imamdır; Ubeydullah el-Mehdî'nin Fâtımî devletini kurduğu 296/908'e kadar setr dönemi sürdü. Hâkim'in ilahlık iddiası ve veziri Hamza b. Ali ile Dürzîlik doğdu.",
+     "sayfa": "94-95"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Müsta'lîler Dâvudîler (Hindistan) ve Süleymânîler (Yemen) olarak ikiye ayrıldı. Alamut'un 4. hâkimi Hasan 'alâ Zikrihi's-Selâm şeriatı kaldırdığını ilan etti; bu ibâhî telakki Nizâriyye'de kalıcı oldu.",
+     "sayfa": "95-96"
+    }
+   ]
   }
  }
 }
