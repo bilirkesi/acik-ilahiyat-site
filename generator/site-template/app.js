@@ -3358,6 +3358,7 @@
   };
   // Tek başına konu söylemeyen cevaplar (I ve II, Yalnız III, tek harf) sık cevap listesine girmez.
   const vagueAnswer = (k) => k.length < 4 || !/[a-z]{3}/.test(k) || /^(yalniz |i ve |ii ve |i ii|hepsi|hicbiri|ikisi )/.test(k);
+  const FORECAST = U.forecast || {};
   let freqCache = {}, freqSig = "";
   function pastFreq(slug) {
     const sig = Object.keys(PAST()).length + ":" + Object.keys(INTERACTIVE()).length;
@@ -3381,11 +3382,20 @@
       });
     }
     const qs = [...seen.values()];
+    // Yıl ağırlığı (university.json forecast.halfLife, scripts/exam_forecast.py backtest seçer): yarı ömür
+    // kadar eski bir yılın sorusu yarım sayılır. Boşsa her yıl eşittir. Ünite payını ve "Önce bu"yu etkiler.
+    const hl = +FORECAST.halfLife || 0;
+    const latest = Math.max(0, ...[...years].map(Number).filter(Boolean));
+    const weight = (q) => (hl ? Math.max(...[...q.years].map((y) => (y ? 0.5 ** ((latest - +y) / hl) : 1))) : 1);
     const units = new Map();
+    let wTotal = 0;
     for (const q of qs) {
-      if (!units.has(q.unit)) units.set(q.unit, { unit: q.unit, title: q.unitTitle, n: 0, years: new Set() });
+      if (!units.has(q.unit)) units.set(q.unit, { unit: q.unit, title: q.unitTitle, n: 0, w: 0, years: new Set() });
       const u = units.get(q.unit);
       u.n++;
+      const w = weight(q);
+      u.w += w;
+      wTotal += w;
       q.years.forEach((y) => u.years.add(y));
       if (!u.title) u.title = q.unitTitle;
     }
@@ -3412,13 +3422,37 @@
     }
     concepts.sort((a, b) => b.years - a.years || b.q - a.q || a.term.localeCompare(b.term, "tr"));
     return (freqCache[slug] = {
-      total: qs.length, sessions: exams.length, years: years.size,
+      total: qs.length, wTotal: wTotal || 1, sessions: exams.length, years: years.size,
       units: [...units.values()].sort((a, b) => (a.unit || 99) - (b.unit || 99)),
       frequent, frequentKeys: new Set(frequent.map((a) => a.key)), concepts,
     });
   }
   // Soru bankasındaki bir soru (hangi kaynaktan olursa olsun) sık çıkan bir cevaba mı sahip?
   const isFrequentQ = (x) => pastFreq(x.slug).frequentKeys.has(norm(correctText(x.q)));
+
+  // Tahmin karnesi: sınavdan önce dondurulan tahmin (data/forecasts/<id>.json) gerçek sorularla ölçüldüğünde
+  // scripts/exam_forecast.py compare özeti university.json forecast.results'a yazar; burada gösterilir.
+  function forecastCard(slug) {
+    const res = Object.entries(FORECAST.results || {}).filter(([, r]) => r && r.courses && r.courses[slug] && r.courses[slug].n);
+    if (!res.length) return "";
+    const pc = (x) => `%${Math.round(x * 100)}`;
+    return res.map(([id, r]) => {
+      const k = r.courses[slug];
+      const rows = (k.units || []).map(([u, p, a]) => `<tr><td>Ünite ${u}</td><td>${pc(p)}</td><td>${pc(a)}</td></tr>`).join("");
+      return `<section class="forecast-card" id="karne-${esc(id)}">
+        <h2>Tahmin karnesi: ${esc(r.name || id)}</h2>
+        <p class="muted">Bu sayfanın sınavdan önce kaydedilen tahmini, sınavda gerçekten çıkan ${k.n} soruyla karşılaştırıldı.</p>
+        <ul class="forecast-facts">
+          <li><b>${pc(k.scopeHit)}</b> soru sınav kapsamındaki ünitelerden geldi.</li>
+          <li>Ünite paylarında ortalama sapma <b>${Math.round(k.unitMAE * 1000) / 10} puan</b>; her üniteye eşit pay verilseydi ${Math.round(k.uniformMAE * 1000) / 10} puan olurdu.</li>
+          <li>En çok soru beklenen iki üniteden <b>${k.top}/2</b> tuttu.</li>
+          <li><b>${k.freq}</b> sorunun cevabı "birden çok yıl sorulan konular" listesindeydi; <b>${k.ansRepeat}</b> sorunun cevabı daha önceki bir vizede de doğru cevaptı.</li>
+          ${k.conListed ? `<li>Listedeki ilk ${k.conListed} kavramdan <b>${k.con}</b> tanesi sorularda geçti.</li>` : ""}
+        </ul>
+        ${rows ? `<table class="forecast-table"><thead><tr><th>Ünite</th><th>Tahmin</th><th>Gerçek</th></tr></thead><tbody>${rows}</tbody></table>` : ""}
+      </section>`;
+    }).join("");
+  }
 
   function viewFrequent(query) {
     const withPast = COURSES.filter((c) => pastFor(c.slug).length);
@@ -3433,9 +3467,10 @@
     const mine = new Map(unitStats().filter((u) => u.slug === slug).map((u) => [u.unit, u]));
     // Öncelik: sınavdaki payı yüksek ve senin doğruluğun düşük (ya da hiç çözmediğin) üniteler.
     const known = f.units.filter((u) => u.unit && (!scope || scope.has(u.unit)));
-    const score = (u) => (u.n / f.total) * (1 - (mine.get(u.unit) && mine.get(u.unit).n >= 3 ? mine.get(u.unit).p : 0.35));
+    const share = (u) => u.w / f.wTotal;
+    const score = (u) => share(u) * (1 - (mine.get(u.unit) && mine.get(u.unit).n >= 3 ? mine.get(u.unit).p : 0.35));
     const top = new Set(known.slice().sort((a, b) => score(b) - score(a)).slice(0, 2).map((u) => u.unit));
-    const maxN = Math.max(1, ...f.units.map((u) => u.n));
+    const maxW = Math.max(1e-9, ...f.units.map((u) => u.w));
     const unitRows = f.units.map((u) => {
       const m = mine.get(u.unit);
       const out = scope && u.unit && !scope.has(u.unit);
@@ -3443,8 +3478,8 @@
       return `<li class="freq-row${out ? " out" : ""}">
         <div class="freq-main">
           <p class="freq-title"><b>${title}</b>${u.title && u.unit ? ` <span class="muted">${esc(u.title)}</span>` : ""}${top.has(u.unit) ? ` <span class="badge fail">Önce bu</span>` : ""}${out ? ` <span class="badge none">Kapsam dışı</span>` : ""}</p>
-          <span class="freq-bar" style="--p:${Math.round((u.n / maxN) * 100)}"><i></i></span>
-          <p class="muted small">${u.n} soru · %${Math.round((u.n / f.total) * 100)} · ${u.years.size}/${f.years} yılda sorulmuş · ${m && m.n ? `senin doğruluğun ${pct(m.p)} (${m.n} cevap)` : "henüz bu üniteden soru çözmedin"}</p>
+          <span class="freq-bar" style="--p:${Math.round((u.w / maxW) * 100)}"><i></i></span>
+          <p class="muted small">${u.n} soru · %${Math.round(share(u) * 100)} · ${u.years.size}/${f.years} yılda sorulmuş · ${m && m.n ? `senin doğruluğun ${pct(m.p)} (${m.n} cevap)` : "henüz bu üniteden soru çözmedin"}</p>
         </div>
         ${u.unit ? `<div class="weak-actions"><a class="btn sm-mini" href="#/karisik?ders=${slug}&unite=${u.unit}&mod=alistirma">Test</a>${u.unit <= c.chapters.length ? `<a class="btn ghost sm-mini" href="#/course/${slug}/chapter/${u.unit}">Konu</a>` : ""}</div>` : ""}
       </li>`;
@@ -3458,7 +3493,9 @@
       <p class="freq-sum"><b>${esc(c.subject)}</b> · ${f.sessions} oturum · ${f.years} yıl · ${f.total} farklı soru</p>
       <h2>Ünitelere göre</h2>
       ${scope ? `<p class="muted small">Sınav planındaki kapsam (${plan.scope === "vize" ? "vize" : "final"}): Ünite ${[...scope].sort((a, b) => a - b).join(", ")}. "Önce bu", kapsamda payı büyük ve senin zayıf olduğun ünitelerdir.</p>` : `<p class="muted small">"Önce bu", sınavda payı büyük ve senin zayıf olduğun (ya da hiç çözmediğin) ünitelerdir.</p>`}
+      ${+FORECAST.halfLife ? `<p class="muted small">Yüzdeler son yıllara daha çok ağırlık verir: ${FORECAST.halfLife} yıl önceki bir soru yarım sayılır (geçmiş sınavlarla yapılan testte bu yöntem daha isabetli çıktı).</p>` : ""}
       <ol class="freq-list">${unitRows}</ol>
+      ${forecastCard(slug)}
       <h2>Birden çok yıl sorulan konular</h2>
       ${f.frequent.length ? `<p class="muted">Aşağıdakiler en az iki farklı yılın vizesinde doğru cevap olarak çıktı. Dokununca sorunun çözümü açılır.</p>
         <ol class="freq-answers">${f.frequent.slice(0, 20).map(ansRow).join("")}</ol>
