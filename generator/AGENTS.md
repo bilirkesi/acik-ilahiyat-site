@@ -22,6 +22,7 @@
 - `site-template/` — the SPA source that becomes `site/`: `app.js`, `boot.js`, `index.html`, `styles.css`, `interactive.js`, `sw.js`, `manifest.webmanifest`, `favicon.svg`, `fonts/`, `icons/`, `vendor/`.
 - `site-template/vendor/katex/` — vendored KaTeX 0.16.9 (`katex.min.js`, `katex.min.css`, `contrib/auto-render.min.js`, 20 `fonts/*.woff2`, plus its MIT `LICENSE`). It is the only third-party code the site loads and it loads from our own origin, so the CSP keeps `script-src 'self'` and math still works offline. `scripts/vendor_katex.py` downloads and verifies it against pinned SHA-256 digests; `build.py` copies the folder to `site/vendor/` but keeps it out of the service-worker shell (`VENDOR_DIRS`, not `SHELL_DIRS`), because no content contains a formula and 550 KB of dead precache would be wasted.
 - `README.md`, `INSTALL_PROMPT.md` — upstream skill docs.
+- `notebooklm-prompt.md` — the generator reduced to one NotebookLM brief (`py -3 scripts/build_notebooklm_prompt.py` writes it): a data summary to upload as a notebook source plus the `make me a site` chat prompt. It is an experiment input, not part of the build, and it is regenerated rather than hand-edited.
 
 ## Local Contracts
 - Run from the repo root: `py -3 generator/scripts/build.py .` (Python 3.8+ stdlib; Pillow only to compress new PNGs).

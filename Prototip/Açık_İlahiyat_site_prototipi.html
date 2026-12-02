@@ -1,0 +1,3558 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="dashboard">
+  <meta name="design-style" content="charter">
+  <title>Açık İlahiyat Üniversitesi · AÖF İlahiyat Çalışma Sitesi</title>
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* Charter + İstenen Kâğıt / Lacivert / Altın paleti */
+      --background: #f8f4ea;
+      --surface-container-low: #fffdf8;
+      --surface-container: #ede6d6;
+      --surface-container-high: #e3dac3;
+
+      --on-surface: #182032;
+      --on-surface-variant: #4a5368;
+
+      --outline: #b08d4a;
+      --outline-variant: #d8ceb8;
+
+      --primary: #1b2a4a;
+      --on-primary: #f8f4ea;
+      --primary-container: #e2e7f2;
+      --on-primary-container: #1b2a4a;
+      --secondary: #265947;
+      --tertiary: #7d6028;
+      --error: #9b2c2c;
+      --on-error: #fffdf8;
+
+      --header-bg: #1b2a4a;
+      --header-ink: #f8f4ea;
+      --header-muted: #d6dceb;
+      --header-gold: #d9be86;
+
+      --data-1: #1b2a4a;
+      --data-2: #7d6028;
+      --data-3: #265947;
+      --data-4: #4e6b94;
+      --data-context: #c7bea9;
+
+      /* Yerel sistem yazı tipleri (dış font ve CDN yok) */
+      --font-headline: 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, serif;
+      --font-body: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      --font-label: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      --font-mono: ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace;
+      --font-arabic: 'Traditional Arabic', 'Geeza Pro', 'Noto Naskh Arabic', 'Arabic Typesetting', Tahoma, serif;
+
+      --rounded: 0.125rem;
+      --rounded-lg: 0.125rem;
+      --rounded-full: 0.125rem;
+
+      --brass-rule: 2px solid var(--outline);
+      --hairline: 1px solid var(--outline-variant);
+      --leaf-underline: 0 1px 0 var(--outline-variant);
+
+      --positive: #265947;
+      --warning: #8a5a14;
+      --focus: #1b2a4a;
+
+      /* Dashboard / Tool tipografi ölçeği */
+      --display-size: clamp(1.75rem, 1.35rem + 1.4vw, 2.35rem);
+      --headline-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem);
+      --subhead-size: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
+      --body-size: clamp(0.9375rem, 0.9rem + 0.15vw, 1rem);
+      --label-size: 0.75rem;
+
+      /* Boşluk ölçeği */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.25rem;
+      --space-2xl: 3.25rem;
+
+      /* Hareket */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+    }
+
+    [data-theme="dark"] {
+      color-scheme: dark;
+
+      --background: #0f172a;
+      --surface-container-low: #16223c;
+      --surface-container: #1d2b4a;
+      --surface-container-high: #25365b;
+
+      --on-surface: #f2ede2;
+      --on-surface-variant: #b8c1d4;
+
+      --outline: #c9a760;
+      --outline-variant: #34476e;
+
+      --primary: #c9d5ee;
+      --on-primary: #13203b;
+      --primary-container: #24365c;
+      --on-primary-container: #eef2fa;
+      --secondary: #7ec4a8;
+      --tertiary: #dfc07c;
+      --error: #f08a8a;
+      --on-error: #1c1010;
+
+      --header-bg: #16223c;
+      --header-ink: #f2ede2;
+      --header-muted: #c2cbe0;
+      --header-gold: #dfc07c;
+
+      --data-1: #dfc07c;
+      --data-2: #9db7e8;
+      --data-3: #7ec4a8;
+      --data-4: #b9a4e3;
+      --data-context: #3b4d70;
+
+      --positive: #7ec4a8;
+      --warning: #e2b05a;
+      --focus: #dfc07c;
+    }
+
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    header { position: static !important; }
+
+    button, input, select, textarea {
+      font-family: inherit;
+      font-size: inherit;
+      color: inherit;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    /* Navy title band */
+    .title-band {
+      background-color: var(--header-bg);
+      color: var(--header-ink);
+      border-bottom: 3px solid var(--outline);
+      padding: var(--space-lg) var(--space-md);
+    }
+    .title-band-inner {
+      max-width: 860px;
+      margin: 0 auto;
+      display: grid;
+      gap: var(--space-md);
+    }
+    .title-top-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+    }
+    .kicker {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: var(--header-gold);
+      margin: 0;
+    }
+    .title-band h1 {
+      font-family: var(--font-headline);
+      font-weight: 400;
+      font-size: var(--display-size);
+      line-height: 1.12;
+      letter-spacing: -0.01em;
+      color: var(--header-ink);
+      margin: 0;
+    }
+    .title-band .lede {
+      color: var(--header-muted);
+      margin: 0;
+      max-width: 65ch;
+      font-size: var(--body-size);
+    }
+    .header-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      padding-top: var(--space-sm);
+      border-top: 1px solid color-mix(in srgb, var(--outline) 45%, transparent);
+    }
+    .countdown-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-sm);
+      padding: var(--space-xs) var(--space-md);
+      min-height: 44px;
+      border: 1px solid var(--outline);
+      border-radius: var(--rounded);
+      background-color: color-mix(in srgb, var(--header-bg) 82%, var(--outline));
+      color: var(--header-ink);
+      font-size: 0.875rem;
+      font-variant-numeric: tabular-nums lining-nums;
+    }
+    .countdown-pill strong {
+      color: var(--header-gold);
+      font-weight: 600;
+    }
+    .theme-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-sm);
+      min-height: 44px;
+      min-width: 44px;
+      padding: var(--space-xs) var(--space-md);
+      background-color: transparent;
+      color: var(--header-ink);
+      border: 1px solid var(--outline);
+      border-radius: var(--rounded);
+      font-size: 0.875rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .theme-btn:hover {
+      background-color: color-mix(in srgb, var(--header-ink) 12%, transparent);
+    }
+
+    /* Main single-column container (mobile-first) */
+    .page-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--space-lg);
+      padding: var(--space-md);
+      max-width: 860px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Navigation bar */
+    .nav-shell {
+      border-bottom: var(--hairline);
+      padding-bottom: var(--space-sm);
+      display: grid;
+      gap: var(--space-sm);
+    }
+    .nav-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-xs);
+    }
+    .nav-tab {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      background-color: transparent;
+      color: var(--on-surface-variant);
+      border: 1px solid transparent;
+      border-bottom: 2px solid transparent;
+      border-radius: var(--rounded);
+      font-family: var(--font-label);
+      font-size: 0.8125rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out);
+    }
+    .nav-tab:hover {
+      background-color: var(--surface-container);
+      color: var(--on-surface);
+    }
+    .nav-tab[aria-selected="true"] {
+      color: var(--primary);
+      background-color: var(--surface-container-low);
+      border-color: var(--outline-variant);
+      border-bottom: 2px solid var(--outline);
+    }
+
+    .global-progress-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      font-size: 0.8125rem;
+      color: var(--on-surface-variant);
+      padding: var(--space-xs) 0;
+    }
+    .progress-track {
+      width: 100%;
+      height: 8px;
+      background-color: var(--surface-container);
+      border: var(--hairline);
+      border-radius: var(--rounded);
+      overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%;
+      background-color: var(--primary);
+      transition: width var(--dur-short) var(--ease-out);
+    }
+    .progress-fill.positive {
+      background-color: var(--secondary);
+    }
+
+    /* View panels */
+    .view-panel {
+      display: none;
+      gap: var(--space-lg);
+      animation: fadeSlide var(--dur-short) var(--ease-out);
+    }
+    .view-panel.active {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+    }
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Section headings */
+    .section-head {
+      border-top: var(--brass-rule);
+      padding-top: var(--space-md);
+      border-bottom: var(--hairline);
+      padding-bottom: var(--space-sm);
+      display: grid;
+      gap: var(--space-xs);
+    }
+    .section-head .section-kicker {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--tertiary);
+      margin: 0;
+    }
+    .section-head h2 {
+      font-family: var(--font-headline);
+      font-weight: 400;
+      font-size: var(--headline-size);
+      line-height: 1.2;
+      color: var(--on-surface);
+      margin: 0;
+    }
+    .section-head p {
+      margin: 0;
+      color: var(--on-surface-variant);
+      max-width: 65ch;
+    }
+
+    /* Figure cards & panels */
+    .figure-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+    .figure-card {
+      background-color: var(--surface-container-low);
+      border-top: var(--brass-rule);
+      box-shadow: var(--leaf-underline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+      display: grid;
+      gap: var(--space-xs);
+      align-content: start;
+    }
+    .figure-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--on-surface-variant);
+      margin: 0;
+    }
+    .figure-value {
+      font-family: var(--font-headline);
+      font-weight: 400;
+      font-size: clamp(1.5rem, 1.25rem + 0.8vw, 2rem);
+      line-height: 1.15;
+      font-variant-numeric: tabular-nums lining-nums;
+      color: var(--on-surface);
+      margin: 0;
+    }
+    .figure-delta {
+      font-size: 0.8125rem;
+      color: var(--tertiary);
+      font-weight: 600;
+      margin: 0;
+    }
+    .figure-delta.positive {
+      color: var(--secondary);
+    }
+
+    .stack-list {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--space-md);
+    }
+
+    /* Course & content leaf card */
+    .leaf-card {
+      background-color: var(--surface-container-low);
+      border: var(--hairline);
+      border-top: var(--brass-rule);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: grid;
+      gap: var(--space-md);
+    }
+    .leaf-card-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: var(--space-sm);
+    }
+    .leaf-card h3 {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: var(--subhead-size);
+      line-height: 1.3;
+      margin: 0;
+      color: var(--on-surface);
+    }
+    .stamp-tag {
+      display: inline-flex;
+      align-items: center;
+      padding: var(--space-xs) var(--space-sm);
+      border: 1px solid var(--outline);
+      border-radius: var(--rounded);
+      color: var(--tertiary);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .stamp-tag.done {
+      border-color: var(--secondary);
+      color: var(--secondary);
+    }
+    .stamp-tag.muted {
+      border-color: var(--outline-variant);
+      color: var(--on-surface-variant);
+    }
+
+    .meta-line {
+      color: var(--on-surface-variant);
+      font-size: 0.875rem;
+      margin: 0;
+    }
+
+    .stat-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm) var(--space-lg);
+      padding: var(--space-sm) 0;
+      border-top: var(--hairline);
+      border-bottom: var(--hairline);
+      font-size: 0.875rem;
+      font-variant-numeric: tabular-nums;
+    }
+    .stat-item {
+      display: flex;
+      gap: var(--space-xs);
+      align-items: baseline;
+    }
+    .stat-item span {
+      color: var(--on-surface-variant);
+    }
+    .stat-item strong {
+      color: var(--on-surface);
+      font-weight: 600;
+    }
+
+    /* Buttons */
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      align-items: center;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-xs);
+      min-height: 44px;
+      min-width: 44px;
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded);
+      font-family: var(--font-label);
+      font-size: 0.875rem;
+      font-weight: 500;
+      letter-spacing: 0.03em;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out);
+    }
+    .btn:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+    .btn-primary {
+      background-color: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+    .btn-primary:hover:not(:disabled) {
+      box-shadow: inset 0 0 0 999px color-mix(in srgb, var(--on-primary) 12%, transparent);
+    }
+    .btn-secondary {
+      background-color: transparent;
+      color: var(--primary);
+      border-color: var(--primary);
+    }
+    .btn-secondary:hover:not(:disabled) {
+      background-color: var(--primary-container);
+      color: var(--on-primary-container);
+    }
+    .btn-ghost {
+      background-color: var(--surface-container);
+      color: var(--on-surface);
+      border-color: var(--outline-variant);
+    }
+    .btn-ghost:hover:not(:disabled) {
+      background-color: var(--surface-container-high);
+    }
+    .btn-positive {
+      background-color: var(--secondary);
+      color: var(--on-primary);
+      border-color: var(--secondary);
+    }
+    .btn-danger-outline {
+      background-color: transparent;
+      color: var(--error);
+      border-color: var(--error);
+    }
+    .btn-danger-outline:hover:not(:disabled) {
+      background-color: color-mix(in srgb, var(--error) 10%, transparent);
+    }
+
+    /* Form controls */
+    .control-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+      gap: var(--space-md);
+      align-items: end;
+    }
+    .field {
+      display: grid;
+      gap: var(--space-xs);
+    }
+    .field label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--on-surface-variant);
+    }
+    .input, .select {
+      width: 100%;
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      background-color: var(--surface-container-low);
+      color: var(--on-surface);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded);
+      font-variant-numeric: tabular-nums;
+    }
+    .select {
+      padding-right: var(--space-xl);
+    }
+    .input:focus, .select:focus {
+      border-color: var(--primary);
+    }
+    .range-input {
+      width: 100%;
+      min-height: 44px;
+      accent-color: var(--primary);
+      cursor: pointer;
+    }
+
+    /* Checkboxes & unit rows */
+    .unit-list {
+      display: grid;
+      gap: var(--space-xs);
+    }
+    .unit-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-sm);
+      background-color: var(--surface-container-low);
+      border: var(--hairline);
+      border-radius: var(--rounded);
+    }
+    .unit-row-btn {
+      flex: 1 1 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-sm);
+      background: transparent;
+      border: none;
+      text-align: left;
+      cursor: pointer;
+      color: var(--on-surface);
+    }
+    .unit-row-btn:hover {
+      background-color: var(--surface-container);
+    }
+    .unit-row-btn.active {
+      background-color: var(--primary-container);
+      color: var(--on-primary-container);
+      font-weight: 600;
+    }
+    .check-label {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-sm);
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-sm);
+      cursor: pointer;
+      flex: 1 1 auto;
+    }
+    .check-label input[type="checkbox"] {
+      width: 20px;
+      height: 20px;
+      accent-color: var(--primary);
+      flex: 0 0 auto;
+    }
+
+    /* Tables */
+    .table-wrap {
+      overflow-x: auto;
+      border: var(--hairline);
+      border-radius: var(--rounded);
+      background-color: var(--surface-container-low);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.875rem;
+    }
+    th {
+      background-color: var(--surface-container-high);
+      color: var(--on-surface);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      text-align: left;
+      padding: var(--space-sm) var(--space-md);
+      border-bottom: var(--brass-rule);
+    }
+    td {
+      padding: var(--space-sm) var(--space-md);
+      border-bottom: var(--hairline);
+      vertical-align: top;
+    }
+    th.num, td.num {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* Callouts */
+    .callout {
+      background-color: var(--surface-container);
+      border-left: 4px solid var(--outline);
+      padding: var(--space-md);
+      border-radius: var(--rounded);
+      display: grid;
+      gap: var(--space-xs);
+      font-size: 0.9375rem;
+    }
+    .callout.info {
+      border-left-color: var(--primary);
+    }
+    .callout.success {
+      border-left-color: var(--secondary);
+    }
+    .callout.error {
+      border-left-color: var(--error);
+    }
+    .callout strong {
+      color: var(--on-surface);
+    }
+    .callout p {
+      margin: 0;
+      color: var(--on-surface-variant);
+    }
+
+    /* Topic bar chart */
+    .bar-row {
+      display: grid;
+      gap: var(--space-xs);
+      padding: var(--space-sm) 0;
+      border-bottom: var(--hairline);
+    }
+    .bar-row:last-child { border-bottom: none; }
+    .bar-label-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: var(--space-sm);
+      font-size: 0.875rem;
+    }
+    .bar-pct {
+      font-family: var(--font-mono);
+      font-size: 0.8125rem;
+      color: var(--tertiary);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .bar-track {
+      height: 12px;
+      background-color: var(--surface-container);
+      border-radius: var(--rounded);
+      overflow: hidden;
+    }
+    .bar-fill {
+      height: 100%;
+      background-color: var(--data-1);
+    }
+
+    /* Quiz options */
+    .option-list {
+      display: grid;
+      gap: var(--space-sm);
+    }
+    .option-btn {
+      display: flex;
+      align-items: flex-start;
+      gap: var(--space-sm);
+      width: 100%;
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      background-color: var(--surface-container-low);
+      color: var(--on-surface);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded);
+      text-align: left;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .option-btn:hover:not(:disabled) {
+      background-color: var(--surface-container);
+    }
+    .option-btn.selected {
+      background-color: var(--primary-container);
+      border-color: var(--primary);
+      color: var(--on-primary-container);
+      font-weight: 600;
+    }
+    .option-btn.correct {
+      background-color: color-mix(in srgb, var(--secondary) 15%, var(--surface-container-low));
+      border-color: var(--secondary);
+      color: var(--on-surface);
+      font-weight: 600;
+    }
+    .option-btn.wrong {
+      background-color: color-mix(in srgb, var(--error) 14%, var(--surface-container-low));
+      border-color: var(--error);
+      color: var(--on-surface);
+    }
+    .opt-letter {
+      font-family: var(--font-mono);
+      font-weight: 700;
+      min-width: 1.5rem;
+    }
+
+    /* Flashcard */
+    .flashcard-stage {
+      background-color: var(--surface-container-low);
+      border: var(--hairline);
+      border-top: 3px solid var(--outline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-xl) var(--space-lg);
+      min-height: 220px;
+      display: grid;
+      gap: var(--space-md);
+      align-content: center;
+      cursor: pointer;
+      text-align: left;
+    }
+    .flashcard-stage:hover {
+      background-color: var(--surface-container);
+    }
+    .flashcard-term {
+      font-family: var(--font-headline);
+      font-size: clamp(1.35rem, 1.15rem + 0.8vw, 1.85rem);
+      line-height: 1.3;
+      color: var(--on-surface);
+      margin: 0;
+    }
+    .arabic-script {
+      font-family: var(--font-arabic);
+      font-size: clamp(2rem, 1.6rem + 1.5vw, 2.75rem);
+      line-height: 1.5;
+      direction: rtl;
+      unicode-bidi: isolate;
+      color: var(--primary);
+    }
+    .flashcard-answer {
+      padding-top: var(--space-md);
+      border-top: var(--hairline);
+      color: var(--on-surface);
+      display: grid;
+      gap: var(--space-xs);
+    }
+
+    /* Ottoman card strip */
+    .ottoman-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+    .ottoman-card {
+      background-color: var(--surface-container-low);
+      border: var(--hairline);
+      border-top: var(--brass-rule);
+      padding: var(--space-md);
+      display: grid;
+      gap: var(--space-xs);
+    }
+
+    .footer-note {
+      border-top: var(--hairline);
+      padding-top: var(--space-md);
+      margin-top: var(--space-lg);
+      font-size: 0.8125rem;
+      color: var(--on-surface-variant);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: var(--space-sm);
+    }
+
+    @media (max-width: 640px) {
+      .title-band {
+        padding: var(--space-md);
+      }
+      .page-grid {
+        padding: var(--space-sm);
+      }
+      .leaf-card {
+        padding: var(--space-md);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="title-band">
+    <div class="title-band-inner">
+      <div class="title-top-row">
+        <p class="kicker">AÖF İlahiyat Ön Lisans Çalışma Portalı</p>
+        <button type="button" id="theme-toggle" class="theme-btn" onclick="toggleTheme()" aria-pressed="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+          </svg>
+          <span id="theme-toggle-label">Koyu tema</span>
+        </button>
+      </div>
+      <div>
+        <h1>Açık İlahiyat Üniversitesi</h1>
+        <p class="lede">Dört AÖF İlahiyat ön lisans dersi için sınav takvimi, bölüm notları, çıkmış konu haritası, soru bankası, net ve geçme notu hesaplayıcısı ile kavram kartları.</p>
+      </div>
+      <div class="header-meta-row">
+        <div class="countdown-pill" id="header-countdown" aria-live="polite">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="18" rx="2"></rect>
+            <path d="M16 2v4M8 2v4M3 10h18"></path>
+          </svg>
+          <span id="header-countdown-text">Vizeye gün hesaplanıyor…</span>
+        </div>
+        <div class="btn-row">
+          <button type="button" class="theme-btn" onclick="switchView('questions')">Deneme Sınavı</button>
+          <button type="button" class="theme-btn" onclick="switchView('calculator')">Not Hesapla</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-grid">
+    <nav class="nav-shell" aria-label="Ana çalışma menüsü">
+      <div class="nav-list" role="tablist" id="main-tablist">
+        <button type="button" role="tab" class="nav-tab" id="tab-catalog" aria-selected="true" onclick="switchView('catalog')">Katalog</button>
+        <button type="button" role="tab" class="nav-tab" id="tab-plan" aria-selected="false" onclick="switchView('plan')">Sınav Planı</button>
+        <button type="button" role="tab" class="nav-tab" id="tab-chapters" aria-selected="false" onclick="switchView('chapters')">Bölüm Sayfası</button>
+        <button type="button" role="tab" class="nav-tab" id="tab-topics" aria-selected="false" onclick="switchView('topics')">Sık Çıkan Konular</button>
+        <button type="button" role="tab" class="nav-tab" id="tab-questions" aria-selected="false" onclick="switchView('questions')">Sorular</button>
+        <button type="button" role="tab" class="nav-tab" id="tab-calculator" aria-selected="false" onclick="switchView('calculator')">Not Hesaplayıcı</button>
+        <button type="button" role="tab" class="nav-tab" id="tab-flashcards" aria-selected="false" onclick="switchView('flashcards')">Kavram Kartları</button>
+        <button type="button" role="tab" class="nav-tab" id="tab-ask" aria-selected="false" onclick="switchView('ask')">Soru Sor</button>
+        <button type="button" role="tab" class="nav-tab" id="tab-sources" aria-selected="false" onclick="switchView('sources')">Kaynaklar ve Telif</button>
+      </div>
+      <div class="global-progress-strip">
+        <span id="global-progress-label">Genel ilerleme: 0 / 30 bölüm tamamlandı (%0)</span>
+        <span id="global-cards-label">Kavram kartları: 0 / 21 biliniyor</span>
+      </div>
+      <div class="progress-track" aria-hidden="true">
+        <div class="progress-fill" id="global-progress-bar" style="width: 0%;"></div>
+      </div>
+    </nav>
+
+    <!-- 1. KATALOG -->
+    <section id="view-catalog" class="view-panel active" role="tabpanel" aria-labelledby="tab-catalog">
+      <div class="section-head">
+        <p class="section-kicker">Ders Kataloğu</p>
+        <h2>Dört AÖF İlahiyat Dersi</h2>
+        <p>Bu sayfada kaynaklardaki dört dersin kodu, kurum veya öğretim üyesi bilgisi, bölüm sayısı ve sınav havuzu özetlenmektedir.</p>
+      </div>
+
+      <div class="figure-grid">
+        <article class="figure-card">
+          <p class="figure-label">Aktif Ders</p>
+          <p class="figure-value">4</p>
+          <p class="figure-delta">İLH207U, TÜR201U, TAR201U, TAR111U</p>
+        </article>
+        <article class="figure-card">
+          <p class="figure-label">Toplam Bölüm</p>
+          <p class="figure-value" id="kpi-units-done">0 / 30</p>
+          <p class="figure-delta positive" id="kpi-units-pct">%0 tamamlandı</p>
+        </article>
+        <article class="figure-card">
+          <p class="figure-label">Kaynak Çıkmış Soru</p>
+          <p class="figure-value">1.108</p>
+          <p class="figure-delta">Ders başına 7 çıkmış oturum</p>
+        </article>
+        <article class="figure-card">
+          <p class="figure-label">Güz Ara Sınavı (Vize)</p>
+          <p class="figure-value" id="kpi-vize-days">N gün</p>
+          <p class="figure-delta">2026-12-05 – 2026-12-06</p>
+        </article>
+      </div>
+
+      <div id="catalog-list" class="stack-list"></div>
+    </section>
+
+    <!-- 2. SINAV PLANI -->
+    <section id="view-plan" class="view-panel" role="tabpanel" aria-labelledby="tab-plan">
+      <div class="section-head">
+        <p class="section-kicker">Takvim ve Çalışma Planı</p>
+        <h2>Sınav Planı ve Kapsam Yönetimi</h2>
+        <p>Hedef sınavı seçerek kalan gün sayısını, günlük okuma ile soru hedeflerini ve kapsam dışı bırakılan bölümleri düzenleyebilirsiniz.</p>
+      </div>
+
+      <div class="leaf-card">
+        <div class="control-grid">
+          <div class="field">
+            <label for="plan-exam-select">Hedef Sınav</label>
+            <select id="plan-exam-select" class="select" onchange="updatePlanSettings()">
+              <option value="2026-guz-vize">Güz ara sınavı (vize) · 2026-12-05 – 2026-12-06</option>
+              <option value="2026-guz-final">Güz dönem sonu sınavı (final) · 2027-01-16 – 2027-01-17</option>
+              <option value="2027-yaz">Yaz okulu sınavı · 2027-08-21</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="plan-daily-reading">Günlük Okuma Hedefi (Bölüm)</label>
+            <input type="number" id="plan-daily-reading" class="input" min="1" max="10" value="2" oninput="updatePlanSettings()">
+          </div>
+          <div class="field">
+            <label for="plan-daily-questions">Günlük Soru Hedefi (Adet)</label>
+            <input type="number" id="plan-daily-questions" class="input" min="5" max="100" step="5" value="20" oninput="updatePlanSettings()">
+          </div>
+        </div>
+
+        <div class="figure-grid">
+          <article class="figure-card">
+            <p class="figure-label">Sınava Kalan Süre</p>
+            <p class="figure-value" id="plan-days-left">0 gün</p>
+            <p class="figure-delta" id="plan-exam-scope">Kapsam: vize</p>
+          </article>
+          <article class="figure-card">
+            <p class="figure-label">Kapsamdaki Bölümler</p>
+            <p class="figure-value" id="plan-included-count">30 / 30</p>
+            <p class="figure-delta" id="plan-excluded-count">0 bölüm kapsam dışı</p>
+          </article>
+          <article class="figure-card">
+            <p class="figure-label">Tamamlanacak Bölüm</p>
+            <p class="figure-value" id="plan-remaining-units">30</p>
+            <p class="figure-delta" id="plan-pace-summary">Günde 2 bölüm ile 15 günde biter</p>
+          </article>
+        </div>
+
+        <div class="callout info">
+          <strong>Günlük Çalışma Önerisi</strong>
+          <p id="plan-recommendation-text">Seçili sınava göre kalan gün ve kapsam içi bölüm sayısı hesaplanmaktadır.</p>
+        </div>
+      </div>
+
+      <div class="leaf-card">
+        <div class="leaf-card-header">
+          <div>
+            <h3>Kapsam Dışı Bölümleri İşaretle</h3>
+            <p class="meta-line">Sınav kapsamı dışında kalan bölümleri işaretlediğinizde okuma planı ve ilerleme hesabı güncellenir.</p>
+          </div>
+          <button type="button" class="btn btn-ghost" onclick="clearExcludedUnits(this)">Tümünü kapsama al</button>
+        </div>
+        <div id="plan-units-container" class="stack-list"></div>
+      </div>
+    </section>
+
+    <!-- 3. BÖLÜM SAYFASI -->
+    <section id="view-chapters" class="view-panel" role="tabpanel" aria-labelledby="tab-chapters">
+      <div class="section-head">
+        <p class="section-kicker">Ders İçi Çalışma</p>
+        <h2>Bölüm Sayfası</h2>
+        <p>Seçilen ders ve bölüme ait özet, öğrenme hedefleri, kısa çalışma notu ve tamamlanma durumu aşağıda sunulmaktadır.</p>
+      </div>
+
+      <div class="leaf-card">
+        <div class="control-grid">
+          <div class="field">
+            <label for="chapter-course-select">Ders Seçimi</label>
+            <select id="chapter-course-select" class="select" onchange="selectChapterCourse(this.value)"></select>
+          </div>
+          <div class="field">
+            <label for="chapter-unit-select">Bölüm Seçimi</label>
+            <select id="chapter-unit-select" class="select" onchange="selectChapterUnit(Number(this.value))"></select>
+          </div>
+        </div>
+        <div id="chapter-unit-pills" class="nav-list" aria-label="Bölüm listesi"></div>
+      </div>
+
+      <article id="chapter-detail-card" class="leaf-card"></article>
+    </section>
+
+    <!-- 4. SIK ÇIKAN KONULAR -->
+    <section id="view-topics" class="view-panel" role="tabpanel" aria-labelledby="tab-topics">
+      <div class="section-head">
+        <p class="section-kicker">Ünite Ağırlığı ve Konu Analizi</p>
+        <h2>Sık Çıkan Konular ve Ünite Dağılımı</h2>
+        <p>Her dersin ünite yapısına göre dağılım oranları ve kaynak örnek sorularında öne çıkan temel konular ünite filtresiyle incelenebilir.</p>
+      </div>
+
+      <div class="leaf-card">
+        <div class="control-grid">
+          <div class="field">
+            <label for="topics-course-select">Ders Filtresi</label>
+            <select id="topics-course-select" class="select" onchange="onTopicsCourseChange(this.value)"></select>
+          </div>
+          <div class="field">
+            <label for="topics-unit-select">Üniteye Göre Filtre</label>
+            <select id="topics-unit-select" class="select" onchange="renderTopicsView()"></select>
+          </div>
+        </div>
+
+        <div class="callout info">
+          <strong>Kaynak Veri Sınırı</strong>
+          <p>Kaynak özetinde ders başına 7 çıkmış oturum ve toplam soru sayıları (140, 430, 398, 140) verilmiş, ancak soruların yıllara ve ünitelere göre tekil dağılım istatistiği paylaşılmamıştır. Bu nedenle aşağıdaki yüzdeler, her dersin toplam bölüm sayısına göre eşit ünite dağılımını (6 bölümde %16,7; 8 bölümde %12,5) gösterir.</p>
+        </div>
+
+        <div id="topics-distribution-box" class="stack-list"></div>
+      </div>
+
+      <div class="leaf-card">
+        <div class="leaf-card-header">
+          <div>
+            <h3>Tekrar Eden ve Öne Çıkan Konu Başlıkları</h3>
+            <p class="meta-line">Yıllara göre tekil soru etiketi kaynakta bulunmadığından, burada yalnızca kaynak üniteleri ve örnek sorulardaki kavramlar listelenmektedir.</p>
+          </div>
+        </div>
+        <div id="topics-highlights-list" class="stack-list"></div>
+      </div>
+    </section>
+
+    <!-- 5. SORULAR VE DENEME SINAVI -->
+    <section id="view-questions" class="view-panel" role="tabpanel" aria-labelledby="tab-questions">
+      <div class="section-head">
+        <p class="section-kicker">Soru Çözümü ve Deneme</p>
+        <h2>Sorular ve 20 Soruluk Deneme Sınavı</h2>
+        <p>Kaynakta yer alan çoktan seçmeli örnek soruları alıştırma modunda çözebilir veya AÖF puanlama kuralına (4 yanlış 1 doğruyu götürür) göre süreli deneme başlatabilirsiniz.</p>
+      </div>
+
+      <div class="btn-row" role="group" aria-label="Soru çalışma modu">
+        <button type="button" class="btn btn-primary" id="mode-practice-btn" onclick="setQuestionMode('practice')">Alıştırma Modu</button>
+        <button type="button" class="btn btn-secondary" id="mode-mock-btn" onclick="setQuestionMode('mock')">Deneme Sınavı (Geri Sayım)</button>
+      </div>
+
+      <!-- Alıştırma Modu -->
+      <div id="questions-practice-panel" class="stack-list">
+        <div class="leaf-card">
+          <div class="control-grid">
+            <div class="field">
+              <label for="q-course-filter">Ders Filtresi</label>
+              <select id="q-course-filter" class="select" onchange="onQuestionCourseFilter(this.value)"></select>
+            </div>
+            <div class="field">
+              <label for="q-unit-filter">Ünite / Kaynak Filtresi</label>
+              <select id="q-unit-filter" class="select" onchange="renderPracticeQuestions()"></select>
+            </div>
+          </div>
+          <div class="btn-row">
+            <span class="meta-line" id="q-practice-stats">0 / 12 soru yanıtlandı</span>
+            <button type="button" class="btn btn-ghost" onclick="resetPracticeAnswers(this)">Yanıtları sıfırla</button>
+          </div>
+        </div>
+
+        <div id="q-practice-list" class="stack-list"></div>
+
+        <div class="leaf-card">
+          <div class="leaf-card-header">
+            <div>
+              <h3>Osmanlıca Sözlük Örneği (Kelime Okuma Alıştırması)</h3>
+              <p class="meta-line">Kaynakta yer alan beş Osmanlıca kelime örneğinin okunuşunu ve cümle karşılığını sınayabilirsiniz.</p>
+            </div>
+          </div>
+          <div id="ottoman-practice-grid" class="ottoman-grid"></div>
+        </div>
+      </div>
+
+      <!-- Deneme Sınavı Modu -->
+      <div id="questions-mock-panel" class="stack-list" style="display: none;">
+        <div class="leaf-card">
+          <div class="callout info">
+            <strong>AÖF Sınav Kuralı ve Kaynak Notu</strong>
+            <p>AÖF sınavları 20 sorudan oluşur; 4 yanlış 1 doğruyu götürür, boşlar puan kaybettirmez. Kaynakta bulunmayan soru eklenmemesi ilkesi gereği bu denemede kaynakta yer alan 12 örnek soru sunulmakta, puanlama ise 20 soruluk AÖF ölçeği ve net hesabı üzerinden gösterilmektedir.</p>
+          </div>
+
+          <div class="figure-grid">
+            <article class="figure-card">
+              <p class="figure-label">Kalan Süre</p>
+              <p class="figure-value" id="mock-timer-display">20:00</p>
+              <p class="figure-delta" id="mock-status-label">Başlatılmadı</p>
+            </article>
+            <article class="figure-card">
+              <p class="figure-label">İşaretlenen</p>
+              <p class="figure-value" id="mock-answered-count">0 / 12</p>
+              <p class="figure-delta">20 soruluk AÖF ölçeği</p>
+            </article>
+            <article class="figure-card">
+              <p class="figure-label">Son Deneme Net / Puan</p>
+              <p class="figure-value" id="mock-last-score">Henüz yok</p>
+              <p class="figure-delta" id="mock-last-detail">Sınavı bitirdiğinizde hesaplanır</p>
+            </article>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn btn-primary" id="mock-start-btn" onclick="startMockExam()">Denemeyi Başlat</button>
+            <button type="button" class="btn btn-positive" id="mock-finish-btn" onclick="finishMockExam()" style="display: none;">Sınavı Bitir</button>
+            <button type="button" class="btn btn-ghost" id="mock-reset-btn" onclick="resetMockExam()" style="display: none;">Yeni Deneme Hazırla</button>
+          </div>
+        </div>
+
+        <div id="mock-questions-container" class="stack-list"></div>
+        <div id="mock-result-container" class="stack-list"></div>
+      </div>
+    </section>
+
+    <!-- 6. NOT HESAPLAYICI -->
+    <section id="view-calculator" class="view-panel" role="tabpanel" aria-labelledby="tab-calculator">
+      <div class="section-head">
+        <p class="section-kicker">Başarı Notu ve Net</p>
+        <h2>Not Hesaplayıcı</h2>
+        <p>Vize puanına göre geçmek için gereken final puanını ve 20 soruluk sınavda doğru ile yanlış sayısına göre net puanınızı hesaplayın.</p>
+      </div>
+
+      <!-- Vize - Final Hesaplayıcı (önce sonuç) -->
+      <div class="leaf-card">
+        <h3>1. Vize ve Final Geçme Puanı</h3>
+        <div class="figure-grid">
+          <article class="figure-card">
+            <p class="figure-label">Geçmek İçin Gereken En Az Final</p>
+            <p class="figure-value" id="calc-req-final">28,58</p>
+            <p class="figure-delta" id="calc-req-note">En az 29 tam puan hedeflenmelidir</p>
+          </article>
+          <article class="figure-card">
+            <p class="figure-label">Tahmini Başarı Notu</p>
+            <p class="figure-value" id="calc-total-grade">50,00</p>
+            <p class="figure-delta positive" id="calc-pass-status">Geçti (Alt sınır: 35)</p>
+          </article>
+          <article class="figure-card">
+            <p class="figure-label">Katkı Dağılımı</p>
+            <p class="figure-value" id="calc-contrib-split">15,0 + 35,0</p>
+            <p class="figure-delta">Vize × %30 + Final × %70</p>
+          </article>
+        </div>
+
+        <div class="control-grid">
+          <div class="field">
+            <label for="calc-vize-num">Vize Puanı (0–100)</label>
+            <input type="number" id="calc-vize-num" class="input" min="0" max="100" step="1" value="50" oninput="syncVizeFromNumber(this.value)">
+            <input type="range" id="calc-vize-range" class="range-input" min="0" max="100" step="1" value="50" aria-label="Vize puanı kaydırıcısı" oninput="syncVizeFromSlider(this.value)">
+          </div>
+          <div class="field">
+            <label for="calc-final-num">Tahmini Final Puanı (0–100)</label>
+            <input type="number" id="calc-final-num" class="input" min="0" max="100" step="1" value="50" oninput="syncFinalFromNumber(this.value)">
+            <input type="range" id="calc-final-range" class="range-input" min="0" max="100" step="1" value="50" aria-label="Final puanı kaydırıcısı" oninput="syncFinalFromSlider(this.value)">
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <span class="meta-line">Hızlı vize senaryoları:</span>
+          <button type="button" class="btn btn-ghost" onclick="applyVizePreset(20)">Vize 20</button>
+          <button type="button" class="btn btn-ghost" onclick="applyVizePreset(35)">Vize 35</button>
+          <button type="button" class="btn btn-ghost" onclick="applyVizePreset(50)">Vize 50</button>
+          <button type="button" class="btn btn-ghost" onclick="applyVizePreset(75)">Vize 75</button>
+        </div>
+
+        <div class="callout info">
+          <strong>Hesaplama Kuralı</strong>
+          <p id="calc-formula-work">Başarı notu = (50 × 0,30) + (50 × 0,70) = 50,00. Geçme alt sınırı 35 puandır (2025-26 dönemi için basında aktarılan AÖF kuralları; geçme sınırını Senato belirler).</p>
+        </div>
+      </div>
+
+      <!-- Net Hesaplayıcı -->
+      <div class="leaf-card">
+        <h3>2. Doğru / Yanlış Net Hesaplayıcı (20 Soru)</h3>
+        <div class="figure-grid">
+          <article class="figure-card">
+            <p class="figure-label">Net Sayısı</p>
+            <p class="figure-value" id="net-value">11,25</p>
+            <p class="figure-delta">4 yanlış 1 doğruyu götürür</p>
+          </article>
+          <article class="figure-card">
+            <p class="figure-label">Tahmini Sınav Puanı</p>
+            <p class="figure-value" id="net-score">56,25</p>
+            <p class="figure-delta" id="net-blank-info">Boş: 5 soru (puan kaybettirmez)</p>
+          </article>
+        </div>
+
+        <div class="control-grid">
+          <div class="field">
+            <label for="net-correct">Doğru Sayısı (0–20)</label>
+            <input type="number" id="net-correct" class="input" min="0" max="20" step="1" value="12" oninput="updateNetCalc('correct')">
+          </div>
+          <div class="field">
+            <label for="net-wrong">Yanlış Sayısı (0–20)</label>
+            <input type="number" id="net-wrong" class="input" min="0" max="20" step="1" value="3" oninput="updateNetCalc('wrong')">
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn-secondary" onclick="transferNetScore('vize')">Hesaplanan puanı Vizeye aktar</button>
+          <button type="button" class="btn btn-secondary" onclick="transferNetScore('final')">Hesaplanan puanı Finale aktar</button>
+        </div>
+        <p class="meta-line" id="net-transfer-msg" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- 7. KAVRAM KARTLARI -->
+    <section id="view-flashcards" class="view-panel" role="tabpanel" aria-labelledby="tab-flashcards">
+      <div class="section-head">
+        <p class="section-kicker">Aktif Tekrar Destesi</p>
+        <h2>Kavram Kartları</h2>
+        <p>Derslerin temel kavramları ve Osmanlıca kelime kartları üzerinde "Biliyorum" veya "Tekrar" işaretiyle çalışabilirsiniz.</p>
+      </div>
+
+      <div class="leaf-card">
+        <div class="control-grid">
+          <div class="field">
+            <label for="fc-deck-select">Deste Seçimi</label>
+            <select id="fc-deck-select" class="select" onchange="selectFlashcardDeck(this.value)">
+              <option value="all">Tüm Kavram Kartları</option>
+              <option value="ottoman">Osmanlıca Kelime Kartları (5 kart)</option>
+              <option value="İLH207U">İslam Mezhepleri Tarihi</option>
+              <option value="TÜR201U">Türk Dili I</option>
+              <option value="TAR201U">Atatürk İlkeleri ve İnkılap Tarihi I</option>
+              <option value="TAR111U">Osmanlı Türkçesi I</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="fc-filter-mode">Kart Filtresi</label>
+            <select id="fc-filter-mode" class="select" onchange="selectFlashcardDeck(document.getElementById('fc-deck-select').value)">
+              <option value="all">Destede tüm kartlar</option>
+              <option value="review">Yalnızca tekrar bekleyenler</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="stat-row">
+          <div class="stat-item"><span>Kart sırası:</span> <strong id="fc-position">1 / 21</strong></div>
+          <div class="stat-item"><span>Bu kartın tekrarı:</span> <strong id="fc-card-repeats">0</strong></div>
+          <div class="stat-item"><span>Bilinen:</span> <strong id="fc-known-count">0</strong></div>
+          <div class="stat-item"><span>Durum:</span> <strong id="fc-card-status">Çalışılıyor</strong></div>
+        </div>
+
+        <button type="button" id="flashcard-stage" class="flashcard-stage" onclick="flipFlashcard()" aria-expanded="false">
+          <span class="stamp-tag" id="fc-course-tag">Ders</span>
+          <p class="flashcard-term" id="fc-front-text">Kavram yükleniyor…</p>
+          <p class="meta-line" id="fc-flip-hint">Açıklamayı görmek için karta tıklayın veya Enter tuşuna basın.</p>
+          <div id="fc-back-box" class="flashcard-answer" style="display: none;">
+            <strong id="fc-back-title">Karşılık</strong>
+            <span id="fc-back-text"></span>
+          </div>
+        </button>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn-ghost" onclick="moveFlashcard(-1)">Önceki</button>
+          <button type="button" class="btn btn-secondary" onclick="flipFlashcard()">Kartı Çevir</button>
+          <button type="button" class="btn btn-positive" onclick="markFlashcard('know')">Biliyorum</button>
+          <button type="button" class="btn btn-primary" onclick="markFlashcard('repeat')">Tekrar</button>
+          <button type="button" class="btn btn-ghost" onclick="moveFlashcard(1)">Sonraki</button>
+          <button type="button" class="btn btn-danger-outline" onclick="resetFlashcards(this)">Kart ilerlemesini sıfırla</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. SORU SOR -->
+    <section id="view-ask" class="view-panel" role="tabpanel" aria-labelledby="tab-ask">
+      <div class="section-head">
+        <p class="section-kicker">Kaynak İçi Arama</p>
+        <h2>Soru Sor</h2>
+        <p>Yazdığınız soru veya kavramı kaynaklardaki bölüm notları, örnek sorular ve Osmanlıca kelime kartları içinde arar.</p>
+      </div>
+
+      <div class="leaf-card">
+        <form onsubmit="handleAskSubmit(event)" class="control-grid">
+          <div class="field">
+            <label for="ask-input">Aranacak Kavram veya Soru</label>
+            <input type="text" id="ask-input" class="input" placeholder="Örnek: Bid'at, Hariciler, Kanun-i Esasi, Ünlem kuramı, Ötre" autocomplete="off">
+          </div>
+          <div class="btn-row">
+            <button type="submit" class="btn btn-primary">Kaynaklarda Ara</button>
+            <button type="button" class="btn btn-ghost" onclick="clearAskSearch()">Temizle</button>
+          </div>
+        </form>
+
+        <div class="btn-row">
+          <span class="meta-line">Örnek aramalar:</span>
+          <button type="button" class="btn btn-ghost" onclick="runQuickSearch('Bid’at')">Bid’at</button>
+          <button type="button" class="btn btn-ghost" onclick="runQuickSearch('Hariciler')">Hariciler</button>
+          <button type="button" class="btn btn-ghost" onclick="runQuickSearch('Ünlem kuramı')">Ünlem kuramı</button>
+          <button type="button" class="btn btn-ghost" onclick="runQuickSearch('Kanun-i Esasi')">Kanun-i Esasi</button>
+          <button type="button" class="btn btn-ghost" onclick="runQuickSearch('Ötre')">Ötre</button>
+          <button type="button" class="btn btn-ghost" onclick="runQuickSearch('آغاچلر')">آغاچلر</button>
+        </div>
+      </div>
+
+      <div id="ask-results-container" class="stack-list"></div>
+    </section>
+
+    <!-- 9. KAYNAKLAR VE TELİF -->
+    <section id="view-sources" class="view-panel" role="tabpanel" aria-labelledby="tab-sources">
+      <div class="section-head">
+        <p class="section-kicker">Künye ve Yasal Uyarı</p>
+        <h2>Kaynaklar ve Telif</h2>
+        <p>Bu çalışma sitesinde kullanılan ders verileri, öğretim üyeleri, kurum künyeleri ve telif bildirimi aşağıda yer almaktadır.</p>
+      </div>
+
+      <div class="callout">
+        <strong>Resmî Kurum Değildir ve Telif Uyarısı</strong>
+        <p>Açık İlahiyat Üniversitesi çalışma sitesi resmî bir üniversite veya Anadolu Üniversitesi Açıköğretim Fakültesi kurumu değildir. Tüm ders kitapları, bölüm içerikleri, video yayınları ve infografikler kendi yazarlarına ve yayımlayan kurumlara (İstanbul Üniversitesi e-Medrese yayını ve Anadolu Üniversitesi Açıköğretim Fakültesi) aittir.</p>
+      </div>
+
+      <div class="leaf-card">
+        <h3>Ders Künyeleri ve Kaynak Sayıları</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Kod</th>
+                <th>Ders</th>
+                <th>Hoca / Kurum</th>
+                <th class="num">Bölüm</th>
+                <th class="num">Çıkmış Oturum</th>
+                <th class="num">Çıkmış Soru</th>
+                <th class="num">Soru-Cevap</th>
+                <th class="num">Final Quiz</th>
+                <th class="num">Ünite Quiz</th>
+              </tr>
+            </thead>
+            <tbody id="sources-table-body"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="leaf-card">
+        <h3>Sınav Takvimi ve Notlandırma Kaynağı</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Sınav</th>
+                <th>Kod</th>
+                <th>Tarih</th>
+                <th>Kapsam</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Güz ara sınavı (vize)</td>
+                <td>2026-guz-vize</td>
+                <td>2026-12-05 – 2026-12-06</td>
+                <td>vize</td>
+              </tr>
+              <tr>
+                <td>Güz dönem sonu sınavı (final)</td>
+                <td>2026-guz-final</td>
+                <td>2027-01-16 – 2027-01-17</td>
+                <td>final</td>
+              </tr>
+              <tr>
+                <td>Yaz okulu sınavı</td>
+                <td>2027-yaz</td>
+                <td>2027-08-21</td>
+                <td>final</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="meta-line">Notlandırma: Başarı notu = vize × %30 + final × %70; geçme alt sınırı 35. Her sınav 20 soru; AÖF puanı net üzerinden hesaplanır (4 yanlış 1 doğruyu götürür, boşlar puan kaybettirmez). Kaynak: 2025-26 dönemi için basında aktarılan AÖF kurallarıdır (geçme sınırını Senato belirler).</p>
+      </div>
+
+      <div class="leaf-card">
+        <h3>Kayıtlı Çalışma Verileri</h3>
+        <p class="meta-line">Tamamlanan bölümler, kapsam dışı seçimleri, soru yanıtları ve kavram kartı tekrar sayıları oturumlar arasında saklanır.</p>
+        <div class="btn-row">
+          <button type="button" class="btn btn-danger-outline" onclick="resetAllAppData(this)">Tüm çalışma verilerini sıfırla</button>
+          <span class="meta-line" id="reset-all-status" aria-live="polite"></span>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer-note">
+      <span>Açık İlahiyat Üniversitesi · AÖF İlahiyat Ön Lisans Çalışma Aracı</span>
+      <span>Resmî kurum değildir; ders materyalleri ilgili kurum ve yazarlara aittir.</span>
+    </footer>
+  </main>
+
+  <api-shim></api-shim>
+  <script>
+    /* Kaynak veriler: yalnızca sağlanan brifteki dersler, bölümler, takvim, sorular ve sözlük */
+    const COURSES = [
+      {
+        id: `İLH207U`,
+        code: `İLH207U - İslam Mezhepleri Tarihi`,
+        shortTitle: `İslam Mezhepleri Tarihi`,
+        instructor: `Doç. Dr. Kadir Gömbeyaz · İstanbul Üniversitesi (e-Medrese yayını)`,
+        unitCount: 6,
+        sessions: 7,
+        pastQuestions: 140,
+        qaCount: 60,
+        finalQuiz: 15,
+        unitQuiz: 12,
+        units: [
+          {
+            num: 1,
+            title: `Din, Mezhep İlişkisi ve Mezhepleşme Süreci`,
+            summary: `Bu bölümde din ile mezhep arasındaki kavramsal ayrım ve dinî anlayışlardaki farklılaşmaların zamanla kurumsallaşarak mezhepleşme sürecine dönüşmesi ele alınmaktadır.`,
+            objectives: [
+              `Din ile mezhep kavramları arasındaki mahiyet farkını ayırt etmek`,
+              `Mezheplerin ilahî vahyin kendisi değil, tarihî ve beşerî yapılar olduğunu kavramak`,
+              `İslam Mezhepleri Tarihi disiplininin betimleyici (tasviri) yöntemini tanımak`
+            ],
+            note: `Bu bölümde mezheplerin oluştukları coğrafi, kültürel ve siyasi vasatın izlerini bünyelerinde barındıran beşerî yapılar olduğu üzerinde durulmaktadır. Disiplinin amacı dinî grupları 'hak' veya 'batıl' olarak hükme bağlamak değil, tarihte bıraktıkları izleri tarafsız biçimde görünür kılmaktır.`
+          },
+          {
+            num: 2,
+            title: `Hak Mezhep Söylemi ve Mezhepleşmenin Sebepleri`,
+            summary: `Bu bölümde hak mezhep söyleminin tarihî zemini, tefrika ile bid'at gibi temel kavramlar ve mezhepleşmeyi doğuran iç ve dış etkenler ele alınmaktadır.`,
+            objectives: [
+              `Hak mezhep söyleminin oluşum şartlarını değerlendirmek`,
+              `Bid'at kavramının sözlük ve terim anlamlarını açıklamak`,
+              `Mezhepleşmenin çok boyutlu sebeplerini tekil olaylara indirgemeden analiz etmek`
+            ],
+            note: `Bu bölümde sözlük anlamı itibarıyla 'daha önce benzeri olmayıp sonradan ortaya konulan şey', terim olarak ise dinin aslından olmayan inanç veya uygulamaların dine eklenmesini ifade eden bid'at kavramı ile mezhepleşmenin birden fazla tarihî, sosyal ve siyasi etkenle şekillenmesi incelenmektedir.`
+          },
+          {
+            num: 3,
+            title: `İlk Siyasi-İtikadi Mezhepleşme: Hariciler`,
+            summary: `Bu bölümde İslam tarihinde ilk siyasi ve itikadi mezhepleşme hareketi olan Hariciliğin ortaya çıkışı ve temel yaklaşımı ele alınmaktadır.`,
+            objectives: [
+              `Hariciliğin ilk siyasi-itikadi ayrışma olarak doğuşunu izlemek`,
+              `Siyasi tutumların zamanla itikadi ilkelere dönüşme sürecini kavramak`
+            ],
+            note: `Bu bölümde İslam toplumundaki ilk belirgin siyasi-itikadi mezhepleşme örneği olan Haricilerin teşekkül süreci ve diğer ekollerle ayrıştığı noktalar incelenmektedir.`
+          },
+          {
+            num: 4,
+            title: `Kebire Tartışması ve Temel Kelami Meseleler Etrafında Oluşan Mezhepler`,
+            summary: `Bu bölümde büyük günah (kebire) işleyenin durumu ve temel kelami meseleler etrafında şekillenen itikadi mezhepler ele alınmaktadır.`,
+            objectives: [
+              `Kebire tartışmasının itikadi mezheplerin ayrışmasındaki rolünü açıklamak`,
+              `Temel kelami meseleler etrafında oluşan mezhep yaklaşımlarını karşılaştırmak`
+            ],
+            note: `Bu bölümde büyük günah (kebire) meselesi başta olmak üzere iman, amel ve irade gibi temel kelami tartışmaların hangi mezhep yapılarının oluşumuna zemin hazırladığı ele alınmaktadır.`
+          },
+          {
+            num: 5,
+            title: `İslam Toplumunun Temel Ayrılığı: Şia ve İmamet`,
+            summary: `Bu bölümde İslam toplumundaki temel ayrışmalardan biri olan Şia düşüncesi ve bu geleneğin merkezindeki imamet anlayışı ele alınmaktadır.`,
+            objectives: [
+              `Şia'nın tarihî arka planını ve temel ayrışma noktasını tanımlamak`,
+              `İmamet kavramının Şii düşüncedeki kurucu yerini açıklamak`
+            ],
+            note: `Bu bölümde İslam toplumunun temel ayrılık başlıklarından biri olan Şia ve imamet meselesinin tarihî ve itikadi çerçevesi betimleyici bir yöntemle incelenmektedir.`
+          },
+          {
+            num: 6,
+            title: `Günümüze Ulaşan Kollarıyla Şia: Zeydiyye ve İsmailiyye`,
+            summary: `Bu bölümde Şia'nın günümüze ulaşan önemli kollarından Zeydiyye ve İsmailiyye'nin tarihsel gelişimi ve ayırt edici özellikleri ele alınmaktadır.`,
+            objectives: [
+              `Zeydiyye kolunun tarihsel sürecini ve temel özelliklerini özetlemek`,
+              `İsmailiyye kolunun oluşumunu ve günümüze uzanan yapısını tanımak`
+            ],
+            note: `Bu bölümde Şii gelenek içinde varlığını günümüze değin sürdüren Zeydiyye ve İsmailiyye kollarının tarihî seyri ve temel yaklaşımları ele alınmaktadır.`
+          }
+        ]
+      },
+      {
+        id: `TÜR201U`,
+        code: `TÜR201U - Türk Dili I`,
+        shortTitle: `Türk Dili`,
+        instructor: `Anadolu Üniversitesi Açıköğretim Fakültesi`,
+        unitCount: 8,
+        sessions: 7,
+        pastQuestions: 430,
+        qaCount: 80,
+        finalQuiz: 15,
+        unitQuiz: 13,
+        units: [
+          {
+            num: 1,
+            title: `Dil, Kültür ve Dünya Dilleri`,
+            summary: `Bu bölümde dilin tanımı, doğuşuyla ilgili kuramlar, dil-kültür ilişkisi ve dünya dillerinin bilimsel özellikleri ele alınmaktadır.`,
+            objectives: [
+              `Ünlem kuramı ve yansıma kuramı gibi dilin doğuşu kuramlarını ayırt etmek`,
+              `Bilimsel bakımdan ilkel dil ve gelişmiş dil ayrımının bulunmadığını kavramak`,
+              `Dil ile kültür arasındaki karşılıklı etkileşimi değerlendirmek`
+            ],
+            note: `Bu bölümde acı, korku ve sevinç gibi içsel duyguların dışa vurumuna dayanan ünlem kuramı, doğadaki seslerin taklidine dayanan yansıma kuramı ve tarihteki hiçbir dilin dil bilgisi bakımından geri olmadığına işaret eden ilke (ilkel dil, gelişmiş dil ayrımı yoktur) ele alınmaktadır.`
+          },
+          {
+            num: 2,
+            title: `Türk Dilinin Tarihsel Gelişimi ve Kullanılan Alfabeler`,
+            summary: `Bu bölümde Türk dilinin tarihsel dönemleri ve Türkçenin yazımında tarih boyunca kullanılan alfabeler ele alınmaktadır.`,
+            objectives: [
+              `Türk dilinin tarihsel gelişim evrelerini sıralamak`,
+              `Türkçenin tarih içinde kullandığı alfabeleri tanımak`
+            ],
+            note: `Bu bölümde Türkçenin başlangıçtan bugüne geçirdiği tarihsel dönemler ve farklı coğrafyalarda kullanılan alfabe sistemleri incelenmektedir.`
+          },
+          {
+            num: 3,
+            title: `Türk Dilinin Ses Yapısı ve Ses Özellikleri`,
+            summary: `Bu bölümde Türkçenin ses sistemi, ünlü ve ünsüz sınıflandırmaları ile temel ses özellikleri ele alınmaktadır.`,
+            objectives: [
+              `Türkçenin ses yapısını oluşturan ünlü ve ünsüzleri sınıflandırmak`,
+              `Türkçeye özgü temel ses özelliklerini ve ses uyumlarını açıklamak`
+            ],
+            note: `Bu bölümde Türkçenin ses bilgisi temelinde ünlü-ünsüz nitelikleri ve ses olaylarının işleyişi ele alınmaktadır.`
+          },
+          {
+            num: 4,
+            title: `Biçim Bilgisi, Ekler ve Sözcük Türleri`,
+            summary: `Bu bölümde Türkçede kök ve ek yapısı, yapım ve çekim ekleri ile sözcük türleri ele alınmaktadır.`,
+            objectives: [
+              `Biçim bilgisi bakımından kök ve ek türlerini ayırt etmek`,
+              `Türkçedeki temel sözcük türlerinin işlevlerini belirlemek`
+            ],
+            note: `Bu bölümde sondan eklemeli yapı içinde eklerin sözcük türetme ve çekimleme görevleri ile sözcük türleri incelenmektedir.`
+          },
+          {
+            num: 5,
+            title: `Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri`,
+            summary: `Bu bölümde sözcük öbeklerinin kuruluşu, cümlenin ögeleri ve Türkçedeki cümle türleri ele alınmaktadır.`,
+            objectives: [
+              `Sözcük öbeklerinin yapısını ve cümledeki görevlerini çözümlemek`,
+              `Cümle türlerini yapı ve anlam bakımından sınıflandırmak`
+            ],
+            note: `Bu bölümde söz dizimi çerçevesinde sözcük öbekleri, öge dizilişi ve cümle çeşitleri ele alınmaktadır.`
+          },
+          {
+            num: 6,
+            title: `Türkçenin Söz Varlığı, Deyimler ve Atasözleri`,
+            summary: `Bu bölümde Türkçenin söz varlığını oluşturan katmanlar ile deyim ve atasözlerinin anlatım gücü ele alınmaktadır.`,
+            objectives: [
+              `Türkçenin söz varlığı unsurlarını tanımak`,
+              `Deyimler ile atasözleri arasındaki yapı ve anlam farklarını belirlemek`
+            ],
+            note: `Bu bölümde kalıplaşmış söz varlığı içinde yer alan deyimlerin ve atasözlerinin kültürel ve dilsel özellikleri incelenmektedir.`
+          },
+          {
+            num: 7,
+            title: `Diller Arası Etkileşim ve Türkçenin Yaygınlığı`,
+            summary: `Bu bölümde diller arası sözcük ve yapı etkileşimi ile Türkçenin tarihî ve güncel yaygınlık alanı ele alınmaktadır.`,
+            objectives: [
+              `Diller arası etkileşimin doğal süreçlerini kavramak`,
+              `Türkçenin coğrafi ve kültürel yaygınlığını değerlendirmek`
+            ],
+            note: `Bu bölümde Türkçenin diğer dillerle kurduğu etkileşim ve geniş bir coğrafyadaki kullanım yaygınlığı ele alınmaktadır.`
+          },
+          {
+            num: 8,
+            title: `Güncel Dil Sorunları ve Türkçenin Kullanımı`,
+            summary: `Bu bölümde Türkçenin güncel kullanımında karşılaşılan dil sorunları, yazım ve anlatım duyarlılığı ele alınmaktadır.`,
+            objectives: [
+              `Güncel dil kullanımındaki başlıca sorun alanlarını tespit etmek`,
+              `Ölçünlü Türkçenin doğru ve özenli kullanım ilkelerini kavramak`
+            ],
+            note: `Bu bölümde günümüzde Türkçenin yazılı ve sözlü kullanımında görülen sorunlar ve doğru kullanım ölçütleri incelenmektedir.`
+          }
+        ]
+      },
+      {
+        id: `TAR201U`,
+        code: `TAR201U - Atatürk İlkeleri ve İnkılap Tarihi I`,
+        shortTitle: `Atatürk İlkeleri ve İnkılap Tarihi`,
+        instructor: `Anadolu Üniversitesi Açıköğretim Fakültesi`,
+        unitCount: 8,
+        sessions: 7,
+        pastQuestions: 398,
+        qaCount: 80,
+        finalQuiz: 12,
+        unitQuiz: 12,
+        units: [
+          {
+            num: 1,
+            title: `Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu`,
+            summary: `Bu bölümde Osmanlı Devleti'ndeki ıslahat düşünceleri, Nizam-ı Cedit ve anayasal gelişmeler ile Doğu Sorunu çerçevesinde Türk İnkılabını hazırlayan sebepler ele alınmaktadır.`,
+            objectives: [
+              `XVII. yüzyıl ıslahatçı düşünürlerinden Kâtip Çelebi'nin Düstûrü'l-Amel li Islahı'l-Halel eserini tanımak`,
+              `III. Selim dönemi Nizam-ı Cedit ıslahatlarının kapsamını belirlemek`,
+              `23 Aralık 1876 tarihli Kanun-i Esasi'nin Türk tarihindeki ilk anayasa niteliğini kavramak`
+            ],
+            note: `Bu bölümde Kâtip Çelebi'nin devlet mekanizmasındaki bozulmaları ele aldığı Düstûrü'l-Amel li Islahı'l-Halel eseri, III. Selim döneminin Nizam-ı Cedit ıslahatları (Mühendishane-i Berr-i Hümayun matbaası, Mühendishane-i Bahri-i Hümayunun düzenlenmesi, humbaracı ve topçu ocaklarının ıslahı; Evkaf Vekâletinin bu kapsamda yer almaması) ve 23 Aralık 1876 tarihli Kanun-i Esasi ele alınmaktadır.`
+          },
+          {
+            num: 2,
+            title: `İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar`,
+            summary: `Bu bölümde İkinci Meşrutiyet'in ilanı, 31 Mart Vakası ve Osmanlı Devleti'nin girdiği yıkıcı savaşların yarattığı dönüşüm ele alınmaktadır.`,
+            objectives: [
+              `İkinci Meşrutiyet döneminin siyasal atmosferini açıklamak`,
+              `31 Mart Vakası ve ardındaki gelişmelerin sonuçlarını değerlendirmek`
+            ],
+            note: `Bu bölümde meşruti yönetimin yeniden tesisi, 31 Mart Vakası ve art arda gelen savaşların devlet ve toplum üzerindeki etkileri incelenmektedir.`
+          },
+          {
+            num: 3,
+            title: `Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu`,
+            summary: `Bu bölümde Mondros Mütarekesi hükümleri, başlayan ilk işgaller ve bunlara karşı doğan Millî Mücadele hareketi ele alınmaktadır.`,
+            objectives: [
+              `Mondros Mütarekesi sonrası oluşan işgal koşullarını değerlendirmek`,
+              `Millî Mücadelenin başlangıç dinamiklerini açıklamak`
+            ],
+            note: `Bu bölümde mütareke sonrası işgallere karşı yerel ve ulusal direnişin nasıl örgütlenmeye başladığı ele alınmaktadır.`
+          },
+          {
+            num: 4,
+            title: `Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri`,
+            summary: `Bu bölümde Türkiye Büyük Millet Meclisinin açılışı, yeni Türk devletinin kuruluş süreci ve Millî Mücadelenin hukuki-siyasi temelleri ele alınmaktadır.`,
+            objectives: [
+              `TBMM'nin açılışının yeni Türk devletinin kuruluşundaki yerini açıklamak`,
+              `Millî Mücadelenin kurumsal ve siyasal dayanaklarını kavramak`
+            ],
+            note: `Bu bölümde TBMM etrafında şekillenen egemenlik anlayışı ve Millî Mücadelenin kurucu belgeleri incelenmektedir.`
+          },
+          {
+            num: 5,
+            title: `Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler`,
+            summary: `Bu bölümde düzenli ordunun kuruluş süreci ve Türk İstiklal Harbi boyunca mücadele edilen cepheler ele alınmaktadır.`,
+            objectives: [
+              `Düzenli ordunun kurulma gerekçelerini ve sürecini açıklamak`,
+              `İstiklal Harbi cephelerindeki gelişmeleri ana hatlarıyla özetlemek`
+            ],
+            note: `Bu bölümde askerî örgütlenmenin düzenli ordu aşamasına geçişi ve cephelerde yürütülen mücadele ele alınmaktadır.`
+          },
+          {
+            num: 6,
+            title: `Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi`,
+            summary: `Bu bölümde Lozan Barış Konferansı süreci ve Türkiye Cumhuriyeti'nin uluslararası alanda kuruluş belgesi niteliğindeki sonuçları ele alınmaktadır.`,
+            objectives: [
+              `Lozan Barış Konferansı'nın temel gündem maddelerini tanımak`,
+              `Antlaşmanın Türkiye Cumhuriyeti'nin kuruluş belgesi olarak önemini açıklamak`
+            ],
+            note: `Bu bölümde Lozan sürecindeki diplomatik müzakereler ve yeni devletin bağımsızlık statüsünü tescilleyen esaslar incelenmektedir.`
+          },
+          {
+            num: 7,
+            title: `Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler`,
+            summary: `Bu bölümde Atatürk döneminde iç politikada yaşanan dönüşümler ve siyasi hayattaki kurumsal gelişmeler ele alınmaktadır.`,
+            objectives: [
+              `Cumhuriyet'in ilk yıllarındaki iç politika gelişmelerini özetlemek`,
+              `Siyasi hayatta ortaya çıkan kurumsal düzenlemeleri değerlendirmek`
+            ],
+            note: `Bu bölümde Atatürk dönemindeki iç siyasal yapılanma ve siyasi hayattaki temel adımlar ele alınmaktadır.`
+          },
+          {
+            num: 8,
+            title: `Atatürk Dönemi Türk Dış Politikası (1923-1938)`,
+            summary: `Bu bölümde 1923-1938 yılları arasında izlenen Atatürk dönemi Türk dış politikasının temel ilkeleri ve gelişmeleri ele alınmaktadır.`,
+            objectives: [
+              `1923-1938 dönemi Türk dış politikasının ana ilkelerini açıklamak`,
+              `Dönemin başlıca dış politika gelişmelerini değerlendirmek`
+            ],
+            note: `Bu bölümde Cumhuriyet'in kuruluşundan 1938'e kadar izlenen dış politika çizgisi ve uluslararası ilişkilerdeki gelişmeler incelenmektedir.`
+          }
+        ]
+      },
+      {
+        id: `TAR111U`,
+        code: `TAR111U - Osmanlı Türkçesi I`,
+        shortTitle: `Osmanlı Türkçesi I`,
+        instructor: `Prof. Dr. Nihat Öztoprak, Doç. Dr. Recep Ahıshalı · Anadolu Üniversitesi Açıköğretim Fakültesi`,
+        unitCount: 8,
+        sessions: 7,
+        pastQuestions: 140,
+        qaCount: 80,
+        finalQuiz: 25,
+        unitQuiz: 12,
+        units: [
+          {
+            num: 1,
+            title: `Osmanlı Türkçesi Alfabesi`,
+            summary: `Bu bölümde Batı Türkçesinin tarihsel dönemleri, Osmanlı Türkçesi alfabesinin Arap alfabesinden ilave harflerle genişlemesi ve hareke sistemi ele alınmaktadır.`,
+            objectives: [
+              `Batı Türkçesinin 13. yüzyıldan 15. yüzyıl ortasına süren Eski Anadolu Türkçesi dönemini tanımak`,
+              `28 harfli Arap alfabesine Türklerin ve İranlıların katkılarıyla eklenen pe (پ) gibi ilave harfleri ayırt etmek`,
+              `Harfin üstüne konulan ve /o/, /ö/, /u/, /ü/ seslerini okutan ötre (damme) harekesini bilmek`
+            ],
+            note: `Bu bölümde Batı Türkçesinin 13. yüzyıldan İstanbul'un fethine kadar süren ilk dönemi olan Eski Anadolu Türkçesi, Arap alfabesine Türk ve İran katkısıyla eklenen harflerden pe (پ) harfi ve /o/, /ö/, /u/, /ü/ seslerini okutan ötre (damme) harekesi incelenmektedir.`
+          },
+          {
+            num: 2,
+            title: `Türkçe Ünlü ve Ünsüzlerin Yazılışı`,
+            summary: `Bu bölümde Türkçe sözcüklerde ünlülerin ve ünsüzlerin Osmanlı Türkçesi alfabesindeki yazılış kuralları ele alınmaktadır.`,
+            objectives: [
+              `Türkçe ünlülerin elif, vav, ye ve he harfleriyle gösterim kurallarını kavramak`,
+              `Türkçe ünsüzlerin kalınlık-incelik bakımından yazım özelliklerini uygulamak`
+            ],
+            note: `Bu bölümde Türkçe kökenli kelimelerde ünlülerin ve ünsüzlerin imlası ile temel okuma örnekleri (آت, آتقی, آز, آش, آغاچلر gibi) ele alınmaktadır.`
+          },
+          {
+            num: 3,
+            title: `Türkçe Kelimelerin Yapısı, Türkçe Kiplerin ve Edatların Yazılışı`,
+            summary: `Bu bölümde Türkçe kelimelerin yapısal özellikleri ile Türkçe kiplerin ve edatların Osmanlı Türkçesindeki yazılışı ele alınmaktadır.`,
+            objectives: [
+              `Türkçe kelimelerin gövde ve yapı özelliklerini yazım açısından tanımak`,
+              `Türkçe fiil kipleri ve edatların imla kurallarını ayırt etmek`
+            ],
+            note: `Bu bölümde Türkçe sözcüklerin yapısı içinde kip eklerinin ve edatların standart yazım biçimleri incelenmektedir.`
+          },
+          {
+            num: 4,
+            title: `Türkçe Ek, Zamir, Zarf ve Sayıların Yazılışı`,
+            summary: `Bu bölümde Türkçede kullanılan eklerin, zamirlerin, zarfların ve sayı adlarının Osmanlı Türkçesi imlası ele alınmaktadır.`,
+            objectives: [
+              `Türkçe çekim ve yapım eklerinin kalıplaşmış yazımlarını tanımak`,
+              `Zamir, zarf ve sayıların yazılış özelliklerini okumak`
+            ],
+            note: `Bu bölümde Türkçe eklerin, zamirlerin, zarfların ve sayıların okuma ve yazım kuralları ele alınmaktadır.`
+          },
+          {
+            num: 5,
+            title: `Arapça ve Farsça Kelimelerde Ünlüler ve Yazılışları`,
+            summary: `Bu bölümde Osmanlı Türkçesinde yer alan Arapça ve Farsça kökenli kelimelerdeki kısa ve uzun ünlülerin imla özellikleri ele alınmaktadır.`,
+            objectives: [
+              `Arapça ve Farsça kelimelerde kısa ve uzun ünlülerin yazılış farklarını kavramak`,
+              `Bu dillerden geçen sözcüklerin özgün imlasını okumak`
+            ],
+            note: `Bu bölümde Türkçe kelimelerden farklı olarak Arapça ve Farsça kelimelerde ünlülerin gösteriliş biçimleri incelenmektedir.`
+          },
+          {
+            num: 6,
+            title: `Arapça Kelimelerin Yapısı`,
+            summary: `Bu bölümde Arapça kelimelerin kök ve vezin esasına dayanan yapısal düzeni ele alınmaktadır.`,
+            objectives: [
+              `Arapçada kök harfler ve vezin (kalıp) mantığını kavramak`,
+              `Kelime yapısını çözümleyerek okuma kolaylığı kazanmak`
+            ],
+            note: `Bu bölümde Arapça sözcüklerin türeyiş sistemini oluşturan kök ve vezin yapısı ele alınmaktadır.`
+          },
+          {
+            num: 7,
+            title: `Aksâm-ı Seb'a, Mücerred Masdarlar, İsm-i Fâil ve İsm-i Mef'ûl`,
+            summary: `Bu bölümde Arapçada yedi kelime grubu (Aksâm-ı Seb'a), mücerred masdarlar ile ism-i fâil ve ism-i mef'ûl kalıpları ele alınmaktadır.`,
+            objectives: [
+              `Aksâm-ı Seb'a sınıflandırmasının temel çerçevesini tanımak`,
+              `Mücerred masdarları, ism-i fâil ve ism-i mef'ûl biçimlerini ayırt etmek`
+            ],
+            note: `Bu bölümde Aksâm-ı Seb'a kavramı, sülâsî mücerred masdarlar ve türetilen ism-i fâil ile ism-i mef'ûl yapıları incelenmektedir.`
+          },
+          {
+            num: 8,
+            title: `Mezîdünfih Masdarlar (I)`,
+            summary: `Bu bölümde kök harflere ziyade harf eklenerek türetilen mezîdünfih masdarların birinci bölümü ve temel babları ele alınmaktadır.`,
+            objectives: [
+              `Mezîdünfih masdarların mücerred masdarlardan farkını açıklamak`,
+              `İlk gruptaki mezîdünfih babların yapısını ve okunuşunu tanımak`
+            ],
+            note: `Bu bölümde mezîdünfih masdarların birinci kısmı kapsamında ek harflerle oluşan kalıplar ele alınmaktadır.`
+          }
+        ]
+      }
+    ];
+
+    const EXAMS = [
+      { id: `2026-guz-vize`, name: `Güz ara sınavı (vize)`, dateStart: `2026-12-05`, dateLabel: `2026-12-05 – 2026-12-06`, scope: `vize` },
+      { id: `2026-guz-final`, name: `Güz dönem sonu sınavı (final)`, dateStart: `2027-01-16`, dateLabel: `2027-01-16 – 2027-01-17`, scope: `final` },
+      { id: `2027-yaz`, name: `Yaz okulu sınavı`, dateStart: `2027-08-21`, dateLabel: `2027-08-21`, scope: `final` }
+    ];
+
+    /* Kaynaklardaki birebir 12 çoktan seçmeli örnek soru */
+    const QUESTIONS = [
+      {
+        id: `q-ilh-1`,
+        courseId: `İLH207U`,
+        unitRef: null,
+        relatedUnit: 1,
+        topicTag: `Mezheplerin beşerî yapısı`,
+        stem: `Dinî anlayışlardaki farklılaşmaların zamanla kurumsallaşmasıyla ortaya çıkan mezheplerin yapısı göz önüne alındığında, aşağıdakilerden hangisi mezhepler hakkında doğru bir değerlendirmedir?`,
+        options: [
+          { key: `A`, text: `Mezhepler, ilahî vahyin kendisiyle birebir özdeş kabul edilmelidir.` },
+          { key: `B`, text: `Bir mezhebin teşekkülü yalnızca tek bir tarihî olaya veya şahsa indirgenebilir.` },
+          { key: `C`, text: `Mezhepler, oluştukları coğrafi, kültürel ve siyasi vasatın izlerini bünyelerinde barındıran beşerî yapılardır.` },
+          { key: `D`, text: `Din anlayışındaki farklılaşmalar zorunlu olarak mensuplarının dinden çıkmasıyla sonuçlanır.` }
+        ],
+        correct: `C`,
+        explanation: `Mezhepler ilahî vahyin kendisi değil, oluştukları coğrafi, kültürel ve siyasi ortamın izlerini taşıyan beşerî yapılardır.`
+      },
+      {
+        id: `q-ilh-2`,
+        courseId: `İLH207U`,
+        unitRef: null,
+        relatedUnit: 1,
+        topicTag: `Betimleyici (tasviri) yöntem`,
+        stem: `İslam Mezhepleri Tarihi araştırmalarında betimleyici (tasviri) yöntem esastır. Buna göre aşağıdakilerden hangisi bu disiplinin temel amaçları arasında yer almaz?`,
+        options: [
+          { key: `A`, text: `Mezheplerin tarihî süreç içerisinde İslam medeniyetine sağladığı katkıları ortaya koymak` },
+          { key: `B`, text: `İncelenen dinî grupların hangilerinin 'hak', hangilerinin 'batıl' olduğunu hükme bağlamak` },
+          { key: `C`, text: `Müslüman toplumların sosyal ve psikolojik dinamiklerine dair verilere ulaşmak` },
+          { key: `D`, text: `Dinî grupların zaman içerisinde tarihte bıraktıkları izleri tarafsızca görünür kılmak` }
+        ],
+        correct: `B`,
+        explanation: `Betimleyici (tasviri) yöntem tarafsız incelemeyi esas alır; grupların 'hak' veya 'batıl' olduğuna hüküm vermek bu disiplinin amaçları arasında yer almaz.`
+      },
+      {
+        id: `q-ilh-3`,
+        courseId: `İLH207U`,
+        unitRef: null,
+        relatedUnit: 2,
+        topicTag: `Bid’at kavramı`,
+        stem: `Sözlük anlamı itibarıyla 'daha önce benzeri olmayıp sonradan ortaya konulan şey' anlamına gelen, dinî bir terim olarak ise dinin aslından olmayan inanç veya uygulamaların dine eklenmesini ifade eden kavram aşağıdakilerden hangisidir?`,
+        options: [
+          { key: `A`, text: `Tefrika` },
+          { key: `B`, text: `Bid’at` },
+          { key: `C`, text: `Makâlât` },
+          { key: `D`, text: `İttifak` }
+        ],
+        correct: `B`,
+        explanation: `Sözlükte sonradan ortaya konulan şey, terim olarak ise dinin aslından olmayan inanç ve uygulamaların dine eklenmesi 'Bid’at' kavramıyla ifade edilir.`
+      },
+      {
+        id: `q-tur-1`,
+        courseId: `TÜR201U`,
+        unitRef: null,
+        relatedUnit: 1,
+        topicTag: `Ünlem kuramı`,
+        stem: `Dilin doğuşunu, ilk insanların acı, korku, sevinç gibi içsel durumlarını dışa vururken çıkardıkları seslere ve duygularını ifade etmelerine bağlayan kuram aşağıdakilerden hangisidir?`,
+        options: [
+          { key: `A`, text: `Ünlem kuramı` },
+          { key: `B`, text: `Yansıma kuramı` },
+          { key: `C`, text: `Ding-dong kuramı` },
+          { key: `D`, text: `Güneş dil kuramı` }
+        ],
+        correct: `A`,
+        explanation: `Dilin doğuşunu içsel duyguların (acı, korku, sevinç) dışa vurumu olan seslere bağlayan görüş ünlem kuramıdır.`
+      },
+      {
+        id: `q-tur-2`,
+        courseId: `TÜR201U`,
+        unitRef: null,
+        relatedUnit: 1,
+        topicTag: `Yansıma kuramı`,
+        stem: `Doğadaki seslerin, hayvan çığlıklarının ve çevredeki nesnelerin çıkardığı seslerin insanlar tarafından taklit edilmesi esasına dayanan dilin doğuşu kuramı aşağıdakilerden hangisidir?`,
+        options: [
+          { key: `A`, text: `Yansıma kuramı` },
+          { key: `B`, text: `Ünlem kuramı` },
+          { key: `C`, text: `Etkileşim kuramı` },
+          { key: `D`, text: `Tek köken kuramı` }
+        ],
+        correct: `A`,
+        explanation: `Doğa, hayvan ve nesne seslerinin insanlarca taklit edilmesine dayanan kuram yansıma kuramıdır.`
+      },
+      {
+        id: `q-tur-3`,
+        courseId: `TÜR201U`,
+        unitRef: null,
+        relatedUnit: 1,
+        topicTag: `Dilin bilimsel niteliği`,
+        stem: `"Tarihteki hiçbir dil günümüz modern dillerinden dil bilgisi yapıları bakımından geri değildir ve insan topluluklarının kullandığı tüm diller toplumun gereksinimlerine cevap verecek yeterliktedir." Bu durum bilimsel bakımdan dilin hangi özelliğini ifade eder?`,
+        options: [
+          { key: `A`, text: `İlkel dil, gelişmiş dil ayrımı yoktur.` },
+          { key: `B`, text: `Dilin üretim yetisi sınırsızdır.` },
+          { key: `C`, text: `Dilde nedensizlik ilkesi esastır.` },
+          { key: `D`, text: `Dil, öncelikle yazılı bir anlatım aracıdır.` }
+        ],
+        correct: `A`,
+        explanation: `Her dilin kendi toplumunun gereksinimlerini karşılayacak yeterlikte olması, bilimsel açıdan ilkel dil ile gelişmiş dil ayrımı bulunmadığını gösterir.`
+      },
+      {
+        id: `q-tar-1`,
+        courseId: `TAR201U`,
+        unitRef: null,
+        relatedUnit: 1,
+        topicTag: `Kâtip Çelebi`,
+        stem: `XVII. yüzyıl Osmanlı ıslahatçı düşünürlerinden Kâtip Çelebi'nin, devlet mekanizmasındaki bozulmaları ve yönetimdeki aksaklıkları eleştirerek çözüm yolları sunduğu ünlü eseri aşağıdakilerden hangisidir?`,
+        options: [
+          { key: `A`, text: `Düstûrü'l-Amel li Islahı'l-Halel` },
+          { key: `B`, text: `Asafnâme` },
+          { key: `C`, text: `Keşfü'z-Zünûn` },
+          { key: `D`, text: `Cihannüma` }
+        ],
+        correct: `A`,
+        explanation: `Kâtip Çelebi'nin devlet mekanizmasındaki bozulmaları ve aksaklıkları eleştirerek çözüm önerileri sunduğu eseri Düstûrü'l-Amel li Islahı'l-Halel'dir.`
+      },
+      {
+        id: `q-tar-2`,
+        courseId: `TAR201U`,
+        unitRef: null,
+        relatedUnit: 1,
+        topicTag: `Nizam-ı Cedit ıslahatları`,
+        stem: `Osmanlı Devleti'nde III. Selim döneminde gerçekleştirilen Nizam-ı Cedit ıslahatları kapsamında yer almayan gelişme aşağıdakilerden hangisidir?`,
+        options: [
+          { key: `A`, text: `Evkaf Vekâletinin kurulması` },
+          { key: `B`, text: `Mühendishane-i Berr-i Hümayun matbaasının açılması` },
+          { key: `C`, text: `Mühendishane-i Bahri-i Hümayunun yeniden düzenlenmesi` },
+          { key: `D`, text: `Humbaracı ve topçu ocaklarının ıslah edilmesi` }
+        ],
+        correct: `A`,
+        explanation: `Mühendishane-i Berr-i Hümayun matbaası, Mühendishane-i Bahri-i Hümayunun düzenlenmesi ve humbaracı ile topçu ocaklarının ıslahı Nizam-ı Cedit kapsamındadır; Evkaf Vekâletinin kurulması bu kapsamda değildir.`
+      },
+      {
+        id: `q-tar-3`,
+        courseId: `TAR201U`,
+        unitRef: null,
+        relatedUnit: 1,
+        topicTag: `Kanun-i Esasi (1876)`,
+        stem: `Osmanlı Devleti'nde idari ve hukuki yapıyı yeniden şekillendiren, 23 Aralık 1876 tarihinde ilan edilerek Türk tarihinin ilk anayasası olma özelliğini taşıyan belge aşağıdakilerden hangisidir?`,
+        options: [
+          { key: `A`, text: `Kanun-i Esasi` },
+          { key: `B`, text: `Tanzimat Fermanı` },
+          { key: `C`, text: `Sened-i İttifak` },
+          { key: `D`, text: `Islahat Fermanı` }
+        ],
+        correct: `A`,
+        explanation: `23 Aralık 1876 tarihinde ilan edilen ve Türk tarihinin ilk anayasası olma özelliğini taşıyan belge Kanun-i Esasi'dir.`
+      },
+      {
+        id: `q-osm-1`,
+        courseId: `TAR111U`,
+        unitRef: null,
+        relatedUnit: 1,
+        topicTag: `Eski Anadolu Türkçesi`,
+        stem: `Batı Türkçesinin 13. yüzyıldan İstanbul'un fethine (15. yüzyıl ortası) kadar süren ilk dönemine ne ad verilir?`,
+        options: [
+          { key: `A`, text: `Eski Anadolu Türkçesi` },
+          { key: `B`, text: `Klâsik Osmanlı Türkçesi` },
+          { key: `C`, text: `Yeni Osmanlı Türkçesi` },
+          { key: `D`, text: `Çağatay Türkçesi` }
+        ],
+        correct: `A`,
+        explanation: `Batı Türkçesinin 13. yüzyıldan 15. yüzyıl ortasına (İstanbul'un fethine) kadar süren ilk dönemi Eski Anadolu Türkçesi olarak adlandırılır.`
+      },
+      {
+        id: `q-osm-2`,
+        courseId: `TAR111U`,
+        unitRef: null,
+        relatedUnit: 1,
+        topicTag: `İlave harfler: pe (پ)`,
+        stem: `Osmanlı Türkçesi alfabesi 28 harfli Arap alfabesine dayanmakla birlikte Türklerin ve İranlıların katkılarıyla genişletilmiştir. Aşağıdakilerden hangisi bu ilave edilen harflerden biridir?`,
+        options: [
+          { key: `A`, text: `pe (پ)` },
+          { key: `B`, text: `te (ت)` },
+          { key: `C`, text: `re (ر)` },
+          { key: `D`, text: `fe (ف)` }
+        ],
+        correct: `A`,
+        explanation: `te (ت), re (ر) ve fe (ف) 28 harfli Arap alfabesinin asli harfleridir; pe (پ) ise Türklerin ve İranlıların katkısıyla alfabeye ilave edilen harflerdendir.`
+      },
+      {
+        id: `q-osm-3`,
+        courseId: `TAR111U`,
+        unitRef: null,
+        relatedUnit: 1,
+        topicTag: `Ötre (damme) harekesi`,
+        stem: `Harfin üstüne konulan ve ilgili harfi /o/, /ö/, /u/ veya /ü/ sesleriyle okutmaya yarayan hareke aşağıdakilerden hangisidir?`,
+        options: [
+          { key: `A`, text: `Ötre (damme)` },
+          { key: `B`, text: `Üstün (fetha)` },
+          { key: `C`, text: `Esre (kesre)` },
+          { key: `D`, text: `Cezm (sükûn)` }
+        ],
+        correct: `A`,
+        explanation: `Harfin üstüne konulan ve ilgili harfi /o/, /ö/, /u/ veya /ü/ sesleriyle okutmaya yarayan hareke ötre (damme)dir.`
+      }
+    ];
+
+    /* Kaynak Osmanlıca sözlük örnekleri */
+    const OTTOMAN_WORDS = [
+      { id: `osm-w-1`, script: `آت`, sentence: `Bu at çok güzeldir.`, modern: `Bu at çok güzel.` },
+      { id: `osm-w-2`, script: `آتقی`, sentence: `Soğukta atkı tak.`, modern: `Soğukta atkı tak.` },
+      { id: `osm-w-3`, script: `آز`, sentence: `Su az kaldı.`, modern: `Su az kaldı.` },
+      { id: `osm-w-4`, script: `آش`, sentence: `Anam aş pişirdi.`, modern: `Annem yemek pişirdi.` },
+      { id: `osm-w-5`, script: `آغاچلر`, sentence: `Ağaçlar çiçek açtı.`, modern: `Ağaçlar çiçek açtı.` }
+    ];
+
+    /* Kaynak terim ve kavram kartları */
+    const FLASHCARDS = [
+      { id: `fc-1`, courseId: `İLH207U`, isOttoman: false, front: `Mezheplerin Beşerî Yapısı`, backTitle: `Tanım`, back: `Mezhepler ilahî vahyin kendisiyle özdeş değildir; oluştukları coğrafi, kültürel ve siyasi vasatın izlerini bünyelerinde barındıran beşerî yapılardır.` },
+      { id: `fc-2`, courseId: `İLH207U`, isOttoman: false, front: `Betimleyici (Tasviri) Yöntem`, backTitle: `Amaç`, back: `Dinî grupların 'hak' veya 'batıl' olduğuna hükmetmeden, tarihte bıraktıkları izleri ve İslam medeniyetine katkılarını tarafsızca görünür kılmaktır.` },
+      { id: `fc-3`, courseId: `İLH207U`, isOttoman: false, front: `Bid’at`, backTitle: `Sözlük ve Terim Anlamı`, back: `Sözlükte 'daha önce benzeri olmayıp sonradan ortaya konulan şey'; terim olarak dinin aslından olmayan inanç veya uygulamaların dine eklenmesidir.` },
+      { id: `fc-4`, courseId: `İLH207U`, isOttoman: false, front: `Hariciler · Kebire · Şia · Zeydiyye · İsmailiyye`, backTitle: `Bölüm Çerçevesi`, back: `İlk siyasi-itikadi mezhepleşme Haricilerdir; büyük günah tartışması kebire etrafında, imamet ayrışması Şia ile, günümüze ulaşan kolları ise Zeydiyye ve İsmailiyye olarak ele alınır.` },
+      { id: `fc-5`, courseId: `TÜR201U`, isOttoman: false, front: `Ünlem Kuramı`, backTitle: `Dilin Doğuşu`, back: `Dilin doğuşunu, ilk insanların acı, korku ve sevinç gibi içsel durumlarını dışa vururken çıkardıkları seslere bağlayan kuramdır.` },
+      { id: `fc-6`, courseId: `TÜR201U`, isOttoman: false, front: `Yansıma Kuramı`, backTitle: `Dilin Doğuşu`, back: `Doğadaki seslerin, hayvan çığlıklarının ve çevredeki nesnelerin çıkardığı seslerin insanlar tarafından taklit edilmesi esasına dayanan kuramdır.` },
+      { id: `fc-7`, courseId: `TÜR201U`, isOttoman: false, front: `İlkel Dil, Gelişmiş Dil Ayrımı Yoktur`, backTitle: `Bilimsel İlke`, back: `Tarihteki hiçbir dil günümüz modern dillerinden dil bilgisi bakımından geri değildir; her dil toplumunun gereksinimlerine cevap verecek yeterliktedir.` },
+      { id: `fc-8`, courseId: `TÜR201U`, isOttoman: false, front: `Ses, Biçim ve Söz Varlığı Bölümleri`, backTitle: `Ders Yapısı`, back: `Türk Dili I dersinde dilin ses yapısı, biçim bilgisi (ekler ve sözcük türleri), cümle bilgisi, deyimler, atasözleri ve güncel dil sorunları incelenir.` },
+      { id: `fc-9`, courseId: `TAR201U`, isOttoman: false, front: `Düstûrü'l-Amel li Islahı'l-Halel`, backTitle: `Kâtip Çelebi (XVII. Yüzyıl)`, back: `Kâtip Çelebi'nin devlet mekanizmasındaki bozulmaları ve yönetimdeki aksaklıkları eleştirerek çözüm yolları sunduğu ünlü ıslahat eseridir.` },
+      { id: `fc-10`, courseId: `TAR201U`, isOttoman: false, front: `Nizam-ı Cedit Islahatları (III. Selim)`, backTitle: `Kapsam`, back: `Mühendishane-i Berr-i Hümayun matbaasının açılması, Mühendishane-i Bahri-i Hümayunun düzenlenmesi ile humbaracı ve topçu ocaklarının ıslahını içerir (Evkaf Vekâleti bu kapsamda değildir).` },
+      { id: `fc-11`, courseId: `TAR201U`, isOttoman: false, front: `Kanun-i Esasi (23 Aralık 1876)`, backTitle: `Anayasal Belge`, back: `Osmanlı Devleti'nde idari ve hukuki yapıyı yeniden şekillendiren ve Türk tarihinin ilk anayasası olma özelliğini taşıyan belgedir.` },
+      { id: `fc-12`, courseId: `TAR201U`, isOttoman: false, front: `Mondros, TBMM, İstiklal Harbi ve Lozan`, backTitle: `Dönem Akışı`, back: `Doğu Sorunu ve İkinci Meşrutiyet'ten Mondros Mütarekesi'ne, TBMM'nin kuruluşundan İstiklal Harbi cephelerine, Lozan Barış Konferansı'na ve 1923-1938 dış politikasına uzanan süreçtir.` },
+      { id: `fc-13`, courseId: `TAR111U`, isOttoman: false, front: `Eski Anadolu Türkçesi`, backTitle: `Tarihsel Dönem`, back: `Batı Türkçesinin 13. yüzyıldan İstanbul'un fethine (15. yüzyıl ortası) kadar süren ilk dönemidir.` },
+      { id: `fc-14`, courseId: `TAR111U`, isOttoman: false, front: `İlave Harf: pe (پ)`, backTitle: `Osmanlı Türkçesi Alfabesi`, back: `28 harfli Arap alfabesine Türklerin ve İranlıların katkılarıyla eklenen harflerden biridir.` },
+      { id: `fc-15`, courseId: `TAR111U`, isOttoman: false, front: `Ötre (Damme)`, backTitle: `Hareke`, back: `Harfin üstüne konulan ve ilgili harfi /o/, /ö/, /u/ veya /ü/ sesleriyle okutmaya yarayan harekedir.` },
+      { id: `fc-16`, courseId: `TAR111U`, isOttoman: false, front: `Aksâm-ı Seb'a ve Masdarlar`, backTitle: `Arapça Kelime Yapısı`, back: `Osmanlı Türkçesi I dersinde Aksâm-ı Seb'a, mücerred masdarlar, ism-i fâil, ism-i mef'ûl ve mezîdünfih masdarlar (I) işlenir.` },
+      { id: `fc-osm-1`, courseId: `TAR111U`, isOttoman: true, front: `آت`, backTitle: `Okunuş ve Örnek Cümle`, back: `Bu at çok güzeldir. · Günümüz Türkçesi: Bu at çok güzel.` },
+      { id: `fc-osm-2`, courseId: `TAR111U`, isOttoman: true, front: `آتقی`, backTitle: `Okunuş ve Örnek Cümle`, back: `Soğukta atkı tak. · Günümüz Türkçesi: Soğukta atkı tak.` },
+      { id: `fc-osm-3`, courseId: `TAR111U`, isOttoman: true, front: `آز`, backTitle: `Okunuş ve Örnek Cümle`, back: `Su az kaldı. · Günümüz Türkçesi: Su az kaldı.` },
+      { id: `fc-osm-4`, courseId: `TAR111U`, isOttoman: true, front: `آش`, backTitle: `Okunuş ve Örnek Cümle`, back: `Anam aş pişirdi. · Günümüz Türkçesi: Annem yemek pişirdi.` },
+      { id: `fc-osm-5`, courseId: `TAR111U`, isOttoman: true, front: `آغاچلر`, backTitle: `Okunuş ve Örnek Cümle`, back: `Ağaçlar çiçek açtı. · Günümüz Türkçesi: Ağaçlar çiçek açtı.` }
+    ];
+
+    const DEFAULT_STATE = {
+      theme: `light`,
+      activeView: `catalog`,
+      selectedCourseId: `İLH207U`,
+      selectedUnitNum: 1,
+      completedUnits: {},
+      excludedUnits: {},
+      selectedExamId: `2026-guz-vize`,
+      dailyReadingTarget: 2,
+      dailyQuestionTarget: 20,
+      practiceAnswers: {},
+      lastMockResult: null,
+      calcVize: 50,
+      calcFinal: 50,
+      netCorrect: 12,
+      netWrong: 3,
+      knownCards: {},
+      cardRepeats: {},
+      fcDeck: `all`,
+      fcFilter: `all`,
+      fcIndex: 0
+    };
+
+    let appState = JSON.parse(JSON.stringify(DEFAULT_STATE));
+    let mockRunning = false;
+    let mockFinished = false;
+    let mockSecondsLeft = 20 * 60;
+    let mockTimerId = null;
+    let mockSelections = {};
+    let fcFlipped = false;
+
+    function unitKey(courseId, unitNum) {
+      return `${courseId}::${unitNum}`;
+    }
+
+    function getCourse(courseId) {
+      return COURSES.find((c) => c.id === courseId) || COURSES[0];
+    }
+
+    function daysUntil(dateStr) {
+      const parts = dateStr.split(`-`).map(Number);
+      const target = new Date(parts[0], parts[1] - 1, parts[2]);
+      const now = new Date();
+      const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+      const diffMs = target.getTime() - today.getTime();
+      return Math.round(diffMs / 86400000);
+    }
+
+    function formatCountdownText(days, label) {
+      if (days > 0) return `${label}: ${days} gün`;
+      if (days === 0) return `${label}: Bugün`;
+      return `${label}: ${Math.abs(days)} gün geçti`;
+    }
+
+    function formatDecimalTR(num, decimals) {
+      return num.toFixed(decimals).replace(`.`, `,`);
+    }
+
+    async function persistState() {
+      try {
+        if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === `function`) {
+          await window.notebookAppApi.setAppState(appState);
+        }
+      } catch (err) {
+        /* Sessizce sürdür */
+      }
+    }
+
+    function applyTheme(theme) {
+      const safeTheme = theme === `dark` ? `dark` : `light`;
+      appState.theme = safeTheme;
+      document.documentElement.setAttribute(`data-theme`, safeTheme);
+      const btn = document.getElementById(`theme-toggle`);
+      const label = document.getElementById(`theme-toggle-label`);
+      if (btn) btn.setAttribute(`aria-pressed`, safeTheme === `dark` ? `true` : `false`);
+      if (label) label.textContent = safeTheme === `dark` ? `Açık tema` : `Koyu tema`;
+    }
+
+    function toggleTheme() {
+      const next = appState.theme === `dark` ? `light` : `dark`;
+      applyTheme(next);
+      persistState();
+    }
+
+    function switchView(viewId) {
+      const validIds = [`catalog`, `plan`, `chapters`, `topics`, `questions`, `calculator`, `flashcards`, `ask`, `sources`];
+      const target = validIds.includes(viewId) ? viewId : `catalog`;
+      appState.activeView = target;
+
+      validIds.forEach((id) => {
+        const panel = document.getElementById(`view-${id}`);
+        const tab = document.getElementById(`tab-${id}`);
+        const isActive = id === target;
+        if (panel) panel.classList.toggle(`active`, isActive);
+        if (tab) {
+          tab.setAttribute(`aria-selected`, isActive ? `true` : `false`);
+          tab.tabIndex = isActive ? 0 : -1;
+        }
+      });
+
+      renderAll();
+      persistState();
+    }
+
+    function updateHeaderAndProgress() {
+      const vizeDays = daysUntil(`2026-12-05`);
+      const headerEl = document.getElementById(`header-countdown-text`);
+      const kpiVize = document.getElementById(`kpi-vize-days`);
+      if (headerEl) {
+        headerEl.textContent = vizeDays > 0 ? `Vizeye ${vizeDays} gün (2026-12-05)` : formatCountdownText(vizeDays, `Vize`);
+      }
+      if (kpiVize) {
+        kpiVize.textContent = vizeDays >= 0 ? `${vizeDays} gün` : `${Math.abs(vizeDays)} gün önce`;
+      }
+
+      const totalUnits = COURSES.reduce((acc, c) => acc + c.unitCount, 0);
+      let doneCount = 0;
+      COURSES.forEach((c) => {
+        c.units.forEach((u) => {
+          if (appState.completedUnits[unitKey(c.id, u.num)]) doneCount += 1;
+        });
+      });
+      const pct = Math.round((doneCount / totalUnits) * 100);
+
+      const progLabel = document.getElementById(`global-progress-label`);
+      const progBar = document.getElementById(`global-progress-bar`);
+      const kpiDone = document.getElementById(`kpi-units-done`);
+      const kpiPct = document.getElementById(`kpi-units-pct`);
+      if (progLabel) progLabel.textContent = `Genel ilerleme: ${doneCount} / ${totalUnits} bölüm tamamlandı (%${pct})`;
+      if (progBar) progBar.style.width = `${pct}%`;
+      if (kpiDone) kpiDone.textContent = `${doneCount} / ${totalUnits}`;
+      if (kpiPct) kpiPct.textContent = `%${pct} tamamlandı`;
+
+      const knownCount = FLASHCARDS.filter((fc) => appState.knownCards[fc.id]).length;
+      const cardsLabel = document.getElementById(`global-cards-label`);
+      if (cardsLabel) cardsLabel.textContent = `Kavram kartları: ${knownCount} / ${FLASHCARDS.length} biliniyor`;
+    }
+
+    function renderCatalog() {
+      const container = document.getElementById(`catalog-list`);
+      if (!container) return;
+
+      container.innerHTML = COURSES.map((c) => {
+        const doneInCourse = c.units.filter((u) => appState.completedUnits[unitKey(c.id, u.num)]).length;
+        const pct = Math.round((doneInCourse / c.unitCount) * 100);
+        return `
+          <article class="leaf-card">
+            <div class="leaf-card-header">
+              <div>
+                <p class="figure-label">${c.code}</p>
+                <h3>${c.shortTitle}</h3>
+              </div>
+              <span class="stamp-tag ${doneInCourse === c.unitCount ? `done` : ``}">${c.unitCount} bölüm · ${doneInCourse} tamam</span>
+            </div>
+            <p class="meta-line">${c.instructor}</p>
+            <div class="stat-row">
+              <div class="stat-item"><span>Çıkmış oturum:</span> <strong>${c.sessions}</strong></div>
+              <div class="stat-item"><span>Çıkmış soru:</span> <strong>${c.pastQuestions}</strong></div>
+              <div class="stat-item"><span>Soru-cevap:</span> <strong>${c.qaCount}</strong></div>
+              <div class="stat-item"><span>Final quiz:</span> <strong>${c.finalQuiz}</strong></div>
+              <div class="stat-item"><span>Ünite quiz:</span> <strong>${c.unitQuiz}</strong></div>
+            </div>
+            <div class="field">
+              <div class="global-progress-strip">
+                <span>Bölüm ilerlemesi</span>
+                <span>%${pct} (${doneInCourse}/${c.unitCount})</span>
+              </div>
+              <div class="progress-track" aria-hidden="true">
+                <div class="progress-fill ${doneInCourse === c.unitCount ? `positive` : ``}" style="width: ${pct}%;"></div>
+              </div>
+            </div>
+            <div class="btn-row">
+              <button type="button" class="btn btn-primary" onclick="openCourseChapter('${c.id}', 1)">Çalışmaya başla</button>
+              <button type="button" class="btn btn-secondary" onclick="openCourseQuestions('${c.id}')">Soruları çöz</button>
+            </div>
+          </article>
+        `;
+      }).join(``);
+    }
+
+    function openCourseChapter(courseId, unitNum) {
+      appState.selectedCourseId = courseId;
+      appState.selectedUnitNum = unitNum || 1;
+      switchView(`chapters`);
+    }
+
+    function openCourseQuestions(courseId) {
+      const sel = document.getElementById(`q-course-filter`);
+      if (sel) sel.value = courseId;
+      populateQuestionUnitFilter(courseId);
+      setQuestionMode(`practice`);
+      switchView(`questions`);
+    }
+
+    function updatePlanSettings() {
+      const examSel = document.getElementById(`plan-exam-select`);
+      const readIn = document.getElementById(`plan-daily-reading`);
+      const qIn = document.getElementById(`plan-daily-questions`);
+      if (examSel) appState.selectedExamId = examSel.value;
+      if (readIn) {
+        const val = Math.max(1, Math.min(10, Number(readIn.value) || 1));
+        appState.dailyReadingTarget = val;
+      }
+      if (qIn) {
+        const val = Math.max(5, Math.min(100, Number(qIn.value) || 10));
+        appState.dailyQuestionTarget = val;
+      }
+      renderPlanView();
+      persistState();
+    }
+
+    function toggleUnitExcluded(courseId, unitNum, checked) {
+      const k = unitKey(courseId, unitNum);
+      if (checked) {
+        appState.excludedUnits[k] = true;
+      } else {
+        delete appState.excludedUnits[k];
+      }
+      renderPlanView();
+      renderChaptersView();
+      persistState();
+    }
+
+    function clearExcludedUnits(btn) {
+      if (btn && btn.dataset.armed !== `true`) {
+        btn.dataset.armed = `true`;
+        btn.textContent = `Onaylamak için tekrar tıklayın`;
+        return;
+      }
+      if (btn) {
+        btn.dataset.armed = `false`;
+        btn.textContent = `Tümünü kapsama al`;
+      }
+      appState.excludedUnits = {};
+      renderPlanView();
+      renderChaptersView();
+      persistState();
+    }
+
+    function renderPlanView() {
+      const examSel = document.getElementById(`plan-exam-select`);
+      const readIn = document.getElementById(`plan-daily-reading`);
+      const qIn = document.getElementById(`plan-daily-questions`);
+      if (examSel) examSel.value = appState.selectedExamId;
+      if (readIn) readIn.value = appState.dailyReadingTarget;
+      if (qIn) qIn.value = appState.dailyQuestionTarget;
+
+      const exam = EXAMS.find((e) => e.id === appState.selectedExamId) || EXAMS[0];
+      const daysLeft = daysUntil(exam.dateStart);
+
+      let totalUnits = 0;
+      let includedUnits = 0;
+      let excludedUnits = 0;
+      let remainingToRead = 0;
+
+      COURSES.forEach((c) => {
+        c.units.forEach((u) => {
+          totalUnits += 1;
+          const k = unitKey(c.id, u.num);
+          if (appState.excludedUnits[k]) {
+            excludedUnits += 1;
+          } else {
+            includedUnits += 1;
+            if (!appState.completedUnits[k]) {
+              remainingToRead += 1;
+            }
+          }
+        });
+      });
+
+      const daysEl = document.getElementById(`plan-days-left`);
+      const scopeEl = document.getElementById(`plan-exam-scope`);
+      const incEl = document.getElementById(`plan-included-count`);
+      const excEl = document.getElementById(`plan-excluded-count`);
+      const remEl = document.getElementById(`plan-remaining-units`);
+      const paceEl = document.getElementById(`plan-pace-summary`);
+      const recEl = document.getElementById(`plan-recommendation-text`);
+
+      if (daysEl) daysEl.textContent = daysLeft >= 0 ? `${daysLeft} gün` : `${Math.abs(daysLeft)} gün geçti`;
+      if (scopeEl) scopeEl.textContent = `Kapsam: ${exam.scope} (${exam.dateLabel})`;
+      if (incEl) incEl.textContent = `${includedUnits} / ${totalUnits}`;
+      if (excEl) excEl.textContent = `${excludedUnits} bölüm kapsam dışı`;
+      if (remEl) remEl.textContent = `${remainingToRead}`;
+
+      const neededDays = Math.ceil(remainingToRead / Math.max(1, appState.dailyReadingTarget));
+      if (paceEl) {
+        paceEl.textContent = remainingToRead === 0
+          ? `Kapsamdaki tüm bölümler tamamlandı`
+          : `Günde ${appState.dailyReadingTarget} bölüm ile ${neededDays} günde biter`;
+      }
+      if (recEl) {
+        if (remainingToRead === 0) {
+          recEl.textContent = `Seçili sınav (${exam.name}) kapsamındaki tüm bölümler tamamlanmıştır. Günde ${appState.dailyQuestionTarget} soru ve kavram kartı tekrarıyla pekiştirme yapılabilir.`;
+        } else if (daysLeft > 0) {
+          const suggestedPerDay = formatDecimalTR(remainingToRead / daysLeft, 1);
+          recEl.textContent = `${exam.name} tarihine ${daysLeft} gün kalmıştır. Kapsamdaki ${remainingToRead} bölüm için günde ortalama ${suggestedPerDay} bölüm okuma (belirlenen hedef: ${appState.dailyReadingTarget}) ve günde ${appState.dailyQuestionTarget} soru çözümü planlanmaktadır.`;
+        } else {
+          recEl.textContent = `Seçilen sınav tarihi (${exam.dateLabel}) için kalan ${remainingToRead} bölüm bulunmaktadır. Günlük ${appState.dailyReadingTarget} bölüm ve ${appState.dailyQuestionTarget} soru hedefiyle çalışmayı sürdürebilirsiniz.`;
+        }
+      }
+
+      const listContainer = document.getElementById(`plan-units-container`);
+      if (!listContainer) return;
+
+      listContainer.innerHTML = COURSES.map((c) => {
+        const rows = c.units.map((u) => {
+          const k = unitKey(c.id, u.num);
+          const isExcluded = Boolean(appState.excludedUnits[k]);
+          const isDone = Boolean(appState.completedUnits[k]);
+          const cid = `exc-${c.id}-${u.num}`;
+          return `
+            <div class="unit-row">
+              <label class="check-label" for="${cid}">
+                <input type="checkbox" id="${cid}" ${isExcluded ? `checked` : ``} onchange="toggleUnitExcluded('${c.id}', ${u.num}, this.checked)">
+                <span><strong>Bölüm ${u.num}:</strong> ${u.title}</span>
+              </label>
+              <span class="stamp-tag ${isExcluded ? `muted` : (isDone ? `done` : ``)}">${isExcluded ? `Kapsam dışı` : (isDone ? `Tamamlandı` : `Kapsamda`)}</span>
+            </div>
+          `;
+        }).join(``);
+        return `
+          <div class="field">
+            <p class="figure-label">${c.shortTitle} (${c.id})</p>
+            <div class="unit-list">${rows}</div>
+          </div>
+        `;
+      }).join(``);
+    }
+
+    function selectChapterCourse(courseId) {
+      appState.selectedCourseId = courseId;
+      appState.selectedUnitNum = 1;
+      renderChaptersView();
+      persistState();
+    }
+
+    function selectChapterUnit(unitNum) {
+      appState.selectedUnitNum = unitNum;
+      renderChaptersView();
+      persistState();
+    }
+
+    function toggleCurrentUnitCompleted() {
+      const course = getCourse(appState.selectedCourseId);
+      const k = unitKey(course.id, appState.selectedUnitNum);
+      if (appState.completedUnits[k]) {
+        delete appState.completedUnits[k];
+      } else {
+        appState.completedUnits[k] = true;
+      }
+      renderAll();
+      persistState();
+    }
+
+    function stepChapterUnit(delta) {
+      const course = getCourse(appState.selectedCourseId);
+      const next = appState.selectedUnitNum + delta;
+      if (next >= 1 && next <= course.unitCount) {
+        appState.selectedUnitNum = next;
+        renderChaptersView();
+        persistState();
+      }
+    }
+
+    function renderChaptersView() {
+      const courseSel = document.getElementById(`chapter-course-select`);
+      const unitSel = document.getElementById(`chapter-unit-select`);
+      const pills = document.getElementById(`chapter-unit-pills`);
+      const card = document.getElementById(`chapter-detail-card`);
+      if (!courseSel || !unitSel || !pills || !card) return;
+
+      const course = getCourse(appState.selectedCourseId);
+      if (appState.selectedUnitNum < 1 || appState.selectedUnitNum > course.unitCount) {
+        appState.selectedUnitNum = 1;
+      }
+
+      courseSel.innerHTML = COURSES.map((c) =>
+        `<option value="${c.id}" ${c.id === course.id ? `selected` : ``}>${c.shortTitle} (${c.id})</option>`
+      ).join(``);
+
+      unitSel.innerHTML = course.units.map((u) => {
+        const doneMark = appState.completedUnits[unitKey(course.id, u.num)] ? ` ✓` : ``;
+        return `<option value="${u.num}" ${u.num === appState.selectedUnitNum ? `selected` : ``}>Bölüm ${u.num}: ${u.title}${doneMark}</option>`;
+      }).join(``);
+
+      pills.innerHTML = course.units.map((u) => {
+        const k = unitKey(course.id, u.num);
+        const isActive = u.num === appState.selectedUnitNum;
+        const isDone = Boolean(appState.completedUnits[k]);
+        const isExc = Boolean(appState.excludedUnits[k]);
+        return `
+          <button type="button" class="btn ${isActive ? `btn-primary` : (isDone ? `btn-positive` : `btn-ghost`)}" onclick="selectChapterUnit(${u.num})">
+            Bölüm ${u.num}${isDone ? ` · Tamam` : ``}${isExc ? ` · Dışı` : ``}
+          </button>
+        `;
+      }).join(``);
+
+      const unit = course.units.find((u) => u.num === appState.selectedUnitNum) || course.units[0];
+      const k = unitKey(course.id, unit.num);
+      const isDone = Boolean(appState.completedUnits[k]);
+      const isExcluded = Boolean(appState.excludedUnits[k]);
+      const doneInCourse = course.units.filter((u) => appState.completedUnits[unitKey(course.id, u.num)]).length;
+      const pct = Math.round((doneInCourse / course.unitCount) * 100);
+
+      const relatedQuestions = QUESTIONS.filter((q) => q.courseId === course.id && q.relatedUnit === unit.num);
+      const relatedHtml = relatedQuestions.length > 0
+        ? `
+          <div class="callout info">
+            <strong>Bu Bölümle İlişkili Kaynak Örnek Soruları (${relatedQuestions.length} adet)</strong>
+            <p>${relatedQuestions.map((rq) => rq.topicTag).join(`, `)} konularındaki örnek soruları Sorular sekmesinde çözebilirsiniz.</p>
+          </div>
+        `
+        : ``;
+
+      const ottomanHtml = (course.id === `TAR111U` && unit.num <= 2)
+        ? `
+          <div class="callout">
+            <strong>Kaynak Osmanlıca Sözlük Örnekleri</strong>
+            <p>Örnek kelimeler: آت (Bu at çok güzeldir), آتقی (Soğukta atkı tak), آز (Su az kaldı), آش (Anam aş pişirdi), آغاچلر (Ağaçlar çiçek açtı).</p>
+          </div>
+        `
+        : ``;
+
+      card.innerHTML = `
+        <div class="leaf-card-header">
+          <div>
+            <p class="figure-label">${course.code} · Bölüm ${unit.num} / ${course.unitCount}</p>
+            <h3>${unit.title}</h3>
+          </div>
+          <span class="stamp-tag ${isDone ? `done` : (isExcluded ? `muted` : ``)}">${isDone ? `Tamamlandı` : (isExcluded ? `Kapsam dışı` : `Devam ediyor`)}</span>
+        </div>
+
+        <p class="meta-line">${course.instructor}</p>
+
+        <div class="field">
+          <div class="global-progress-strip">
+            <span>${course.shortTitle} ilerlemesi</span>
+            <span>${doneInCourse} / ${course.unitCount} bölüm (%${pct})</span>
+          </div>
+          <div class="progress-track" aria-hidden="true">
+            <div class="progress-fill ${doneInCourse === course.unitCount ? `positive` : ``}" style="width: ${pct}%;"></div>
+          </div>
+        </div>
+
+        <div class="field">
+          <p class="figure-label">Bölüm Özeti</p>
+          <p style="margin: 0;">${unit.summary}</p>
+        </div>
+
+        <div class="field">
+          <p class="figure-label">Öğrenme Hedefleri</p>
+          <ul style="margin: 0; padding-left: 1.25rem; display: grid; gap: var(--space-xs);">
+            ${unit.objectives.map((obj) => `<li>${obj}</li>`).join(``)}
+          </ul>
+        </div>
+
+        <div class="field">
+          <p class="figure-label">Kısa Çalışma Notu</p>
+          <p style="margin: 0;">${unit.note}</p>
+        </div>
+
+        ${relatedHtml}
+        ${ottomanHtml}
+
+        <div class="btn-row">
+          <button type="button" class="btn ${isDone ? `btn-positive` : `btn-primary`}" onclick="toggleCurrentUnitCompleted()">
+            ${isDone ? `Tamamlandı (Geri al)` : `Tamamlandı olarak işaretle`}
+          </button>
+          <button type="button" class="btn btn-secondary" onclick="stepChapterUnit(-1)" ${unit.num <= 1 ? `disabled` : ``}>Önceki bölüm</button>
+          <button type="button" class="btn btn-secondary" onclick="stepChapterUnit(1)" ${unit.num >= course.unitCount ? `disabled` : ``}>Sonraki bölüm</button>
+        </div>
+      `;
+    }
+
+    function onTopicsCourseChange(courseId) {
+      const unitSel = document.getElementById(`topics-unit-select`);
+      if (!unitSel) return;
+      const course = getCourse(courseId);
+      unitSel.innerHTML = `<option value="all">Tüm bölümler (1–${course.unitCount})</option>` +
+        course.units.map((u) => `<option value="${u.num}">Bölüm ${u.num}: ${u.title}</option>`).join(``);
+      renderTopicsView();
+    }
+
+    function renderTopicsView() {
+      const cSel = document.getElementById(`topics-course-select`);
+      const uSel = document.getElementById(`topics-unit-select`);
+      const distBox = document.getElementById(`topics-distribution-box`);
+      const highBox = document.getElementById(`topics-highlights-list`);
+      if (!cSel || !uSel || !distBox || !highBox) return;
+
+      const course = getCourse(cSel.value || `İLH207U`);
+      const unitFilter = uSel.value || `all`;
+      const equalPct = 100 / course.unitCount;
+
+      const filteredUnits = unitFilter === `all`
+        ? course.units
+        : course.units.filter((u) => String(u.num) === String(unitFilter));
+
+      distBox.innerHTML = `
+        <div class="stat-row">
+          <div class="stat-item"><span>Ders:</span> <strong>${course.shortTitle}</strong></div>
+          <div class="stat-item"><span>Çıkmış oturum:</span> <strong>${course.sessions}</strong></div>
+          <div class="stat-item"><span>Çıkmış soru:</span> <strong>${course.pastQuestions}</strong></div>
+          <div class="stat-item"><span>Eşit bölüm payı:</span> <strong>%${formatDecimalTR(equalPct, 1)}</strong></div>
+        </div>
+        <div>
+          ${filteredUnits.map((u) => {
+            const qCount = QUESTIONS.filter((q) => q.courseId === course.id && q.relatedUnit === u.num).length;
+            return `
+              <div class="bar-row">
+                <div class="bar-label-row">
+                  <span><strong>Bölüm ${u.num}:</strong> ${u.title}</span>
+                  <span class="bar-pct">%${formatDecimalTR(equalPct, 1)}${qCount > 0 ? ` · ${qCount} örnek soru` : ``}</span>
+                </div>
+                <div class="bar-track" aria-hidden="true">
+                  <div class="bar-fill" style="width: ${equalPct.toFixed(1)}%;"></div>
+                </div>
+              </div>
+            `;
+          }).join(``)}
+        </div>
+      `;
+
+      const matchingQuestions = QUESTIONS.filter((q) => {
+        if (q.courseId !== course.id) return false;
+        if (unitFilter === `all`) return true;
+        return String(q.relatedUnit) === String(unitFilter);
+      });
+
+      let html = matchingQuestions.map((q) => {
+        const u = course.units.find((item) => item.num === q.relatedUnit);
+        return `
+          <article class="callout success">
+            <strong>Kaynak Örnek Soru Konusu: ${q.topicTag}</strong>
+            <p>${q.stem}</p>
+            <p><strong>İlgili bölüm:</strong> Bölüm ${q.relatedUnit}${u ? ` (${u.title})` : ``} · <strong>Kaynak oturum bilgisi:</strong> ${course.sessions} çıkmış oturum havuzundan</p>
+            <div class="btn-row">
+              <button type="button" class="btn btn-secondary" onclick="openCourseChapter('${course.id}', ${q.relatedUnit})">Bölüme git</button>
+            </div>
+          </article>
+        `;
+      }).join(``);
+
+      if (matchingQuestions.length === 0) {
+        html = filteredUnits.map((u) => `
+          <article class="callout">
+            <strong>Bölüm ${u.num}: ${u.title}</strong>
+            <p>${u.summary} Bu bölüm için kaynak örnek soru metni ayrı olarak verilmemiştir.</p>
+            <div class="btn-row">
+              <button type="button" class="btn btn-secondary" onclick="openCourseChapter('${course.id}', ${u.num})">Bölüm notunu aç</button>
+            </div>
+          </article>
+        `).join(``);
+      }
+
+      highBox.innerHTML = html;
+    }
+
+    function populateQuestionUnitFilter(courseId) {
+      const uFilter = document.getElementById(`q-unit-filter`);
+      if (!uFilter) return;
+      if (courseId === `all`) {
+        uFilter.innerHTML = `
+          <option value="all">Tüm sorular (12 kaynak sorusu)</option>
+          <option value="none">Kaynak etiketi: Ünite atanmamış (12)</option>
+        `;
+      } else {
+        const course = getCourse(courseId);
+        uFilter.innerHTML = `<option value="all">Tüm ${course.shortTitle} soruları</option>` +
+          `<option value="none">Kaynak etiketi: Ünite atanmamış (3)</option>` +
+          course.units.map((u) => `<option value="${u.num}">İlgili bölüm ${u.num}: ${u.title}</option>`).join(``);
+      }
+    }
+
+    function onQuestionCourseFilter(courseId) {
+      populateQuestionUnitFilter(courseId);
+      renderPracticeQuestions();
+    }
+
+    function setQuestionMode(mode) {
+      const pPanel = document.getElementById(`questions-practice-panel`);
+      const mPanel = document.getElementById(`questions-mock-panel`);
+      const pBtn = document.getElementById(`mode-practice-btn`);
+      const mBtn = document.getElementById(`mode-mock-btn`);
+      const isMock = mode === `mock`;
+
+      if (pPanel) pPanel.style.display = isMock ? `none` : `grid`;
+      if (mPanel) mPanel.style.display = isMock ? `grid` : `none`;
+      if (pBtn) {
+        pBtn.className = isMock ? `btn btn-secondary` : `btn btn-primary`;
+      }
+      if (mBtn) {
+        mBtn.className = isMock ? `btn btn-primary` : `btn btn-secondary`;
+      }
+    }
+
+    function selectPracticeOption(qId, optKey) {
+      appState.practiceAnswers[qId] = optKey;
+      renderPracticeQuestions();
+      persistState();
+    }
+
+    function resetPracticeAnswers(btn) {
+      if (btn && btn.dataset.armed !== `true`) {
+        btn.dataset.armed = `true`;
+        btn.textContent = `Onaylamak için tekrar tıklayın`;
+        return;
+      }
+      if (btn) {
+        btn.dataset.armed = `false`;
+        btn.textContent = `Yanıtları sıfırla`;
+      }
+      appState.practiceAnswers = {};
+      renderPracticeQuestions();
+      persistState();
+    }
+
+    function renderPracticeQuestions() {
+      const cFilter = document.getElementById(`q-course-filter`);
+      const uFilter = document.getElementById(`q-unit-filter`);
+      const list = document.getElementById(`q-practice-list`);
+      const stats = document.getElementById(`q-practice-stats`);
+      if (!cFilter || !uFilter || !list || !stats) return;
+
+      const cVal = cFilter.value || `all`;
+      const uVal = uFilter.value || `all`;
+
+      const filtered = QUESTIONS.filter((q) => {
+        if (cVal !== `all` && q.courseId !== cVal) return false;
+        if (uVal === `all` || uVal === `none`) return true;
+        return String(q.relatedUnit) === String(uVal);
+      });
+
+      const answeredTotal = Object.keys(appState.practiceAnswers).length;
+      const correctTotal = QUESTIONS.filter((q) => appState.practiceAnswers[q.id] === q.correct).length;
+      stats.textContent = `${answeredTotal} / ${QUESTIONS.length} soru yanıtlandı (${correctTotal} doğru)`;
+
+      if (filtered.length === 0) {
+        list.innerHTML = `
+          <div class="callout">
+            <strong>Bu bölüm için ayrı örnek soru yok</strong>
+            <p>Seçilen filtredeki bölüm için kaynak özetinde ayrıca çoktan seçmeli soru verilmemiştir. Diğer bölümleri veya "Tüm sorular" seçeneğini inceleyebilirsiniz.</p>
+          </div>
+        `;
+      } else {
+        list.innerHTML = filtered.map((q, idx) => {
+          const course = getCourse(q.courseId);
+          const chosen = appState.practiceAnswers[q.id];
+          const isAnswered = Boolean(chosen);
+          const isCorrect = chosen === q.correct;
+
+          const optsHtml = q.options.map((opt) => {
+            let cls = `option-btn`;
+            if (isAnswered) {
+              if (opt.key === q.correct) cls += ` correct`;
+              else if (opt.key === chosen) cls += ` wrong`;
+            }
+            return `
+              <button type="button" class="${cls}" onclick="selectPracticeOption('${q.id}', '${opt.key}')">
+                <span class="opt-letter">${opt.key})</span>
+                <span>${opt.text}</span>
+              </button>
+            `;
+          }).join(``);
+
+          const feedbackHtml = isAnswered
+            ? `
+              <div class="callout ${isCorrect ? `success` : `error`}">
+                <strong>${isCorrect ? `Doğru yanıt (${q.correct})` : `Yanlış yanıt (Doğru cevap: ${q.correct})`}</strong>
+                <p>${q.explanation}</p>
+              </div>
+            `
+            : ``;
+
+          return `
+            <article class="leaf-card">
+              <div class="leaf-card-header">
+                <span class="figure-label">${course.shortTitle} · Örnek Soru ${idx + 1}</span>
+                <span class="stamp-tag muted">Kaynak: Ünite atanmamış (İlgili: Bölüm ${q.relatedUnit})</span>
+              </div>
+              <p style="margin: 0; font-weight: 500;">${q.stem}</p>
+              <div class="option-list">${optsHtml}</div>
+              ${feedbackHtml}
+            </article>
+          `;
+        }).join(``);
+      }
+
+      const ottGrid = document.getElementById(`ottoman-practice-grid`);
+      if (ottGrid) {
+        ottGrid.innerHTML = OTTOMAN_WORDS.map((w) => `
+          <article class="ottoman-card">
+            <div class="arabic-script" lang="ota">${w.script}</div>
+            <p style="margin: 0;"><strong>Cümle:</strong> ${w.sentence}</p>
+            <p class="meta-line"><strong>Günümüz:</strong> ${w.modern}</p>
+          </article>
+        `).join(``);
+      }
+    }
+
+    function formatTimer(secs) {
+      const m = Math.floor(secs / 60);
+      const s = secs % 60;
+      return `${String(m).padStart(2, `0`)}:${String(s).padStart(2, `0`)}`;
+    }
+
+    function startMockExam() {
+      if (mockTimerId) clearInterval(mockTimerId);
+      mockRunning = true;
+      mockFinished = false;
+      mockSecondsLeft = 20 * 60;
+      mockSelections = {};
+
+      const startBtn = document.getElementById(`mock-start-btn`);
+      const finishBtn = document.getElementById(`mock-finish-btn`);
+      const resetBtn = document.getElementById(`mock-reset-btn`);
+      const statusLabel = document.getElementById(`mock-status-label`);
+      const resBox = document.getElementById(`mock-result-container`);
+
+      if (startBtn) startBtn.style.display = `none`;
+      if (finishBtn) finishBtn.style.display = `inline-flex`;
+      if (resetBtn) resetBtn.style.display = `inline-flex`;
+      if (statusLabel) statusLabel.textContent = `Deneme devam ediyor`;
+      if (resBox) resBox.innerHTML = ``;
+
+      renderMockQuestions();
+      updateMockTimerUI();
+
+      mockTimerId = setInterval(() => {
+        mockSecondsLeft -= 1;
+        updateMockTimerUI();
+        if (mockSecondsLeft <= 0) {
+          finishMockExam();
+        }
+      }, 1000);
+    }
+
+    function updateMockTimerUI() {
+      const timerEl = document.getElementById(`mock-timer-display`);
+      const countEl = document.getElementById(`mock-answered-count`);
+      if (timerEl) timerEl.textContent = formatTimer(Math.max(0, mockSecondsLeft));
+      if (countEl) countEl.textContent = `${Object.keys(mockSelections).length} / ${QUESTIONS.length}`;
+    }
+
+    function selectMockOption(qId, optKey) {
+      if (!mockRunning || mockFinished) return;
+      if (mockSelections[qId] === optKey) {
+        delete mockSelections[qId];
+      } else {
+        mockSelections[qId] = optKey;
+      }
+      renderMockQuestions();
+      updateMockTimerUI();
+    }
+
+    function finishMockExam() {
+      if (mockTimerId) {
+        clearInterval(mockTimerId);
+        mockTimerId = null;
+      }
+      mockRunning = false;
+      mockFinished = true;
+
+      let correct = 0;
+      let wrong = 0;
+      let blank = 0;
+
+      QUESTIONS.forEach((q) => {
+        const ans = mockSelections[q.id];
+        if (!ans) blank += 1;
+        else if (ans === q.correct) correct += 1;
+        else wrong += 1;
+      });
+
+      const net = correct - (wrong / 4);
+      const score20 = Math.max(0, net * 5);
+      const scoreAvailable = Math.max(0, (net / QUESTIONS.length) * 100);
+
+      appState.lastMockResult = {
+        correct: correct,
+        wrong: wrong,
+        blank: blank,
+        net: net,
+        score20: score20,
+        scoreAvailable: scoreAvailable
+      };
+
+      const finishBtn = document.getElementById(`mock-finish-btn`);
+      const statusLabel = document.getElementById(`mock-status-label`);
+      if (finishBtn) finishBtn.style.display = `none`;
+      if (statusLabel) statusLabel.textContent = `Tamamlandı`;
+
+      renderMockSummaryKPI();
+      renderMockQuestions();
+      renderMockResultBox();
+      persistState();
+    }
+
+    function resetMockExam() {
+      if (mockTimerId) {
+        clearInterval(mockTimerId);
+        mockTimerId = null;
+      }
+      mockRunning = false;
+      mockFinished = false;
+      mockSecondsLeft = 20 * 60;
+      mockSelections = {};
+
+      const startBtn = document.getElementById(`mock-start-btn`);
+      const finishBtn = document.getElementById(`mock-finish-btn`);
+      const resetBtn = document.getElementById(`mock-reset-btn`);
+      const statusLabel = document.getElementById(`mock-status-label`);
+      const qBox = document.getElementById(`mock-questions-container`);
+      const rBox = document.getElementById(`mock-result-container`);
+
+      if (startBtn) startBtn.style.display = `inline-flex`;
+      if (finishBtn) finishBtn.style.display = `none`;
+      if (resetBtn) resetBtn.style.display = `none`;
+      if (statusLabel) statusLabel.textContent = `Başlatılmadı`;
+      if (qBox) qBox.innerHTML = ``;
+      if (rBox) rBox.innerHTML = ``;
+      updateMockTimerUI();
+    }
+
+    function renderMockSummaryKPI() {
+      const scoreEl = document.getElementById(`mock-last-score`);
+      const detailEl = document.getElementById(`mock-last-detail`);
+      if (!scoreEl || !detailEl) return;
+      if (!appState.lastMockResult) {
+        scoreEl.textContent = `Henüz yok`;
+        detailEl.textContent = `Sınavı bitirdiğinizde hesaplanır`;
+        return;
+      }
+      const r = appState.lastMockResult;
+      scoreEl.textContent = `${formatDecimalTR(r.net, 2)} net · ${formatDecimalTR(r.score20, 2)} p`;
+      detailEl.textContent = `${r.correct} D, ${r.wrong} Y, ${r.blank} B (20 soru ölçeği)`;
+    }
+
+    function renderMockQuestions() {
+      const box = document.getElementById(`mock-questions-container`);
+      if (!box) return;
+      if (!mockRunning && !mockFinished) {
+        box.innerHTML = ``;
+        return;
+      }
+
+      box.innerHTML = QUESTIONS.map((q, idx) => {
+        const course = getCourse(q.courseId);
+        const chosen = mockSelections[q.id];
+        const opts = q.options.map((opt) => {
+          let cls = `option-btn`;
+          if (!mockFinished && chosen === opt.key) cls += ` selected`;
+          if (mockFinished) {
+            if (opt.key === q.correct) cls += ` correct`;
+            else if (opt.key === chosen) cls += ` wrong`;
+          }
+          return `
+            <button type="button" class="${cls}" ${mockFinished ? `disabled` : ``} onclick="selectMockOption('${q.id}', '${opt.key}')">
+              <span class="opt-letter">${opt.key})</span>
+              <span>${opt.text}</span>
+            </button>
+          `;
+        }).join(``);
+
+        return `
+          <article class="leaf-card">
+            <div class="leaf-card-header">
+              <span class="figure-label">Soru ${idx + 1} / ${QUESTIONS.length} · ${course.shortTitle}</span>
+              <span class="stamp-tag muted">${chosen ? `İşaretli: ${chosen}` : `Boş`}</span>
+            </div>
+            <p style="margin: 0; font-weight: 500;">${q.stem}</p>
+            <div class="option-list">${opts}</div>
+          </article>
+        `;
+      }).join(``);
+    }
+
+    function renderMockResultBox() {
+      const rBox = document.getElementById(`mock-result-container`);
+      if (!rBox || !appState.lastMockResult) return;
+      const r = appState.lastMockResult;
+      rBox.innerHTML = `
+        <article class="leaf-card">
+          <h3>Deneme Sınavı Sonucu</h3>
+          <div class="figure-grid">
+            <div class="figure-card">
+              <p class="figure-label">Doğru / Yanlış / Boş</p>
+              <p class="figure-value">${r.correct} / ${r.wrong} / ${r.blank}</p>
+              <p class="figure-delta">Boşlar puan kaybettirmez</p>
+            </div>
+            <div class="figure-card">
+              <p class="figure-label">Hesaplanan Net</p>
+              <p class="figure-value">${formatDecimalTR(r.net, 2)}</p>
+              <p class="figure-delta">${r.correct} - (${r.wrong} ÷ 4)</p>
+            </div>
+            <div class="figure-card">
+              <p class="figure-label">20 Soruluk Ölçek Puanı</p>
+              <p class="figure-value">${formatDecimalTR(r.score20, 2)}</p>
+              <p class="figure-delta">Mevcut 12 soru oranı: %${formatDecimalTR(r.scoreAvailable, 1)}</p>
+            </div>
+          </div>
+        </article>
+      `;
+    }
+
+    /* Not Hesaplayıcı: ayrı slider/number senkronizasyonu */
+    function syncVizeFromSlider(val) {
+      const clamped = Math.max(0, Math.min(100, Number(val) || 0));
+      appState.calcVize = clamped;
+      const numEl = document.getElementById(`calc-vize-num`);
+      if (numEl) numEl.value = clamped;
+      updateGradeDisplay();
+      persistState();
+    }
+
+    function syncVizeFromNumber(val) {
+      const clamped = Math.max(0, Math.min(100, Number(val) || 0));
+      appState.calcVize = clamped;
+      const rngEl = document.getElementById(`calc-vize-range`);
+      if (rngEl) rngEl.value = clamped;
+      updateGradeDisplay();
+      persistState();
+    }
+
+    function syncFinalFromSlider(val) {
+      const clamped = Math.max(0, Math.min(100, Number(val) || 0));
+      appState.calcFinal = clamped;
+      const numEl = document.getElementById(`calc-final-num`);
+      if (numEl) numEl.value = clamped;
+      updateGradeDisplay();
+      persistState();
+    }
+
+    function syncFinalFromNumber(val) {
+      const clamped = Math.max(0, Math.min(100, Number(val) || 0));
+      appState.calcFinal = clamped;
+      const rngEl = document.getElementById(`calc-final-range`);
+      if (rngEl) rngEl.value = clamped;
+      updateGradeDisplay();
+      persistState();
+    }
+
+    function applyVizePreset(val) {
+      appState.calcVize = val;
+      const numEl = document.getElementById(`calc-vize-num`);
+      const rngEl = document.getElementById(`calc-vize-range`);
+      if (numEl) numEl.value = val;
+      if (rngEl) rngEl.value = val;
+      updateGradeDisplay();
+      persistState();
+    }
+
+    function updateGradeDisplay() {
+      const vize = appState.calcVize;
+      const fin = appState.calcFinal;
+      const vizeContrib = vize * 0.30;
+      const finContrib = fin * 0.70;
+      const total = vizeContrib + finContrib;
+      const reqFinal = Math.max(0, (35 - vizeContrib) / 0.70);
+      const reqCeil = Math.ceil(reqFinal);
+      const passed = total >= 35;
+
+      const reqEl = document.getElementById(`calc-req-final`);
+      const reqNoteEl = document.getElementById(`calc-req-note`);
+      const totEl = document.getElementById(`calc-total-grade`);
+      const passEl = document.getElementById(`calc-pass-status`);
+      const splitEl = document.getElementById(`calc-contrib-split`);
+      const workEl = document.getElementById(`calc-formula-work`);
+
+      if (reqEl) reqEl.textContent = formatDecimalTR(reqFinal, 2);
+      if (reqNoteEl) reqNoteEl.textContent = `20 soruluk sınavda en az ${reqCeil} tam puan hedeflenmelidir`;
+      if (totEl) totEl.textContent = formatDecimalTR(total, 2);
+      if (passEl) {
+        passEl.textContent = passed ? `Geçti (Alt sınır: 35)` : `Alt sınırın altında (35 gerekir)`;
+        passEl.className = passed ? `figure-delta positive` : `figure-delta`;
+      }
+      if (splitEl) splitEl.textContent = `${formatDecimalTR(vizeContrib, 1)} + ${formatDecimalTR(finContrib, 1)}`;
+      if (workEl) {
+        workEl.textContent = `Başarı notu = (${vize} × 0,30) + (${fin} × 0,70) = ${formatDecimalTR(total, 2)}. Geçmek için gereken final = (35 - ${formatDecimalTR(vizeContrib, 2)}) ÷ 0,70 = ${formatDecimalTR(reqFinal, 2)}.`;
+      }
+    }
+
+    function updateNetCalc(sourceField) {
+      const cEl = document.getElementById(`net-correct`);
+      const wEl = document.getElementById(`net-wrong`);
+      let correct = Math.max(0, Math.min(20, Math.floor(Number(cEl ? cEl.value : 0) || 0)));
+      let wrong = Math.max(0, Math.min(20, Math.floor(Number(wEl ? wEl.value : 0) || 0)));
+
+      if (correct + wrong > 20) {
+        if (sourceField === `correct`) {
+          wrong = 20 - correct;
+          if (wEl) wEl.value = wrong;
+        } else {
+          correct = 20 - wrong;
+          if (cEl) cEl.value = correct;
+        }
+      }
+
+      appState.netCorrect = correct;
+      appState.netWrong = wrong;
+      renderNetDisplay();
+      persistState();
+    }
+
+    function renderNetDisplay() {
+      const correct = appState.netCorrect;
+      const wrong = appState.netWrong;
+      const blank = Math.max(0, 20 - correct - wrong);
+      const net = correct - (wrong / 4);
+      const score = Math.max(0, net * 5);
+
+      const cEl = document.getElementById(`net-correct`);
+      const wEl = document.getElementById(`net-wrong`);
+      if (cEl) cEl.value = correct;
+      if (wEl) wEl.value = wrong;
+
+      const netValEl = document.getElementById(`net-value`);
+      const scoreEl = document.getElementById(`net-score`);
+      const blankEl = document.getElementById(`net-blank-info`);
+      if (netValEl) netValEl.textContent = formatDecimalTR(net, 2);
+      if (scoreEl) scoreEl.textContent = formatDecimalTR(score, 2);
+      if (blankEl) blankEl.textContent = `Boş: ${blank} soru (puan kaybettirmez)`;
+    }
+
+    function transferNetScore(target) {
+      const net = appState.netCorrect - (appState.netWrong / 4);
+      const score = Math.round(Math.max(0, net * 5));
+      const msgEl = document.getElementById(`net-transfer-msg`);
+      if (target === `vize`) {
+        syncVizeFromSlider(score);
+        const rng = document.getElementById(`calc-vize-range`);
+        if (rng) rng.value = score;
+        if (msgEl) msgEl.textContent = `${score} puan Vize alanına aktarıldı.`;
+      } else {
+        syncFinalFromSlider(score);
+        const rng = document.getElementById(`calc-final-range`);
+        if (rng) rng.value = score;
+        if (msgEl) msgEl.textContent = `${score} puan Final alanına aktarıldı.`;
+      }
+    }
+
+    /* Kavram Kartları */
+    function getActiveFlashcardDeck() {
+      const deckKey = appState.fcDeck || `all`;
+      const filterMode = appState.fcFilter || `all`;
+      return FLASHCARDS.filter((fc) => {
+        if (deckKey === `ottoman` && !fc.isOttoman) return false;
+        if (deckKey !== `all` && deckKey !== `ottoman` && fc.courseId !== deckKey) return false;
+        if (filterMode === `review` && appState.knownCards[fc.id]) return false;
+        return true;
+      });
+    }
+
+    function selectFlashcardDeck(deckVal) {
+      const filterEl = document.getElementById(`fc-filter-mode`);
+      appState.fcDeck = deckVal || `all`;
+      appState.fcFilter = filterEl ? filterEl.value : `all`;
+      appState.fcIndex = 0;
+      fcFlipped = false;
+      renderFlashcardsView();
+      persistState();
+    }
+
+    function flipFlashcard() {
+      const deck = getActiveFlashcardDeck();
+      if (deck.length === 0) return;
+      fcFlipped = !fcFlipped;
+      renderFlashcardsView();
+    }
+
+    function moveFlashcard(delta) {
+      const deck = getActiveFlashcardDeck();
+      if (deck.length === 0) return;
+      appState.fcIndex = (appState.fcIndex + delta + deck.length) % deck.length;
+      fcFlipped = false;
+      renderFlashcardsView();
+      persistState();
+    }
+
+    function markFlashcard(action) {
+      const deck = getActiveFlashcardDeck();
+      if (deck.length === 0) return;
+      const idx = Math.min(appState.fcIndex, deck.length - 1);
+      const card = deck[idx];
+      if (!card) return;
+
+      if (action === `know`) {
+        appState.knownCards[card.id] = true;
+      } else {
+        delete appState.knownCards[card.id];
+        appState.cardRepeats[card.id] = (appState.cardRepeats[card.id] || 0) + 1;
+      }
+
+      const nextDeck = getActiveFlashcardDeck();
+      if (nextDeck.length > 0) {
+        appState.fcIndex = (idx + 1) % nextDeck.length;
+      } else {
+        appState.fcIndex = 0;
+      }
+      fcFlipped = false;
+      renderAll();
+      persistState();
+    }
+
+    function resetFlashcards(btn) {
+      if (btn && btn.dataset.armed !== `true`) {
+        btn.dataset.armed = `true`;
+        btn.textContent = `Onaylamak için tekrar tıklayın`;
+        return;
+      }
+      if (btn) {
+        btn.dataset.armed = `false`;
+        btn.textContent = `Kart ilerlemesini sıfırla`;
+      }
+      appState.knownCards = {};
+      appState.cardRepeats = {};
+      appState.fcIndex = 0;
+      fcFlipped = false;
+      renderAll();
+      persistState();
+    }
+
+    function renderFlashcardsView() {
+      const deckSel = document.getElementById(`fc-deck-select`);
+      const filterSel = document.getElementById(`fc-filter-mode`);
+      if (deckSel) deckSel.value = appState.fcDeck || `all`;
+      if (filterSel) filterSel.value = appState.fcFilter || `all`;
+
+      const deck = getActiveFlashcardDeck();
+      const posEl = document.getElementById(`fc-position`);
+      const repEl = document.getElementById(`fc-card-repeats`);
+      const knownEl = document.getElementById(`fc-known-count`);
+      const statusEl = document.getElementById(`fc-card-status`);
+      const stage = document.getElementById(`flashcard-stage`);
+      const courseTag = document.getElementById(`fc-course-tag`);
+      const frontText = document.getElementById(`fc-front-text`);
+      const flipHint = document.getElementById(`fc-flip-hint`);
+      const backBox = document.getElementById(`fc-back-box`);
+      const backTitle = document.getElementById(`fc-back-title`);
+      const backText = document.getElementById(`fc-back-text`);
+
+      const knownCount = FLASHCARDS.filter((fc) => appState.knownCards[fc.id]).length;
+      if (knownEl) knownEl.textContent = `${knownCount} / ${FLASHCARDS.length}`;
+
+      if (deck.length === 0) {
+        if (posEl) posEl.textContent = `0 / 0`;
+        if (repEl) repEl.textContent = `0`;
+        if (statusEl) statusEl.textContent = `Tümü biliniyor`;
+        if (courseTag) courseTag.textContent = `Tamamlandı`;
+        if (frontText) {
+          frontText.className = `flashcard-term`;
+          frontText.textContent = `Bu destede tekrar bekleyen kart kalmadı.`;
+        }
+        if (flipHint) flipHint.textContent = `Tüm kartları görmek için filtreyi "Destede tüm kartlar" olarak değiştirebilirsiniz.`;
+        if (backBox) backBox.style.display = `none`;
+        if (stage) stage.setAttribute(`aria-expanded`, `false`);
+        return;
+      }
+
+      if (appState.fcIndex >= deck.length) appState.fcIndex = 0;
+      const card = deck[appState.fcIndex];
+      const course = getCourse(card.courseId);
+      const repeats = appState.cardRepeats[card.id] || 0;
+      const isKnown = Boolean(appState.knownCards[card.id]);
+
+      if (posEl) posEl.textContent = `${appState.fcIndex + 1} / ${deck.length}`;
+      if (repEl) repEl.textContent = `${repeats}`;
+      if (statusEl) statusEl.textContent = isKnown ? `Biliniyor` : `Tekrar ediliyor`;
+      if (courseTag) courseTag.textContent = card.isOttoman ? `Osmanlıca Kelime Kartı · ${course.id}` : course.shortTitle;
+
+      if (frontText) {
+        frontText.className = card.isOttoman ? `flashcard-term arabic-script` : `flashcard-term`;
+        frontText.textContent = card.front;
+      }
+      if (flipHint) {
+        flipHint.textContent = fcFlipped ? `Kartın arka yüzü açık` : `Açıklamayı görmek için karta tıklayın veya Enter tuşuna basın.`;
+      }
+      if (backBox && backTitle && backText) {
+        backBox.style.display = fcFlipped ? `grid` : `none`;
+        backTitle.textContent = card.backTitle;
+        backText.textContent = card.back;
+      }
+      if (stage) stage.setAttribute(`aria-expanded`, fcFlipped ? `true` : `false`);
+    }
+
+    /* Soru Sor: Kaynak içi Türkçe arama */
+    function escapeHtml(str) {
+      return String(str || ``)
+        .replace(/&/g, `&amp;`)
+        .replace(/</g, `&lt;`)
+        .replace(/>/g, `&gt;`)
+        .replace(/"/g, `&quot;`)
+        .replace(/'/g, `&#39;`);
+    }
+
+    function normalizeTR(str) {
+      return (str || ``)
+        .toLocaleLowerCase(`tr-TR`)
+        .replace(/[’'`´".,!?;:()\-]/g, ` `)
+        .replace(/\s+/g, ` `)
+        .trim();
+    }
+
+    function handleAskSubmit(ev) {
+      ev.preventDefault();
+      const input = document.getElementById(`ask-input`);
+      runSourceSearch(input ? input.value : ``);
+    }
+
+    function runQuickSearch(query) {
+      const input = document.getElementById(`ask-input`);
+      if (input) input.value = query;
+      runSourceSearch(query);
+    }
+
+    function clearAskSearch() {
+      const input = document.getElementById(`ask-input`);
+      const box = document.getElementById(`ask-results-container`);
+      if (input) input.value = ``;
+      if (box) box.innerHTML = ``;
+    }
+
+    function runSourceSearch(rawQuery) {
+      const box = document.getElementById(`ask-results-container`);
+      if (!box) return;
+
+      const normQuery = normalizeTR(rawQuery);
+      if (normQuery.length < 2) {
+        box.innerHTML = `
+          <div class="callout error">
+            <strong>Bulunamadı</strong>
+            <p>Arama yapabilmek için en az 2 karakterlik bir terim veya soru giriniz.</p>
+          </div>
+        `;
+        return;
+      }
+
+      const tokens = normQuery.split(` `).filter((t) => t.length >= 2);
+      const candidates = [];
+
+      COURSES.forEach((c) => {
+        c.units.forEach((u) => {
+          const hay = normalizeTR(`${c.shortTitle} ${c.id} ${u.title} ${u.summary} ${u.note} ${u.objectives.join(` `)}`);
+          let score = 0;
+          if (hay.includes(normQuery)) score += 10;
+          tokens.forEach((tok) => {
+            if (hay.includes(tok)) score += 3;
+          });
+          if (score >= 3) {
+            candidates.push({
+              score: score,
+              kind: `Bölüm Notu`,
+              sourceLabel: `${c.shortTitle} (${c.id}) · Bölüm ${u.num}`,
+              title: u.title,
+              answer: u.note,
+              actionLabel: `Bölüme git`,
+              courseId: c.id,
+              unitNum: u.num
+            });
+          }
+        });
+      });
+
+      QUESTIONS.forEach((q) => {
+        const c = getCourse(q.courseId);
+        const correctOpt = q.options.find((o) => o.key === q.correct);
+        const hay = normalizeTR(`${q.stem} ${q.topicTag} ${q.explanation} ${correctOpt ? correctOpt.text : ``}`);
+        let score = 0;
+        if (hay.includes(normQuery)) score += 12;
+        tokens.forEach((tok) => {
+          if (hay.includes(tok)) score += 3;
+        });
+        if (score >= 3) {
+          candidates.push({
+            score: score,
+            kind: `Örnek Soru`,
+            sourceLabel: `${c.shortTitle} (${c.id}) · İlgili Bölüm ${q.relatedUnit}`,
+            title: q.stem,
+            answer: `Doğru yanıt (${q.correct}): ${correctOpt ? correctOpt.text : ``}. ${q.explanation}`,
+            actionLabel: `Bölüme git`,
+            courseId: c.id,
+            unitNum: q.relatedUnit
+          });
+        }
+      });
+
+      OTTOMAN_WORDS.forEach((w) => {
+        const hay = normalizeTR(`${w.script} ${w.sentence} ${w.modern}`);
+        let score = 0;
+        if (hay.includes(normQuery) || w.script.includes(rawQuery.trim())) score += 12;
+        tokens.forEach((tok) => {
+          if (hay.includes(tok)) score += 3;
+        });
+        if (score >= 3) {
+          candidates.push({
+            score: score,
+            kind: `Osmanlıca Kelime Kartı`,
+            sourceLabel: `Osmanlı Türkçesi I (TAR111U) · Bölüm 2`,
+            title: w.script,
+            answer: `${w.sentence} · Günümüz Türkçesi: ${w.modern}`,
+            actionLabel: `Bölüme git`,
+            courseId: `TAR111U`,
+            unitNum: 2
+          });
+        }
+      });
+
+      candidates.sort((a, b) => b.score - a.score);
+      const top = candidates.slice(0, 6);
+
+      if (top.length === 0) {
+        box.innerHTML = `
+          <div class="callout error">
+            <strong>Bulunamadı</strong>
+            <p>"${escapeHtml(rawQuery)}" ifadesi kaynaklardaki bölüm notları, örnek sorular veya Osmanlıca sözlük kartları içinde yeterli düzeyde eşleşmedi. Örnek: Bid'at, Hariciler, Ünlem kuramı, Kanun-i Esasi, Ötre.</p>
+          </div>
+        `;
+        return;
+      }
+
+      box.innerHTML = top.map((item) => `
+        <article class="leaf-card">
+          <div class="leaf-card-header">
+            <span class="figure-label">${item.sourceLabel}</span>
+            <span class="stamp-tag">${item.kind}</span>
+          </div>
+          <h3>${item.title}</h3>
+          <p style="margin: 0;">${item.answer}</p>
+          <div class="btn-row">
+            <button type="button" class="btn btn-secondary" onclick="openCourseChapter('${item.courseId}', ${item.unitNum})">${item.actionLabel}</button>
+          </div>
+        </article>
+      `).join(``);
+    }
+
+    function renderSourcesTable() {
+      const tbody = document.getElementById(`sources-table-body`);
+      if (!tbody) return;
+      tbody.innerHTML = COURSES.map((c) => `
+        <tr>
+          <td>${c.id}</td>
+          <td>${c.shortTitle}</td>
+          <td>${c.instructor}</td>
+          <td class="num">${c.unitCount}</td>
+          <td class="num">${c.sessions}</td>
+          <td class="num">${c.pastQuestions}</td>
+          <td class="num">${c.qaCount}</td>
+          <td class="num">${c.finalQuiz}</td>
+          <td class="num">${c.unitQuiz}</td>
+        </tr>
+      `).join(``);
+    }
+
+    function resetAllAppData(btn) {
+      if (btn && btn.dataset.armed !== `true`) {
+        btn.dataset.armed = `true`;
+        btn.textContent = `Onaylamak için tekrar tıklayın`;
+        return;
+      }
+      if (btn) {
+        btn.dataset.armed = `false`;
+        btn.textContent = `Tüm çalışma verilerini sıfırla`;
+      }
+      const keepTheme = appState.theme;
+      appState = JSON.parse(JSON.stringify(DEFAULT_STATE));
+      appState.theme = keepTheme;
+      resetMockExam();
+      renderAll();
+      persistState();
+      const msg = document.getElementById(`reset-all-status`);
+      if (msg) msg.textContent = `Kayıtlı çalışma verileri sıfırlandı.`;
+    }
+
+    function populateStaticSelects() {
+      const tCourse = document.getElementById(`topics-course-select`);
+      if (tCourse && tCourse.options.length === 0) {
+        tCourse.innerHTML = COURSES.map((c) => `<option value="${c.id}">${c.shortTitle} (${c.id})</option>`).join(``);
+        onTopicsCourseChange(tCourse.value);
+      }
+
+      const qCourse = document.getElementById(`q-course-filter`);
+      if (qCourse && qCourse.options.length === 0) {
+        qCourse.innerHTML = `<option value="all">Tüm Dersler</option>` +
+          COURSES.map((c) => `<option value="${c.id}">${c.shortTitle} (${c.id})</option>`).join(``);
+        populateQuestionUnitFilter(`all`);
+      }
+    }
+
+    function setupKeyboardNav() {
+      const tablist = document.getElementById(`main-tablist`);
+      if (!tablist) return;
+      tablist.addEventListener(`keydown`, (ev) => {
+        const tabs = Array.from(tablist.querySelectorAll(`[role="tab"]`));
+        const idx = tabs.indexOf(document.activeElement);
+        if (idx === -1) return;
+        let nextIdx = -1;
+        if (ev.key === `ArrowRight` || ev.key === `ArrowDown`) {
+          nextIdx = (idx + 1) % tabs.length;
+        } else if (ev.key === `ArrowLeft` || ev.key === `ArrowUp`) {
+          nextIdx = (idx - 1 + tabs.length) % tabs.length;
+        }
+        if (nextIdx >= 0) {
+          ev.preventDefault();
+          tabs[nextIdx].focus();
+          tabs[nextIdx].click();
+        }
+      });
+    }
+
+    function renderAll() {
+      applyTheme(appState.theme);
+      updateHeaderAndProgress();
+      renderCatalog();
+      renderPlanView();
+      renderChaptersView();
+      renderTopicsView();
+      renderPracticeQuestions();
+      renderMockSummaryKPI();
+      updateGradeDisplay();
+      renderNetDisplay();
+      renderFlashcardsView();
+      renderSourcesTable();
+    }
+
+    function mergeSavedState(saved) {
+      if (!saved || typeof saved !== `object`) return;
+      if (saved.theme === `dark` || saved.theme === `light`) appState.theme = saved.theme;
+      if (typeof saved.activeView === `string`) appState.activeView = saved.activeView;
+      if (typeof saved.selectedCourseId === `string`) appState.selectedCourseId = saved.selectedCourseId;
+      if (typeof saved.selectedUnitNum === `number`) appState.selectedUnitNum = saved.selectedUnitNum;
+      if (saved.completedUnits && typeof saved.completedUnits === `object`) appState.completedUnits = saved.completedUnits;
+      if (saved.excludedUnits && typeof saved.excludedUnits === `object`) appState.excludedUnits = saved.excludedUnits;
+      if (typeof saved.selectedExamId === `string`) appState.selectedExamId = saved.selectedExamId;
+      if (typeof saved.dailyReadingTarget === `number`) appState.dailyReadingTarget = saved.dailyReadingTarget;
+      if (typeof saved.dailyQuestionTarget === `number`) appState.dailyQuestionTarget = saved.dailyQuestionTarget;
+      if (saved.practiceAnswers && typeof saved.practiceAnswers === `object`) appState.practiceAnswers = saved.practiceAnswers;
+      if (saved.lastMockResult && typeof saved.lastMockResult === `object`) appState.lastMockResult = saved.lastMockResult;
+      if (typeof saved.calcVize === `number`) appState.calcVize = saved.calcVize;
+      if (typeof saved.calcFinal === `number`) appState.calcFinal = saved.calcFinal;
+      if (typeof saved.netCorrect === `number`) appState.netCorrect = saved.netCorrect;
+      if (typeof saved.netWrong === `number`) appState.netWrong = saved.netWrong;
+      if (saved.knownCards && typeof saved.knownCards === `object`) appState.knownCards = saved.knownCards;
+      if (saved.cardRepeats && typeof saved.cardRepeats === `object`) appState.cardRepeats = saved.cardRepeats;
+      if (typeof saved.fcDeck === `string`) appState.fcDeck = saved.fcDeck;
+      if (typeof saved.fcFilter === `string`) appState.fcFilter = saved.fcFilter;
+      if (typeof saved.fcIndex === `number`) appState.fcIndex = saved.fcIndex;
+    }
+
+    async function initApp() {
+      populateStaticSelects();
+      setupKeyboardNav();
+
+      try {
+        if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === `function`) {
+          const saved = await window.notebookAppApi.getAppState();
+          mergeSavedState(saved);
+        }
+      } catch (err) {
+        /* Varsayılan durumla başla */
+      }
+
+      const vNum = document.getElementById(`calc-vize-num`);
+      const vRng = document.getElementById(`calc-vize-range`);
+      const fNum = document.getElementById(`calc-final-num`);
+      const fRng = document.getElementById(`calc-final-range`);
+      if (vNum) vNum.value = appState.calcVize;
+      if (vRng) vRng.value = appState.calcVize;
+      if (fNum) fNum.value = appState.calcFinal;
+      if (fRng) fRng.value = appState.calcFinal;
+
+      switchView(appState.activeView || `catalog`);
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === `function`) {
+        window.notebookAppApi.notifyAppReady();
+      }
+    }
+
+    document.addEventListener(`DOMContentLoaded`, initApp);
+  </script>
+</body>
+</html>
