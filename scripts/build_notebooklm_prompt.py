@@ -38,6 +38,18 @@ def questions(slug, limit=3):
     return []
 
 
+SNAP = read("data/forecasts/2026-guz-vize.json") or {}
+BACKTEST = read("data/forecasts/backtest.json") or {}
+
+
+def snapshot_course(slug):
+    return (SNAP.get("courses") or {}).get(slug) or {}
+
+
+def pct(share):
+    return f"%{round((share or 0) * 100)}"
+
+
 def counts(slug):
     plan = read(f"data/{slug}/study_plan.json") or {}
     past = read(f"data/{slug}/past_exams.json") or []
@@ -79,6 +91,71 @@ for slug in order:
     who = " · ".join(x for x in (c.get("professor"), c.get("school")) if x)
     w(f"| {c.get('subject')} | {c.get('course','')} | {who} "
       f"| {n['chapters']} | {n['sessions']} | {n['past_questions']} | {n['chat']} | {n['quiz']} | {n['unit_quiz']} |")
+w("")
+w("### Çıkmış soru dağılımı (ünite bazında)")
+w("")
+w("Aşağıdaki paylar, dersin çıkmış vizelerinde çıkan soruların ünitelere göre dağılımından")
+w("gelir; eşit dağılım değildir. Sınav kapsamı dışındaki üniteler paya katılmaz.")
+w("")
+for slug in order:
+    sc = snapshot_course(slug)
+    if not sc:
+        continue
+    bo = sc.get("basedOn") or {}
+    years = bo.get("years") or []
+    w(f"#### {subjects[slug]}")
+    w("")
+    w(f"Kapsam: Ünite {', '.join(str(u) for u in sc.get('scope') or [])} · dayanak: "
+      f"{bo.get('sessions', 0)} oturum, {years[0]}-{years[-1]} arası {len(years)} yıl, "
+      f"{bo.get('questions', 0)} farklı soru")
+    w("")
+    w("| Ünite | Geçmişte soru | Kapsam içi tahmini pay | Kaç yıl çıkmış |")
+    w("|---|---|---|---|")
+    for u in sc.get("units") or []:
+        if not u.get("inScope"):
+            continue
+        w(f"| {u['unit']} | {u['n']} | {pct(u.get('scopeShare'))} | {u.get('years', 0)} |")
+    w("")
+    top = sc.get("topUnits") or []
+    if top:
+        w("En çok soru beklenen üniteler: " + ", ".join(f"Ünite {u}" for u in top) + ".")
+        w("")
+    zero = [u["unit"] for u in sc.get("units") or [] if u.get("inScope") and not u.get("n")]
+    if zero:
+        w("Geçmiş vizelerde hiç soru gelmeyen kapsam üniteleri: "
+          + ", ".join(f"Ünite {u}" for u in zero) + ".")
+        w("")
+    freq = (sc.get("frequent") or [])[:6]
+    if freq:
+        w("Sık çıkan cevaplar: " + "; ".join(
+            f"{f['text']} ({f.get('years', 0)} yıl, Ünite {f.get('unit')})" for f in freq) + ".")
+        w("")
+    con = (sc.get("concepts") or [])[:6]
+    if con:
+        w("Sık çıkan kavramlar: " + "; ".join(
+            f"{c['term']} ({c.get('years', 0)} yıl, {c.get('chapter')}. bölüm)" for c in con) + ".")
+        w("")
+w("### Tahmin karnesi ve geriye dönük test")
+w("")
+w("Site, sınavdan önce donmuş bir tahmin yayınlar (ünite payları, en çok beklenen üniteler,")
+w("sık çıkan cevaplar). Tahmin gerçek sınavla karşılaştırıldığında bir karneye dönüşür.")
+w("")
+res = (uni.get("forecast") or {}).get("results") or {}
+if res:
+    w("- Gerçek sınavla karşılaştırma yapıldı; `university.json` → `forecast.results` dolu.")
+else:
+    w("- Gerçek sınavla karşılaştırma henüz yapılmadı (sınav 2026-12-05/06); karne boş.")
+w("- Geriye dönük test, her yılı yalnızca önceki yıllardan tahmin edip 2023-2025 sınavlarıyla")
+w("  ölçer. Ünite sapması ve eşit dağılım sütunu aynı ölçektedir (küçük olan daha iyi):")
+w("")
+w("| Ders | Ünite sapması | Eşit dağılım varsayımı | Kapsam isabeti |")
+w("|---|---|---|---|")
+for slug in order:
+    bt = ((BACKTEST.get("courses") or {}).get(slug) or {}).get("None") or {}
+    if not bt:
+        continue
+    w(f"| {subjects[slug]} | {round(bt.get('unitMAE', 0) * 100, 1)} puan "
+      f"| {round(bt.get('uniformMAE', 0) * 100, 1)} puan | {pct(bt.get('scopeHit'))} |")
 w("")
 w("### Sınav takvimi ve notlandırma")
 w("")
@@ -131,8 +208,10 @@ w("2. **Sınav planı**: sınav seçimi, kalan gün, günlük okuma/soru hedefi;
 w("   bölümleri işaretleme.")
 w("3. **Bölüm sayfası**: başlık, özet, öğrenme hedefleri, kısa not ve \"tamamlandı\" işareti;")
 w("   ilerleme çubuğu tarayıcıda saklansın.")
-w("4. **Sık çıkan konular**: ders başına ünite dağılımı (yüzdeler), iki farklı yılda tekrar")
-w("   sorulan konular; üniteye göre filtre.")
+w("4. **Sık çıkan konular**: ders başına ünite dağılımı; yüzdeleri yukarıdaki \"Çıkmış soru")
+w("   dağılımı\" tablolarından al ve eşit dağılım varsayma. Sayıyı yaz, \"kaynakta yok\" diye")
+w("   eşit paya düşme. İki farklı yılda tekrar sorulan konuları ve en çok beklenen üniteleri")
+w("   göster; üniteye göre filtre koy.")
 w("5. **Sorular**: ders ve ünite filtresi; çoktan seçmeli soru, anında doğru/yanlış geri")
 w("   bildirimi ve kısa açıklama; 20 soruluk deneme sınavı, geri sayım, sonunda net ve puan")
 w("   (4 yanlış 1 doğruyu götürür).")
@@ -144,13 +223,17 @@ w("8. **Soru sor**: yazılan soruyu kaynaklardaki bölüm notlarında ara, en ya
 w("   kaynak/bölüm bağlantısıyla göster; zayıf eşleşmede \"bulunamadı\" de.")
 w("9. **Kaynaklar ve telif**: kitapların/infografiklerin kendi sahiplerine ait olduğu,")
 w("   sitenin resmî bir kurum olmadığı uyarısı.")
+w("10. **Tahmin karnesi**: sınav öncesi donmuş tahmini (ders başına en çok beklenen iki ünite,")
+w("    ünite payları) ve geriye dönük test satırını göster; gerçek sınav karşılaştırması")
+w("    yapılmadıysa bunu açıkça yaz, olmayan bir sonucu uydurma.")
 w("")
 w("Tasarım ve teknik sınırlar:")
 w("- Renkler: lacivert #1b2a4a, altın #b08d4a, kâğıt #f8f4ea; açık/koyu tema düğmesi.")
 w("- Mobil öncelikli, tek sütun; 44px dokunma hedefi; klavye ile gezilebilir.")
 w("- Dış betik, dış font ve CDN yok; her şey sayfanın içinde çalışsın.")
-w("- Veri uydurma: yalnız kaynaklardaki bölüm, konu ve soruları kullan. Kaynakta olmayan")
-w("- bir istatistik, tarih veya soru ekleme.")
+w("- Veri uydurma: yalnız kaynaklardaki bölüm, konu, soru ve istatistikleri kullan.")
+w("- Ünite payları, sık çıkan cevaplar ve geriye dönük test sayıları yukarıdaki tablolardan")
+w("  aynen alınır; kaynakta olmayan bir istatistik, tarih veya soru eklenmez.")
 w("- Uzun tire (—) kullanma; Türkçe tipografiyi koru.")
 w("```")
 w("")

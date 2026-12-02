@@ -19,6 +19,99 @@ Proje: **Açık İlahiyat Üniversitesi** (AÖF İlahiyat ön lisans ücretsiz d
 | Atatürk İlkeleri ve İnkılap Tarihi | TAR201U - Atatürk İlkeleri ve İnkılap Tarihi I | Anadolu Üniversitesi Açıköğretim Fakültesi | 8 | 7 | 398 | 80 | 12 | 12 |
 | Osmanlı Türkçesi I | TAR111U - Osmanlı Türkçesi I | Prof. Dr. Nihat Öztoprak, Doç. Dr. Recep Ahıshalı · Anadolu Üniversitesi Açıköğretim Fakültesi | 8 | 7 | 140 | 80 | 25 | 12 |
 
+### Çıkmış soru dağılımı (ünite bazında)
+
+Aşağıdaki paylar, dersin çıkmış vizelerinde çıkan soruların ünitelere göre dağılımından
+gelir; eşit dağılım değildir. Sınav kapsamı dışındaki üniteler paya katılmaz.
+
+#### İslam Mezhepleri Tarihi
+
+Kapsam: Ünite 1, 2, 3, 4, 5, 6 · dayanak: 7 oturum, 2021-2025 arası 5 yıl, 83 farklı soru
+
+| Ünite | Geçmişte soru | Kapsam içi tahmini pay | Kaç yıl çıkmış |
+|---|---|---|---|
+| 1 | 13 | %16 | 5 |
+| 2 | 11 | %13 | 4 |
+| 3 | 27 | %33 | 5 |
+| 4 | 13 | %16 | 5 |
+| 5 | 19 | %23 | 5 |
+| 6 | 0 | %0 | 0 |
+
+En çok soru beklenen üniteler: Ünite 3, Ünite 5.
+
+Geçmiş vizelerde hiç soru gelmeyen kapsam üniteleri: Ünite 6.
+
+Sık çıkan cevaplar: İmâmet (5 yıl, Ünite 5); Haricîlik (4 yıl, Ünite 3); Mu’tezile (4 yıl, Ünite 3); Tefrika (4 yıl, Ünite 1); Ebû Mansur el-Matürîdî (v. 333/944) (3 yıl, Ünite 4); Hadis ehli (3 yıl, Ünite 4).
+
+Sık çıkan kavramlar: Zeydiyye (5 yıl, 6. bölüm); Tahkim (4 yıl, 1. bölüm); el-Menzile beyne'l-menzileteyn (3 yıl, 4. bölüm); Gadir-i Hum (1 yıl, 5. bölüm); Tekfir (1 yıl, 3. bölüm); İsmailiyye (1 yıl, 6. bölüm).
+
+#### Türk Dili
+
+Kapsam: Ünite 1, 2, 3, 4 · dayanak: 7 oturum, 2021-2025 arası 5 yıl, 246 farklı soru
+
+| Ünite | Geçmişte soru | Kapsam içi tahmini pay | Kaç yıl çıkmış |
+|---|---|---|---|
+| 1 | 21 | %12 | 5 |
+| 2 | 46 | %27 | 5 |
+| 3 | 47 | %27 | 5 |
+| 4 | 58 | %34 | 5 |
+
+En çok soru beklenen üniteler: Ünite 4, Ünite 3.
+
+Sık çıkan cevaplar: Eski Türkçe Dönemi (4 yıl, Ünite 2); Köktürk alfabesi (4 yıl, Ünite 2); Japonca ve Latince (4 yıl, Ünite 7); Uygur alfabesi (4 yıl, Ünite 2); İyiler her zaman kazansın isteriz. (4 yıl, Ünite 5); Ali Şir Nevayi (3 yıl, Ünite 2).
+
+Sık çıkan kavramlar: Yazı Dili (5 yıl, 7. bölüm); Orhun Yazıtları (5 yıl, 2. bölüm); Yüklem (4 yıl, 5. bölüm); Yeni Lisan (4 yıl, 2. bölüm); Ölçünlü Dil (4 yıl, 8. bölüm); Göçüşme (Metatez) (3 yıl, 3. bölüm).
+
+#### Atatürk İlkeleri ve İnkılap Tarihi
+
+Kapsam: Ünite 1, 2, 3, 4 · dayanak: 7 oturum, 2021-2025 arası 5 yıl, 263 farklı soru
+
+| Ünite | Geçmişte soru | Kapsam içi tahmini pay | Kaç yıl çıkmış |
+|---|---|---|---|
+| 1 | 97 | %48 | 5 |
+| 2 | 30 | %15 | 5 |
+| 3 | 63 | %31 | 5 |
+| 4 | 14 | %7 | 5 |
+
+En çok soru beklenen üniteler: Ünite 1, Ünite 3.
+
+Sık çıkan cevaplar: Tanzimat Fermanı (4 yıl, Ünite 1); Misak-ı Milli (3 yıl, Ünite 6); Takvîm-i Vekâyi (3 yıl, Ünite 1); 31 Mart Vakası (3 yıl, Ünite 1); Albayrak (3 yıl, Ünite 3); Galiçya Cephesi (3 yıl, Ünite 1).
+
+Sık çıkan kavramlar: Misak-ı Milli (5 yıl, 4. bölüm); Mondros Mütarekesi (5 yıl, 3. bölüm); Sivas Kongresi (5 yıl, 4. bölüm); Tanzimat Fermanı (5 yıl, 1. bölüm); Erzurum Kongresi (5 yıl, 4. bölüm); II. Meşrutiyet (4 yıl, 2. bölüm).
+
+#### Osmanlı Türkçesi I
+
+Kapsam: Ünite 1, 2, 3, 4 · dayanak: 7 oturum, 2021-2025 arası 5 yıl, 86 farklı soru
+
+| Ünite | Geçmişte soru | Kapsam içi tahmini pay | Kaç yıl çıkmış |
+|---|---|---|---|
+| 1 | 18 | %22 | 5 |
+| 2 | 21 | %26 | 5 |
+| 3 | 20 | %25 | 5 |
+| 4 | 22 | %27 | 5 |
+
+En çok soru beklenen üniteler: Ünite 4, Ünite 2.
+
+Sık çıkan cevaplar: ne vakit ki (3 yıl, Ünite 3); Esreli tenvin (2 yıl, Ünite 1); fi'l-hal (2 yıl, Ünite 4); çıkmalı (2 yıl, Ünite 3).
+
+Sık çıkan kavramlar: Esre (Kesre) (4 yıl, 1. bölüm); Üstün (Fetha) (3 yıl, 1. bölüm); Gereklilik Kipi (-malı/-meli) (3 yıl, 3. bölüm); Şedde (3 yıl, 1. bölüm); Zarflar (2 yıl, 4. bölüm); Ünlemler (2 yıl, 3. bölüm).
+
+### Tahmin karnesi ve geriye dönük test
+
+Site, sınavdan önce donmuş bir tahmin yayınlar (ünite payları, en çok beklenen üniteler,
+sık çıkan cevaplar). Tahmin gerçek sınavla karşılaştırıldığında bir karneye dönüşür.
+
+- Gerçek sınavla karşılaştırma henüz yapılmadı (sınav 2026-12-05/06); karne boş.
+- Geriye dönük test, her yılı yalnızca önceki yıllardan tahmin edip 2023-2025 sınavlarıyla
+  ölçer. Ünite sapması ve eşit dağılım sütunu aynı ölçektedir (küçük olan daha iyi):
+
+| Ders | Ünite sapması | Eşit dağılım varsayımı | Kapsam isabeti |
+|---|---|---|---|
+| İslam Mezhepleri Tarihi | 5.4 puan | 8.5 puan | %100 |
+| Türk Dili | 5.1 puan | 8.0 puan | %74 |
+| Atatürk İlkeleri ve İnkılap Tarihi | 5.8 puan | 12.5 puan | %72 |
+| Osmanlı Türkçesi I | 4.1 puan | 4.1 puan | %92 |
+
 ### Sınav takvimi ve notlandırma
 
 - **Güz ara sınavı (vize)** (`2026-guz-vize`): 2026-12-05 – 2026-12-06 · kapsam: vize
@@ -168,8 +261,10 @@ Bölümler ve davranışları:
    bölümleri işaretleme.
 3. **Bölüm sayfası**: başlık, özet, öğrenme hedefleri, kısa not ve "tamamlandı" işareti;
    ilerleme çubuğu tarayıcıda saklansın.
-4. **Sık çıkan konular**: ders başına ünite dağılımı (yüzdeler), iki farklı yılda tekrar
-   sorulan konular; üniteye göre filtre.
+4. **Sık çıkan konular**: ders başına ünite dağılımı; yüzdeleri yukarıdaki "Çıkmış soru
+   dağılımı" tablolarından al ve eşit dağılım varsayma. Sayıyı yaz, "kaynakta yok" diye
+   eşit paya düşme. İki farklı yılda tekrar sorulan konuları ve en çok beklenen üniteleri
+   göster; üniteye göre filtre koy.
 5. **Sorular**: ders ve ünite filtresi; çoktan seçmeli soru, anında doğru/yanlış geri
    bildirimi ve kısa açıklama; 20 soruluk deneme sınavı, geri sayım, sonunda net ve puan
    (4 yanlış 1 doğruyu götürür).
@@ -181,13 +276,17 @@ Bölümler ve davranışları:
    kaynak/bölüm bağlantısıyla göster; zayıf eşleşmede "bulunamadı" de.
 9. **Kaynaklar ve telif**: kitapların/infografiklerin kendi sahiplerine ait olduğu,
    sitenin resmî bir kurum olmadığı uyarısı.
+10. **Tahmin karnesi**: sınav öncesi donmuş tahmini (ders başına en çok beklenen iki ünite,
+    ünite payları) ve geriye dönük test satırını göster; gerçek sınav karşılaştırması
+    yapılmadıysa bunu açıkça yaz, olmayan bir sonucu uydurma.
 
 Tasarım ve teknik sınırlar:
 - Renkler: lacivert #1b2a4a, altın #b08d4a, kâğıt #f8f4ea; açık/koyu tema düğmesi.
 - Mobil öncelikli, tek sütun; 44px dokunma hedefi; klavye ile gezilebilir.
 - Dış betik, dış font ve CDN yok; her şey sayfanın içinde çalışsın.
-- Veri uydurma: yalnız kaynaklardaki bölüm, konu ve soruları kullan. Kaynakta olmayan
-- bir istatistik, tarih veya soru ekleme.
+- Veri uydurma: yalnız kaynaklardaki bölüm, konu, soru ve istatistikleri kullan.
+- Ünite payları, sık çıkan cevaplar ve geriye dönük test sayıları yukarıdaki tablolardan
+  aynen alınır; kaynakta olmayan bir istatistik, tarih veya soru eklenmez.
 - Uzun tire (—) kullanma; Türkçe tipografiyi koru.
 ```
 
