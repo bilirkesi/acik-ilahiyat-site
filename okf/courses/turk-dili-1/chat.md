@@ -5,7 +5,7 @@ description: Türk Dili dersinin kaynaklarından üretilmiş 80 soru-cevap.
 course: turk-dili-1
 question_count: 80
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-11-12T06:36:15Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-11-30T13:25:15Z }
 resource: /courses/turk-dili-1/chat.md
 ---
 
@@ -15,496 +15,496 @@ Sorular dersin kendi kaynaklarından üretildi; her cevabın kaynak listesi vard
 
 ## 1. Bölüm: Dil, Kültür ve Dünya Dilleri
 
-### Argo, jargon ve kod değiştirme kavramları ne anlama gelmektedir?
+### Biçim bilgisellik (yapı) tipolojisi bakımından dünya dilleri kaç gruba ayrılır ve Türkçe bu sınıflamada nerede yer alır?
 
-Argo; prestiji düşük olan, her yerde kullanılamayan ve gizlilik amacı da barındıran özel dil tutumudur. Jargon ise aynı meslek veya toplumsal gruptaki insanların temel kavramlar itibarıyla kullandığı ortak dilden ayrı özel söz dağarcığıdır. Kod değiştirme ise konuşurun içinde bulunduğu ortama veya muhatabına göre bir dilden diğerine geçiş yapmasıdır.
+AÖF Türk Dili I dersi 1. ünite kaynaklarına göre dünya dilleri yapı bakımından bitişken (eklemeli), bükünlü (çekimli) ve yalınlayan diller olmak üzere üçe ayrılır [1]. Türkçe, sözcük kökü değişmeden sonuna işlevsel eklerin getirildiği bitişken (sondan eklemeli) bir dildir [2, 1]. Arapça kök bükünlenmesi gösteren bükünlü dillere, Çince ise çekimsiz ve tonlamaya dayalı yalınlayan dillere tipik örnektir [1].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 1 Konu Anlatımı 1](https://www.youtube.com/watch?v=byInbvs0AVo), [TÜRK DİLİ I - Ünite 1 Konu Anlatımı 2](https://www.youtube.com/watch?v=ppRXsB-OqBk), [TÜRK DİLİ I - Ünite 1 Konu Anlatımı 3](https://www.youtube.com/watch?v=lWQvjMm1XBc)
+**Kaynaklar:** TÜRK DİLİ I - Kitap, [TÜRK DİLİ I - Ünite 1 Konu Anlatımı 2](https://www.youtube.com/watch?v=ppRXsB-OqBk)
 
-### Devlet dili ile resmi dil arasındaki fark nedir ve bölgesel diller ile azınlık dillerine kaynaklarda hangi örnekler verilmiştir?
+### Dil biliminde Safir-Whorf (Sapir-Whorf) Hipotezi nedir ve dil ile düşünce arasındaki ilişkiyi nasıl açıklar?
 
-Devlet dili kamusal alanda yasal ve zorunlu kullanılan dildir; her devlet dili resmi dildir ancak her resmi dil devlet dili sayılmaz. Örneğin İspanyolca İspanya'nın devlet diliyken, Baskça ve Katalanca özerk bölgelerdeki ikinci resmi dillerdir. Yunanistan'da konuşulan Rumeli Türkçesi yerli azınlık diline, Avrupa'ya göç eden Türklerin Türkçesi ise hiçbir statüsü bulunmayan göçmen azınlık diline örnek verilir.
+AÖF Türk Dili I dersi 1. ünite kaynaklarına göre Safir-Whorf Varsayımı, kişinin konuştuğu dil ile dünyayı algılama ve davranma biçimi arasında sistemli bir ilişki bulunduğunu savunur [1]. Bu kurama göre dil, sadece düşüncelerin ifade edildiği bir araç değil, aynı zamanda düşünceyi ve dünya görüşünü biçimlendiren bir program veya filtre gibidir [1, 2]. İnsan dünyayı bir bakıma ana dilinin belirlediği ve izin verdiği ölçüde algılar [1].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 1 Konu Anlatımı 1](https://www.youtube.com/watch?v=byInbvs0AVo), [TÜRK DİLİ I - Ünite 1 Konu Anlatımı 2](https://www.youtube.com/watch?v=ppRXsB-OqBk), [TÜRK DİLİ I - Ünite 1 Konu Anlatımı 3](https://www.youtube.com/watch?v=lWQvjMm1XBc)
+**Kaynaklar:** TÜRK DİLİ I - Kitap, [TÜRK DİLİ I - Ünite 1 Konu Anlatımı 1](https://www.youtube.com/watch?v=byInbvs0AVo)
 
-### Dil bilgisi literatüründe dilin tanımı nasıl yapılmaktadır ve bilimsel açıdan temel özellikleri nelerdir?
+### Kültür kavramı kaynaklarda nasıl tanımlanır ve dilin kültürü koruma ile aktarma işlevi nasıl açıklanır?
 
-Dil, Tahsin Banguoğlu'na göre insanın kendini ifade etmek için kullandığı sesli bir işaretler sistemi, Muharrem Ergin'e göre ise temeli bilinmeyen zamanlarda atılmış gizli bir antlaşmalar sistemidir. Bilimsel bakımdan dilin en temel özelliği bir sistem olmasıdır ve bu özellik dili öğrenilebilir ile edinilebilir kılar. Yansıma sözcükler dışında sözcük ile nesne arasında nedensellik ilişkisi yoktur ve kurallar çerçevesinde sonsuz sayıda cümle üretilebilir.
+AÖF Türk Dili I ders kitabında kültür, bir toplumu diğerlerinden ayıran yaşama biçimi ile bireyin topluma kabul edilmesi için bilmesi gereken bilgi, değer ve uygulamalar bütünüdür [1]. Edward Sapir kültürün babadan oğula geçen maddi ve manevi miras olduğunu belirtmiştir [1]. Dil ise kültürel ögeleri bizzat yaratarak ve kuşaktan kuşağa taşıyarak kültürün varlığını ve devamlılığını sağlayan en temel araçtır [1].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 1 Konu Anlatımı 1](https://www.youtube.com/watch?v=byInbvs0AVo), [TÜRK DİLİ I - Ünite 1 Konu Anlatımı 2](https://www.youtube.com/watch?v=ppRXsB-OqBk), [TÜRK DİLİ I - Ünite 1 Konu Anlatımı 3](https://www.youtube.com/watch?v=lWQvjMm1XBc)
+**Kaynaklar:** TÜRK DİLİ I - Kitap
 
-### Dil ile kültür arasındaki ilişki nasıl açıklanmakta ve dil kültürel mirası nasıl aktarmaktadır?
+### Muharrem Ergin'e göre dil nasıl tanımlanmaktadır ve dillerin doğuşuyla ilgili hangi kuramlar mevcuttur?
 
-Kültür, toplumun ürettiği ve miras aldığı maddi ile manevi unsurların bütünü olup kolektif bilinci oluşturur. Dil ise manevi kültür ögelerinin taşıyıcısı ve toplumların kültürel hafızasıdır. Destan, masal, türkü gibi halk edebiyatı ürünleri ile Göktürk Yazıtları gibi tarihi metinler yüzyıllar boyunca dil aracılığıyla korunarak sonraki kuşaklara aktarılmıştır.
+AÖF Türk Dili I dersi 1. ünite konu anlatımı videolarında Muharrem Ergin'e göre dil, temeli bilinmeyen zamanlarda atılmış gizli bir antlaşmalar sistemi ve canlı bir varlık olarak tanımlanır [1]. Kaynaklarda dillerin kökeni konusunda tek köken ve çok köken kuramlarının yanı sıra yansıma, ünlem ve etkileşim kuramları gibi farklı yaklaşımlardan bahsedilmektedir [1]. Dillerin ilk ne zaman doğduğuna dair kesin bir bilgi bulunmayıp bilinen en eski yazılı belgelerin yaklaşık 6.000 yıllık olduğu açıkça belirtilmiştir [1].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 1 Konu Anlatımı 1](https://www.youtube.com/watch?v=byInbvs0AVo), [TÜRK DİLİ I - Ünite 1 Konu Anlatımı 2](https://www.youtube.com/watch?v=ppRXsB-OqBk), [TÜRK DİLİ I - Ünite 1 Konu Anlatımı 3](https://www.youtube.com/watch?v=lWQvjMm1XBc)
+**Kaynaklar:** [TÜRK DİLİ I - Ünite 1 Konu Anlatımı 1](https://www.youtube.com/watch?v=byInbvs0AVo), TÜRK DİLİ I - Kitap
 
-### Dillerin doğuşunu açıklamaya çalışan başlıca kuramlar nelerdir?
+### Siyasal ve etnik bakımdan devlet dili ile resmî dil arasındaki fark nedir?
 
-Dillerin ortaya çıkışını açıklamak üzere kaynaklarda tek köken, çok köken, yansıma, ünlem ve etkileşim kuramları sıralanmaktadır. Tek köken kuramı dillerin tek bir ana dilden, çok köken kuramı ise farklı kaynaklardan çıktığını savunur. Yansıma kuramı dili hayvan seslerinin taklidiyle, ünlem kuramı duyguların ifadesiyle, etkileşim kuramı ise insanların birlikte çalışırken yaptığı iş birliğiyle açıklar.
+AÖF Türk Dili I dersi 1. ünite kaynaklarında devlet dili, kamu alanında ve devlet yönetiminde yasal olarak kullanılması zorunlu olan dil olarak tanımlanmaktadır [1, 2]. Resmî dil ise bir ülkenin tamamında veya belirli bir bölgesinde yönetim dili olarak geçerliliği ve yasal statüsü bulunan dildir [1, 2]. Her devlet dili resmî dil sayılmakla birlikte, İspanya'da İspanyolca devlet diliyken Özerk bölgelerdeki Katalanca ve Baskça örneğinde olduğu gibi her resmî dil devlet dili değildir [1, 2].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 1 Konu Anlatımı 1](https://www.youtube.com/watch?v=byInbvs0AVo), [TÜRK DİLİ I - Ünite 1 Konu Anlatımı 2](https://www.youtube.com/watch?v=ppRXsB-OqBk), [TÜRK DİLİ I - Ünite 1 Konu Anlatımı 3](https://www.youtube.com/watch?v=lWQvjMm1XBc)
+**Kaynaklar:** TÜRK DİLİ I - Kitap, [TÜRK DİLİ I - Ünite 1 Konu Anlatımı 2](https://www.youtube.com/watch?v=ppRXsB-OqBk)
 
-### Dünya dilleri köken, yapı ve söz dizimi bakımından nasıl sınıflandırılmaktadır?
+### Söz dizimi (sentaks) bakımından dünya dilleri nasıl sınıflandırılır ve Türkçenin temel cümle dizilimi nasıldır?
 
-Diller köken bakımından genetik akrabalığa göre Hint-Avrupa, Hami-Sami, Altay, Çin-Tibet, Ural, Kafkas ve Avustronezya gibi ailelere ayrılır. Biçim bilgisi yani yapı bakımından eklemeli diller, bükümlü diller ve yalınlayan diller olmak üzere üç gruba sınıflandırılır. Söz dizimi bakımından ise cümle ögelerinin sıralanışına göre altı gruba ayrılmakta olup Türkçe, Farsça ve Japonca gibi diller Özne-Nesne-Yüklem sırasını izler.
+Dünya dilleri cümle içinde yer alan özne (Ö), nesne (N) ve yüklem (Y) ögelerinin dizilişine göre altı gruba ayrılmaktadır [1]. AÖF Türk Dili I dersi 1. ünite kaynaklarına göre Türkçe, dünya dillerinin %44,78'inin yer aldığı Özne-Nesne-Yüklem (ÖNY) grubunda bulunmaktadır [2, 1]. Farsça ve Japonca da Türkçe ile aynı ÖNY grubunda yer alırken, İngilizce ve Rusça ÖYN grubundadır [2, 1].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 1 Konu Anlatımı 1](https://www.youtube.com/watch?v=byInbvs0AVo), [TÜRK DİLİ I - Ünite 1 Konu Anlatımı 2](https://www.youtube.com/watch?v=ppRXsB-OqBk), [TÜRK DİLİ I - Ünite 1 Konu Anlatımı 3](https://www.youtube.com/watch?v=lWQvjMm1XBc)
+**Kaynaklar:** TÜRK DİLİ I - Kitap, [TÜRK DİLİ I - Ünite 1 Konu Anlatımı 2](https://www.youtube.com/watch?v=ppRXsB-OqBk)
 
-### Safir Whorf varsayımı ile Eflatun ve Aristo'nun dil-düşünce ilişkisine yaklaşımları arasındaki fark nedir?
+### Toplum dil bilimsel açıdan jargon, argo ve izole dil kavramları nasıl açıklanmaktadır?
 
-Safir Whorf varsayımı, insanın dünyayı ana dilinin belirlediği çerçevede algıladığını ve dilin düşünceyi şekillendirdiğini savunmaktadır. Buna karşılık Eflatun ve Aristo gibi eski Yunan filozofları düşüncenin dili belirlediğini, dilin ise yalnızca düşüncenin bir aktarım aracı olduğunu ileri sürerler. Kaynaklarda bilinen en eski yazılı belgenin yaklaşık 6000 yıllık olması sebebiyle dillerin doğuşu ve bu ikilemin kesin cevabı hakkında tam bilgi bulunmadığı belirtilmektedir.
+AÖF Türk Dili I dersi 1. ünite konu anlatımı videolarına göre jargon, aynı meslek veya toplumsal gruptaki kişilerin kullandığı özel dil veya söz dağarcığıdır [1]. Argo ise prestiji düşük olan ve her yerde kullanılamayan özel bir dil tabakasıdır [1]. İzole dil ise herhangi bir dil ailesine ait olmayan ya da bir ailede yer alıp yakın akrabası bulunmayan dillerdir; Baskça ve Yunanca bu duruma örnek verilir [1].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 1 Konu Anlatımı 1](https://www.youtube.com/watch?v=byInbvs0AVo), [TÜRK DİLİ I - Ünite 1 Konu Anlatımı 2](https://www.youtube.com/watch?v=ppRXsB-OqBk), [TÜRK DİLİ I - Ünite 1 Konu Anlatımı 3](https://www.youtube.com/watch?v=lWQvjMm1XBc)
+**Kaynaklar:** [TÜRK DİLİ I - Ünite 1 Konu Anlatımı 1](https://www.youtube.com/watch?v=byInbvs0AVo), TÜRK DİLİ I - Kitap
 
-### Toplumsal yaşamın ve sosyal değişkenlerin dil kullanımı üzerindeki etkileri nelerdir?
+### Türkçe genetik ve akrabalık bakımından hangi dil grubunda değerlendirilmektedir ve Altay dilleri kuramı ne anlama gelir?
 
-Dil kullanımı mekan, bağlam, toplumsal statü, yaş, eğitim ve cinsiyet gibi değişkenlere göre biçimlenmektedir. Konuşma ortamına ve iletişime katılanlara göre değişen konuşma stillerine durumsal dil türü, konuşanların tarzlarının birbirine benzemesine ise konuşma bağdaşması denir. Kadınların konuşmalarında ayrıntılara daha çok yer verdikleri, dolaylı anlatımı ve standart dili tercih ettikleri saptanmıştır.
+AÖF Türk Dili I dersi 1. ünite kaynaklarında Türkçe, köken bakımından Altay dilleri grubu içinde değerlendirilmektedir [1, 2]. Altay dilleri; Türk, Moğol ve Mançu-Tunguz dillerinden oluşmakla birlikte aralarındaki genetik akrabalık henüz kesin olarak kanıtlanamamıştır [1]. Bu nedenle Altay dilleri terimi günümüzde genetik bir dil ailesinden ziyade tarihsel ilişkileri ve yapısal ortaklıkları ifade eden bir varsayım kabul edilir [1].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 1 Konu Anlatımı 1](https://www.youtube.com/watch?v=byInbvs0AVo), [TÜRK DİLİ I - Ünite 1 Konu Anlatımı 2](https://www.youtube.com/watch?v=ppRXsB-OqBk), [TÜRK DİLİ I - Ünite 1 Konu Anlatımı 3](https://www.youtube.com/watch?v=lWQvjMm1XBc)
+**Kaynaklar:** TÜRK DİLİ I - Kitap, [TÜRK DİLİ I - Ünite 1 Konu Anlatımı 2](https://www.youtube.com/watch?v=ppRXsB-OqBk)
 
-### Türkçenin dünya dilleri arasındaki yeri ve yapısal özellikleri nelerdir?
+### Ölçünlü (standart) dil nedir ve Türkiye'de ölçünlü dilin temeli hangi konuşma diline dayanmaktadır?
 
-Türkçe köken bakımından Altay dilleri ailesi içinde yer almakta, metinlerinin eskiliği ve bolluğu bakımından bu ailenin en önemli üyesi sayılmaktadır. Biçim bilgisi yani yapı bakımından zaman, kişi ve aidiyet eklerinin sözcüklerin sonuna getirildiği sondan eklemeli bir dildir. Türkçe 8. yüzyıldan bu yana bir devlet ve kültür dili olmasına karşın en az 1500 yıldır Avrupa'da konuşulmasına rağmen Batı dünyasında göçmen dili kabul edilmektedir.
+Ölçünlü dil, devlet yönetimi, eğitim ve ekonomi gibi kamusal alanlarda kullanılan, yasal ve kurumsal desteğe sahip ortak üst dildir [1]. AÖF Türk Dili I ders kitabı ve ünite özetlerine göre ölçünlü Türkçe, tarihsel gelişmeler sonucunda İstanbul konuşma dili esas alınarak oluşturulmuştur [1]. Bir ülkede çok sayıda sözlü dilin yarattığı karmaşayı önlemek için ortak anlaşma aracı (lingua franca) işlevi görür [1].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 1 Konu Anlatımı 1](https://www.youtube.com/watch?v=byInbvs0AVo), [TÜRK DİLİ I - Ünite 1 Konu Anlatımı 2](https://www.youtube.com/watch?v=ppRXsB-OqBk), [TÜRK DİLİ I - Ünite 1 Konu Anlatımı 3](https://www.youtube.com/watch?v=lWQvjMm1XBc)
+**Kaynaklar:** TÜRK DİLİ I - Kitap
 
-### Ülke yönetimlerinin uyguladığı dil politikaları hangi türlere ayrılır ve bunlara hangi ülkeler örnek verilmektedir?
+### Ülkelerin uyguladığı siyasal dil politikaları kaç gruba ayrılır ve hangi ülkeler örnek verilir?
 
-Ülke yönetimlerinin yerel dillere yaklaşımını belirleyen dil politikaları açık veya kapalı yürütülmekte olup üçe ayrılır. Tek dillilik politikasına Almanya, Fransa ve Türkiye; eşit çok dillilik politikasına Belçika örnek verilir. Ulusal veya bölgesel dil sistemleri politikasına ise Hindistan örnek olarak gösterilmektedir.
+AÖF Türk Dili I ders kitabının 1. ünitesine göre ülkelerin yerel diller ve kamusal kullanım için uyguladığı dil politikaları üç temel gruba ayrılır [1, 2]. Bunlar tek dillilik, eşit çok dillilik ve ulusal/bölgesel dil sistemleridir [1, 2]. Ders kaynaklarında tek dilliliğe Almanya, Fransa ve Türkiye; eşit çok dilliliğe Belçika; ulusal veya bölgesel dil sistemlerine ise Hindistan örnek gösterilmektedir [1, 2].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 1 Konu Anlatımı 1](https://www.youtube.com/watch?v=byInbvs0AVo), [TÜRK DİLİ I - Ünite 1 Konu Anlatımı 2](https://www.youtube.com/watch?v=ppRXsB-OqBk), [TÜRK DİLİ I - Ünite 1 Konu Anlatımı 3](https://www.youtube.com/watch?v=lWQvjMm1XBc)
+**Kaynaklar:** [TÜRK DİLİ I - Ünite 1 Konu Anlatımı 2](https://www.youtube.com/watch?v=ppRXsB-OqBk), TÜRK DİLİ I - Kitap
 
 ## 2. Bölüm: Türk Dilinin Tarihsel Gelişimi ve Kullanılan Alfabeler
 
-### Eski Türkçe dönemi hangi evrelere ayrılır ve bu evrelerin öne çıkan temel nitelikleri ile eserleri nelerdir?
+### Batı Türkçesinin tarihsel evreleri nelerdir ve Eski Oğuz Türkçesi dönemi hangi özellikleri taşır?
 
-Eski Türkçe dönemi milattan sonra 5 ile 10. yüzyıllar arasını kapsar ve Köktürk ile Uygur olmak üzere iki evreye ayrılır. Köktürk evresinde Tonyukuk, Köl Tigin ve Bilge Kağan adına dikilen Kök Türk yazıtları Türkçenin bilinen ilk hacimli yazılı belgeleridir. Uygur evresinde ise yerleşik yaşama geçilmesiyle Çin ve Tibet dillerinden çevrilen dini metinler ağırlık kazanmış, kağıtlara yazılan edebi ürünler ve kelime başı kafiye içeren şiirler bırakılmıştır.
+AÖF Türk Dili I 2. ünite kaynaklarına göre Batı Türkçesi; 13.-15. yüzyıllar arasında Eski Oğuz Türkçesi, 16.-20. yüzyıl başlarında Osmanlı Türkçesi ve sonrasında Çağdaş Türkiye Türkçesi olmak üzere üç evreye ayrılır [1]. Eski Oğuz Türkçesi döneminde Anadolu Selçukluları ve Beylikler devrinde yazılan eserler son derece sade ve yalın bir Türkçe taşımaktadır [1]. Bu dönemde yabancı kelimelere rağbet edilmemiş, Türkçe kurallara bağlı kalınmıştır [1].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 2 Konu Anlatımı 1](https://www.youtube.com/watch?v=7hP2uhDnBr4), [TÜRK DİLİ I - Ünite 2 Konu Anlatımı 2](https://www.youtube.com/watch?v=BnE7pVebxNs), [TÜRK DİLİ I - Ünite 2 Konu Anlatımı 3](https://www.youtube.com/watch?v=wx2H6EdWWwU)
+**Kaynaklar:** TÜRK DİLİ I - Kitap
 
-### Harf Devrimi sürecinde kurulan Dil Encümeni yeni alfabe için hangi temel esasları belirlemiştir?
+### Köktürk alfabesinin genel özellikleri nelerdir ve ses yapısı bakımından Türkçeye uygunluğu nasıl değerlendirilmektedir?
 
-1928 yılında kurulan Dil Encümeni komisyonu, kabul edilecek yeni Latin esaslı Türk alfabesi için dört ana esas belirlemiştir. Bu esaslar çift harflerin bulunmaması, işaretli harflere mümkün olduğunca az yer verilmesi, milli bir Türk alfabesi olması ve seslerin uluslararası değerlerinin değişmemesidir. Bu ilkeler doğrultusunda 1928 yılında çıkarılan kanunla yeni Türk alfabesi kabul edilmiştir.
+AÖF Türk Dili I ders kitabına göre Köktürk alfabesi Türkçenin bilinen ilk düzenli ve milli yazı sistemidir [1]. Alfabede 4 ayrı ünlü işareti bulunmakta olup bu işaretler kalın ve ince olmak üzere ikişer farklı ses değerini karşılar [2]. Bu yazı sistemi Türkçenin seslerini yazıya geçirebilme yeterliliği bakımından bugün kullanılan Latin alfabesi hariç tarih boyunca kullanılan tüm alfabelerden daha üstün ve yeterlidir [1].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 2 Konu Anlatımı 1](https://www.youtube.com/watch?v=7hP2uhDnBr4), [TÜRK DİLİ I - Ünite 2 Konu Anlatımı 2](https://www.youtube.com/watch?v=BnE7pVebxNs), [TÜRK DİLİ I - Ünite 2 Konu Anlatımı 3](https://www.youtube.com/watch?v=wx2H6EdWWwU)
+**Kaynaklar:** TÜRK DİLİ I - Kitap, [TÜRK DİLİ I - Ünite 2 Konu Anlatımı 2](https://www.youtube.com/watch?v=BnE7pVebxNs)
 
-### Mustafa Kemal Atatürk'ün direktif ve öncülüğünde Türk dili ile ilgili kurulan ilk iki kurum ve tarihleri nelerdir?
+### Orhun (Köktürk) Yazıtları kimler adına ne zaman dikilmiştir ve bu yazıtları çözen bilgin kimdir?
 
-Atatürk'ün direktifleriyle Fuat Köprülü tarafından 1924 yılında Türkiyat Enstitüsü kurulmuştur. Ardından Türk dilini incelemek ve özleştirmek amacıyla 1932 yılında Türk Dil Kurumu kurulmuş ve çalışmalarına başlamıştır. Bu kurumlar derleme ve tarama sözlükleri hazırlayarak Öztürkçeci hareketin ve Türk dilinin bilim dili olarak gelişmesinin temelini atmıştır.
+AÖF Türk Dili I ders kitabı 2. ünite verilerine göre granit taşlar üzerine yazılan Orhun Yazıtları sırasıyla Tonyukuk (725-726), Köl Tigin (732) ve Bilge Kağan (735) adına dikilmiştir [1]. Bengü taş olarak adlandırılan bu yazıtlar 1893 yılında Danimarkalı bilgin V. Thomsen tarafından okunmuş, ilk bilimsel yayın ise W. Radloff tarafından gerçekleştirilmiştir [1]. Yazıtlar Türk dilinin yapısı, tarihi ve devlet anlayışı hakkında eşsiz bilgiler sunmaktadır [1].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 2 Konu Anlatımı 1](https://www.youtube.com/watch?v=7hP2uhDnBr4), [TÜRK DİLİ I - Ünite 2 Konu Anlatımı 2](https://www.youtube.com/watch?v=BnE7pVebxNs), [TÜRK DİLİ I - Ünite 2 Konu Anlatımı 3](https://www.youtube.com/watch?v=wx2H6EdWWwU)
+**Kaynaklar:** TÜRK DİLİ I - Kitap
 
-### Orta Türkçe döneminin özellikleri nelerdir ve bu dönemde verilen temel eserler hangileridir?
+### Türk dilinin belgelerle izlenebilen yaşı kaç yıla dayanmaktadır ve Sümerce ile ilişkisi bağlamında kaynaklarda ne belirtilmiştir?
 
-Orta Türkçe dönemi, Karahanlı döneminde İslam'ın kabul edilmesiyle başlayan ve Karahanlı ile Harezm Türkçesi olarak ikiye ayrılan dönemdir. Karahanlı evresinde Kutadgu Bilig, Divanü Lugati't-Türk, Atabetü'l-Hakayık ve Divan-ı Hikmet gibi temel eserler verilmiştir. 13. yüzyıla kadar tek bir yazı diline sahip olan Türkçe, bu dönemden sonra Kuzey, Doğu ve Batı Türkçesi olmak üzere üç ayrı yazı diline ayrılmıştır.
+AÖF Türk Dili I ders kitabı 2. ünite kaynaklarına göre Türkçenin metinlerle izlenebilen yazılı tarihi Orhun Yazıtları ile yaklaşık 1350 yıllık bir geçmişe dayanmaktadır [1]. Ancak Osman Nedim Tuna'nın Sümer tabletleri üzerindeki çalışmaları sonucunda Sümerce ile Türkçe arasında 168 ortak söz tespit edilmiş ve dilin yaşı MÖ 4000'li yıllara götürülmüştür [1]. Konu anlatımı videolarında ise yazıyla takip edilemeyen dönemlerle birlikte Türkçenin yaşının günümüzden 7-8 bin yıl geriye gittiği ifade edilmektedir [2].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 2 Konu Anlatımı 1](https://www.youtube.com/watch?v=7hP2uhDnBr4), [TÜRK DİLİ I - Ünite 2 Konu Anlatımı 2](https://www.youtube.com/watch?v=BnE7pVebxNs), [TÜRK DİLİ I - Ünite 2 Konu Anlatımı 3](https://www.youtube.com/watch?v=wx2H6EdWWwU)
+**Kaynaklar:** TÜRK DİLİ I - Kitap, [TÜRK DİLİ I - Ünite 2 Konu Anlatımı 1](https://www.youtube.com/watch?v=7hP2uhDnBr4)
 
-### Soğd alfabesinin özellikleri nelerdir ve Uygur alfabesinin oluşumundaki rolü nedir?
+### Türk dilinin yazılı tarihsel dönemleri hangi evrelere ayrılmaktadır ve Eski Türkçe dönemi hangi iki alt dönemi kapsar?
 
-Soğd alfabesi 22 harften oluşan, sağdan sola yazılan ve Türklerin ticari sebeplerle kullandığı bir yazı sistemidir. Bu alfabe Türkçenin ses sistemini göstermede son derece yetersizdir. Uygurlar, Soğdlularla kurdukları ticari ilişkiler ile Maniheizm ve Budizm dinlerine yönelmeleri sonucunda Soğd yazı sistemini geliştirerek Uygur alfabesini oluşturmuşlardır.
+AÖF Türk Dili I dersi 2. ünite kaynaklarına göre Türkçenin yazıyla izlenebilen tarihsel dönemleri Hun Dönemi, Eski Türkçe, Orta Türkçe, Kuzey Türkçesi, Doğu (Çağatay) Türkçesi ve Batı (Eski Oğuz) Türkçesi olarak sıralanır [1]. MS 5.-10. yüzyılları kapsayan Eski Türkçe dönemi ise kendi içinde Köktürk ve Uygur dönemleri olmak üzere ikiye ayrılmaktadır [2]. Köktürkler ilk hacimli yazılı belgeleri bırakırken, Uygurlar yerleşik yaşama geçerek zengin bir yazılı edebiyat oluşturmuşlardır [2, 1].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 2 Konu Anlatımı 1](https://www.youtube.com/watch?v=7hP2uhDnBr4), [TÜRK DİLİ I - Ünite 2 Konu Anlatımı 2](https://www.youtube.com/watch?v=BnE7pVebxNs), [TÜRK DİLİ I - Ünite 2 Konu Anlatımı 3](https://www.youtube.com/watch?v=wx2H6EdWWwU)
+**Kaynaklar:** [TÜRK DİLİ I - Ünite 2 Konu Anlatımı 1](https://www.youtube.com/watch?v=7hP2uhDnBr4), TÜRK DİLİ I - Kitap
 
-### Türk dilinin yazıyla izlenebilen ilk dönemi hangisidir ve bu dönemde Türkçeye ait hangi izler bulunmaktadır?
+### Türkiye'de Harf Devrimi ne zaman gerçekleşmiştir ve kullanılan Latin alfabesinin Türkçenin ses yapısıyla ilişkisi hakkında kaynaklar ne belirtmektedir?
 
-Türk dilinin yazıyla izlenebilen ilk dönemi Hun dönemidir. Bu dönemde Türkçeye ait ilk izler Çin kaynaklarında görülmekte olup Çince söyleyişle kaydedilmiş iki cümle Türkçenin ilk cümle örneklerini oluşturur. Çin kaynaklarında belirlenen ve Hun dönemine ait olan sözcükler genellikle inanç, devlet, töre ve askerlik konularıyla ilgilidir.
+AÖF Türk Dili I 2. ünite kaynaklarına göre TBMM tarafından 1 Kasım 1928 tarihinde kabul edilen Harf Devrimi ile 1929 yılı başından itibaren Latin asıllı yeni Türk alfabesi uygulanmaya başlanmıştır [1]. Bu süreçte Latin harfleri doğrudan alınmamış, Türkçenin ses yapısına uygun olarak yeni harfler yapılmış ve yazıya Türk kimliği kazandırılmıştır [1]. Ders kitabına göre bugün kullandığımız alfabe, Türkçenin ses sistemine ve yapısına tarihte kullanılan 13 alfabe arasında en uygun olanıdır [1].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 2 Konu Anlatımı 1](https://www.youtube.com/watch?v=7hP2uhDnBr4), [TÜRK DİLİ I - Ünite 2 Konu Anlatımı 2](https://www.youtube.com/watch?v=BnE7pVebxNs), [TÜRK DİLİ I - Ünite 2 Konu Anlatımı 3](https://www.youtube.com/watch?v=wx2H6EdWWwU)
+**Kaynaklar:** TÜRK DİLİ I - Kitap
 
-### Türkiye Türkçesinin tarihsel gelişim evreleri hangi adlarla dönemlendirilir?
+### Türklerin tarih boyunca kullandıkları alfabeler hangileridir ve bu kadar çok alfabe değiştirilmesinin temel nedenleri nelerdir?
 
-Anadolu'da Oğuz Türkçesi temelinde 13. yüzyılda gelişmeye başlayan yazı dili günümüz Türkiye Türkçesini oluşturmuştur. Bu yazı dili tarihsel süreçte 15. yüzyılın ikinci yarısına kadar Eski Oğuz Türkçesi, 20. yüzyıl başlarına kadar Osmanlı Türkçesi ve günümüzü de kapsayan son süreçte ise Çağdaş Türkiye Türkçesi olarak dönemlendirilir. Osmanlı Türkçesi dönemi dili klasikleştirip ağırlaştırırken, 19. ve 20. yüzyıllardaki sadeleşme hareketleri Çağdaş Türkiye Türkçesine zemin hazırlamıştır.
+AÖF Türk Dili I 2. ünite kaynaklarına göre Türkler belgelerle izlenen yaklaşık 1350 yıllık süreçte toplam 13 farklı alfabe kullanmışlardır [1]. Bu alfabeler Köktürk, Soğd, Uygur, Mani, Brahmi, Tibet, Süryani, Arap, Grek, Ermeni, İbrani, Latin ve Kiril alfabeleridir [1]. Alfabe değişikliklerinin temel sebepleri arasında Türklerin geniş coğrafyalara yayılması, din ve kültür değişiklikleri ile siyasi egemenlik şartları gösterilmektedir [1, 2].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 2 Konu Anlatımı 1](https://www.youtube.com/watch?v=7hP2uhDnBr4), [TÜRK DİLİ I - Ünite 2 Konu Anlatımı 2](https://www.youtube.com/watch?v=BnE7pVebxNs), [TÜRK DİLİ I - Ünite 2 Konu Anlatımı 3](https://www.youtube.com/watch?v=wx2H6EdWWwU)
+**Kaynaklar:** TÜRK DİLİ I - Kitap, [TÜRK DİLİ I - Ünite 2 Konu Anlatımı 2](https://www.youtube.com/watch?v=BnE7pVebxNs)
 
-### Türklerin tarih boyunca kullandığı ilk milli alfabe hangisidir ve bu alfabenin temel özellikleri nelerdir?
+### Uygur alfabesinin kökeni nedir, hangi alanlarda kullanılmıştır ve Osmanlı sarayındaki yeri hakkında ne bilinmektedir?
 
-Türkçenin düzenli olarak yazıya geçirilmesini sağlayan ilk sistem Köktürk alfabesidir. Taş üzerine kazımaya elverişli olan bu sistemde genel olarak 4 ayrı ünlü işareti bulunmakta ve bu işaretler ince ile kalın olmak üzere iki farklı ses değerini karşılamaktadır. Harflerin bazen sesi bazen heceyi gösterdiği Köktürk alfabesinde, noktalama işareti olarak yalnızca sözcük ve sözcük öbeklerini ayırmada iki nokta kullanılır.
+AÖF Türk Dili I dersi 2. ünite kaynaklarına göre Uygur alfabesi Soğut yazı sisteminin geliştirilmesiyle oluşturulmuş 18 harfli bir alfabedir [1]. Taşlar yerine daha çok kağıt üzerine yazılan bu alfabe dini metinlerden hukuk belgelerine, astronomiden edebiyata kadar geniş bir alanda kullanılmıştır [1]. Fatih Sultan Mehmet ve II. Bayezid dönemlerinde Osmanlı sarayında da bilinen bu yazıyla Fatih'in Uzun Hasan'a yazdığı mektuplar günümüze ulaşmıştır [1].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 2 Konu Anlatımı 1](https://www.youtube.com/watch?v=7hP2uhDnBr4), [TÜRK DİLİ I - Ünite 2 Konu Anlatımı 2](https://www.youtube.com/watch?v=BnE7pVebxNs), [TÜRK DİLİ I - Ünite 2 Konu Anlatımı 3](https://www.youtube.com/watch?v=wx2H6EdWWwU)
+**Kaynaklar:** TÜRK DİLİ I - Kitap
 
-### Türklerin tarih boyunca çok sayıda farklı alfabe kullanmasının ana sebepleri nelerdir ve toplam kaç alfabe kullanılmıştır?
+### Yeni Lisan hareketi kimler tarafından başlatılmıştır, temel ilkeleri nelerdir ve Türk diline etkisi nasıl olmuştur?
 
-Türkler ilk yazılı metinlerden bu yana dillerinin yazımı için toplam 13 farklı alfabe kullanmışlardır. Bu çeşitliliğin en önemli sebebi Türklerin göçler ve fetihler nedeniyle çok geniş coğrafyalara yayılması ve hareketli hayat tarzlarıdır. Farklı halklarla karşılaşmaktan kaynaklanan din ve kültür değişiklikleri alfabe değişimlerinin ana nedenini oluşturmaktadır.
+AÖF Türk Dili I dersi 2. ünite kaynaklarına göre Yeni Lisan hareketi 1911 yılında Selanik'te çıkarılan Genç Kalemler dergisinde Ömer Seyfettin, Ali Canip Yöntem ve Ziya Gökalp tarafından başlatılmıştır [1]. Hareketin temel amacı İstanbul halkının konuşma dilini yazı diline esas almak ve Arapça-Farsça dil bilgisi kurallarını dilden atmaktır [1]. Bu çalışma Osmanlı Türkçesinin sonunu getirmiş ve Çağdaş Türkiye Türkçesinin kurulmasını sağlamıştır [1].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 2 Konu Anlatımı 1](https://www.youtube.com/watch?v=7hP2uhDnBr4), [TÜRK DİLİ I - Ünite 2 Konu Anlatımı 2](https://www.youtube.com/watch?v=BnE7pVebxNs), [TÜRK DİLİ I - Ünite 2 Konu Anlatımı 3](https://www.youtube.com/watch?v=wx2H6EdWWwU)
+**Kaynaklar:** TÜRK DİLİ I - Kitap
 
-### Yeni Lisan hareketi kimler tarafından başlatılmıştır ve temel prensipleri nelerdir?
+### Şemsettin Sami'nin Kamus-ı Türkî adlı eseri Türk dili çalışmaları açısından neden çığır açıcı bir niteliğe sahiptir?
 
-Yeni Lisan hareketi, Genç Kalemler dergisinde Ömer Seyfettin ve Ali Canip Yöntem başı çekilerek başlatılmış, ardından Ziya Gökalp'in katılımıyla güçlenmiştir. Bu hareketin temel prensipleri konuşma dilini yazı dilinde kullanmak, yabancı gramer unsurlarını dilden atmak ve milli bir dil ile edebiyat oluşturmaktır. Kısa sürede devrin aydınlarınca benimsenen bu hareket, yazı dilini sadeleştirerek Çağdaş Türkiye Türkçesinin oluşumunu sağlamıştır.
+AÖF Türk Dili I ders kitabına göre Şemsettin Sami'nin en büyük eseri olan Kamus-ı Türkî, bugüne kadar hazırlanmış en iyi Türkçe sözlüklerden biridir [1]. Kendisinden önceki yazarlar dil ve sözlük çalışmalarında 'Osmanî' tabirini kullanırken, Şemsettin Sami ilk kez 'Türkî' tanımını kullanarak milli bilincin gelişmesine öncülük etmiştir [1]. Bu tutum Türkçenin müstakil bir dil olarak kabul edilmesinde tarihi bir dönüm noktasıdır [1].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 2 Konu Anlatımı 1](https://www.youtube.com/watch?v=7hP2uhDnBr4), [TÜRK DİLİ I - Ünite 2 Konu Anlatımı 2](https://www.youtube.com/watch?v=BnE7pVebxNs), [TÜRK DİLİ I - Ünite 2 Konu Anlatımı 3](https://www.youtube.com/watch?v=wx2H6EdWWwU)
+**Kaynaklar:** TÜRK DİLİ I - Kitap
 
 ## 3. Bölüm: Türk Dilinin Ses Yapısı ve Ses Özellikleri
 
-### Dilde ses olaylarının meydana gelme nedenleri nelerdir?
+### Parçalar üstü ses birimleri nelerdir ve konuşma dilindeki işlevleri nasıl örneklendirilmektedir?
 
-Dilde kelime ve eklerde görülen ses değişikliklerine ses olayları denir ve dillerin canlı birer varlık olması değişim nedeni sayılır. Ses olaylarının sebepleri arasında tarihsel gelişmeler, nedensiz ön damaksıllaşmalar, dudak ünsüzlerinin yuvarlatıcı etkisi ve tüm dillerde ortak olan en az çaba yasası yer alır. Ayrıca yabancı dillerin etkisi ve ünsüz düşmesinde enerji kaybını telafi eden telafi uzunluğu da ses olaylarına yol açan etkenler arasındadır.
+AÖF Türk Dili I ders kitabı 3. ünitesi ve ders videolarına göre parçalar üstü ses birimleri ünlüler ve ünsüzlerden ayrı düşünülemeyen vurgu, durak ve tonlama gibi müzikal ses ögeleridir [1, 2]. Vurgunun değişmesi 'bölme' (eylem) ve 'BÖLme' (matematik terimi) örneklerinde olduğu gibi sözcük türünü veya anlamını değiştirebilir [2]. Tonlama bir cümlenin soru mu yoksa bildirim cümlesi mi olduğunu belirlerken, durağın doğru yerde yapılması 'Yeşil / gözlere iyi gelir' ile 'Yeşil gözlere / iyi gelir' örneklerindeki gibi iletiyi berraklaştırır [2].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 3 Konu Anlatımı 1](https://www.youtube.com/watch?v=TsVy__4JyZw), [TÜRK DİLİ I - Ünite 3 Konu Anlatımı 2](https://www.youtube.com/watch?v=wSiBKUm1RiU), TÜRK DİLİ I - Ünite 3 Konu Anlatımı 3 (Türkçe altyazı metni)
+**Kaynaklar:** TÜRK DİLİ I - Ünite 3 Konu Anlatımı 3 (Türkçe altyazı metni), TÜRK DİLİ I - Kitap
 
-### Konuşma sesleri insan vücudunda nasıl üretilir ve ağız ile geniz sesleri arasındaki temel fark nedir?
+### Ses bilgisi (fonetik) bilimi nedir ve konuşma seslerinin üretimi ile algılanması hangi üç temel alanda incelenmektedir?
 
-Ünite kaynaklarına göre konuşma sesleri, akciğerlerden diyafram ve göğüs kaslarının itmesiyle pompalanan havanın gırtlaktaki ses tellerinden ve ses yolundan geçmesiyle üretilir. Havanın ağız boşluğunda alt çene, üst çene, dil, dişler ve damak aracılığıyla boğumlanmasıyla ağız sesleri oluşur. Geniz boşluğuna gönderilen hava ile geniz (burun) sesleri oluşur; Türkçede m, n ve nazal n dışındaki tüm sesler ağız sesleridir.
+AÖF Türk Dili I ders kitabı 3. üniteye ve video altyazılarına göre ses bilgisi, konuşma seslerini ve özelliklerini inceleyen bilim dalıdır [1, 2]. Konuşma seslerinin üretimi ve algılanması; konuşurların sesleri nasıl ürettiğini inceleyen söyleyiş ses bilgisi, seslerin havada nasıl yol aldığını araştıran akustik ses bilgisi ve seslerin nasıl algılandığını ele alan işitsel ses bilgisi olmak üzere üç temel alanda incelenmektedir [2].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 3 Konu Anlatımı 1](https://www.youtube.com/watch?v=TsVy__4JyZw), [TÜRK DİLİ I - Ünite 3 Konu Anlatımı 2](https://www.youtube.com/watch?v=wSiBKUm1RiU), TÜRK DİLİ I - Ünite 3 Konu Anlatımı 3 (Türkçe altyazı metni)
+**Kaynaklar:** TÜRK DİLİ I - Kitap, [TÜRK DİLİ I - Ünite 3 Konu Anlatımı 1](https://www.youtube.com/watch?v=TsVy__4JyZw)
 
-### Parçalar üstü ses birimleri nelerdir ve anlatımdaki rolleri nasıl açıklanmaktadır?
+### Türkçe kökenli sözcüklerde görülen artlık-önlük (kalınlık-incelik) uyumu kuralı nedir ve bu kural sözcük türetiminde nasıl işler?
 
-Ünite kaynaklarına göre dilde ünlü, ünsüz ve hece gibi parçaların yanında vurgu, durak ve tonlama gibi parçalar üstü ses birimleri yer almaktadır. Vurgu hece veya sözcüklerin daha baskılı söylenmesidir; örneğin emir kipinde bölme kelimesinde vurgu ilk hecedeyken, matematik teriminde son hecededir. Durakların doğru yapılması anlamı berraklaştırır; Yeşil / gözlere iyi gelir cümlesinde durak yeşil sözcüğünü özne yaparken, duraksız söyleyiş onu yeşil gözler şeklinde sıfata dönüştürmektedir.
+AÖF Türk Dili I ders kitabının 3. ünitesine göre artlık-önlük uyumu, sözcüğün kök hecesindeki ünlünün niteliğinin sonraki hecelerdeki ünlünün de art veya ön olmasını belirlemesidir [1]. Örneğin 'böl-ge-le-ri-miz-den' sözcüğünde ilk hecedeki ön ünlü nedeniyle sonraki ünlüler ön kalırken, 'baş-kan-la-rı-mız-dan' örneğinde kökteki art ünlü sebebiyle gelen tüm eklerin ünlüleri art olur [1].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 3 Konu Anlatımı 1](https://www.youtube.com/watch?v=TsVy__4JyZw), [TÜRK DİLİ I - Ünite 3 Konu Anlatımı 2](https://www.youtube.com/watch?v=wSiBKUm1RiU), TÜRK DİLİ I - Ünite 3 Konu Anlatımı 3 (Türkçe altyazı metni)
+**Kaynaklar:** TÜRK DİLİ I - Kitap
 
-### Ses bilgisi (fonetik) nedir ve konuşma seslerinin üretimi ile algılanmasını araştıran alt dallar hangileridir?
+### Türkçe kökenli sözcüklerin hece yapısı ve bir sözcük hecesinde bulunabilecek azami ses sayısı kaynaklara göre nasıldır?
 
-Açıköğretim Fakültesi Türk Dili I dersi 3. ünite kaynaklarına göre ses bilgisi, konuşma seslerini özellikleri, türleri, sözcüklerdeki sıralanışları ve uğradıkları değişmeler açısından araştıran dil bilgisi dalıdır. Konuşma seslerinin üretimi ve algılanması üç alt dalda incelenir. Söyleyiş ses bilgisi seslerin nasıl üretildiğiyle, akustik ses bilgisi seslerin havadaki yoluyla, işitsel ses bilgisi ise dinleyenlerin sesleri nasıl algıladığıyla ilgilenir.
+AÖF Türk Dili I ders kitabı 3. ünitesine göre Türkçe kökenli sözcüklerde V, CV, VC, CVC, VCC ve CVCC olmak üzere altı çeşit hece türü bulunur ve bir hecede en fazla dört ses yer alabilir [1]. Türkçe sözcük köklerinde veya hece başında çift ünsüz bulunmadığı gibi, hece sonunda da ancak belirli ünsüz çiftleri yer alabilir [1]. Batı dillerinden kopyalanan 'stres', 'fren', 'kontak' gibi sözcüklerdeki hece türleri Türkçe hece yapısına aykırılık oluşturduğu için söyleyiş veya yazımda ses türemesi ya da düşmesi meydana gelir [1].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 3 Konu Anlatımı 1](https://www.youtube.com/watch?v=TsVy__4JyZw), [TÜRK DİLİ I - Ünite 3 Konu Anlatımı 2](https://www.youtube.com/watch?v=wSiBKUm1RiU), TÜRK DİLİ I - Ünite 3 Konu Anlatımı 3 (Türkçe altyazı metni)
+**Kaynaklar:** TÜRK DİLİ I - Kitap
 
-### Türkçe kökenli sözcüklerde söz başında, ortasında ve sonunda bulunmayan sesler ile ilgili kurallar nelerdir?
+### Türkçede birincil uzun ünlü bulunup bulunmadığı ve alıntı sözcüklerdeki uzun ünlülerin hece yapısına göre değişimi kaynaklarda nasıl açıklanmaktadır?
 
-Ünite kaynaklarına göre Türkçe kökenli kelimelerde j sesi bulunmaz, yansımalar hariç bu ses Farsça ve Fransızca alıntılarda geçer. Türkçe kökenli sözcüklerin başında kural olarak c, f, ğ, h, j, l, m, n, p, r, ş, v ünsüzleri yer almaz; söz diziminde ise ilk hece dışında o ve ö ünlüleri bulunmaz. Söz sonunda ise b, c, d, g, ğ ünsüzleri bulunmaz, Arapça ve Farsçadan alınan kelimeler de genelde bu kurala uyarlanmıştır.
+AÖF Türk Dili I ders kitabının 3. ünitesine göre Türkçe kökenli sözcüklerde birincil uzun ünlü bulunmamaktadır [1]. Arapça, Farsça ve Batı dillerinden kopyalanan 'hesap', 'hayat' gibi sözcüklerdeki uzun ünlüler tek başına söylenirken kısalabilse de, ünlüyle başlayan bir ek aldıklarında açık hecede kalarak 'hesāb-ı', 'hayāt-ı' örneklerindeki gibi birincil uzun biçimlerine dönerler [1].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 3 Konu Anlatımı 1](https://www.youtube.com/watch?v=TsVy__4JyZw), [TÜRK DİLİ I - Ünite 3 Konu Anlatımı 2](https://www.youtube.com/watch?v=wSiBKUm1RiU), TÜRK DİLİ I - Ünite 3 Konu Anlatımı 3 (Türkçe altyazı metni)
+**Kaynaklar:** TÜRK DİLİ I - Kitap
 
-### Türkçede hece yapısı nasıldır ve bir hecede en fazla kaç ses yer alabilir?
+### Türkçenin ses yapısı ve kurallarıyla ilgili olarak ders kaynaklarında yer almayan veya kapsanmayan hususlar nelerdir?
 
-Ünite kaynaklarına göre Türkçede 6 çeşit hece yapısı bulunur ve bir hecede en fazla 4 ses yer alabilir. Kelime kökünde veya hece sonunda üç ünsüz yan yana bulunmaz; spor, kontur gibi yapılar yabancı kaynaklı kelimelerdir. Söz başında çift ünsüz barındıran yabancı kelimeler dile girerken söyleyişte veya yazıda araya ı veya i ünlüleri türeyerek Türkçenin hece yapısına uyarlanır.
+AÖF Türk Dili I ders kitabı 3. ünitesinde ve video kaynaklarında Türkçedeki tüm ses olaylarının ve istisnaların eksiksiz bir listesi verilmemiş, yalnızca temel ilkeler ve karakteristik örnekler açıklanmıştır [1]. Ayrıca parçalar üstü ses birimlerinin fiziksel frekans ölçümleri veya akustik analiz detayları ders materyalinde kapsanmadığı için kaynaklarda bulunmadığı açıkça ifade edilmektedir [2, 1].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 3 Konu Anlatımı 1](https://www.youtube.com/watch?v=TsVy__4JyZw), [TÜRK DİLİ I - Ünite 3 Konu Anlatımı 2](https://www.youtube.com/watch?v=wSiBKUm1RiU), TÜRK DİLİ I - Ünite 3 Konu Anlatımı 3 (Türkçe altyazı metni)
+**Kaynaklar:** TÜRK DİLİ I - Kitap, [TÜRK DİLİ I - Ünite 3 Konu Anlatımı 1](https://www.youtube.com/watch?v=TsVy__4JyZw)
 
-### Türkçede ünlülerde ve ünsüzlerde görülen temel ses olayları nelerdir?
+### Türkçenin ses yapısında 'en az çaba yasası' ne anlama gelmektedir ve ses olaylarına etkisi nasıl açıklanmaktadır?
 
-Ünlülerde ünlü düşmesi, ünlü daralması, ünlü türemesi, ünlü genişlemesi, ön damaksıllaşma, ünlü yuvarlaklaşması, ünlü düzleşmesi ve ünlü birleşmesi gibi olaylar gerçekleşir. Ünsüzlerde ise ünsüz düşmesi, ünsüz türemesi, göçüşme, ötümlüleşme, ötümsüzleşme, ünsüz benzeşmesi, ünsüz aykırılaşması, ünsüz ikizleşmesi ve süreklileşme görülür. Yabancı sözcüklerdeki çift ünsüzlerin tekleşmesi de ünsüz ses olaylarına örnektir.
+AÖF Türk Dili I ders kitabı ve ders videolarına göre en az çaba yasası, insanların konuşma sırasında sözcükleri söylerken mümkün olduğunca az enerji harcama eğilimidir [1, 2]. Ötümsüz ünsüzlerin söylenmesi ötümlülere göre daha çok enerji gerektirdiği gibi, Türkçe ses yapısına aykırı olan yabancı sözcüklerdeki ünsüz çiftleri arasına ünlü türetilmesi (filim, fikir) de bu yasayla açıklanır [1]. Konuşma dilinde r, h ve ğ gibi söyleyişi zor seslerin düşme eğilimi göstermesi de en az çaba yasasının bir sonucudur [1].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 3 Konu Anlatımı 1](https://www.youtube.com/watch?v=TsVy__4JyZw), [TÜRK DİLİ I - Ünite 3 Konu Anlatımı 2](https://www.youtube.com/watch?v=wSiBKUm1RiU), TÜRK DİLİ I - Ünite 3 Konu Anlatımı 3 (Türkçe altyazı metni)
+**Kaynaklar:** TÜRK DİLİ I - Kitap, TÜRK DİLİ I - Ünite 3 Konu Anlatımı 3 (Türkçe altyazı metni)
 
-### Türkçedeki ünlü sesler hangi temel ölçütlere göre sınıflandırılır ve Türkçe kökenli sözcüklerde uzun ünlü bulunur mu?
+### Ölçünlü Türkçede dudak uyumu (düzlük-yuvarlaklık uyumu) kuralları nelerdir ve hangi ünlüler ilk heceden sonra yer alamaz?
 
-Ünite kaynaklarına göre Türkçede bulunan 8 ünlü ses önlük-artlık, darlık-genişlik, düzlük-yuvarlaklık ve uzunluk-kısalık ölçütlerine göre sınıflandırılır. Türkçe kökenli sözcüklerde birincil uzun ünlü bulunmaz; uzun ünlüler Arapça, Farsça, Fransızca ve İngilizce gibi dillerden kopyalanan sözcüklerde görülür. Bu alıntı sözcüklerdeki uzun ünlüler yalın halde belirgin olmasa da hayatım örneğindeki gibi ünlüyle başlayan ek aldığında açık hece vasıtasıyla ortaya çıkar.
+AÖF Türk Dili I ders kitabı 3. ünite kaynaklarına göre dudak uyumunda, düz ünlülerden (a, e, ı, i) sonra düz ünlüler; yuvarlak ünlülerden (o, ö, u, ü) sonra ise dar-yuvarlak (u, ü) veya düz-geniş (a, e) ünlüler gelebilir [1]. Türkçe kökenli sözcüklerde ilk hece dışında yuvarlak-geniş 'o' ve 'ö' ünlüleri kesinlikle yer almaz [1]. Ayrıca 'çamur', 'kabuk', 'yağmur' gibi sözcüklerdeki b, m, v dudak ünsüzlerinin yuvarlaklaştırıcı etkisi dudak uyumu istisnalarına yol açar [1, 2].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 3 Konu Anlatımı 1](https://www.youtube.com/watch?v=TsVy__4JyZw), [TÜRK DİLİ I - Ünite 3 Konu Anlatımı 2](https://www.youtube.com/watch?v=wSiBKUm1RiU), TÜRK DİLİ I - Ünite 3 Konu Anlatımı 3 (Türkçe altyazı metni)
+**Kaynaklar:** TÜRK DİLİ I - Kitap, TÜRK DİLİ I - Ünite 3 Konu Anlatımı 3 (Türkçe altyazı metni)
 
-### Türkçedeki ünlü uyumları nelerdir ve Türkçe kelimelerde ünlü çatışması nasıl önlenir?
+### Ötümsüzleşme (ünsüz sertleşmesi) nedir ve eklenme süreçlerinde nasıl ortaya çıkmaktadır?
 
-Türkçede ünlüler arasında önlük-artlık (büyük ünlü) uyumu ve dudak (küçük ünlü) uyumu olmak üzere iki temel kural geçerlidir. Önlük-artlık uyumunda art ünlüden sonra art ünlü, ön ünlüden sonra ön ünlü gelir; dudak uyumunda ise düz ünlüden sonra düz, yuvarlak ünlüden sonra dar yuvarlak veya düz geniş ünlü gelebilir. Türkçe kelimelerde iki ünlü yan yana gelmediğinden, ünlüyle biten sözcüğe ünlüyle başlayan ek geldiğinde ünlü çatışmasını önlemek için araya y bağlama ünsüzü girer.
+AÖF Türk Dili I ders kitabının 3. ünitesine göre ötümsüzleşme, ötümlü ünsüzlerin çeşitli seslik nedenlerle ötümsüz ünsüzlere gelişmesidir [1]. Türkçede ötümsüzleşme genellikle eklemelerde son seste ve ek başında yer alan ünsüzlerin benzeşmesiyle görülür (tüp-cü > tüp-çü, sabah-dan > sabah-tan, at-dı > at-tı) [1]. Bu ses olayı 'meçhul' ve 'tespit' örneklerinde olduğu gibi yabancı kökenli sözcüklerin kök ve gövdelerinde de ortaya çıkabilmektedir [1].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 3 Konu Anlatımı 1](https://www.youtube.com/watch?v=TsVy__4JyZw), [TÜRK DİLİ I - Ünite 3 Konu Anlatımı 2](https://www.youtube.com/watch?v=wSiBKUm1RiU), TÜRK DİLİ I - Ünite 3 Konu Anlatımı 3 (Türkçe altyazı metni)
+**Kaynaklar:** TÜRK DİLİ I - Kitap
 
-### Ölçünlü Türkçede ünsüz sesler hangi dört temel ölçüte göre sınıflandırılır?
+### Ünsüz ikizleşmesi ve tekleşmesi ses olayları nedir, Türkçe kökenli ve yabancı sözcüklerde nasıl gerçekleşir?
 
-Türk Dili I dersi 3. ünite kaynaklarına göre alfabede 21 ünsüz harf gösterilse de konuşma dilindeki ünsüz sayısı daha fazladır. Ünsüzler oluşum yerlerine göre, ses tellerini titreştirip titreştirmemelerine göre ötümlü veya ötümsüz, hava akımının durumına göre sürekli veya süreksiz ve hava akımının çıktığı yere göre ağız veya geniz ünsüzü olarak sınıflandırılır. Örneğin b, p, m çift dudak ünsüzleriyken, m, n ve nazal n dışındaki tüm ünsüzler ağız ünsüzüdür.
+AÖF Türk Dili I ders kitabı 3. ünite verilerine göre ünsüz ikizleşmesi, sözcük kökündeki bir ünsüzün vurgu veya tarihsel gelişimle iki kez yan yana gelmesidir (ana > anne, elig > elli) [1, 2]. Ünsüz tekleşmesi ise Arapça kökenli sözcüklerdeki özgün ikiz ünsüzlerin Türkçe kopyalanırken düşmesidir (edebīyyāt > edebiyat) [2, 1]. Ancak 'had', 'his' gibi tek heceli alıntı sözcükler ünlüyle başlayan ek aldıklarında 'hadd-i', 'hiss-i' biçiminde kökündeki ikiz ünsüze geri dönerler [1].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 3 Konu Anlatımı 1](https://www.youtube.com/watch?v=TsVy__4JyZw), [TÜRK DİLİ I - Ünite 3 Konu Anlatımı 2](https://www.youtube.com/watch?v=wSiBKUm1RiU), TÜRK DİLİ I - Ünite 3 Konu Anlatımı 3 (Türkçe altyazı metni)
+**Kaynaklar:** TÜRK DİLİ I - Kitap, TÜRK DİLİ I - Ünite 3 Konu Anlatımı 3 (Türkçe altyazı metni)
 
 ## 4. Bölüm: Biçim Bilgisi, Ekler ve Sözcük Türleri
 
-### Ad çekim ekleri hangi gruplara ayrılır ve cümlede ne tür işlevler üstlenir?
+### Biçim bilgisi (morfoloji) kavramı ilk kez ne zaman ve hangi alanda kullanılmıştır, dil bilgisindeki inceleme alanı nedir?
 
-Ad çekim ekleri ad soylu sözcüklere eklenerek durum, iyelik, çoğul, soru ve aitlik ilişkileri kuran görevsel bağımlı biçim birimlerdir. Sözcüklerin türünü veya anlamını değiştirmeksizin durum ekleri, iyelik ekleri, çoğul eki, soru eki ve aitlik eki vasıtasıyla cümlede geçici ilişkiler sağlar. Ayrıca üçüncü kişi iyelik eki ile durum ekleri arasına zamir n'si adı verilen bir ses girer.
+AÖF Türk Dili I ders kitabı 4. ünite kaynaklarına göre morfoloji terimi ilk kez XIX. yüzyılda botanik terimi olarak kullanılmıştır [1]. Dil bilimde ve dil bilgisinde ise biçim bilgisi, çekimli biçimlerin, sözcük türlerinin ve sözcük üretiminin incelendiği çalışma alanıdır [1]. Ders kitabında morfoloji çalışma alanının Türkçede biçim bilim, şekil bilgisi, kelime bilgisi veya yapı bilgisi gibi farklı terimlerle de adlandırıldığı belirtilmektedir [1].
 
-**Kaynaklar:** TÜRK DİLİ I - Ünite 4 Konu Anlatımı 1 (Türkçe altyazı metni), TÜRK DİLİ I - Ünite 4 Konu Anlatımı 2 (Türkçe altyazı metni), TÜRK DİLİ I - Ünite 4 Konu Anlatımı 3 (Türkçe altyazı metni)
+**Kaynaklar:** TÜRK DİLİ I - Kitap
 
-### Anlam bakımından sözcük türleri nasıl sınıflandırılır ve yerlileştirme ne anlama gelir?
+### Doğan Aksan'a göre Türkçenin eklemeli yapısının anlatım gücü bükümlü dillerle karşılaştırıldığında kaynaklarda hangi örnekle açıklanmıştır?
 
-Sözcükler anlam bakımından temel anlam, yan anlam, mecaz anlam, soyut anlam, terim, argo, anlam aktarması ve çok anlamlılık olarak sınıflandırılır. Temel anlam bir sözcüğün ilk ve asıl kavramıyken, yan anlam bununla ilişkili yeni kavramı gösterir. Yerlileştirme ise halkın anlamını bilmediği yabancı bir sözcüğü kendi dilinin sözcüklerine benzetmesi olayıdır; örneğin İstanbul kelimesinin 'İslam' ve 'bol' sözcükleriyle açıklanması bu duruma örnektir.
+AÖF Türk Dili I ders kitabı 4. ünite kaynaklarına göre Doğan Aksan 'Türkçenin Gücü' adlı eserinde Türkçenin eklemeli yapısının sınırsız bir ifade kıvraklığı sağladığını belirtmektedir [1]. Aksan, Türkçedeki tek bir sözcükten oluşan 'yazmışmışım' çekimli eyleminin Almancaya eksiksiz çevrilmesi için 'ich soll, wie es heisst, geschrieben haben' biçiminde altı ayrı ögenin gerektiğine dikkat çekmiştir [1]. Ders kitabında Türkçedeki sözcük türetme ve çekim kapasitesinin eksiksiz tüm diller arası karşılaştırma listesi bulunmadığı için kaynaklarda verilmeyen diğer dillerin ayrıntıları kapsanmamaktadır [1].
 
-**Kaynaklar:** TÜRK DİLİ I - Ünite 4 Konu Anlatımı 1 (Türkçe altyazı metni), TÜRK DİLİ I - Ünite 4 Konu Anlatımı 2 (Türkçe altyazı metni), TÜRK DİLİ I - Ünite 4 Konu Anlatımı 3 (Türkçe altyazı metni)
+**Kaynaklar:** TÜRK DİLİ I - Kitap
 
-### Biçim bilgisinde kök, gövde ve taban kavramları nasıl tanımlanır ve aralarındaki ilişki nedir?
+### Eylemsi (fiilimsi) nedir, geleneksel dil bilgisinde ve ders kaynaklarında nasıl tanımlanmaktadır?
 
-Ünite 4 kaynaklarında kök, bir sözcüğün daha küçük anlamlı birimlere bölünemeyen temel hali olarak tanımlanır ve tek kökten oluşan yapılara basit gövde denir. Herhangi bir kökten yapım ekleriyle türetilmiş yapılara ise gövde veya türemiş sözcük adı verilir. Taban ise ekin getirildiği yapıdır; örneğin 'gözlük' sözcüğünün tabanı 'göz' kökü iken, 'gözlükçü' sözcüğünün tabanı türemiş bir sözcük olan 'gözlük' gövdesidir.
+AÖF Türk Dili I ders kitabı 4. ünite kaynaklarına göre eylemsiler, fiil kök ve gövdelerinden belirli eklerle türetilen, şahıs ekleri almayıp yargı bildirmeyen bitmemiş fiillerdir [1]. Cümle içinde ad, sıfat veya zarf görevinde kullanılan eylemsiler isim-fiil, sıfat-fiil ve zarf-fiil olmak üzere üçe ayrılır [1]. Ders kitabında yer alan görüşe göre eylemsili öbekler yan cümle oluşturmayıp isim, sıfat veya zarf öbeği olarak kabul edilmektedir [1].
 
-**Kaynaklar:** TÜRK DİLİ I - Ünite 4 Konu Anlatımı 1 (Türkçe altyazı metni), TÜRK DİLİ I - Ünite 4 Konu Anlatımı 2 (Türkçe altyazı metni), TÜRK DİLİ I - Ünite 4 Konu Anlatımı 3 (Türkçe altyazı metni)
+**Kaynaklar:** TÜRK DİLİ I - Kitap
 
-### Biçim birim nedir, bağımsız ve bağımlı biçim birimler arasındaki fark nasıldır?
+### Geleneksel dil bilgisindeki sözcük ve ek kavramlarını kapsayan biçim birim (morfem) nedir, bağımsız ve bağımlı biçim birimler nasıl tanımlanır?
 
-Ünite 4 kaynaklarına göre biçim birim, daha küçük birimlere ayrılamayan, ses ve yapı yönünden anlamlı en küçük birimdir. 'Çocuklar eve gitti' cümlesindeki 'çocuk', 'ev' ve 'git-' birimleri tek başlarına kullanılabildikleri için bağımsız biçim birimlerdir. Buna karşın '-lar', '-e' ve '-ti' birimleri tek başlarına kullanılamadıkları için bağımlı biçim birim olarak tanımlanır.
+AÖF Türk Dili I ders kitabı 4. ünite kaynaklarına göre biçim birim, daha küçük birimlere ayrılamayan ses ve yapı yönünden anlamlı en küçük ögedir [1]. Tek başlarına kullanılabilen kök durumundaki yapılar bağımsız biçim birim, tek başlarına kullanılamayıp görev yapabilmek için bağımsız birimlere ihtiyaç duyan ekler ise bağımlı biçim birimdir [1]. Örneğin 'kızlar eve gitti' cümlesindeki 'kız, ev, git' bağımsız biçim birimlerken '-lar, -e, -ti' ekleri bağımlı biçim birimlerdir [1].
 
-**Kaynaklar:** TÜRK DİLİ I - Ünite 4 Konu Anlatımı 1 (Türkçe altyazı metni), TÜRK DİLİ I - Ünite 4 Konu Anlatımı 2 (Türkçe altyazı metni), TÜRK DİLİ I - Ünite 4 Konu Anlatımı 3 (Türkçe altyazı metni)
+**Kaynaklar:** TÜRK DİLİ I - Kitap
 
-### Eylem çekiminde tarz nedir ve Türkçede kaç farklı tarz bulunmaktadır?
+### Kök, gövde ve taban kavramları arasındaki farklar nelerdir ve bir sözcükte kök ile taban aynı şey midir?
 
-Ünite 4 kaynaklarına göre tarz, eylemde hareket noktasının konuşanın konuştuğu andan bir başka zamana aktarılmasıyla ortaya çıkan bir çekim kategorisidir. Tarz, yükleme eklenen i- eyleminin geçmiş zamanlarda ve şart kipinde çekimlenmesiyle kurulur. Türkçede bildirme, öykü, rivayet ve şart olmak üzere dört temel tarz bulunmaktadır.
+AÖF Türk Dili I ders kitabı 4. ünite kaynaklarına göre kök, kendinden daha küçük anlamlı parçalara ayrılamayan sözlüksel birimdir [1]. Gövde ise bir köke en az bir yapım eki getirilmesiyle oluşan türemiş sözcük yapısıdır [1]. Taban ise eklerin getirildiği yalın sözcük olup kök olabileceği gibi türemiş bir gövde de olabilir [1, 2]. Sözcükte kök ile taban aynı kavramlar değildir; nitekim 'gözlükçü' sözcüğünün kökü 'göz' iken 'çü' ekinin eklendiği taban 'gözlük' sözcüğüdür [2].
 
-**Kaynaklar:** TÜRK DİLİ I - Ünite 4 Konu Anlatımı 1 (Türkçe altyazı metni), TÜRK DİLİ I - Ünite 4 Konu Anlatımı 2 (Türkçe altyazı metni), TÜRK DİLİ I - Ünite 4 Konu Anlatımı 3 (Türkçe altyazı metni)
+**Kaynaklar:** TÜRK DİLİ I - Kitap, TÜRK DİLİ I - Ünite 4 Konu Anlatımı 1 (Türkçe altyazı metni)
 
-### Eylemden eylem yapım ekleriyle sağlanan çatı görünümleri nelerdir?
+### Sözcük yapımı yollarından biri olan 'örnekseme' ile 'karma' yöntemleri ne anlama gelir?
 
-Ünite 4 kaynaklarına göre eylemden eylem yapım ekleri özne ve nesnenin yüklemle ilişkisini düzenleyen çatı görünümlerini oluşturur. Bu çatılar etken, edilgen, dönüşlü, işteş ve ettirgen çatılardır. Örneğin 'boyadı' etken çatıdayken, 'boyandı' edilgen veya dönüşlü çatı görünümündedir.
+AÖF Türk Dili I ders kitabı 4. üniteye ve 4. ünite altyazı metnine göre örnekseme, yabancı sözcüklerin model alınarak yerli biçim birimlerle yeni sözcük üretilmesidir [1, 2]. Örneğin Fransızca 'école' model alınarak 'okul' kelimesinin türetilmesi örneksemedir [2]. Karma yöntemi ise iki sözcüğün hece veya parçalarının birleştirilmesiyle yeni sözcük oluşturulmasıdır [1]. 'Araştırma' ve 'geliştirme' parçalarının birleşimiyle oluşan 'arge' karma yönteme örnektir [1].
 
-**Kaynaklar:** TÜRK DİLİ I - Ünite 4 Konu Anlatımı 1 (Türkçe altyazı metni), TÜRK DİLİ I - Ünite 4 Konu Anlatımı 2 (Türkçe altyazı metni), TÜRK DİLİ I - Ünite 4 Konu Anlatımı 3 (Türkçe altyazı metni)
+**Kaynaklar:** TÜRK DİLİ I - Kitap, TÜRK DİLİ I - Ünite 4 Konu Anlatımı 3 (Türkçe altyazı metni)
 
-### Eylemsi (fiilimsi) nedir ve Türkçe biçim bilgisinde kaç farklı eylemsi türü bulunur?
+### Tarihî süreçte işlevini yitirmiş 'fosil biçim birim' ve tek bir kelimede görülen 'tek örnek' nedir?
 
-Ünite 4 kaynaklarına göre eylemsiler, eylemleri geçici olarak ad, sıfat ve zarf yapan, yargı bildirmeyen ve eylem özelliklerini koruyan sözcüklerdir. Türkçede zarf fiil, sıfat fiil ve isim fiil olmak üzere üç tür eylemsi bulunmaktadır. Zarf fiiller eylemleri zarflaştırıp birleşik eylem kurarken, sıfat fiiller zaman anlamı taşır, isim fiiller ise fiillerin adlaşmış halidir.
+AÖF Türk Dili I ders kitabı 4. ünite kaynaklarına göre dil bilgisel işlevini yitirip yalnızca birkaç kalıplaşmış kelimede kalan üretimsiz eklere fosil biçim birim adı verilir [1]. Örneğin 'altmış' ve 'yetmiş' sözcüklerindeki '-mIş' eki ile 'odun' sözcüğündeki '-n' bağımlı birimi fosilleşmiş eklerdendir [1]. Yalnızca bir tek sözcükte bulunan eklere ise tek örnek denir [1]. Ders kitabında 'katmer' sözcüğündeki '-mer' eki ölçünlü dilde başka bir sözcükte görülmeyen tek örnek eke temsilci gösterilmiştir [1].
 
-**Kaynaklar:** TÜRK DİLİ I - Ünite 4 Konu Anlatımı 1 (Türkçe altyazı metni), TÜRK DİLİ I - Ünite 4 Konu Anlatımı 2 (Türkçe altyazı metni), TÜRK DİLİ I - Ünite 4 Konu Anlatımı 3 (Türkçe altyazı metni)
+**Kaynaklar:** TÜRK DİLİ I - Kitap
 
-### Tür ve görev bakımından sözcükler nasıl gruplandırılır ve Türkçede adlar ile zamirlerin dikkate değer özellikleri nelerdir?
+### Türkçede eylem çekimindeki 'tarz' kategorisi nedir, hangi ek eylem yapılarıyla oluşur ve dört tarz nedir?
 
-Ünite 4 kaynaklarına göre sözcükler tür ve görev bakımından adlar, sıfatlar, zarflar, zamirler ve edatlar olarak sınıflandırılır. Türkçe kökenli adlarda eril-dişil karşıtlığı bulunmaz ve cinsiyet ayrımlı sözcükler başka dillerden kopyalanmıştır. Ayrıca kaynaklarda zamirlerin, Türkçede başka dillerden kopyası olmayan tek sözcük türü olduğu açıkça vurgulanmaktadır.
+AÖF Türk Dili I ders kitabı 4. ünite kaynaklarına göre tarz, eylemde hareket noktasının konuşma anından başka bir zamana aktarılmasıyla ortaya çıkan çekim kategorisidir [1]. Yükleme eklenen 'i-' eyleminin geçmiş zamanlarda ve şart kipinde çekimlenmesiyle oluşmaktadır [1]. Türkçede bildirme, öykü, rivayet ve şart olmak üzere dört tarz bulunmaktadır [1]. Örneğin 'gelmiştik' eyleminde '-miş' zaman, '-ti' ise öykü tarzı ekidir [1].
 
-**Kaynaklar:** TÜRK DİLİ I - Ünite 4 Konu Anlatımı 1 (Türkçe altyazı metni), TÜRK DİLİ I - Ünite 4 Konu Anlatımı 2 (Türkçe altyazı metni), TÜRK DİLİ I - Ünite 4 Konu Anlatımı 3 (Türkçe altyazı metni)
+**Kaynaklar:** TÜRK DİLİ I - Kitap
 
-### Türkçede ekleme dışındaki diğer sözcük yapımı yolları nelerdir?
+### Türkçede yapım ekleri kaç grupta incelenmektedir ve eylemlerin çatı özellikleri hangi ek grubuyla sağlanır?
 
-Ünite 4 kaynaklarında sözcük yapımı yolları arasında türetme ve birleştirmenin yanı sıra kalıplaşma, örnekseme, kırpma, karma ve kısaltma sayılmaktadır. Yabancı sözcüklerin model alınarak yerli sözcük üretilmesine örnekseme denir. Sözcüğün hecelerinin kaldırılmasına kırpma, iki sözcüğün parçalarının birleştirilmesine karma ve baş harflerin birleşimine kısaltma adı verilir.
+AÖF Türk Dili I ders kitabı 4. ünite kaynaklarında yapım ekleri addan ad, addan eylem, eylemden ad ve eylemden eylem yapım ekleri olmak üzere dört grupta incelenmektedir [1]. Cümlede yüklemin özne ve nesne ile ilişkisini belirleyen çatı görünümleri eylemden eylem yapım ekleri ile kurulmaktadır [1]. Örneğin 'boyadı' eylemi etken çatılıyken '-n-' eki alan 'boyandı' eylemi edilgen çatıdadır [1].
 
-**Kaynaklar:** TÜRK DİLİ I - Ünite 4 Konu Anlatımı 1 (Türkçe altyazı metni), TÜRK DİLİ I - Ünite 4 Konu Anlatımı 2 (Türkçe altyazı metni), TÜRK DİLİ I - Ünite 4 Konu Anlatımı 3 (Türkçe altyazı metni)
+**Kaynaklar:** TÜRK DİLİ I - Kitap
 
-### Yapım ekleri ne işe yarar, işlek ek ve fosilleşmiş ek kavramları ne anlama gelir?
+### Çekim eklerinin temel işlevi nedir, ad çekim ekleri ile eylem çekim ekleri arasındaki temel fark nasıl açıklanmaktadır?
 
-Yapım ekleri sözcüklere eklenerek yeni anlamlı sözcükler türetmeye yarar ve gerektiğinde sözcüğün türünü değiştirebilir. Yeni sözcüklerin yapımında çok kullanılan veya çok sayıda sözcükte bulunan eklere işlek ek denir. Dil bilgisisel işlevini yitirip yalnızca birkaç kalıplaşmış kelimede kalan 'altmış' sözcüğündeki '-mış' gibi eklere ise fosilleşmiş ek adı verilir.
+AÖF Türk Dili I 4. ünite kaynaklarına ve video altyazılarına göre çekim ekleri eklendikleri sözcüğün türünü veya anlamını değiştirmeyip geçici dil bilgisel ilişkiler kuran bağımlı biçim birimlerdir [1, 2]. Ad çekim ekleri durum, iyelik, çoğul, soru ve aitlik eklerinden oluşurken; eylem çekim ekleri kip, kişi, olumsuzluk eki ve ek eylemden oluşur [1]. Eylem çekim ekleri, soru eki dışında ad çekim eklerinden tamamen farklıdır [1, 2].
 
-**Kaynaklar:** TÜRK DİLİ I - Ünite 4 Konu Anlatımı 1 (Türkçe altyazı metni), TÜRK DİLİ I - Ünite 4 Konu Anlatımı 2 (Türkçe altyazı metni), TÜRK DİLİ I - Ünite 4 Konu Anlatımı 3 (Türkçe altyazı metni)
+**Kaynaklar:** TÜRK DİLİ I - Kitap, TÜRK DİLİ I - Ünite 4 Konu Anlatımı 2 (Türkçe altyazı metni)
 
 ## 5. Bölüm: Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri
 
-### Ad tamlamaları kaç türe ayrılır ve belirtisiz ad tamlamasının temel özellikleri nelerdir?
+### Ad cümlelerinin temel özellikleri nelerdir ve ad cümlelerinde nesne ögesi bulunabilir mi?
 
-AÖF Türk Dili I dersi 5. ünite kaynaklarına göre ad tamlamaları belirtili, belirtisiz ve takısız ad tamlaması olmak üzere üç türe ayrılır. Belirtisiz ad tamlamasında tamlayan öge ek almazken yalnızca ikinci öge yani tamlanan iyelik eki almaktadır. İki öge arasında sürekli anlamsal bir ilişki bulunduğundan belirtisiz ad tamlamalarında tamlayan ile tamlanan arasına başka sözcükler giremez.
+AÖF Türk Dili I 5. ünite kaynaklarına göre yüklemi ad, ad soylu sözcük ya da sözcük öbeği olup ek-eylemle çekimlenerek yargı bildiren cümlelere ad cümlesi denir [1, 2]. Ad cümleleri genellikle özne ve yüklemden oluşur ve kural olarak nesne almazlar [1, 3, 2]. Ad cümlelerinde nesne yer almama nedeni, bu tür cümlelerde nitelik veya durum bildirilmesi ve herhangi bir etkinin söz konusu olmamasıdır [1].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 5 Konu Anlatımı 1](https://www.youtube.com/watch?v=e4kNWY9q2Vs), [TÜRK DİLİ I - Ünite 5 Konu Anlatımı 2](https://www.youtube.com/watch?v=bnVhBKuSIR4), [TÜRK DİLİ I - Ünite 5 Konu Anlatımı 3](https://www.youtube.com/watch?v=ofRaKDHOglo)
+**Kaynaklar:** TÜRK DİLİ I - Kitap, [TÜRK DİLİ I - Ünite 5 Konu Anlatımı 3](https://www.youtube.com/watch?v=ofRaKDHOglo), [TÜRK DİLİ I - Ünite 5 Konu Anlatımı 2](https://www.youtube.com/watch?v=bnVhBKuSIR4)
 
-### Birleşik cümle nedir ve kaça ayrılır?
+### Birleşik cümle türleri nelerdir ve şartlı birleşik cümle ile iç içe birleşik cümle nasıl tanımlanır?
 
-Birleşik cümle; bir esas yargı yani temel cümle ve bu yargıyı şart, sebep, dilek, açıklama gibi işlevlerle tamamlayan yan cümle veya cümlelerden oluşan yapı türüdür. Birleşik cümlelerde birden fazla yargı bulunmaktadır. AÖF Türk Dili I dersi 5. ünite kaynaklarına göre birleşik cümleler şartlı birleşik cümle, iç içe birleşik cümle ve ki'li birleşik cümle olmak üzere üçe ayrılmaktadır.
+AÖF Türk Dili I 5. ünite kaynaklarına göre birleşik cümle; bir temel cümle ile onu tamamlayan bir veya birden fazla yan cümleden oluşur [1, 2]. Birleşik cümleler şartlı birleşik cümle, iç içe birleşik cümle ve ki'li birleşik cümle olmak üzere üçe ayrılır [1, 2]. Şart eki (-sa/-se) ile çekimlenen yan cümlenin temel cümleye bağlanması şartlı birleşik cümledir; bir cümlenin nesne göreviyle başka bir cümlenin içinde yer alması ise iç içe birleşik cümledir [1, 2].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 5 Konu Anlatımı 1](https://www.youtube.com/watch?v=e4kNWY9q2Vs), [TÜRK DİLİ I - Ünite 5 Konu Anlatımı 2](https://www.youtube.com/watch?v=bnVhBKuSIR4), [TÜRK DİLİ I - Ünite 5 Konu Anlatımı 3](https://www.youtube.com/watch?v=ofRaKDHOglo)
+**Kaynaklar:** TÜRK DİLİ I - Kitap, [TÜRK DİLİ I - Ünite 5 Konu Anlatımı 3](https://www.youtube.com/watch?v=ofRaKDHOglo)
 
-### Cümle bilgisi (söz dizimi) nedir ve ilgilendiği temel inceleme birimleri nelerdir?
+### Cümle bilgisi (söz dizimi) nedir ve AÖF kaynaklarında anlatımın temel birimi olarak ne kabul edilmektedir?
 
-Cümle bilgisi ya da söz dizimi; bir dildeki sözcüklerin, sözcük öbeklerinin cümle ve söz içindeki görevlerini, birbirleriyle olan ilişkilerini, sıralanışlarını ve cümle türlerini inceleyen bilim dalıdır. Cümle bilgisinin ilgilendiği iki temel inceleme birimi bulunur. Bunlardan birincisi bir yargı taşımayan sözcük öbekleri, ikincisi ise bir yargı taşıyan anlatım birimi olan cümledir.
+AÖF Türk Dili I ders kitabı 5. ünite kaynaklarına göre cümle bilgisi ya da söz dizimi, bir dildeki sözcüklerin ve sözcük öbeklerinin cümle içindeki görevlerini, birbirleriyle olan ilişkilerini, sıralanışlarını ve cümle türlerini inceleyen bilim dalıdır [1, 2]. Anlatımın temel birimi ise bir yargı taşıyan anlatım birimi olan cümledir [1, 2]. Sözcük öbekleri de cümle bilgisinin inceleme alanına giren yargısız dil birimleridir [1, 2].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 5 Konu Anlatımı 1](https://www.youtube.com/watch?v=e4kNWY9q2Vs), [TÜRK DİLİ I - Ünite 5 Konu Anlatımı 2](https://www.youtube.com/watch?v=bnVhBKuSIR4), [TÜRK DİLİ I - Ünite 5 Konu Anlatımı 3](https://www.youtube.com/watch?v=ofRaKDHOglo)
+**Kaynaklar:** TÜRK DİLİ I - Kitap, [TÜRK DİLİ I - Ünite 5 Konu Anlatımı 1](https://www.youtube.com/watch?v=e4kNWY9q2Vs)
 
-### Cümlenin tamamlayıcı ögeleri nelerdir ve bu ögeleri bulmak için yükleme hangi sorular sorulur?
+### Cümle bilgisi ve cümle türleri konusunda AÖF kaynaklarının kapsamadığı hususlar var mıdır?
 
-Cümlenin tamamlayıcı ögeleri nesne, yer tamlayıcısı (dolaylı tümleç) ve zarf tümlecidir. Nesne yükleme sorulan 'ne', 'neyi', 'kimi' sorularıyla; yer tamlayıcısı 'neye', 'neyde', 'neden', 'nereye', 'nereden', 'kime', 'kimde', 'kimden' sorularıyla bulunur. Zarf tümleci ise yükleme sorulan 'ne zaman', 'niçin', 'nasıl', 'ne kadar', 'ne ile', 'ne şekilde', 'kimin ile', 'hangi şartlarda' gibi sorularla tespit edilir.
+AÖF Türk Dili I 5. ünite kaynaklarında edat tümleci bağımsız bir ana öge olarak sınıflandırılmamış, zarf tümleci bünyesinde veya cümle dışı ögelerde değerlendirilmiştir [1]. Ayrıca edebi metinlerdeki üslup analizleri ve dönüşümlü/üretimsel dil bilgisinin ayrıntılı kuramsal formülleri ders materyalinde kapsanmamaktadır [1]. Kaynaklarda bu teorik detaylar yer almadığı için açıkça belirtilmektedir [1].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 5 Konu Anlatımı 1](https://www.youtube.com/watch?v=e4kNWY9q2Vs), [TÜRK DİLİ I - Ünite 5 Konu Anlatımı 2](https://www.youtube.com/watch?v=bnVhBKuSIR4), [TÜRK DİLİ I - Ünite 5 Konu Anlatımı 3](https://www.youtube.com/watch?v=ofRaKDHOglo)
+**Kaynaklar:** TÜRK DİLİ I - Kitap
 
-### Cümlenin temel ögeleri nelerdir ve yüklem ile özne arasındaki dil bilgisel uyum kuralları nelerdir?
+### Cümlenin tamamlayıcı ögelerinden olan belirtili ve belirtisiz nesne arasındaki farklar nelerdir?
 
-Cümlenin temel ögeleri yüklem ve öznedir. Cümlede özne ile yüklemin tekillik ve çoğulluk yönünden uyumlu olması gerekir. Örneğin özne organ, hayvan, bitki veya cansız varlık olduğunda, belirsizlik zamiri veya topluluk ismi olduğunda yüklem tekil çekimlenirken; var, yok, lazım ve gerek sözcükleri yüklem olduğunda daima tekil çekime girer.
+AÖF Türk Dili I ders kitabı 5. ünite kaynaklarına göre öznenin yaptığı işten doğrudan etkilenen ögeye nesne denir [1, 2]. Belirli bir varlığı karşılayan ve yükleme durum eki (-ı, -i, -u, -ü) alan nesneler belirtili nesne olup yükleme sorulan 'neyi?', 'kimi?' sorularıyla bulunur [2, 1]. Bir türü karşılayan ve yükleme durumu eki almayan nesneler ise belirtisiz nesne adını alır ve yükleme sorulan 'ne?' sorusuyla bulunur [2, 1].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 5 Konu Anlatımı 1](https://www.youtube.com/watch?v=e4kNWY9q2Vs), [TÜRK DİLİ I - Ünite 5 Konu Anlatımı 2](https://www.youtube.com/watch?v=bnVhBKuSIR4), [TÜRK DİLİ I - Ünite 5 Konu Anlatımı 3](https://www.youtube.com/watch?v=ofRaKDHOglo)
+**Kaynaklar:** [TÜRK DİLİ I - Ünite 5 Konu Anlatımı 2](https://www.youtube.com/watch?v=bnVhBKuSIR4), TÜRK DİLİ I - Kitap
 
-### Eylemsi öbekleri nelerdir ve eylemsi öbeklerinin cümlede üstlendikleri görevsel farklar nelerdir?
+### Cümlenin temel ögeleri nelerdir ve yüklem ile özne arasındaki temel ilişki nasıl açıklanır?
 
-Eylemsi öbekleri; eylemlere getirilen eklerle kurulan isim-fiil, sıfat-fiil ve zarf-fiil öbekleridir. İsim-fiil öbekleri eyleme '-mak', '-ma' ve '-ış' eklerinin getirilmesiyle kurulur ve cümlede zarf olarak kullanılamazlar. Buna karşın sıfat-fiil öbekleri cümlenin bütün ögelerini oluşturabilirken, zarf-fiil öbekleri ip, arak, ınca, madan gibi eklerle kurulur ve yargı bildirmeksizin zarf görevi üstlenir.
+AÖF Türk Dili I ders kitabı 5. ünite ve konu anlatımı video kaynaklarına göre cümlenin temel ögeleri yüklem ve öznedir [1, 2]. Yüklem, cümlede yargı bildiren çekimli öge olup eylem veya ek-eylem almış ad soyundan bir sözcük öbeği olabilir [1]. Özne ise yüklemin bildirdiği işi, oluşu veya durumu üstlenen ögedir ve özne ile yüklem arasında kişi ve tekillik-çoğulluk yönünden uyum bulunması gerekir [1, 2].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 5 Konu Anlatımı 1](https://www.youtube.com/watch?v=e4kNWY9q2Vs), [TÜRK DİLİ I - Ünite 5 Konu Anlatımı 2](https://www.youtube.com/watch?v=bnVhBKuSIR4), [TÜRK DİLİ I - Ünite 5 Konu Anlatımı 3](https://www.youtube.com/watch?v=ofRaKDHOglo)
+**Kaynaklar:** TÜRK DİLİ I - Kitap, [TÜRK DİLİ I - Ünite 5 Konu Anlatımı 2](https://www.youtube.com/watch?v=bnVhBKuSIR4)
 
-### Geçişsiz eylemler ile edilgen çatılı eylemlerin kullanıldığı cümlelerde nesne ve özne durumu nasıldır?
+### Eylemsi (fiilimsi) öbekleri içeren cümleler ders kitabındaki görüşe göre yapı bakımından nasıl sınıflandırılır?
 
-Yüklemi geçişsiz bir eylem ya da ad olan cümlelerde nesne ögesi bulunmaz. Aslen geçişli olup edilgen çatıda çekimlenen yüklemlerin bulunduğu cümlelerde ise gerçek nesne yer almaz, onun yerine işten etkileneni gösteren sözde özne bulunur. Ayrıca eylemin yüklemi 3. kişi gereklilik kipinde çekimlendiği bazı durumlarda cümlede özne hiç yer almayabilir.
+AÖF Türk Dili I ders kitabı 5. ünite kaynaklarına göre isim-fiil, sıfat-fiil ve zarf-fiil öbekleri barındıran cümlelerin 'girişik birleşik cümle' kabul edilmesi yaygın bir yaklaşım olsa da, ders kitabında bu eylemsi öbeklerinin yan cümle oluşturmadığı savunulmaktadır [1, 2]. Eylemsiler eylem kökenli olsalar da cümlede isim, sıfat veya zarf görevinde kullanılan sözcük öbekleridir [1, 2]. Bu nedenle eylemsi öbekleri barındıran ve tek bir çekimli yükleme bağlanan cümleler basit cümle olarak değerlendirilmektedir [1, 2].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 5 Konu Anlatımı 1](https://www.youtube.com/watch?v=e4kNWY9q2Vs), [TÜRK DİLİ I - Ünite 5 Konu Anlatımı 2](https://www.youtube.com/watch?v=bnVhBKuSIR4), [TÜRK DİLİ I - Ünite 5 Konu Anlatımı 3](https://www.youtube.com/watch?v=ofRaKDHOglo)
+**Kaynaklar:** TÜRK DİLİ I - Kitap, [TÜRK DİLİ I - Ünite 5 Konu Anlatımı 3](https://www.youtube.com/watch?v=ofRaKDHOglo)
 
-### Sözcük öbeği nedir ve bir söz dizisinde yer alan sözcüklerin öbek oluşturup oluşturmadığı nasıl anlaşılır?
+### Sözcük öbeği nedir ve öbeği oluşturan sözcükler arasında asıl öge ile yardımcı ögenin diziliş kuralı nasıldır?
 
-Sözcük öbekleri; birden çok sözcüğün cümle içinde tek bir işlev görecek şekilde yan yana dizilmesinden oluşan, yargı bildirmeyen dil birimleridir. Öbeklerde asıl öge genellikle sonda bulunur ve iki veya daha fazla sözcüğün birleşmesiyle oluşurlar. Bir cümlede sözcüklerin öbek oluşturup oluşturmadığını anlamak için cümledeki öge dizilişi değiştirilir; eğer sözcükler birlikte hareket ediyorsa sözcük öbeğidir.
+AÖF Türk Dili I ders kitabı 5. ünite kaynaklarına göre sözcük öbeği, birden çok sözcüğün cümle içinde tek işlevle kullanılacak şekilde bir araya getirilerek belirli kurallar içinde yan yana dizilmesinden oluşan yargısız dil birimidir [1, 2]. Sözcük öbeklerini oluşturan kurallılık çerçevesinde, yardımcı öge olan sözcük önce, asıl öge olan sözcük ise sonra gelerek öbeği oluşturur [1]. Öbekler eklenme açısından tek bir sözcük gibi işlem görür ve çekim ekleri öbeğin son ögesine getirilir [1].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 5 Konu Anlatımı 1](https://www.youtube.com/watch?v=e4kNWY9q2Vs), [TÜRK DİLİ I - Ünite 5 Konu Anlatımı 2](https://www.youtube.com/watch?v=bnVhBKuSIR4), [TÜRK DİLİ I - Ünite 5 Konu Anlatımı 3](https://www.youtube.com/watch?v=ofRaKDHOglo)
+**Kaynaklar:** TÜRK DİLİ I - Kitap, [TÜRK DİLİ I - Ünite 5 Konu Anlatımı 1](https://www.youtube.com/watch?v=e4kNWY9q2Vs)
 
-### Sıralı cümle ile bağlı cümle arasındaki temel yapısal fark nedir ve bağımlı sıralı cümle ne anlama gelir?
+### Sıralı cümle ile bağlı cümle arasındaki temel fark nedir ve bağımlı sıralı cümle ne anlama gelir?
 
-Sıralı cümleler anlamca birbirine bağlı bağımsız cümlelerin virgülle sıralanmasıyla oluşurken; bağlı cümleler 've', 'veya', 'fakat', 'da', 'ama', 'lakin' gibi bağlama edatlarıyla birbirine bağlanan sıralı cümlelerdir. Sıralı cümlelerde temel ve yan cümle ilişkisi bulunmaz. Öznesi, tümleci veya yüklemi ortak olan sıralı cümlelere bağımlı sıralı cümle, öge ortaklığı bulunmayanlara ise bağımsız sıralı cümle denir.
+AÖF Türk Dili I ders kitabı 5. ünite kaynaklarına göre tek başlarına bağımsız anlam taşıyan cümlelerin virgül veya noktalı virgülle bağlanmasıyla sıralı cümle oluşur [1, 2]. Sıralı cümlelerin arasına bağlama edatlarının (bağlaçların) girmesiyle oluşan yapılara ise bağlı cümle denir [1, 2]. Özneleri, tümleçleri veya yüklemleri ortak olan sıralı cümlelere bağımlı sıralı cümle, ortak ögesi bulunmayanlara ise bağımsız sıralı cümle adı verilir [1, 2].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 5 Konu Anlatımı 1](https://www.youtube.com/watch?v=e4kNWY9q2Vs), [TÜRK DİLİ I - Ünite 5 Konu Anlatımı 2](https://www.youtube.com/watch?v=bnVhBKuSIR4), [TÜRK DİLİ I - Ünite 5 Konu Anlatımı 3](https://www.youtube.com/watch?v=ofRaKDHOglo)
+**Kaynaklar:** TÜRK DİLİ I - Kitap, [TÜRK DİLİ I - Ünite 5 Konu Anlatımı 3](https://www.youtube.com/watch?v=ofRaKDHOglo)
 
-### İçinde eylemsi (fiilimsi) bulunan cümleler yapısına göre neden basit cümle olarak değerlendirilir?
+### Unvan öbeği ile birleşik ad arasındaki fark kaynaklarda nasıl açıklanmaktadır?
 
-Basit cümle, tek bir çekimli yükleme ve tek bir yargıya sahip olan cümle türüdür. Sıfat-fiil, zarf-fiil veya isim-fiil gibi eylemsi yapılarının bulunduğu cümleler de tek çekimli yükleme sahip oldukları sürece basit cümle kabul edilir. Çünkü eylemsiler fiil kökenli olsalar dahi cümlede yargı bildirmeyip isim, sıfat veya zarf görevinde kullanılan sözcük öbekleridir.
+AÖF Türk Dili I ders kitabı 5. ünite ve konu anlatımı video altyazılarına göre unvan öbeği, kişi adı ve onu izleyen unvan veya akrabalık adından oluşur [1, 2]. Örneğin 'Murat Bey' ve 'Selma Teyze' unvan öbeğidir ve bu yapılarda vurgu baştadır [1, 2]. 'Doktor Seçil' örneğindeki gibi ilk ögesi unvan olan sözcük öbekleri ise unvan öbeği değil birleşik addır ve birleşik adlarda vurgu sondayken unvan öbeğinde baştadır [2, 1].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 5 Konu Anlatımı 1](https://www.youtube.com/watch?v=e4kNWY9q2Vs), [TÜRK DİLİ I - Ünite 5 Konu Anlatımı 2](https://www.youtube.com/watch?v=bnVhBKuSIR4), [TÜRK DİLİ I - Ünite 5 Konu Anlatımı 3](https://www.youtube.com/watch?v=ofRaKDHOglo)
+**Kaynaklar:** TÜRK DİLİ I - Kitap, [TÜRK DİLİ I - Ünite 5 Konu Anlatımı 1](https://www.youtube.com/watch?v=e4kNWY9q2Vs)
 
 ## 6. Bölüm: Türkçenin Söz Varlığı, Deyimler ve Atasözleri
 
-### Argonun genel özellikleri nelerdir ve kaçmak kavramı için argoda hangi ifadelere yer verilir?
+### Argo nedir, kaba dil ve sövgüden (küfürden) hangi yönleriyle ayrılır?
 
-Ünite 6 3. konu anlatımı kaynağına göre argo, toplumun belirli gruplarının başkalarınca anlaşılmamak ve ayrışmak amacıyla oluşturdukları, mecaz ve teşbihlerle dolu canlı ve gizli bir anlatım sistemidir. Argo kaba bir dil veya sövgü olmayıp dilin mevcut sözcüklerine yeni anlamlar yüklenmesiyle oluşur ve başkalarınca anlaşılmamak için Rumca gibi yabancı kökenli sözcüklerden de yararlanır. Kaçmak kavramını argoda karşılayan ifadelere zamkinos etmek, cicozlamak, cızlamı çekmek, kirişi kırmak ve toz olmak örnek gösterilmektedir.
+Argo; toplumdaki belirli grupların kendilerini gizlemek veya diğer kesimlerden ayrılmak amacıyla oluşturdukları özel, hareketli ve örtülü bir dil sistemidir [1]. Teklifsiz veya kaba dille karıştırılsa da argo başkalarınca anlaşılmamayı esas alan sanatlı ve mecazi bir yapıya sahiptir [1]. Sövgü ve küfür açık ve kaba bir anlatım biçimiyken, argo teşbih, istiare ve mecaz gibi söz sanatlarından yararlanan gizli ve özel bir anlatım aracıdır [1].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 6 Konu Anlatımı 1](https://www.youtube.com/watch?v=r2h3TZbYfSE), [TÜRK DİLİ I - Ünite 6 Konu Anlatımı 2](https://www.youtube.com/watch?v=imOAfhy7dsM), [TÜRK DİLİ I - Ünite 6 Konu Anlatımı 3](https://www.youtube.com/watch?v=wZ_xK3vsGUQ)
+**Kaynaklar:** TÜRK DİLİ I - Kitap
 
-### Atasözlerinin temel özellikleri nelerdir ve biçimsel olarak nasıl bir cümle yapısı gösterirler?
+### Atasözlerinin yapısal ve üslup özellikleri nelerdir, Türk dünyasında hangi isimlerle anılmaktadır?
 
-Ünite 6 2. konu anlatımı kaynağına göre atasözleri, toplumsal yaşam içerisinde oluşan, uzun gözlemlere dayanan ve öğüt verme amacı taşıyan kalıplaşmış bilgece sözlerdir. Genel olarak iki cümlenin bir araya gelmesiyle oluşan birleşik cümle niteliği gösterirler ve bir sözcüğü dahi değiştirildiğinde keskin ifade güçlerini kaybederler. Sabırla koruk helva olur, dut yaprağı atlas örneğinde görüldüğü gibi ilk cümle ana fikri verirken ikinci cümle bu fikri pekiştirmektedir.
+Atasözleri genel olarak bir veya iki cümleden oluşan, az sözle çok şey anlatan ve ikinci kısmı birinci kısımdaki fikri pekiştiren birleşik cümle yapısındaki kalıplaşmış sözlerdir [1]. Bünyelerinde kafiye ve ahenk barındırdıkları için belleklerde kolayca yer eder ve sözcükleri kesinlikle değiştirilemez [1]. Atasözü kavramı Türk dünyasında atalar sözü, eskiler sözü, makal ve nakıl gibi çeşitli adlarla anılmaktadır [1].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 6 Konu Anlatımı 1](https://www.youtube.com/watch?v=r2h3TZbYfSE), [TÜRK DİLİ I - Ünite 6 Konu Anlatımı 2](https://www.youtube.com/watch?v=imOAfhy7dsM), [TÜRK DİLİ I - Ünite 6 Konu Anlatımı 3](https://www.youtube.com/watch?v=wZ_xK3vsGUQ)
+**Kaynaklar:** TÜRK DİLİ I - Kitap
 
-### Ağız nedir ve ölçünlü dilin oluşumunda ağız unsurlarından nasıl yararlanılır?
+### Deyimler ile atasözleri arasındaki biçimsel, anlamsal ve amaçsal temel farklar nelerdir?
 
-Türk Dili I dersi 6. ünite 3. konu anlatımı kaynağına göre ağız, bir dilin veya lehçenin bir ülke ya da bölge içerisinde küçük ses farklılıklarıyla birbirinden ayrılan kollarına verilen addır. Ölçünlü dil, sözcük ihtiyacını karşılamak için kendi ağızlarından iç alıntı yapabilir ve genellikle ülkenin yönetim veya kültür merkezinin ağzı ölçünlü dille kaynaklık eder. Örneğin konuşma dilinden yazı diline geçen cılız anlamındaki algın ve yumruk anlamındaki sumsuk gibi sözcükler ağız kaynaklı iç alıntılara örnektir.
+Deyimler yargı bildirmeyip bir durumu veya kavramı özel bir kalıp içinde etkili kılmayı amaçlarken; atasözleri tecrübeye dayalı kesin bir yargı bildirir ve öğüt verme amacı güder [1]. Atasözlerindeki kalıplaşma deyimlere göre çok daha sıkıdır ve atasözlerinin dizilimi değiştirilemezken deyimlerin söz diziminde bazı değişiklikler yapılabilir [1]. Ayrıca deyimlerin büyük bir kısmı mastarla biterken atasözleri genelde tek veya birleşik bir cümle yapısındadır [1].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 6 Konu Anlatımı 1](https://www.youtube.com/watch?v=r2h3TZbYfSE), [TÜRK DİLİ I - Ünite 6 Konu Anlatımı 2](https://www.youtube.com/watch?v=imOAfhy7dsM), [TÜRK DİLİ I - Ünite 6 Konu Anlatımı 3](https://www.youtube.com/watch?v=wZ_xK3vsGUQ)
+**Kaynaklar:** TÜRK DİLİ I - Kitap
 
-### Bir dilin söz varlığı denildiğinde ne anlaşılmalıdır ve Doğan Aksan'ın belirttiği üzere dillerin zenginliğinin temel ölçütü nedir?
+### Deyimlerin temel özellikleri nelerdir ve Osmanlı Türkçesi ile Cumhuriyet Dönemi'nde deyim kavramı hangi terimlerle karşılanmıştır?
 
-Açıköğretim Fakültesi Türk Dili I dersi 6. ünite 1. konu anlatımı kaynağına göre bir dilin söz varlığı denildiğinde yalnızca sözlükteki sözcükler değil; deyimler, atasözleri, kalıp sözler, ikilemeler, terimler ve çeşitli anlatım kalıplarının oluşturduğu bütün anlaşılır. Dil bilimci Doğan Aksan'ın kitabından aktarılan alıntıya göre dillerin zenginliğinin başta gelen ölçüsü çeşitli duygu, düşünce ve kavramları anlatabilme gücüdür. Bu güçte sözcük sayısından ziyade dilin sözcük türetme ve soyutlama yeteneği belirleyici role sahiptir.
+Deyimler, en az iki sözcükten oluşan, anlatım gücünü artırmak için az çok mantık dışına kayan, gerçek anlamından uzak ve çoğunlukla mastarla biten kalıplaşmış söz gruplarıdır [1]. Osmanlı Türkçesinde deyim kavramını karşılamak üzere darbımesel, tabir, ıstılah ve temsil terimleri kullanılmıştır [1]. Cumhuriyet döneminde ise tabir ve deyim sözcükleri kullanılmış, zamanla deyim terimi tek karşılık olarak yerleşmiştir [1].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 6 Konu Anlatımı 1](https://www.youtube.com/watch?v=r2h3TZbYfSE), [TÜRK DİLİ I - Ünite 6 Konu Anlatımı 2](https://www.youtube.com/watch?v=imOAfhy7dsM), [TÜRK DİLİ I - Ünite 6 Konu Anlatımı 3](https://www.youtube.com/watch?v=wZ_xK3vsGUQ)
+**Kaynaklar:** TÜRK DİLİ I - Kitap
 
-### Deyim nedir ve deyimlerin atasözleri ile birleşik sözcüklerden ayrılan temel farkları nelerdir?
+### Dil bilgisinde 'söz varlığı' kavramı neleri kapsar ve 'dil içi dünya görüşü' terimi kaynaklarda nasıl açıklanmaktadır?
 
-Ünite 6 1. konu anlatımı kaynağına göre deyim, iki veya daha fazla sözcükten oluşan, anlatım gücünü artırmak amacıyla gerçek anlamından uzaklaşıp ilgi çekici bir anlam kazanan kalıplaşmış söz grubudur. Deyimler bir olayı açıklamak amacıyla kullanılırken atasözleri tecrübeye dayalı kesin bir yargı ve öğüt bildirmeleri bakımından deyimlerden ayrılır. Birleşik sözcüklerin arasına öge giremezken deyimlerin arasına sözcük girebilmekte ve deyimi oluşturan ikinci eylem fiil olarak çekimlenebilmektedir.
+AÖF Türk Dili I ders kitabı 6. ünite kaynaklarına göre söz varlığı; bir dilin yalnızca sözlüğündeki kelimeleri değil deyimler, atasözleri, ikilemeler, terimler, argo, ilişki sözleri, alkış ve kargışlar gibi bütün anlatım kalıplarını kapsar [1]. Söz varlığının incelenmesi o toplumun tarihi macerasını, insan ilişkilerini, kültür ve düşünce dünyasını ortaya koyar [1]. Dil biliminde bu zenginlik ve milletin kavramlar dünyası 'dil içi dünya görüşü' olarak adlandırılmaktadır [1].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 6 Konu Anlatımı 1](https://www.youtube.com/watch?v=r2h3TZbYfSE), [TÜRK DİLİ I - Ünite 6 Konu Anlatımı 2](https://www.youtube.com/watch?v=imOAfhy7dsM), [TÜRK DİLİ I - Ünite 6 Konu Anlatımı 3](https://www.youtube.com/watch?v=wZ_xK3vsGUQ)
+**Kaynaklar:** TÜRK DİLİ I - Kitap
 
-### Orhun Yazıtlarında yer alan deyim örnekleri nelerdir ve bunların günümüzdeki anlam karşılıkları nasıl açıklanmaktadır?
+### Türkçe Sözlük'te 'm' maddesinin en hacimli madde olması durumu kaynaklarda nasıl açıklanmaktadır?
 
-Türk Dili I dersi 6. ünite 1. konu anlatımı kaynağına göre Türk dilinin ilk yazılı belgeleri olan Orhun Yazıtlarında çok güçlü bir deyim kullanımı görülmektedir. Yazıtlarda öleşe yiteşe kazganmak yapısıyla yer alan deyim ölecek gibi çalışıp kazanmak, adak kamsatmak ise ayağı dolaşmak anlamına gelmektedir. Ayrıca başlıgıg yüküntürmek, tizligig sökürmek ifadeleri başlıya baş eğdirmek ve dizliye diz çöktürmek biçimindeki deyimsel anlatımlara örnek gösterilmektedir.
+Türkçe kökenli sözcüklerin başında kural olarak 'm' ünsüzü bulunmamaktadır [1]. Ancak Türkçe Sözlük incelendiğinde 'm' maddesinin sözlüğün en hacimli maddesi olduğu görülmektedir [1]. Kaynaklara göre bu durumun temel nedeni, Türkçenin ortak din ve kültür ilişkileri sebebiyle Arapçadan çok sayıda alıntı kelime kopyalamış olmasıdır [1].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 6 Konu Anlatımı 1](https://www.youtube.com/watch?v=r2h3TZbYfSE), [TÜRK DİLİ I - Ünite 6 Konu Anlatımı 2](https://www.youtube.com/watch?v=imOAfhy7dsM), [TÜRK DİLİ I - Ünite 6 Konu Anlatımı 3](https://www.youtube.com/watch?v=wZ_xK3vsGUQ)
+**Kaynaklar:** TÜRK DİLİ I - Kitap
 
-### Türkçe Sözlük'teki M maddesinin hacimsel genişliği diller arası etkileşim ve alıntı sözcükler bağlamında nasıl açıklanmaktadır?
+### Türkçenin ilk yazılı metinleri olan Orhun Yazıtları'nda yer alan deyim varlığına hangi örnekler verilmektedir?
 
-Ünite 6 2. konu anlatımı kaynağına göre Türkçe kökenli sözcükler kural olarak M sesi ile başlamaz. Ancak Türk Dil Kurumunun Türkçe Sözlük'ünde M maddesi en hacimli maddelerden birini oluşturmaktadır. Bu durumun nedeni, M maddesi altındaki sözcüklerin çok büyük bir kısmının Arapçadan dilimize geçmiş alıntı sözcüklerden oluşmasıdır.
+Türk dilinin ilk yazılı metinleri olan Orhun Yazıtları'nda çok yüksek bir anlatım gücü ve zengin bir deyim kullanımı mevcuttur [1]. Yazıtlarda geçen deyimlere ayağı dolaşmak anlamındaki 'adak kamşatmak', ölecek gibi çalışıp kazanmak anlamındaki 'ölü yitü kazganmak' ve sözünü kırmak anlamındaki 'sabın sımak' örnek verilebilir [1]. Ayrıca baş eğdirmek için 'başlıgıg yüküntürmek' ve diz çöktürmek için 'tizligig sökürmek' biçimleri kullanılmıştır [1].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 6 Konu Anlatımı 1](https://www.youtube.com/watch?v=r2h3TZbYfSE), [TÜRK DİLİ I - Ünite 6 Konu Anlatımı 2](https://www.youtube.com/watch?v=imOAfhy7dsM), [TÜRK DİLİ I - Ünite 6 Konu Anlatımı 3](https://www.youtube.com/watch?v=wZ_xK3vsGUQ)
+**Kaynaklar:** TÜRK DİLİ I - Kitap
 
-### Türkçenin yapısı gereği yeni kavramları karşılamada kullandığı temel yollar nelerdir?
+### Ölçünlü dilin ağızlardan kelime almasına ne ad verilir ve TDK Türkçe Sözlük'e halk ağzından giren sözcüklere hangi örnekler verilir?
 
-Ünite 6 3. konu anlatımı kaynağına göre Türkçe yapı bakımından eklemeli bir dil olup yeni kavramları karşılamak için temel olarak ekleme ve birleştirme yollarını kullanır. Kök sözcükler sabit kalmak suretiyle yapım ekleriyle yeni sözcükler türetilmesi eklemeye, iki sözcüğün birleşmesi ise birleştirmeye örnektir. Türkçenin ekler yoluyla sağladığı geniş türetme gücü, farklı dillerin birden çok sözcükle karşıladığı anlamları tek bir türemiş sözcükle ifade edebilmesini sağlamaktadır.
+Bir dilin kurala bağlanmış standart yapısı olan ölçünlü dilin kendi ağızlarından sözcük alıntılamasına 'iç alıntı' adı verilmektedir [1]. Türk Dil Kurumu Türkçe Sözlük'te '(hlk)' kısaltmasıyla yer alan ve halk ağzından yazı diline aktarılan binlerce sözcük mevcuttur [1]. Bu sözcüklere alev anlamında 'alaz', cılız anlamında 'algın', gözü yaşarmak anlamındaki 'dolukmak', yumruk anlamındaki 'sumsuk' ve dilsiz anlamındaki 'tat' örnek gösterilebilir [1].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 6 Konu Anlatımı 1](https://www.youtube.com/watch?v=r2h3TZbYfSE), [TÜRK DİLİ I - Ünite 6 Konu Anlatımı 2](https://www.youtube.com/watch?v=imOAfhy7dsM), [TÜRK DİLİ I - Ünite 6 Konu Anlatımı 3](https://www.youtube.com/watch?v=wZ_xK3vsGUQ)
+**Kaynaklar:** TÜRK DİLİ I - Kitap
 
-### İkileme nedir ve dil bilgisel ile anlamsal açıdan genel özellikleri nelerdir?
+### İkileme nedir, dil çalışmalarında hangi farklı terimlerle anılır ve 'm' harfi ile kurulan ikilemeler hakkında ne bilinmektedir?
 
-Türk Dili I dersi 6. ünite 2. konu anlatımı kaynağına göre ikileme, anlatımı pekiştirmek ve ifadeyi zenginleştirmek amacıyla zıt anlamlı, eş anlamlı veya ses ahenkli iki sözcüğün yan yana kullanılmasıyla oluşan bir birliktir. İkilemeler ahenkli yapıları sayesinde atasözleri ve deyimlerin kolayca ezberlenmesini sağlar; eski Uygurca döneminden kalan yazmalarda çok sayıda örneği bulunur. Kalıplaşmış yapılar olduklarından sözcüklerin yeri veya şekli değiştirildiğinde anlatım gücü yok olmaktadır.
+İkileme, anlatım gücünü artırmak ve anlamı pekiştirmek amacıyla aynı, yakın, zıt anlamlı ya da sesleri birbirini andıran iki sözcüğün yan yana kullanılmasıdır [1]. Dil çalışmalarında ikilemeler; tekrar öbeği, bağlam öbeği, ikilemeli ad, yinelemeli ad, ikiz kelime ve kelime koşması gibi terimlerle de anılır [1]. Türkçede 'm' sesi kullanılarak 'şaka maka', 'kitap mitap' gibi pek çok ikileme yapısı da yaygın şekilde türetilmektedir [1].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 6 Konu Anlatımı 1](https://www.youtube.com/watch?v=r2h3TZbYfSE), [TÜRK DİLİ I - Ünite 6 Konu Anlatımı 2](https://www.youtube.com/watch?v=imOAfhy7dsM), [TÜRK DİLİ I - Ünite 6 Konu Anlatımı 3](https://www.youtube.com/watch?v=wZ_xK3vsGUQ)
+**Kaynaklar:** TÜRK DİLİ I - Kitap
 
-### İlişki sözleri ile alkış ve kargış kavramları ne anlama gelmektedir?
+### İlişki sözleri ile alkış ve kargış kavramları ne anlama gelir, eski Türkçedeki kökenleri nelerdir?
 
-Türk Dili I dersi 6. ünite 3. konu anlatımı kaynağına göre ilişki sözleri, toplumun kültür hayatını ve geleneklerini yansıtan, insanlar arasında sıcaklık kuran gözün aydın veya yolun açık olsun gibi kalıplaşmış nezaket ifadeleridir. Alkış insanın kendisi veya toplum için Tanrı'dan iyilik ve huzur dilemesini gösteren dua ifadeleridir. Kargış ise kötülük edenlere karşı Tanrı'dan ceza istenmesini dile getiren beddua ifadeleridir.
+İlişki sözleri; günlük insan münasebetlerinde nezaket ve inceliği sağlamak amacıyla kullanılan 'gözün aydın' veya 'kolay gelsin' gibi kültürel kod taşıyan kalıp ifadelerdir [1]. Alkış ve kargış ise uzmanların dua ve beddua olarak tanımladığı kalıplaşmış yapılardır [1]. Eski dilde 'alkamak' fiili övmek, 'alkış' ise dua ve övgü anlamına gelirken; 'kargamak' beddua etmek, 'kargış' ise beddua (ilenç) anlamına gelmektedir [1].
 
-**Kaynaklar:** [TÜRK DİLİ I - Ünite 6 Konu Anlatımı 1](https://www.youtube.com/watch?v=r2h3TZbYfSE), [TÜRK DİLİ I - Ünite 6 Konu Anlatımı 2](https://www.youtube.com/watch?v=imOAfhy7dsM), [TÜRK DİLİ I - Ünite 6 Konu Anlatımı 3](https://www.youtube.com/watch?v=wZ_xK3vsGUQ)
+**Kaynaklar:** TÜRK DİLİ I - Kitap
 
 ## 7. Bölüm: Diller Arası Etkileşim ve Türkçenin Yaygınlığı
 
-### 7. ünite kaynaklarında Türkçenin söz varlığındaki yabancı alıntıların tam listesi veya diğer dillerin tümü kapsanmakta mıdır?
+### Armin Vambery kimdir ve Türk dilinin coğrafi yaygınlığı ve iletişim gücü hakkında hangi tespitte bulunmuştur?
 
-AÖF Türk Dili I dersi 7. ünite kaynaklarında Türkçedeki tüm alıntı ve verinti sözcüklerin eksiksiz bir listesi yer almamakta, yalnızca öne çıkan tarihsel örnekler verilmektedir. Kaynakların kapsamadığı diğer dünya dilleri ile Türkçenin etkileşim detayları metinde yer almadığı için açıkça belirtilmekte ve tahmin yürütülmemektedir. Nitekim altyazı metninde konuyla ilgili daha ayrıntılı bilginin Türk Dili I ders kitabının 7. ünitesinde yer aldığı ifade edilmiştir.
+AÖF Türk Dili I ders kitabı 7. ünitesi ve ders video altyazı metnine göre Armin Vambery, Türkçenin geniş coğrafi yaygınlığını ve iletişim gücünü ilk dile getiren Macar Türkologdur [1, 2]. Vambery, Balkanlardan Mançurya'ya kadar seyahat edecek bir kişinin yalnızca Türkçe bilmesi durumunda yolculuğunu çok kolay bir biçimde gerçekleştirebileceğini söylemiş ve bu seyahati bizzat kendisi yapmıştır [1, 2].
 
-**Kaynaklar:** TÜRK DİLİ I - Ünite 7 Konu Anlatımı 1 (Türkçe altyazı metni)
+**Kaynaklar:** TÜRK DİLİ I - Kitap, TÜRK DİLİ I - Ünite 7 Konu Anlatımı 1 (Türkçe altyazı metni)
 
-### Diller arasındaki etkileşimin temel nedenleri nelerdir ve kültür-dil ilişkisi bağlamında kaynaklarda nasıl açıklanmaktadır?
+### Diller arası etkileşim bağlamında 'alıntı' ve 'verinti' kavramları ne anlama gelir, Türkçenin dünya dillerine toplam verinti sayısı kaçtır?
 
-AÖF Türk Dili I dersi 7. ünite altyazı kaynağına göre yeryüzünde hiçbir dil saf değildir ve insanoğlunun yaşadığı toplumsal etkileşimler ile değişimler dillerin etkileşimini sağlar. İnsanlık tarihi boyunca yaşanan toplumsal ilişkiler, alışverişler, savaşlar, barışlar, buluşlar, felaketler, din değişimleri ve bir kültür dairesine girilmesi dillerin birbirini etkilemesinde belirleyici olmaktadır. Diller arasındaki bu etkileşim aslında kültürlerin ve uygarlıkların bir etkileşimi olarak kendini göstermektedir.
+AÖF Türk Dili I ders kitabı 7. ünite ve Günay Karaağaç'ın Türkçe Verintiler Sözlüğü verilerine göre bir dilin başka bir dilden aldığı sözcükler alıntı (ödünçleme), başka dillere kazandırdığı sözcükler ise verintidir [1]. Türkçeden dünya dillerine geçen doğrudan verinti sayısı 10.000'in üzerindedir [1, 2]. Yoğurt, köşk, çakal gibi sözcüklerin birden fazla dile geçtiği hesaplandığında bütün dünya dillerindeki toplam verinti sayısı 30.000'in üzerine çıkmaktadır [1].
 
-**Kaynaklar:** TÜRK DİLİ I - Ünite 7 Konu Anlatımı 1 (Türkçe altyazı metni)
+**Kaynaklar:** TÜRK DİLİ I - Kitap, TÜRK DİLİ I - Ünite 7 Konu Anlatımı 1 (Türkçe altyazı metni)
 
-### Günümüzde Türk dilinin konuşulduğu coğrafi alanın büyüklüğü ve kullanılan yazı dili sayısı nedir?
+### Dillerin gelişmişlik veya zenginlik açısından değerlendirilmesinde bilimsel ölçüt nedir ve dünya dillerinin yazı diline sahip olma oranları hakkında kaynaklarda ne belirtilmektedir?
 
-AÖF Türk Dili I dersi 7. ünite kaynaklarına göre Türk dili Kuzey Buz Denizi kıyılarından Hindistan'ın kuzeyine, Atlas Okyanusu kıyılarından Çin'in içlerine kadar uzanan devasa bir coğrafyada konuşulmaktadır. Bu alan yaklaşık 12 milyon kilometrekarelik bir büyüklüğe sahiptir. Bu geniş coğrafyada Türkçe, 20 ayrı yazı dili halinde devlet dili, resmi dil veya özerk dil olarak varlığını sürdürmektedir.
+AÖF Türk Dili I ders kitabı 7. ünite kaynaklarına göre dillerin gelişmiş, az gelişmiş veya yoksul olarak nitelendirilmesi bilimsel değildir; çünkü her dil kendi ölçeğinde yeterli olup sonsuz sayıda sözcük ve tümce üretebilecek yeteneğe sahiptir [1]. Diller arasında bilimsel bir karşılaştırma işlenmişlik ve yazı diline sahip olup olmama ölçütüne göre yapılır [1]. Ethnologue 2015 yılı verilerine göre yeryüzündeki 7.102 dilden ancak birkaç yüzü yazı dili özelliğine sahiptir [1, 2].
 
-**Kaynaklar:** TÜRK DİLİ I - Ünite 7 Konu Anlatımı 1 (Türkçe altyazı metni)
+**Kaynaklar:** TÜRK DİLİ I - Kitap, TÜRK DİLİ I - Ünite 7 Konu Anlatımı 1 (Türkçe altyazı metni)
 
-### Macar Türkolog Armin Vambery'nin Türk dilinin coğrafi yaygınlığı ile ilgili tespiti nedir?
+### Farsça 'nazük' sözcüğünden Osmanlı Türkçesinde türetilen ve kaynaklarda ilginç bir etkileşim örneği olarak gösterilen sözcük hangisidir?
 
-AÖF Türk Dili I dersi 7. ünite kaynaklarına göre Türkçenin coğrafi yaygınlığını dile getiren ilk kişi Macar Türkolog Armin Vambery'dir. Vambery, Balkanlardan Mançurya'ya kadar yolculuk yapacak bir kişinin yalnızca Türkçe bilmesi halinde bu seyahatini çok kolay bir biçimde gerçekleştirebileceğini ifade etmiştir. Bu tespit, Türk dilinin tarihsel süreçte ne kadar geniş bir iletişim alanı sağladığını gösteren önemli bir kaynaktır.
+AÖF Türk Dili I ders kitabı 7. ünite kaynaklarında belirtildiğine göre Farsça 'nazük' sözcüğünden Arapça çekim kuralına göre 'nezaket' sözcüğü türetilmiştir [1]. Farsçada da Arapçada da 'nezaket' diye bir sözcük yokken Osmanlı Türkçesinde türetilen bu yapı diller arası etkileşimin ilgi çekici bir örneğidir ve günümüz Türkçesinde hâlâ kullanılmaktadır [1].
 
-**Kaynaklar:** TÜRK DİLİ I - Ünite 7 Konu Anlatımı 1 (Türkçe altyazı metni)
+**Kaynaklar:** TÜRK DİLİ I - Kitap
 
-### Tarihsel süreçte Türkçenin yabancı dillerden aldığı alıntı sözcüklerin gelişimi ve farklı dönemlerdeki özellikleri nasıldır?
+### TDK 2011 Türkçe Sözlük verilerine göre Türkiye Türkçesinin genel söz varlığı sayısı kaçtır ve dillerden alınan alıntı sözcüklerin dağılımında en çok alıntı yapılan ilk üç dil hangisidir?
 
-AÖF Türk Dili I dersi 7. ünite kaynaklarına göre Orhon Yazıtlarında çok az olan alıntı sözcükler Uygurlarda Çinceden alınan 'ajun' (dünya) ve 'tamu' (cehennem) ile artmış, İslamiyet'le birlikte daha da hız kazanmıştır. Osmanlı Türkçesinde etkileşim yapıbilgisi ve söz dizimi seviyesine ulaşarak Farsça cümle yapıları ve Arapça çoğul çekimleri (memur-memurin) kullanılmıştır. Batı'ya yönelişle Fransızcadan 'balkon', 'lamba', 'moda' gibi sözcükler ses yapısına uydurularak alınmış, İkinci Dünya Savaşı sonrasında ise İngilizceden 'e-mail', 'format', 'server' gibi alıntılar geçmiştir.
+TDK 2011 yayımlı 11. baskı Türkçe Sözlük verilerine göre ölçünlü Türkçenin söz varlığında terimler ve yerel sözcükler hariç 92.292 madde başı ve madde içi sözcük yer almaktadır [1]. Sözlükte yer alan alıntı sözcüklerin köken dağılımında en çok alıntı yapılan ilk üç dil 6.512 sözcükle Arapça, 5.537 sözcükle Fransızca ve 1.375 sözcükle Farsçadır [1].
 
-**Kaynaklar:** TÜRK DİLİ I - Ünite 7 Konu Anlatımı 1 (Türkçe altyazı metni)
+**Kaynaklar:** TÜRK DİLİ I - Kitap
 
-### Türk dilinin güçlü yanları ve iç zenginliğini gösteren temel nitelikler nelerdir?
+### Türk dilinin 'coğrafi yaygınlığı' ve konuşulduğu alan büyüklüğü kaynaklarda nasıl açıklanmaktadır?
 
-AÖF Türk Dili I dersi 7. ünite kaynaklarına göre Türkçenin güçlü yanları ve iç zenginliğini gösteren özelliklerin başında tarihsel derinliği, coğrafi yaygınlığı ve söz varlığının genişliği gelir. Ayrıca ilişki ve nezaket sözlerinin yoğunluğu, akrabalık adlarının çeşitliliği, atasözlerinin çokluğu ile anlatım gücü bu zenginliğin öne çıkan ögeleridir. Dilin ilk yazılı belgeleri olan Orhun Yazıtlarında işlenmiş bir dil, atasözleri, deyimler ve mecazlı kullanımların bulunması bu tarihsel derinliği kanıtlamaktadır.
+AÖF Türk Dili I ders kitabı ve ünite 7 video altyazı kaynaklarına göre Türk dili, Avrupa'nın batısından Asya'nın doğusuna, Kuzey Buz Denizi kıyılarından Hindistan'ın kuzeyine kadar uzanan yaklaşık 12 milyon kilometrekarelik geniş bir alanda konuşulmaktadır [1, 2]. Tarihsel göçler, fetihler, ticaret ve yurt dışına giden işçiler vesilesiyle biçimlenen bu alanda Türk dili konuşuru sayısının yaklaşık 220 milyon olduğu tahmin edilmektedir [2, 1]. Yeryüzünde çok az sayıda dil bu kadar geniş bir coğrafyada konuşulma ayrıcalığına sahiptir [2].
 
-**Kaynaklar:** TÜRK DİLİ I - Ünite 7 Konu Anlatımı 1 (Türkçe altyazı metni)
+**Kaynaklar:** TÜRK DİLİ I - Kitap, TÜRK DİLİ I - Ünite 7 Konu Anlatımı 1 (Türkçe altyazı metni)
 
-### Türkçedeki akrabalık adları, ilişki sözleri ve atasözü sayısı ile ilgili kaynaklarda hangi bilgiler verilmektedir?
+### Türk dilinin akrabalık adlarındaki çeşitliliği ve bu adların konuşur hakkındaki bilgi verme özelliği kaynaklarda nasıl örneklendirilmektedir?
 
-AÖF Türk Dili I dersi 7. ünite altyazı kaynağına göre aile ilişkilerinin güçlü olmasına bağlı olarak Türkçede amca-dayı, hala-teyze ayrımının yanı sıra 'baldız', 'bacanak', 'elti', 'görümce', 'yenge' gibi en uzak akrabaya kadar uzanan zengin akrabalık adları yer alır. Kültürümüzde insan ilişkilerine verilen önemin göstergesi olarak bir işle uğraşana 'Kolay gelsin', yolcu uğurlayana 'Allah kavuştursun' gibi duruma özel ilişki sözleri söylenmektedir. Ayrıca Türkçede yaklaşık 4.500 atasözü bulunduğu ve bunların Türklerin yaşam tarzı ile düşünce yapısını yansıttığı belirtilmektedir.
+AÖF Türk Dili I ders kitabı 7. ünitesine göre Türklerde aile bağlarının güçlü olması sebebiyle en yakın akrabadan en uzak akrabaya kadar (baldız, bacanak, elti, görümce vb.) her akrabalık ayrı sözcüklerle karşılanmıştır [1, 2]. İngilizce, Almanca ve Fransızca gibi pek çok dil amca-dayı veya baldız-elti-görümce ayrımlarını tek bir sözcükle karşılarken Türkçe ayrı sözcükler kullanır [1, 2]. Ayrıca baldızından veya bacanağından söz eden bir konuşurun erkek, eltisinden veya görümcesinden söz edenin kadın olduğu dil yapısından anlaşılır [1].
 
-**Kaynaklar:** TÜRK DİLİ I - Ünite 7 Konu Anlatımı 1 (Türkçe altyazı metni)
+**Kaynaklar:** TÜRK DİLİ I - Kitap, TÜRK DİLİ I - Ünite 7 Konu Anlatımı 1 (Türkçe altyazı metni)
 
-### Türkçedeki ses uyumları ve sözcük türetme yeteneği 7. ünite kaynaklarında nasıl örneklenmektedir?
+### Türk yazı dilleri kaç bağımsız veya özerk yapı hâlinde kullanılmaktadır ve konuşma dili olarak varlığını sürdüren kollar hangileridir?
 
-AÖF Türk Dili I dersi 7. ünite kaynaklarına göre Türkçe eklemeli bir dil olarak kök ve yapım eklerinden yararlanarak 'açı', 'bilişim', 'donanım', 'öğretmen' gibi binlerce yeni terim ve sözcüğü kolaylıkla türetebilmektedir. Türkçenin bir diğer güçlü özelliği olan büyük ünlü (kalınlık-incelik) uyumuna 'doğaçlama', 'ağaçlık' kelimeleri örnek gösterilir. Küçük ünlü (düzlük-yuvarlaklık) uyumuna ise düz ünlülerle devam eden 'yaşlılık' ile yuvarlak ünlü sonrasını düzenleyen 'ocak', 'üzüm' sözcükleri örnek verilmektedir.
+AÖF Türk Dili I 7. ünite kaynaklarına göre Türk dili günümüzde geniş bir coğrafyada Türkiye Türkçesi, Azerbaycan, Türkmen, Özbek, Kazak, Kırgız, Tatar, Uygur ve Yakutça dâhil olmak üzere 20 ayrı yazı dili hâlinde devlet dili, resmî dil veya özerk dil olarak kullanılmaktadır [1, 2]. Bunun yanı sıra Afşar, Ahıska, Horasan, Kaşkay, Karayim, Salar, Sarı Uygur, Şor, Teleüt ve en eski Türkçeden izler taşıyan Halaçça gibi kollar da konuşma dili olarak varlığını sürdürür [1].
 
-**Kaynaklar:** TÜRK DİLİ I - Ünite 7 Konu Anlatımı 1 (Türkçe altyazı metni)
+**Kaynaklar:** TÜRK DİLİ I - Kitap, TÜRK DİLİ I - Ünite 7 Konu Anlatımı 1 (Türkçe altyazı metni)
 
-### Türkçenin dünya dillerine verdiği sözcükler (verintiler) ve en çok etkilediği diller hakkında kaynaklarda ne söylenmektedir?
+### Türkçeden en fazla sözcük alan dünya dili hangisidir ve bu dilde kaç Türkçe sözcük bulunmaktadır?
 
-AÖF Türk Dili I dersi 7. ünite kaynaklarına göre Türklerin bilim, kültür ve uygarlıkta ürettiği dönemlerde Çince, Arapça, Farsça, Rusça, İngilizce ve Almanca gibi dillere birçok sözcük geçmiştir. Türkçe aracılığıyla geçen 'divan', 'kahve', 'kervansaray', 'kubbe', 'sultan' gibi sözcüklerle birlikte dünya dillerine verintilerimizin 10 binin üzerinde olduğu saptanmıştır. Türkçeden en fazla sözcük alan dil Sırpça olup, Macarca ise 15 alıntısına karşılık Türkçeden 'ağaççı' (dülger), 'ark', 'erdem' gibi bine yakın sözcük almıştır.
+AÖF Türk Dili I ders kitabı 7. ünite kaynakları ile Sırp Türkolog Dr. Mirjana Marinkoviç'in araştırmalarına göre Türkçenin en fazla sözcük verdiği dil Sırpçadır [1, 2]. Bir zamanlar Sırpçada dokuz bine yakın Türkçe sözcük bulunduğu belirlenmiş olup günümüzde de Sırpçada badžànak (bacanak), kàjmak (kaymak), òdžak (ocak) gibi sayısı 7.000'e yaklaşan Türkçe alıntı kullanılmaktadır [1].
 
-**Kaynaklar:** TÜRK DİLİ I - Ünite 7 Konu Anlatımı 1 (Türkçe altyazı metni)
+**Kaynaklar:** TÜRK DİLİ I - Kitap, TÜRK DİLİ I - Ünite 7 Konu Anlatımı 1 (Türkçe altyazı metni)
 
-### Yeryüzündeki dil sayısı ve yazı dili varlığı ile ilgili 7. ünite kaynaklarında hangi veriler yer almaktadır?
+### Türkçenin söz varlığı içinde yer alan 'İlişki ve Nezaket Sözleri' ne anlama gelir ve diğer dillerle karşılaştırıldığında kaynaklarda nasıl değerlendirilir?
 
-AÖF Türk Dili I dersi 7. ünite kaynaklarında belirtilen 2015 yılı verilerine göre yeryüzünde 7.102 dil bulunmaktadır. Her dil belirli yöntemlerle sonsuz sayıda sözcük, terim, deyim ve tümce üretebilecek yeteneğe sahip olsa da bir dilin yazı diline sahip olması temel bir ölçüttür. Bu veriler doğrultusunda yeryüzündeki binlerce dilden ancak birkaç yüzünün yazı dili özelliğine sahip olduğu vurgulanmaktadır.
+AÖF Türk Dili I ders kitabı 7. ünite kaynaklarına göre ilişki ve nezaket sözleri, hayatın her anında yaşanan olaylar için kullanılan (kolay gelsin, sıhhatler olsun, bir yastıkta kocayın, sizden iyi olmasın vb.) kalıplaşmış nezaket ifadeleridir [1, 2]. Ölçünlü Türkçe ve bölge ağızlarında birkaç yüz ilişki sözü bulunması, diğer dillerdeki sınırlı nezaket sözüne kıyasla insan ilişkilerine verilen önemi gösterir [1, 2]. Örneğin gıyapta övgü yaparken 'sizden iyi olmasın' veya olumsuz örnek verirken 'sözüm meclisten dışarı' demek başka dillerde örneği pek görülmeyen inceliklerdir [1].
 
-**Kaynaklar:** TÜRK DİLİ I - Ünite 7 Konu Anlatımı 1 (Türkçe altyazı metni)
+**Kaynaklar:** TÜRK DİLİ I - Kitap, TÜRK DİLİ I - Ünite 7 Konu Anlatımı 1 (Türkçe altyazı metni)
 
 ## 8. Bölüm: Güncel Dil Sorunları ve Türkçenin Kullanımı
 
-### Açıköğretim Fakültesi Türk Dili I dersi 8. ünite kaynaklarına göre günümüz Türkçesinin karşı karşıya olduğu temel dil sorunları dilden mi yoksa konuşurlardan mı kaynaklanmaktadır?
+### 'Özenti alıntısı' nedir ve Türkçede karşılığı olduğu halde sıklıkla tercih edilen yabancı sözcüklere hangi örnekler verilmektedir?
 
-Ünite 8 kaynaklarına göre günümüz Türkçesinin karşı karşıya bulunduğu sorunlar dilden değil, konuşurların tutum ve davranışlarından kaynaklanmaktadır. Türkçe kendi gereksinimlerini karşılayacak zenginlik ve olanaklara sahip bir dil olup, asıl sorun Türkçeye karşı sergilenen duyarsızlık, kayıtsızlık ve yabancı sözcüklerin cazibesine kapılmadır. Bu durum kullanıcıların Türkçenin anlatım gücünü yeterince kavrayamamasından ve kendi yetersizliklerini dile yüklemelerinden ileri gelmektedir.
+Özenti alıntısı, Türkçede tam karşılığı bulunduğu halde statü arzusu veya özenme sebebiyle yabancı kökenli sözcüklerin kullanılması durumudur [1, 2]. AÖF ders kitabında 'show' yerine gösteri, 'trend' yerine eğilim, 'konsensüs' yerine uzlaşma, 'performance' yerine başarım ve 'anchorman' yerine ana haber sunucusu karşılıkları örnek gösterilmiştir [2]. Bu tür alıntıların bilinçsizce kullanılması Türkçenin söz varlığını zayıflatmakta ve dil kirliliğine yol açmaktadır [2].
 
-**Kaynaklar:** [TÜRK DİLİ I  - Ünite 8 Konu Anlatımı 1](https://www.youtube.com/watch?v=5DzlVOV7M0Y), [TÜRK DİLİ I  - Ünite 8 Konu Anlatımı 2](https://www.youtube.com/watch?v=xzHUFIWxljE)
+**Kaynaklar:** [TÜRK DİLİ I  - Ünite 8 Konu Anlatımı 2](https://www.youtube.com/watch?v=xzHUFIWxljE), TÜRK DİLİ I - Kitap
 
-### Kitle iletişim araçlarında ve haber programlarında Türkçe kullanımıyla ilgili 8. ünite kaynaklarında hangi olumsuzluklar dile getirilmiştir?
+### 1933 Üniversite Reformu'nun Türkçenin bilim dili olarak gelişmesindeki tarihi önemi nedir?
 
-Ünite 8 kaynaklarına göre Türk Dil Kurumunun yaptığı araştırmalar, haber programlarında kullanılan sözcük sayısının birkaç yüz sözcüğü geçmediğini göstermektedir. Ayrıca ekranlarda sıklıkla görülen söyleyiş bozuklukları, kaba kullanımlar, müjdeli haber gibi yanlış kalıplar ve yabancı sözcüklerin fazlalığı tüm toplumun dil kullanımını olumsuz etkilemektedir. Günlük televizyon izleme oranının ortalama 5 saati aştığı ülkemizde bu olumsuzluklar en yoğun biçimde çocuk ve gençlerin dilinde görülmektedir.
+AÖF 8. ünite ders kitabına göre 1933 Üniversite Reformu, öğretim üyelerine öğrencilere Türkçe ders malzemesi sağlama ve Türkçe bilimsel yayın yapma zorunluluğu getirerek Türkçenin bilim dili olmasını sağlamıştır [1]. Reform kapsamında Türkiye'de görev yapacak yabancı uyruklu öğretim üyelerine üç yıl içinde Türkçeyi öğrenme şartı koşulmuştur [1]. Bu adımlar sayesinde ilköğretimden yükseköğretime kadar her kademede bilimsel araştırmaların ve öğretimin dili Türkçe hâline gelmiştir [1].
 
-**Kaynaklar:** [TÜRK DİLİ I  - Ünite 8 Konu Anlatımı 1](https://www.youtube.com/watch?v=5DzlVOV7M0Y), [TÜRK DİLİ I  - Ünite 8 Konu Anlatımı 2](https://www.youtube.com/watch?v=xzHUFIWxljE)
+**Kaynaklar:** TÜRK DİLİ I - Kitap
 
-### Sokaklarda, tabelalarda ve iş yaşamında görülen dil yabancılaşmasının sebepleri ve söz dizimi bozukluklarına verilen örnekler nelerdir?
+### Atatürk'ün bizzat yazdığı Geometri kitabında yürüttüğü terim çalışmaları Türkçeye nasıl bir katkı sağlamıştır?
 
-Ünite 8 kaynaklarına göre ticari hayatta Rainbow Kasabı, Angle Börek Center gibi yabancı isimlerin ve eskici kelimesinin eskicii şeklinde yazılması gibi bozuk imlaların kullanılması denetimsizlikten ve yasal boşluklardan kaynaklanmaktadır. Şirketlerin tescilli isimleri farklı iken tabelalarda yabancı isimler kullanabilmeleri bu yasal denetim eksikliğinin bir sonucudur. Ayrıca Derman Eczanesi yerine Eczane Derman yapısının tercih edilmesi, Türkçenin söz dizimi kurallarına tamamen aykırı bir yabancılaşma örneğidir.
+Atatürk, yazdığı Geometri kitabında Arapça kökenli 'müselles' yerine 'üçgen', 'zaviyetan-ı mütekabiletan-ı dahiletan' yerine 'iç ters açılar' gibi 129 yeni Türkçe terim türetmiştir [1]. AÖF kaynaklarına göre bu çalışma, Türk diliyle açık ve anlaşılır biçimde bilim ve öğretim yapılabileceğini somut olarak kanıtlayan ilk büyük uygulamadır [1, 2]. Bu öncü hamle sonrasında Türk Dil Kurumu tarafından farklı bilim dallarında 80'i aşkın terim sözlüğü yayımlanmıştır [1].
 
-**Kaynaklar:** [TÜRK DİLİ I  - Ünite 8 Konu Anlatımı 1](https://www.youtube.com/watch?v=5DzlVOV7M0Y), [TÜRK DİLİ I  - Ünite 8 Konu Anlatımı 2](https://www.youtube.com/watch?v=xzHUFIWxljE)
+**Kaynaklar:** TÜRK DİLİ I - Kitap, [TÜRK DİLİ I  - Ünite 8 Konu Anlatımı 2](https://www.youtube.com/watch?v=xzHUFIWxljE)
 
-### Sosyal medya ortamı ve cep telefonu mesajlaşmalarında Türkçenin kullanımında ne tür özensizlikler ve yanlışlar karşımıza çıkmaktadır?
+### Günümüz Türkçesinde yaşanan bozulmalar ve yetersizlikler dilin kendi yapısından mı yoksa konuşurlardan mı kaynaklanmaktadır?
 
-Ünite 8 kaynaklarına göre sosyal medyada Türkçe kelimelerin İngilizce harf sistemine göre yazılması, büyük ve küçük harf kurallarına dikkat edilmemesi ve yalnızca ünsüz harflerle yazım yapılması yaygın özensizlikler arasındadır. Cep telefonlarıyla yapılan paylaşımlarda ise zamandan tasarruf ve ucuz kullanım gibi sebeplerle kelimeler eksik yazılmakta ve bu yanlışlar internet üzerinde hızla yayılmaktadır. Ayrıca alıyo veya bakıyon örneklerindeki gibi konuşma dilindeki ses düşmeleri ile evdeyken örneğindeki ses türemeleri de ölçünlü dili olumsuz etkilemektedir.
+AÖF Türk Dili I ders kitabının 8. ünitesine göre yaşanan sorunlar dilin kendisinden değil, konuşurların duyarsızlığından, yetersiz eğitiminden ve ana diline gerekli özeni göstermemesinden kaynaklanmaktadır [1]. Türkçe, ses yapısı, biçim özellikleri ve kelime türetme yeteneğiyle kendi kendisine yeten son derece zengin bir dildir [1]. Konuşurların kendi yetersizliklerini Türkçeye bağlayıp yabancı sözcüklerin cazibesine kapılması temel iletişim sorunlarını doğurmaktadır [1].
 
-**Kaynaklar:** [TÜRK DİLİ I  - Ünite 8 Konu Anlatımı 1](https://www.youtube.com/watch?v=5DzlVOV7M0Y), [TÜRK DİLİ I  - Ünite 8 Konu Anlatımı 2](https://www.youtube.com/watch?v=xzHUFIWxljE)
+**Kaynaklar:** TÜRK DİLİ I - Kitap
 
-### Söyleyiş yanlışları ve düzeltme işaretinin kullanılmaması dilde nasıl bir anlam karışıklığına yol açmaktadır?
+### Kitle iletişim araçlarında kullanılan söz varlığının sınırlı olması genç kuşakların dil kullanımını nasıl etkilemektedir?
 
-Ünite 8 kaynaklarına göre nasip sözündeki a sesinin uzatılması veya edebiyatımız sözündeki uzun a sesinin kısa söylenmesi temel söyleyiş yanlışlarındandır. Düzeltme işaretiyle yazılan ve ilk hecesi uzun söylenen âdet kelimesi gelenek ve alışkanlık anlamına gelirken, hecesi kısa olan adet sözcüğü sayı ve birim bildirmektedir. Gelenek anlamındaki kelimenin kısa söylenmesi veya düzeltme işareti kullanılmaması durumunda bu iki sözcük birbirine karışarak anlatım bozukluğuna yol açmaktadır.
+RTÜK için yapılan araştırmalara göre televizyon haber programlarında sunucuların kullandığı söz varlığı birkaç yüz sözcüğü geçmemekte, ilk 100 sözcük haber bültenlerinin %50'sini oluşturmaktadır [1, 2]. Türkiye'de günlük ortalama televizyon izleme oranının 5 saati aşması sebebiyle kitle iletişim araçlarındaki bu kelime kısırlığı, kaba dil ve söyleyiş bozuklukları doğrudan çocukların ve gençlerin diline yerleşmektedir [1, 2]. 1990 yılında özel yayıncılığın başlamasıyla sunucu seçiminde kurallı Türkçe ölçütünün gevşetilmesi bu olumsuzluğu artırmıştır [2].
 
-**Kaynaklar:** [TÜRK DİLİ I  - Ünite 8 Konu Anlatımı 1](https://www.youtube.com/watch?v=5DzlVOV7M0Y), [TÜRK DİLİ I  - Ünite 8 Konu Anlatımı 2](https://www.youtube.com/watch?v=xzHUFIWxljE)
+**Kaynaklar:** [TÜRK DİLİ I  - Ünite 8 Konu Anlatımı 1](https://www.youtube.com/watch?v=5DzlVOV7M0Y), TÜRK DİLİ I - Kitap
 
-### Türkçenin bir bilim dili olarak tarihsel gelişimi ve 1933 Üniversite Reformu ile Atatürk'ün bu alandaki katkıları nelerdir?
+### Türkçenin güncel dil sorunlarının çözümü için AÖF kaynaklarında hangi temel adımlar önerilmektedir?
 
-Ünite 8 kaynaklarına göre Türkçe henüz 10. yüzyılda Eski Uygurca metinlerde yabancı kavramlara Türkçe karşılıklar türetilerek bilim dili olarak kullanılmıştır. 1933 Üniversite Reformu ile öğretim üyelerine Türkçe ders malzemesi sağlama ve Türkçe eser yazma zorunluluğu getirilerek Türkçenin bilim dili olması yolunda önemli adımlar atılmıştır. Atatürk ise geometri alanında çalışarak müselles yerine üçgen, zaviyetan-ı mütekabiletan yerine iç ters açılar ve müselles-i mütesaviyül adla yerine eşkenar üçgen terimlerini türeterek geometri dilini açık ve anlaşılır kılmıştır.
+Sorunların çözümü için öncelikle eğitim sistemi aracılığıyla toplumda Türkçe bilincinin ve sevgisinin yaygınlaştırılması gerekmektedir [1, 2]. İkinci olarak radyo, televizyon ve basın kuruluşlarının doğru Türkçe kullanımını özendirmesi, RTÜK ve TDK gibi kurumların güzel Türkçe konuşanları ödüllendirmesi önem taşır [1]. Ayrıca iş yeri ve ürün adlandırmalarında tescil mevzuatının genişletilerek yasal boşlukların giderilmesi gerekmektedir [2, 1].
 
-**Kaynaklar:** [TÜRK DİLİ I  - Ünite 8 Konu Anlatımı 1](https://www.youtube.com/watch?v=5DzlVOV7M0Y), [TÜRK DİLİ I  - Ünite 8 Konu Anlatımı 2](https://www.youtube.com/watch?v=xzHUFIWxljE)
+**Kaynaklar:** TÜRK DİLİ I - Kitap, [TÜRK DİLİ I  - Ünite 8 Konu Anlatımı 2](https://www.youtube.com/watch?v=xzHUFIWxljE)
 
-### Yabancı dille öğretim yapılması ile yabancı dil öğretimi arasındaki fark nedir ve yabancı dille öğretimin sakıncaları nelerdir?
+### Yabancı dil öğretimi ile yabancı dille öğretim arasındaki fark nedir ve mesleki derslerin yabancı dilde verilmesi Türkçeyi nasıl etkiler?
 
-Ünite 8 kaynaklarına göre yabancı dille öğretim yapılması, mesleki derslerin Türkçe yerine yabancı dille verilmesidir ve bu durum Türkçenin bilim dili olarak gelişmesinin önünde büyük bir engel oluşturmaktadır. Öğrencilerin ana dilleriyle daha kolay öğrenim yaptıkları, araya yabancı dil girdiğinde okumaları anlamakta zorlandıkları ve ilgilerinin azaldığı vurgulanmaktadır. Kaynaklar bu olumsuzluklar karşısında yabancı dille öğretim yerine hazırlık sınıfı ve mesleki yabancı dil dersleriyle mükemmel bir yabancı dil öğretimi yapılması ve öğretim dilinin Türkçe olması gerektiğini savunur.
+Ders kaynaklarında yabancı dil öğretimi bir dilin öğrenilmesi gerekliliği olarak kabul edilirken, yabancı dille öğretim fen ve sosyal bilimler gibi meslek derslerinin yabancı dilde okutulması şeklinde tanımlanmaktadır [1]. Yükseköğretimde derslerin Türkçe yerine İngilizce gibi yabancı bir dille verilmesi, Türkçenin bir bilim ve öğretim dili olarak gelişmesinin önünde büyük bir engel oluşturmaktadır [1]. Ayrıca ana dili Türkçe olan öğretim üyelerinin Türkçe öğrencilere yabancı dilde ders anlatması öğretimi güçleştirmektedir [2, 1].
 
-**Kaynaklar:** [TÜRK DİLİ I  - Ünite 8 Konu Anlatımı 1](https://www.youtube.com/watch?v=5DzlVOV7M0Y), [TÜRK DİLİ I  - Ünite 8 Konu Anlatımı 2](https://www.youtube.com/watch?v=xzHUFIWxljE)
+**Kaynaklar:** TÜRK DİLİ I - Kitap, [TÜRK DİLİ I  - Ünite 8 Konu Anlatımı 2](https://www.youtube.com/watch?v=xzHUFIWxljE)
 
-### Ünite 8 kaynaklarına göre Türk Dil Kurumunun İngilizce alıntı sözcüklere karşılık olarak türettiği ve yaygınlaştırmaya çalıştığı Türkçe sözcük örnekleri nelerdir?
+### Çeviri yoluyla dilimize giren yabancı anlatım kalıpları ne demektir ve bunlara hangi ifadeler örnek gösterilebilir?
 
-Ünite 8 kaynaklarına göre Türk Dil Kurumu, dilimize giren yabancı sözcüklere yeni Türkçe karşılıklar üreterek bunları yaygınlaştırma çabası içindedir. Kaynaklarda bu çabaların örneği olarak anchorman yerine ana haber sunucusu ve selfie yerine öz çekim türetimleri verilmiştir. Ayrıca bilim, sanat ve spor alanlarında akım, akışkan, alyuvar, çarpan, çizelge, çözelti, değişken, denklem, kavram, nicelik, nitelik, ölçüt ve sayısal gibi binlerce terim söz varlığımıza kazandırılmıştır.
+Sözcükleri Türkçe olmasına rağmen anlatım kalıbı Batı dillerinden harfiyen aktarılan ifadelere çeviri yoluyla yabancı anlatım kalıpları denmektedir [1, 2]. Ders kitabında 'çay içmek' veya 'kahve içmek' yerine 'çay almak/kahve almak', 'hoşça kal' yerine 'kendine iyi bak' ve 'özür dilerim' yerine 'üzgünüm' demek bu duruma örnek verilmiştir [2]. Bu tür kalıplar Türkçenin söz dizimi yapısına aykırı olduğu gibi Türk kültüründe ve geleneksel kullanımında da yer almamaktadır [2].
 
-**Kaynaklar:** [TÜRK DİLİ I  - Ünite 8 Konu Anlatımı 1](https://www.youtube.com/watch?v=5DzlVOV7M0Y), [TÜRK DİLİ I  - Ünite 8 Konu Anlatımı 2](https://www.youtube.com/watch?v=xzHUFIWxljE)
+**Kaynaklar:** [TÜRK DİLİ I  - Ünite 8 Konu Anlatımı 2](https://www.youtube.com/watch?v=xzHUFIWxljE), TÜRK DİLİ I - Kitap
 
-### Ünite 8 kaynaklarında dildeki güncel sorunların çözümü için hangi temel öneriler sunulmaktadır ve kaynakların kapsamadığı hususlar var mıdır?
+### İthal ürünlerin kullanım kılavuzlarında Türkçeye yer verilmemesi dil ve tüketici hakları açısından ne gibi sorunlar doğurmaktadır?
 
-Ünite 8 kaynaklarına göre sorunların çözümü için öncelikle toplumda ana dili bilinci artırılmalı ve eğitim sisteminde Türkçeyi sevdirecek faaliyetlere ağırlık verilmelidir. Kitle iletişim araçlarında doğru Türkçe kullanımı yaygınlaştırılmalı, yayıncılara yönelik kurslar düzenlenmeli, haber sunucusu seçiminde düzgün Türkçe kriteri aranmalı ve ticari alandaki yasal boşluklar giderilmelidir. Kaynaklar genel ilke ve önerileri sunmuş olmakla birlikte, uygulanacak yasal yaptırımların veya idari cezaların ayrıntılı maddelerini kapsamamaktadır ve bu hususlar metinde yer almadığı için açıkça belirtilmektedir.
+İthal ürünlerin kullanım kılavuzlarında çok sayıda yabancı dil bulunmasına rağmen Türkçenin yer almaması ana dilimize duyarsızlığı ve yasal denetim eksikliğini gösterir [1]. Bu durum dil sorunu olmanın ötesinde tüketicilerin ürünü yanlış kullanıp zarar görmelerine yol açan ciddi bir tüketici hakkı ihlalidir [1]. Ders kitabında kılavuzu yalnızca İngilizce olduğu için kazağını makinede yıkayıp bozan tüketici olayı bu duruma somut örnek gösterilmiştir [1].
 
-**Kaynaklar:** [TÜRK DİLİ I  - Ünite 8 Konu Anlatımı 1](https://www.youtube.com/watch?v=5DzlVOV7M0Y), [TÜRK DİLİ I  - Ünite 8 Konu Anlatımı 2](https://www.youtube.com/watch?v=xzHUFIWxljE)
+**Kaynaklar:** TÜRK DİLİ I - Kitap
 
-### İngilizcenin Türkçe üzerindeki yoğun olumsuz etkileri yazım, söyleyiş ve söz diziminde ne tür bozulmalara yol açmaktadır?
+### İş yaşamındaki dil yabancılaşması ve dükkan tabelalarındaki bozulmalar kaynaklarda nasıl açıklanmaktadır?
 
-Ünite 8 kaynaklarına göre geçmişteki Arapça, Farsça, İtalyanca ve Yunanca alıntıların aksine, özellikle İkinci Dünya Savaşı sonrasında İngilizceden alınan sözcükler Türkçenin ses yapısına uydurulmadan orijinal biçimleriyle dile girmeye başlamıştır. Dilde fakslamak, zaplamak, zoomlamak gibi eylemler türetilmiş, Türkçedeki -lar/-ler çoğul eki yerine çiçekş örneğindeki gibi İngilizce -s çoğul eki ve ferhat's örneğindeki aitlik ekleri kullanılmaya başlanmıştır. Ayrıca kahve içmek yerine kahve almak veya hoşça kal yerine kendine iyi bak gibi kalıplaşmış İngilizce söyleyişler Türkçenin söz dizimini bozmaktadır.
+Ders kitabında 'Rainbow Kasabı', 'Coiffeur Angle' veya 'Börek Center' gibi yabancı adlandırmaların yanı sıra 'Eskidji' ve 'Yemish' gibi Türkçe sözcüklerin yabancı imlayla yazılması ticari yabancılaşma olarak tanımlanır [1, 2]. Ayrıca 'Derman Eczanesi' yerine 'Eczane Derman' denmesi Türkçenin söz dizim ilkelerini hiçe sayan ciddi bir bozulmadır [1, 2]. Bu durumun temelinde ticari isim tescilindeki yasal boşluklar ve denetimsizlik yatmaktadır [1, 2].
 
-**Kaynaklar:** [TÜRK DİLİ I  - Ünite 8 Konu Anlatımı 1](https://www.youtube.com/watch?v=5DzlVOV7M0Y), [TÜRK DİLİ I  - Ünite 8 Konu Anlatımı 2](https://www.youtube.com/watch?v=xzHUFIWxljE)
+**Kaynaklar:** [TÜRK DİLİ I  - Ünite 8 Konu Anlatımı 2](https://www.youtube.com/watch?v=xzHUFIWxljE), TÜRK DİLİ I - Kitap

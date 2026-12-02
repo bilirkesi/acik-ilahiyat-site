@@ -28,7 +28,10 @@ Generation (`data/` → richer content):
   book, and `--normalize` lists that book as the fallback source.
   `renumber_citations()` drops the citation markers that point outside the source list (NotebookLM sometimes
   numbers a source of the whole notebook), renumbers the rest from 1, and falls back to the chapter's sources
-  when no marker fits.
+  when no marker fits. `ensure_authority()` then appends the chapter's top-tier source when the answer cited
+  only lower tiers even though the book was in the ask's scope, so every item lists the textbook and
+  `check_chat_corpus.py` has nothing to warn about on grounding; `--normalize` applies the same rule to an
+  existing corpus without asking NotebookLM again.
 - `render_brand_icons.py` — the brand emblem (an open book with light behind it) from one geometry: writes
   `generator/site-template/favicon.svg` and `crest.svg` plus the PWA icons (`icons/*.png`, Pillow). The crest
   in `app.js` carries the same coordinates; `tests/test_brand.py` compares them.
@@ -98,7 +101,7 @@ Validation:
   repeat within a course; placeholder answers ("bilmiyorum", "as an ai") fail. Answers outside 2–5 sentences, short
   answers and chapters without questions are warnings. Each item's source list is also checked for the course's top
   `grounding.tiers` source (the textbook): a chapter whose items list captions only warns, and `--strict` makes it an
-  error (the three regenerated corpora still list captions only until `generate_chat.py --force` runs). Errors exit 1;
+  error (`generate_chat.py` writes the book into every item, so a regenerated corpus is clean on this check). Errors exit 1;
   `--slug` limits the run, `--quiet` hides warnings.
 - `audit_sources.py` — per chapter, the `grounding.tiers` rank of assigned and cited sources; flags chapters with no textbook source. `--strict` exits 1 when a course notebook has no textbook at all.
 

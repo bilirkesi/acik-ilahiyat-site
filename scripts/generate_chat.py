@@ -30,7 +30,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "generator" / "scripts"))
 
 from common import (cli_language, find_cli, language_code, load_university, notebook_source_id,  # noqa: E402
-                    require_cli, with_authority)
+                    require_cli, source_tier, with_authority)
 from pipeline import fix_json_escapes  # noqa: E402
 
 # Sitede gösterilecek metin dili: dersin kendi dili.
@@ -207,6 +207,26 @@ def renumber_citations(answer, sources, fallback=None):
     return text, cited
 
 
+def ensure_authority(cited, scope, tiers=None):
+    """Ogenin kaynak listesine bolumun ust katman kaynagini ekler.
+
+    `with_authority` ders kitabini her bolumun kapsamina koyar, ama model bazi cevaplarda yalnizca
+    ders anlatimina atif verir; o ogenin kaynak listesi o zaman kitabi listelemez ve
+    `scripts/check_chat_corpus.py` bolumu uyarir. Kitap kapsamda oldugu icin liste eksik kalirsa
+    sonuna eklenir: mevcut atif numaralari korunur, ayni kaynak iki kez yazilmaz.
+    """
+    if not tiers or any(source_tier(s, tiers) == 0 for s in cited):
+        return list(cited)
+    out = list(cited)
+    seen = {source_key(s) for s in out}
+    for s in scope:
+        key = source_key(s)
+        if source_tier(s, tiers) == 0 and key not in seen:
+            out.append({"title": s["title"], "url": s.get("url") or ""})
+            seen.add(key)
+    return out
+
+
 def chapter_sources(plan, state, tiers=None):
     """Bolum basina kaynak listesi: {bolum: [{title, url}, ...]}."""
     sources = list(state.get("sources", {}).values())
@@ -217,7 +237,7 @@ def chapter_sources(plan, state, tiers=None):
     return out
 
 
-def normalize_corpus(corpus, chapters=None):
+def normalize_corpus(corpus, chapters=None, tiers=None):
     """Korpusun butun kayitlarinda atif numaralarini duzeltir.
 
     `chapters` bolum basina kaynak listesi verir; kaynagi kalmayan cevaplara bolumun
@@ -227,6 +247,7 @@ def normalize_corpus(corpus, chapters=None):
     for it in corpus.get("items", []):
         fallback = chapters.get(int(it.get("chapter") or 0))
         it["a"], it["sources"] = renumber_citations(it.get("a"), it.get("sources"), fallback)
+        it["sources"] = ensure_authority(it["sources"], fallback or [], tiers)
     return corpus
 
 
@@ -250,7 +271,7 @@ def main() -> int:
         state = json.loads((d / "state.json").read_text(encoding="utf-8-sig"))
         tiers = (load_university(ROOT, args.slug).get("grounding") or {}).get("tiers") or []
         corpus = normalize_corpus(json.loads(out_path.read_text(encoding="utf-8-sig")),
-                                  chapter_sources(plan, state, tiers))
+                                  chapter_sources(plan, state, tiers), tiers)
         out_path.write_text(json.dumps(corpus, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         print(f"normalized {out_path.relative_to(ROOT)}: {len(corpus['items'])} questions")
         return 0
@@ -335,6 +356,7 @@ def main() -> int:
                 continue
             # Atif numaralari kaynak listesine gore yeniden numaralandirilir.
             answer, cited = renumber_citations(answer, listed, chapter_srcs)
+            cited = ensure_authority(cited, chapter_srcs, tiers)
             items.append({
                 "key": key,
                 "chapter": n,

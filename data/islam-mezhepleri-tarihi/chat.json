@@ -6,12 +6,20 @@
       "key": "ch1",
       "chapter": 1,
       "chapterTitle": "Din, Mezhep İlişkisi ve Mezhepleşme Süreci",
-      "q": "2. derse göre kurumsallaşan bir mezhep tarih boyunca hep aynı yapıda mı kalır?",
-      "a": "2. derse göre mezhepler birer canlı organizma gibi varlığa gelen, zaman içinde genişleyen, daralan, başka bir mezheple birleşen veya silinen dinamik yapılardır [1]. Örneğin Süfyan es-Sevri ve Taberi gibi alimlerin mezhepleri zamanla takipçisi kalmadığı için tarihe karışmıştır [1]. Hatta 12 İmam Şiiliğindeki Babilik hareketinin Bahailik şeklinde müstakil bir dine dönüşmesi gibi sıradışı süreçler de yaşanabilmektedir [1].",
+      "q": "Bir fikri hareket veya mezhep nasıl teşekkül eder, baştan planlanmış bir yapı mıdır?",
+      "a": "Mezhepler baştan planlanıp masa başında kurgulanan hareketler değildir [1, 2]. Süreç ilk olarak yeni bir durum karşısında yetkin bir alimin çözüm üretmesiyle, yani sivil inisiyatif olarak başlar [2]. Bu görüşler etrafında bir kitlenin toplanmasıyla cemaatleşme aşamasına geçilir ve zamanla kurumsallaşarak mezhebe dönüşür [2, 3].",
       "sources": [
         {
           "title": "1- The Relationship Between Religion and Sects | History of Sects | Assoc. Prof. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=b4gBBKiduvg"
+        },
+        {
+          "title": "2- Bir Mezhep Nasıl Oluşur? | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
+          "url": "https://www.youtube.com/watch?v=-7EaH53FX1U"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
         }
       ]
     },
@@ -19,12 +27,16 @@
       "key": "ch1",
       "chapter": 1,
       "chapterTitle": "Din, Mezhep İlişkisi ve Mezhepleşme Süreci",
-      "q": "Bir mezhep baştan planlanmış bir hareket olarak mı ortaya çıkar yoksa nasıl başlar?",
-      "a": "2. derse göre mezhepler masa başında oturulup baştan planlanarak kurulan hareketler değildir [1]. Mezhepleşme süreci ilk aşamada toplumsal bir yenilik veya soru karşısında yetkin bir alimin çözüm üretmesiyle, yani bir sivil inisiyatif olarak başlar [1]. Bu alimin duruşu ve verdiği cevaplar etrafında zamanla bir kitle toplanarak cemaat aşamasına geçilir [1].",
+      "q": "Cemaat aşamasından müstakil bir mezhebe geçişte ikinci adamın rolü nedir?",
+      "a": "Kurucu imamdan sonra gelen ve ikinci adam olarak adlandırılan sistemleştirici alimler mezhepleşmede hayati bir role sahiptir [1]. İkinci adam, kendisine ulaşan fikir ve pratik birikimini derleyip yazılı literatüre dönüştürür [1, 2]. Bu sistemleştirme sayesinde gruba ayırt edici bir kimlik kazandırılarak müstakil mezhebi yapı inşa edilir [1].",
       "sources": [
         {
-          "title": "1- The Relationship Between Religion and Sects | History of Sects | Assoc. Prof. Dr. Kadir Gömbeyaz",
-          "url": "https://www.youtube.com/watch?v=b4gBBKiduvg"
+          "title": "2- Bir Mezhep Nasıl Oluşur? | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
+          "url": "https://www.youtube.com/watch?v=-7EaH53FX1U"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
         }
       ]
     },
@@ -32,25 +44,16 @@
       "key": "ch1",
       "chapter": 1,
       "chapterTitle": "Din, Mezhep İlişkisi ve Mezhepleşme Süreci",
-      "q": "Cemaat aşamasındaki bir yapının müstakil bir mezhebe dönüşmesinde 'ikinci adam'ın rolü nedir?",
-      "a": "2. derse göre kurucu imamdan sonra gelen ve ikinci adam olarak adlandırılan sistemleştirici şahsiyetler mezhepleşmede hayati bir role sahiptir [1]. İkinci adam, kendisine ulaşan fikir ve uygulamaları derleyip yazılı literatüre dönüştürür ve gruba ayırt edici bir kimlik kazandırır [1]. Bu sistemleştirmenin ardından medreseler ve hiyerarşik yapılarla kurumsallaşma sağlanarak mezhep teşekkülü tamamlanır [1].",
+      "q": "Din ile mezhep arasındaki temel nitelik farkı nedir ve mezhebin beşeri olması onun değerini düşürür mü?",
+      "a": "Din tektir, ilahi kaynaklıdır ve peygamber vasıtasıyla vahyedilmiştir; mezhepler ise masum olmayan alimlerin ceht ve gayretleriyle şekillenen çoklu, beşeri oluşumlardır [1, 2]. Mezheplerin beşeri karaktere sahip olması onların değersiz veya yanlış olduğu anlamına gelmez, çünkü Peygamber sonrası dönemde dinin anlaşılması için başka bir imkan kalmamıştır [1]. Ayrıca din bir inanan için üst kimlik kabul edilirken mezhep alt kimliği temsil etmektedir [2].",
       "sources": [
         {
           "title": "1- The Relationship Between Religion and Sects | History of Sects | Assoc. Prof. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=b4gBBKiduvg"
-        }
-      ]
-    },
-    {
-      "key": "ch1",
-      "chapter": 1,
-      "chapterTitle": "Din, Mezhep İlişkisi ve Mezhepleşme Süreci",
-      "q": "Din ve Mezhep İlişkisi derslerinde ameli mezheplerin detaylı fıkhi içtihat usulleri kapsanmakta mıdır?",
-      "a": "Ders kaynakları ameli mezheplerin detaylı fıkhi içtihat usullerini veya ameli mezheplerin tarihini kapsamamaktadır [1]. 1. derste açıkça belirtildiği üzere bu ders serisi ameli mezheplere değil, siyasi ve itikadi saiklerle ortaya çıkan fırkalara odaklanmaktadır [1]. Kaynaklar ameli fıkıh detaylarını içermediğini ve odağının itikadi ayrışmalar olduğunu açıkça vurgulamaktadır [1].",
-      "sources": [
+        },
         {
-          "title": "1- The Relationship Between Religion and Sects | History of Sects | Assoc. Prof. Dr. Kadir Gömbeyaz",
-          "url": "https://www.youtube.com/watch?v=b4gBBKiduvg"
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
         }
       ]
     },
@@ -59,8 +62,12 @@
       "chapter": 1,
       "chapterTitle": "Din, Mezhep İlişkisi ve Mezhepleşme Süreci",
       "q": "Hz. Peygamber döneminde mezheplerin bulunmayışının temel nedeni nedir?",
-      "a": "1. derse göre Hz. Peygamber hayattayken bizzat vahiy alan masum bir otorite bulunduğu için o dönemde mezheplerin olmaması son derece doğaldır [1]. Hz. Peygamber tartışmalı konuları vahiyle veya kendi teşri yetkisiyle çözüme kavuşturduğu için ashap arasında ayrışma yaşanmamıştır [1]. Vefatıyla birlikte yaşayan peygamberlik otoritesi sona ermiş ve otorite metinlere devredilmiştir [1].",
+      "a": "Hz. Peygamber hayattayken inananların arasında bizzat bulunmakta, vahiyle irşat etmekte ve karşılaşılan problemleri doğrudan çözmektedir [1]. Bu süreçte vahiyle yönlendirilen masum bir otorite var olduğu için toplumsal ve fikri ayrılıklara yol açacak ihtilaflar önlenmiştir [1, 2]. Dolayısıyla Hz. Peygamber döneminde mezheplerin bulunmaması son derece doğaldır [2].",
       "sources": [
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
+        },
         {
           "title": "1- The Relationship Between Religion and Sects | History of Sects | Assoc. Prof. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=b4gBBKiduvg"
@@ -72,8 +79,33 @@
       "chapter": 1,
       "chapterTitle": "Din, Mezhep İlişkisi ve Mezhepleşme Süreci",
       "q": "Hz. Peygamber'in vefatından sonra mezhepleşmenin ortaya çıkması neden kaçınılmaz ve doğal bir süreçtir?",
-      "a": "1. derse göre Peygamber Efendimizden sonra artık vahiy alan ve masum olan bir kişi veya kurum otoritesi kalmamıştır [1]. Müslüman alimlerin yeni karşılaşılan meseleleri Kur'an ve sünnet metinlerine dayanarak kendi insani ceht ve gayretleriyle çözme zorunluluğu doğmuştur [1]. Alimlerin masum olmaması ve bilgi birikimlerinin farklılığı sebebiyle ihtilaf etmeleri ve mezhepleşmeleri kaçınılmaz ve doğal bir süreçtir [1].",
+      "a": "Vefat sonrasında vahiy alan masum bir otoritenin kalmamasıyla dini otorite Kur'an ve sünnet metinlerine devredilmiştir [1]. Alimlerin karşılaştıkları yeni soru ve sorunlara bu metinlerden kendi insani gayretleriyle çözüm üretme zorunluluğu doğmuştur [1]. Masum olmayan alimlerin farklı bilgi birikimi ve yaklaşımları sebebiyle ihtilaf etmeleri ve mezheplerin teşekkül etmesi tabii bir süreçtir [1].",
       "sources": [
+        {
+          "title": "1- The Relationship Between Religion and Sects | History of Sects | Assoc. Prof. Dr. Kadir Gömbeyaz",
+          "url": "https://www.youtube.com/watch?v=b4gBBKiduvg"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "key": "ch1",
+      "chapter": 1,
+      "chapterTitle": "Din, Mezhep İlişkisi ve Mezhepleşme Süreci",
+      "q": "Kurumsallaşan bir mezhep tarih boyunca aynı yapıda mı kalır yoksa nasıl bir gelişim izler?",
+      "a": "Mezhepler sabit değil, zaman içinde varlığa gelen, genişleyen, daralan veya silinebilen canlı ve dinamik yapılardır [1, 2, 3]. Nitekim İmam Taberi veya Süfyan es-Sevri'nin mezhepleri gibi bazı yapılar takipçisi kalmadığı için tarihe karışmıştır [1]. Hatta Babilik hareketinin Bahailiğe dönüşmesi gibi bazı mezhebi yapılar süreç içerisinde müstakil bir dine evrilebilmektedir [2, 1].",
+      "sources": [
+        {
+          "title": "2- Bir Mezhep Nasıl Oluşur? | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
+          "url": "https://www.youtube.com/watch?v=-7EaH53FX1U"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
+        },
         {
           "title": "1- The Relationship Between Religion and Sects | History of Sects | Assoc. Prof. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=b4gBBKiduvg"
@@ -85,11 +117,15 @@
       "chapter": 1,
       "chapterTitle": "Din, Mezhep İlişkisi ve Mezhepleşme Süreci",
       "q": "Mezhep ve fırka kavramlarının kökeni nedir ve aralarındaki anlam farkı kaynaklarda nasıl açıklanmaktadır?",
-      "a": "1. derse göre 'mezhep', Arapçada gitme eyleminin yapıldığı yer yani 'yol' anlamına gelen zehebe kökünden türemiştir ve hedefe ulaştıran olumlu bir içeriğe sahiptir [1]. 'Fırka' kelimesinin kökünde ise bölme, parçalanma ve bir bütünün bozulması anlamı yer almaktadır [1]. Arapça kullanımda ameli oluşumlar için daha çok mezhep, siyasi ve itikadi gruplaşmalar için ise fırka terimi tercih edilmektedir [1].",
+      "a": "Mezhep kelimesi Arapçada zehebe kökünden türemiş olup gidilecek yolu ifade eder ve olumlu bir içeriğe sahiptir [1, 2]. Fırka kelimesinin kökünde ise parçalanma ve bir bütünün bozulması anlamı bulunur [1]. Türkçe kullanımda mezhep sözcüğü hem ameli hem de itikadi oluşumları kapsarken, Arapça literatürde itikadi yapılara fırka, ameli yapılara ise mezhep denmesi tercih edilir [1, 2].",
       "sources": [
         {
           "title": "1- The Relationship Between Religion and Sects | History of Sects | Assoc. Prof. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=b4gBBKiduvg"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
         }
       ]
     },
@@ -97,12 +133,16 @@
       "key": "ch1",
       "chapter": 1,
       "chapterTitle": "Din, Mezhep İlişkisi ve Mezhepleşme Süreci",
-      "q": "Mezheplerin kaynağı ilahi midir yoksa beşeri midir ve bu durum mezhebin değerini düşürür mü?",
-      "a": "1. derse göre din ilahi kaynaklı iken mezhepler Müslüman alimlerin kendi ceht ve gayretleriyle ortaya koydukları beşeri yapılardır [1]. Mezheplerin beşeri karaktere sahip olması onların değersiz veya yanlış olduğu anlamına gelmez, çünkü Peygamber sonrası dönemde dinin anlaşılması için başka bir imkan yoktur [1]. Bu beşeri mahiyeti bilmek, mezhebi doğrudan din ile eşitlemeyi ve aynileştirmeyi önlemek açısından faydalıdır [1].",
+      "q": "Mezheplerin toplumsal işlevi nedir ve insanlar arasındaki ayrışmayı nasıl etkilerler?",
+      "a": "Mezhepler, nasların açıkça hüküm koymadığı sahalarda dinin nasıl yaşanacağını gösteren birer uzmanlık rehberidir [1]. Görünürde insanları bölüyor gibi görünseler de muhtemel binlerce bireysel yorumu birkaç ana görüş etrafında toplayarak aslında birleştirici bir rol üstlenirler [1]. Mezhepler dinin kesinleşmiş ilkelerinde değil, yoruma açık ve yeni çıkan problemlerde devreye girer [1].",
       "sources": [
         {
           "title": "1- The Relationship Between Religion and Sects | History of Sects | Assoc. Prof. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=b4gBBKiduvg"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
         }
       ]
     },
@@ -110,12 +150,16 @@
       "key": "ch1",
       "chapter": 1,
       "chapterTitle": "Din, Mezhep İlişkisi ve Mezhepleşme Süreci",
-      "q": "Mezheplerin toplumsal işlevi nedir, insanları ayrıştırır mı yoksa birleştirir mi?",
-      "a": "1. derse göre mezhepler, nasların açıkça konuşmadığı sahalarda dinin nasıl anlaşılıp yaşanacağını gösteren birer uzmanlık rehberidir [1]. Görünürde insanları bölüyor gibi görünseler de aslında muhtemel binlerce bireysel yorumu birkaç ana görüş etrafında toplayarak birleştirici bir rol üstlenirler [1]. Mezhepler dinin kesinleşmiş ilkelerinde değil, yoruma açık ve yeni çıkan problemlerde devreye girer [1].",
+      "q": "Yaratılış fıtratı ile mezhepleşme arasındaki ilişki kaynaklarda nasıl açıklanmaktadır?",
+      "a": "Mezhepleşmenin temelinde insanın yaratılışından gelen ihtilaf olgusu ve insan faktörü yatmaktadır [1]. İnsan sadece dış görünüşüyle değil, olaylara bakış tarzı ve değerlendirme biçimi itibarıyla da farklılık üzere yaratılmıştır [1]. Kur'an'da da belirtildiği üzere insanların bu farklı fıtratta yaratılması Allah tarafından murat edilmiş bir durumdur [1].",
       "sources": [
         {
-          "title": "1- The Relationship Between Religion and Sects | History of Sects | Assoc. Prof. Dr. Kadir Gömbeyaz",
-          "url": "https://www.youtube.com/watch?v=b4gBBKiduvg"
+          "title": "2- Bir Mezhep Nasıl Oluşur? | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
+          "url": "https://www.youtube.com/watch?v=-7EaH53FX1U"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
         }
       ]
     },
@@ -123,9 +167,13 @@
       "key": "ch1",
       "chapter": 1,
       "chapterTitle": "Din, Mezhep İlişkisi ve Mezhepleşme Süreci",
-      "q": "İnsanın yaratılış fıtratı ile mezhepleşme arasındaki ilişki 2. derse göre nasıl açıklanmaktadır?",
-      "a": "2. derse göre mezhepleşmenin temelinde insanın yaratılışından gelen ihtilaf olgusu ve insan faktörü yatmaktadır [1]. İnsan sadece dış görünüşüyle değil, olaylara bakış tarzı ve değerlendirme şekli itibarıyla da farklılık üzere yaratılmış bir varlıktır [1]. Ders kaynaklarında belirtildiği üzere insanlığın bu farklılık üzere yaratılması Cenab-ı Hak tarafından murat edilmiş bir durumdur [1].",
+      "q": "İslam Mezhepleri Tarihi (İlmu Makalati'l-Firak) disiplininin ana inceleme konusu nedir?",
+      "a": "İslam Mezhepleri Tarihi ya da İlmu Makalati'l-Firak'ın konusu, inanç ve siyaset ekseninde oluşan fırkalaşmalardır [1]. Bu bilim dalı Hanefilik ve Şafiilik gibi fıkıh mezheplerini doğrudan konu edinmez [1, 2]. Ameli mezhepler sert ötekileştirici bir dil izlemezken, itikadi ve siyasi fırkalaşmalar toplumsal bütünlüğü ve ayrışmaları doğrudan etkilediği için bu disiplinin odağını oluşturur [2].",
       "sources": [
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
+        },
         {
           "title": "1- The Relationship Between Religion and Sects | History of Sects | Assoc. Prof. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=b4gBBKiduvg"
@@ -136,12 +184,16 @@
       "key": "ch2",
       "chapter": 2,
       "chapterTitle": "Hak Mezhep Söylemi ve Mezhepleşmenin Sebepleri",
-      "q": "Bir mezhebin kendisini \"hak mezhep\" olarak görmesi doğru mudur ve bu söylem ne zaman bir probleme dönüşür?",
-      "a": "\"3- Hak Mezhep Söylemi\" isimli derse göre her mezhebin kendisini naslara ve İslam'ın ruhuna en uygun yorum olarak görüp \"hak\" kabul etmesi son derece doğaldır [1]. Ancak ulema ulaştığı neticenin ilahi murada kesin uygunluğundan emin olamayacağı için görüşlerinin sonuna \"Allahu alem\" ekler [1]. Bu durum, bir mezhebin \"tek hak benim\" diyerek diğer mezhepleri dinin dışına atmaya, sapkınlıkla veya tekfirle suçlamaya başladığı anda tehlikeli bir probleme dönüşür.",
+      "q": "Bir mezhebin kendisini \"hak mezhep\" olarak görmesi doğal mıdır ve bu söylem ne zaman bir probleme dönüşür?",
+      "a": "\"3- Hak Mezhep Söylemi\" isimli derse göre her mezhebin kendi anlayışını naslara ve İslam'ın ruhuna en uygun yorum kabul edip \"hak\" görmesi son derece doğaldır [1]. Ancak beşeri içtihatta ulaştığı neticenin ilahi murada kesin uygunluğundan emin olunamayacağı için ulema görüşlerinin sonuna \"Allahu alem\" eklemiştir [1]. Bu durum, bir mezhebin \"tek hak benim\" diyerek kendisini dinin yerine koymaya ve diğer grupları dinden çıkarmaya başladığı anda tehlikeli bir probleme dönüşür [1].",
       "sources": [
         {
           "title": "3- \"Hak Mezhep\" Söylemi | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=hNIKhXt1hDw"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
         }
       ]
     },
@@ -150,11 +202,15 @@
       "chapter": 2,
       "chapterTitle": "Hak Mezhep Söylemi ve Mezhepleşmenin Sebepleri",
       "q": "Dış kültürlerden gelen zihinsel meydan okumalara karşı Müslüman alimlerin benimsediği iki temel yaklaşım nedir?",
-      "a": "\"4- İslam'da Mezhepleşmenin Sebepleri\" isimli derse göre birinci yaklaşım, dinde olmayan şeyleri söyleyip dini bozma korkusuyla sadece sahabe ve tabiinden gelen rivayetlerle yetinen ve yeni sorulara karşı susmayı seçen muhafazakar (rivayetçi) tutumdur [1]. İkinci yaklaşım ise rivayet bulunmayan yeni felsefi sorulara Kur'an ve sünnetteki ilkeler doğrultusunda akıl, kıyas ve tevil kapısını açarak cevap üreten kelamcı tutumdur. Kaynaklar bu iki yaklaşımın felsefi ve mantıksal derinliğini detaylandırırken, bu yaklaşımların çağdaş dönemdeki temsilcilerini kapsamamaktadır [Ders kaynaklarında yer almamaktadır].",
+      "a": "\"4- İslam'da Mezhepleşmenin Sebepleri\" dersine göre birinci yaklaşım, dinde olmayan şeyleri söyleyip dini bozma korkusuyla sadece rivayetlerle yetinen muhafazakar (rivayetçi) tutumdur [1]. İkinci yaklaşım ise rivayet bulunmayan yeni felsefi sorulara Kur'an ve sünnetteki ilkeler doğrultusunda akıl, kıyas ve tevil kapısını açarak cevap üreten kelamcı tutumdur [1]. Kaynaklar bu iki yaklaşımın felsefi ve mantıksal boyutlarını ele almakla birlikte, bu yaklaşımların çağdaş dönemdeki fıkhi içtihat detaylarını kapsamamaktadır [1].",
       "sources": [
         {
           "title": "4- İslam'da Mezhepleşmenin Sebepleri | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=NbB-jbETFFY"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
         }
       ]
     },
@@ -163,11 +219,15 @@
       "chapter": 2,
       "chapterTitle": "Hak Mezhep Söylemi ve Mezhepleşmenin Sebepleri",
       "q": "Erken dönemde Hristiyanlıkla karşılaşma ve Yuhanna el-Dımeşki'nin itirazı hangi itikadi tartışmayı tetiklemiştir?",
-      "a": "\"4- İslam'da Mezhepleşmenin Sebepleri\" isimli derse göre Hristiyan din adamı Yuhanna el-Dımeşki, Kur'an'da Hz. İsa için kullanılan \"Allah'ın kelimesi\" ifadesinden hareketle kelamın Ezeli olduğunu, dolayısıyla Hz. İsa'nın da tanrısal olduğunu iddia etmiştir [1]. Bu soru üzerine Müslümanlar arasında Kur'an'ın mahluk (yaratılmış) olup olmadığı ve Allah'ın zati-sübuti sıfatlarının mahiyeti gibi daha önce hiç gündemde olmayan derin kelami tartışmalar başlamıştır [1]. Bu tartışmalar kelam ilminin doğuşuna ve yeni itikadi mezheplerin teşekkülüne yol açmıştır [1].",
+      "a": "\"4- İslam'da Mezhepleşmenin Sebepleri\" dersine göre Emevi sarayında görev yapan Yuhanna el-Dımeşki, Kur'an'da Hz. İsa için kullanılan \"Allah'ın kelimesi\" ifadesinden hareketle kelamın Ezeli olduğunu iddia etmiştir [1]. Bu soru üzerine Müslümanlar arasında Kur'an'ın mahluk (yaratılmış) olup olmadığı ve Allah'ın sıfatlarının mahiyeti gibi derin kelami tartışmalar doğmuştur [1]. Bu süreç kelam ilminin şekillenmesine ve yeni itikadi ayrışmaların ortaya çıkmasına zemin hazırlamıştır [1].",
       "sources": [
         {
           "title": "4- İslam'da Mezhepleşmenin Sebepleri | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=NbB-jbETFFY"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
         }
       ]
     },
@@ -176,11 +236,15 @@
       "chapter": 2,
       "chapterTitle": "Hak Mezhep Söylemi ve Mezhepleşmenin Sebepleri",
       "q": "Hz. Peygamber'den sonra dini nasların otorite haline gelmesi itikadi ihtilafları nasıl etkilemiştir?",
-      "a": "\"4- İslam'da Mezhepleşmenin Sebepleri\" isimli derse göre Hz. Peygamber'in vefatıyla masum otorite sona ermiş ve dini hüküm koyma otoritesi Kur'an ve sünnet metinlerine devredilmiştir [1]. Ancak metin kendiliğinden konuşmadığı ve alimler tarafından konuşturulduğu için farklı bilgi birikimine sahip alimler aynı metinden farklı sonuçlar çıkarmıştır. Bütün itikadi fırkalar kendi haklılıklarını aynı Kur'an ve sünnet naslarına dayanarak temellendirmeye çalışmıştır [1].",
+      "a": "\"4- İslam'da Mezhepleşmenin Sebepleri\" dersine göre Hz. Peygamber'in vefatıyla tartışılmaz otorite sona ermiş ve dini hüküm çıkarma görevi Kur'an ve sünnet metinlerine devredilmiştir [1]. Ancak metin kendiliğinden konuşmayıp alimler tarafından konuşturulduğu için farklı bilgi birikimine sahip uzmanlar aynı metinden farklı sonuçlar çıkarmıştır [1]. Nitekim bütün itikadi fırkalar kendi haklılıklarını aynı Kur'an ve sünnet malzemesine dayanarak temellendirmeye çalışmıştır [1].",
       "sources": [
         {
           "title": "4- İslam'da Mezhepleşmenin Sebepleri | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=NbB-jbETFFY"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
         }
       ]
     },
@@ -188,12 +252,16 @@
       "key": "ch2",
       "chapter": 2,
       "chapterTitle": "Hak Mezhep Söylemi ve Mezhepleşmenin Sebepleri",
-      "q": "Kur'an-ı Kerim'in 23 yıllık süreçte olaylar ve bağlamlar üzerine inmiş bir hitap olması anlamlandırma açısından ne tür bir sonuç doğurur?",
-      "a": "\"4- İslam'da Mezhepleşmenin Sebepleri\" isimli derse göre Kur'an-ı Kerim, bizzat hayatın içinde yaşanan olaylar ve sorular üzerine söz olarak inmiş bir hitaplar antolojisidir. Bu nedenle bir ayetin muradını anlamak için indiği bağlamın (esbab-ı nüzul) doğru bilinmesi şarttır [1]. Bağlam bilgisi göz ardı edildiğinde veya koptuğunda ayetler farklı taraflarca istenilen yöne çekilebilmiş ve farklı itikadi yorumların kaynağı haline gelebilmiştir [1].",
+      "q": "Kur'an-ı Kerim'in bizzat olaylar üzerine inmiş bir hitap olması anlamlandırma açısından ne tür bir sonuç doğurur?",
+      "a": "\"4- İslam'da Mezhepleşmenin Sebepleri\" dersine ve AÖF Ders Kitabı 2. Ünite'ye göre Kur'an-ı Kerim, bizzat hayatın içinde yaşanan olaylar ve sorular üzerine söz olarak inmiştir [1, 2]. Bu nedenle bir ayetin muradını doğru anlamak için indiği bağlam bilgisinin gözetilmesi şarttır [1]. Bağlam bilgisi koptuğunda veya göz ardı edildiğinde ayetler farklı taraflarca istenilen yöne çekilebilmiş ve farklı itikadi tutumların meşrulaştırma aracı haline gelebilmiştir [1, 2].",
       "sources": [
         {
           "title": "4- İslam'da Mezhepleşmenin Sebepleri | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=NbB-jbETFFY"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
         }
       ]
     },
@@ -201,12 +269,16 @@
       "key": "ch2",
       "chapter": 2,
       "chapterTitle": "Hak Mezhep Söylemi ve Mezhepleşmenin Sebepleri",
-      "q": "Mezhep istismarının iki aşırı ucu olan mezhepçilik ile mezhepsizlik arasındaki farklar nelerdir?",
-      "a": "\"3- Hak Mezhep Söylemi\" isimli derse göre mezhepçilik, kişinin kendi mezhebini dinin kendisiyle eşitleyip taassup ve cehalet sebebiyle diğer grupları sapkın veya kafir ilan etmesidir [1]. Diğer uçtaki mezhepsizlik ise mezhepleri bidat ve sapma olarak görüp reddederken asırlık metodoloji ve usul birikimini yok sayarak usulsüzlük ile kimliksizliğe sürüklenmektedir [1]. Her iki aşırı uç da İslam dünyasının birliğini tehdit ederken, hakkaniyetli orta yol mezhebi dinleştirmeden bir usul olarak görmeyi gerektirir [1].",
+      "q": "Mezhep olgusunun iki aşırı ucu olan mezhepçilik ile mezhepsizlik arasındaki farklar nelerdir?",
+      "a": "\"3- Hak Mezhep Söylemi\" dersine göre mezhepçilik, kişinin kendi mezhebini dinin kendisiyle eşitleyip cehalet ve taassup sebebiyle diğer grupları sapkın veya dindışı ilan etmesidir [1]. Diğer uçtaki mezhepsizlik ise mezhepleri bidat ve sapma kabul edip asırlık metot birikimini reddederek kişileri usulsüzlüğe ve Kimliksizliğe sürükler [1]. Her iki aşırı uç da ümmetin birliğini tehdit ederken, hakkaniyetli orta yol mezhebi dinleştirmeden bir usul olarak görmeyi gerektirir [1].",
       "sources": [
         {
           "title": "3- \"Hak Mezhep\" Söylemi | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=hNIKhXt1hDw"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
         }
       ]
     },
@@ -215,11 +287,15 @@
       "chapter": 2,
       "chapterTitle": "Hak Mezhep Söylemi ve Mezhepleşmenin Sebepleri",
       "q": "Mezheplerden tamamen kurtulup doğrudan Kur'an ve sünnete dönme söyleminin getirdiği temel sakınca nedir?",
-      "a": "\"3- Hak Mezhep Söylemi\" isimli derse göre asırlık tecrübe ve süzgeçten geçmiş mezhepleri terk edip doğrudan Kur'an ve sünnete bakma söylemi ilk anda cazip görünse de ütopik bir yaklaşımdır [1]. Doğrudan naslara dönüldüğünde herkes kendi yorumsal ilkesiyle hareket edeceğinden usulsüzlük ve savrulmalar yaşanır [1]. Bu durum mezheplerden kurtulmak yerine, sonu belirsiz yeni ihtilaflar doğurur ve yeni bir mezhep macerasına yol açar [1].",
+      "a": "\"3- Hak Mezhep Söylemi\" dersine göre asırlık tecrübeden geçmiş mezhepleri terk edip doğrudan Kur'an ve sünnete bakma söylemi ilk anda cezbedici görünse de ütopik bir yaklaşımdır [1]. Doğrudan naslara gidildiğinde herkes kendi yorumsal ilkesiyle hareket edeceğinden usulsüzlük ve savrulmalar kaçınılmaz hale gelir [1]. Bu durum mezheplerden kurtulmak yerine, sonu belirsiz yeni ihtilaflara ve yeni bir mezhep macerasına yol açar [1].",
       "sources": [
         {
           "title": "3- \"Hak Mezhep\" Söylemi | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=hNIKhXt1hDw"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
         }
       ]
     },
@@ -228,11 +304,11 @@
       "chapter": 2,
       "chapterTitle": "Hak Mezhep Söylemi ve Mezhepleşmenin Sebepleri",
       "q": "Müslüman toplumun kendi iç bünyesinde yaşadığı siyasi krizler hangi temel itikadi meselelerin doğmasına neden olmuştur?",
-      "a": "\"4- İslam'da Mezhepleşmenin Sebepleri\" isimli derse göre Hz. Osman'ın şehadeti ve Cemel ile Sıffin gibi iç savaşlarda yaşanan ölümler, \"büyük günah işleyenin (kebire) imandaki durumu\" meselesini tartışmaya açmıştır [1]. Bu siyasi olayların ve iktidar mücadelelerinin bir ilahi takdir mi yoksa insan iradesinin sonucu mu olduğu sorusu \"kader ve insan iradesi\" tartışmasını doğurmuştur [1]. Ayrıca Hz. Peygamber sonrası devlet başkanının kim olacağı ve belirleme yöntemi etrafındaki anlaşmazlıklar \"imamet\" konusunun itikadileşmesine zemin hazırlamıştır [1].",
+      "a": "\"4- İslam'da Mezhepleşmenin Sebepleri\" dersine ve AÖF Ders Kitabı 2. Ünite'ye göre Hz. Osman'ın öldürülmesi, Cemel ve Sıffin gibi iç savaşlar \"büyük günah işleyenin (mürtekib-i kebire) durumu\" meselesini tartışmaya açmıştır [1]. Bu siyasi olayların ilahi takdir mi yoksa insanın özgür iradesi mi olduğu sorusu \"kader ve insan iradesi\" tartışmasını doğurmuştur [1]. Ayrıca devlet başkanlığı etrafındaki anlaşmazlıklar \"imamet\" konusunun teolojikleşmesine yol açmıştır [1].",
       "sources": [
         {
-          "title": "4- İslam'da Mezhepleşmenin Sebepleri | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
-          "url": "https://www.youtube.com/watch?v=NbB-jbETFFY"
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
         }
       ]
     },
@@ -240,12 +316,16 @@
       "key": "ch2",
       "chapter": 2,
       "chapterTitle": "Hak Mezhep Söylemi ve Mezhepleşmenin Sebepleri",
-      "q": "İhtilaf ile iftirak arasındaki temel fark nedir ve Kur'an-ı Kerim bunlardan hangisini yasaklamaktadır?",
-      "a": "\"3- Hak Mezhep Söylemi\" isimli derse göre ihtilaf, insanın yapısı gereği nasların kesin hüküm koymadığı alanlarda farklı görüş ve çözümler üretmesidir ve din bunu engellemez [1]. İftirak ise bu fikir ayrılıklarının taassup ve düşmanlığa dönüştürülerek ümmetin birliğini ve bütünlüğünü parçalaması anlamına gelir [1]. Kur'an-ı Kerim'in yasakladığı husus insanların farklı düşünmesi değil, bu farklılıkların ümmeti bölen birer ayrılık (iftirak) vesilesi kılınmasıdır [1].",
+      "q": "İhtilaf ile iftirak (tefrika) arasındaki temel fark nedir ve Kur'an-ı Kerim bunlardan hangisini yasaklamaktadır?",
+      "a": "\"3- Hak Mezhep Söylemi\" dersine ve AÖF Ders Kitabı 1. Ünite'ye göre ihtilaf, dinin kesin hüküm koymadığı alanlarda insanın farklılaşan yapısı gereği alternatif görüşler üretmesidir [1, 2]. İftirak ise bu fikir ayrılıklarının taassup ve düşmanlığa dönüştürülerek ümmetin birliğinin ve dinin itikadi özünün parçalanması anlamına gelir [1, 2]. Kur'an-ı Kerim'in yasakladığı husus farklı düşünmek değil, bu farklılıkların ümmeti bölen birer ayrılık (iftirak) vesilesi kılınmasıdır [1, 2].",
       "sources": [
         {
           "title": "3- \"Hak Mezhep\" Söylemi | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=hNIKhXt1hDw"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
         }
       ]
     },
@@ -254,11 +334,15 @@
       "chapter": 2,
       "chapterTitle": "Hak Mezhep Söylemi ve Mezhepleşmenin Sebepleri",
       "q": "İslam'da itikadi mezhepleşmeye zemin hazırlayan iki ana temel etken nedir?",
-      "a": "\"4- İslam'da Mezhepleşmenin Sebepleri\" isimli derse göre itikadi mezhepleşmenin gerisinde iki ana etken bulunmaktadır [1]. Birinci etken, fetihlerle birlikte Müslümanların erken dönemde diğer kültür, medeniyet ve dinlerle yüzleşmesi, dış tesirler ve felsefi sorularla karşılaşmasıdır. İkinci etken ise Müslümanların kendi iç bünyelerinde yaşadığı iktidar mücadeleleri, iç savaşlar ve siyasi tecrübelerin doğurduğu inançla ilgili iç sorular ve sorunlardır [1].",
+      "a": "\"4- İslam'da Mezhepleşmenin Sebepleri\" dersine ve AÖF Ders Kitabı 2. Ünite'ye göre itikadi mezhepleşmenin gerisinde iki ana etken bulunmaktadır [1, 2]. Birinci etken, fütuhat hareketleriyle Müslümanların erken dönemde diğer kültür, medeniyet ve dinlerle yüzleşmesi ve dış sorulardan etkilenmesidir [1, 2]. İkinci etken ise Müslümanların kendi iç bünyelerinde yaşadığı iktidar mücadeleleri, iç savaşlar ve siyasi tecrübelerin doğurduğu inançla ilgili iç sorular ve sorunlardır [1, 2].",
       "sources": [
         {
           "title": "4- İslam'da Mezhepleşmenin Sebepleri | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=NbB-jbETFFY"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
         }
       ]
     },
@@ -266,9 +350,13 @@
       "key": "ch3",
       "chapter": 3,
       "chapterTitle": "İlk Siyasi-İtikadi Mezhepleşme: Hariciler",
-      "q": "Ezrika kolunun kurucusu Nafi b. el-Ezrak'ın geliştirdiği hicret ve kade anlayışı ne anlama gelmektedir?",
-      "a": "5. derse göre Nafi b. el-Ezrak, Emevilere karşı başlattığı isyanda Basra'daki diğer Haricilerin kendisine katılıp savaş bölgesine gelmesini hicret farzı olarak görmüştür. Kendisine katılmayıp evlerinde oturan Haricileri ise Tevbe suresindeki ifadelere dayanarak kade (oturanlar) şeklinde adlandırmış ve onları mümin vasfını kaybetmiş saymıştır. Bu yaklaşımla kendi grubuna adanmışlığı artırmayı ve muhaliflere karşı radikal bir çizgi oluşturmayı hedeflemiştir [1].",
+      "q": "Ezrika mensuplarının uyguladığı isti'raz yöntemi nedir ve dini bağlamı kaynaklarda nasıl açıklanmaktadır?",
+      "a": "AÖF Ders Kitabı 3. Ünite ve 5. derse göre isti'raz, Ezrika mensuplarının yollarını kestikleri Müslümanları sorguya çekerek onların dini inançlarını imtihan etmeleridir [1, 2]. Sorgulama esnasında kendi görüşlerine uymayan Müslümanları müşrik kabul etmişler ve kadın ile çocukları dahil katledilmelerini helal saymışlardır [1, 2]. Nafi b. el-Ezrak, Mümtehine suresinde Hz. Peygamber'e verilen imtihan etme yetkisini kendi durumuna uyarlayarak bu terör ve şiddet eylemlerine dini kılıf uydurmuştur [2].",
       "sources": [
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
+        },
         {
           "title": "5- İlk Siyasî-İtikadî Mezhepleşme: Hâricîler | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=3R20cPXxFXU"
@@ -279,9 +367,13 @@
       "key": "ch3",
       "chapter": 3,
       "chapterTitle": "İlk Siyasi-İtikadi Mezhepleşme: Hariciler",
-      "q": "Ezrika tarafından uygulanan isti'raz yöntemi nedir ve bu uygulamanın dini niteliği nasıl açıklanır?",
-      "a": "5. derse göre isti'raz, Ezrika mensuplarının yollarını kestikleri Müslümanları sorguya çekerek onların dini inançlarını ve kendi görüşlerine uyup uymadıklarını sınamalarıdır. Kendileri gibi düşünmeyen Müslümanları müşrik kabul etmişler ve bu kimselerin kadın ile çocukları dahil katledilmelerini helal saymışlardır. Nafi b. el-Ezrak, Mümtehine suresinde Hz. Peygamber'e verilen imtihan etme yetkisini kendi durumuna uyarlayarak bu terör ve şiddet eylemlerine dini kılıf uydurmuştur [1].",
+      "q": "Hariciler ile Hz. Ali ordusu arasında gerçekleşen Nehrevan Savaşı'nın sebepleri ve sonuçları nelerdir?",
+      "a": "AÖF Ders Kitabı 3. Ünite ve 5. derse göre Nehrevan Savaşı, Haricilerin Kûfe çevresinde terör estirmeleri, Sahabi Abdullah b. Habbab b. Eret ile hamile eşini katletmeleri üzerine gerçekleşmiştir [1]. Hz. Ali'nin ordusu Nehrevan'da Haricilerin neredeyse tamamını etkisiz hale getirmiştir [1, 2]. Bu ağır hezimet sonrasında sağ kurtulan Haricilerin farklı coğrafyalara kaçmasıyla Haricilik düşüncesi Basra, Umman ve Kuzey Afrika gibi geniş alanlara yayılmıştır [1, 2].",
       "sources": [
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
+        },
         {
           "title": "5- İlk Siyasî-İtikadî Mezhepleşme: Hâricîler | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=3R20cPXxFXU"
@@ -292,12 +384,16 @@
       "key": "ch3",
       "chapter": 3,
       "chapterTitle": "İlk Siyasi-İtikadi Mezhepleşme: Hariciler",
-      "q": "Hariciler hakkında muhaliflerce kullanılan Haruriye ve Marika isimleri neyi ifade etmektedir?",
-      "a": "5. derse göre Haruriye ismi, Hz. Ali'nin ordusundan ayrılan Haricilerin ilk toplandıkları yer olan Harura köyüne nispetle verilmiş bir adlandırmadır. Marika ise okun yaydan fırlayıp çıkması anlamına gelen meraka kökünden türetilmiş olup Hz. Peygamber'e atfedilen bir hadise dayanılarak muhaliflerince kullanılan olumsuz bir isimdir. Hariciler dinden okun yaydan fırladığı gibi çıktıklarını ima eden Marika adlandırmasını kesinlikle kabul etmemişlerdir [1].",
+      "q": "Haricileri oluşturan kitlelerin sosyolojik ve kültürel yapısı onların dini anlayışlarını ve sert tutumlarını nasıl etkilemiştir?",
+      "a": "AÖF Ders Kitabı 2. ve 3. Ünite ile 5. derse göre Haricilerin çoğunluğunu Hz. Ömer döneminde Kûfe ve Basra gibi ordugah şehirlerine yerleştirilen çöl kökenli Bedevi Arap kabileleri oluşturmaktadır [1, 2]. Çöl hayatının getirdiği sert kişilik yapıları ve şehir hayatına intibak edememeleri, dini keskin ve katı kalıplar içerisinde anlamalarına yol açmıştır [2]. Ayrıca sığ dini bilgileri ve soyut düşünme yetersizlikleri sebebiyle taassup ve fanatizmleri artmış, kendileri gibi düşünmeyen Müslümanları dışlayarak acımasız davranmışlardır [2, 1].",
       "sources": [
         {
           "title": "5- İlk Siyasî-İtikadî Mezhepleşme: Hâricîler | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=3R20cPXxFXU"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
         }
       ]
     },
@@ -305,12 +401,16 @@
       "key": "ch3",
       "chapter": 3,
       "chapterTitle": "İlk Siyasi-İtikadi Mezhepleşme: Hariciler",
-      "q": "Haricilerin kendileri için benimsedikleri Muhakkime ve Şurat adlandırmalarının anlamları nelerdir?",
-      "a": "5. derse göre Haricilerin ilk dönemde benimsediği Muhakkime ismi, Sıffin Savaşı sonrasında insan hakemliğine gidilmesini reddetmelerinden ve la hükme illa lillah sloganını merkeze almalarından kaynaklanmaktadır. Şurat ise satıcılar anlamına gelmekte olup canlarını ve mallarını Cennet karşılığında Allah'a satan kimseler olduklarını vurgulamak için bizzat kendilerine verdikleri övgü dolu bir adlandırmadır. Her iki isim de fırkanın kendi meşruiyetini kuran olumlu kavrayışları temsil eder [1].",
+      "q": "Haricilerin İmamet konusundaki temel ilkeleri nelerdir ve Kureyşli olma şartına neden karşı çıkmışlardır?",
+      "a": "AÖF Ders Kitabı 3. Ünite ve 5. derse göre Hariciler, devlet başkanlığının (imamet) Kureyş kabilesine mahsus bir ayrıcalık olduğu fikrini reddetmişlerdir [1, 2]. İmamet için soy bağını değil ilim, zühd, adalet ve takva şartlarını esas almışlar; takva sahibi her Müslümanın köle dahi olsa imam olabileceğini savunmuşlardır [1, 2]. Kureyş şartını reddetmelerinin temel sebebi eşitlikçi bir demokrasi anlayışından ziyade, kendilerinin Kureyşli olmayıp kuzey Arap kabilelerine (Rebia) mensup olmalarıdır [1].",
       "sources": [
         {
           "title": "5- İlk Siyasî-İtikadî Mezhepleşme: Hâricîler | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=3R20cPXxFXU"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
         }
       ]
     },
@@ -318,12 +418,16 @@
       "key": "ch3",
       "chapter": 3,
       "chapterTitle": "İlk Siyasi-İtikadi Mezhepleşme: Hariciler",
-      "q": "Haricilerin İmamet konusundaki temel görüşü nedir ve devlet başkanlığı için Kureyşli olma şartını neden reddetmişlerdir?",
-      "a": "5. derse göre Hariciler, devlet başkanlığının (imamet) Kureyş kabilesine mahsus bir ayrıcalık olduğu fikrini kesinlikle reddetmişlerdir. İmamet için soy bağını değil takva, ilim ve cesaret şartlarını esas almışlar; takva sahibi her Müslümanın köle dahi olsa imam olabileceğini savunmuşlardır. Kureyş şartını reddetmelerinin gerisinde eşitlikçi bir dünya görüşünden ziyade, kendilerinin Kureyşli olmayıp kuzey Arap kabilelerine mensup bulunmaları yatmaktadır [1].",
+      "q": "Haricilik kelimesinin kökeni ve bu fırkaya verilen temel isimlerin (Hariciler, Muhakkime, Haruriye, Marika, Ehl-i Şurat) anlamları nelerdir?",
+      "a": "AÖF Ders Kitabı 3. Ünite ve 5. derse göre Harici terimi, itaatten ayrılıp isyan etmek anlamındaki huruc kökünden türemiştir [1, 2]. Muhalifleri fırkayı dinden ve itaatten ayrılanlar anlamında Hariciler ve Marika olarak adlandırırken; Sıffin sonrası insan hakemliğine karşı çıkmalarından dolayı Muhakkime, Harura kasabasında toplanmalarından ötürü Haruriye demişlerdir [2, 1]. Hariciler ise bu olumsuz isimleri reddederek canlarını ve mallarını cennet karşılığında Allah'a satanlar anlamında kendilerine Ehl-i Şurat adını vermişler ve Nisa suresindeki hicret ayetine dayanmışlardır [1, 2].",
       "sources": [
         {
           "title": "5- İlk Siyasî-İtikadî Mezhepleşme: Hâricîler | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=3R20cPXxFXU"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
         }
       ]
     },
@@ -331,12 +435,16 @@
       "key": "ch3",
       "chapter": 3,
       "chapterTitle": "İlk Siyasi-İtikadi Mezhepleşme: Hariciler",
-      "q": "Haricilik hareketinin Sıffin Savaşı ve Tahkim Hadisesi ile olan tarihsel ilişkisi nedir?",
-      "a": "5. derse göre Hariciler, Hz. Ali ile Muaviye arasında gerçekleşen Sıffin Savaşı esnasında mızrakların ucuna Kur'an sayfalarının takılmasıyla başlayan Tahkim kararı üzerine ortaya çıkmıştır. Meşru bir halifenin isyancılarla savaşması ilahi bir emriken insanların hakemliğine başvurulmasını la hükme illa lillah ilkesine aykırı görerek bu siyasi kararı küfür saymışlardır. Bu süreçte hem Hz. Ali'yi hem de kendilerini tekfir ederek Hz. Ali'nin ordusundan ayrılmışlar ve ilk defa siyasi bir olayı itikadi zemine taşımışlardır [1].",
+      "q": "Hariciliğin günümüze kadar ulaşan tek kolu olan İbaziyye'nin varlığını sürdürebilmesinde Ebu Ubeyde ve hameletü'l-ilm stratejisinin rolü nedir?",
+      "a": "AÖF Ders Kitabı 3. Ünite ve 5. derse göre İbaziyye'nin günümüze kadar ulaşabilmesinde, fırka lideri Ebu Ubeyde'nin merkez coğrafya yerine taşraya yayılma stratejisi etkili olmuştur [1, 2]. Ebu Ubeyde, Basra'da farklı bölgelerden gelen öğrencileri yetiştirerek hameletü'l-ilm (ilim elçileri) adıyla kendi memleketlerine göndermiştir [1, 2]. Bu elçiler gittikleri Kuzey Afrika, Umman ve Yemen gibi bölgelerde İmamet devletleri kurarak İbazi doktrinin kök salmasını sağlamışlardır [1, 2].",
       "sources": [
         {
           "title": "5- İlk Siyasî-İtikadî Mezhepleşme: Hâricîler | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=3R20cPXxFXU"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
         }
       ]
     },
@@ -344,12 +452,16 @@
       "key": "ch3",
       "chapter": 3,
       "chapterTitle": "İlk Siyasi-İtikadi Mezhepleşme: Hariciler",
-      "q": "Hariciliği oluşturan kitlelerin sosyolojik ve kabilevi yapısı hareketin karakterini nasıl etkilemiştir?",
-      "a": "5. derse göre Haricilerin çoğunluğunu Hz. Ömer döneminde Kufe ve Basra gibi ordugah şehirlerine yerleştirilen çöl kökenli Bedevi kabileler oluşturmaktadır. Bu kitlelerin şehir hayatına uyum sağlama zorluğu, sığ dini bilgileri ve soyut düşünme yetersizlikleri taassup ve fanatizmlerini artırmıştır. Ayrıca Rebia gibi kuzey Arap kabilelerine mensup olmaları, kabilevi dürtülerle Kureyş hegemonyasına tepki göstermelerine ve sert tutumlar benimsemelerine yol açmıştır [1].",
+      "q": "Hariciliğin tarihsel olarak ortaya çıkışına zemin hazırlayan Sıffin Savaşı ve Tahkim Hadisesi nasıl gerçekleşmiştir?",
+      "a": "AÖF Ders Kitabı 3. Ünite ve 5. derse göre Hariciler, Hz. Ali ile Muaviye arasında gerçekleşen Sıffin Savaşı esnasında mızrakların ucuna Kur'an sayfalarının takılması ve hakeme başvurulması kararıyla ortaya çıkmıştır [1, 2]. Meşru halifenin isyancılarla savaşması ilahi bir emriken insan hakemliğine başvurulmasını Allah'ın hükmüne aykırı gören grup, la hükme illa lillah sloganıyla Hz. Ali'den ayrılmıştır [1, 2]. Bu süreçte hem Hz. Ali'yi hem de kendilerini tekfir ederek Kûfe yakınındaki Harura köyünde toplanıp ilk Harici zümreyi oluşturmuşlardır [1, 2].",
       "sources": [
         {
           "title": "5- İlk Siyasî-İtikadî Mezhepleşme: Hâricîler | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=3R20cPXxFXU"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
         }
       ]
     },
@@ -357,12 +469,33 @@
       "key": "ch3",
       "chapter": 3,
       "chapterTitle": "İlk Siyasi-İtikadi Mezhepleşme: Hariciler",
-      "q": "Hariciliğin günümüze kadar ulaşan tek kolu olan İbaziyye'nin varlığını sürdürebilmesinde Ebu Ubeyde'nin rolü nedir?",
-      "a": "5. derse göre İbaziyye'nin günümüze kadar ulaşmasının temel sebebi, liderleri Ebu Ubeyde'nin Basra gibi merkez coğrafyalarda varlık sürdürmenin zorluğunu görerek taşraya yayılma stratejisi izlemesidir. Ebu Ubeyde, farklı bölgelerden gelen talebeleri yetiştirerek hameletü'l-ilm (ilim elçileri) adıyla kendi memleketlerine göndermiş ve oralarda gizli teşkilatlanmayla İmamet devletleri kurdurmuştur. Bu stratejik hamle sayesinde İbaziyye mezhebi Umman ve Kuzey Afrika gibi bölgelerde kök salarak varlığını korumuştur [1].",
+      "q": "Hz. Ali'nin Haricileri ikna etmek amacıyla Abdullah b. Abbas'ı gönderdiğinde ona verdiği önemli tavsiye nedir?",
+      "a": "5. derse göre Hz. Ali, Harura'da toplanan Haricileri sükunete davet etmek ve ikna etmek amacıyla Abdullah b. Abbas'ı görüşmeci olarak göndermiştir [1]. Hz. Ali bu görüşme öncesinde İbn Abbas'a, Haricilerle tartışırken onlara Kur'an'dan değil, sünnetten delil getirmesini tavsiye etmiştir [1]. Çünkü Hariciler Kur'an ayetlerini kendi dar ve lafzi anlayışlarıyla yorumlayarak kendi görüşlerine alet etmekteydiler [1].",
       "sources": [
         {
           "title": "5- İlk Siyasî-İtikadî Mezhepleşme: Hâricîler | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=3R20cPXxFXU"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "key": "ch3",
+      "chapter": 3,
+      "chapterTitle": "İlk Siyasi-İtikadi Mezhepleşme: Hariciler",
+      "q": "Radikal Harici kolu Ezrika'nın kurucusu Nafi b. el-Ezrak'ın geliştirdiği hicret ve kade anlayışı nedir?",
+      "a": "5. derse ve AÖF Ders Kitabı 3. Ünite'ye göre Nafi b. el-Ezrak, Emevilere karşı başlattığı isyanda Basra'daki diğer Haricilerin kendisine katılarak savaş bölgesine gelmesini hicret farzı olarak görmüştür [1, 2]. Kendisine katılmayıp evlerinde oturan Haricileri ise Tevbe suresindeki ifadelere dayanarak kade (oturanlar) şeklinde adlandırmış ve onları mümin vasfını kaybetmiş saymıştır [1]. Bu anlayışla kendi grubundaki adanmışlığı artırmayı ve radikal bir mücadele hattı oluşturmayı hedeflemiştir [1].",
+      "sources": [
+        {
+          "title": "5- İlk Siyasî-İtikadî Mezhepleşme: Hâricîler | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
+          "url": "https://www.youtube.com/watch?v=3R20cPXxFXU"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
         }
       ]
     },
@@ -371,24 +504,15 @@
       "chapter": 3,
       "chapterTitle": "İlk Siyasi-İtikadi Mezhepleşme: Hariciler",
       "q": "İbaziyye mezhebinin büyük günah işleyenler hakkındaki küfr-i nimet anlayışı nedir?",
-      "a": "5. derse göre İbaziler, Ezrika'dan farklı olarak büyük günah işleyen veya kendilerinden olmayan Müslümanları müşrik ya da kafir ilan etmemişlerdir. Onları Allah'ın verdiği nimete nankörlük edenler anlamında küfr-i nimet sahibi olarak tanımlamışlardır. Bu anlayış gereğince dünyada bu kişilere Mümin muamelesi yapılıp can, mal ve hukuki hakları korunmuş, ancak tövbe etmeden ölmeleri halinde ahirette cehennemde ebedi kalacakları savunulmuştur [1].",
+      "a": "AÖF Ders Kitabı 3. Ünite ve 5. derse göre İbaziler, radikal fırkaların aksine büyük günah işleyen veya kendilerinden olmayan Müslümanları dinden çıkmış müşrik saymamışlardır [1, 2]. Onları Allah'ın verdiği nimete nankörlük edenler anlamında küfr-i nimet sahibi olarak tanımlamışlardır [1, 2]. Bu anlayış uyarınca dünyada bu kişilere Mümin muamelesi yapılıp hakları korunmuş, ancak tövbe etmeden ölmeleri halinde ahirette cehennemde kalacakları kabul edilmiştir [1, 2].",
       "sources": [
         {
           "title": "5- İlk Siyasî-İtikadî Mezhepleşme: Hâricîler | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=3R20cPXxFXU"
-        }
-      ]
-    },
-    {
-      "key": "ch3",
-      "chapter": 3,
-      "chapterTitle": "İlk Siyasi-İtikadi Mezhepleşme: Hariciler",
-      "q": "İslam tarihinde ortaya çıkan ilk siyasi ve itikadi fırka hangisidir ve bu fırkanın adı ne anlama gelmektedir?",
-      "a": "5. derse göre İslam toplumunda ortaya çıkan ilk siyasi ve itikadi fırka Haricilerdir. Arapçada 'harece ala' kalıbından türeyen bu isim bir kimseye karşı çıkmak ve baş kaldırmak anlamına gelmekte olup başlangıçta Hz. Ali'ye isyan eden grubu nitelemek üzere muhalifleri tarafından kullanılmıştır. Hariciler ise bu olumsuz ismi Nisa suresinde geçen Allah ve Resulü yolunda evinden çıkanlar ayetiyle olumlu bir içeriğe dönüştürmüşlerdir [1].",
-      "sources": [
+        },
         {
-          "title": "5- İlk Siyasî-İtikadî Mezhepleşme: Hâricîler | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
-          "url": "https://www.youtube.com/watch?v=3R20cPXxFXU"
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
         }
       ]
     },
@@ -396,22 +520,13 @@
       "key": "ch4",
       "chapter": 4,
       "chapterTitle": "Kebire Tartışması ve Temel Kelami Meseleler Etrafında Oluşan Mezhepler",
-      "q": "6. ve 7. derslerin kaynaklarında Mu'tezile'nin modern dönemdeki (Neo-Mu'tezile) içtihat metodolojisinin detayları ve günümüzdeki fıkhi hükümleri kapsanmakta mıdır?",
-      "a": "6. ve 7. ders kaynakları Neo-Mu'tezile ifadesinin günümüzde sadece akla yapılan bir atıf ve söylem biçimi olduğunu belirtmekle birlikte, bu çağdaş akımın detaylı içtihat metodolojisini veya günümüz fıkhi hükümlerini kapsamamaktadır [1]. 6. derste açıkça ifade edildiği üzere günümüzdeki bu söylemlerin klasik Mu'tezile ile organik bir bağı bulunmamaktadır [1]. Kaynaklar bu çağdaş içtihat fıkhına dair ek bilgi vermemektedir [1].",
+      "q": "'6- Hâricîlerle Başlayan Temel Tartışma: Kebîre' ve '7- Temel Kelamî Meseleler' ders kaynakları çağdaş Neo-Mu'tezile hareketinin detaylı içtihat metodolojisini kapsamakta mıdır?",
+      "a": "Ders kaynakları 19. ve 20. yüzyıldaki çağdaş ihya hareketlerinin Mu'tezile'nin hür irade ve akılcı söylemine sempatiyle baktığını kısaca belirtmektedir [1]. Ancak bu ders kaynakları çağdaş Neo-Mu'tezile akımının detaylı içtihat metodolojisini veya günümüz fıkhi hükümlerini kapsamamaktadır [Ders kaynaklarında yer almamaktadır]. 6. derste ifade edildiği üzere günümüzdeki akılcı söylemlerin klasik Mu'tezile ile doğrudan organik bir bağı bulunmamaktadır [2].",
       "sources": [
         {
-          "title": "6- Hâricîlerle Başlayan Temel Tartışma: Kebîre | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
-          "url": "https://www.youtube.com/watch?v=e_CDpYpnfqU"
-        }
-      ]
-    },
-    {
-      "key": "ch4",
-      "chapter": 4,
-      "chapterTitle": "Kebire Tartışması ve Temel Kelami Meseleler Etrafında Oluşan Mezhepler",
-      "q": "Ebu Hanife'nin Mürcie olarak yaftalanmaya karşı duruşu ve imanın tanımına dair görüşü 6. derste nasıl açıklanmaktadır?",
-      "a": "6. derse göre Ebu Hanife, imanı 'kalp ile tasdik ve dil ile ikrar' olarak tanımlamış ve ameli imanın ayrılmaz bir parçası saymamıştır [1]. Buna karşın 'Mürcie' ismi ashabül hadis tarafından olumsuz bir yaftalama ve kötüleme terimi olarak kullanıldığı için Ebu Hanife irca fikrini benimsese de kendisine Mürcie denmesini kabul etmemiştir [1]. Şehristani de Ebu Hanife gibi Sünni alimleri ameli önemsiz gören Halis Mürcie'den ayırarak 'Sünnet Mürciesi' şeklinde nitelendirmiştir [1].",
-      "sources": [
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
+        },
         {
           "title": "6- Hâricîlerle Başlayan Temel Tartışma: Kebîre | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=e_CDpYpnfqU"
@@ -423,11 +538,15 @@
       "chapter": 4,
       "chapterTitle": "Kebire Tartışması ve Temel Kelami Meseleler Etrafında Oluşan Mezhepler",
       "q": "Ehl-i Sünnet'in insan fiilleri ve kader konusundaki 'kesp' anlayışı neleri ifade etmektedir?",
-      "a": "7. derse göre Ehl-i Sünnet alimleri, Cebriyye ile Kaderiyye'nin aşırı uçları arasında 'kesp' görüşünü benimsemişlerdir [1]. Bu anlayışa göre 'kul fiilin kasibi, Allah ise halkıdır (yaratıcısıdır)' [1]. İnsan kendi iradesi ve isteğiyle fiile yönelip onu kazanır (kesp eder), Allah ise o fiili varlığa getirip yaratır [1].",
+      "a": "Ehl-i Sünnet alimleri, Cebriyye ile Kaderiyye'nin aşırı uçları karşısında 'kesp' görüşünü benimsemişlerdir [1]. '7- Temel Kelamî Meseleler ve Etrafında Oluşan Mezhepler' dersi ve AÖF Ders Kitabı 3. Ünite'ye göre bu anlayışta 'kul fiilin kasibi, Allah ise halkıdır (yaratıcısıdır)' [1, 2]. İnsan kendi iradesiyle fiile yönelip onu kazanır (kesp eder), Allah ise o fiili varlığa getirip yaratır [1, 2].",
       "sources": [
         {
           "title": "7- Temel Kelamî Meseleler ve Etrafında Oluşan Mezhepler | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=dZ8nMOAz3_Y"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
         }
       ]
     },
@@ -435,12 +554,16 @@
       "key": "ch4",
       "chapter": 4,
       "chapterTitle": "Kebire Tartışması ve Temel Kelami Meseleler Etrafında Oluşan Mezhepler",
-      "q": "Kader meselesinde Cebriyye ve Kaderiyye görüşleri nasıl ortaya çıkmıştır ve birbirlerinden farkları nelerdir?",
-      "a": "7. derse göre Cebriyye, insanın rüzgardaki bir ağaç gibi fiillerinde hiçbir iradesi olmadığını ve tamamen Allah'ın zorlaması altında bulunduğunu savunmuştur [1]. Kaderiyye (tefviz) ise Emevi idarecilerinin haksızlıklarını kadere yüklemelerine tepki olarak doğmuş ve insanın kendi fiillerinin mucidi ve faili olduğunu ileri sürmüştür. Şamlı Gaylan ed-Dımeşki ve Ma'bed el-Cüheni gibi isimlerce temsil edilen Kaderiyye görüşü daha sonra Mu'tezile'nin adalet ilkesi bünyesinde devam ettirilmiştir.",
+      "q": "Kader meselesinde Cebriyye ve Kaderiyye görüşleri nasıl ortaya çıkmıştır ve aralarındaki temel fark nedir?",
+      "a": "Cebriyye, insanın rüzgardaki bir ağaç gibi fiillerinde hiçbir hürriyetinin olmadığını ve tamamen Allah'ın zorlaması altında bulunduğunu savunmuştur [1]. Kaderiyye ise Emevi idarecilerinin haksızlıklarını kadere yüklemelerine bir tepki olarak doğmuş ve insanın kendi fiillerinin tek faili olduğunu ileri sürmüştür [1, 2]. '7- Temel Kelamî Meseleler ve Etrafında Oluşan Mezhepler' dersine göre Ma'bed el-Cüheni ve Geylan ed-Dımeşki tarafından temsil edilen Kaderiyye görüşü daha sonra Mu'tezile bünyesinde devam ettirilmiştir [1, 2].",
       "sources": [
         {
           "title": "7- Temel Kelamî Meseleler ve Etrafında Oluşan Mezhepler | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=dZ8nMOAz3_Y"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
         }
       ]
     },
@@ -448,12 +571,33 @@
       "key": "ch4",
       "chapter": 4,
       "chapterTitle": "Kebire Tartışması ve Temel Kelami Meseleler Etrafında Oluşan Mezhepler",
-      "q": "Kebire (büyük günah) tartışması ilk olarak hangi fırkanın ortaya koyduğu görüşlerle gündeme gelmiştir ve Mürcie bu duruma nasıl bir tepki olarak doğmuştur?",
-      "a": "6. derse göre büyük günah tartışması, Haricilerin bilhassa Ezrika kolunun Sıffin ve Tahkim süreçlerine katılanları tekfir edip büyük günah işleyenleri imandan çıkarmasıyla gündeme gelmiştir [1]. Mürcie ise Haricilerin bu radikal ve dışlayıcı tutumuna bir tepki olarak İslam toplumunda sükunet ve huzur arayışıyla ortaya çıkmıştır [1]. Mürcie mensupları, büyük günah işleyenlerin durumunu ve amellerinin imana etkisini konuşmayıp kararı Allah'a havale etmeyi (irca) savunmuşlardır [1].",
+      "q": "Kebire (büyük günah) tartışması ilk olarak hangi fırkanın görüşleriyle gündeme gelmiştir ve Mürcie bu duruma nasıl bir tepki olarak doğmuştur?",
+      "a": "Kebire tartışması, Haricilerin Tahkim olayını itikadi bir problem sayıp Hz. Ali ve hakemi kabul edenleri tekfir etmesiyle başlamıştır [1]. Mürcie ise Haricilerin bu radikal ve dışlayıcı tutumuna karşı İslam toplumunda sükunet ve huzur arayışıyla bir tepki hareketi olarak ortaya çıkmıştır [1]. '6- Hâricîlerle Başlayan Temel Tartışma: Kebîre' dersine ve AÖF Ders Kitabı 3. Ünite'ye göre Mürcie mensupları, büyük günah işleyenlerin durumunu tehir edip kararı ahirette Allah'a bırakmayı (irca) savunmuşlardır [1, 2].",
       "sources": [
         {
           "title": "6- Hâricîlerle Başlayan Temel Tartışma: Kebîre | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=e_CDpYpnfqU"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "key": "ch4",
+      "chapter": 4,
+      "chapterTitle": "Kebire Tartışması ve Temel Kelami Meseleler Etrafında Oluşan Mezhepler",
+      "q": "Mu'tezile mezhebinin Usul-i Hamse (beş esas) ilkeleri nelerdir ve bu ilkeler ilk olarak kimin eseriyle sistemleşmiştir?",
+      "a": "Mu'tezile'nin beş temel esası (Usul-i Hamse); tevhit, adalet, el-va'd ve'l-va'id, el-menzile beyne'l-menzileteyn ve el-emri bi'l-ma'ruf nehyi ani'l-münkerdir [1, 2]. '6- Hâricîlerle Başlayan Temel Tartışma: Kebîre' dersi ve AÖF Ders Kitabı 3. Ünite'ye göre bu inanç sisteminin teşekkülü Ebu'l-Hüzeyl el-Allaf'ın 'el-Usulü'l-Hamse' adlı kitabıyla tamamlanmıştır [1, 2]. Mu'tezile alimleri kendilerini 'Ashabü'l-Adl ve't-Tevhid' olarak adlandırmayı tercih etmişlerdir [1, 2].",
+      "sources": [
+        {
+          "title": "6- Hâricîlerle Başlayan Temel Tartışma: Kebîre | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
+          "url": "https://www.youtube.com/watch?v=e_CDpYpnfqU"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
         }
       ]
     },
@@ -462,11 +606,15 @@
       "chapter": 4,
       "chapterTitle": "Kebire Tartışması ve Temel Kelami Meseleler Etrafında Oluşan Mezhepler",
       "q": "Mu'tezile mezhebinin doğuşuna zemin hazırlayan Hasan el-Basri ile talebesi Vasıl b. Ata arasındaki tartışma nasıl gerçekleşmiştir?",
-      "a": "6. derse göre Hasan el-Basri'ye büyük günah işleyenin durumu sorulduğunda, talebesi Vasıl b. Ata hocasından önce atılarak büyük günah işleyenin ne mümin ne de kafir olduğunu söylemiştir [1]. Vasıl b. Ata, bu kimsenin iki konum arasında bir konum olan 'fısk' mertebesinde bulunduğunu ve 'fasık' olarak adlandırılacağını ileri sürmüştür [1]. Bu görüşü açıkladıktan sonra hocasının ders halkasından ayrıldığı (itizal ettiği) için bu harekete Mu'tezile adı verilmiştir [1].",
+      "a": "Hasan el-Basri'ye büyük günah işleyenin durumu sorulduğunda, talebesi Vasıl b. Ata hocasından önce atılarak büyük günah işleyenin ne tam bir mümin ne de kafir olduğunu ileri sürmüştür [1, 2]. Vasıl b. Ata, bu kimsenin iki konum arasında bir konumda (el-menzile beyne'l-menzileteyn) yani 'fısk' mertebesinde bulunduğunu savunmuştur [2, 1]. Bu görüşü açıkladıktan sonra hocasının ders halkasından ayrıldığı (i'tezele) için bu harekete Mu'tezile adı verilmiştir [2, 1].",
       "sources": [
         {
           "title": "6- Hâricîlerle Başlayan Temel Tartışma: Kebîre | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=e_CDpYpnfqU"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
         }
       ]
     },
@@ -474,12 +622,16 @@
       "key": "ch4",
       "chapter": 4,
       "chapterTitle": "Kebire Tartışması ve Temel Kelami Meseleler Etrafında Oluşan Mezhepler",
-      "q": "Mu'tezile'nin Usul-i Hamse (beş esas) prensipleri nelerdir ve mezhebi sistemleştiren alim kimdir?",
-      "a": "6. derse göre Mu'tezile'yi sistematik bir mezhep haline getiren ve Usul-i Hamse ilkelerini belirleyen alim Ebu'l-Hüzeyl el-Allaf'tır [1]. Bu beş esas; tevhit, adalet, el-va'd ve'l-va'id, el-menzile beyne'l-menzileteyn ve el-emri bi'l-ma'ruf nehyi ani'l-münker ilkeleridir [1]. Mu'tezile mensupları kendilerini özellikle 'Ehlü'l-Adl ve't-Tevhid' şeklinde isimlendirmeyi tercih etmişlerdir [1].",
+      "q": "Mürcie'nin iman anlayışında imanın artması veya eksilmesi meselesi ile büyük günah işleyenlerin ahiretteki durumu nasıl değerlendirilir?",
+      "a": "'6- Hâricîlerle Başlayan Temel Tartışma: Kebîre' dersine göre Mürcie'de iman, kalben inanılması gereken esaslara yoğunlaştığı için artmaz ve eksilmez [1]. Ayrıca büyük günah işleyen bir kimse müminlik sıfatını kaybetmez; tövbe etmeden ölse bile ahirette Allah'ın affı, tövbe veya Hz. Peygamber'in şefaatiyle kurtuluşa erebilir [1]. Haricilerin kesin ebedi cehennemlik gördüğü (vaidiyye) anlayışa karşılık Mürcie, Allah'ın dilerse büyük günah sahibini bağışlayabileceğini savunmuştur [1].",
       "sources": [
         {
           "title": "6- Hâricîlerle Başlayan Temel Tartışma: Kebîre | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=e_CDpYpnfqU"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
         }
       ]
     },
@@ -487,25 +639,16 @@
       "key": "ch4",
       "chapter": 4,
       "chapterTitle": "Kebire Tartışması ve Temel Kelami Meseleler Etrafında Oluşan Mezhepler",
-      "q": "Mürcie'nin iman anlayışında imanın artması veya eksilmesi meselesi nasıl değerlendirilmektedir?",
-      "a": "6. derse göre Mürcie ve Ebu Hanife'ye göre iman, inanılması gereken esaslara kalben bağlanmak olduğu için artmaz ve eksilmez [1]. Kalpte ya iman ya da küfür bulunacağı için imanın artıp eksildiğini söylemek aynı kalpte hem imanın hem küfrün bir arada bulunması anlamına gelir ki bu imkansızdır [1]. Bu anlayışa göre inanılması gereken esaslar bakımından Cebrail'in imanı ile sıradan bir müminin imanı arasında fark yoktur [1].",
-      "sources": [
-        {
-          "title": "6- Hâricîlerle Başlayan Temel Tartışma: Kebîre | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
-          "url": "https://www.youtube.com/watch?v=e_CDpYpnfqU"
-        }
-      ]
-    },
-    {
-      "key": "ch4",
-      "chapter": 4,
-      "chapterTitle": "Kebire Tartışması ve Temel Kelami Meseleler Etrafında Oluşan Mezhepler",
-      "q": "İlahi sıfatlar tartışmasında Tatil, Teşbih/Tecsim ve Sıfatiyye yaklaşımları nasıl açıklanmaktadır?",
-      "a": "7. derse göre Tatil görüşü, Ezeli varlıkların çoğalması (taaddüd-i kudema) endişesiyle Allah'ın zatına ilave sıfatları reddetmiş ve Cehm b. Safvan örneğindeki gibi negatif teolojiyi savunmuştur [1]. Teşbih ve Tecsim yaklaşımı ise ayetlerde geçen el, yüz, arşa oturma gibi ifadeleri insani niteliklere benzeterek ve cisme büründürerek lafzi anlamıyla kabul etmiştir [1]. Ehl-i Sünnet'in içinde yer aldığı Sıfatiyye anlayışı ise Allah'ın zatına ilave Ezeli subuti sıfatlarının var olduğunu, bu sıfatların 'ne aynı ne gayrı' olduğunu kabul eden orta yolu temsil etmiştir [1].",
+      "q": "İlahi sıfatlar tartışmasında Tatil, Teşbih/Tecsim ve Sıfatiyye yaklaşımları '7- Temel Kelamî Meseleler ve Etrafında Oluşan Mezhepler' dersinde nasıl açıklanmaktadır?",
+      "a": "Tatil görüşü, Ezeli varlıkların çoğalması (taaddüd-i kudema) endişesiyle Allah'ın zatına ilave sıfatları reddetmiştir [1]. Teşbih ve Tecsim yaklaşımı ise ayetlerde geçen el, yüz, arşa oturma gibi ifadeleri insani niteliklere benzeterek lafzi anlamıyla kabul eden uç görüştür [1]. Ehl-i Sünnet'in dahil olduğu Sıfatiyye anlayışı ise Allah'ın zatına ilave Ezeli subuti sıfatlarının var olduğunu, bu sıfatların 'ne aynı ne gayrı' olduğunu kabul etmiştir [1].",
       "sources": [
         {
           "title": "7- Temel Kelamî Meseleler ve Etrafında Oluşan Mezhepler | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=dZ8nMOAz3_Y"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
         }
       ]
     },
@@ -513,12 +656,33 @@
       "key": "ch4",
       "chapter": 4,
       "chapterTitle": "Kebire Tartışması ve Temel Kelami Meseleler Etrafında Oluşan Mezhepler",
-      "q": "İslam tarihinde Mihne dönemi ne zaman ve nasıl başlamıştır, bu dönemin simge ismi kim olmuştur?",
-      "a": "6. derse göre Mihne dönemi, Abbasi Halifesi Memun'un Tarsus'tan veziri Ahmed b. Ebi Duat'a yazdığı mektupla Kur'an'ın mahluk olduğu görüşünü ulemaya zorla kabul ettirme çabasıyla başlamıştır [1]. Yaklaşık 15 yıl süren bu baskı ve sorgulama sürecinde özellikle Bağdat Mu'tezilesi etkili olmuştur [1]. Hadis ehlinden Ahmed b. Hanbel, Kur'an'ın mahluk olduğu fikrine şiddetle karşı çıkıp hapis ve işkencelere göğüs gererek bu dönemin simge lideri haline gelmiştir [1].",
+      "q": "İmanın tanımı ve amelle ilişkisi konusunda Ebu Hanife'nin tutumu '6- Hâricîlerle Başlayan Temel Tartışma: Kebîre' dersinde ve ders kitabında nasıl açıklanmaktadır?",
+      "a": "Ebu Hanife imanı 'kalp ile tasdik ve dil ile ikrar' olarak tanımlamış, ameli imanın zorunlu ve ayrılmaz bir parçası olarak görmemiştir [1, 2]. Şehristani'nin aktardığı üzere Ebu Hanife ameli değersiz görmeyen Sünni çizgide bir alim olup 'Sünnet Mürciesi' kapsamında değerlendirilir [1]. 'Mürcie' nitelemesi ilk etapta bir yaftalama ve kötüleme ismi olarak kullanıldığı için Ebu Hanife irca fikrini benimsemekle birlikte kendisine Mürciî denilmesini kabul etmemiştir [2, 1].",
       "sources": [
         {
           "title": "6- Hâricîlerle Başlayan Temel Tartışma: Kebîre | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=e_CDpYpnfqU"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "key": "ch4",
+      "chapter": 4,
+      "chapterTitle": "Kebire Tartışması ve Temel Kelami Meseleler Etrafında Oluşan Mezhepler",
+      "q": "İslam tarihinde Mihne dönemi nasıl başlamıştır ve bu sürecin simge ismi kim olmuştur?",
+      "a": "Mihne dönemi, Abbasi Halifesi Memun'un Tarsus'tan veziri Ahmed b. Ebi Duat'a yazdığı mektupla 'Kur'an'ın mahluk olduğu' görüşünü ulemaya zorla kabul ettirme çabasıyla başlamıştır [1]. Yaklaşık 15 yıl süren bu baskı ve sorgulama sürecinde Bağdat Mu'tezilesi etkili olmuştur [1]. Hadis ehlinden Ahmed b. Hanbel, Kur'an'ın mahluk olduğu fikrine şiddetle karşı çıkıp hapis ve işkencelere göğüs gererek bu dönemin simge lideri haline gelmiştir [1, 2].",
+      "sources": [
+        {
+          "title": "6- Hâricîlerle Başlayan Temel Tartışma: Kebîre | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
+          "url": "https://www.youtube.com/watch?v=e_CDpYpnfqU"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
         }
       ]
     },
@@ -526,12 +690,16 @@
       "key": "ch5",
       "chapter": 5,
       "chapterTitle": "İslam Toplumunun Temel Ayrılığı: Şia ve İmamet",
-      "q": "12 İmam Şiiliğinin (İsnaaşeriyye) Caferiyye, İmamiyye ve Ashabü'l-İntizar olarak da anılmasının sebepleri 8. derste nasıl açıklanmaktadır?",
-      "a": "8. derse göre imam sayısını 12 olarak belirledikleri için İsnaaşeriyye olarak adlandırılan mezhep, 6. İmam Cafer es-Sadık'ın fıkhi ve itikadi görüşlerdeki belirleyici rolü nedeniyle Caferiyye adını almıştır [1]. İmamet düşüncesini dinin merkezine koyduğu için İmamiyye, 12. İmam'ın gaybetten dönüşünü bekledikleri için ise Ashabü'l-İntizar şeklinde anılmıştır [1].",
+      "q": "Büveyhiler döneminin On İki İmam Şiiliğinin tarihi ve teolojisindeki önemi nedir?",
+      "a": "Büveyhiler dönemi, On İki İmam Şiiliğinin teolojik sınırlarını ve inanç esaslarını Şeyh Müfid gibi alimlerle yazılı hale getirdiği en önemli dönemdir [1]. Bu dönemde Gadir-i Hum günü bayram olarak kutlanmaya, Kerbela olayı matem havasında anılmaya ve imam türbeleri inşa edilmeye başlanmıştır [1]. Ayrıca Şia'nın temel hadis kaynakları olan Kütüb-i Erbaa'nın büyük kısmı bu dönemde derlenmiştir [1, 2].",
       "sources": [
         {
           "title": "8- İslam Toplumunun Temel Ayrılığı: Şia ve İmâmet | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=I6uc87hI5uE"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
         }
       ]
     },
@@ -539,12 +707,16 @@
       "key": "ch5",
       "chapter": 5,
       "chapterTitle": "İslam Toplumunun Temel Ayrılığı: Şia ve İmamet",
-      "q": "12 İmam Şiiliğinin ameli ve fıkhi konularda Ehl-i Sünnet'ten ayrıldığı temel uygulamalar 8. derse göre nelerdir?",
-      "a": "8. derse göre 12 İmam Şiiliği beş vakit namazı kabul etmekle birlikte öğle-ikindi ve akşam-yatsı namazlarını birleştirerek üç vakitte kılar [1]. Abdestte çıplak ayağa mesheder, secdeyi mühür adı verilen Kerbela toprağı veya sertleştirilmiş taş üzerine yapar ve ezanda Hz. Ali ile ilgili ilaveler okur [1]. Ayrıca fıkhi olarak muvakkat nikah olan Muta nikahını caiz görür ve yeni meselelerde Ahbari ile Usuli şeklinde iki temel yaklaşım barındırır [1].",
+      "q": "Hz. Ali ve soyuna verilen siyasi desteğin itikadi bir mezhebe evrilmesinde Kerbela Olayı ve Tevvabun hareketinin rolü nedir?",
+      "a": "Kerbela'da Hz. Hüseyin ve yakınlarının katledilmesi tüm İslam dünyasında büyük bir üzüntü yaratmış ve onu yalnız bırakan Kufeli kitlede derin bir pişmanlık doğurmuştur [1, 2]. Bu pişmanlıkla başlayan Tevvabun ve Muhtar es-Sakafi hareketleri, Ehl-i Beyt'e verilen siyasi desteği intikam duygusu ve dini ilkelerle birleştirerek teolojik bir boyuta taşımıştır [1, 2]. Böylece imamların Allah ve Resulü tarafından bizzat tayin edildiği inancı şekillenmeye başlamıştır [1, 2].",
       "sources": [
         {
           "title": "8- İslam Toplumunun Temel Ayrılığı: Şia ve İmâmet | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=I6uc87hI5uE"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
         }
       ]
     },
@@ -552,12 +724,16 @@
       "key": "ch5",
       "chapter": 5,
       "chapterTitle": "İslam Toplumunun Temel Ayrılığı: Şia ve İmamet",
-      "q": "12. İmam'ın gaybete girmesi ile başlayan Gaybet-i Suğra (Süfera dönemi) ve Gaybet-i Kübra süreçleri 8. derse göre nasıl gerçekleşmiştir?",
-      "a": "8. derse göre 11. İmam Hasan el-Askeri'nin vefatından sonra 5 yaşındaki oğlu Muhammed'in Abbasilerin baskısından korunmak için saklanmasıyla Gaybet dönemi başlamıştır [1]. İmamın Şii cemaatle ilişkisini dört sefir aracılığıyla sürdürdüğü döneme Süfera (Gaybet-i Suğra) dönemi denmiştir [1]. Dördüncü sefirin vefatıyla birlikte imamın cemaatle irtibatı tamamen kesilmiş ve günümüze kadar devam eden Gaybet-i Kübra (Büyük Gaybet) süreci başlamıştır [1].",
+      "q": "On ikinci İmam'ın gaybete girmesi ile başlayan Gaybet-i Suğra (Süfera dönemi) ve Gaybet-i Kübra süreçleri nasıl gerçekleşmiştir?",
+      "a": "11. İmam Hasan el-Askeri'nin vefatından sonra oğlu Muhammed'in Abbasilerin baskısından korunmak için saklanmasıyla Gaybet dönemi başlamıştır [1, 2]. İmamın Şii cemaatle ilişkisini dört sefir aracılığıyla sürdürdüğü döneme Gaybet-i Suğra (Süfera dönemi) denilmiştir [1, 2]. Dördüncü sefirin vefatıyla birlikte irtibat kesilmiş ve günümüze kadar süren Gaybet-i Kübra (Büyük Gaybet) dönemi başlamıştır [2, 1].",
       "sources": [
         {
           "title": "8- İslam Toplumunun Temel Ayrılığı: Şia ve İmâmet | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=I6uc87hI5uE"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
         }
       ]
     },
@@ -565,12 +741,16 @@
       "key": "ch5",
       "chapter": 5,
       "chapterTitle": "İslam Toplumunun Temel Ayrılığı: Şia ve İmamet",
-      "q": "Büveyhiler döneminin 12 İmam Şiiliğinin tarihi ve teolojisindeki önemi 8. derste nasıl anlatılmaktadır?",
-      "a": "8. derse göre Büveyhiler dönemi, 12 İmam Şiiliğinin teolojik sınırlarını ve inanç esaslarını Şeyh Müfid gibi teorisyenlerle yazılı hale getirdiği en önemli dönemdir [1]. Bu dönemde Gadir-i Hum günü bayram olarak kutlanmaya, 10 Muharrem Kerbela olayı matem havasında anılmaya ve imam türbeleri inşa edilmeye başlanmıştır [1]. Ayrıca Şia'nın temel hadis külliyatı olan Kütüb-i Erbaa'nın büyük kısmı bu dönemde derlenmiştir [1].",
+      "q": "On İki İmam Şiiliğinin (İsnaaşeriyye) Caferiyye, İmamiyye ve Ashabü'l-İntizar olarak da anılmasının sebepleri nelerdir?",
+      "a": "İmam sayısını 12 ile sınırlandırdıkları için İsnaaşeriyye olarak adlandırılan mezhep, 6. İmam Cafer es-Sadık'ın fıkhi ve itikadi görüşlerdeki belirleyici rolü sebebiyle Caferiyye adını almıştır [1, 2]. İmamet düşüncesini dinin merkezine koyduğu için İmamiyye, 12. İmam'ın gaybetten dönüşünü bekledikleri için ise Ashabü'l-İntizar şeklinde anılmıştır [1, 2].",
       "sources": [
         {
           "title": "8- İslam Toplumunun Temel Ayrılığı: Şia ve İmâmet | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=I6uc87hI5uE"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
         }
       ]
     },
@@ -578,12 +758,16 @@
       "key": "ch5",
       "chapter": 5,
       "chapterTitle": "İslam Toplumunun Temel Ayrılığı: Şia ve İmamet",
-      "q": "Hz. Ali ve soyuna verilen siyasi desteğin itikadi bir mezhebe evrilmesinde Kerbela Olayı ve Tevvabun hareketinin rolü 8. derse göre nedir?",
-      "a": "8. derse göre Kerbela'da Hz. Hüseyin ve yakınlarının katledilmesi tüm İslam dünyasında büyük bir matem yaratmış ve onu yalnız bırakan Iraklı kitlede derin bir pişmanlık doğurmuştur [1]. Bu pişmanlıkla başlayan Tevvabun ve Muhtar es-Sakafi hareketleri, Hz. Ali soyuna verilen siyasi desteği intikam duygusu ve dini ilkelerle birleştirerek itikadi bir boyuta taşımıştır [1]. Böylece Ehl-i Beyt imamlarının Allah tarafından bizzat tayin edildiği inancı şekillenmeye başlamıştır [1].",
+      "q": "On İki İmam Şiiliğinin ameli ve fıkhi konularda Ehl-i Sünnet'ten ayrıldığı temel uygulamalar nelerdir?",
+      "a": "On İki İmam Şiiliği beş vakit namazı kabul etmekle birlikte öğle-ikindi ve akşam-yatsı namazlarını birleştirerek üç vakitte kılar [1, 2]. Abdestte çıplak ayağa mesheder, secdeyi mühür adı verilen Kerbela toprağı veya taş üzerine yapar ve ezanda Hz. Ali ile ilgili ilaveler okur [2, 1]. Ayrıca Muta nikahını caiz görür ve içtihat yönteminde Ahbari ile Usuli şeklinde iki temel yaklaşım barındırır [1, 2].",
       "sources": [
         {
           "title": "8- İslam Toplumunun Temel Ayrılığı: Şia ve İmâmet | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=I6uc87hI5uE"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
         }
       ]
     },
@@ -591,12 +775,16 @@
       "key": "ch5",
       "chapter": 5,
       "chapterTitle": "İslam Toplumunun Temel Ayrılığı: Şia ve İmamet",
-      "q": "Şia düşüncesinde İmamet anlayışının Nübüvvet ile ilişkisi ve imamların temel nitelikleri 8. derste nasıl tanımlanmaktadır?",
-      "a": "8. derse göre İmamet kurumu Nübüvvetin bir uzantısı ve devamı kabul edilir [1]. İmamlar yeni bir vahiy getirmeseler de bilgileri ilahi kaynaklıdır, sözleri nass hükmündedir ve peygamberler gibi günahlardan korunmuş (masum) varlıklardır [1]. Ayrıca imamet halkın seçimiyle değil, Allah'ın ve Resulü'nün bizzat atamasıyla (nass ve tayin) gerçekleşen itikadi bir esastır [1].",
+      "q": "Şia düşüncesinde İmamet anlayışının Nübüvvet ile ilişkisi ve imamların temel nitelikleri nasıl tanımlanmaktadır?",
+      "a": "İmamet kurumu Şia'da Nübüvvetin bir uzantısı ve devamı kabul edilmektedir [1, 2]. İmamlar yeni bir vahiy getirmeseler de bilgileri ilahi kaynaklıdır, sözleri nas hükmündedir ve peygamberler gibi günahlardan korunmuş (masum) varlıklardır [1, 2]. Ayrıca imamet halkın seçimiyle değil, Allah'ın ve Resulü'nün bizzat atamasıyla (nass ve tayin) gerçekleşen bir iman esasıdır [2, 1].",
       "sources": [
         {
           "title": "8- İslam Toplumunun Temel Ayrılığı: Şia ve İmâmet | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=I6uc87hI5uE"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
         }
       ]
     },
@@ -605,11 +793,15 @@
       "chapter": 5,
       "chapterTitle": "İslam Toplumunun Temel Ayrılığı: Şia ve İmamet",
       "q": "Şia için muhalifleri tarafından kullanılan \"Rafıza\" ismi ne anlama gelir ve bu ismin kaynağı ders kaynaklarında neye dayandırılmaktadır?",
-      "a": "8. derse göre Rafıza kelimesi terk edenler ve ayrılanlar anlamına gelmekte olup Şia'nın muhalifleri tarafından olumsuz bir tanımlama olarak kullanılır [1]. Bu ismin kaynağı, Hz. Hüseyin'in torunu Zeyd b. Ali'nin Emevilere karşı isyanı sırasında, kendi taraftarlarının Hz. Ebubekir ve Hz. Ömer hakkındaki sorularına olumlu yanıt vermesi üzerine Zeyd'i terk etmeleridir [1]. Zeyd b. Ali'nin 'Beni terk ettiniz' anlamındaki sözü üzerine onu bırakan gruba Rafıza adı verilmiştir [1].",
+      "a": "Rafıza kelimesi terk edenler ve ayrılanlar anlamına gelmekte olup Şia'nın muhalifleri tarafından dışlayıcı bir adlandırma olarak kullanılır [1]. Bu ismin kaynağı, Hz. Hüseyin'in torunu Zeyd b. Ali'nin Emevilere karşı isyanı esnasında taraftarlarının Hz. Ebubekir ve Hz. Ömer hakkındaki sorularına olumlu yanıt vermesi üzerine onu terk etmeleridir [1, 2]. Zeyd b. Ali'nin kendisini bırakanlara \"Beni terk ettiniz\" demesiyle bu kitleye Rafıza adı verilmiştir [1, 2].",
       "sources": [
         {
           "title": "8- İslam Toplumunun Temel Ayrılığı: Şia ve İmâmet | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=I6uc87hI5uE"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
         }
       ]
     },
@@ -617,12 +809,16 @@
       "key": "ch5",
       "chapter": 5,
       "chapterTitle": "İslam Toplumunun Temel Ayrılığı: Şia ve İmamet",
-      "q": "Şia kavramının sözlük ve terim anlamları nedir ve Şiiliğin ortaya çıkışındaki temel mesele \"8- İslam Toplumunun Temel Ayrılığı: Şia ve İmâmet\" dersinde nasıl açıklanmaktadır?",
-      "a": "8. derse göre Şia kelimesi sözlükte taraftar ve destekçi anlamına gelmekte olup başlangıçta Şîatü Ali ve Şîatü Osman örneklerinde olduğu gibi nötr bir anlamda kullanılmıştır [1]. Terim olarak ise Hz. Peygamber'den sonra Müslümanların dini ve siyasi liderliğinin Hz. Ali ve onun soyundan gelenlerde bulunması gerektiğini savunan itikadi mezhebi ifade eder [1]. Şiiliğin doğuşundaki temel mesele Hz. Peygamber sonrasında devlet başkanlığı ve dini liderliğin kimde olacağı tartışmasıdır [1].",
+      "q": "Şia kavramının sözlük ve terim anlamları nedir ve Şiiliğin ortaya çıkışındaki temel mesele ders kaynaklarında nasıl açıklanmaktadır?",
+      "a": "Şia kelimesi sözlükte taraftar ve destekçi anlamına gelmekte olup Hz. Osman'ın şehadetinden sonra Şîatü Ali veya Şîatü Osman örneklerinde olduğu gibi taraftarlık manasında kullanılmıştır [1]. Terim olarak ise Hz. Peygamber'den sonra Müslümanların dini ve siyasi liderliğinin Hz. Ali ve onun soyundan gelenlerde bulunması gerektiğini savunan itikadi mezhebi ifade eder [1, 2]. Şiiliğin doğuşundaki temel mesele, Hz. Peygamber sonrasında devlet başkanlığının ve dini liderliğin kime intikal edeceği tartışmasıdır [1].",
       "sources": [
         {
           "title": "8- İslam Toplumunun Temel Ayrılığı: Şia ve İmâmet | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=I6uc87hI5uE"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
         }
       ]
     },
@@ -630,12 +826,16 @@
       "key": "ch5",
       "chapter": 5,
       "chapterTitle": "İslam Toplumunun Temel Ayrılığı: Şia ve İmamet",
-      "q": "Şia'nın inanç esasları arasında yer alan Takiyye, Beda ve Recat kavramları 8. derse göre ne anlama gelmektedir?",
-      "a": "8. derse göre Takiyye, Şiilerin baskı ve tehlike anlarında can ile cemaat emniyetini korumak amacıyla inançlarını gizlemeleridir [1]. Beda kavramı, Muhtar es-Sakafi örneğinde görüldüğü gibi Allah'ın daha önce vaat ettiği bir kararda yeni bir durumun ortaya çıkmasıyla değişiklik yapmasını ifade eder [1]. Recat ise gaybete giren 12. İmam'ın kıyamete yakın Mehdi olarak dünyaya geri döneceği inancıdır [1].",
+      "q": "Şia'nın inanç esasları arasında yer alan Takiyye, Beda ve Recat kavramları ne anlama gelmektedir?",
+      "a": "Takiyye, Şiilerin baskı ve tehlike anlarında can ile cemaat emniyetini korumak amacıyla inançlarını gizlemeleridir [1, 2]. Beda kavramı, Allah'ın daha önce bildirdiği bir hususta yeni bir durumun ortaya çıkmasıyla iradesini farklı şekilde tecelli ettirmesini ifade eder [1, 2]. Recat ise kıyamet öncesinde on ikinci İmam ile birlikte Ehl-i Beyt'e zulmedenlerin dünyaya geri döneceği ve adaletin sağlanacağı inancıdır [1, 2].",
       "sources": [
         {
           "title": "8- İslam Toplumunun Temel Ayrılığı: Şia ve İmâmet | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=I6uc87hI5uE"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
         }
       ]
     },
@@ -643,12 +843,16 @@
       "key": "ch5",
       "chapter": 5,
       "chapterTitle": "İslam Toplumunun Temel Ayrılığı: Şia ve İmamet",
-      "q": "Şiiliğin kökeni ve İbn Sebe figürü hakkında \"8- İslam Toplumunun Temel Ayrılığı: Şia ve İmâmet\" dersinde hangi değerlendirmeler yapılmaktadır?",
-      "a": "8. derse göre Şiilik doğuşu itibarıyla Farisi veya dış kaynaklı bir proje değil, bizzat İslam toplumunun kendi iç dinamiklerinden çıkan Arap kaynaklı bir harekettir [1]. Yahudi dönmesi olarak bilinen İbn Sebe figürüne ise tarihi süreçte aşırı bir rol biçildiği ve olayları sahabelerden uzaklaştırmak için bir günah keçisi olarak kullanıldığı belirtilmektedir [1]. Derste Şiiliği tek bir şahıs veya dış komployla özdeşleştirerek değersizleştirmenin tarihi gerçeklerle uyuşmadığı vurgulanmaktadır [1].",
+      "q": "Şiiliğin kökeni ve İbn Sebe figürü hakkında ders kaynaklarında hangi değerlendirmeler yapılmaktadır?",
+      "a": "Şiilik doğuşu itibarıyla Farisi veya dış kaynaklı bir proje değil, bizzat İslam toplumunun kendi iç dinamiklerinden çıkan Arap kaynaklı bir harekettir [1]. Yahudi dönmesi olarak bilinen İbn Sebe figürüne ise tarihi süreçte abartılı bir rol biçilmiş ve sahabeler arasındaki problemleri dışarıya aktarmak için bir günah keçisi olarak kullanılmıştır [1, 2]. Şiiliği tek bir şahıs veya dış komployla özdeşleştirmek tarihi gerçeklerle uyuşmamaktadır [1, 2].",
       "sources": [
         {
           "title": "8- İslam Toplumunun Temel Ayrılığı: Şia ve İmâmet | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=I6uc87hI5uE"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
         }
       ]
     },
@@ -656,9 +860,115 @@
       "key": "ch6",
       "chapter": 6,
       "chapterTitle": "Günümüze Ulaşan Kollarıyla Şia: Zeydiyye ve İsmailiyye",
-      "q": "Günümüzde Nizariler ile Musta'liler hangi coğrafyalarda yaşamaktadır ve dini ibadet anlayışları arasındaki temel fark nedir?",
-      "a": "10. derse göre Musta'liler günümüzde ağırlıklı olarak Hindistan'da Bohralar adıyla Dâi-i Mutlak önderliğinde varlıklarını sürdürmekte ve İslam şeriatının zahiri ibadetlerini yerine getirmektedirler [1]. Nizariler ise bugün 4. Ağa Han liderliğinde 20'den fazla ülkede yaşamakta ve ibadetlerde batıni yorumları esas alarak bulundukları ülkelerin kültürlerine uyum sağlamaktadırlar [1]. Ders kaynakları bu iki kolun modern dönemdeki fıkıh kitaplarının detaylı içeriklerini veya günümüz siyasi organizasyon şemalarını kapsamamaktadır [Ders kaynaklarında yer almamaktadır].",
+      "q": "Günümüzde Nizariler ile Musta'liler hangi coğrafyalarda yaşamaktadır ve ibadet anlayışları arasındaki temel fark nedir?",
+      "a": "10. derse ve AÖF Ders Kitabı 5. Ünite'ye göre Musta'liler günümüzde ağırlıklı olarak Hindistan'da Bohralar adıyla Dâi-i Mutlak önderliğinde yaşamakta ve şeriatın zahiri ibadetlerini yerine getirmektedirler [1, 2]. Nizariler ise bugün 49. İmam Kerim Ağa Han liderliğinde 20'den fazla ülkede yaşamakta, ibadetlerde batıni yorumları esas alarak bulundukları ülkelerin kültürlerine uyum sağlamaktadırlar [1, 2]. Ders kaynakları bu iki kolun modern dönem fıkıh kitaplarının tüm teknik detaylarını veya günümüz siyasi organizasyon şemalarını kapsamamaktadır [Ders kaynaklarında yer almamaktadır].",
       "sources": [
+        {
+          "title": "10- Günümüze Ulaşan Kollarıyla Şîa: \"İsmailiyye\" | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
+          "url": "https://www.youtube.com/watch?v=EDOncSKtEX0"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "key": "ch6",
+      "chapter": 6,
+      "chapterTitle": "Günümüze Ulaşan Kollarıyla Şia: Zeydiyye ve İsmailiyye",
+      "q": "Zeydiyye mezhebi tarihsel süreçte hangi coğrafyalarda devletler kurmuştur ve günümüz Yemen'indeki durumu nasıldır?",
+      "a": "9. derse ve AÖF Ders Kitabı 5. Ünite'ye göre Zeydiyye, varlığını sürdürebilmek için merkez coğrafyanın dışına çıkmış; Hazar Denizi kıyısındaki Tabaristan'da ve Yemen'de bağımsız devletler kurmuştur [1, 2]. Tabaristan'daki devlet Büveyhiler tarafından yıkılırken, Yemen'deki Zeydi hakimiyeti günümüze kadar varlığını korumuştur [1, 2]. Günümüzde Yemen'deki durum görünürde bir mezhep çatışması gibi sunulsa da özünde siyasi bir güç mücadelesidir; nitekim tarihsel olarak Zeydiler ile Şafiler aynı camilerde ibadet eden barışçıl bir ilişkiye sahiptir [2, 1].",
+      "sources": [
+        {
+          "title": "9- Günümüze Ulaşan Kollarıyla Şîa: \"Zeydiyye\" | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
+          "url": "https://www.youtube.com/watch?v=YXT_gTinJXY"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "key": "ch6",
+      "chapter": 6,
+      "chapterTitle": "Günümüze Ulaşan Kollarıyla Şia: Zeydiyye ve İsmailiyye",
+      "q": "Zeydiyye mezhebinin Mu'tezile ile olan ilişkisi ve fıkhi (ameli) çizgisi kaynaklarda nasıl değerlendirilmektedir?",
+      "a": "9. derse ve AÖF Ders Kitabı 5. Ünite'ye göre Zeydiyye, kelami konularda Mu'tezile'den geniş ölçüde etkilenmiş ve Tevhit, Adalet, Va'd ve Va'id esaslarını benimsemiştir [1, 2]. Buna karşın el-Menzile beyne'l-menzileteyn prensibini kabul etmeyerek ve İmamet görüşünü koruyarak Mu'tezile'den ayrılmıştır [1, 2]. Ameli fıkıh alanında ise Zeyd b. Ali'nin görüşleri etrafında şekillenen yapısıyla Hanefi fıkhına oldukça yakın bir hat izlemiştir [1, 2].",
+      "sources": [
+        {
+          "title": "9- Günümüze Ulaşan Kollarıyla Şîa: \"Zeydiyye\" | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
+          "url": "https://www.youtube.com/watch?v=YXT_gTinJXY"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "key": "ch6",
+      "chapter": 6,
+      "chapterTitle": "Günümüze Ulaşan Kollarıyla Şia: Zeydiyye ve İsmailiyye",
+      "q": "Zeydiyye mezhebinin doğuşu ve ismi kaynaklarda nasıl açıklanmaktadır?",
+      "a": "9. derse ve AÖF Ders Kitabı 5. Ünite'ye göre Zeydiyye, Ali Zeynelâbidîn'in oğlu Zeyd b. Ali'nin Emevî idaresine karşı başlattığı isyan hareketine dayanır [1, 2]. İsyan sırasında Zeyd b. Ali'nin Hz. Ebû Bekir ve Hz. Ömer hakkındaki olumlu tutumu sebebiyle taraftarlarının bir kısmı onu terk etmiş; yanında kalan ve ona tâbi olan kitle ise ona nispetle Zeydiyye olarak anılmıştır [1, 2]. Zeyd b. Ali isyanda şehit düşmüş, hareket oğlu Yahya ve diğer Ehl-i Beyt mensupları tarafından sürdürülmüştür [1, 2].",
+      "sources": [
+        {
+          "title": "9- Günümüze Ulaşan Kollarıyla Şîa: \"Zeydiyye\" | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
+          "url": "https://www.youtube.com/watch?v=YXT_gTinJXY"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "key": "ch6",
+      "chapter": 6,
+      "chapterTitle": "Günümüze Ulaşan Kollarıyla Şia: Zeydiyye ve İsmailiyye",
+      "q": "Zeydiyye'deki \"efdal-mefdûl\" nazariyesi ne anlama gelir ve ilk iki halifenin meşruiyetine nasıl yansımıştır?",
+      "a": "9. derse ve AÖF Ders Kitabı 5. Ünite'ye göre efdal-mefdûl nazariyesi, toplumda en faziletli (efdal) kişi bulunsa dahi, dünyevi maslahatlar gereği daha az faziletli (mefdûl) olan ehil bir kimsenin imametinin caiz görülmesidir [1, 2]. Zeyd b. Ali, Hz. Ali'yi en faziletli (efdal) kabul etmekle birlikte, bu ilkeye dayanarak Hz. Ebû Bekir ve Hz. Ömer'in hilafetlerini meşru saymış ve onları gaspçı olarak görmeyi reddetmiştir [1, 2]. Ancak 9. derste ifade edildiği üzere Zeydiyye bünyesindeki Carudiyye kolu ilk iki halifeyi gaspçı görerek bu ılımlı çizgiden ayrılmıştır [1].",
+      "sources": [
+        {
+          "title": "9- Günümüze Ulaşan Kollarıyla Şîa: \"Zeydiyye\" | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
+          "url": "https://www.youtube.com/watch?v=YXT_gTinJXY"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "key": "ch6",
+      "chapter": 6,
+      "chapterTitle": "Günümüze Ulaşan Kollarıyla Şia: Zeydiyye ve İsmailiyye",
+      "q": "Zeydiyye'nin İmamet anlayışında gaip ve masum imam inancı var mıdır, imam olabilmenin şartları nelerdir?",
+      "a": "9. derse ve AÖF Ders Kitabı 5. Ünite'ye göre Zeydiyye'de İsnaaşeriyye'deki gibi gizli, gaip veya masum (ismet sıfatına sahip) imam anlayışı kesinlikle reddedilir [1, 2]. İmamın Hz. Fatıma soyundan (hem Hasan hem Hüseyin evladından), dini ilimlerde alim, zahid ve cömert olması şarttır [1, 2]. Ayrıca bir kimsenin imam sayılabilmesi için kılıcını çekerek açıktan ortaya çıkması (huruç) ve halkı kendisine davet edip biat alması gerekmektedir [1, 2].",
+      "sources": [
+        {
+          "title": "9- Günümüze Ulaşan Kollarıyla Şîa: \"Zeydiyye\" | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
+          "url": "https://www.youtube.com/watch?v=YXT_gTinJXY"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "key": "ch6",
+      "chapter": 6,
+      "chapterTitle": "Günümüze Ulaşan Kollarıyla Şia: Zeydiyye ve İsmailiyye",
+      "q": "İsmailiyye düşüncesindeki \"Yedi Devir\" (Seb'iyye) anlayışı neyi ifade eder ve dönemin peygamberleri kimlerdir?",
+      "a": "10. derse ve AÖF Ders Kitabı 5. Ünite'ye göre İsmailiyye insanlık tarihini yedi ana devre ayırmaktadır ve her devir şeriatı getiren bir Natık peygamber ile başlar [1, 2]. İlk altı devrin Natık peygamberleri sırasıyla Hz. Adem, Hz. Nuh, Hz. İbrahim, Hz. Musa, Hz. İsa ve Hz. Muhammed'dir [1, 2]. Yedinci ve son devir ise İsmail'in oğlu Muhammed b. İsmail ile başlatılmıştır [1, 2].",
+      "sources": [
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
+        },
         {
           "title": "10- Günümüze Ulaşan Kollarıyla Şîa: \"İsmailiyye\" | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=EDOncSKtEX0"
@@ -669,77 +979,16 @@
       "key": "ch6",
       "chapter": 6,
       "chapterTitle": "Günümüze Ulaşan Kollarıyla Şia: Zeydiyye ve İsmailiyye",
-      "q": "Zeydiyye mezhebi tarihsel süreçte hangi coğrafyalarda devletler kurmuştur ve günümüz Yemen'indeki durumu nasıl değerlendirilmektedir?",
-      "a": "9. derse göre Zeydiyye varlığını sürdürebilmek için merkez coğrafyanın dışına çıkmış; Hazar Denizi kıyısındaki Tabaristan bölgesinde ve Yemen'de bağımsız devletler kurmuştur [1]. Tabaristan'daki devlet Büveyhiler tarafından yıkılırken, Yemen'deki Zeydi imamet hakimiyeti günümüze kadar varlığını korumuştur [1]. Günümüzde Yemen'deki iç savaş dışarıdan bir mezhep çatışması gibi görünse de aslında siyasi bir güç mücadelesidir; nitekim tarihsel olarak Zeydiler ile Şafiler aynı camilerde ibadet eden barışçıl ilişkilere sahiptir [1].",
-      "sources": [
-        {
-          "title": "9- Günümüze Ulaşan Kollarıyla Şîa: \"Zeydiyye\" | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
-          "url": "https://www.youtube.com/watch?v=YXT_gTinJXY"
-        }
-      ]
-    },
-    {
-      "key": "ch6",
-      "chapter": 6,
-      "chapterTitle": "Günümüze Ulaşan Kollarıyla Şia: Zeydiyye ve İsmailiyye",
-      "q": "Zeydiyye mezhebinin Mutezile ile ilişkisi ve Ehl-i Sünnet'e yakın ameli çizgisi 9. derste nasıl açıklanmaktadır?",
-      "a": "9. derse göre Zeydiyye, kelami konularda Mutezile mezhebinden geniş ölçüde etkilenmiş ve Tevhit, Adalet, Va'd ve Va'id esaslarını benimsemiştir [1]. Ancak el-Menzile beyne'l-menzileteyn ilkesini kabul etmeyerek ve İmamet konusundaki Şii tutumunu koruyarak Mutezile'den ayrılmıştır [1]. Ayrıca ameli fıkıh konularında Zeyd b. Ali'nin görüşleri etrafında şekillenen fıkhi yapısıyla Hanefi mezhebine oldukça yakın bir hat izlemiştir [1].",
-      "sources": [
-        {
-          "title": "9- Günümüze Ulaşan Kollarıyla Şîa: \"Zeydiyye\" | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
-          "url": "https://www.youtube.com/watch?v=YXT_gTinJXY"
-        }
-      ]
-    },
-    {
-      "key": "ch6",
-      "chapter": 6,
-      "chapterTitle": "Günümüze Ulaşan Kollarıyla Şia: Zeydiyye ve İsmailiyye",
-      "q": "Zeydiyye mezhebinin doğuş hikayesi ve ismi kaynaklarda nasıl açıklanmaktadır?",
-      "a": "9. derse göre Zeydiyye, Ali Zeynelabidin'in oğlu Zeyd b. Ali'nin Emevi Halifesi Hişam b. Abdülmelik döneminde Ehlibeyte yapılan haksızlıklara karşı başlattığı isyan hareketine dayanmaktadır [1]. İsyan sırasında Zeyd b. Ali'ye bağlı olanların bir kısmı, onun Hz. Ebubekir ve Hz. Ömer hakkındaki olumlu tutumu sebebiyle kendisini terk etmiş; yanında kalan ve ona tabi olan kitle ise Zeyd'e nispetle \"Zeydiyye\" olarak anılmıştır [1]. Zeyd b. Ali isyanda başarılı olamayarak şehit edilmiş, hareketin varlığı oğlu Yahya ve sonraki Ehl-i Beyt mensupları tarafından devam ettirilmiştir [1].",
-      "sources": [
-        {
-          "title": "9- Günümüze Ulaşan Kollarıyla Şîa: \"Zeydiyye\" | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
-          "url": "https://www.youtube.com/watch?v=YXT_gTinJXY"
-        }
-      ]
-    },
-    {
-      "key": "ch6",
-      "chapter": 6,
-      "chapterTitle": "Günümüze Ulaşan Kollarıyla Şia: Zeydiyye ve İsmailiyye",
-      "q": "Zeydiyye'deki \"meftulün imameti\" ilkesi ne anlama gelir ve bu anlayış Hz. Ebubekir ile Hz. Ömer'in hilafetine nasıl yansımıştır?",
-      "a": "9. derse göre \"meftulün imameti\", toplumda daha üstün niteliklere sahip biri bulunsa dahi, açıkça ortaya çıkıp biat alan daha az üstün nitelikteki ehil kimsenin imametinin caiz kabul edilmesidir [1]. Bu ilke doğrultusunda Zeydiyye, Hz. Ali daha üstün kabul edilmekle birlikte, Hz. Ebubekir ve Hz. Ömer'in hilafetlerini meşru saymış ve onları gaspçı görmeyi reddetmiştir [1]. Ancak 9. derste belirtildiği üzere Zeydiyye bünyesindeki Carudiyye kolu, Hz. Ebubekir ve Hz. Ömer'i Hz. Ali'nin hakkını gasp etmekle suçlayarak bu ılımlı çizgiden ayrılmıştır [1].",
-      "sources": [
-        {
-          "title": "9- Günümüze Ulaşan Kollarıyla Şîa: \"Zeydiyye\" | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
-          "url": "https://www.youtube.com/watch?v=YXT_gTinJXY"
-        }
-      ]
-    },
-    {
-      "key": "ch6",
-      "chapter": 6,
-      "chapterTitle": "Günümüze Ulaşan Kollarıyla Şia: Zeydiyye ve İsmailiyye",
-      "q": "Zeydiyye'nin İmamet anlayışında gaip ve masum imam inancı var mıdır, bir kimsenin imam olabilmesi için hangi şartlar aranır?",
-      "a": "9. derse göre Zeydiyye'de 12 İmam Şiiliğindeki gibi gizli, gaip veya masum imam anlayışı bulunmamaktadır [1]. İmamın bilgisi ilahi değil, çalışarak elde edilen kesbi bir bilgi olduğundan imam olacak kişinin dini ilimlerde alim ve takva sahibi olması şart koşulmuştur [1]. Ayrıca imamlığın geçerli olabilmesi için kişinin bizzat ortaya çıkıp imamlığını açıktan ilan etmesi ve halktan biat alması gerekmektedir [1].",
-      "sources": [
-        {
-          "title": "9- Günümüze Ulaşan Kollarıyla Şîa: \"Zeydiyye\" | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
-          "url": "https://www.youtube.com/watch?v=YXT_gTinJXY"
-        }
-      ]
-    },
-    {
-      "key": "ch6",
-      "chapter": 6,
-      "chapterTitle": "Günümüze Ulaşan Kollarıyla Şia: Zeydiyye ve İsmailiyye",
-      "q": "İsmailiyye düşüncesindeki \"Yedi Devir\" anlayışı neyi ifade etmektedir ve dönemlerin peygamberleri kimlerdir?",
-      "a": "10. derse göre İsmailiyye insanlık tarihini yedi ana devre ayırmaktadır ve her devir şeriatı bildiren bir Natık peygamber ile onun batıni sırlarını bilen suskun bir Samit yardımcı ile başlar [1]. İlk altı devrin Natık peygamberleri sırasıyla Hz. Adem, Hz. Nuh, Hz. İbrahim, Hz. Musa, Hz. İsa ve Hz. Muhammed'dir [1]. Yedinci ve son devir ise İsmail'in oğlu Muhammed b. İsmail ile başlamıştır ve kıyamet öncesi son dönemi temsil etmektedir [1].",
+      "q": "İsmailiyye mezhebi adını nereden almaktadır ve kaynaklarda bu grup için kullanılan diğer isimler nelerdir?",
+      "a": "10. derse ve AÖF Ders Kitabı 5. Ünite'ye göre İsmailiyye, 6. İmam Cafer es-Sadık'tan sonra imametin onun büyük oğlu İsmail b. Cafer'e ve soyuna ait olduğunu savundukları için bu adı almıştır [1, 2]. Mezhebe, İsmail'in kölesi el-Mübarek'in etkisinden dolayı Mübarekiye, batıni fikirlere vurgularından ötürü Batıniye, Irak bölgesindeki dai Hamdan el-Karmat sebebiyle Karmatiler ve kurdukları devletten dolayı Fatımiler de denilmiştir [1, 2]. Ayrıca hakikatlerin öğretilmesini imama bağladıkları için Talimiye, insanlık tarihini yedi döneme ayırdıkları için Seb'iyye (Yediciler) adıyla anılmışlardır [1, 2].",
       "sources": [
         {
           "title": "10- Günümüze Ulaşan Kollarıyla Şîa: \"İsmailiyye\" | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=EDOncSKtEX0"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
         }
       ]
     },
@@ -747,12 +996,16 @@
       "key": "ch6",
       "chapter": 6,
       "chapterTitle": "Günümüze Ulaşan Kollarıyla Şia: Zeydiyye ve İsmailiyye",
-      "q": "İsmailiyye mezhebi adını nereden almaktadır ve kaynaklarda bu grup için hangi farklı isimler kullanılmaktadır?",
-      "a": "10. derse göre İsmailiyye, 6. İmam Cafer es-Sadık'ın Büyükoğlu İsmail'i imam tayin ettiğini ve imametin onun oğlu Muhammed b. İsmail ile devam ettiğini savundukları için bu adı almıştır [1]. Mezhebe, İsmail'in azatlı kölesi el-Mübarek'in etkisinden dolayı Mübarekiye, batıni fikirlere vurgusundan dolayı Batıniye, Irak bölgesindeki dai Hamdan el-Karmat sebebiyle Karmatiler ve kurdukları devletten ötürü Fatımiler de denilmiştir [1]. Ayrıca imamın öğretmesini esas aldıkları için Talimiye, insanlık tarihini yedi döneme ayırdıkları için Hareketi Seb'iyye veya yedinciler adıyla da anılmışlardır [1].",
+      "q": "İsmailiyye mezhebinde Nizariler ve Musta'liler bölünmesi nasıl gerçekleşmiştir ve Alamut Kalesi'nin bu süreçteki rolü nedir?",
+      "a": "10. derse ve AÖF Ders Kitabı 5. Ünite'ye göre bu bölünme, 8. Fatımi Halifesi Mustansır'ın vefatının ardından ordu komutanı vezirin müdahalesiyle büyük oğul Nizar yerine küçük kardeş Musta'li'nin tahta çıkarılmasıyla gerçekleşmiştir [1, 2]. Nizar'ı destekleyenler Nizariler, Musta'li'yi destekleyenler ise Musta'liler adıyla iki muhalif fırkaya ayrılmıştır [1, 2]. Hasan Sabbah, Nizariler adına İran'da Alamut Kalesi merkezli devleti kurarak bu kolun tarihi ve teşkilatçı önderi olmuştur [1, 2].",
       "sources": [
         {
           "title": "10- Günümüze Ulaşan Kollarıyla Şîa: \"İsmailiyye\" | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=EDOncSKtEX0"
+        },
+        {
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
         }
       ]
     },
@@ -760,25 +1013,16 @@
       "key": "ch6",
       "chapter": 6,
       "chapterTitle": "Günümüze Ulaşan Kollarıyla Şia: Zeydiyye ve İsmailiyye",
-      "q": "İsmailiyye mezhebinde Nizariler ve Musta'liler bölünmesi nasıl gerçekleşmiştir ve Hasan Sabbah'ın bu süreçteki yeri nedir?",
-      "a": "10. derse göre bu ayrışma, 8. Fatımi Halifesi Mustansır'ın ölümünün ardından vezirin müdahalesiyle Büyükoğlu Nizar yerine Küçükoğlu Musta'li'nin tahta çıkarılmasıyla gerçekleşmiştir [1]. Nizar'ı destekleyenler Nizariler, Musta'li'yi destekleyenler ise Musta'liler olarak günümüze kadar gelen iki ana kola bölünmüşlerdir [1]. Hasan Sabbah, Nizariler adına İran'da Alamut Kalesi merkezli devleti kurarak bu kolun önemli bir tarihi figürü haline gelmiştir [1].",
+      "q": "İsmailiyye'deki Batıni tevil metodu nedir ve nâtık-vasî ilişkisi nasıl kurulmaktadır?",
+      "a": "10. derse ve AÖF Ders Kitabı 5. Ünite'ye göre İsmailiyye'de kutsal metinlerin ve şeriatın bir görünen dış kabuğu (zahir), bir de altında yatan gizli ve değerli özü (batın) vardır [1, 2]. Vahiy getiren natık peygamber şeriatın zahirini bildirirken, onun yardımcısı olan vasi (imam) tevil ilmiyle batıni hakikati açıklar [2, 1]. Zahir her peygamberin devrine göre değişebilirken batıni anlam evrenseldir ve ancak masum imamların öğretmesiyle (talim) bilinebilir [1, 2].",
       "sources": [
         {
           "title": "10- Günümüze Ulaşan Kollarıyla Şîa: \"İsmailiyye\" | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
           "url": "https://www.youtube.com/watch?v=EDOncSKtEX0"
-        }
-      ]
-    },
-    {
-      "key": "ch6",
-      "chapter": 6,
-      "chapterTitle": "Günümüze Ulaşan Kollarıyla Şia: Zeydiyye ve İsmailiyye",
-      "q": "İsmailiyye'deki Batıni tevil metodu nedir ve dinin zahiri hükümleriyle ilişkisi nasıl kurulmaktadır?",
-      "a": "10. derse göre Batıni tevil metodunda dini metinlerin ve şeriatın bir görünen kabuğu, bir de altında yatan gizli ve değerli özü bulunmaktadır [1]. Asıl değerli olan batıni bilgi herkese açık değildir; bu bilgi yalnızca masum imamlara verilmiştir ve ancak imamın öğretmesiyle bilinebilir [1]. Gruplar arasında farklılıklar bulunmakla birlikte, bazı aşırı İsmaili gruplarda batıni anlama ulaşıldığı gerekçesiyle zahiri ibadetlerin terkedildiği uygulamalar da görülmüştür [1].",
-      "sources": [
+        },
         {
-          "title": "10- Günümüze Ulaşan Kollarıyla Şîa: \"İsmailiyye\" | Mezhepler Tarihi | Doç. Dr. Kadir Gömbeyaz",
-          "url": "https://www.youtube.com/watch?v=EDOncSKtEX0"
+          "title": "İSLÂM MEZHEPLERİ TARİHİ - Kitap",
+          "url": ""
         }
       ]
     }

@@ -5,7 +5,7 @@ description: Atatürk İlkeleri ve İnkılap Tarihi dersinin kaynaklarından ür
 course: ataturk-ilkeleri-1
 question_count: 80
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-11-12T06:36:15Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-11-30T13:25:15Z }
 resource: /courses/ataturk-ilkeleri-1/chat.md
 ---
 
@@ -15,496 +15,496 @@ Sorular dersin kendi kaynaklarından üretildi; her cevabın kaynak listesi vard
 
 ## 1. Bölüm: Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu
 
-### 'Şark Meselesi' (Doğu Sorunu) kavramı neyi ifade etmektedir ve kökeni ile temel amacı nedir?
+### 16. ve 17. yüzyıllarda Osmanlı Devleti'nde ortaya çıkan sosyo-ekonomik krizin temel nedenleri ve sonuçları nelerdir?
 
-Ünite 1 Konu Anlatımı 2 [1] dersinde Şark Meselesi, Avrupa tarihinde Türklerin Avrupa ve Anadolu'dan atılması ve Osmanlı topraklarının paylaşılması anlamında bir miras kavgası olarak tanımlanmaktadır. Bu kavram özellikle 1774 Küçük Kaynarca Antlaşması sonrasında Avrupalı büyük güçlerin Osmanlı'yı 'hasta adam' ilan edip parçalama planlarıyla ivme kazanmıştır. Büyük devletler Osmanlı'yı paylaşmak için 100'den fazla plan yapmış, ancak bu emeller Türk milletinin Millî Mücadelesi ile son bulmuştur.
+Kitap ve Ünite 1 Konu Anlatımı 1 kaynaklarına göre, Atlantik ticaret rotalarının öne çıkması ve Amerika'dan bol miktarda gümüş gelmesi Avrupa ve Osmanlı'da fiyat artışlarına yol açmıştır [1, 2]. Bu durum tağşiş gibi para politikalarının olumsuz etkisiyle birleşerek enflasyonist bir dönem başlatmış, Celali İsyanları ve demografik hareketlilikle kriz derinleşmiştir [1, 2]. Ticaretin zayıflamasıyla büyük tüccarlar yerini günü kurtarmaya çalışan küçük esnafa bırakmıştır [1, 2]. Kaynaklarda Celali İsyanları sırasında hayatını kaybeden kişilerin toplam sayısı kapsanmamaktadır [1].
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 1 Konu Anlatımı 1](https://www.youtube.com/watch?v=wJFIhoBmzdA)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap, [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 1 Konu Anlatımı 1](https://www.youtube.com/watch?v=wJFIhoBmzdA)
 
-### 16. ve 17. yüzyıllarda Osmanlı devlet adamı ve düşünürlerinin kaleme aldığı ıslahat risalelerinde hangi isimler ve eserler öne çıkmaktadır?
+### 17. ve 18. yüzyıllarda Sultan II. Osman'ın katledilmesi ve 1703 Edirne Vakası Osmanlı egemenlik anlayışını ve meşruiyetini nasıl etkilemiştir?
 
-Ünite 1 Konu Anlatımı 1 [1] dersinde, Lütfi Paşa'nın devlet kurumlarındaki çözülmeleri ele aldığı 'Asafname' adlı eseri ilk risaleler arasında sayılmaktadır. 17. yüzyılda Aynî Ali Efendi tımar sistemindeki bozulan yapıyı incelemiş, Koçi Bey IV. Murad'a sunduğu layihada kötü gidişatı belirtmiş, Katip Çelebi ise 'Mizanü'l-Hak' ve 'Düstûrü'l-Amel' eserlerinde medreselerin ve yönetimin durumunu eleştirmiştir. Ancak kaynaklar bu risalelerin metinlerinin tam içeriğini aktarmamakta, ideal bir geçmişe dönme arayışının kalıcı çözüm üretemediğini vurgulamaktadır.
+Ünite 1 Konu Anlatımı 1 ve Kitap sürümlerinde aktarıldığı üzere, Yeniçerilerin II. Osman'ı katletmesi dokunulmaz sultan imgesini yıkmış ve ulema ile ordunun güç odağı haline gelmesine yol açmıştır [1, 2]. 1703 Edirne Vakası'nda Şeyhülislam Feyzullah Efendi'nin katledilmesiyle meşruiyet krizi doruğa ulaşmış ve ilk kez Osmanlı hanedanına alternatif yeni saltanat arayışları tartışılmıştır [1, 2]. Bu kriz sonucunda II. Mustafa tahttan indirilerek yerine III. Ahmed çıkarılmıştır [1]. Kaynaklarda Edirne Vakası'na katılan tüm sivil ve askeri şahısların tam listesi kapsanmamaktadır [1].
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 1 Konu Anlatımı 1](https://www.youtube.com/watch?v=wJFIhoBmzdA)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap, [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 1 Konu Anlatımı 1](https://www.youtube.com/watch?v=wJFIhoBmzdA)
 
-### 16. yüzyıldan itibaren dünya ticaret yollarının değişmesi ve gümüş akını Osmanlı ekonomisini ve toplumsal hayatını nasıl etkilemiştir?
+### 18. yüzyılda Nizam-ı Cedit kavramını ilk kullanan yazar kimdir ve Ebubekir Ratib Efendi'nin Büyük Layiha'sının önemi nedir?
 
-Ünite 1 Konu Anlatımı 1 [1] video sürümüne göre, ticaret rotalarının Atlantik kıyılarına kayması ve Amerika'dan gelen bol gümüş, Avrupa ile Osmanlı'da fiyat artışlarına ve enflasyonist bir döneme yol açmıştır. Paranın değerinin düşürülmesi (tağşiş) ve gümrük gelirlerinin azalmasıyla birleşen bu kriz, Celali İsyanları'na, ağır vergiler nedeniyle köylünün toprağını bırakıp çiftbozan olmasına ve şehirlere kitlesel göçlere neden olmuştur. Şehirlerde asayiş sorunları çıkmış, büyük tüccarların yerini günü kurtarmaya çalışan küçük esnaf almıştır.
+Kitap sürümünde belirtildiği üzere, Nizam-ı Cedit terimini değişmez düzen karşısında ilk kez kullanan yazar İbrahim Müteferrika'dır [1]. III. Selim döneminde Viyana sefiri Ebubekir Ratib Efendi tarafından sunulan 490 sayfalık Büyük Layiha ise Avrupalı devletlerin düzenli ordu, hazine yönetimi, patent, icatlar ve mülkiyet edinme hakkına dayanan gelişimini detaylandırmıştır [1]. Ratib Efendi'nin mülkiyet hakkına dair fikirleri Tanzimat hareketinin temel düşünsel dinamiklerini oluşturmuştur [1]. Ancak kaynaklarda Ebubekir Ratib Efendi'nin Viyana sefareti sırasındaki harcama dökümleri kapsanmamaktadır [1].
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 1 Konu Anlatımı 1](https://www.youtube.com/watch?v=wJFIhoBmzdA)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 
-### 17. yüzyılda Osmanlı Devleti'nde merkezi otoriteyi ve padişahın meşruiyetini sarsan temel siyasi krizler ve iç gelişmeler nelerdir?
+### 1856 Islahat Fermanı'nın ilan edilme nedenleri ve gayrimüslim tebaa açısından getirdiği hukuki yenilikler nelerdir?
 
-Ünite 1 Konu Anlatımı 1 [1] kaynağında anlatıldığı gibi, yeniçerilerin ulema ile iş birliği yaparak II. Osman'ı katletmesi padişahın dokunulmazlığını yok etmiş ve merkezi otoriteyi sarsmıştır. Ayrıca Şeyhülislam Feyzullah Efendi'nin katledildiği Edirne Vakası sırasında ilk kez Ali Osman hanedanına alternatif olarak Kırım hanedanı veya İbrahim hanzadeler tartışmaya açılmıştır. Kösem Sultan döneminde çocuk yaşta padişahların tahta çıkması, veraset sisteminin değişmesi ve sultanların ordunun başında sefere çıkmaması da yönetim zaafını derinleştirmiştir.
+Kitap ders kaynağına göre, Kırım Savaşı sonrasında ilan edilen Islahat Fermanı, Paris Antlaşması maddeleri arasında yer alarak uluslararası bir nitelik kazanmıştır [1]. Ferman ile Müslim ve gayrimüslim arasındaki hukuki eşitsizlikler tamamen kaldırılarak gayrimüslimlerin devlet memuriyetine, devlet ve askeri okullara eşit katılımı sağlanmıştır [1]. Böylece gayrimüslimler kul statüsünden eşit vatandaşlık statüsüne doğru evrilmiştir [1]. Ancak kaynaklarda Islahat Fermanı sonrasında devlet kademelerine giren gayrimüslim memurların istatistiki dökümü kapsanmamaktadır [1].
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 1 Konu Anlatımı 1](https://www.youtube.com/watch?v=wJFIhoBmzdA)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 
-### 20. yüzyılın başında Bosna-Hersek'in Avusturya tarafından ilhakı ve Bulgaristan'ın bağımsızlığı Osmanlı Devleti'ni ve Avrupa siyasetini nasıl etkilemiştir?
+### Doğu Sorunu (Şark Meselesi) kavramı kaynaklarda nasıl tanımlanmaktadır ve bu sorun ne zaman son bulmuştur?
 
-Ünite 1 Konu Anlatımı 2 [1] video dersine göre İkinci Meşrutiyet'in kutlamaları sürerken Avusturya'nın Bosna-Hersek'i ilhakı, Bulgaristan'ın bağımsızlık ilanı ve Yunanistan'ın Girit'i ilhakı büyük sarsıntı yaratmıştır. İstanbul'da Avusturya malları boykot edilmiş, ancak Sırbistan ile yaşanılan gerilim altı ay süren derin bir Avrupa krizine yol açarak I. Dünya Savaşı'nın tohumlarını atmıştır. Ayrıca bu süreç Rusya'nın Balkan devletlerini Osmanlı'ya karşı birleştirip Balkan Savaşları'nın çıkmasına zemin hazırlamıştır.
+Kitap ve Ünite 1 Konu Anlatımı 2 kaynaklarında ifade edildiği gibi, Şark Meselesi emperyalist devletlerin 1774 Küçük Kaynarca Antlaşması sonrasında Osmanlı Devleti'ni 'Hasta Adam' ilan edip paylaşma ve Türkleri Anadolu'dan atma politikasıdır [1, 2]. Büyük güçler Osmanlı'yı paylaşmak için yüzden fazla plan yapmış, uzlaşamayınca oluşan bloklaşmalar I. Dünya Savaşı'na yol açmıştır [1, 2]. Türk milletinin Millî Mücadele ile Anadolu'nun tapusunu almasıyla bu plan bozulmuş, sorun Lozan ve 1936 Montrö Boğazlar Sözleşmesi ile nihai olarak sona ermiştir [1, 2]. Ancak kaynaklarda Avrupalı devletlerin yaptığı yüzden fazla paylaşım planının her birinin detaylı içeriği kapsanmamaktadır [1, 2].
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 1 Konu Anlatımı 1](https://www.youtube.com/watch?v=wJFIhoBmzdA)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap, [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 1 Konu Anlatımı 2](https://www.youtube.com/watch?v=gjAMoN_n2JA)
 
-### Osmanlı Devleti'nin 17. ve 18. yüzyıl tarihine yönelik 'gerileme paradigması' nedir ve modern tarih yazımında buna nasıl bakılmaktadır?
+### III. Selim döneminde gerçekleştirilen Nizam-ı Cedit yenilikleri nelerdir ve bu dönem nasıl sona ermiştir?
 
-Ünite 1 Konu Anlatımı 1 [1] dersinde belirtildiği üzere gerileme paradigması, Osmanlı tarihini geleneksel Yükseliş, Duraklama ve Gerileme şeklinde dönemlendiren Avrupa merkezci bir yaklaşımdır. Günümüz tarih yazımında bu görüş tartışmalı bulunmakta ve devletin gerilemekten ziyade askeri bir imparatorluktan Bürokratik parlamenter ve modern bir devlete evrildiği savunulmaktadır. Dönemin ıslahatlar ve yenileşme çağı olarak değerlendirilmesi gerektiği ifade edilmekle birlikte, kaynaklarda bu dönemde yapılan tüm bireysel ıslahat kanunlarının tam bir listesi kapsanmamaktadır.
+Kitap sürümüne göre, III. Selim döneminde Nizam-ı Cedit ordusu kurulmuş, masrafları karşılamak için Nizam-ı Cedit hazinesi oluşturulmuş ve Mühendishane-i Berr-i Hümayun açılmıştır [1]. Ayrıca 1793'te Londra, Paris, Viyana ve Berlin'de daimi ikamet elçilikleri kurularak Batı'daki gelişmeler yakın takibe alınmıştır [1]. Ancak mecburi askerlik denemesi, kıtlık ve huzursuzluklar üzerine patlak veren 1807 Kabakçı Mustafa İsyanı ile III. Selim tahttan indirilmiş ve Nizam-ı Cedit kaldırılmıştır [1]. Kaynaklarda Kabakçı Mustafa İsyanı'na katılan tüm isyancıların isim listesi kapsanmamaktadır [1].
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 1 Konu Anlatımı 1](https://www.youtube.com/watch?v=wJFIhoBmzdA)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 
-### Osmanlı Devleti'nin 19. yüzyılda uygulamak zorunda kaldığı 'denge politikası' nedir ve bu doğrultuda Almanya ile nasıl bir yakınlaşma kurulmuştur?
+### Osmanlı Devleti'nde bozulmalara karşı hazırlanan ıslahat risalelerinin genel özellikleri ve Kâtip Çelebi'nin bu süreçteki rolü nedir?
 
-Ünite 1 Konu Anlatımı 2 [1] sürümünde anlatıldığı gibi Osmanlı Devleti, Fransızların Mısır'ı işgali sonrasında toprak güvenliğini tek başına sağlayamayacağını anlayarak büyük güçler arasındaki rekabetten yararlandığı denge politikasını kabul etmiştir. İngiltere, Fransa ve Rusya'ya karşı bir denge unsuru olarak Almanya ile iyi ilişkiler geliştirilmiş; Bağdat demiryolu yapımı Almanya'ya verilmiş ve Alman subaylar ordunun modernleşmesinde görev almıştır. Bu askeri ve ekonomik yakınlaşma, I. Dünya Savaşı'nda iki ülkenin aynı blokta savaşa girmesiyle ittifaka dönüşmüştür.
+Kitap ve Ünite 1 Konu Anlatımı 1 derslerinde ifade edildiği gibi, 16. yüzyılda Lütfi Paşa'nın Asafnâme eseriyle başlayan nasihatname geleneği genelde Kanuni dönemini altın çağ görerek ideal döneme dönmeyi savunmuştur [1, 2]. 17. yüzyılın en önemli ıslahatçı düşünürü olan Kâtip Çelebi ise Mizanü'l-Hak ve Düstûrü'l-Amel li Islahı'l-Halel eserlerinde medreselerin çöküntüsünü ve devlet adamlarının basiretsizliğini cesurca eleştirmiştir [2, 1]. Nasihatnameler ideal döneme dönme fikri nedeniyle yeniliklere karşı direnç ve gerilim de yaratmıştır [2, 1]. Ancak kaynaklarda risale yazarlarının kişisel hayatlarına dair tüm biyografik ayrıntılar kapsanmamaktadır [1].
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 1 Konu Anlatımı 1](https://www.youtube.com/watch?v=wJFIhoBmzdA)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap, [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 1 Konu Anlatımı 1](https://www.youtube.com/watch?v=wJFIhoBmzdA)
 
-### Çarlık Rusyası'nın Şark Meselesi kapsamındaki temel dış politika hedefleri ve Osmanlı Devleti'ne karşı izlediği yöntemler nelerdir?
+### Osmanlı Devleti'ni askeri imparatorluktan bürokratik bir devlete dönüştürmek isteyen kalemiye sınıfı hangi kuşaklar üzerinden okunmaktadır?
 
-Ünite 1 Konu Anlatımı 2 [1] video dersine göre Rusya, Çar I. Petro döneminden itibaren Boğazları ele geçirme ve sıcak denizlere inme hedefini benimsemiştir. Bu doğrultuda Kırım Savaşı öncesinde Osmanlı'yı 'hasta adam' ilan ederek paylaşım teklif etmiş, Balkanlar'daki Slav ve Ortodoks halkları kışkırtmış ve 1878 Berlin Antlaşması'nda Ermeni sorununu uluslararası alana taşımıştır. Rusya'nın izlediği bu politikaların detaylı diplomatik yazışmalarının tamamı ise ders kaynaklarında yer almamaktadır.
+Kitap sürümünde açıklandığı gibi, kâtip sınıfı ve kalemiye mensuplarının düşünsel dönüşümü dört kuşak üzerinden sınıflandırılmaktadır [1]. Bu kuşaklar Kâtip Çelebi ve İbrahim Müteferrika'nın yer aldığı 'Çelebiler Çağı', Ahmet Resmi ve Sadık Rıfat Paşa'nın bulunduğu 'Sefirler ve Reîsülküttâplar Çağı', Mustafa Reşit ve Namık Kemal'in temsil ettiği 'Münevverler Çağı' ve Mustafa Kemal Atatürk ile arkadaşlarının yer aldığı 'Kahramanlar Çağı'dır [1]. Bu kuşakların ortak amacı imparatorluğu dönüştürmek ve kurtarmaktır [1]. Kaynaklarda bu dördüncü kuşak olan Kahramanlar Çağı üyelerinin tüm askeri sicil kayıtları kapsanmamaktadır [1].
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 1 Konu Anlatımı 1](https://www.youtube.com/watch?v=wJFIhoBmzdA)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 
-### İngiltere'nin 19. yüzyıl boyunca Osmanlı Devleti'ne yönelik izlediği dış politika nasıl bir değişim göstermiştir?
+### Osmanlı tarih yazımında geleneksel 'gerileme paradigması' yerine günümüz tarihçiliğinde benimsenen modern yaklaşım nedir?
 
-Ünite 1 Konu Anlatımı 2 [1] kaynağında belirtildiği üzere İngiltere, Hindistan sömürge yolunun güvenliği ve Ortadoğu ticareti sebebiyle 1880'lere kadar Osmanlı Devleti'nin toprak bütünlüğünü koruma siyaseti izlemiştir. Ancak 1880 sonrası Rus baskısı ve değişen menfaatler sonucunda bu politikadan vazgeçerek Osmanlı'yı paylaşma arayışlarına ve gizli anlaşmalara yönelmiştir. Nitekim Reval'de Ruslar ile Osmanlı topraklarının paylaşılması konusunda anlaşmaya varmışlardır.
+Kitap ve Ünite 1 Konu Anlatımı 1 video sürümünde belirtildiği üzere, geleneksel gerileme paradigması Osmanlı tarihini 'Yükseliş', 'Duraklama' ve 'Gerileme' şeklinde dönemlendirmiştir [1, 2]. Günümüz tarihçiliği ise devletin gerilemediğini, aksine askeri bir imparatorluktan bürokratik modern bir devlete evrilerek yenilendiğini kabul etmektedir [1, 2]. 17. yüzyıl Islahatlar Çağı, 18. yüzyıl ise Yenileşme Çağı olarak nitelendirilmekte ve bu dönüşümün nihai noktası Cumhuriyet rejimine geçiş olarak görülmektedir [1, 2]. Ancak kaynaklarda bu dönüşüm sürecinde yer alan tüm bürokratik kadroların eksiksiz listesi kapsanmamaktadır [1].
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 1 Konu Anlatımı 1](https://www.youtube.com/watch?v=wJFIhoBmzdA)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap, [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 1 Konu Anlatımı 1](https://www.youtube.com/watch?v=wJFIhoBmzdA)
 
-### Şark Meselesi (Doğu Sorunu) tarihsel olarak ne zaman ve nasıl kesin olarak sona ermiştir?
+### Tanzimat Fermanı ne zaman ve kim tarafından okunmuştur, fermanın temel ilkeleri ve ideolojik altyapısı nasıl açıklanmaktadır?
 
-Ünite 1 Konu Anlatımı 2 [1] dersinde açıklandığı gibi, Türk milletinin başlattığı Millî Mücadele ile Anadolu'nun tapusu alınmış ve Türklerin Anadolu'dan atılma hedefi boşa çıkarılmıştır. Şark Meselesi'nin nihai olarak sona eriş tarihi, Millî Mücadele ve Lozan Antlaşması'nın ardından Boğazların hukuki durumunu günümüzdeki statüsüyle yeniden düzenleyen 1936 Montrö Boğazlar Sözleşmesi'ne kadar uzatılmaktadır. Antlaşmaların tüm maddelerinin metinsel analizleri ise bu ders kaynaklarında kapsanmamaktadır.
+Kitap sürümünde aktarıldığı üzere, Tanzimat Fermanı 3 Kasım 1839 tarihinde Hariciye Nâzırı Mustafa Reşit Paşa tarafından Gülhane Meydanı'nda okunmuştur [1]. Ferman can, mal ve namus güvenliği, vergi adaleti, rüşvetin önlenmesi ve Müslim-gayrimüslim eşitliği ilkesine dayanan Osmanlı milleti oluşturma projesinin ilk adımıdır [1]. Fermanın ideolojik altyapısını Sadık Rıfat Paşa'nın 'Avrupa Ahvaline Dair Risale' adlı eserinde dile getirdiği görüşler oluşturmaktadır [1]. Kaynaklarda fermanın okunması törenine katılan yabancı elçilerin tam isim listesi kapsanmamaktadır [1].
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 1 Konu Anlatımı 1](https://www.youtube.com/watch?v=wJFIhoBmzdA)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 
 ## 2. Bölüm: İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar
 
-### 18 Ekim 1912 Uşi Antlaşması'nın temel şartları ve Osmanlı Devleti açısından sonuçları nelerdir?
+### 23 Ocak 1913 tarihinde gerçekleşen Bâb-ı Âlî Baskını'nın sebepleri, uygulanışı ve Osmanlı yönetimi üzerindeki etkileri nelerdir?
 
-Ünite 2 Konu Anlatımı 2 dersinde aktarıldığı üzere, Uşi Antlaşması ile Osmanlı Devleti Trablusgarp ve Bingazi'yi boşaltarak Kuzey Afrika'daki son topraklarını kaybetmiştir [1]. Rodos ve On İki Ada, Balkan Savaşı'nda Yunan işgali tehlikesine karşı geçici olarak İtalya'ya bırakılmıştır [1]. Padişahın dini bağlarını korumak amacıyla bölgede Naibü's-Sultan adıyla bir temsilci bulundurulması kabul edilmiştir [1]. Kaynaklarda Naibü's-Sultan olarak atanan şahsın kimliği hakkında detay verilmemiştir [1].
+Kitap sürümü ve Ünite 2 Konu Anlatımı 1 video dersine göre Birinci Balkan Savaşı'ndaki hezimetler ve Edirne'nin Bulgarlara teslim edileceği şayiaları üzerine İttihat ve Terakki Cemiyeti 23 Ocak 1913'te Bâb-ı Âlî Baskını'nı gerçekleştirmiştir [1, 2]. Kamil Paşa hükümeti darbeyle devrilerek sadrazamlığa Mahmut Şevket Paşa getirilmiş ve cemiyet devlet yönetimini tamamen eline almıştır [1, 3]. Mahmut Şevket Paşa'nın 11 Haziran 1913'te suikasta uğramasının ardından muhalefet iyice sindirilmiş ve tek parti iktidarı tesis edilmiştir [1, 2]. Kaynaklarda Bâb-ı Âlî Baskını sırasında hükümet binasındaki tüm muhafızların çatışma detayları kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I Ünite 2 - Konu Anlatımı 2](https://www.youtube.com/watch?v=p5pCMCJkWWI)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap, [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 2 Konu Anlatımı 1](https://www.youtube.com/watch?v=ALBBsyH5WRU), [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I Ünite 2 - Konu Anlatımı 2](https://www.youtube.com/watch?v=p5pCMCJkWWI)
 
-### 31 Mart Vakası'nı bastırmak üzere kurulan Hareket Ordusu İstanbul'a nasıl hakim olmuş ve bu sürecin siyasi sonuçları ne olmuştur?
+### 31 Mart Vakası'nın (13 Nisan 1909) çıkış sebepleri, gelişimi ve isyancıların temel talepleri nelerdir?
 
-Ünite 2 Konu Anlatımı 1 video sürümüne göre, Rumeli'de oluşturulan ve Mahmut Şevket Paşa komutasındaki Hareket Ordusu 24 Nisan'da İstanbul'a girerek denetimi sağlamıştır [1]. Kurulan Örfi İdare Mahkemesi Derviş Vahdeti dâhil 76 kişiyi idam ettirmiştir [1]. Meclis, Şeyhülislam fetvasına dayanarak 27 Nisan'da Sultan II. Abdülhamid'i tahttan indirip yerine Mehmet Reşat'ı geçirmiştir [1]. İsyanın bastırılmasında görev alan tüm subayların ve hareket ordusu erlerinin tam künye dökümü ise kaynaklarda yer almamaktadır [1].
+Kitap ve Ünite 2 Konu Anlatımı 1 video sürümüne göre 31 Mart Vakası, İttihat ve Terakki Cemiyeti'ne tepki olarak ve Serbestî gazetesi başyazarı Hasan Fehmi'nin öldürülmesi sonrasında çıkan gerilimin etkisiyle patlak vermiştir [1, 2]. İsyancıların temel talepleri arasında Hüseyin Hilmi Paşa hükümetinin istifası, Kâmil Paşa'nın sadarete getirilmesi, alaylı subayların geri dönmesi, İttihat ve Terakki'nin ilgası ve şeriat hükümlerinin uygulanması yer almaktadır [1, 2]. İsyan sırasında Adliye Nazırı Nâzım Bey ile Lazkiye Mebusu Emir Arslan gibi şahıslar öldürülmüştür [1, 2]. Ancak kaynaklarda isyana katılan tüm erlerin isim dökümü kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 2 Konu Anlatımı 1](https://www.youtube.com/watch?v=ALBBsyH5WRU)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap, [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 2 Konu Anlatımı 1](https://www.youtube.com/watch?v=ALBBsyH5WRU)
 
-### 31 Mart İsyanı sırasında isyancıların Meclis-i Mebusan'a kabul ettirdiği temel talepler nelerdir?
+### Birinci Balkan Savaşı'nın patlak vermesi, Osmanlı ordusunun aldığı yenilgiler ve imzalanan Londra Barış Antlaşması'nın şartları nelerdir?
 
-Ünite 2 Konu Anlatımı 1 dersinde belirtildiği gibi, Ayasofya Meydanı'nda toplanan isyancılar Hüseyin Hilmi Paşa hükümetinin istifasını ve Kamil Paşa'nın sadarete getirilmesini talep etmişlerdir [1]. Ayrıca İttihatçı subayların değiştirilmesi, tasfiye edilen alaylı subayların geri dönmesi, İttihat ve Terakki'nin ilgası ve şeriat hükümlerinin uygulanması istenmiştir [1]. Tehdit altında kalan Meclis bu talepleri kabul etmiş ve karar II. Abdülhamid tarafından onaylanmıştır [1]. Ancak kaynaklar, Mebusan Beyannamesi'nin tam metnini ve oylamaya katılan milletvekillerinin isim listesini kapsamamaktadır [1].
+Kitap ve Ünite 2 Konu Anlatımı 2 dersine göre Ekim 1912'de Karadağ, Bulgaristan, Sırbistan ve Yunanistan'ın saldırısıyla Birinci Balkan Savaşı başlamıştır [1]. İki ateş arasında kalan ve iç siyasi çekişmelerle zayıflayan Osmanlı ordusu ağır yenilgiler alarak Çatalca'ya kadar çekilmiş, Ege Adaları ve Doğu Trakya elden çıkmıştır [1, 2]. 30 Mayıs 1913 tarihli Londra Barış Antlaşması ile Osmanlı Devleti'nin batı sınırı Midye-Enez hattı olarak belirlenmiş ve Rumeli topraklarının neredeyse tamamı kaybedilmiştir [1, 2]. Ancak kaynaklarda savaşa katılan tüm tümenlerin mühimmat envanterleri kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 2 Konu Anlatımı 1](https://www.youtube.com/watch?v=ALBBsyH5WRU)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap, [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I Ünite 2 - Konu Anlatımı 2](https://www.youtube.com/watch?v=p5pCMCJkWWI)
 
-### Birinci Balkan Savaşı'nın çıkış nedenleri ve Osmanlı ordusunun yenilgiye uğramasındaki iç etkenler nelerdir?
+### Hareket Ordusu'nun İstanbul'a gelişi, 31 Mart Vakası'nı bastırması ve sonrasındaki siyasi sonuçlar nasıl gelişmiştir?
 
-Ünite 2 Konu Anlatımı 2 video sürümüne göre, Rusya'nın öncülüğünde Sırbistan, Bulgaristan, Yunanistan ve Karadağ Osmanlı'ya karşı ittifak kurmuştur [1]. Savaş öncesinde Osmanlı ordusundaki 75 bin tecrübeli askerin terhis edilmiş olması hezimete yol açan ana faktörlerdendir [1]. Ayrıca subaylar arasındaki siyasi çekişmeler, komitacılık faaliyetleri ve eğitimsiz takviye birlikler hezimeti getirmiştir [1]. Kaynaklar savaşa katılan tüm Osmanlı tümenlerinin detaylı düzenini kapsamamaktadır [1].
+Ünite 2 Konu Anlatımı 1 video dersi ve Kitap kaynağına göre, Rumeli'de örgütlü olan İttihat ve Terakki Meşrutiyet'i korumak amacıyla II. ve III. Ordu birliklerinden Hareket Ordusu'nu oluşturmuştur [1, 2]. Hüseyin Hüsnü Paşa ve ardından Mahmut Şevket Paşa komutasındaki Hareket Ordusu 24 Nisan 1909'da İstanbul'a girerek denetimi sağlamış ve çıkan çatışmalarda 82 şehit vermiştir [2, 1]. Kurulan Örfî İdare Mahkemesi Derviş Vahdeti dahil 76 kişiyi idam ettirmiş, Şeyhülislam fetvasıyla 27 Nisan'da Sultan II. Abdülhamit tahttan indirilerek yerine V. Mehmet Reşat geçirilmiştir [1, 2]. Kaynaklarda Örfî İdare Mahkemesi'nde yargılanan tüm şahısların tam listesi kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I Ünite 2 - Konu Anlatımı 2](https://www.youtube.com/watch?v=p5pCMCJkWWI)
+**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 2 Konu Anlatımı 1](https://www.youtube.com/watch?v=ALBBsyH5WRU), ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 
-### Trablusgarp Savaşı'nda Osmanlı Devleti'nin yaşadığı savunma zorlukları ve gönüllü subayların rolü nedir?
+### II. Meşrutiyet'in ilan edilmesine yol açan Reval Görüşmeleri ve İttihat ve Terakki Cemiyeti'nin eylemleri nelerdir?
 
-Ünite 2 Konu Anlatımı 2 video sürümüne göre, kara bağlantısı olmayan ve donanması kısıtlı kalan Osmanlı Devleti bölgeye takviye birlik gönderememiştir [1]. Harbiye Nezareti'nin teşvikiyle Enver Bey ve Mustafa Kemal Bey gibi gönüllü vatansever subaylar gizlice bölgeye giderek yerli halkı örgütlemiştir [1]. Bu subaylar İtalyan ilerleyişini karada durdurmayı başarmıştır [1]. Ancak kaynaklarda gönüllü subayların Trablusgarp'a geçiş yaparken kullandıkları gizli takma isimlerin tamamı kapsanmamaktadır [1].
+Kitap sürümü ve Ünite 2 Konu Anlatımı 1 video dersine göre İttihat ve Terakki Cemiyeti, 13 Mayıs 1908'de padişah ve makamlara ihtarnameler göndererek "Ya Kanûn-ı Esâsî Ya Ölüm" sloganıyla halkı eyleme çağırmıştır [1, 2]. İngiltere Kralı VII. Edward ile Rus Çarı II. Nikola arasında 9-12 Haziran 1908 tarihlerinde gerçekleşen Reval görüşmesi üzerine imparatorluğun paylaşılacağını anlayan İttihatçılar dağa çıkarak silahlı eylemleri tırmandırmıştır [1, 2]. Baskılar karşısında Sultan II. Abdülhamit 23 Temmuz 1908'de Kanun-ı Esasi'yi yeniden yürürlüğe koyarak II. Meşrutiyet'i ilan etmiştir [1, 2]. Ancak Reval görüşmesinde tutulan gizli diplomatik tutanakların tam metni kaynaklarda kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I Ünite 2 - Konu Anlatımı 2](https://www.youtube.com/watch?v=p5pCMCJkWWI)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap, [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 2 Konu Anlatımı 1](https://www.youtube.com/watch?v=ALBBsyH5WRU)
 
-### İkinci Balkan Savaşı nasıl başlamış ve savaş sonrasında imzalanan antlaşmalarla sınırlar nasıl şekillenmiştir?
+### II. Meşrutiyet'in ilanından sonra kutlanmaya başlanan '10 Temmuz Hürriyet Bayramı'nın tarihi niteliği nedir?
 
-Ünite 2 Konu Anlatımı 2 dersinde belirtildiği gibi, Birinci Balkan Savaşı'nda Bulgaristan'ın fazla toprak alması üzerine Yunanistan ve Sırbistan Bulgaristan'a saldırmış ve İkinci Balkan Savaşı çıkmıştır [1]. Osmanlı Devleti bu durumdan yararlanarak Edirne'yi geri almıştır [1]. 29 Eylül 1913 İstanbul Antlaşması ile Bulgaristan sınırı Meriç Nehri kabul edilmiş, 14 Kasım 1913 Atina Antlaşması ile Yunanistan'ın Selanik, Güney Makedonya ve Girit üzerindeki hakimiyeti tanınmıştır [1]. Ancak Ege Adaları'nın nihai geleceğinin büyük devletlerin kararına bırakıldığı ifade edilmekle birlikte, bu kararın detayları kaynaklarda kapsanmamaktadır [1].
+Kitap kaynağında belirtildiği üzere, II. Meşrutiyet'in yeniden ilan edildiği Rumi 10 Temmuz 1324 günü (Miladi 23 Temmuz 1908), Osmanlı Devleti'nde başlayan coşkulu dönemin simgesi olmuştur [1]. Bu tarih, 1936 yılına kadar "10 Temmuz Meşrutiyet Bayramı / Hürriyet Bayramı" adıyla ülkenin ilk resmî bayramı olarak kutlanmıştır [1]. Meşrutiyet'in ilanıyla birlikte İttihat ve Terakki yapılan seçimlerde büyük başarı elde etmiş ve siyasetin merkezine yerleşmiştir [1]. Ancak kaynaklarda Hürriyet Bayramı kutlamalarında yapılan tüm yerel geçit törenlerinin program dökümü kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I Ünite 2 - Konu Anlatımı 2](https://www.youtube.com/watch?v=p5pCMCJkWWI)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 
-### İkinci Meşrutiyet Dönemi'nde 31 Mart Vakası'nın patlak vermesine zemin hazırlayan temel iç siyasi gelişmeler nelerdir?
+### Trablusgarp Savaşı'nda Osmanlı Devleti'nin yaşadığı lojistik imkânsızlıklar ve bölgeye giden gönüllü subayların mücadelesi nasıl gerçekleşmiştir?
 
-Ünite 2 Konu Anlatımı 1 video sürümünde aktarıldığı üzere, Kamil Paşa hükümetinin İttihatçıların gensorusuyla düşürülmesinin ardından sadrazamlığa Hüseyin Hilmi Paşa getirilmiştir [1]. Serbesti gazetesi başyazarı Hasan Fehmi Bey'in Galata Köprüsünde faili meçhul bir cinayete kurban gitmesi ve cenazesine 30-40 bin kişinin katılması tansiyonu tırmandırmıştır [1]. Volkan, Serbesti ve Mizan gibi gazetelerin körüklediği bu gerilimin ardından 13 Nisan 1909'da 4. Avcı Taburu askerleri şeriat talebiyle ayaklanmıştır [1]. Kaynaklarda cinayeti işleyen asıl faillerin kimlikleri ve suikastın arkasındaki gizli güçler hakkında detaylı bilgi bulunmamaktadır [1].
+Kitap ve Ünite 2 Konu Anlatımı 2 video kaynağında aktarıldığı gibi, Osmanlı Devleti'nin Mısır üzerinden kara bağlantısı bulunmadığı ve Çanakkale Boğazı İtalyan donanmasınca kapatıldığı için bölgeye düzenli ordu gönderilememiştir [1, 2]. Harbiye Nezareti'nin teşvikiyle Binbaşı Enver Bey, Kolağası Mustafa Kemal Bey, Ali Fethi Bey ve Nuri Conker gibi gönüllü vatansever subaylar gizlice bölgeye geçmiştir [1, 2]. Bu subaylar Senusileri ve yerli halkı örgütleyerek İtalyanları bir yıl boyunca sahilde durdurmayı başarmıştır [1, 2]. Ancak bölgeye giden tüm gizli görevli subayların eksiksiz künye dökümü kaynaklarda kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 2 Konu Anlatımı 1](https://www.youtube.com/watch?v=ALBBsyH5WRU)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap, [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I Ünite 2 - Konu Anlatımı 2](https://www.youtube.com/watch?v=p5pCMCJkWWI)
 
-### İtalya'nın Trablusgarp'ı işgal etme gerekçeleri ve savaşı başlatma süreci nasıl gelişmiştir?
+### Trablusgarp Savaşı'nı sona erdiren Uşi (Ouchy) Antlaşması ne zaman imzalanmıştır ve temel maddeleri nelerdir?
 
-Ünite 2 Konu Anlatımı 2 dersinde ifade edildiği gibi, siyasi birliğini geç tamamlayan İtalya sömürgecilik yarışında geri kalmamak amacıyla büyük devletlerin desteğini alarak Libya'ya göz dikmiştir [1]. İtalya 28 Eylül 1911'de verdiği notada bölgenin geri bırakıldığını ve İtalyanlara kötü davranıldığını iddia ederek Trablusgarp ve Bingazi'nin 24 saat içinde boşaltılmasını istemiştir [1]. Osmanlı'nın müzakere talebini reddeden İtalya savaş açmış ve sahil kentlerini işgale başlamıştır [1]. Kaynaklarda İtalya ile yapılan diplomatik yazışmaların eksiksiz belgeleri kapsanmamaktadır [1].
+Kitap ders kitabı ve Ünite 2 Konu Anlatımı 2 video sürümüne göre Uşi Antlaşması 18 Ekim 1912 tarihinde imzalanarak Trablusgarp Savaşı sona erdirilmiştir [1, 2]. Antlaşma gereğince Trablusgarp ve Bingazi boşaltılıp İtalya'ya bırakılmış, Rodos ve 12 Ada ise Balkan Savaşı tehlikesine karşı geçici olarak İtalya kontrolünde kalmıştır [1, 2]. Padişahın dini liderliği korunarak bölgeye Naibüssultan atanması kararlaştırılmış, Osmanlı Devleti Kuzey Afrika'daki son topraklarını kaybetmiştir [2, 1]. Ancak kaynaklarda Naibüssultan tayin edilen görevlinin şahsi maaş ve tahsisat bilgileri kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I Ünite 2 - Konu Anlatımı 2](https://www.youtube.com/watch?v=p5pCMCJkWWI)
+**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I Ünite 2 - Konu Anlatımı 2](https://www.youtube.com/watch?v=p5pCMCJkWWI), ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 
-### İttihat ve Terakki Cemiyeti'nin iktidarı tamamen ele geçirmesi ve tek parti yönetimi kurma süreci nasıl işlemiştir?
+### Trablusgarp Savaşı'nın başlama gerekçeleri ve İtalya'nın Osmanlı Devleti'ne sunduğu nota içeriği nedir?
 
-Ünite 2 Konu Anlatımı 1 video sürümünde açıklandığı üzere, İttihat ve Terakki 1908 seçimlerini kazanmasına rağmen ilk başlarda doğrudan iktidara geçmeyip denetleme görevi üstlenmiştir [1]. Balkan Savaşı hezimeti üzerine 23 Ocak 1913 Bâb-ı Âlî Baskını ile hükümeti devirerek Mahmut Şevket Paşa'yı sadrazamlığa getirmiştir [1]. Mahmut Şevket Paşa suikastının ardından muhalefet tamamen sindirilmiş ve tek parti yönetimi tesis edilmiştir [1]. Ancak Bâb-ı Âlî Baskını sırasında şehit edilen kişilerin tam listesi kaynaklarda verilmemiştir [1].
+Kitap sürümü ile Ünite 2 Konu Anlatımı 2 video dersine göre Siyasi birliğini geç tamamlayan İtalya, sömürgecilik yarışında geri kalmamak amacıyla büyük güçlerin de desteğini alarak Trablusgarp ve Bingazi'ye göz dikmiştir [1, 2]. İtalya 28 Eylül 1911'de Osmanlı Devleti'ne nota vererek Libya'nın geri bırakıldığını ve İtalyanlara kötü davranıldığını ileri sürüp bölgenin 24 saat içinde boşaltılmasını talep etmiştir [2, 1]. Osmanlı Devleti'nin müzakere teklifini reddeden İtalya 29 Eylül 1911'de resmen savaş açmış ve sahil kentlerini işgale başlamıştır [1, 2]. Kaynaklarda Notanın tam hukuki metni kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 2 Konu Anlatımı 1](https://www.youtube.com/watch?v=ALBBsyH5WRU)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap, [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I Ünite 2 - Konu Anlatımı 2](https://www.youtube.com/watch?v=p5pCMCJkWWI)
 
-### İttihat ve Terakki Cemiyeti'nin kuruluşu ve Paris Kongresi sonrasında yaşadığı bölünme nasıl gerçekleşmiştir?
+### İkinci Balkan Savaşı'nın çıkış sebepleri, Edirne'nin geri alınması ve sonrasında imzalanan barış antlaşmaları nelerdir?
 
-Ünite 2 Konu Anlatımı 1 dersine göre cemiyet, 1889 yılında tıp fakültesi öğrencisi İbrahim Temo ve arkadaşları tarafından kurulmuştur [1]. 1902 Paris Kongresi'nde rejim değişikliğinde yabancı müdahalesi hususundaki görüş ayrılığı yüzünden cemiyet ikiye bölünmüştür [1]. Prens Sabahattin adem-i merkeziyetçiliği savunarak İngiliz desteğiyle darbe amaçlayan yapıya yönelirken, Ahmet Rıza merkezi idareyi savunmuştur [1]. Kaynaklarda İbrahim Temo'nun sonraki yıllardaki kişisel biyografisine dair ayrıntılar kapsanmamaktadır [1].
+Kitap ve Ünite 2 Konu Anlatımı 2 kaynaklarına göre İkinci Balkan Savaşı, Birinci Balkan Savaşı'nda Osmanlı topraklarını paylaşamayan Balkan devletlerinin Bulgaristan'a saldırmasıyla başlamıştır [1, 2]. Bulgaristan'ın zor durumda kalmasından istifade eden Osmanlı Devleti harekete geçerek Edirne'yi geri almıştır [1, 2]. Savaş sonunda Bulgaristan ile 29 Eylül 1913 İstanbul, Yunanistan ile 14 Kasım 1913 Atina ve Sırbistan ile 13 Mart 1914 İstanbul Antlaşmaları imzalanarak kalan Türklerin hakları güvenceye alınmaya çalışılmıştır [1, 2]. Ancak Sırbistan Antlaşması'nın tüm hukuki metin dökümü kaynaklarda kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 2 Konu Anlatımı 1](https://www.youtube.com/watch?v=ALBBsyH5WRU)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap, [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I Ünite 2 - Konu Anlatımı 2](https://www.youtube.com/watch?v=p5pCMCJkWWI)
 
 ## 3. Bölüm: Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu
 
-### Birinci Dünya Savaşı sonrasında Avrupa ve Orta Doğu'daki güç dengesinin bozulması ile Osmanlı Devleti'nin yıkılışının yarattığı jeopolitik sonuçlar nelerdir?
+### Amasya Genelgesi hangi tarihte ilan edilmiştir ve Millî Mücadele'nin yöntemi ile amacını belirleyen temel ilkesi nedir?
 
-Ünite 3 Konu Anlatımı 1 video sürümünde belirtildiği üzere Birinci Dünya Savaşı sonucunda Rus Çarlığı, Avusturya-Macaristan, Alman ve Osmanlı İmparatorluğu yıkılarak tarihi ömürlerini tamamlamışlardır [1]. Osmanlı Devleti'nin yıkılışı Orta Doğu'da günümüze kadar devam eden büyük bir güç boşluğu doğurmuş, İngiltere ve Fransa bu alanı kendi çıkarları doğrultusunda şekillendirmiştir [1]. İtilaf Devletleri galibiyetin ardından Anadolu'da Ermenileri, Rumları ve diğer azınlıkları kışkırtarak yeni devletler kurma yoluna gitmişlerdir [1]. Ancak savaş sonrasında kurulan bölgesel idarelerin tüm detaylı idari sınırları kaynaklarda kapsanmamaktadır.
+Kitap sürümünde aktarıldığı üzere Amasya Genelgesi 21-22 Haziran 1919 tarihinde Mustafa Kemal Paşa ve arkadaşları tarafından Amasya'da hazırlanarak yayımlanmıştır [1]. Genelge, "Vatanın bütünlüğü, milletin bağımsızlığı tehlikededir" diyerek mücadele gerekçesini koymuş ve "Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır" maddesiyle ihtilalci yöntemi ile hedefini ilan etmiştir [1]. Amasya Genelgesi ile Sivas'ta ulusal bir kongre toplanması kararlaştırılarak milli egemenliğe dayalı devletin ilk temeli atılmıştır [1]. Kaynaklarda Amasya Genelgesi'ni telgrafla onaylayan tüm komutanların onay saatleri kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 3 Konu Anlatımı 1](https://www.youtube.com/watch?v=ted5kG9xvOc)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 
-### Kuvayı Milliye (Milli Kuvvetler) birliklerinin doğuşu ve Millî Mücadele'ye sağladığı temel faydalar nelerdir?
+### Amasya Görüşmeleri (20-22 Ekim 1919) hangi taraflar arasında yapılmıştır ve bu görüşmelerin Millî Mücadele açısından hukuki önemi nedir?
 
-Ünite 3 Konu Anlatımı 2 dersinde belirtildiği gibi resmi makamlardan sonuç alınamaması üzerine halkın düşmana karşı oluşturduğu direniş birliklerine Kuvayı Milliye denmiştir [1]. İlk olarak Ödemiş ve Ayvalık'ta faaliyete geçen bu birlikler düşman ilerleyişini yavaşlatmış, Rum ve Ermeni çetelerine karşı Türk halkını korumuş ve iç ayaklanmaları bastırmıştır [1]. Ayrıca TBMM'ye bağlı düzenli ordunun kurulabilmesi için hayati bir zaman kazandırmışlardır [1]. Kuvayı Milliye birliklerinin tüm cephane ve silah envanteri ise kaynaklarda kapsanmamaktadır.
+Kitap ders kitabına göre Amasya Görüşmeleri, Heyet-i Temsiliye adına Mustafa Kemal Paşa ile İstanbul Hükümeti Bahriye Nazırı Salih Paşa arasında gerçekleştirilmiştir [1]. Yapılan protokollerde vatanın bütünlüğü, mandanın reddi ve azınlıklara imtiyaz verilmemesi kararlaştırılmış, ayrıca Mebusan Meclisi'nin toplanması istenmiştir [1]. Bu görüşmelerle İstanbul Hükümeti Heyet-i Temsiliye'nin hukuki varlığını resmen tanımak zorunda kalmıştır [1]. Kaynaklarda Amasya Görüşmeleri sırasında tutulan 5 protokolün tüm gizli maddelerinin tam dökümü kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 3 Konu Anlatımı 2](https://www.youtube.com/watch?v=PKom0Y8POpc)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 
-### Mondros Mütarekesi'nin hukuki niteliği ile İtilaf Devletleri'nin antlaşma sonrasında uyguladığı haksız işgaller arasındaki çelişki nedir?
+### Erzurum Kongresi'nin toplanmasını sağlayan cemiyetler hangileridir ve kongrenin ulusal nitelik kazanan kararları nelerdir?
 
-Ünite 3 Konu Anlatımı 1 video kaynağına göre mütarekeler geçici ateşkes antlaşmaları olup kesin sınırlar barış antlaşmasıyla belirlenir [1]. Oysa İtilaf Devletleri barış antlaşmasını beklemeden mütarekenin 7. ve 24. maddelerine dayanarak Osmanlı topraklarını derhal ve haksız bir şekilde işgale başlamışlardır [1]. Bu işgallerle Türk ordusu silahsızlandırılmış, mütareke hükümleriyle Osmanlı Devleti'nin eli kolu bağlanmıştır [1]. Kaynaklarda işgal edilen tüm kasaba ve köylerin eksiksiz listesi kapsanmamaktadır.
+Kitap ve Ünite 3 Konu Anlatımı 2 kaynaklarına göre Erzurum Kongresi, Vilayat-ı Şarkiye Müdafaa-i Hukuk Cemiyeti ile Trabzon Muhafaza-i Hukuk Cemiyeti'nin ortak çabalarıyla 23 Temmuz - 7 Ağustos 1919 tarihlerinde toplanmıştır [1]. Kongrede "Milli sınırlar içinde vatan bir bütündür, parçalanamaz", "Manda ve himaye kabul olunamaz" ilkeleri kabul edilmiş ve Kuvayı Milliye'yi etkin, milli iradeyi hakim kılmak esas alınmıştır [1]. Kongre sonunda yürütme organı olarak Mustafa Kemal Paşa başkanlığında 9 kişilik Heyet-i Temsiliye seçilmiştir [1]. Kaynaklarda Erzurum Kongresi'ne katılan 56 delegenin tamamının mesleki dağılımı kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 3 Konu Anlatımı 1](https://www.youtube.com/watch?v=ted5kG9xvOc)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 
-### Mustafa Kemal Paşa'nın Mondros Mütarekesi sonrasında Harbiye Nezareti ile yaşadığı telgraf trafiği ve İskenderun kararı nedir?
+### Heyet-i Temsiliye'nin Ankara'yı Millî Mücadele'nin merkezi olarak seçmesinin temel nedenleri ve Ankara'ya geliş tarihi nedir?
 
-Ünite 3 Konu Anlatımı 2 video sürümünde anlatıldığı üzere mütareke imzalandığında Katma'da bulunan Mustafa Kemal Paşa, şartların ağırlığını fark ederek Harbiye Nezareti'ni uyarmıştır [1]. İskenderun'a çıkacak düşman askerlerine ateş açılacağını ve İngilizlerin emirlerinin yerine getirilmeyeceğini bildirmiştir [1]. Bu kararlı tutumu üzerine 7 Kasım'da Yıldırım Orduları Grubu lağvedilmiş ve Mustafa Kemal Paşa Harbiye Nezareti emrine verilmiştir [1]. Harbiye Nezareti ile yapılan telgraf görüşmelerinin tam metinleri kaynaklarda kapsanmamaktadır.
+Kitap sürümünde açıklandığı üzere Heyet-i Temsiliye, Sivas Komutanlar Toplantısı kararının ardından 27 Aralık 1919 tarihinde Mustafa Kemal Paşa liderliğinde Ankara'ya gelmiştir [1]. Ankara'nın seçilmesinde demir yolu ağının kavşak noktasında bulunması, haberleşme ve ulaşım imkanlarının elverişliliği, Batı Cephesi'ne yakınlığı ve 20. Kolordu'nun burada bulunması etkili olmuştur [1]. Böylece Ankara Millî Mücadele'nin sevk ve idare merkezi haline gelmiştir [1]. Kaynaklarda Mustafa Kemal Paşa'yı Ankara girişinde karşılayan tüm yerel ahali ve seymenlerin isim listesi kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 3 Konu Anlatımı 2](https://www.youtube.com/watch?v=PKom0Y8POpc)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 
-### Mustafa Kemal Paşa'nın İstanbul'da kaldığı altı aylık sürede yürüttüğü siyasi temaslar ve faaliyetler nelerdir?
+### Mondros Mütarekesi sonrası Anadolu ve Rumeli'de kurulan Millî Cemiyetler ile Kuvayı Milliye birliklerinin ortaya çıkış nedenleri ve temel işlevleri nelerdir?
 
-Ünite 3 Konu Anlatımı 2 dersine göre 13 Kasım 1918'de İstanbul'a gelen Mustafa Kemal Paşa "Geldikleri gibi giderler" sözünü söylemiştir [1]. İstanbul'da kaldığı sürede Ahmet İzzet Paşa, mebuslar ve dört kez görüştüğü Padişah Vahdettin ile temaslar kurmuş, arkadaşlarıyla Minber gazetesini çıkarmıştır [1]. Tevfik Paşa kabinesinin güvenoyu almasını engellemeye çalışarak Ahmet İzzet Paşa'nın yeniden sadrazam olmasını desteklemiştir [1]. Minber gazetesinin tüm nüshaları ve yayımlanan köşe yazıları ise kaynaklarda kapsanmamaktadır.
+Kitap ve Ünite 3 Konu Anlatımı 2 video dersine göre işgaller karşısında İstanbul Hükümeti'nin kayıtsız ve yetersiz kalması üzerine Türk milleti kendi başının çaresine bakarak yerel cemiyetler ve Kuvayı Milliye adıyla silahlı direniş birlikleri oluşturmuştur [1, 2]. Millî cemiyetler yayın ve mitinglerle halkı bilinçlendirip haklarını savunurken Kuvayı Milliye birlikleri ise düşman ilerleyişini yavaşlatmış ve Rum ile Ermeni çetelerine karşı halkı korumuştur [1, 2]. Bu yapılar Sivas Kongresi'nde tek çatı altında toplanarak düzenli ordunun kurulmasına zemin hazırlamıştır [1]. Kaynaklarda Kuvayı Milliye birliklerinin elindeki toplam silah sayısı kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 3 Konu Anlatımı 2](https://www.youtube.com/watch?v=PKom0Y8POpc)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap, [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 3 Konu Anlatımı 2](https://www.youtube.com/watch?v=PKom0Y8POpc)
 
-### Mustafa Kemal Paşa'nın Şişli'deki evinde komutanlarla yaptığı toplantılarda belirlenen Millî Mücadele stratejisi nedir?
+### Mondros Mütarekesi sonrasında İskenderun Limanı'nın işgali sürecinde Mustafa Kemal Paşa ile Sadrazam Ahmet İzzet Paşa arasında ne tür bir anlaşmazlık yaşanmıştır?
 
-Ünite 3 Konu Anlatımı 2 video dersinde ifade edildiği gibi Mustafa Kemal Paşa Şişli'deki evinde Ali Fuat Paşa, Kazım Karabekir Paşa ve İsmet Bey ile gizli görüşmeler yapmıştır [1]. Bu toplantılarda terhislerin durdurulması, silah ve cephanelerin teslim edilmemesi, genç komutanların işbaşına getirilmesi ve halkın maneviyatının yükseltilmesi kararlaştırılmıştır [1]. Siyasi yollardan sonuç alınamayacağını gören Mustafa Kemal Paşa, hiçbir sıfat ve yetki sahibi olmaksızın Anadolu'ya geçerek milleti uyandırma kararı almıştır [1]. Komutanlar arasındaki özel yazışmaların tamamı ise kaynaklarda kapsanmamaktadır.
+Kitap ders kitabı ve Ünite 3 Konu Anlatımı 2 video kaynağına göre Mondros'un ardından İngiliz ve Fransız gemilerinin İskenderun'a asker çıkarma teşebbüsü üzerine Yıldırım Orduları Grup Komutanı Mustafa Kemal Paşa mütarekede böyle bir hüküm bulunmadığını belirterek karaya çıkacak işgalcilere ateş açılması emrini vermiştir [1, 2]. Sadrazam Ahmet İzzet Paşa ise barış konferansında olumsuz etkilenmemek amacıyla hoşgörülü davranılmasını istemiş ve silahsız protesto ile yetinilmesi talimatını göndererek Mustafa Kemal Paşa'nın kararlı tutumunu engellemiştir [1]. Kaynaklarda bu süreçte telgraf hatlarında görev yapan personelin isim listesi kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 3 Konu Anlatımı 2](https://www.youtube.com/watch?v=PKom0Y8POpc)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap, [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 3 Konu Anlatımı 2](https://www.youtube.com/watch?v=PKom0Y8POpc)
 
-### İtilaf Devletleri'nin Çanakkale Boğazı ve Karadeniz çevresindeki işgal hamleleri ile Kafkasya politikaları nasıl gelişmiştir?
+### Mondros Mütarekesi'nin 7. ve 24. maddeleri İtilaf Devletleri tarafından haksız işgallere nasıl gerekçe oluşturmuştur?
 
-Ünite 3 Konu Anlatımı 1 video sürümüne göre İtilaf güçleri 6 Kasım'da Çanakkale Boğazı'nı işgal etmiş, bataryalardaki Türk askerleri gözyaşlarıyla ayrılmak zorunda kalmıştır [1]. İstanbul'a gelen filo Karadeniz'e açılarak Bolşeviklere karşı Çar ordusunu desteklemek üzere Kırım'a asker çıkarmış, Samsun ve Trabzon'a da kuvvet sevk etmiştir [1]. İngilizler Batum'a çıkarak Bakü petrollerini ve Kafkasya'yı kontrol altında tutmaya çalışmışlardır [1]. Savaş gemilerinin teknik özellikleri ve Kırım'daki çatışmaların ayrıntıları ise kaynaklarda kapsanmamaktadır.
+Kitap sürümü ile Ünite 3 Konu Anlatımı 1 video dersinde belirtildiği üzere Mondros Mütarekesi'nin 7. maddesi İtilaf Devletlerine güvenliklerini tehdit eden herhangi bir stratejik noktayı işgal etme hakkı tanırken, 24. maddesi Altı Vilayet'te (Vilayet-i Sitte) bir karışıklık çıkması halinde bu illeri işgal edebileceğini hükme bağlamıştır [1, 2]. İtilaf Devletleri bu iki maddeyi bahane göstererek Anadolu ve Trakya genelinde uluslararası hukuka aykırı işgaller başlatmış ve Doğu Anadolu'da Ermeni yapılanmasına zemin hazırlamıştır [1]. Ancak kaynaklarda bu maddelerin uygulanması sırasında işgal edilen tüm kasabaların tam listesi kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 3 Konu Anlatımı 1](https://www.youtube.com/watch?v=ted5kG9xvOc)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap, [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 3 Konu Anlatımı 1](https://www.youtube.com/watch?v=ted5kG9xvOc)
 
-### İtilaf Devletleri'nin İstanbul'u işgal etme gerekçeleri ve başkentin stratejik önemi Ünite 3 kaynaklarında nasıl açıklanmaktadır?
+### Mustafa Kemal Paşa'nın Dokuzuncu Ordu Müfettişliği göreviyle Anadolu'ya gönderilmesinin resmi gerekçesi ile kendi zihnindeki asıl hedef nedir?
 
-Ünite 3 Konu Anlatımı 1 dersinde ifade edildiği üzere İstanbul, İtilaf Devletleri için sadece Osmanlı Devleti'ni kontrol altında tutacak bir merkez değil, aynı zamanda Boğazları, Karadeniz'i ve çevre toprakları idare edecek eşsiz bir üs konumundadır [1]. İtilaf donanması 13 Kasım 1918'de 61 parçalık filo ile İstanbul limanına demirlemiş ve şehri fiilen kontrol altına almıştır [1]. Bu işgal ile aynı zamanda Müslüman sömürgelerdeki hakimiyeti pekiştirmek ve Türklerin savaştaki mağlubiyetini ilan etmek hedeflenmiştir [1]. Ancak İstanbul'a çıkan işgal askerlerinin tüm birlik isimleri ve rütbe dağılımları kaynaklarda kapsanmamaktadır.
+Kitap kaynağında ve Ünite 3 Konu Anlatımı 2 dersinde ifade edildiği üzere Mustafa Kemal Paşa, Samsun ve çevresindeki asayişsizliği sağlamak ve Türklerin Rumlara yönelik taşkınlıklarını önlemek gerekçesiyle resmi olarak 9. Ordu Müfettişliğine atanmıştır [1]. Oysa kendisinin asıl amacı, milli hâkimiyete dayalı kayıtsız şartsız bağımsız yeni bir Türk Devleti kurmak ve halkı işgallere karşı teşkilatlandırmaktır [1]. Geniş mülki ve askeri yetkilerle 19 Mayıs 1919'da Samsun'a ayak basarak Millî Mücadele'yi fiilen başlatmıştır [1]. Kaynaklarda Bandırma Vapuru'nda bulunan tüm mürettebatın tam künye dökümü kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 3 Konu Anlatımı 1](https://www.youtube.com/watch?v=ted5kG9xvOc)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 
-### İşgaller karşısında Osmanlı Hükümeti'nin izlediği tutum ve başkentte yaşanan siyasi gelişmeler nelerdir?
+### Sivas Kongresi'nde tartışılan en önemli siyasi mesele nedir ve bu kongrede tüm milli cemiyetler hangi ad altında birleştirilmiştir?
 
-Ünite 3 Konu Anlatımı 1 dersinde aktarıldığı üzere Osmanlı Hükümeti işgaller karşısında iyiniyet göstermek amacıyla terhis ve teslim emirlerini vermiş, çaresizlik içinde İngiltere ve Fransa'dan yardım talep etmiştir [1]. Padişahın baskısı üzerine Sadrazam Ahmet İzzet Paşa istifa etmiş ve yerine Tevfik Paşa hükümeti kurulmuştur [1]. Hükümetler işgallere karşı etkili bir tedbir alamamış, azınlıkların taşkınlıklarını sadece İngiliz Yüksek Komiserliği'ne şikayet etmekle yetinmiştir [1]. Yeni kurulan kabinelerdeki tüm bakanların isim listesi ise kaynaklarda kapsanmamaktadır.
+Kitap sürümünde belirtildiği gibi 4-11 Eylül 1919'da toplanan Sivas Kongresi'nde en çok tartışılan konu manda ve himaye fikri olmuş, Amerikan mandasını savunan aydınların önerisi reddedilerek kesin olarak manda reddedilmiştir [1]. Kongrede Anadolu ve Rumeli'de faaliyet gösteren tüm bölgesel cemiyetler "Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti" adı altında birleştirilmiş ve Heyet-i Temsiliye bütün vatanı temsil eder hale getirilmiştir [1]. Sivas Kongresi, Erzurum Kongresi ile TBMM arasındaki en önemli köprü niteliğini taşımaktadır [1]. Kaynaklarda Sivas Kongresi delegelerinin oy kullanma tutanaklarının tam kopyası kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 3 Konu Anlatımı 1](https://www.youtube.com/watch?v=ted5kG9xvOc)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 
-### İşgallere karşı kurulan Müdafaa-i Hukuk cemiyetlerinin kuruluş amaçları ve yürüttükleri faaliyetler nelerdir?
+### İzmir'in Yunanistan tarafından işgal edilmesi kararı nerede alınmıştır ve bu işgal Türk milletinde nasıl bir tepki uyandırmıştır?
 
-Ünite 3 Konu Anlatımı 2 video kaynağına göre hükümetin güvenlik görevini yerine getirememesi üzerine halk tarafından Müdafaa-i Hukuk cemiyetleri kurulmuştur [1]. Bu cemiyetler ilk aşamada mitingler, protestolar, yayınlar ve ilmi çalışmalar ile propaganda yolunu seçerek haklı seslerini dünyaya duyurmaya çalışmışlardır [1]. Ancak işgallerin yayılması üzerine propaganda yetersiz kalmış ve bünyelerine silahlı mücadeleyi de dahil etmişlerdir [1]. Cemiyetlerin tüm kurucu üyelerinin isimleri kaynaklarda kapsanmamaktadır.
+Kitap sürümünde açıklandığı gibi İzmir'in işgal edilmesi kararı Paris Barış Konferansı'nda büyük devletlerin liderleri tarafından alınmış ve işgal 15 Mayıs 1919'da gerçekleşmiştir [1]. Bu işgal Türk halkı üzerinde büyük bir şok ve kırılma noktası yaratarak Anadolu'da Fatih, Kadıköy ve Sultanahmet mitingleri başta olmak üzere kitlesel protestoların başlamasını sağlamıştır [1]. İşgalle birlikte halk ve aydınlar arasında direniş bilinci uyanmış, bölgesel cemiyetler ve Kuvayı Milliye silahlı eylemleri tırmandırmıştır [1]. Ancak kaynaklarda Sultanahmet mitinginde konuşma yapan tüm hatiplerin tam isim listesi kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 3 Konu Anlatımı 2](https://www.youtube.com/watch?v=PKom0Y8POpc)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 
 ## 4. Bölüm: Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri
 
-### 23 Nisan 1920'de açılan Türkiye Büyük Millet Meclisi'nin ilk günü yürütülen açılış merasimi ve meclis başkanlığı seçimleri nasıl gerçekleşmiştir?
+### I. TBMM bünyesinde kabul edilen Meclis Hükûmeti sisteminin özellikleri ve kurulan ilk İcra Vekilleri Heyeti'nin yapısı nasıldır?
 
-Ünite 4 Konu Anlatımı 1 dersine göre Hacı Bayram Camii'nde kılınan cuma namazı ve duaların ardından Meclis, en yaşlı üye olan Sinop Milletvekili Mehmet Şerif Bey'in konuşmasıyla açılmıştır [1]. 24 Nisan'da yapılan açık oturumda Mustafa Kemal Paşa 120 oyun tamamını oy birliğiyle alarak meclis reisi seçilmiş, Erzurum Mebusu Celalettin Arif Bey ise 109 oyla ikinci reis olmuştur [1]. Meclis hemen ertesi gün geçici bir icra komisyonu seçerek hükümet işlerine bizzat el koymuştur; ancak kaynaklarda açılış günü kurban kesilen merasime katılan tüm sivillerin isim dökümü kapsanmamaktadır [1].
+Ünite 4 Konu Anlatımı 1 video dersi ve Kitap kaynağında belirtildiği gibi TBMM, Meclis Hükûmeti sistemini benimsemiş ve Meclis Başkanı Mustafa Kemal Paşa aynı zamanda hükûmetin de başkanı sayılmıştır [1, 2]. 4 Mayıs 1920 tarihinde seçilen 11 kişilik ilk İcra Vekilleri Heyeti'nde Millî Savunma Vekilliğine Fevzi Paşa, Erkan-ı Harbiye-i Umumiye Vekilliğine ise İsmet Bey getirilmiştir [1]. Dönemin olağanüstü harp şartları sebebiyle Genelkurmay Başkanlığı da doğrudan bir bakanlık olarak kabinede yer almıştır [1, 2]. Kaynaklarda kabinede görev alan bakanların maaş dökümleri kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 4 Konu Anlatımı 1](https://www.youtube.com/watch?v=XOFZpLVn_DE)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap, [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 4 Konu Anlatımı 1](https://www.youtube.com/watch?v=XOFZpLVn_DE)
 
-### Birinci TBMM'nin benimsediği Meclis Hükümeti sistemi ve 'Kuvvetler Birliği' ilkesinin idari ve yargısal işleyişi nasıldır?
+### I. TBMM'deki siyasi gruplar ve özellikle Temmuz 1922'de kurulan İkinci Müdafaa-ı Hukuk Grubu'nun temel muhalefet gerekçeleri nelerdir?
 
-Ünite 4 Konu Anlatımı 1 kaynağına göre TBMM, olağanüstü şartlar nedeniyle yasama, yürütme ve yargı yetkilerini bünyesinde toplayarak Kuvvetler Birliği prensibini ve Meclis Hükümeti sistemini benimsemiştir [1]. Meclis Başkanı aynı zamanda hükümet başkanı sayılmış, yürütme görevi 11 üyeden oluşan İcra Vekilleri Heyeti tarafından yürütülmüştür [1]. Yargı yetkisi ise 18 Eylül 1920'de kurulan İstiklal Mahkemeleri kanalıyla bizzat meclis tarafından kullanılmış, fakat kaynaklarda bu mahkemelerin baktığı tüm davaların zabıtları kapsanmamaktadır [1].
+Kitap ders kitabında ve Ünite 4 Konu Anlatımı 1 video kaynağında aktarıldığı üzere I. TBMM'de partiler yerine Halk Zümresi, Yeşil Ordu, Tesanüt ve İstiklal gibi çeşitli gruplar yer almıştır [1, 2]. Mustafa Kemal Paşa'nın kurduğu I. Müdafaa-ı Hukuk Grubu'na karşı Temmuz 1922'de Hüseyin Avni Bey önderliğinde II. Müdafaa-ı Hukuk Grubu örgütlenmiştir [2, 1]. II. Grup, meclise ait yetkilerin tek elde toplanmasına, Başkomutanlık Yasası'na ve yürütmenin üstünlüğüne karşı çıkarak yasama üstünlüğünü ve hukukun üstünlüğünü savunmuştur [1]. Kaynaklarda II. Grup üyelerinin yaptığı tüm konuşmaların tam metin kopyası kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 4 Konu Anlatımı 1](https://www.youtube.com/watch?v=XOFZpLVn_DE)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap, [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 4 Konu Anlatımı 1](https://www.youtube.com/watch?v=XOFZpLVn_DE)
 
-### Birinci Türkiye Büyük Millet Meclisi'nin toplumsal yapısındaki çokseslilik ve bünyesinde barındırdığı siyasi gruplar nelerdir?
+### I. TBMM'nin olağanüstü şartlar nedeniyle benimsediği kuvvetler birliği ilkesi çerçevesinde yargı yetkisini nasıl kullandığı açıklanmaktadır?
 
-Ünite 4 Konu Anlatımı 1 video dersinde aktarıldığı üzere Birinci TBMM, 1919 genel seçimi ve 1920 seçimleriyle gelen farklı toplumsal kesimleri bir araya toplayarak sosyolojik temsil kabiliyeti oldukça yüksek bir yapı sunmuştur [1]. Meclis çatısı altında İttihatçılar, Halk Zümresi, İstiklal Grubu, Islahat Grubu, Tesanüt Grubu ve Yeşilordu gibi farklı eğilimde gruplar yer almıştır [1]. Mustafa Kemal Paşa hızlı karar alabilmek amacıyla 10 Mayıs 1921'de Birinci Müdafaa-i Hukuk Grubu'nu kurmuş, buna karşı örgütlü İkinci Müdafaa-i Hukuk Grubu çıkmıştır; ancak meclisteki tüm milletvekillerinin hangi gruplara üye olduğunun eksiksiz listesi kaynaklarda kapsanmamaktadır [1].
+Kitap sürümüne ve Ünite 4 Konu Anlatımı 1 video dersine göre I. TBMM, kararların hızlı alınması ve uygulanması amacıyla yasama, yürütme ve yargı yetkilerini bünyesinde toplayarak kuvvetler birliği ilkesini uygulamıştır [1, 2]. Yargı yetkisini ilk olarak Hıyanet-i Vataniye Kanunu ile kullanmaya başlayan meclis, 12 Eylül 1920'de çıkardığı kanunla İstiklal Mahkemelerinin kurulmasını kararlaştırmış ve 18 Eylül 1920'de ilk İstiklal Mahkemesi faaliyete geçmiştir [1, 2]. Böylece meclis hem kanun koyucu hem de doğrudan uygulayıcı konumuna gelmiştir [1, 2]. Kaynaklarda ilk kurulan İstiklal Mahkemelerinin bütçe ve mahkeme salonu detayları kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 4 Konu Anlatımı 1](https://www.youtube.com/watch?v=XOFZpLVn_DE)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap, [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 4 Konu Anlatımı 1](https://www.youtube.com/watch?v=XOFZpLVn_DE)
 
-### Havza ve Amasya Genelgeleri ile Erzurum ve Sivas Kongreleri'nde alınan kararlar Millî Mücadele'nin temel ilke ve hedeflerini nasıl belirlemiştir?
+### Millî Mücadele Dönemi'nde kamuoyunu doğru bilgilendirmek ve propaganda faaliyetlerini yürütmek amacıyla kurulan temel basın organları ve kurumlar hangileridir?
 
-Ünite 4 Konu Anlatımı 2 video dersine göre Mustafa Kemal Paşa Havza Genelgesi ile halkın ve ordunun harekete geçirilmesini istemiş, Amasya Genelgesi'nde ise vatanın bütünlüğünün tehlikede olduğunu ilan edip milletin azim ve kararını vurgulamıştır [1]. Erzurum Kongresi'nde Misak-ı Millî sınırlarından taviz verilmeyeceği ilan edilip Heyet-i Temsiliye kurulmuş, Sivas Kongresi'nde ise tüm cemiyetler tek çatı altında birleştirilmiştir [1]. Böylece millî iradeyi hakim kılma prensibiyle TBMM açılıncaya kadar ulusal karar organı oluşturulmuştur; ancak kaynaklarda kongre delegelerinin tam oy dağılımı kapsanmamaktadır [1].
+Kitap sürümünde ve Ünite 4 Konu Anlatımı 2 video dersinde belirtildiği gibi TBMM Hükûmeti, 10 Ocak 1920'de çıkarılmaya başlanan Hâkimiyet-i Milliye gazetesini yarı resmî yayın organı olarak kullanmıştır [1]. İç ve dış kamuoyuna doğru bilgi akışı sağlamak amacıyla 6 Nisan 1920'de Anadolu Ajansı, 7 Haziran 1920'de Matbuat ve İstihbarat Umum Müdürlüğü kurulmuş ve 7 Ekim 1920'de Ceride-i Resmiye yayımlanmaya başlanmıştır [1]. Bu yayın organları işgalcilerin ve İstanbul Hükûmeti'nin olumsuz propagandalarını engellemeyi hedeflemiştir [1]. Kaynaklarda Anadolu Ajansı'nın ilk kuruluş kadrosunda yer alan çalışanların tam isim dökümü kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 4 Konu Anlatımı 2](https://www.youtube.com/watch?v=nt3VVYZ3JcI)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 
-### Millî Mücadele liderlerinin halkı savaştan yorgun ve özgüvensiz düşmüş durumdan çıkarıp yeni mücadeleye hazırlamak için başvurduğu araçlar nelerdir?
+### Millî Mücadele sürecinde İstanbul'dan Anadolu'ya insan, silah ve cephane aktarımını sağlamak amacıyla kurulan gizli istihbarat ve lojistik örgütleri hangileridir?
 
-Ünite 4 Konu Anlatımı 2 video sürümüne göre uzun savaşlar sonucu yorulmuş ve yenilgilerle özgüven kaybı yaşamış Türk halkını uyandırmak amacıyla öncelikle toplumsal psikolojinin düzeltilmesine odaklanılmıştır [1]. Bu süreçte gazete, dergi ve beyannameler gibi basılı materyaller ile propaganda yapılmış; mitingler, protestolar ve din adamları ile kanaat önderlerinin etkisi aktif şekilde kullanılmıştır [1]. Din adamları kurulan Müdafaa-i Hukuk cemiyetlerinde kurucu ve üye olarak rol almış; ancak kaynaklarda yerel basında çıkan tüm makalelerin tam metinleri kapsanmamaktadır [1].
+Kitap ders kitabında ifade edildiği üzere Mustafa Kemal Paşa'nın emriyle Kurmay Yüzbaşı Neşet Bey tarafından 23 Eylül 1920'de kurulan Hamza Grubu, deşifre olduktan sonra Mücahit, Muharip ve son olarak Felah Grubu adıyla faaliyet göstermiştir [1]. Ayrıca Karakol Grubu, M.M. Grubu, İmalatı Harbiye Grubu, Muaveneti Bahriye Grubu, Namık Grubu ve Müdafaayı Milliye Teşkilatı gibi örgütler de Anadolu'ya cephane ve subay kaçırılmasında görev almıştır [1]. Bu gizli gruplar aracılığıyla ilk motor kaçakçılığı 5 Aralık 1920'de, ilk vapur kaçakçılığı ise 10 Mayıs 1921'de gerçekleşmiştir [1]. Kaynaklarda kaçırılan tüm silahların tek tek seri numaraları kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 4 Konu Anlatımı 2](https://www.youtube.com/watch?v=nt3VVYZ3JcI)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 
-### Millî Mücadele'nin hedeflerine ulaşabilmesi için ihtiyaç duyulan lojistik destek hangi temel kaynaklardan ve yollardan temin edilmiştir?
+### Mustafa Kemal Paşa'nın Ankara'da toplanacak meclis için yayımladığı genelgede ilk olarak hangi tabiri kullandığı ve bu kavrama gelen tepkiler sonrasında nasıl bir düzenlemeye gittiği nasıl ifade edilmektedir?
 
-Ünite 4 Konu Anlatımı 2 kaynağında açıklandığı üzere zafer için 450 bin kişilik kuvvet hesaplanmış ve lojistik destek dört ana grupta toplanmıştır [1]. Bu kaynaklar Anadolu'nun öz imkanları, İstanbul depolardan kaçırılan mühimmat, Avrupa ülkelerinden satın almalar ve Sovyet Rusya yardımlarıdır [1]. İnsan ve malzeme nakli için gizli gruplar kurulmuş, düzenli orduya kadar olan bir buçuk yıllık süreçte Kuvayı Milliye birlikleri direnişi sürdürmüştür; ancak kaynaklarda kaçırılan tüm mühimmatın sayısal dökümü kapsanmamaktadır [1].
+Kitap sürümü ve Ünite 4 Konu Anlatımı 1 video dersine göre Mustafa Kemal Paşa, 19 Mart 1920 tarihli genelge müsveddelerinde rejimi değiştirme yetkisini sağlamak amacıyla 'Meclis-i Müessesan' (Kurucu Meclis) tabirini kullanmıştır [1, 2]. Ancak Kâzım Karabekir ve Selahattin Bey gibi komutanların ve Erzurum ile Sivas çevrelerinin tepki gösterip ikaz etmesi üzerine bu ifadeden vazgeçilmiştir [1, 2]. Bunun yerine genelgede 'olağanüstü yetkiler taşıyan' bir meclisin toplanacağı ilan edilmiştir [1, 2]. Kaynaklarda Erzurum ve Sivas'tan gönderilen ikaz telgraflarının tam metin dökümleri kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 4 Konu Anlatımı 2](https://www.youtube.com/watch?v=nt3VVYZ3JcI)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap, [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 4 Konu Anlatımı 1](https://www.youtube.com/watch?v=XOFZpLVn_DE)
 
-### Millî Mücadele'nin lider kadrosunun düşünce dünyası ve 'vatan algısı' hangi tarihsel dönem içinde şekillenmiştir?
+### Son Osmanlı Mebusan Meclisinde kabul edilen Misak-ı Millî kararlarının önemi ve İtilaf Devletlerinin bu kararlara tepkisi kaynaklarda nasıl anlatılmaktadır?
 
-Ünite 4 Konu Anlatımı 2 video sürümüne göre Millî Mücadele'nin lider kadrosu İkinci Meşrutiyet Dönemi atmosferinde ve özellikle Harbiye ile Tıbbiye sıralarında şekillenmiştir [1]. Osmanlı vatanının kaybedilme tehlikesi karşısında bu kadroyu en çok etkileyen ve harekete geçiren ideoloji Türkçülük olmuştur [1]. Trablusgarp, Balkan ve Birinci Dünya Savaşları içinde yoğrulan bu askeri ve sivil kadro, yaşamlarını bir varoluş mücadelesine adamıştır; fakat kaynaklarda lider kadrodaki tüm kişilerin öğrencilik yıllarına ait şahsi günlükleri kapsanmamaktadır [1].
+Kitap ve Ünite 4 Konu Anlatımı 1 kaynaklarında belirtildiği üzere, Son Osmanlı Mebusan Meclisinin 28 Ocak 1920'de gizli ve açık oturumlarda kabul ettiği Misak-ı Millî, Millî Mücadele'nin nihai hedefini ve vatanın ayrılmaz sınırlarını ilan eden bir bağımsızlık bildirisi niteliğindedir [1]. İtilaf Devletleri bu kararlar üzerine Ali Rıza Paşa hükûmetini istifaya zorlamış, 16 Mart 1920'de İstanbul'u resmen işgal ederek meclisi basmış ve milletvekillerini tutuklamıştır [1]. Meclis 18 Mart'ta çalışmalarına ara vermiş ve 11 Nisan 1920'de Padişah kararıyla kapatılmıştır [1]. Kaynaklarda işgal sırasında tutuklanan tüm aydın ve milletvekillerinin eksiksiz isim dökümü kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 4 Konu Anlatımı 2](https://www.youtube.com/watch?v=nt3VVYZ3JcI)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 
-### Mustafa Kemal Paşa'nın İstanbul'un işgalinden sonra Ankara'da açılacak meclis için yayımladığı genelgede kullandığı 'Meclis-i Müessisan' ifadesi komutanlar arasında nasıl karşılanmış ve süreç nasıl şekillenmiştir?
+### TBMM Hükûmeti ile İstanbul Hükûmeti temsilcileri arasında 5 Aralık 1920 tarihinde gerçekleşen Bilecik Görüşmesi'nin içeriği ve sonuçları nelerdir?
 
-Ünite 4 Konu Anlatımı 1 video sürümünde belirtildiği üzere Mustafa Kemal Paşa, ilk müsveddelerde kurucu meclis anlamına gelen 'Meclis-i Müessisan' tabirini kullanmış ancak bu yaklaşım Kazım Karabekir ve Selahattin paşaların tepkisini çekmiştir [1]. Tepkiler üzerine Mustafa Kemal Paşa yayımladığı bildiride 'olağanüstü yetkilere sahip meclis' ifadesini tercih etmiş ve seçimlerin iki dereceli olarak 15 gün içinde tamamlanmasını istemiştir [1]. Dağılan Meclis-i Mebusan üyelerinin de Ankara'ya gelebileceği duyurulmuş, ancak kaynaklarda seçime katılan tüm adayların tam listesi kapsanmamaktadır [1].
+Kitap kaynağında açıklandığı üzere Tevfik Paşa hükûmetinin uzlaşma arayışları doğrultusunda Dahiliye Nazırı İzzet Paşa başkanlığındaki altı kişilik İstanbul heyeti 5 Aralık 1920'de Bilecik'te Mustafa Kemal Paşa ile buluşmuştur [1]. Mustafa Kemal Paşa, İstanbul'da bir hükûmetin varlığını tanımadığını belirterek heyetin İstanbul'a dönmesine izin vermemiş ve onları Ankara'ya götürmüştür [1]. Heyet üyeleri kamuoyuna kendi istekleriyle katılmış gibi tanıtılarak 18 Mart 1921 tarihine kadar yaklaşık üç ay boyunca Ankara'da alıkonulmuştur [1]. Kaynaklarda Bilecik İstasyonu'nda yapılan görüşmenin gizli ses veya harfi harfine tutanak kayıtları kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 4 Konu Anlatımı 1](https://www.youtube.com/watch?v=XOFZpLVn_DE)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 
-### TBMM'nin meşruiyetini korumak ve hukuki altyapısını tesis etmek amacıyla çıkardığı ilk kanunlar nelerdir?
+### TBMM'nin kuruluş aşamasında meşruiyetini ve otoritesini korumak amacıyla çıkardığı ilk temel kanunlar hangileridir?
 
-Ünite 4 Konu Anlatımı 1 video sürümünde anlatıldığı gibi Meclis, 29 Nisan 1920'de Hıyanet-i Vataniye Kanunu'nu çıkararak kendisine yönelik sözlü veya yazılı saldırıları vatan hainliği saymış ve ölümle cezalandıracağını ilan etmiştir [1]. Ardından İstanbul ile resmi haberleşme kesilmiş ve İstanbul Hükümeti'nin kararları yok sayılmıştır [1]. 5 Eylül 1920'de ise toplantı ve karar yeter sayılarını düzenleyen Nisab-ı Müzakere Kanunu kabul edilmiştir; ancak kaynaklarda Nisab-ı Müzakere Kanunu'nun tüm maddelerinin hukuki şerhi kapsanmamaktadır [1].
+Kitap sürümü ile Ünite 4 Konu Anlatımı 1 dersinde ifade edildiği üzere TBMM, 29 Nisan 1920 tarihinde Hıyanet-i Vataniye Kanunu'nu kabul ederek meclisin meşruiyetine yönelik saldırıları vatan hainliği saymış ve idamla cezalandırılacağını ilan etmiştir [1, 2]. Ardından 5 Eylül 1920 tarihinde Nisâb-ı Müzakere Kanunu çıkarılarak meclisin toplantı yeter sayısı, karar alma düzeni ve çalışma esasları belirlenmiştir [2, 1]. Her iki kanunda da meclisin temel amacının vatanı, milleti, saltanat ve hilafeti millî hâkimiyet esasları dahilinde kurtarmak olduğu vurgulanmıştır [1, 2]. Kaynaklarda kanun tasarılarının meclis alt komisyonlarındaki görüşme tutanakları kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 4 Konu Anlatımı 1](https://www.youtube.com/watch?v=XOFZpLVn_DE)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap, [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 4 Konu Anlatımı 1](https://www.youtube.com/watch?v=XOFZpLVn_DE)
 
-### İzmir'in Yunanlılar tarafından işgal edilmesinin Millî Mücadele'nin uyanış safhasındaki kırılma noktası ve psikolojik etkisi nedir?
+### Türkiye Büyük Millet Meclisi'nin açılışı ve ilk Meclis Başkanlık Divanı seçimleri kaynaklarda nasıl aktarılmaktadır?
 
-Ünite 4 Konu Anlatımı 2 dersinde belirtildiği gibi 15 Mayıs 1919'da İzmir'in işgali Türk halkına son derece ağır gelmiş ve işgallere karşı en büyük psikolojik kırılma noktası olmuştur [1]. Mustafa Kemal Paşa'nın çağrısıyla İstanbul'da Fatih, Üsküdar, Kadıköy ve Sultanahmet mitingleri düzenlenmiş, Anadolu adeta ayağa kalkarak Tek Yürek olmuştur [1]. İzmir'in işgali bir uyanış ve Millî Mücadele'ye kitlesel katılım miladına dönüştürülmüştür; ancak kaynaklarda Sultanahmet mitinginde konuşma yapan tüm hatiplerin isim dökümü kapsanmamaktadır [1].
+Kitap ve Ünite 4 Konu Anlatımı 1 video sürümünde açıklandığı gibi TBMM, 23 Nisan 1920 tarihinde en yaşlı üye olan Sinop Mebusu Mehmet Şerif Bey'in açış konuşmasıyla göreve başlamıştır [1, 2]. 24 Nisan 1920'deki 5. oturumda yapılan oylamada Heyet-i Temsiliye Başkanı Mustafa Kemal Paşa 120 oyun 110'unu alarak Meclis Reisi seçilmiştir [1, 2]. Aynı oylamada Celalettin Arif Bey ise 109 oyla İkinci Reislik makamına getirilmiştir [1, 2]. Kaynaklarda açılış törenine katılan vatandaşların ve tüm milletvekillerinin eksiksiz isim listesi kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 4 Konu Anlatımı 2](https://www.youtube.com/watch?v=nt3VVYZ3JcI)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap, [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 4 Konu Anlatımı 1](https://www.youtube.com/watch?v=XOFZpLVn_DE)
 
 ## 5. Bölüm: Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler
 
-### 1912-1922 yılları arasında Türk ordusunun yaşadığı 10 yıllık savaş döneminde Çanakkale ve Galiçya haricindeki cephelerde yaşanan temel sıkıntılar nelerdir?
+### Büyük Taarruz sonrasında ortaya çıkan Çanakkale Olayı nedir ve Millî Mücadele'nin askeri safhasını bitiren Mudanya Mütarekesi'nin önemi nasıl açıklanmaktadır?
 
-Ünite 5 Konu Anlatımı 1 video dersinde anlatıldığı üzere, Birinci Dünya Savaşı'nda askeri gücün geniş coğrafyaya yayılması sebebiyle Çanakkale ve Galiçya dışındaki cephelerde ciddi asker, silah ve ikmal sıkıntıları yaşanmıştır . Irak cephesinde zafer kazanılmasına rağmen ikmalin sürdürülememesi ve Suriye-Filistin ile Kanal cephelerinde ikmal yollarının güvencesizliği yüzünden askerler çölün ortasında açlık, hastalık ve silahsızlıkla baş başa kalmıştır. Kaynaklarda bu cephelerde hayatını kaybeden tüm askerlerin toplam sayısı kapsanmamaktadır.
+Kitap sürümünde anlatıldığı üzere Türk ordusunun Boğazlar ve Trakya'ya yönelmesi İngiltere ile savaşı gündeme getirmiş, ancak İngiltere müttefiklerinden destek alamayınca diplomasi yolunu seçmiştir [1]. 3-11 Ekim 1922'de toplanan Mudanya Mütarekesi'nde İsmet Paşa'nın kararlı diplomasisi sonucu Millî Mücadele'nin askeri safhası zaferle sona ermiştir [1]. Mütareke ile Doğu Trakya ve Edirne savaş yapılmadan kurtarılmış, Mondros Mütarekesi hükümsüz kılınarak Lozan Barış Konferansı'na zemin hazırlanmıştır [1]. Kaynaklarda Mudanya görüşmelerine katılan İtilaf delegelerinin kişisel günlük notları kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 5 Konu Anlatımı 1](https://www.youtube.com/watch?v=Y33-wYmAb-A)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 
-### 1920 yılı sonlarında Başkomutanlık vekilliği konumundaki Genelkurmay Başkanlığı Bakanlığı'nın kadro yapısı ve çalışma binası nasıldır?
+### Büyük Taarruz ve Başkomutanlık Meydan Muharebesi (26-30 Ağustos 1922) nasıl planlanmış ve zafer Anadolu'nun kurtuluşuna nasıl yön vermiştir?
 
-Ünite 5 Konu Anlatımı 1 video sürümünde belirtildiği üzere, 15 Aralık 1920 tarihi itibarıyla Genelkurmay Başkanlığı Bakanlığı 7 şubeden ve iki düzineyi geçmeyen karargah subayından oluşmaktadır . Ayrıca genelkurmay başkanının yanında bir ikinci başkanlık makamı oluşturulmuş ve askeri hizmetler Ziraat Mektebi ana binasında yürütülmüştür. Kaynaklarda karargahta görev yapan subayların tüm isim listesi ve görev dağılımları kapsanmamaktadır.
+Kitap ders kaynağına göre 26 Ağustos 1922 sabahı Kocatepe'den başlayan Türk topçu ateşiyle Büyük Taarruz başlatılmış ve Yunan cephesi yarılmıştır [1]. 30 Ağustos'ta Zafertepe-Çalköy bölgesinde gerçekleşen Başkomutanlık Meydan Muharebesi ile Yunan ordusunun ana unsurları imha edilmiştir [1]. Mustafa Kemal Paşa'nın 1 Eylül'de verdiği 'Ordular! İlk hedefiniz Akdeniz'dir. İleri!' emriyle gelişen takip harekâtı 9 Eylül 1922'de İzmir'in kurtarılmasıyla zaferle taçlanmıştır [1]. Kaynaklarda taarruz esnasında kullanılan nakliye araçlarının marka ve modelleri kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 5 Konu Anlatımı 1](https://www.youtube.com/watch?v=Y33-wYmAb-A)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 
-### 2 Mayıs 1920'de kurulan Milli Savunma Bakanlığı'na kim atanmıştır ve bakanlığın üstlendiği temel görevler nelerdir?
+### Doğu Cephesi'nde Ermenilere karşı yürütülen askeri harekât nasıl zaferle sonuçlanmış ve imzalanan Gümrü Antlaşması'nın tarihi önemi ne olmuştur?
 
-Ünite 5 Konu Anlatımı 1 dersinde ifade edildiği gibi, 2 Mayıs 1920 tarihinde İcra Vekilleri Heyeti'nin kurulmasının hemen ardından Milli Savunma Bakanlığı'na Korgeneral Mustafa Fevzi Paşa atanmıştır . Bakanlık; ordunun idare, iaşe, silah, cephane, araç-gereç ikmali ile her türlü eksiğini gidermekle görevlendirilmiş ve karargah olarak Ankara Atatürk Lisesi binasını kullanmıştır. Kaynaklarda bakanlığın kuruluş aşamasında harcanan bütçe miktarı ise kapsanmamaktadır.
+Kitap kaynağına göre Doğu Cephesi Komutanı Kâzım Karabekir Paşa komutasındaki Türk ordusu 28 Eylül 1920'de taarruza geçerek Sarıkamış, Kars ve Gümrü'yü Ermeni işgalinden kurtarmıştır [1]. 3 Aralık 1920'de imzalanan Gümrü Antlaşması ile Ermeniler Sevr Antlaşması'nı hükümsüz saymış ve Misak-ı Millî sınırlarını kabul etmiştir [1]. Antlaşma, TBMM Hükûmeti'nin imzaladığı ilk siyasi antlaşma olma ve metninde ilk kez 'Türkiye' adının geçmesi bakımından tarihi bir kazançtır [1]. Ancak Ermeni ordusunun teslim ettiği silahların dökümü kaynaklarda kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 5 Konu Anlatımı 1](https://www.youtube.com/watch?v=Y33-wYmAb-A)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 
-### Birinci Dünya Savaşı sonrasında Mondros Mütarekesi ile terhis edilen Osmanlı askerlerinin genel durumu ve Anadolu'daki direniş hareketlerinin başlaması kaynaklarda nasıl açıklanmaktadır?
+### Dünya harp tarihine 'subay muharebesi' olarak geçen Sakarya Meydan Muharebesi'nin (23 Ağustos - 13 Eylül 1921) askeri stratejisi ve siyasi sonuçları nelerdir?
 
-Ünite 5 Konu Anlatımı 1 video sürümünde belirtildiği üzere, Mondros Mütarekesi ile terhis edilen askerler hem bedenen hem de psikolojik olarak yorgun, bıkkın ve hastalıklı bir halde memleketlerine dönmüşlerdir . Altı yıl boyunca savaştıktan sonra evlerine dönen askerler, memleketlerinin işgal edilmesi üzerine yerel silahlı direniş hareketlerinin içinde yer almışlardır. Bu yerel direnişler zamanla düzenli bir yapıya dönüştürülerek Millî Mücadele'nin temeli atılmıştır; ancak kaynaklarda terhis edilen toplam asker sayısı ve evlerine dönen birliklerin dökümü kapsanmamaktadır.
+Kitap kaynağında aktarıldığı üzere Başkomutan Mustafa Kemal Paşa 'Hattı müdafaa yoktur, sathı müdafaa vardır. O satıh bütün vatandır' emriyle alan savunması stratejisini uygulamıştır [1]. 22 gün 22 gece süren muharebe sonunda Yunan taarruzu kırılmış ve Türk ordusu stratejik savunmadan stratejik taarruza geçmiştir [1]. Zaferin ardından Mustafa Kemal Paşa'ya Mareşallik ve Gazilik unvanı verilmiş, Kafkas Cumhuriyetleri ile Kars Antlaşması ve Fransa ile Ankara Antlaşması imzalanmıştır [1]. Kaynaklarda Sakarya'da şehit düşen tüm subayların isim listesi kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 5 Konu Anlatımı 1](https://www.youtube.com/watch?v=Y33-wYmAb-A)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 
-### Düzenli ordu kurma kararına karşı çıkan Çerkez Ethem ve Demirci Efe'nin tutumları ile Çerkez Ethem İsyanı'nın yarattığı askeri sonuçlar nelerdir?
+### Düzenli Türk ordusunun ilk sınavı olan Birinci İnönü Muharebesi'nin (6-11 Ocak 1921) sebepleri ve ulusal açıdan ortaya çıkardığı sonuçlar nelerdir?
 
-Ünite 5 Konu Anlatımı 1 video dersinde aktarıldığı üzere, Kütahya bölgesindeki Çerkez Ethem (Kuvayı Seyyare) ve Denizli civarındaki Demirci Efe düzenli ordu emir komutasına girmeyi reddetmişlerdir . Çerkez Ethem ve kardeşlerinin tepkisi kısa sürede isyana dönüşmüş, bu durumdan yararlanan Yunan Ordusu Uşak grubuyla Afyon, Bursa grubuyla da Eskişehir yönünde karşı taarruza geçmiştir. Ancak kaynaklarda Çerkez Ethem birliklerinin tam asker sayısı ve Yunan ordusunun zayiatı kapsanmamaktadır.
+Kitap ve Ünite 5 Konu Anlatımı 1 video kaynaklarına göre Çerkez Ethem İsyanı'ndan faydalanarak Eskişehir'i ve Ankara'yı ele geçirmek isteyen Yunan ordusu 6 Ocak 1921'de taarruz başlatmıştır [1]. Albay İsmet Bey komutasındaki düzenli Türk ordusu Yunan kuvvetlerini İnönü mevzilerinde durdurarak ilk zaferini kazanmış ve Ethem İsyanı da bastırılmıştır [1]. Bu zaferle düzenli ordu rüştünü ispatlamış, Kuvayı Milliye tartışmaları sona ermiştir [1]. Ancak muharebe sırasında siperlerde kullanılan cephane miktarları kaynaklarda kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 5 Konu Anlatımı 1](https://www.youtube.com/watch?v=Y33-wYmAb-A)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 
-### Gediz Taarruzu ne zaman, kimin komutasında gerçekleşmiştir ve bu harekatın başarısızlıkla sonuçlanmasının ortaya çıkardığı üç temel sonuç nedir?
+### Elcezire Cephesi'nin kuruluş amacı ve Milis Yarbayı Özdemir Bey Müfrezesi'nin İngilizlere karşı yürüttüğü Revandiz Harekâtı'nın sonuçları nelerdir?
 
-Ünite 5 Konu Anlatımı 1 video sürümüne göre Batı Cephesi Komutanı Ali Fuat Paşa, Genelkurmay Başkanlığı'nın karşı çıkmasına rağmen 24 Ekim 1920'de Gediz Taarruzu'nu başlatmış fakat başarısız olmuştur . Bu başarısızlığın ardından ilk olarak Ali Fuat Paşa Moskova elçiliğine atanmış, ikinci olarak Batı Cephesi kuzey ve güney şeklinde ikiye ayrılmış ve üçüncü olarak vakit kaybetmeden düzenli orduya geçilmesine karar verilmiştir. Ancak kaynaklarda Gediz Taarruzu'na katılan birliklerin tam mevcudu ve verilen şehit sayısı kapsanmamaktadır.
+Kitap ders kitabında ifade edildiği üzere Fırat'ın doğusundaki İngiliz faaliyetlerine ve Musul çevresindeki girişimlere karşı Nihat Paşa komutasında Elcezire Cephesi kurulmuştur [1]. Bölgeye gönderilen Yarbay Özdemir Bey Müfrezesi yerel aşiretlerin desteğini alarak 31 Ağustos 1922'deki Derbent Muharebesi'nde İngiliz kuvvetlerini mağlup etmiş ve İngiliz uçaklarını düşürmüştür [1]. İngilizlerin 1923 başında yoğun uçak ve asker takviyesiyle başlattığı taarruz karşısında lojistik desteği kesilen müfreze İran'a sığınmak zorunda kalmıştır [1]. Kaynaklarda harekâta katılan tüm yerel aşiret liderlerinin tam künyesi kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 5 Konu Anlatımı 1](https://www.youtube.com/watch?v=Y33-wYmAb-A)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 
-### Gediz Taarruzu sonrasında ikiye ayrılan Batı Cephesi'nin yeni komuta yapısı nasıl düzenlenmiştir ve hangi komutanlar göreve getirilmiştir?
+### Gediz Taarruzu'nun başarısızlıkla sonuçlanması Batı Cephesi'nin sevk ve idaresinde hangi köklü idari ve askeri değişikliklere yol açmıştır?
 
-Ünite 5 Konu Anlatımı 1 kaynağında açıklandığı üzere, 28 Kasım 1920 tarihli düzenlemeyle Batı Cephesi ikiye bölünerek Kuzey Bölgesi Komutanlığına Albay İsmet Bey, Güney Bölgesi Komutanlığına ise Albay Refet Bey getirilmiştir . Bu yeni yapılanmaya göre cephenin her iki bölgesi de doğrudan Genelkurmay Başkanlığı emrine verilmiştir. Kaynaklarda iki komutanlığa bağlanan tümenlerin detaylı isimleri ve ordu envanteri kapsanmamaktadır.
+Kitap ve Ünite 5 Konu Anlatımı 1 video sürümünde belirtildiği üzere 24 Ekim 1920'de gerçekleşen Gediz Taarruzu'nun başarısız olması üzerine Batı Cephesi Komutanı Ali Fuat Paşa Moskova elçiliğine atanmış ve Batı Cephesi ikiye ayrılmıştır [1, 2]. Cephenin kuzey bölgesine Albay İsmet Bey, güney bölgesine ise Albay Refet Bey getirilerek Genelkurmay Başkanlığına bağlanmıştır [1, 2]. Bu gelişmenin en önemli sonucu vakit kaybetmeden düzenli orduya ve büyük süvari birliklerine geçilmesi kararı olmuştur [1]. Ancak taarruza katılan erlerin silah ve mühimmat envanteri kaynaklarda kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 5 Konu Anlatımı 1](https://www.youtube.com/watch?v=Y33-wYmAb-A)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap, [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 5 Konu Anlatımı 1](https://www.youtube.com/watch?v=Y33-wYmAb-A)
 
-### Kuvayı Milliye birliklerinin milli mücadeledeki olumlu hizmetleri nelerdir ve hangi sebeplerle düzenli orduya geçilmesi zorunlu hale gelmiştir?
+### Güney Cephesi'nde Fransız işgaline karşı yürütülen halk direnişinde komutanlara verilen takma adlar ve Adana bölgesindeki teşkilatlanma nasıldır?
 
-Ünite 5 Konu Anlatımı 1 dersinde ifade edildiği gibi, Kuvayı Milliye birlikleri düşmana zarar vermiş, ilerleyişini yavaşlatmış, TBMM hükümetine karşı çıkan iç ayaklanmaları bastırmış ve caydırıcı rol oynamıştır . Ancak bu birliklerin askeri bir disiplin ve hiyerarşi içine sokulamaması, her grubun kendi liderinin emriyle hareket etmesi ve halka yönelik keyfi tutumlar sergilemesi düzenli orduya geçişi zorunlu kılmıştır. Kaynaklarda Kuvayı Milliye gruplarının sahip olduğu toplam silah ve cephane miktarı ise kapsanmamaktadır.
+Kitap sürümünde açıklandığı üzere Sivas Kongresi sonrasında Adana, Tarsus ve Mersin bölgesinde Fransızlara karşı Kilikya Kuvayı Milliye Komutanlığı kurulmuştur [1]. Direnişe halk hareketi niteliği kazandırmak amacıyla komutanlara yerel oymak adları verilmiş; Topçu Binbaşı Kemal Bey'e Kozanoğlu Doğan, Yüzbaşı Osman Efendi'ye Aydınoğlu Tufan ve Yüzbaşı Ali Ratip Efendi'ye Tekelioğlu Sinan Paşa takma adları verilmiştir [1]. Bu teşkilatlanma sayesinde Karboğazı'nda Fransız kuvvetleri esir alınmış ve 20 Ekim 1921 Ankara Antlaşması ile Fransız işgali sona ermiştir [1]. Kaynaklarda bölgesel milis kuvvetlerinin günlük iaşe giderleri kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 5 Konu Anlatımı 1](https://www.youtube.com/watch?v=Y33-wYmAb-A)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 
-### Milli Savunma Bakanlığı'nın Osmanlı idari yapısındaki hangi makamların yerini aldığı ve bu kurumların işlevini nasıl birleştirdiği kaynaklarda nasıl yer almaktadır?
+### Sakarya Meydan Muharebesi öncesinde Mustafa Kemal Paşa'ya Başkomutanlık yetkisinin verilmesi ve yayımlanan Tekâlif-i Milliye Emirleri'nin amacı nedir?
 
-Ünite 5 Konu Anlatımı 1 video kaynağına göre, TBMM bünyesinde kurulan Milli Savunma Bakanlığı Osmanlı Devleti'ndeki Harbiye Bakanlığı ile Bahriye Bakanlığı'nın yerine geçmiş ve her iki yapıyı da kendi bünyesinde toplamıştır . Böylece askeri ve bahriye yönetim birleştirilerek merkeze bağlı tek bir milli savunma mekanizması oluşturulmuştur. Kaynaklarda Osmanlı Harbiye ve Bahriye bakanlıklarının devredilen tüm arşiv belgelerinin dökümü kapsanmamaktadır.
+Kitap sürümünde belirtildiği üzere Kütahya-Eskişehir Muharebeleri sonrasında ordunun Sakarya'nın doğusuna çekilmesiyle yaşanan bunalımı aşmak için 5 Ağustos 1921'de Mustafa Kemal Paşa'ya Başkomutanlık yetkisi verilmiştir [1]. Başkomutan Mustafa Kemal Paşa ordunun giyecek, gıda, taşıt ve silah eksiklerini karşılamak amacıyla 7-8 Ağustos 1921'de 10 maddelik Tekâlif-i Milliye Emirleri'ni yayımlamıştır [1]. Halkın elindeki malzemelerin belirli oranlarına bedeli zaferden sonra ödenmek üzere el konulmuş ve emirlerin takibi için İstiklal Mahkemeleri görevlendirilmiştir [1]. Kaynaklarda Tekâlif-i Milliye komisyonlarının ilçe bazlı tüm üye listeleri kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 5 Konu Anlatımı 1](https://www.youtube.com/watch?v=Y33-wYmAb-A)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 
-### Türkiye Büyük Millet Meclisi Başkanı'nın 4 Mayıs 1920 tarihli genelgesinde ordunun emir ve komuta yetkisi hakkında hangi düzenleme ilan edilmiştir?
+### TBMM Hükûmeti tarafından ordunun lojistik, idare ve komuta ihtiyacını karşılamak amacıyla kurulan Millî Savunma Bakanlığı ve Genelkurmay Başkanlığı kurumlarının özellikleri nelerdir?
 
-Ünite 5 Konu Anlatımı 1 dersine göre TBMM Başkanı, 4 Mayıs 1920'de yayımladığı genelgede emir ve komuta yetkisinin TBMM'nin manevi varlığından ayrılmayacağını duyurmuştur . Bu genelgeyle Meclis tarafından seçilen Bakanlar Kurulu içindeki Genelkurmay Başkanı'nın meclis adına bu yetkiyi yürüteceği açıkça belirtilmiştir. Kaynaklarda genelgenin tam orijinal metni ve meclisteki oylama dökümü kapsanmamaktadır.
+Kitap sürümünde aktarıldığı üzere 2 Mayıs 1920'de kurulan Millî Savunma Bakanlığına Korgeneral Fevzi Paşa atanmış ve bu bakanlık Osmanlı'daki Harbiye ile Bahriye Bakanlıklarını bünyesinde birleştirmiştir [1]. Genelkurmay Başkanlığı ise başlangıçta az sayıda karargâh subayıyla Ziraat Mektebi binasında hizmet yürütmüş, ilk başkanlığına Miralay İsmet Bey getirilmiştir [1]. Bu kurumsal yapılanmalarla ordunun idaresi, iaşesi ve teçhizatı tek elde toplanmıştır [1]. Ancak karargâhlarda görev yapan tüm subayların isim listesi kaynaklarda kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 5 Konu Anlatımı 1](https://www.youtube.com/watch?v=Y33-wYmAb-A)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 
 ## 6. Bölüm: Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi
 
-### Lozan Barış Antlaşması hangi tarihte, nerede imzalanmıştır ve antlaşmanın hukuki yapısı ile imzalayan devletler hangileridir?
+### 24 Temmuz 1923 tarihinde imzalanan Lozan Barış Antlaşması'nın yapısı, yürürlüğe girmesi ve Türkiye'de yarattığı toplumsal sevinç nasıl tarif edilmektedir?
 
-Ünite 6 Konu Anlatımı 2 dersinde belirtildiği üzere antlaşma 24 Temmuz 1923 tarihinde Lozan Üniversitesi'ne ait Rumine Sarayı'nda imzalanmıştır [1]. 143 madde ve 17 ekten oluşan antlaşmayı Türkiye ile birlikte İngiltere, Fransa, İtalya, Japonya, Yunanistan, Romanya ve Yugoslavya imzalamıştır [1]. ABD gözlemci olduğu için antlaşmaya imza koymamıştır [1]. Ancak imzacı temsilcilerin kullandıkları imza kalemleri ve törenin protokol dökümü kaynaklarda kapsanmamaktadır.
+Kitap sürümünde ve Ünite 6 Konu Anlatımı 2 dersinde belirtildiği gibi Rumine Sarayı'nda imzalanan Lozan Barış Antlaşması 143 madde, 17 ek ve 5 ana bölümden oluşmakta olup II. TBMM tarafından 23 Ağustos 1923'te onaylanarak 6 Haziran 1924'te yürürlüğe girmiştir [1, 2]. Antlaşma haberi Ankara'da 101 pare top atışıyla ilan edilmiş, imzalandığı günün Kurban Bayramı'na denk gelmesiyle bayram içinde bayram yaşanmış ve Mustafa Kemal Paşa İsmet Paşa'yı tebrik telgrafı ile kutlamıştır [2, 1]. Antlaşmanın imza töreninde hazır bulunan tüm yabancı gazetecilerin tam listesi kaynaklarda kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 6 Konu Anlatımı 2](https://www.youtube.com/watch?v=_sJuGFaZhps)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap, [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 6 Konu Anlatımı 2](https://www.youtube.com/watch?v=_sJuGFaZhps)
 
-### Lozan Barış Antlaşması'nın Türk halkı tarafından karşılanması ve İstanbul'un işgalden kurtulması süreci nasıl gerçekleşmiştir?
+### I. Dönem Lozan Konferansı'nda kurulan komisyonlar, İsmet Paşa ile Lord Curzon arasında yaşanan çetin müzakereler ve görüşmelerin 4 Şubat 1923'te kesilme gerekçesi nedir?
 
-Ünite 6 Konu Anlatımı 2 video sürümüne göre antlaşma haberi Ankara'ya ulaştığında 101 pare top atışıyla duyurulmuş ve Kurban Bayramı ile aynı güne denk geldiği için çifte bayram yaşanmıştır [1]. Antlaşmanın onaylanmasından altı hafta sonra işgal kuvvetleri şehri boşaltmış ve 6 Ekim 1923'te Şükrü Naili Paşa komutasındaki Türk askerleri İstanbul'a girerek işgali resmen sona erdirmiştir [1]. Ancak Şükrü Naili Paşa'nın İstanbul'a giriş sırasında yaptığı konuşmanın tam metni kaynaklarda kapsanmamaktadır.
+Kitap ve Ünite 6 Konu Anlatımı 1 kaynaklarına göre konferansta Arazi-Askerlik-Boğazlar, Azınlıklar ve Maliye-İktisat olmak üzere üç komisyon kurulmuş ve Türk tarafının başkanlık talebi Lord Curzon tarafından engellenmiştir [1, 2]. Lord Curzon'un ekonomik baskı ve tehdit içeren sözlerine karşılık İsmet Paşa 'Memleketimi esarete mahkûm eden bir belgeye imza koyamam' diyerek kapitülasyonlar ve dış borçlar konusunda taviz vermediği için görüşmeler 4 Şubat 1923'te kesintiye uğramıştır [1, 2]. İki delege arasında ikili görüşmelerde konuşulan tüm şahsi diyalogların eksiksiz ses kayıtları ise kaynaklarda kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 6 Konu Anlatımı 2](https://www.youtube.com/watch?v=_sJuGFaZhps)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap, [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 6 Konu Anlatımı 1](https://www.youtube.com/watch?v=38G2Leq1lkY)
 
-### Lozan Barış Antlaşması'nın Türkiye Cumhuriyeti açısından tarihi önemi nedir ve Atatürk bu antlaşmayı nasıl değerlendirmiştir?
+### Lozan Barış Antlaşması'nda Türkiye'nin kara ve deniz sınırları, Boğazların statüsü ve kapitülasyonların akıbeti hakkında alınan kararlar nelerdir?
 
-Ünite 6 Konu Anlatımı 2 dersinde aktarıldığı üzere Lozan, Yeni Türk Devleti'nin siyasi ve ekonomik bağımsızlığını tescil eden, Sevr'i tarihe gömen ve günümüzde de geçerliliğini koruyan kurucu bir antlaşmadır [1]. Mustafa Kemal Atatürk bu antlaşmayı, Türk ulusuna karşı yüzyıllardan beri hazırlanmış büyük bir suikastın çöküşünü anlatan Osmanlı tarihinde benzeri görülmemiş bir siyasal zafer olarak tanımlamıştır [1]. Ancak Antlaşmanın imzalandığı gün mecliste yapılan tüm konuşmaların tutanak dökümü kaynaklarda kapsanmamaktadır.
+Kitap kaynağında açıklandığı üzere Doğu sınırı Moskova ve Kars antlaşmalarıyla, Suriye sınırı 1921 Ankara Antlaşmasıyla korunmuş; Boğazlar ise başkanı Türk olan uluslararası bir komisyona devredilerek silahsızlandırılmıştır [1]. Yüzyıllardır devam eden adli, mali ve idari kapitülasyonlar tüm sonuçlarıyla kesin olarak kaldırılırken kabotaj hakkı 1 Temmuz 1926'dan itibaren tamamen Türk vatandaşlarına devredilmiştir [1]. Boğazlar Komisyonu bünyesinde görev yapan tüm yabancı personelin isim listesi kaynaklarda kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 6 Konu Anlatımı 2](https://www.youtube.com/watch?v=_sJuGFaZhps)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 
-### Lozan Barış Antlaşması'nın imzalanması öncesinde İsmet Paşa ile Ankara Hükümeti (Rauf Bey) arasında yaşanan gerginlik nasıl çözülmüştür?
+### Lozan Barış Konferansı öncesinde İtilaf Devletlerinin İstanbul Hükûmeti'ni de davet etmesi üzerine TBMM'nin aldığı karar ve saltanatın kaldırılma süreci kaynaklarda nasıl aktarılmaktadır?
 
-Ünite 6 Konu Anlatımı 2 video sürümüne göre, Yunanistan'ın tazminat karşılığında Karaağaç'ı verme teklifini İsmet Paşa'nın Ankara'nın olumsuz yanıtına rağmen kabul etmesi Hükümet Başkanı Rauf Bey ile ilişkileri gerginleştirmiştir [1]. Görüşmeler 17 Temmuz'da tamamlandığında onay isteyen İsmet Paşa'ya Ankara'dan yanıt gelmemiş, aradaki kriz TBMM Başkanı ve Başkomutan Mustafa Kemal Paşa'nın müdahalesiyle giderilmiştir [1]. Bu siyasi fikir ayrılıkları daha sonra Terakkiperver Cumhuriyet Fırkası'nın kurulmasına kadar uzanan süreci etkilemiştir [1]. Ancak iki lider arasındaki özel telgraf şifrelerinin tamamı kaynaklarda kapsanmamaktadır.
+Kitap sürümü ve Ünite 6 Konu Anlatımı 1 video dersine göre İtilaf Devletlerinin barış konferansına İstanbul Hükûmeti'ni de davet ederek ikilik çıkarma girişimini engellemek amacıyla 1 Kasım 1922'de TBMM tarafından saltanat ile halifelik birbirinden ayrılmış ve saltanat kaldırılmıştır [1, 2]. Bu kararla İstanbul Hükûmeti'nin ve padişahın hukukiliği tamamen son bulmuş, Tevfik Paşa 4 Kasım'da istifa etmiş, Vahdettin ise 17 Kasım 1922'de İngiliz Malaya zırhlısı ile ülkeyi terk etmiştir [1, 2]. Padişah Vahdettin'in Malaya zırhlısında İngiliz komutanlarla yaptığı şahsi görüşmelerin ses ve metin dökümleri ise kaynaklarda kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 6 Konu Anlatımı 2](https://www.youtube.com/watch?v=_sJuGFaZhps)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap, [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 6 Konu Anlatımı 1](https://www.youtube.com/watch?v=38G2Leq1lkY)
 
-### Lozan Barış Konferansı'na katılan devletler hangi gruplara ayrılmıştır ve açılış oturumunda İsmet Paşa'nın vurguladığı temel tezler nelerdir?
+### Lozan Barış Konferansı'nda çözümü sonraya bırakılan temel sorunlar hangileridir ve antlaşmanın Türkiye Cumhuriyeti'nin kuruluşundaki tarihî niteliği nasıl özetlenmektedir?
 
-Ünite 6 Konu Anlatımı 1 video sürümünde aktarıldığı üzere konferansa katılan devletler çağrı yapanlar, bütün görüşmelere katılanlar, gözlemciler (ABD), boğazlar için çağrılanlar (Sovyet Rusya, Bulgaristan) ve ticaret sözleşmeleri için katılanlar olmak üzere 5 gruba ayrılmıştır [1]. Açılış oturumunda İsmet Paşa, Türkiye'nin egemen, bağımsız ve eşit haklara sahip bir devlet olarak kabul edilmesi gerektiğini vurgulayarak çok kan aktıklarını ve hürriyet istediklerini ilan etmiştir [1]. Ancak komisyonlarda görev alan tüm raportörlerin isim listesi kaynaklarda kapsanmamaktadır.
+Kitap ve Ünite 6 Konu Anlatımı 2 derslerine göre Musul sorunu, Türk-Yunan nüfus mübadelesi (etabli) ve Fransız okulları ile dış borçlar meselesi Lozan sonrasında ikili görüşmelere bırakılmıştır [1, 2]. Lozan Barış Antlaşması Sevr'i tarihe gömdüğü gibi antlaşmanın onaylanmasından 6 hafta sonra 6 Ekim 1923'te Türk ordusu İstanbul'a girmiş ve 3 ay sonra Türkiye Cumhuriyeti kurulmuştur [2, 1]. Atatürk bu belgeyi Sevr ile tamamlandığı sanılan büyük suikastın çöküşünü anlatan yüzyılın siyasal zafer eseri olarak tanımlamakla birlikte, Sevr Antlaşması'nı imzalayan Osmanlı heyeti üyelerinin şahsi mektupları kaynaklarda kapsanmamaktadır [2, 1].
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 6 Konu Anlatımı 1](https://www.youtube.com/watch?v=38G2Leq1lkY)
+**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 6 Konu Anlatımı 2](https://www.youtube.com/watch?v=_sJuGFaZhps), ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 
-### Lozan Barış Konferansı'nın toplanma yeri ve tarihi nasıl belirlenmiş, TBMM ile İtilaf Devletleri arasında bu konuda ne tür görüş ayrılıkları yaşanmıştır?
+### Lozan Barış Konferansı'nın birinci dönemindeki açılış tartışmaları ve Türk heyetinin 'Mudanya' esası ile İtilaf Devletlerinin 'Mondros' yaklaşımı arasındaki çatışma nasıl açıklanmaktadır?
 
-Ünite 6 Konu Anlatımı 1 video sürümünde belirtildiği üzere TBMM Hükümeti, Mudanya Mütarekesi görüşmeleri sürerken Barış Konferansı'nın İzmir'de toplanmasını teklif etmiştir [1]. Ancak İtilaf Devletleri tarafsız bir ülke olan İsviçre'nin Lozan şehrini tercih ederek konferansı 13 Kasım 1922'de toplamayı kararlaştırmıştır [1]. İtilaf Devletleri'nin konferansa hem TBMM hem de İstanbul Hükümeti'ni birlikte davet etmesi ikilik yaratma girişimi olarak görülmüş, ancak konferansa katılan tüm devlet delegelerinin otel konaklama listesi kaynaklarda kapsanmamaktadır [1].
+Kitap sürümünde ve Ünite 6 Konu Anlatımı 1 video dersinde ifade edildiği üzere 20 Kasım 1922'de toplanan konferansın açılışında İsmet Paşa, Türk milletinin çok kandan ve ıstıraptan geçtiğini vurgulayarak eşit hak ve tam bağımsızlık istemiştir [1, 2]. Türk tarafı masaya zafer kazanmış galip taraf sıfatıyla Mudanya Mütarekesi'ni esas alarak otururken, İtilaf Devletleri konferansı I. Dünya Savaşı'nın devamı sayarak Mondros Mütarekesi'ni dayatmaya çalışmıştır [1, 2]. Lord Curzon'un Mondros hatırlatmasına İsmet Paşa'nın 'Ben buraya Mondros'tan değil, Mudanya'dan geldim' yanıtını verdiği belirtilmekle birlikte, açılış oturumundaki tüm yabancı delegelerin konuşma metinlerinin dökümü kaynaklarda kapsanmamaktadır [1, 2].
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 6 Konu Anlatımı 1](https://www.youtube.com/watch?v=38G2Leq1lkY)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap, [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 6 Konu Anlatımı 1](https://www.youtube.com/watch?v=38G2Leq1lkY)
 
-### Lozan Konferansı'nda tarafların bakış açıları arasındaki temel zıtlık nedir ve İsmet Paşa ile Lord Curzon arasındaki tartışma nasıl gelişmiştir?
+### Lozan Barış Konferansı'nın ikinci döneminde (23 Nisan - 24 Temmuz 1923) yoğunlaşılan konular ve Ankara Hükûmeti ile İsmet Paşa arasında yaşanan Karaağaç anlaşmazlığı nasıl çözülmüştür?
 
-Ünite 6 Konu Anlatımı 1 dersine göre Türk tarafı elde ettiği askeri zaferi diplomatik kazanca dönüştürmek amacıyla masaya Mudanya Mütarekesi'ni esas alarak oturmuştur [1]. İtilaf Devletleri ise konferansı Birinci Dünya Savaşı'nın bir devamı sayarak Mondros Mütarekesi'ni esas kabul ettirmek istemişlerdir [1]. İngiliz temsilcisi Lord Curzon'un sık sık Mondros'u hatırlatması üzerine İsmet Paşa 'Ben buraya Mondros'tan değil Mudanya'dan geldim' diyerek kararlı bir duruş sergilemiştir [1]. Ancak heyetler arası gece gerçekleşen gayriresmi temasların tüm detayları kaynaklarda kapsanmamaktadır.
+Ünite 6 Konu Anlatımı 2 video dersi ve Kitap kaynağına göre II. dönem görüşmelerinde ağırlıklı olarak mali ve ekonomik konular ele alınmış, kapitülasyonlar kesin olarak kaldırılmış ve borçlar Osmanlı'dan ayrılan devletlere pay edilmiştir [1, 2]. Yunanistan'ın savaş tazminatı yerine Karaağaç'ı verme teklifini İsmet Paşa'nın Ankara'nın olumsuz yanıtına rağmen kabul etmesi Hükûmet Başkanı Rauf Bey ile gerginlik yaratmış, ancak Mustafa Kemal Paşa'nın devreye girmesiyle kriz çözülmüştür [1, 2]. İki lider arasında o süreçte çekilen tüm özel telgrafların tam arşiv dökümü kaynaklarda kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 6 Konu Anlatımı 1](https://www.youtube.com/watch?v=38G2Leq1lkY)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap, [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 6 Konu Anlatımı 2](https://www.youtube.com/watch?v=_sJuGFaZhps)
 
-### Lozan Konferansı'nın birinci döneminde müzakerelerin kesintiye uğramasına ve 4 Şubat 1923'te heyetlerin ayrılmasına yol açan temel sebepler nelerdir?
+### Lozan Konferansı'nın kesintiye uğradığı 4 Şubat - 23 Nisan 1923 tarihleri arasında toplanan İzmir İktisat Kongresi'nin mesajı ve TBMM'deki siyasi gelişmeler nelerdir?
 
-Ünite 6 Konu Anlatımı 1 video sürümünde anlatıldığı üzere, batılı devletlerin kapitülasyonların sürdürülmesi ve Osmanlı borçlarının tamamının Türk tarafınca ödenmesi konularındaki katı tutumları görüşmeleri tıkamıştır [1]. İsmet Paşa, memleketini esarete mahkûm edecek bir tasarıya imza koyamayacağını belirterek taslağı reddetmiş ve görüşmeler 4 Şubat 1923'te kesintiye uğramıştır [1]. Türkiye'ye dönen İsmet Paşa gazetecilere 'Hiç esaret altına girmeyi kabul etmedik' yanıtını vermiştir [1]. Ancak kesinti süresince Avrupa basınında çıkan tüm haberlerin dökümü kaynaklarda kapsanmamaktadır.
+Kitap ders kitabında aktarıldığı üzere 17 Şubat 1923'te toplanan Türkiye İktisat Kongresi'nde Misak-ı İktisadi kabul edilerek kapitülasyonların kaldırılması konusundaki kararlılık tüm dünyaya ilan edilmiştir [1]. Aynı dönemde TBMM'deki gizli oturumlarda muhalif üyelerin İsmet Paşa'ya sert eleştiriler yöneltmesi üzerine Mustafa Kemal Paşa heyeti savunmuş ve meclis 1 Nisan 1923'te seçimlerin yenilenmesi kararını almıştır [1]. İzmir İktisat Kongresi'ne katılan 1135 delegenin tamamının isim listesi kaynaklarda kapsanmamaktadır [1].
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 6 Konu Anlatımı 1](https://www.youtube.com/watch?v=38G2Leq1lkY)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 
-### Lozan Konferansı'nın ikinci dönemi ne zaman başlamış ve bu dönemde daha çok hangi konular üzerinde durulmuştur?
+### Mudanya Mütarekesi'nin (3-11 Ekim 1922) Millî Mücadele'deki yeri, Doğu Trakya'nın kurtarılmasındaki önemi ve mütareke ile getirilen kısıtlamalar nelerdir?
 
-Ünite 6 Konu Anlatımı 2 dersinde açıklandığı gibi, TBMM'nin 8 Mart 1923 tarihli antlaşma tasarısı notasına olumlu yanıt verilmesiyle ikinci dönem 23 Nisan 1923'te Şato otelinde başlamıştır [1]. Birinci dönemde askeri ve sınır meseleleri çözüldüğü için bu dönemde daha çok ekonomik ve mali konular üzerinde yoğun mesai harcanmıştır [1]. Türk heyetinin kararlı duruşu neticesinde kapitülasyonların kaldırılması kabul edilmiş, Fransa ve İtalya ise savaş tazminatı taleplerinden vazgeçmiştir [1]. Ancak görüşmelerde sunulan mali istatistik cetvellerinin tamamı kaynaklarda kapsanmamaktadır.
+Kitap ve Ünite 6 Konu Anlatımı 2 video dersinde belirtildiği üzere Mudanya Mütarekesi ile Türk-Yunan silahlı çatışması sona ermiş, Millî Mücadele'nin askerî safhası zaferle tamamlanmış ve Edirne dâhil Doğu Trakya savaş yapılmadan geri alınmıştır [1, 2]. Mütareke şartları gereğince Doğu Trakya 30 gün içinde Türk yönetimine devredilse de barış antlaşması imzalanana kadar Türk ordusunun Doğu Trakya'ya geçememesi ve İstanbul ile Boğazlar üzerinde tam denetim sağlanamaması gibi kısıtlamalar uygulanmıştır [1]. Ancak mütareke görüşmelerinde görev alan Türk askeri heyetinin tam künye listesi ve günlük iaşe dökümleri kaynaklarda kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 6 Konu Anlatımı 2](https://www.youtube.com/watch?v=_sJuGFaZhps)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap, [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 6 Konu Anlatımı 2](https://www.youtube.com/watch?v=_sJuGFaZhps)
 
-### İtilaf Devletleri'nin İstanbul Hükümeti'ni Lozan Konferansı'na davet etmesi üzerine TBMM'de ne tür siyasi gelişmeler yaşanmış ve Saltanat nasıl kaldırılmıştır?
+### TBMM Hükûmeti'nin Lozan Konferansı'na göndereceği delege heyetinin başdelege seçim süreci ve heyete verilen 14 maddelik talimatın temel ilkeleri nelerdir?
 
-Ünite 6 Konu Anlatımı 1 dersine göre Sadrazam Tevfik Paşa'nın meclise telgraf çekerek ortak hareket etmeyi önermesi TBMM'de büyük bir tepki yaratmıştır [1]. Batılı devletlerin ikilik yaratma planını geçersiz kılmak amacıyla Dr. Rıza Nur Bey ve 78 arkadaşının önergesiyle 1 Kasım 1922'de çıkarılan kanunla saltanat ile halifelik birbirinden ayrılmış ve saltanat kaldırılmıştır [1]. Tevfik Paşa 4 Kasım'da istifa etmiş, son Osmanlı padişahı Vahdettin ise 17 Kasım'da Malaya zırhlısı ile ülkeyi terk etmiştir [1]. Padişah Vahdettin'in yanına aldığı kişisel eşyaların tam dökümü ise kaynaklarda kapsanmamaktadır.
+Kitap ders kitabında açıklandığı üzere Mustafa Kemal Paşa, Mudanya'daki diplomatik başarısı sebebiyle Dışişleri Bakanlığına getirilen İsmet Paşa'yı başdelege, Dr. Rıza Nur ile Hasan Saka'yı ise delege olarak belirlemiştir [1]. Delege heyetine verilen 14 maddelik talimatta Misak-ı Millî temel ilke olarak alınmış; özellikle Doğu Anadolu'da Ermenilere toprak verilmemesi ve kapitülasyonlar konusunda kesinlikle taviz verilmemesi emredilmiştir [1]. Heyette yer alan 33 kişilik danışman ve uzman kadrosunun her birinin aylık maaş bordroları kaynaklarda kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 6 Konu Anlatımı 1](https://www.youtube.com/watch?v=38G2Leq1lkY)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 
 ## 7. Bölüm: Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler
 
-### 1930'lu yıllarda gündeme oturan toprak reformu konusunda Reşit Galip ve Yusuf Akçura'nın ileri sürdüğü temel görüşler nelerdir?
+### 1937 yılında uzun süreli Başbakan İsmet İnönü'nün istifası ve yerine Celal Bayar'ın atanması süreci kaynaklarda nasıl aktarılmaktadır?
 
-Ünite 7 Konu Anlatımı 2 dersinde belirtildiği gibi Reşit Galip kaleme aldığı yazısında köylüyü usulsüz borçlardan kurtarmayı ve ağaların zorba hakimiyetini yıkmak için büyük arazilerin köylüye dağıtılmasını savunmuştur [1]. Yusuf Akçura ise 1925 Darülfünun konuşmasında insanın insana zorbalığını sağlayan mülkiyet yapısının ve köylünün bir şeyhe veya hanedana mahkumiyetinin kaldırılması için toprak reformunun şart olduğunu ifade etmiştir [1]. Ancak Reşit Galip'in risalesinin tam metni ve Yusuf Akçura'nın konuşmasının tüm tutanakları kaynaklarda kapsanmamaktadır.
+Kitap ve Ünite 7 Konu Anlatımı 2 video sürümünde anlatıldığı üzere, uzun yıllar başbakanlık yapan İsmet İnönü, Atatürk ile ekonomik politikalar, Nyon Konferansı ve Hatay meselesi gibi konularda yaşanan fikir ayrılıkları sonrasında 25 Ekim 1937'de görevinden istifa etmiştir [1, 2]. İktisat Bakanı Celal Bayar, 1 Kasım 1937 tarihinde Atatürk döneminin son başbakanı olarak atanmış ve yeni hükûmeti kurmuştur [1]. Kaynaklarda iki lider arasındaki özel mektuplaşmaların ve özel Çankaya görüşmelerinin tüm ses kayıtları kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 7 Konu Anlatımı 2](https://www.youtube.com/watch?v=Rv7dVXNQ12E)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap, [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 7 Konu Anlatımı 2](https://www.youtube.com/watch?v=Rv7dVXNQ12E)
 
-### 1937 yılında Dersim bölgesinde patlak veren isyanın gelişimi, Seyit Rıza'nın ültimatomu ve askeri harekatın sonuçları kaynaklarda nasıl anlatılmaktadır?
+### Atatürk döneminde kadınlara seçme ve seçilme hakkının verilmesiyle ilgili yasal düzenleme ne zaman yapılmış ve 1935 seçimlerinde kaç kadın milletvekili meclise girmiştir?
 
-Ünite 7 Konu Anlatımı 2 video dersinde aktarıldığı üzere 1937 yılı Mart ayında karakol baskınları ve telefon kablolarının kesilmesiyle başlayan olaylar sırasında Seyit Rıza ve aşiret liderleri karakol ve köprü yapılmaması yönünde ültimatom göndermişlerdir [1]. 3 Mayıs 1937'de uçakların da kullanıldığı askeri harekat başlatılmış, 10 Eylül 1937'de Seyit Rıza'nın teslim olmasıyla isyan son bulmuştur [1]. Yargılamalar sonucunda Seyit Rıza dahil 11 kişi idama, 35 kişi ise ağır hapis cezasına mahkum edilmiştir [1]. Ancak mahkeme duruşma tutanaklarının tam metinleri kaynaklarda kapsanmamaktadır.
+Kitap ve Ünite 7 Konu Anlatımı 2 video dersine göre, 5 Aralık 1934 tarihinde Anayasa'da yapılan değişiklikle kadınlara milletvekili seçme ve seçilme hakkı tanınmıştır [1]. 8 Şubat 1935 tarihinde gerçekleştirilen genel seçimlerde 18 kadın milletvekili parlamentoya girerek TBMM'de görev almaya başlamıştır [1]. Kaynaklarda 1935 seçimlerinde oy kullanan tüm kadın seçmenlerin illere göre toplam sayısal dökümü kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 7 Konu Anlatımı 2](https://www.youtube.com/watch?v=Rv7dVXNQ12E)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 
-### Atatürk'ün 1936 ve 1937 yıllarındaki TBMM açılış konuşmalarında toprak reformu ve büyük çiftlik arazileri hakkındaki tutumu nasıl değişip şekillenmiştir?
+### Atatürk döneminde yürütülen toprak reformu çalışmaları ve bu kapsamda dağıtılan arazilerin istatistiki verileri kaynaklarda nasıl yer almaktadır?
 
-Ünite 7 Konu Anlatımı 2 video sürümünde açıklandığı üzere Atatürk, 1 Kasım 1936 meclis açılış konuşmasında her çiftçinin geçineceği toprağa sahip olması gerektiğini belirtmiş fakat büyük toprak sahiplerinin durumuna değinmemiştir [1]. Tam bir yıl sonraki 1 Kasım 1937 konuşmasında ise topraksız çiftçi bırakılmamasını, çiftçi ailesini geçindiren toprağın bölünemez nitelik kazanmasını ve büyük çiftlik arazilerinin nüfus yoğunluğu ile verime göre sınırlandırılmasını istemiştir [1]. Ancak bu konuşmaların ardından meclise sunulan kanun tasarılarının tam hukuki metinleri kaynaklarda kapsanmamaktadır.
+Kitap ve Ünite 7 Konu Anlatımı 2 ders kaynağında belirtildiği gibi, Atatürk döneminde tarımı geliştirme ve topraksız köylüyü mülk sahibi yapma amacıyla aşar vergisi kaldırılmış ve devlet arazileri dağıtılmıştır [1, 2]. 1923-1933 yılları arasında 22.233 aileye 731.450 dönüm arazi verilirken, 1.287 aileye de 346.076 dönüm arazi istimlak edilerek 20 yıl taksitle dağıtılmıştır [1, 2]. Ancak kaynaklarda dağıtılan arazilerin il bazında tek tek parsel numaraları ve kadastro haritaları kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 7 Konu Anlatımı 2](https://www.youtube.com/watch?v=Rv7dVXNQ12E)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap, [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 7 Konu Anlatımı 2](https://www.youtube.com/watch?v=Rv7dVXNQ12E)
 
-### Cumhuriyet'in ilk yıllarında Türk iktisadının temelini oluşturan tarım ve köy kalkınması doğrultusunda köylüye arazi dağıtımı hakkında ne tür veriler bulunmaktadır?
+### Cumhuriyet Halk Fırkası'nın II. Kurultayı ne zaman toplanmıştır ve bu kurultayda öne çıkan tarihi olay nedir?
 
-Ünite 7 Konu Anlatımı 2 video sürümüne göre bu dönemde aşar vergisi kaldırılmış, Ziraat Bankası sermayesi artırılmış ve göçmenler ile topraksız çiftçilere devlet arazisi dağıtılmıştır [1]. 1923-1933 yılları arasında 22 bin 233 aileye 731 bin 450 dönüm devlet arazisi verilmiş, ayrıca bedeli 20 yılda ödenmek üzere istimlak edilen araziler dağıtılmıştır [1]. Dağıtılan devlet arazilerinin illere göre tam coğrafi dökümü ve harita verileri ise kaynaklarda kapsanmamaktadır.
+Kitap ve Ünite 7 Konu Anlatımı 2 dersinde açıklandığı gibi, Cumhuriyet Halk Fırkası'nın II. Büyük Kurultayı 15-23 Ekim 1927 tarihleri arasında gerçekleşmiştir [1]. Kurultaya damgasını vuran ana olay, Mustafa Kemal Paşa'nın 1919-1927 yılları arasındaki Millî Mücadele ve inkılap tarihini anlatan Büyük Nutuk eserini kürsüden okumasıdır [1]. Kaynaklarda kurultayı izleyen tüm yabancı gazeteci ve diplomatların isim listesi kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 7 Konu Anlatımı 2](https://www.youtube.com/watch?v=Rv7dVXNQ12E)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 
-### Doğu ve Güneydoğu Anadolu'da feodal yapının ve bölgesel isyanların giderilmesine yönelik hazırlanan raporlar ve kurulan Birinci Genel Müfettişlik hakkında ne söylenebilir?
+### Cumhuriyet döneminde kurulan Birinci Genel Müfettişlik teşkilatının merkezi ve ilk görevli müfettişi kimdir?
 
-Ünite 7 Konu Anlatımı 2 dersine göre İçişleri Bakanlığı müfettişlerinden Hamdi Bey, Şükrü Kaya, İbrahim Tali Öngören ve Hüsrev Gerede feodal yapının ve bölgesel isyanların giderilmesine dair kapsamlı raporlar hazırlamıştır [1]. Bu raporlar doğrultusunda Birinci Genel Müfettişlik kurularak başına İbrahim Tali Öngören getirilmiş, bölgeye yollar ve köprüler yapılarak askeri tahkimat artırılmıştır [1]. Hazırlanan raporların ve genel müfettişlik kararnamelerinin arşiv dökümünün tamamı ise kaynaklarda kapsanmamaktadır.
+Kitap ve Ünite 7 Konu Anlatımı 2 kaynaklarında ifade edildiği üzere, Doğu Anadolu bölgesinde devlet otoritesini, huzur ve güvenliği sağlamak amacıyla ilki merkezi Diyarbakır olmak üzere Birinci Genel Müfettişlik teşkilatı kurulmuştur [1]. Bu müfettişlik görevine ilk olarak İbrahim Tali Öngören atanmıştır [1]. Kaynaklarda Genel Müfettişlik makamının yıllık personel maaş bütçesi ve bina kira giderleri kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 7 Konu Anlatımı 2](https://www.youtube.com/watch?v=Rv7dVXNQ12E)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 
-### Mustafa Kemal Atatürk ile İsmet İnönü arasında 1930'lu yıllarda yaşanan temel fikir ayrılıkları nelerdir ve İnönü'nün istifası süreci nasıl gelişmiştir?
+### Menemen Olayı ne zaman gerçekleşmiştir ve Cumhuriyet rejimi açısından siyasi anlamı nasıl değerlendirilmektedir?
 
-Ünite 7 Konu Anlatımı 2 kaynağına göre ikili arasında Serbest Fırka süreci, Nyon Konferansı metninin kabulü, Bomonti ve Gazi Orman Çiftliği bira fabrikaları anlaşmazlığı, İngilizlerin dizbağı nişanı haberi ve Hatay sorunu konularında derin fikir ayrılıkları yaşanmıştır. Bu tartışmalar sonucunda 20 Eylül 1937 tarihinde İsmet İnönü başbakanlıktan istifa etmiş ve yerine Celal Bayar atanmıştır [1]. Ancak iki liderin başbakanlık devir teslim törenindeki şahsi görüşme notları kaynaklarda kapsanmamaktadır.
+Kitap ve Ünite 7 Konu Anlatımı 1 sürümlerinde aktarıldığı üzere, 23 Aralık 1930 tarihinde Menemen'de mürteci gruptan asilerin Asteğmen Mustafa Fehmi Kubilay ile bekçiler Hasan ve Şevki'yi şehit etmesiyle Menemen Olayı patlak vermiştir [1]. Bölgede sıkıyönetim ilan edilerek General Mustafa Muğlalı başkanlığındaki askerî mahkemede yargılamalar yapılmış, olay siyasi rejimin henüz çok partili hayata hazır olmadığını gösteren bir veri olarak kabul edilmiştir [1]. Kaynaklarda asilerin silah temin ettiği tüm dış kaynakların ayrıntılı envanteri kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 7 Konu Anlatımı 2](https://www.youtube.com/watch?v=Rv7dVXNQ12E)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 
-### Serbest Cumhuriyet Fırkası Genel Başkanı Ali Fethi Okyar'ın hükümete yönelttiği temel ekonomik eleştiriler ve partinin kapanış süreci nasıl gerçekleşmiştir?
+### Mustafa Kemal Paşa'nın 1923 yılında ilan ettiği 'Dokuz Umde' bildirisinin siyasi niteliği ve Türk iç politikasındaki yeri nedir?
 
-Ünite 7 Konu Anlatımı 1 dersinde ifade edildiği gibi Fethi Okyar, demiryolu yapımının tek bir kuşağa yüklenmesi, aşırı vergi uygulamaları, Türk parasının değer kaybı ve yabancı sermayenin gelememesi konularında hükümeti sert bir şekilde eleştirmiştir [1]. 1930 yerel seçimleri sürecinde yaşanan gerginlikler ve siyasi tartışmalar üzerine Fethi Bey, Gazi Hazretleri ile siyasi sahada karşı karşıya gelmemek adına 17 Kasım 1930'da dilekçe vererek partisini feshetmiştir. Serbest Cumhuriyet Fırkası'nın kazandığı 22 belediyedeki tüm belediye başkanlarının isim listesi ise kaynaklarda kapsanmamaktadır.
+Kitap ve Ünite 7 Konu Anlatımı 1 ders kaynağında belirtildiği gibi, Mustafa Kemal Paşa 8 Nisan 1923 tarihinde Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti Başkanı sıfatıyla Dokuz Umde ilkesini ilan etmiştir [1]. Bu bildiri, yeni kurulacak devletin temellerini açıklayan ve Müdafaa-i Hukuk Grubu'nun seçime girerken kullandığı resmi seçim beyannamesidir [1]. Kaynaklarda Dokuz Umde'nin hazırlanması aşamasındaki ilk taslak metinlerinin karşılaştırmalı dökümü kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 7 Konu Anlatımı 1](https://www.youtube.com/watch?v=jGZgbOz94ts)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 
-### Serbest Cumhuriyet Fırkası'nın kurulma fikir süreci, Mustafa Kemal Paşa'nın Ali Fethi Bey'e telkin ettiği temel ilkeler ve partiye güven kazandırmak için atılan adımlar nelerdir?
+### Serbest Cumhuriyet Fırkası'nın kurulma amaçları, Mustafa Kemal Paşa'nın bu süreçteki tutumu ve partinin feshine yol açan gelişmeler nelerdir?
 
-Ünite 7 Konu Anlatımı 1 video sürümünde anlatıldığı üzere Mustafa Kemal Paşa, 1929 Ekonomik Bunalımı ve hükümet icraatlarını denetleyecek ikinci bir partinin gerekliliği doğrultusunda Ali Fethi Bey'e yeni bir parti kurmasını önermiştir [1]. Mustafa Kemal Paşa yeni partinin laiklik ilkesine bağlı kalmasını ve halk arasında kavgaya yol açmamasını isterken; partiye güven vermek için Nuri Conker, Tahsin Uzer ve kız kardeşi Makbule Atadan gibi isimlerin bu partide görev almasını sağlamıştır [1]. Ancak Fethi Okyar ile Mustafa Kemal Paşa arasındaki Yalova görüşmelerinin gizli zabıtlarının tamamı kaynaklarda kapsanmamaktadır.
+Kitap ve Ünite 7 Konu Anlatımı 1 video kaynağına göre, 1929 Dünya Ekonomik Bunalımı sonrası hükûmeti denetlemek ve iktisadi alternatifler sunmak amacıyla Ali Fethi Okyar liderliğinde 12 Ağustos 1930'da Serbest Cumhuriyet Fırkası kurulmıştır [1, 2]. Mustafa Kemal Paşa her iki partiye karşı tarafsız kalacağını belirtse de 1930 yerel seçimlerinde yaşanan yolsuzluk iddiaları, İzmir mitingi olayları ve siyasi gerilimler üzerine Fethi Bey 17 Kasım 1930'da partisini feshetmiştir [1, 2]. Kaynaklarda yerel seçimlerde oy kullanılan tüm sandıkların ilçe bazlı sayım dökümleri kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 7 Konu Anlatımı 1](https://www.youtube.com/watch?v=jGZgbOz94ts)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap, [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 7 Konu Anlatımı 1](https://www.youtube.com/watch?v=jGZgbOz94ts)
 
-### Terakkiperver Cumhuriyet Fırkası mecliste ne kadar süre faaliyet göstermiş ve partinin kapatılma gerekçesi kaynaklarda nasıl ifade edilmiştir?
+### Terakkiperver Cumhuriyet Fırkası'nın kapatılma gerekçesi ve bu süreçte uygulanan yasal düzenlemeler nelerdir?
 
-Ünite 7 Konu Anlatımı 1 dersine göre Terakkiperver Cumhuriyet Fırkası, mecliste yaklaşık altı buçuk ay faaliyet göstermiştir [1]. Şeyh Sait İsyanı'nın patlak vermesi ve kurulan İstiklal Mahkemesi'nde isyan ile parti arasında irtibat bulunduğunun tespit edildiği gerekçesiyle parti 5 Haziran 1925 tarihinde kapatılmıştır [1]. Kapatılmanın ardından milletvekillerinin vekilliklerinin 1927 yılına kadar devam ettiği belirtilmekle birlikte, İstiklal Mahkemesi dava tutanaklarının tamamı kaynaklarda kapsanmamaktadır.
+Kitap ve Ünite 7 Konu Anlatımı 1 ders kaynağında ifade edildiği gibi, 13 Şubat 1925'te patlak veren Şeyh Sait İsyanı sonrasında hükûmet Takrir-i Sükûn Kanunu'nu kabul etmiş ve İstiklal Mahkemeleri kurulmuştur [1]. İstiklal Mahkemesi'nde yapılan soruşturmalarda muhalefet partisi ile isyan arasında irtibat olduğunun tespit edildiği gerekçesiyle Terakkiperver Cumhuriyet Fırkası 5 Haziran 1925 tarihinde kapatılmıştır [1, 2]. Kaynaklarda İstiklal Mahkemesi tutanaklarının tamamı ve yargılanan sanıkların günlük sorgu dökümleri kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 7 Konu Anlatımı 1](https://www.youtube.com/watch?v=jGZgbOz94ts)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap, [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 7 Konu Anlatımı 1](https://www.youtube.com/watch?v=jGZgbOz94ts)
 
-### Terakkiperver Cumhuriyet Fırkası'nın kurucuları kimlerdir ve parti programındaki 6. madde ile ekonomi anlayışı kaynaklarda nasıl açıklanmaktadır?
+### Terakkiperver Cumhuriyet Fırkası'nın kurulmasına zemin hazırlayan askeri-siyasi gelişmeler nelerdir ve parti programında öne çıkan temel ilkeler nasıl özetlenmektedir?
 
-Ünite 7 Konu Anlatımı 1 video sürümünde belirtildiği üzere Terakkiperver Cumhuriyet Fırkası, 17 Kasım 1924'te Kazım Karabekir, Ali Fuat Paşa, Adnan Adıvar ve Rauf Orbay gibi isimler tarafından kurulmuştur [1]. Parti programının 6. maddesinde dini inançlara ve düşüncelere saygılı olunduğu vurgulanmış, iktisadi alanda ise serbest ekonomi (liberalizm), tek dereceli seçim sistemi ve yabancı sermayenin teşviki savunulmuştur [1]. Ancak parti tüzüğünün diğer maddelerinin tam metin dökümü kaynaklarda kapsanmamaktadır.
+Kitap ve Ünite 7 Konu Anlatımı 1 video sürümünde açıklandığı üzere, 26 Ekim 1924'te Kâzım Karabekir ve ardından Ali Fuat Cebesoy'un ordu komutanlığından istifa etmeleri mecliste siyasi bir hareketlenme başlatmıştır [1, 2]. Rauf Orbay, Refet Bele ve Adnan Adıvar'ın Halk Fırkası'ndan istifasıyla 17 Kasım 1924'te kurulan Terakkiperver Cumhuriyet Fırkası, programının 6. maddesinde dinî inançlara saygılı olduğunu ilan etmiş; serbest ekonomi, tek dereceli seçim ve yabancı sermayenin teşvik edilmesi ilkelerini benimsemiştir [2]. Ancak kaynaklarda partiye katılan tüm milletvekillerinin oy dağılımları ve şahsi mal varlığı dökümleri kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 7 Konu Anlatımı 1](https://www.youtube.com/watch?v=jGZgbOz94ts)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap, [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 7 Konu Anlatımı 1](https://www.youtube.com/watch?v=jGZgbOz94ts)
 
 ## 8. Bölüm: Atatürk Dönemi Türk Dış Politikası (1923-1938)
 
-### 1930'lu yıllarda uluslararası alanda beliren 'revizyonist' ve 'anti-revizyonist' bloklaşma karşısında Türkiye nasıl bir dış politika çizgisi benimsemiştir?
+### Atatürk Dönemi Türk dış politikasının temel ilkeleri nelerdir ve 'millî dış politika' kavramı kaynaklarda nasıl tanımlanmaktadır?
 
-Ünite 8 Konu Anlatımı 2 video sürümünde aktarıldığı üzere, 1929 Dünya Ekonomik Bunalımı sonrasında Almanya, İtalya ve Japonya mevcut statükoyu değiştirmek isteyen revizyonist bloğu oluştururken galip devletler anti-revizyonist grupta yer almıştır [1]. Türkiye, güçlükle elde ettiği kazanımları korumak, dünya barışını savunmak ve müttefiki Sovyet Rusya'nın tutumu doğrultusunda statükoyu koruyan anti-revizyonist gruba yönelmiştir [1]. Bu yöneliş Türkiye'nin uluslararası barış iş birliğini güçlendirerek Milletler Cemiyeti'ne katılmasına zemin hazırlamıştır [1]. Kaynaklarda revizyonist devletlerin ürettiği silah ve ordu sayılarına dair detaylar kapsanmamaktadır [1].
+Kitap ve Ünite 8 Konu Anlatımı 1 video sürümünde belirtildiği üzere, Atatürk Dönemi dış politikasının temel ilkeleri millîlik, bağımsızlık, gerçekçilik, barışçılık (yurtta sulh, cihanda sulh), akılcılık, çağdaşlaşmacılık, güvenlikçilik ve ittifakçılıktır [1]. Atatürk, Türk milletinin menfaatlerini her şeyin üzerinde tutarak yürüttüğü millî dış politikayı 'millî siyaset' olarak ifade etmiştir [1]. Dış politika ideolojik dogmalardan uzak, aklı ve bilimi merkez alan bir yapıda yürütülmüştür [1]. Ancak kaynaklarda dış işlerinde görev alan tüm diplomat kadrolarının kişisel sicil kayıtları kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 8 Konu Anlatımı 2](https://www.youtube.com/watch?v=IbFZMkLBF3U)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 
-### 20 Temmuz 1936 tarihinde imzalanan Montrö Boğazlar Sözleşmesi'nin Türkiye'ye sağladığı temel askeri ve hukuki kazanımlar nelerdir?
+### Atatürk Dönemi'nde Türkiye'ye resmi ziyarette bulunan ilk devlet başkanı kimdir ve bu ziyaret sırasında hangi antlaşma imzalanmıştır?
 
-Ünite 8 Konu Anlatımı 2 dersinde ifade edildiği gibi, Montrö Sözleşmesi ile uluslararası Boğazlar Komisyonu ve askersizleştirme hükümleri kaldırılmış, Türkiye'ye Boğazları askerileştirme hakkı tanınmıştır [1]. Ticaret gemilerine tam serbestlik verilirken Karadeniz'e kıyısı olmayan devletlerin savaş gemilerine tonaj ve süre kısıtlamaları getirilmiştir [1]. Sözleşme Boğazlar üzerinde tam Türk egemenliğini sağlamış ve günümüzde de yürürlükte kalmaya devam etmektedir [1]. Kaynaklarda sözleşmenin 20 yıllık süresi boyunca ödenen kılavuzluk ücretlerinin dökümü kapsanmamaktadır [1].
+Kitap sürümü ile Ünite 8 Konu Anlatımı 1 video kaynağında aktarıldığı üzere, Ankara'yı ve yeni Türkiye Cumhuriyeti'ni ziyaret eden ilk devlet başkanı Afgan Kralı Amanullah Han'dır [1]. Amanullah Han'ın ziyareti sırasında 25 Mayıs 1928 tarihinde Ankara'da Türk-Afgan Dostluk ve İşbirliği Antlaşması imzalanmıştır [1]. Afganistan, Atatürk'ün devlet ve toplum hayatındaki çağdaşlaşma inkılaplarını örnek alarak ülkesinde uygulamaya çalışmıştır [1]. Kaynaklarda Kral Amanullah Han'ın Ankara ziyareti sırasındaki konvoy ve güzergâh detayları kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 8 Konu Anlatımı 2](https://www.youtube.com/watch?v=IbFZMkLBF3U)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 
-### 9 Şubat 1934 tarihinde imzalanan Balkan Antantı'na hangi devletler katılmış, hangi devletler antantın dışında kalmayı tercih etmiştir?
+### Balkan Antantı hangi tarihte ve hangi devletlerin katılımıyla imzalanmıştır, Yunanistan eski Başbakanı Venizelos Atatürk'ü neden Nobel Barış Ödülü'ne aday göstermiştir?
 
-Ünite 8 Konu Anlatımı 2 dersine göre Balkan Antantı, Türkiye, Yunanistan, Romanya ve Yugoslavya arasında Atina'da imzalanmıştır [1]. Antantı imzalayan devletler sınırlarını karşılıklı garanti etmiş ve birbirlerinden habersiz siyasi bir yükümlülük altına girmemeyi taahhüt etmişlerdir [1]. Arnavutluk ile İtalya ve Almanya desteğindeki revizyonist Bulgaristan ise bu ittifak yapısının dışında kalmıştır. Kaynaklarda antantın onaylandığı TBMM oturumunun tam tutanakları kapsanmamaktadır [1].
+Kitap ve Ünite 8 Konu Anlatımı 2 kaynaklarında ifade edildiği gibi, Türkiye ile Yunanistan arasında 14 Eylül 1933'te Samimi Antlaşma Paktı imzalanmış ve Venizelos 12 Ocak 1934'te Atatürk'ü Nobel Barış Ödülü'ne aday göstermiştir [1, 2]. Ardından 9 Şubat 1934'te Türkiye, Yunanistan, Romanya ve Yugoslavya arasında sınırlar karşılıklı garanti altına alınarak Balkan Antantı kurulmuştur [1, 2]. Bulgaristan ise revizyonist emelleri nedeniyle antanta katılmayı reddetmiştir [2, 1]. Kaynaklarda Nobel Komitesi'ne gönderilen mektubun tüm Fransızca orijinal metni dökümü kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 8 Konu Anlatımı 2](https://www.youtube.com/watch?v=IbFZMkLBF3U)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap, [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 8 Konu Anlatımı 2](https://www.youtube.com/watch?v=IbFZMkLBF3U)
 
-### Atatürk dönemi Türk dış politikasının genel ruhunu yansıtan temel ilkeler ve bu dönemin genel hedefleri kaynaklarda nasıl özetlenmektedir?
+### Hatay (İskenderun Sancağı) Meselesi Atatürk Dönemi'nde nasıl gelişmiş ve Hatay Devleti ne zaman kurulmuştur?
 
-Ünite 8 Konu Anlatımı 1 ve 2 videolarında açıklandığı üzere, Atatürk dönemi dış politikası 'Yurtta sulh, cihanda sulh' ilkesi doğrultusunda tam bağımsızlık, barışçılık ve uluslararası hukuka saygı esaslarına dayanır. Türkiye, bölgesinde ve dünyada kolektif güvenliği tesis etmek amacıyla Balkan Antantı ve Milletler Cemiyeti gibi barış odaklı adımlar atmıştır [1]. Diplomatik müzakerelerle kazanımlar elde edilmiş, Sevr Planı tamamen tarihe gömülmüştür [1, 2]. Kaynaklarda dönemin Dışişleri Bakanlığı teşkilat şeması ve personel sayısı kapsanmamaktadır [2].
+Kitap ve Ünite 8 Konu Anlatımı 2 video dersine göre Fransa, 1936'da Suriye üzerindeki mandasını kaldırırken Hatay'ı Suriye'ye devretmiş, Türkiye bu duruma sert tepki göstererek konuyu Milletler Cemiyeti'ne taşımıştır [1]. Atatürk'ün 'Hatay benim şahsi davamdır' kararlılığı ve diplomasisi sonucunda 2 Eylül 1938'de Hatay Devleti kurulmuş ve Cumhurbaşkanlığına Tayfur Sökmen seçilmiştir [1]. Hatay Millet Meclisi 23 Haziran 1939'da Türkiye'ye katılma kararı almış ve 7 Temmuz 1939'da 3711 sayılı kanunla süreç tamamlanmıştır [1]. Kaynaklarda Hatay Millet Meclisi ilk oylamasına katılan milletvekillerinin tamamının isim listesi kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 8 Konu Anlatımı 2](https://www.youtube.com/watch?v=IbFZMkLBF3U), [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 8 Konu Anlatımı 1](https://www.youtube.com/watch?v=wzVR8qsvoOM)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 
-### Balkan Antantı'nın kurulmasına giden süreçte Türkiye ile Yunanistan arasındaki diplomatik yakınlaşma ve Eleftherios Venizelos'un tarihi teklifi nedir?
+### Kellogg-Briand Paktı ne zaman ve hangi amaçla kurulmuştur, Türkiye bu pakta ne zaman katılmıştır?
 
-Ünite 8 Konu Anlatımı 2 video kaynağında belirtildiği üzere, 1930 yılında başlayan Türk-Yunan yakınlaşması Balkan Konferanslarına ve 14 Eylül 1933 dostluk antlaşmasına zemin hazırlamıştır [1]. Eski Yunanistan Başbakanı Venizelos, dört yıl savaşan iki ülkenin barış antlaşması imzalamasını gerekçe göstererek 12 Ocak 1934'te Mustafa Kemal Atatürk'ü Nobel Barış Ödülü'ne aday göstermiştir [1]. İki ülke sınırlarını karşılıklı garanti altına alarak Balkanlarda barış ortamı oluşturmuştur [1]. Kaynaklarda Venizelos'un Nobel komitesine yazdığı adaylık mektubunun tam metni kapsanmamaktadır [1].
+Kitap kaynağında ve Ünite 8 Konu Anlatımı 1 dersinde aktarıldığı üzere Kellogg-Briand Paktı, ABD ve Fransa öncülüğünde 27 Ağustos 1928'de Paris'te imzalanarak savunma haricindeki savaşları kanun dışı saymayı hedeflemiştir [1, 2]. Türkiye, barışçı dış politikası doğrultusunda hiçbir çekince koymadan pakta dahil edilmiş ve antlaşma 19 Ocak 1929'da TBMM tarafından onaylanmıştır [2, 1]. Pakta 1929 yılında Litvinov Protokolü ile Sovyetler Birliği de katılmıştır [2]. Kaynaklarda paktın Fransa parlamentosundaki onay tartışmalarının ayrıntılı tutanakları kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 8 Konu Anlatımı 2](https://www.youtube.com/watch?v=IbFZMkLBF3U)
+**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 8 Konu Anlatımı 1](https://www.youtube.com/watch?v=wzVR8qsvoOM), ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 
-### Lozan sonrasında Türkiye ile Amerika Birleşik Devletleri arasındaki diplomatik ilişkilerin gelişimi ve ABD Kongresi'nin tutumu nasıl şekillenmiştir?
+### Lozan Barış Konferansı sonrasında Türkiye ile ABD arasındaki diplomatik ve ekonomik ilişkiler nasıl seyretmiş, 1923 Genel Antlaşması neden onaylanamamıştır?
 
-Ünite 8 Konu Anlatımı 1 dersinde ifade edildiği üzere, ABD ile 6 Ağustos 1923'te genel bir antlaşma imzalanmasına karşın Ermeni lobisi ve misyonerlerin baskısıyla ABD Kongresi antlaşmayı onaylamayarak reddetmiştir [1]. Buna karşın ekonomik ve ticari yakınlaşmayı sağlamak amacıyla 17 Şubat 1927'de iki ülke arasında Mektup Nota belgesi imzalanmış ve elçilikler karşılıklı olarak açılmıştır [1]. 1931 yılında Türkiye'nin afyon işleme fabrikalarını kapatmasıyla iki ülke arasındaki ticari gerilimler de giderilmiştir [1]. Kaynaklarda iki ülke arasındaki tüm ithalat ve ihracat rakamlarının dökümü kapsanmamaktadır [1].
+Kitap sürümü ile Ünite 8 Konu Anlatımı 1 video dersine göre, ABD Lozan'a gözlemci katılmış, 6 Ağustos 1923'te Türkiye ile bir Genel Antlaşma imzalamıştır [1, 2]. Ancak ABD'deki Ermeni lobisi ve misyonerlerin kamuoyu baskısı nedeniyle antlaşma ABD Kongresi'nde gerekli üçte iki çoğunluğu sağlayamayarak reddedilmiştir [1, 2]. İlişkiler 17 Şubat 1927'de imzalanan Mektup-Nota belgesi ve Joseph C. Grew'ün Ankara'ya büyükelçi atanmasıyla düzelme yoluna girmiştir [2, 1]. Kaynaklarda ABD Kongresi'ndeki reddetme oylamasında oy kullanan senatörlerin tam isim dökümü kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 8 Konu Anlatımı 1](https://www.youtube.com/watch?v=wzVR8qsvoOM)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap, [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 8 Konu Anlatımı 1](https://www.youtube.com/watch?v=wzVR8qsvoOM)
 
-### Montrö Boğazlar Sözleşmesi'nin toplanmasını gerekli kılan uluslararası güvenlik krizleri ve Türkiye'nin diplomatik girişimleri nelerdir?
+### Lozan sonrasında Türkiye ile İngiltere arasında yaşanan Musul Meselesi'nin Haliç Konferansı ve Milletler Cemiyeti süreçleri nasıl gelişmiş, sorun nasıl çözülmüştür?
 
-Ünite 8 Konu Anlatımı 2 video sürümünde anlatıldığı üzere, Almanya'nın Ren bölgesini silahlandırması, İtalya'nın Habeşistan'ı işgali ve Japonya'nın cemiyetten ayrılması Boğazlar Sözleşmesi'ni güvenlik riski haline getirmiştir [1]. Türkiye 11 Nisan 1936'da yayımladığı nota ile Boğazların silahtan arındırılması ve uluslararası komisyon hükümlerinin değiştirilmesini talep etmiştir [1]. İtalya dışındaki taraf ülkelerin olumlu yanıt vermesi üzerine 22 Haziran 1936'da Montrö Konferansı toplanmıştır [1]. Kaynaklarda Türkiye'nin sunduğu 13 maddelik tezin tüm hukuki maddelerinin metinleri kapsanmamaktadır [1].
+Kitap ve Ünite 8 Konu Anlatımı 1 video kaynaklarına göre, Musul sorunu Lozan'da çözülemeyince 19 Mayıs - 5 Haziran 1924 tarihleri arasında İstanbul'da Haliç Konferansı toplanmış, Ali Fethi Okyar ile Sir Percy Cox arasındaki görüşmelerden sonuç alınamamıştır [1, 2]. Milletler Cemiyeti'nin oluşturduğu Kont Teleki başkanlığındaki Üçlü Komisyon raporu doğrultusunda ve Şeyh Sait İsyanı'nın yarattığı olumsuz ortamda Brüksel Hattı kararı benimsenmiştir [1, 2]. Türkiye 5 Haziran 1926 Ankara Antlaşması ile Musul'u Irak'a bırakmak zorunda kalmış, karşılığında 25 yıl süreyle Irak petrol gelirlerinin %10'unu almıştır [1, 2]. Kaynaklarda Irak petrol şirketinin tüm hissedar listesi kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 8 Konu Anlatımı 2](https://www.youtube.com/watch?v=IbFZMkLBF3U)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap, [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 8 Konu Anlatımı 1](https://www.youtube.com/watch?v=wzVR8qsvoOM)
 
-### Musul Meselesi'nin Lozan Barış Konferansı'nda ve sonrasındaki ikili görüşmelerde çözülememesi üzerine Milletler Cemiyeti süreci nasıl işlemiştir?
+### Montrö Boğazlar Sözleşmesi (20 Temmuz 1936) hangi koşullar altında toplanmış ve Lozan Boğazlar Sözleşmesi'ne göre hangi temel kısıtlamaları kaldırmıştır?
 
-Ünite 8 Konu Anlatımı 1 video sürümünde belirtildiği üzere, Türkiye ile İngiltere arasındaki Musul Meselesi Lozan'da çözülemeyince Haliç Konferansı'na ve ardından Milletler Cemiyeti'ne taşınmıştır [1]. İngiltere Türk heyetinin bölgede halk oylaması yapılması talebini reddetmiş, Cemiyet tarafından kurulan araştırma komisyonu ise Musul'un Irak'a bırakılması yönünde rapor sunmuştur [1]. Şeyh Sait İsyanı ve dış politikadaki yalnızlık nedeniyle Türkiye yeni bir savaşı göze alamayarak 5 Haziran 1926 Ankara Antlaşması ile Musul'u Irak'a bırakmış, karşılığında 25 yıl süreyle petrol gelirlerinin %10'unu almıştır [1]. Kaynaklarda Irak petrol gelirlerinin Türkiye'ye ödenen toplam parasal miktarı kapsanmamaktadır [1].
+Kitap sürümü ile Ünite 8 Konu Anlatımı 2 video dersinde açıklandığı üzere, Almanya'nın Ren bölgesini silahlandırması ve İtalya'nın Habeşistan'ı işgali üzerine Türkiye 11 Nisan 1936'da nota vererek Boğazlar rejiminin değiştirilmesini istemiştir [1, 2]. 20 Temmuz 1936'da imzalanan Montrö Boğazlar Sözleşmesi ile uluslararası Boğazlar Komisyonu kaldırılmış ve Boğazların askerleştirilmesi sağlanarak tam Türk egemenliği tesis edilmiştir [1, 2]. Karadeniz'e kıyısı olmayan devletlerin savaş gemilerine tonaj ve süre kısıtlaması getirilmiştir [1, 2]. Kaynaklarda Montrö görüşmelerine katılan tüm yabancı askerî uzmanların isim listesi kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 8 Konu Anlatımı 1](https://www.youtube.com/watch?v=wzVR8qsvoOM)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap, [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 8 Konu Anlatımı 2](https://www.youtube.com/watch?v=IbFZMkLBF3U)
 
-### Türkiye'nin Kellogg-Briand Paktı'na katılma süreci ve bu paktın Türk dış politikası açısından önemi nedir?
+### Sâdâbât Paktı ne zaman ve nerede imzalanmıştır, hangi ülkeler bu pakta katılmış ve Suriye neden dışarıda kalmıştır?
 
-Ünite 8 Konu Anlatımı 1 video kaynağına göre, ABD ve Fransa öncülüğünde 1928'de kurulan Kellogg-Briand Paktı, uluslararası sorunların barışçıl yollarla çözümünü hedeflemiştir [1]. Türkiye, benimsediği barışçı dış politika ilkeleri doğrultusunda pakta çekincesiz katılmak istemiş ve TBMM bu katılımı 19 Ocak 1929'da onaylamıştır [1]. Bu pakt İkinci Dünya Savaşı'nın çıkışına kadar varlığını sürdürmüştür [1]. Kaynaklarda pakta imza atan tüm üye ülkelerin temsilcilerinin isim listesi kapsanmamaktadır [1].
+Kitap kaynağında ve Ünite 8 Konu Anlatımı 2 dersinde belirtildiği gibi Sâdâbât Paktı, İtalya'nın Doğu Akdeniz ve Kızıldeniz'deki yayılmacı tehditlerine karşı 8 Temmuz 1937'de Tahran'daki Sâdâbât Sarayı'nda imzalanmıştır [1]. Pakta Türkiye, İran, Irak ve Afganistan katılmıştır [1]. Suriye ise Türkiye ile yaşadığı İskenderun Sancağı (Hatay) sorunu sebebiyle bu paktın dışında kalmıştır [1]. Kaynaklarda Sâdâbât Sarayı'ndaki imza törenine katılan diplomatların mönü dökümleri ve konaklama ayrıntıları kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 8 Konu Anlatımı 1](https://www.youtube.com/watch?v=wzVR8qsvoOM)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 
-### Türkiye'nin Milletler Cemiyeti'ne üye olma süreci ve Atatürk'ün bu konudaki özel şartı nasıl gerçekleşmiştir?
+### Türkiye'nin Milletler Cemiyeti'ne (Cemiyet-i Akvâm) katılım süreci nasıl gerçekleşmiştir ve Atatürk'ün bu konudaki özel isteği nedir?
 
-Ünite 8 Konu Anlatımı 2 dersinde açıklandığı gibi, Musul kararı ve İngiltere'nin cemiyetteki etkisi nedeniyle Türkiye başlangıçta üyeliğe mesafeli yaklaşmış, fakat 1931'de girmeyi prensip olarak kabul etmiştir [1]. Mustafa Kemal Atatürk'ün isteği üzerine Türkiye kendisi doğrudan başvuru yapmamış, İspanya'nın teklifi ve Yunanistan'ın desteğiyle genel kurulun 6 Temmuz 1932'deki kararıyla davet edilmiştir [1]. TBMM'nin kabulü sonrası 18 Temmuz 1932'de 43 üyenin ittifakıyla Türkiye Milletler Cemiyeti'ne resmen üye olmuştur [1]. Kaynaklarda meclis kabul oturumuna katılan milletvekillerinin oylama listesi kapsanmamaktadır [1].
+Kitap ders kitabı ve Ünite 8 Konu Anlatımı 2 video sürümüne göre Türkiye, başlangıçta İngiltere'nin cemiyetteki etkinliği ve Musul'daki taraflı tutumu nedeniyle üyeliğe mesafeli durmuştur [1, 2]. Atatürk'ün isteği üzerine Türkiye kendisi başvuru yapmamış, cemiyetin resmi davetiyle üye olmak istemiştir [2, 1]. İspanya'nın teklifi ve Yunanistan'ın desteğiyle 6 Temmuz 1932'de yapılan davet TBMM tarafından kabul edilmiş ve Türkiye 18 Temmuz 1932'de Milletler Cemiyeti'ne üye olmuştur [1, 2]. Kaynaklarda cemiyet genel kurulundaki tüm üye ülkelerin temsilci isim dökümü kapsanmamaktadır.
 
-**Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 8 Konu Anlatımı 2](https://www.youtube.com/watch?v=IbFZMkLBF3U)
+**Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap, [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 8 Konu Anlatımı 2](https://www.youtube.com/watch?v=IbFZMkLBF3U)
