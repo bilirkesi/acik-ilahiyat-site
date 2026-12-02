@@ -3822,6 +3822,9 @@
     const c = bySlug[slug];
     const f = pastFreq(slug);
     const scope = plan && plan.units[slug] ? new Set(plan.units[slug]) : null;
+    // Sık çıkan cevaplar dersin vize kapsamına göre etiketlenir (plan final olsa bile).
+    const vizeScope = new Set(defaultUnits(c, "vize"));
+    const outOfVize = (a) => !!a.unit && !vizeScope.has(a.unit);
     const mine = new Map(unitStats().filter((u) => u.slug === slug).map((u) => [u.unit, u]));
     // Öncelik: sınavdaki payı yüksek ve senin doğruluğun düşük (ya da hiç çözmediğin) üniteler.
     const known = f.units.filter((u) => u.unit && (!scope || scope.has(u.unit)));
@@ -3842,7 +3845,7 @@
         ${u.unit ? `<div class="weak-actions"><a class="btn sm-mini" href="#/karisik?ders=${slug}&unite=${u.unit}&mod=alistirma">Test</a>${u.unit <= c.chapters.length ? `<a class="btn ghost sm-mini" href="#/course/${slug}/chapter/${u.unit}">Konu</a>` : ""}</div>` : ""}
       </li>`;
     }).join("");
-    const ansRow = (a) => `<li><a href="${esc(a.href)}">${esc(a.text)}</a> <span class="muted small">${a.years.size} yıl${a.n > a.years.size ? ` · ${a.n} soru` : ""}${a.unit ? ` · Ünite ${a.unit}` : ""}</span></li>`;
+    const ansRow = (a) => `<li${outOfVize(a) ? ` class="out"` : ""}><a href="${esc(a.href)}">${esc(a.text)}</a> <span class="muted small">${a.years.size} yıl${a.n > a.years.size ? ` · ${a.n} soru` : ""}${a.unit ? ` · Ünite ${a.unit}` : ""}</span>${outOfVize(a) ? ` <span class="badge none">Vize kapsamı dışı</span>` : ""}</li>`;
     const conRow = (k) => `<li><a href="#/course/${slug}/chapter/${k.n}">${esc(k.term)}</a> <span class="muted small">${k.years} yıl · ${k.q} soru · ${k.n}. bölüm</span> <a class="small" href="#/kavram?ders=${slug}&bolum=${k.n}&calis=1">desteyle çalış</a></li>`;
     const chips = withPast.map((x) => `<a class="chip${x.slug === slug ? " active" : ""}" href="#/sikcikan?ders=${x.slug}">${esc(x.subject)}</a>`).join("");
     return `${head}<h1>Sık çıkan konular</h1>
@@ -3856,7 +3859,7 @@
       ${frozenForecastHtml(slug)}
       ${forecastCard(slug)}
       <h2>Birden çok yıl sorulan konular</h2>
-      ${f.frequent.length ? `<p class="muted">Aşağıdakiler en az iki farklı yılın vizesinde doğru cevap olarak çıktı. Dokununca sorunun çözümü açılır.</p>
+      ${f.frequent.length ? `<p class="muted">Aşağıdakiler en az iki farklı yılın vizesinde doğru cevap olarak çıktı. Dokununca sorunun çözümü açılır.${f.frequent.some(outOfVize) ? " Vize kapsamı dışındaki ünitelerden gelenler etiketlidir; vize için öncelik değildir." : ""}</p>
         <ol class="freq-answers">${f.frequent.slice(0, 20).map(ansRow).join("")}</ol>
         ${f.frequent.length > 20 ? `<details><summary>${f.frequent.length - 20} konu daha</summary><ol class="freq-answers" start="21">${f.frequent.slice(20).map(ansRow).join("")}</ol></details>` : ""}
         <div class="btn-row"><a class="btn" href="#/karisik?ders=${slug}&havuz=sik&mod=alistirma">Bu konulardan test çöz</a></div>`
