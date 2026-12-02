@@ -123,6 +123,8 @@ w("### Çıkmış soru dağılımı (ünite bazında)")
 w("")
 w("Aşağıdaki paylar, dersin çıkmış vizelerinde çıkan soruların ünitelere göre dağılımından")
 w("gelir; eşit dağılım değildir. Sınav kapsamı dışındaki üniteler paya katılmaz.")
+w("Kapsam dışı bir üniteden gelen sık çıkan cevap `kapsam dışı` etiketiyle yazılır; vize")
+w("için öncelik değildir.")
 w("")
 for slug in order:
     sc = snapshot_course(slug)
@@ -152,10 +154,12 @@ for slug in order:
         w("Geçmiş vizelerde hiç soru gelmeyen kapsam üniteleri: "
           + ", ".join(f"Ünite {u}" for u in zero) + ".")
         w("")
+    scope = set(sc.get("scope") or [])
     freq = (sc.get("frequent") or [])[:6]
     if freq:
         w("Sık çıkan cevaplar: " + "; ".join(
-            f"{f['text']} ({f.get('years', 0)} yıl, Ünite {f.get('unit')})" for f in freq) + ".")
+            f"{f['text']} ({f.get('years', 0)} yıl, Ünite {f.get('unit')}"
+            f"{', kapsam dışı' if f.get('unit') not in scope else ''})" for f in freq) + ".")
         w("")
     con = (sc.get("concepts") or [])[:6]
     if con:
@@ -252,8 +256,9 @@ w("   dağılımı\" tablolarından al ve eşit dağılım varsayma. Sayıyı ya
 w("   eşit paya düşme. Kapsam ve dayanak ayrı satırlarda ve her etiket yalnız bir kez yazılır:")
 w("   \"Kapsam: Ünite 1, 2, 3, 4\" ve \"Dayanak: 7 oturum, 2021-2025 arası 5 yıl, 86 farklı")
 w("   soru\". \"Dayanak: Kapsam: ... · dayanak: ...\" gibi iç içe veya tekrarlı etiket yazma.")
-w("   İki farklı yılda tekrar sorulan konuları ve en çok beklenen üniteleri göster; üniteye")
-w("   göre filtre koy.")
+w("   Kapsam dışı bir üniteden gelen sık çıkan cevabı \"kapsam dışı\" etiketiyle göster;")
+w("   vize için öncelikli konu gibi sunma. İki farklı yılda tekrar sorulan konuları ve en çok")
+w("   beklenen üniteleri göster; üniteye göre filtre koy.")
 w("5. **Sorular**: ders ve ünite filtresi; çoktan seçmeli soru, anında doğru/yanlış geri")
 w("   bildirimi ve kısa açıklama; 20 soruluk deneme sınavı, geri sayım, sonunda net ve puan")
 w("   (4 yanlış 1 doğruyu götürür). Çıkmış sorular yalnız sayı olarak kalmasın: ayrı bir")

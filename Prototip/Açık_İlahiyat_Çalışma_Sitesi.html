@@ -2372,8 +2372,9 @@
             courseId: c.id,
             courseName: c.name,
             front: item.text,
-            meta: `Ünite ${item.unit} · Sık Çıkan Cevap`,
+            meta: isOutOfVizeScope(c, item.unit) ? `Ünite ${item.unit} · Sık Çıkan Cevap · Kapsam Dışı` : `Ünite ${item.unit} · Sık Çıkan Cevap`,
             back: `${c.name} Ünite ${item.unit} kapsamında ${item.years} farklı yılda sık çıkan doğru cevap.`
+              + (isOutOfVizeScope(c, item.unit) ? ` Bu ünite vize kapsamı dışındadır.` : ``)
           });
         });
       });
@@ -2399,6 +2400,11 @@
       } catch (err) {
         /* Sessizce yoksay */
       }
+    }
+
+    /* Vize kapsamı dışındaki ünitelerden gelen sık çıkan cevaplar "kapsam dışı" etiketi alır. */
+    function isOutOfVizeScope(course, unit) {
+      return course.vizeScopeUnits.indexOf(unit) === -1;
     }
 
     function getCourseById(id) {
@@ -3031,7 +3037,13 @@
         var items = [];
         course.frequentAnswers.forEach(function (a) {
           if (a.years >= minYears && (unitVal === `all` || String(a.unit) === String(unitVal))) {
-            items.push({ label: a.text, years: a.years, unitLabel: `Ünite ${a.unit}`, type: `Sık Çıkan Cevap` });
+            var outOfScope = isOutOfVizeScope(course, a.unit);
+            items.push({
+              label: a.text,
+              years: a.years,
+              unitLabel: `Ünite ${a.unit}${outOfScope ? ` (kapsam dışı)` : ``}`,
+              type: outOfScope ? `Sık Çıkan Cevap · Kapsam Dışı` : `Sık Çıkan Cevap`
+            });
           }
         });
         course.frequentConcepts.forEach(function (k) {
@@ -3827,8 +3839,9 @@
               courseId: c.id,
               courseName: c.name,
               chapterNum: fa.unit <= c.chapterCount ? fa.unit : 1,
-              title: `Sık Çıkan Cevap: ${fa.text} (Ünite ${fa.unit})`,
+              title: `Sık Çıkan Cevap: ${fa.text} (Ünite ${fa.unit}${isOutOfVizeScope(c, fa.unit) ? `, kapsam dışı` : ``})`,
               snippet: `${c.name} Ünite ${fa.unit} kapsamında ${fa.years} farklı yılda doğru cevap olarak öne çıkmıştır.`
+                + (isOutOfVizeScope(c, fa.unit) ? ` Bu ünite vize kapsamı dışındadır.` : ``)
             });
           }
         });

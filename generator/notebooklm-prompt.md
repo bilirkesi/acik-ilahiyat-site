@@ -23,6 +23,8 @@ Proje: **Açık İlahiyat Üniversitesi** (AÖF İlahiyat ön lisans ücretsiz d
 
 Aşağıdaki paylar, dersin çıkmış vizelerinde çıkan soruların ünitelere göre dağılımından
 gelir; eşit dağılım değildir. Sınav kapsamı dışındaki üniteler paya katılmaz.
+Kapsam dışı bir üniteden gelen sık çıkan cevap `kapsam dışı` etiketiyle yazılır; vize
+için öncelik değildir.
 
 #### İslam Mezhepleri Tarihi
 
@@ -58,7 +60,7 @@ Kapsam: Ünite 1, 2, 3, 4 · dayanak: 7 oturum, 2021-2025 arası 5 yıl, 246 far
 
 En çok soru beklenen üniteler: Ünite 4, Ünite 3.
 
-Sık çıkan cevaplar: Eski Türkçe Dönemi (4 yıl, Ünite 2); Köktürk alfabesi (4 yıl, Ünite 2); Japonca ve Latince (4 yıl, Ünite 7); Uygur alfabesi (4 yıl, Ünite 2); İyiler her zaman kazansın isteriz. (4 yıl, Ünite 5); Ali Şir Nevayi (3 yıl, Ünite 2).
+Sık çıkan cevaplar: Eski Türkçe Dönemi (4 yıl, Ünite 2); Köktürk alfabesi (4 yıl, Ünite 2); Japonca ve Latince (4 yıl, Ünite 7, kapsam dışı); Uygur alfabesi (4 yıl, Ünite 2); İyiler her zaman kazansın isteriz. (4 yıl, Ünite 5, kapsam dışı); Ali Şir Nevayi (3 yıl, Ünite 2).
 
 Sık çıkan kavramlar: Yazı Dili (5 yıl, 7. bölüm); Orhun Yazıtları (5 yıl, 2. bölüm); Yüklem (4 yıl, 5. bölüm); Yeni Lisan (4 yıl, 2. bölüm); Ölçünlü Dil (4 yıl, 8. bölüm); Göçüşme (Metatez) (3 yıl, 3. bölüm).
 
@@ -75,7 +77,7 @@ Kapsam: Ünite 1, 2, 3, 4 · dayanak: 7 oturum, 2021-2025 arası 5 yıl, 263 far
 
 En çok soru beklenen üniteler: Ünite 1, Ünite 3.
 
-Sık çıkan cevaplar: Tanzimat Fermanı (4 yıl, Ünite 1); Misak-ı Milli (3 yıl, Ünite 6); Takvîm-i Vekâyi (3 yıl, Ünite 1); 31 Mart Vakası (3 yıl, Ünite 1); Albayrak (3 yıl, Ünite 3); Galiçya Cephesi (3 yıl, Ünite 1).
+Sık çıkan cevaplar: Tanzimat Fermanı (4 yıl, Ünite 1); Misak-ı Milli (3 yıl, Ünite 6, kapsam dışı); Takvîm-i Vekâyi (3 yıl, Ünite 1); 31 Mart Vakası (3 yıl, Ünite 1); Albayrak (3 yıl, Ünite 3); Galiçya Cephesi (3 yıl, Ünite 1).
 
 Sık çıkan kavramlar: Misak-ı Milli (5 yıl, 4. bölüm); Mondros Mütarekesi (5 yıl, 3. bölüm); Sivas Kongresi (5 yıl, 4. bölüm); Tanzimat Fermanı (5 yıl, 1. bölüm); Erzurum Kongresi (5 yıl, 4. bölüm); II. Meşrutiyet (4 yıl, 2. bölüm).
 
@@ -386,8 +388,9 @@ Bölümler ve davranışları:
    eşit paya düşme. Kapsam ve dayanak ayrı satırlarda ve her etiket yalnız bir kez yazılır:
    "Kapsam: Ünite 1, 2, 3, 4" ve "Dayanak: 7 oturum, 2021-2025 arası 5 yıl, 86 farklı
    soru". "Dayanak: Kapsam: ... · dayanak: ..." gibi iç içe veya tekrarlı etiket yazma.
-   İki farklı yılda tekrar sorulan konuları ve en çok beklenen üniteleri göster; üniteye
-   göre filtre koy.
+   Kapsam dışı bir üniteden gelen sık çıkan cevabı "kapsam dışı" etiketiyle göster;
+   vize için öncelikli konu gibi sunma. İki farklı yılda tekrar sorulan konuları ve en çok
+   beklenen üniteleri göster; üniteye göre filtre koy.
 5. **Sorular**: ders ve ünite filtresi; çoktan seçmeli soru, anında doğru/yanlış geri
    bildirimi ve kısa açıklama; 20 soruluk deneme sınavı, geri sayım, sonunda net ve puan
    (4 yanlış 1 doğruyu götürür). Çıkmış sorular yalnız sayı olarak kalmasın: ayrı bir
