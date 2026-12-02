@@ -38,6 +38,33 @@ def questions(slug, limit=3):
     return []
 
 
+def past_questions(slug, limit=4):
+    """Çıkmış sınavların kendi sorularından, oturumlara yayılmış örnekler."""
+    past = read(f"data/{slug}/past_exams.json") or []
+    usable = []
+    for entry in past:
+        qs = [q for q in (entry.get("questions") or [])
+              if (q.get("stem") or "").strip() and len(q.get("options") or []) >= 2]
+        if qs:
+            usable.append((entry, qs))
+    if not usable:
+        return []
+    step = max(1, len(usable) // limit)
+    picked = usable[::step][:limit]
+    out = []
+    for entry, qs in picked:
+        q = qs[len(qs) // 2]
+        opts = q.get("options") or []
+        correct = q.get("correct")
+        if not correct:
+            correct = next((o.get("key") or "ABCDE"[i] for i, o in enumerate(opts) if o.get("isCorrect")), None)
+        session = " ".join(x for x in (entry.get("year"), entry.get("term"), entry.get("group")) if x)
+        out.append({"session": session, "unit": q.get("unit"), "stem": q.get("stem"),
+                    "options": [(o.get("key") or "ABCDE"[i], o.get("text")) for i, o in enumerate(opts)],
+                    "correct": correct})
+    return out
+
+
 SNAP = read("data/forecasts/2026-guz-vize.json") or {}
 BACKTEST = read("data/forecasts/backtest.json") or {}
 
@@ -184,6 +211,18 @@ for slug in order:
             for j, o in enumerate(q["options"]):
                 w(f"  - {'ABCDE'[j]}) {o}{'  ← doğru' if j == q['answer'] else ''}")
         w("")
+    past = past_questions(slug)
+    if past:
+        w(f"#### {subjects[slug]}: çıkmış soru örneği")
+        w("")
+        w("Çıkmış vize oturumlarından alınmış gerçek sorular; site bunları sayı olarak değil")
+        w("soru olarak göstermelidir.")
+        w("")
+        for q in past:
+            w(f"- ({q['session']}) {q['stem']}")
+            for key, text in q["options"]:
+                w(f"  - {key}) {text}{'  ← doğru' if key == q['correct'] else ''}")
+        w("")
 
 w("### Osmanlıca sözlük örneği (kelime kartı)")
 w("")
@@ -210,11 +249,16 @@ w("3. **Bölüm sayfası**: başlık, özet, öğrenme hedefleri, kısa not ve \
 w("   ilerleme çubuğu tarayıcıda saklansın.")
 w("4. **Sık çıkan konular**: ders başına ünite dağılımı; yüzdeleri yukarıdaki \"Çıkmış soru")
 w("   dağılımı\" tablolarından al ve eşit dağılım varsayma. Sayıyı yaz, \"kaynakta yok\" diye")
-w("   eşit paya düşme. İki farklı yılda tekrar sorulan konuları ve en çok beklenen üniteleri")
-w("   göster; üniteye göre filtre koy.")
+w("   eşit paya düşme. Kapsam ve dayanak ayrı satırlarda ve her etiket yalnız bir kez yazılır:")
+w("   \"Kapsam: Ünite 1, 2, 3, 4\" ve \"Dayanak: 7 oturum, 2021-2025 arası 5 yıl, 86 farklı")
+w("   soru\". \"Dayanak: Kapsam: ... · dayanak: ...\" gibi iç içe veya tekrarlı etiket yazma.")
+w("   İki farklı yılda tekrar sorulan konuları ve en çok beklenen üniteleri göster; üniteye")
+w("   göre filtre koy.")
 w("5. **Sorular**: ders ve ünite filtresi; çoktan seçmeli soru, anında doğru/yanlış geri")
 w("   bildirimi ve kısa açıklama; 20 soruluk deneme sınavı, geri sayım, sonunda net ve puan")
-w("   (4 yanlış 1 doğruyu götürür).")
+w("   (4 yanlış 1 doğruyu götürür). Çıkmış sorular yalnız sayı olarak kalmasın: ayrı bir")
+w("   \"Çıkmış sorular\" görünümünde yukarıdaki \"çıkmış soru örneği\" kayıtlarını yıl/oturum")
+w("   etiketiyle soru olarak göster, ders ve yıl filtresi koy, cevabı \"Cevabı göster\" ile aç.")
 w("6. **Not hesaplayıcı**: vize puanını gir, geçmek için gereken final puanını göster")
 w("   (vize %30, final %70, geçme alt sınırı 35); doğru/yanlış girip net hesapla.")
 w("7. **Kavram kartları**: bölüm kavramlarından deste, \"biliyorum / tekrar\" düğmeleri,")

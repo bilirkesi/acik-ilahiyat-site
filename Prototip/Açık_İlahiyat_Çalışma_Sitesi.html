@@ -1063,6 +1063,7 @@
       <div class="btn-row">
         <button type="button" class="btn btn-primary" id="mode-practice-btn" onclick="setQuizMode('practice')">Alıştırma Modu</button>
         <button type="button" class="btn btn-secondary" id="mode-exam-btn" onclick="setQuizMode('exam')">20 Soruluk Deneme Sınavı</button>
+        <button type="button" class="btn btn-secondary" id="mode-past-btn" onclick="setQuizMode('past')">Çıkmış Sorular</button>
       </div>
 
       <div id="practice-view" class="leaf-card">
@@ -1081,6 +1082,20 @@
 
       <div id="exam-view" class="leaf-card" style="display: none;">
         <div id="exam-container"></div>
+      </div>
+
+      <div id="past-view" class="leaf-card" style="display: none;">
+        <div class="control-grid">
+          <div class="field">
+            <label for="past-course-filter">Ders Filtresi</label>
+            <select id="past-course-filter" onchange="onPastCourseChange(this.value)"></select>
+          </div>
+          <div class="field">
+            <label for="past-year-filter">Yıl Filtresi</label>
+            <select id="past-year-filter" onchange="onPastYearChange(this.value)"></select>
+          </div>
+        </div>
+        <div id="past-bank-container"></div>
       </div>
     </section>
 
@@ -1352,7 +1367,8 @@
         finalQuizCount: 15,
         unitQuizCount: 12,
         vizeScopeUnits: [1, 2, 3, 4, 5, 6],
-        distBasis: `Kapsam: Ünite 1, 2, 3, 4, 5, 6 · dayanak: 7 oturum, 2021-2025 arası 5 yıl, 83 farklı soru`,
+        scopeLabel: `Kapsam: Ünite 1, 2, 3, 4, 5, 6`,
+        basisLabel: `Dayanak: 7 oturum, 2021-2025 arası 5 yıl, 83 farklı soru`,
         expectedTop: [3, 5],
         zeroQuestionUnits: [6],
         backtest: { unitDeviation: `5.4 puan`, equalAssumption: `8.5 puan`, scopeAccuracy: `%100` },
@@ -1461,7 +1477,8 @@
         finalQuizCount: 15,
         unitQuizCount: 13,
         vizeScopeUnits: [1, 2, 3, 4],
-        distBasis: `Kapsam: Ünite 1, 2, 3, 4 · dayanak: 7 oturum, 2021-2025 arası 5 yıl, 246 farklı soru`,
+        scopeLabel: `Kapsam: Ünite 1, 2, 3, 4`,
+        basisLabel: `Dayanak: 7 oturum, 2021-2025 arası 5 yıl, 246 farklı soru`,
         expectedTop: [4, 3],
         zeroQuestionUnits: [],
         backtest: { unitDeviation: `5.1 puan`, equalAssumption: `8.0 puan`, scopeAccuracy: `%74` },
@@ -1587,7 +1604,8 @@
         finalQuizCount: 12,
         unitQuizCount: 12,
         vizeScopeUnits: [1, 2, 3, 4],
-        distBasis: `Kapsam: Ünite 1, 2, 3, 4 · dayanak: 7 oturum, 2021-2025 arası 5 yıl, 263 farklı soru`,
+        scopeLabel: `Kapsam: Ünite 1, 2, 3, 4`,
+        basisLabel: `Dayanak: 7 oturum, 2021-2025 arası 5 yıl, 263 farklı soru`,
         expectedTop: [1, 3],
         zeroQuestionUnits: [],
         backtest: { unitDeviation: `5.8 puan`, equalAssumption: `12.5 puan`, scopeAccuracy: `%72` },
@@ -1709,7 +1727,8 @@
         finalQuizCount: 25,
         unitQuizCount: 12,
         vizeScopeUnits: [1, 2, 3, 4],
-        distBasis: `Kapsam: Ünite 1, 2, 3, 4 · dayanak: 7 oturum, 2021-2025 arası 5 yıl, 86 farklı soru`,
+        scopeLabel: `Kapsam: Ünite 1, 2, 3, 4`,
+        basisLabel: `Dayanak: 7 oturum, 2021-2025 arası 5 yıl, 86 farklı soru`,
         expectedTop: [4, 2],
         zeroQuestionUnits: [],
         backtest: { unitDeviation: `4.1 puan`, equalAssumption: `4.1 puan`, scopeAccuracy: `%92` },
@@ -2140,6 +2159,154 @@
       }
     ];
 
+    /* Çıkmış sınav soruları: kaynak data/<slug>/past_exams.json */
+    var PAST_BANK = [
+      { id: "p-ilh-1", courseId: "ilh", year: "2021-2022", session: "2021-2022 guz A", unit: null,
+        prompt: "Tahkim olayında Hz. Ali’nin hakemliğini yapan sahabe aşağıdakilerden hangisidir?",
+        options: ["A) Zübeyr b. Avvâm", "B) Abdullah b. Ömer", "C) Sa’d b. Ubâde", "D) Ebû Mûsa el-Eş’ârî", "E) Amr b. el-Âs"], correctIdx: 3 },
+      { id: "p-ilh-2", courseId: "ilh", year: "2021-2022", session: "2021-2022 guz A", unit: null,
+        prompt: "Aşağıdakilerden hangisi ile Mâtürîdiyye'nin ekolleşmesi tamamen belirgin hale gelmiştir?",
+        options: ["A) Burhaneddîn Nesefî (v. 687/1289)", "B) Ömer Nesefî (v. 537/1142)", "C) Sadrü’l-İslâm Pezdevî (v. 493/1100)", "D) Hâkim Semerkandî (v. 342/953)", "E) Ebû'l-Mu’în en-Nesefî (v. 508/1111)"], correctIdx: 4 },
+      { id: "p-ilh-3", courseId: "ilh", year: "2021-2022", session: "2021-2022 guz B", unit: null,
+        prompt: "Tahkim olayında Hz. Ali’nin hakemliğini yapan sahabe aşağıdakilerden hangisidir?",
+        options: ["A) Ebû Mûsa el-Eş’ârî", "B) Zübeyr b. Avvâm", "C) Abdullah b. Ömer", "D) Amr b. el-Âs", "E) Sa’d b. Ubâde"], correctIdx: 0 },
+      { id: "p-ilh-4", courseId: "ilh", year: "2021-2022", session: "2021-2022 guz B", unit: null,
+        prompt: "Kur’ân’ın mahluk olmadığını vurgularlar; hayır ve şerrin bütünüyle Allah’tan olduğuna inanırlar; imanı tasdik-ikrar-amel olarak üçlü tarif ederler; ameli imanın bir parçası sayarlar; iman ile İslâm’ı birbirinden ayırırlar; büyük günah sahibini tekfir etmemekle beraber onun imandan çıktığını ama İslâm’dan çıkmadığını söylerler. Bu ifadeler aşağıdaki dini oluşumlardan hangisinin en dikkat çeken görü",
+        options: ["A) Halefiyye", "B) Şîa", "C) Selefiyye", "D) İbadiyye", "E) Mu’tezile"], correctIdx: 2 },
+      { id: "p-ilh-5", courseId: "ilh", year: "2022-2023", session: "2022-2023 guz A", unit: null,
+        prompt: "Mezheplerin “dinin anlaşılma biçimleri” ve “din alanındaki farklılaşmaların birer ürünü” olması ne anlam ifade etmektedir?",
+        options: ["A) Mezheplerin kendiliğinden ve birden gerçekleşen bir olgu olduğu", "B) İnsanın inanç ve tutumlarının oluşumunda o insanın doğuştan sahip olduğu bireysel özelliklerin etkili olduğu", "C) Bir mezhebin ortaya çıkışının tek bir insana veya olaya ya da tek bir sebebe bağlı olduğu", "D) Mezheplerin oluşumunda psiko-sosyal, politik ve ekonomik pek çok unsurun etkili olduğu", "E) Mezheplerin din ile özdeş olduğu"], correctIdx: 3 },
+      { id: "p-ilh-6", courseId: "ilh", year: "2022-2023", session: "2022-2023 guz A", unit: null,
+        prompt: "Selefiyye inancı, kim tarafından Vehhâbiyye adı altında yeniden seslendirilmiş; Selefîliğin siyasallaşması ve Suud hanedanı nezdinde bir devlet mezhebine dönüşmesi sağlanmıştır?",
+        options: ["A) İbnü’l-Vezîr (v. 840/1436)", "B) Şevkânî (v. 1250/1834)", "C) Ahmed b. Hanbel (v. 241/855)", "D) İbn Kayyım el-Cevziyye (v. 751/1350)", "E) Muhammed b. Abdülvahhâb (v. 1206/1792)"], correctIdx: 4 },
+      { id: "p-ilh-7", courseId: "ilh", year: "2022-2023", session: "2022-2023 guz B", unit: null,
+        prompt: "Mezheplerin “dinin anlaşılma biçimleri” ve “din alanındaki farklılaşmaların birer ürünü” olması ne anlam ifade etmektedir?",
+        options: ["A) Mezheplerin kendiliğinden ve birden gerçekleşen bir olgu olduğu", "B) Bir mezhebin ortaya çıkışının tek bir insana veya olaya ya da tek bir sebebe bağlı olduğu", "C) İnsanın inanç ve tutumlarının oluşumunda o insanın doğuştan sahip olduğu bireysel özelliklerin etkili olduğu", "D) Mezheplerin oluşumunda psiko-sosyal, politik ve ekonomik pek çok unsurun etkili olduğu", "E) Mezheplerin din ile özdeş olduğu"], correctIdx: 3 },
+      { id: "p-ilh-8", courseId: "ilh", year: "2022-2023", session: "2022-2023 guz B", unit: null,
+        prompt: "Aşağıdakilerden hangisi Ehl-i Sünnet için kullanılan isimlerden biri değildir?",
+        options: ["A) Ehl-i Beyt", "B) Ehl-i Cemaat", "C) Ehl-i hak ve ehl-i hüdâ", "D) Sevâd-ı a’zam", "E) Fırka-i nâciye"], correctIdx: 0 },
+      { id: "p-ilh-9", courseId: "ilh", year: "2023-2024", session: "2023-2024 guz A", unit: null,
+        prompt: "Mezhepler ile ilgili a şağıdaki ifadelerden hangisi doğrudur?",
+        options: ["A) Mezheplerin oluşumunda politik ve ekonomik unsurlar yer almaz.", "B) Mezhepler, din alanındaki farklılaşmaların birer ürünü olup içinde geliştikleri ortamın izlerini bünyelerinde taşırlar.", "C) Din anlayışındaki farklılaşmalar, inananların dinden çıkmasına sebep olmuştur.", "D) Bir mezhebin doğru bir şekilde anlaşılabilmesi o mezhebi ortaya çıkaran faktörlere doğrudan bağlı değildir.", "E) Bir mezhebin ortaya çıkış sebebi tek bir insana veya olaya indirgenebilir."], correctIdx: 1 },
+      { id: "p-ilh-10", courseId: "ilh", year: "2023-2024", session: "2023-2024 guz A", unit: null,
+        prompt: "Mâtürîdîlerin; ilâhî sıfatlar, halku’l-Kur’ân, insan fiilleri, kader ve kerâmet konularında nasları görmezlikten gelerek insanı yanıltan aşırı ve tutarsız yorumlara gittiği iddiasıyla eleştirdiği mezhep aşağıdakilerden hangisidir?",
+        options: ["A) Selefiyye", "B) Haşviyye", "C) Şîa", "D) Eş‘arîyye", "E) Mu’tezile"], correctIdx: 4 },
+      { id: "p-ilh-11", courseId: "ilh", year: "2024-2025", session: "2024-2025 guz A", unit: null,
+        prompt: "Aşağıdakilerden hangisi Cemel ve Sıffin Savaşları sonrasında ortaya çıkan problemlerden biridir?",
+        options: ["A) İman-amel ilişkisi", "B) Hz. Ömer'in öldürülmesi", "C) Hadislerin tedvini", "D) Hadislerin yazılması"], correctIdx: 0 },
+      { id: "p-ilh-12", courseId: "ilh", year: "2024-2025", session: "2024-2025 guz A", unit: null,
+        prompt: "Mâtürîdîlerin; ilâhî sıfatlar, halku’l-Kur’ân, insan fiilleri, kader ve kerâmet konularında nasları görmezlikten gelerek insanı yanıltan aşırı ve tutarsız yorumlara gittiği iddiasıyla eleştirdiği mezhep aşağıdakilerden hangisidir?",
+        options: ["A) Eş‘arîyye", "B) Mu’tezile", "C) Haşviyye", "D) Şîa", "E) Selefiyye"], correctIdx: 1 },
+      { id: "p-tur-1", courseId: "tur", year: "2025-2026", session: "2025/2026 guz A", unit: null,
+        prompt: "Türkçenin ses özellikleri düşünüldüğünde aşağıdaki sözcüklerden hangisi Türkçedir?",
+        options: ["A) Müjgan", "B) Öğüt", "C) Ümit", "D) Narkoz", "E) Şövalye"], correctIdx: 1 },
+      { id: "p-tur-2", courseId: "tur", year: "2025-2026", session: "2025/2026 guz A", unit: null,
+        prompt: "Aşağıdakilerden hangisinde \"güzel\" sözcüğü zarf görevinde kullanılmıştır?",
+        options: ["A) Yarışmayı kazanan bu güzelleri çok sevdik.", "B) Okulun en güzel kızı olarak anılırdı hep.", "C) Güzel bir gün daha bitiyordu.", "D) Nasıl güzel bakıyordu sokakta bulduğu kediye.", "E) Güzel bir çocukluk geçirdiğini söylerdi."], correctIdx: 3 },
+      { id: "p-tur-3", courseId: "tur", year: "2024-2025", session: "2024/2025 guz A", unit: null,
+        prompt: "Aşağıdakilerden hangisi Türkçenin yazıyla izlenemeyen dönemleri için kullanılan ifadelerdendir?",
+        options: ["A) Uygur Dönemi", "B) Altay Dönemi", "C) Karatay Dönemi", "D) Harezm Dönemi", "E) Eski Türkçe Dönemi"], correctIdx: 1 },
+      { id: "p-tur-4", courseId: "tur", year: "2024-2025", session: "2024/2025 guz A", unit: null,
+        prompt: "Aşağıdaki sözcüklerin hangisinde ünlü daralması vardır?",
+        options: ["A) alkış", "B) bekliyor", "C) konuşulan", "D) sarılış", "E) görmeyecek"], correctIdx: 1 },
+      { id: "p-tur-5", courseId: "tur", year: "2023-2024", session: "2023/2024 guz A", unit: null,
+        prompt: "Türkiye Türkçesi aşağıdakilerden hangisinin uzantısı kabul edilmektedir?",
+        options: ["A) Uygur Türkçesi", "B) Kuzey Türkçesi", "C) Çağatay Türkçesi", "D) Oğuz Türkçesi", "E) Harezm Türkçesi"], correctIdx: 3 },
+      { id: "p-tur-6", courseId: "tur", year: "2023-2024", session: "2023/2024 guz A", unit: null,
+        prompt: "hamir > hamur örneğinde görülen ses olayı hangi seçenekte doğru verilmiştir?",
+        options: ["A) Ünsüz benzeşmesi", "B) Ön damaksıllaşma", "C) Ünlü yuvarlaklaşması", "D) Ünlü genişlemesi", "E) Ünlü düzleşmesi"], correctIdx: 2 },
+      { id: "p-tur-7", courseId: "tur", year: "2022-2023", session: "2022/2023 guz A", unit: null,
+        prompt: "I. Bir ülkenin tamamında veya bir bölgesinde yönetim dili olarak kullanılır. II. Tüm resmî işlemlerde kullanılan yasal statüsü bulunan bir veya birden çok dildir. III. Her resmî dil aynı zamanda devlet dilidir. IV. İki devlet dilinin bulunduğu ülkelerde yerli diller de resmi dil kabul edilir. Resmi dil ile ilgili yukarıdaki ifadelerden hangileri yanlıştır?",
+        options: ["A) I ve II", "B) I ve III", "C) II ve III", "D) II ve IV", "E) III ve IV"], correctIdx: 4 },
+      { id: "p-tur-8", courseId: "tur", year: "2022-2023", session: "2022/2023 guz A", unit: null,
+        prompt: "Aşağıdaki cümlelerde altı çizili sözcüklerden hangisinde ünlü daralması vardır?",
+        options: ["A) Bu şehri neden bu kadar çok sevdiğinizi şimdi anlıyorum.", "B) Şu sıralar polisiye bir kitap okuyorum.", "C) Sabahları erkenden kalkmayı seviyorum.", "D) Kahvedeki kavgadan sonra polis, gençleri karakola götürüyordu.", "E) O, bu tür kitaplardan çok hoşlanıyordu."], correctIdx: 0 },
+      { id: "p-tur-9", courseId: "tur", year: "2022-2023", session: "2022/2023 guz B", unit: null,
+        prompt: "2023 GÜZ ARA - B Aşağıdakilerden hangisi izole dillerden biridir?",
+        options: ["A) Gürcüce", "B) İsveççe", "C) Arnavutça", "D) İngilizce", "E) Tatarca"], correctIdx: 2 },
+      { id: "p-tur-10", courseId: "tur", year: "2022-2023", session: "2022/2023 guz B", unit: null,
+        prompt: "Aşağıdaki cümlelerin hangisinde orta ünlü türemesine örnek bir sözcük vardır?",
+        options: ["A) Bu yaşta küçücük omuzlarındaki yük çok ağırdı.", "B) Kahvaltıdan sonra yola koyuldular hep birlikte.", "C) Her sabah erkenden sıcacık yataklarından kalkarlardı.", "D) Ufacık bir yalandı bütün hayatını alt üst eden.", "E) \"Azıcık aşım ağrımaz başım.\" derdi ninem hep."], correctIdx: 4 },
+      { id: "p-tur-11", courseId: "tur", year: "2021-2022", session: "2021/2022 guz A", unit: null,
+        prompt: "Aşağıdakilerin hangisi Oğuz Türkçesi grubunda yer almaz?",
+        options: ["A) Gagauzca", "B) Türkmence", "C) Türkiye Türkçesi", "D) Tatarca", "E) Azerice"], correctIdx: 3 },
+      { id: "p-tur-12", courseId: "tur", year: "2021-2022", session: "2021/2022 guz A", unit: null,
+        prompt: "“Öğle saatlerinde bu plaj tenhalaşır.” Cümlesinde altı çizili sözcüğün türü aşağıdakilerden hangisidir?",
+        options: ["A) Bağlaç", "B) Zarf", "C) Zamir", "D) Edat", "E) Sıfat"], correctIdx: 4 },
+      { id: "p-tar-1", courseId: "tar", year: "2025-2026", session: "2025/2026 guz A", unit: null,
+        prompt: "sonra Anadolu’da idareyi ele almış olan Heyet-i Temsiliye, Anadolu’daki mali kaynakları da kontrol altına almıştır. Bu amaç doğrultusunda yayımlanan genelge ile Osmanlı ve Ziraat Bankaları ile Düyun-ı Umumiye ve tekel idarelerinin nakit ve mal varlıklarının en yetkili mülki ve mali amirlere bildirilmesi ve bunlar tarafından bu bilgilerin kontrol edilmesi gerekliliği bildirilmiştir. Ayrıca hiçbir şekilde İstanbul’a para ve mal sevkinin yapılmaması ve ellerindeki mevcut meblağın da bildirilmesi istenmiştir. Yukarıdaki parçada boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+        options: ["A) İzmir’in işgalinden", "B) Mudanya Mütarekesi'nden", "C) Sevr Barış Antlaşması'ndan", "D) İstanbul’un işgalinden", "E) Mondros Mütarekesi'nden"], correctIdx: 3 },
+      { id: "p-tar-2", courseId: "tar", year: "2025-2026", session: "2025/2026 guz A", unit: null,
+        prompt: "Sultan II. Abdülhamit'i 23 Temmuz 1908’de Kanun-ı Esasi’yi yeniden yürürlüğe koyup II. Meşrutiyet’i ilan etmek zorunda bırakan güç aşağıdakilerden hangisidir?",
+        options: ["A) Fedekaran-ı Millet Cemiyeti", "B) Yeni Osmanlılar Cemiyeti", "C) Fedailer Cemiyeti", "D) İttihat ve Terakki Cemiyeti", "E) İttihad-ı Anasır Cemiyeti"], correctIdx: 3 },
+      { id: "p-tar-3", courseId: "tar", year: "2024-2025", session: "2024/2025 guz A", unit: null,
+        prompt: "Mustafa Kemal Paşa, İstanbul’un işgalinden hemen sonra Ankara’da yeni meclis kurulmasi için harekete geçmiştir. 19 Mart 1920 tarihinde valiliklere, bağımsız sancaklara, kolordu komutanlarına bir genelge göndermiştir. Bu tebligatta kurulacak meclis için kullandığı tabir bazı paşaların tepkisine neden olunca kullandığı tabiri \"salahiyet-i fevkaladeye malik bir meclis\" olarak değiştirmiştir. Buan göre, Mustafa Kemal Paşa'nın tebligata dair yazdığı ilk müsveddelerde kurulacak meclis için kullandığı tabir aşağıdakilerden hangisidir?",
+        options: ["A) Meclis-i Mebusan", "B) Büyük Meclis (Meclis-i Kebir)", "C) Meclis-i Müessesan (Kurucu Meclis)", "D) Meclis-i Kadim", "E) Millet Meclisi"], correctIdx: 2 },
+      { id: "p-tar-4", courseId: "tar", year: "2024-2025", session: "2024/2025 guz A", unit: null,
+        prompt: "Aşağıdakilerden hangisi I. TBMM’nin özelliklerinden biri değildir?",
+        options: ["A) Meclis hükümeti sistemini benimsemesi", "B) Olağanüstü şartlarda kurulmuş olması", "C) Meclisin sürekliliği esasını benimsemesi", "D) İstanbul Hükümeti ile koordineli çalışması", "E) Milletvekillerinin çoğunluğunun yükseköğrenim görmüş olması"], correctIdx: 3 },
+      { id: "p-tar-5", courseId: "tar", year: "2023-2024", session: "2023/2024 guz A", unit: null,
+        prompt: "Aşağıdakilerden hangisi Birinci Dünya Savaşı'nda Osmanlı Devleti'nin savaştığı memleket cephelerinden biri değildir?",
+        options: ["A) Galiçya Cephesi", "B) Çanakkale Cephesi", "C) Irak Cephesi", "D) Suriye Cephesi", "E) Kafkas (Doğu) Cephesi"], correctIdx: 0 },
+      { id: "p-tar-6", courseId: "tar", year: "2023-2024", session: "2023/2024 guz A", unit: null,
+        prompt: "Aşağıdakilerden hangisi Çanakkale Savaşı’nın Türk ve dünya tarihi açısından sonuçlarından biri değildir?",
+        options: ["A) Boğazlar hakkında karar verecek uluslararası bir komisyonun kurulması", "B) İngiltere’nin, yaptığı savaş harcamaları nedeniyle mali bunalıma girmesi", "C) Rusya’da çarlık rejiminin yıkılarak Bolşeviklerin iktidara gelmesi", "D) İngiltere ve Fransa’nın aldığı yenilgiler yüzünden uzak bölgelerdeki sömürgeleri üzerindeki prestijlerinin sarsılması", "E) Uzun süren savaşlar sonucu alınan yenilgiler nedeniyle moral olarak çöken Türk halkının kendine güveninin yerine gelmesi"], correctIdx: 0 },
+      { id: "p-tar-7", courseId: "tar", year: "2022-2023", session: "2022/2023 guz A", unit: null,
+        prompt: "Aşağıdakilerden hangisi Çanakkale Savaşı'nın ulusal ve uluslararası sonuçlarından biri değildir?",
+        options: ["A) İngiltere’de, hükûmet bunalımı nın ortaya çıkması ve yap ılan savaş harcamaları nedeniyle mali sıkıntıların başlaması", "B) Balkan Savaşları’nda alınan büyük yenilgi nedeniyle psikolojik yönden çökmüş olan Türklerin kendilerine güvenleri nin yerine gelmesi", "C) Rusya’da Çarlık rejiminin yıkılarak Bolşevikler iktidarının iş başına gelmesi", "D) İngiltere ve Fransa’nın aldığı yenilgilerin uzak bölgelerdeki sömürgeleri üzerinde ki prestijlerinin sarsılmasına neden olması", "E) Çanakkale Savaşı'nın kazanılmasından dolayı Sultan Vahdettin'e gazilik ünvanı nın verilmesi"], correctIdx: 4 },
+      { id: "p-tar-8", courseId: "tar", year: "2022-2023", session: "2022/2023 guz A", unit: null,
+        prompt: "Aşağıdakilerden hangisi yaptıkları yayınlarla Milli Mücadele' ye destek veren yerel gazetelerden biri değildir?",
+        options: ["A) Alemdar", "B) Albayrak", "C) İstikbal", "D) Açıksöz", "E) Işık"], correctIdx: 0 },
+      { id: "p-tar-9", courseId: "tar", year: "2022-2023", session: "2022/2023 guz B", unit: null,
+        prompt: "Aşağıdakilerden hangisi Çanakkale Savaşı'nın ulusal ve uluslararası sonuçlarından biri değildir?",
+        options: ["A) İngiltere’de, hükûmet bunalımı nın ortaya çıkması ve yap ılan savaş harcamaları nedeniyle mali sıkıntıların başlaması", "B) Balkan Savaşları’nda alınan büyük yenilgi nedeniyle psikolojik yönden çökmüş olan Türklerin kendilerine güvenleri nin yerine gelmesi", "C) Rusya’da Çarlık rejiminin yıkılarak Bolşevikler iktidarının iş başına gelmesi", "D) İngiltere ve Fransa’nın aldığı yenilgilerin uzak bölgelerdeki sömürgeleri üzerinde ki prestijlerinin sarsılmasına neden olması", "E) Çanakkale Savaşı'nın kazanılmasından dolayı Sultan Vahdettin'e gazilik ünvanı nın verilmesi"], correctIdx: 4 },
+      { id: "p-tar-10", courseId: "tar", year: "2022-2023", session: "2022/2023 guz B", unit: null,
+        prompt: "Aşağıdakilerden hangisi yaptıkları yayınlarla Milli Mücadele' ye destek veren yerel gazetelerden biri değildir?",
+        options: ["A) Alemdar", "B) Albayrak", "C) İstikbal", "D) Açıksöz", "E) Işık"], correctIdx: 0 },
+      { id: "p-tar-11", courseId: "tar", year: "2021-2022", session: "2021/2022 guz A", unit: null,
+        prompt: "Erzurum Kongresi ile Türkiye Büyük Millet Meclisinin açılışı arasında yaşanan en önemli gelişme aşağıdakilerden hangisidir?",
+        options: ["A) Amasya Genelgesi", "B) Sivas Kongresi", "C) Alaşehir Kongresi", "D) Balıkesir Kongresi", "E) Trabzon Kongresi"], correctIdx: 3 },
+      { id: "p-tar-12", courseId: "tar", year: "2021-2022", session: "2021/2022 guz A", unit: null,
+        prompt: "Aşağıdakilerden hangisi Millî Mücadele’yi maddi olarak destekleyen iç kaynaklardan biri değildir?",
+        options: ["A) Halkın bağışları", "B) Buhara Meclisi yardımları", "C) Tekalif-i Milliye Emirleri", "D) İşbirlikçi azınlıkların malları", "E) Duyun-u Umumiye ve Reji ambarları"], correctIdx: 3 },
+      { id: "p-osm-1", courseId: "osm", year: "2025-2026", session: "2025-2026 guz A", unit: 2,
+        prompt: "Aşağıdakilerden hangisi kelimelerin başında \"ı ve i ünlüsü\" kullanımına bir örnektir?",
+        options: ["A) ", "B) ", "C) ", "D) ", "E) "], correctIdx: 2 },
+      { id: "p-osm-2", courseId: "osm", year: "2025-2026", session: "2025-2026 guz A", unit: 3,
+        prompt: "وقتاكي (vaktâki) bağlama edatının anlamı aşağıdakilerden hangisidir?",
+        options: ["A) gerekse", "B) ne vakit ki", "C) özellikle", "D) gerçekte", "E) çünkü"], correctIdx: 1 },
+      { id: "p-osm-3", courseId: "osm", year: "2024-2025", session: "2024-2025 guz A", unit: 5,
+        prompt: "صداقت kelimesinin doğru okunuşu aşağıdakilerden hangisidir?",
+        options: ["A) sâdâkât", "B) sadâkat", "C) sâdık", "D) sedakat", "E) hadâkat"], correctIdx: 1 },
+      { id: "p-osm-4", courseId: "osm", year: "2024-2025", session: "2024-2025 guz A", unit: 2,
+        prompt: "اكلمق (anlamak) kelimesindeki \"n\" harfinin karşılığı Osmanlı Türkçesi'nde aşağıdakilerden hangisi ile ifade edilmektedir?",
+        options: ["A) Kâf-ı nûnî", "B) Diş sesi olan \"n\"", "C) Ünsüz \"n\"", "D) Kâf-ı Farisî", "E) Güzel \"h\""], correctIdx: 0 },
+      { id: "p-osm-5", courseId: "osm", year: "2023-2024", session: "2023-2024 guz A", unit: 3,
+        prompt: "Osmanlı Türkçesinde kullanılan aşağıdaki ünlemlerden hangisinin “yazık, ne yazık” anlamı yoktur?",
+        options: ["A) ", "B) ", "C) ", "D) ", "E) "], correctIdx: 2 },
+      { id: "p-osm-6", courseId: "osm", year: "2023-2024", session: "2023-2024 guz A", unit: 5,
+        prompt: "Aşağıdaki harflerden hangisi Türkçe kelimelerin yazımında kullanılmaz?",
+        options: ["A) ", "B) ", "C) ", "D) ", "E) "], correctIdx: 1 },
+      { id: "p-osm-7", courseId: "osm", year: "2022-2023", session: "2022-2023 guz B", unit: 2,
+        prompt: "Bazı kelimeler birkaç türlü okunabilir. Bunların hangi kelime olduğu ve ne tür okunacağı metin içinde anlama dikkat edilerek belirlenir. ------- kelimesi de bunlardan biridir. Yukarıdaki cümlede boş bırakılan yeri aşağıdaki kelimelerden hangisi doğru olarak tamamlar?",
+        options: ["A) ", "B) ", "C) ", "D) ", "E) "], correctIdx: 1 },
+      { id: "p-osm-8", courseId: "osm", year: "2022-2023", session: "2022-2023 guz B", unit: 1,
+        prompt: "Esre (kesre) harekesi ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+        options: ["A) Kelimenin son harfini /ın/in/ okutur.", "B) Kelimenin son harfini /un/ün/ okutur.", "C) Harfin üstüne konur ve harfi /a/e/ okutur.", "D) Harfin üstüne konur ve harfi /o/ö/u/ü/ okutur.", "E) Harfin altına konur ve harfi /ı/i/ okutur."], correctIdx: 4 },
+      { id: "p-osm-9", courseId: "osm", year: "2022-2023", session: "2022-2023 guz A", unit: 1,
+        prompt: "سالم (sâlim) kelimesinin sonuna üstünlü tenvin getirilirse aşağıdaki okumalardan hangisi elde edilir?",
+        options: ["A) sâlimin", "B) sâlimen", "C) sâlimun", "D) selâmun", "E) sâlimeyn"], correctIdx: 1 },
+      { id: "p-osm-10", courseId: "osm", year: "2022-2023", session: "2022-2023 guz A", unit: 2,
+        prompt: "Aşağıdaki kelimelerden hangisinin okunuşu doğrudur?",
+        options: ["A) ", "B) ", "C) ", "D) ", "E) "], correctIdx: 4 },
+      { id: "p-osm-11", courseId: "osm", year: "2021-2022", session: "2021-2022 guz B", unit: 1,
+        prompt: "Osmanlı Türkçesinin XV. yüzyılın ortasından XIX. yüzyıla kadar devam eden dönemine ne ad verilir?",
+        options: ["A) Yeni Osmanlı Türkçesi", "B) Eski Anadolu Türkçesi", "C) Klâsik Osmanlı Türkçesi", "D) Batı Oğuzcası", "E) Yeni Türkiye Türkçesi"], correctIdx: 2 },
+      { id: "p-osm-12", courseId: "osm", year: "2021-2022", session: "2021-2022 guz B", unit: 3,
+        prompt: "Türkçe gereklilik kipinin eki aşağıdakilerden hangisidir?",
+        options: ["A) ", "B) ", "C) ", "D) ", "E) "], correctIdx: 1 },
+    ];
+
     /* =========================================================================
        UYGULAMA DURUMU (window.notebookAppApi ile kalici)
        ========================================================================= */
@@ -2160,6 +2327,10 @@
       quizCourseId: `all`,
       quizUnit: `all`,
       practiceAnswers: {},        /* questionId -> optionIndex */
+      pastCourseId: `all`,
+      pastYear: `all`,
+      pastAnswers: {},            /* questionId -> optionIndex */
+      pastRevealed: {},           /* questionId -> true */
       deckCourseId: `all`,
       deckIndex: 0,
       deckFlipped: false,
@@ -2776,7 +2947,8 @@
           : ``;
         calloutsEl.innerHTML = `
           <div class="callout">
-            <div><strong>Dayanak:</strong> ${escapeHtml(course.distBasis)}</div>
+            <div>${escapeHtml(course.scopeLabel)}</div>
+            <div>${escapeHtml(course.basisLabel)}</div>
             <div><strong>En çok soru beklenen üniteler:</strong> Ünite ${course.expectedTop.join(`, Ünite `)}</div>
           </div>
           ${zeroNote}
@@ -2909,19 +3081,27 @@
       appState.quizMode = mode;
       var pView = document.getElementById(`practice-view`);
       var eView = document.getElementById(`exam-view`);
+      var sView = document.getElementById(`past-view`);
       var pBtn = document.getElementById(`mode-practice-btn`);
       var eBtn = document.getElementById(`mode-exam-btn`);
+      var sBtn = document.getElementById(`mode-past-btn`);
 
       if (pView) pView.style.display = mode === `practice` ? `flex` : `none`;
       if (eView) eView.style.display = mode === `exam` ? `flex` : `none`;
+      if (sView) sView.style.display = mode === `past` ? `flex` : `none`;
       if (pBtn) {
         pBtn.className = mode === `practice` ? `btn btn-primary` : `btn btn-secondary`;
       }
       if (eBtn) {
         eBtn.className = mode === `exam` ? `btn btn-primary` : `btn btn-secondary`;
       }
+      if (sBtn) {
+        sBtn.className = mode === `past` ? `btn btn-primary` : `btn btn-secondary`;
+      }
       if (mode === `exam`) {
         renderExamView();
+      } else if (mode === `past`) {
+        renderPastBank();
       } else {
         renderPracticeQuestions();
       }
@@ -3031,6 +3211,135 @@
       appState.practiceAnswers[qId] = optionIdx;
       saveAppState();
       renderPracticeQuestions();
+    }
+
+    /* Çıkmış sınav soruları: sayı değil, soru (kaynak: data/<slug>/past_exams.json) */
+
+    function populatePastFilters() {
+      var cSel = document.getElementById(`past-course-filter`);
+      if (cSel && cSel.options.length === 0) {
+        var cHtml = `<option value="all">Tüm Dersler</option>`;
+        COURSES.forEach(function (c) {
+          cHtml += `<option value="${c.id}">${escapeHtml(c.name)}</option>`;
+        });
+        cSel.innerHTML = cHtml;
+      }
+      if (cSel) cSel.value = appState.pastCourseId;
+
+      var ySel = document.getElementById(`past-year-filter`);
+      if (!ySel) return;
+      var years = [];
+      PAST_BANK.forEach(function (q) {
+        if ((appState.pastCourseId === `all` || q.courseId === appState.pastCourseId) && years.indexOf(q.year) === -1) {
+          years.push(q.year);
+        }
+      });
+      years.sort();
+      years.reverse();
+      var yHtml = `<option value="all">Tüm yıllar</option>`;
+      years.forEach(function (y) {
+        yHtml += `<option value="${escapeHtml(y)}">${escapeHtml(y)}</option>`;
+      });
+      ySel.innerHTML = yHtml;
+      ySel.value = years.indexOf(appState.pastYear) === -1 ? `all` : appState.pastYear;
+      appState.pastYear = ySel.value;
+    }
+
+    function onPastCourseChange(courseId) {
+      appState.pastCourseId = courseId;
+      appState.pastYear = `all`;
+      saveAppState();
+      populatePastFilters();
+      renderPastBank();
+    }
+
+    function onPastYearChange(year) {
+      appState.pastYear = year;
+      saveAppState();
+      renderPastBank();
+    }
+
+    function revealPast(qId) {
+      appState.pastRevealed[qId] = true;
+      saveAppState();
+      renderPastBank();
+    }
+
+    function answerPast(qId, optionIdx) {
+      appState.pastAnswers[qId] = optionIdx;
+      saveAppState();
+      renderPastBank();
+    }
+
+    function renderPastBank() {
+      populatePastFilters();
+      var container = document.getElementById(`past-bank-container`);
+      if (!container) return;
+
+      var filtered = PAST_BANK.filter(function (q) {
+        var courseMatch = appState.pastCourseId === `all` || q.courseId === appState.pastCourseId;
+        var yearMatch = appState.pastYear === `all` || q.year === appState.pastYear;
+        return courseMatch && yearMatch;
+      });
+
+      if (filtered.length === 0) {
+        container.innerHTML = `<div class="callout">Seçilen ders ve yıl filtresine uyan çıkmış soru bulunamadı.</div>`;
+        return;
+      }
+
+      var html = `<div class="callout"><strong>Çıkmış soru bankası:</strong> ${filtered.length} gerçek vize sorusu. Katalogdaki \"Çıkmış soru\" sayısı dersin bütün oturumlardaki toplamıdır; burada o havuzdan yıl ve ünite dağılımına yayılmış örnekler var.</div>`;
+
+      filtered.forEach(function (q, idx) {
+        var course = getCourseById(q.courseId);
+        var chosen = appState.pastAnswers[q.id];
+        var hasChosen = typeof chosen === `number`;
+        var revealed = hasChosen || appState.pastRevealed[q.id] === true;
+        var unitText = q.unit ? `Ünite ${q.unit}` : `Ünite belirtilmemiş`;
+
+        var optsHtml = ``;
+        q.options.forEach(function (opt, oIdx) {
+          var cls = `option-btn`;
+          if (revealed) {
+            if (oIdx === q.correctIdx) cls += ` correct`;
+            else if (hasChosen && oIdx === chosen) cls += ` wrong`;
+          }
+          optsHtml += `
+            <button type="button" class="${cls}" onclick="answerPast('${q.id}', ${oIdx})">
+              <span>${escapeHtml(opt)}</span>
+            </button>
+          `;
+        });
+
+        var feedbackHtml = ``;
+        if (hasChosen) {
+          var isRight = chosen === q.correctIdx;
+          feedbackHtml = `
+            <div class="callout ${isRight ? `positive` : `error`}">
+              <strong>${isRight ? `Doğru!` : `Yanlış.`}</strong> Doğru cevap: ${escapeHtml(q.options[q.correctIdx])}
+            </div>
+          `;
+        } else if (revealed) {
+          feedbackHtml = `<div class="callout"><strong>Doğru cevap:</strong> ${escapeHtml(q.options[q.correctIdx])}</div>`;
+        }
+
+        var actionHtml = revealed ? `` : `<div class="btn-row"><button type="button" class="btn btn-subtle" onclick="revealPast('${q.id}')">Cevabı göster</button></div>`;
+
+        html += `
+          <div class="leaf-card-plain">
+            <div class="course-header">
+              <span class="stamp-tag">${escapeHtml(course.name)}</span>
+              <span class="stamp-tag">${escapeHtml(q.year)} · ${escapeHtml(q.session)}</span>
+              <span class="stamp-tag">${escapeHtml(unitText)}</span>
+            </div>
+            <p><strong>${idx + 1}.</strong> ${escapeHtml(q.prompt)}</p>
+            <div class="option-list">${optsHtml}</div>
+            ${actionHtml}
+            ${feedbackHtml}
+          </div>
+        `;
+      });
+
+      container.innerHTML = html;
     }
 
     function startMockExam() {
@@ -3623,6 +3932,10 @@
             if (saved.quizCourseId) appState.quizCourseId = saved.quizCourseId;
             if (saved.quizUnit) appState.quizUnit = saved.quizUnit;
             if (saved.practiceAnswers) appState.practiceAnswers = saved.practiceAnswers;
+            if (saved.pastCourseId) appState.pastCourseId = saved.pastCourseId;
+            if (saved.pastYear) appState.pastYear = saved.pastYear;
+            if (saved.pastAnswers) appState.pastAnswers = saved.pastAnswers;
+            if (saved.pastRevealed) appState.pastRevealed = saved.pastRevealed;
             if (saved.deckCourseId) appState.deckCourseId = saved.deckCourseId;
             if (typeof saved.deckIndex === `number`) appState.deckIndex = saved.deckIndex;
             if (saved.cardProgress) appState.cardProgress = saved.cardProgress;
@@ -3642,6 +3955,7 @@
       renderChapterSection();
       renderFreqSection();
       renderPracticeQuestions();
+      renderPastBank();
       renderCalculatorInitial();
       renderFlashcards();
       renderForecastSection();

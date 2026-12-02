@@ -149,6 +149,36 @@ sık çıkan cevaplar). Tahmin gerçek sınavla karşılaştırıldığında bir
   - C) Makâlât
   - D) İttifak
 
+#### İslam Mezhepleri Tarihi: çıkmış soru örneği
+
+Çıkmış vize oturumlarından alınmış gerçek sorular; site bunları sayı olarak değil
+soru olarak göstermelidir.
+
+- (2021-2022 guz A) ------- hakem tayinini, yani tahkimi kabul etmesinden dolayı Hz. Ali'yi suçlayıp ondan ayrılanların meydana getirdiği bir fırkadır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+  - A) Ahmediyye
+  - B) Mu’tezile
+  - C) Haricîlik  ← doğru
+  - D) Mürcie
+  - E) Sünnîlik
+- (2021-2022 guz B) Mu'tezile mezhebinin kurucusu aşağıdakilerden hangisidir?
+  - A) Abdullah b. İbâd
+  - B) Hasan-ı Basrî
+  - C) Ebû Mûsâ el-Eş'arî
+  - D) Cehm b. Safvân
+  - E) Vâsıl b. Atâ  ← doğru
+- (2022-2023 guz A) Mu'tezile mezhebinin kurucusu aşağıdakilerden hangisidir?
+  - A) Bişr b. el-Mu'temir
+  - B) Cehm b. Safvân
+  - C) Vâsıl b. Atâ  ← doğru
+  - D) Ebû'l-Hüzeyl el-Allâf
+  - E) Hasan-ı Basrî
+- (2022-2023 guz B) Mu'tezile mezhebinin kurucusu aşağıdakilerden hangisidir?
+  - A) Vâsıl b. Atâ  ← doğru
+  - B) Ebû'l-Hüzeyl el-Allâf
+  - C) Cehm b. Safvân
+  - D) Hasan-ı Basrî
+  - E) Bişr b. el-Mu'temir
+
 ### Türk Dili: bölümler
 
 1. Dil, Kültür ve Dünya Dilleri
@@ -177,6 +207,36 @@ sık çıkan cevaplar). Tahmin gerçek sınavla karşılaştırıldığında bir
   - B) Dilin üretim yetisi sınırsızdır.
   - C) Dilde nedensizlik ilkesi esastır.
   - D) Dil, öncelikle yazılı bir anlatım aracıdır.
+
+#### Türk Dili: çıkmış soru örneği
+
+Çıkmış vize oturumlarından alınmış gerçek sorular; site bunları sayı olarak değil
+soru olarak göstermelidir.
+
+- (2025/2026 guz A) Bugünkü bilgilerimize göre Türkçenin metinlerle izleyebildiğimiz tarihi boyunca kullandıkları ilk düzenli, kuralları yerleşmiş yazı sistemidir. Bu yazı sistemi, Türkçenin seslerini yazıya geçirebilme özelliği bakımından bugün kullandığımız Latin kökenli alfabe bir yana tarih boyunca kullandığımız bütün alfabelerden daha yeterlidir. Bu parçada açıklanan alfabe aşağıdakilerden hangisidir?
+  - A) Mani alfabesi
+  - B) Köktürk alfabesi  ← doğru
+  - C) Soğut alfabesi
+  - D) Uygur alfabesi
+  - E) Kiril alfabesi
+- (2024/2025 guz A) Aşağıdakilerin hangisinde söz dizimi özne-nesne-yüklem sıralamasında olan diller birlikte ve doğru verilmiştir?
+  - A) Fransızca-Farsça- Japonca
+  - B) Türkçe- Farsça- Portekizce
+  - C) Farsça-Hintçe-Japonca  ← doğru
+  - D) Rusça-Macarca-Malayca
+  - E) İngilizce-İspanyolca-Fransızca
+- (2023/2024 guz A) I. Türklerin kullandıkları ilk düzenli, kuralları yerleşmiş yazı sistemidir. II. Bu alfabe yabancılarca Runik alfabe olarak da adlandırılmıştır. III. Orhun yazıtları bu alfabe ile taşa yazılmıştır. IV. Bu alfabeyi okumayı başaran ilk bilgin V. Thomsen’dir. Yukarıda özellikleri verilen Türkçenin yazımında kullanılan alfabe aşağıdakilerden hangisidir?
+  - A) Köktürk alfabesi  ← doğru
+  - B) Soğut alfabesi
+  - C) Mani alfabesi
+  - D) Brahmi alfabesi
+  - E) Uygur alfabesi
+- (2022/2023 guz A) I. Soğut yazı sistemi geliştirilerek oluşturulmuş bir alfabedir. II. Hitaylar, Moğollar, Mançular gibi halkların alfabelerine kaynaklık etmiştir. III. Göç Destanı bu alfabe ile yazılmıştır. IV. Uzun bir süre büyük bir kültür birikiminin taşıyıcısı olmuştur. Yukarıda özellikleri verilen Türkçenin yazımında kullanılan alfabe aşağıdakilerden hangisidir?
+  - A) Süryani alfabesi
+  - B) Brahmi alfabesi
+  - C) Grek aifabesi
+  - D) Soğut alfabesi
+  - E) Uygur alfabesi  ← doğru
 
 ### Atatürk İlkeleri ve İnkılap Tarihi: bölümler
 
@@ -207,6 +267,36 @@ sık çıkan cevaplar). Tahmin gerçek sınavla karşılaştırıldığında bir
   - C) Sened-i İttifak
   - D) Islahat Fermanı
 
+#### Atatürk İlkeleri ve İnkılap Tarihi: çıkmış soru örneği
+
+Çıkmış vize oturumlarından alınmış gerçek sorular; site bunları sayı olarak değil
+soru olarak göstermelidir.
+
+- (2025/2026 guz A) Osmanlı Devleti’nin ilk resmî gazetesidir. Birinci sayısı 25 Cemâziyelevvel 1247’de (1 Kasım 1831) Türkçe olarak yayımlanmış, çok düzenli olmasa bile daha sonraki dönemlerde başta Fransızca olmak üzere diğer dillerde de nüshaları neşredilmiş, Avrupa’daki örneklerine uygun biçimde iç ve dış kamuoyunu daha düzenli ve hızlı şekilde bilgilendirmek amacıyla çıkarılmıştır. Yukarıdaki parçada sözü edilen gazete aşağıdakilerden hangisidir?
+  - A) Ceride-i Resmiye
+  - B) Takvîm-i Vekâyi  ← doğru
+  - C) İrade-i Milliye
+  - D) Takvîm-i Maarif
+  - E) Hâkimiyet-i Milliye
+- (2024/2025 guz A) Aşağıdakilerden hangisi I. TBMM'ye yönelik ayaklanmalardan biri değildir?
+  - A) Milli Aşiret Ayaklanması
+  - B) Anzavur Ayaklanması
+  - C) Çerkez Ethem Ayaklanması
+  - D) Demirci Efe Ayaklanması
+  - E) Sason Ayaklanması  ← doğru
+- (2023/2024 guz A) Osmanlı tarihinde ilk kez ilan edilen anayasa aşağıdakilerden hangisidir?
+  - A) Senedi İttifak
+  - B) Tanzimat Fermanı
+  - C) Teşkilatı Esasiye Kanunu
+  - D) Kanuni Esasi  ← doğru
+  - E) Islahat Fermanı
+- (2022/2023 guz A) I. Dünya Savaşı sonunda Avusturya'nın zengin tarım ve endüstri bölgelerini kaybetmesine ve ekonomik açıdan büyük yıkıma uğramasına neden olan antlaşma aşağıdakilerden hangisidir?
+  - A) St. Germen Barış Antlaşması  ← doğru
+  - B) Versailles (versay) Barış Antlaşması
+  - C) Neuilly (Nöyi) Antlaşması
+  - D) Trianon Antlaşması
+  - E) St. Jean de Maurienne Antlaşması
+
 ### Osmanlı Türkçesi I: bölümler
 
 1. Osmanlı Türkçesi Alfabesi
@@ -236,6 +326,36 @@ sık çıkan cevaplar). Tahmin gerçek sınavla karşılaştırıldığında bir
   - C) Esre (kesre)
   - D) Cezm (sükûn)
 
+#### Osmanlı Türkçesi I: çıkmış soru örneği
+
+Çıkmış vize oturumlarından alınmış gerçek sorular; site bunları sayı olarak değil
+soru olarak göstermelidir.
+
+- (2025-2026 guz A) Edat anlam eşleştirmelerinden aşağıdakilerden hangisi yanlıştır?
+  - A) der-kenâr: kenarda
+  - B) vaktaki: ne vakit ki
+  - C) der-dest: elde etme
+  - D) fi’l-hakika: lâkin  ← doğru
+  - E) der-hâl: hemen
+- (2024-2025 guz A) Osmanlı Türkçesinde kullanılan “hemen, o anda” anlamına gelen zarf aşağıdakilerden hangisidir?
+  - A) fi'l-hal  ← doğru
+  - B) ba'de
+  - C) pîş
+  - D) berü
+  - E) ne gûne
+- (2023-2024 guz A) "Atkı" kelimesinin eski harflerle doğru yazımı aşağıdakilerden hangisidir?
+  - A) 
+  - B)   ← doğru
+  - C) 
+  - D) 
+  - E) 
+- (2022-2023 guz B) Osmanlı Türkçesinde "نيجه" zarfı ------- anlamında kullanılır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru olarak tamamlar?
+  - A) nasıl  ← doğru
+  - B) daima
+  - C) daha önce
+  - D) arka
+  - E) sonra
+
 ### Osmanlıca sözlük örneği (kelime kartı)
 
 - آت → Bu at çok güzeldir. · Bu at çok güzel.
@@ -263,11 +383,16 @@ Bölümler ve davranışları:
    ilerleme çubuğu tarayıcıda saklansın.
 4. **Sık çıkan konular**: ders başına ünite dağılımı; yüzdeleri yukarıdaki "Çıkmış soru
    dağılımı" tablolarından al ve eşit dağılım varsayma. Sayıyı yaz, "kaynakta yok" diye
-   eşit paya düşme. İki farklı yılda tekrar sorulan konuları ve en çok beklenen üniteleri
-   göster; üniteye göre filtre koy.
+   eşit paya düşme. Kapsam ve dayanak ayrı satırlarda ve her etiket yalnız bir kez yazılır:
+   "Kapsam: Ünite 1, 2, 3, 4" ve "Dayanak: 7 oturum, 2021-2025 arası 5 yıl, 86 farklı
+   soru". "Dayanak: Kapsam: ... · dayanak: ..." gibi iç içe veya tekrarlı etiket yazma.
+   İki farklı yılda tekrar sorulan konuları ve en çok beklenen üniteleri göster; üniteye
+   göre filtre koy.
 5. **Sorular**: ders ve ünite filtresi; çoktan seçmeli soru, anında doğru/yanlış geri
    bildirimi ve kısa açıklama; 20 soruluk deneme sınavı, geri sayım, sonunda net ve puan
-   (4 yanlış 1 doğruyu götürür).
+   (4 yanlış 1 doğruyu götürür). Çıkmış sorular yalnız sayı olarak kalmasın: ayrı bir
+   "Çıkmış sorular" görünümünde yukarıdaki "çıkmış soru örneği" kayıtlarını yıl/oturum
+   etiketiyle soru olarak göster, ders ve yıl filtresi koy, cevabı "Cevabı göster" ile aç.
 6. **Not hesaplayıcı**: vize puanını gir, geçmek için gereken final puanını göster
    (vize %30, final %70, geçme alt sınırı 35); doğru/yanlış girip net hesapla.
 7. **Kavram kartları**: bölüm kavramlarından deste, "biliyorum / tekrar" düğmeleri,
