@@ -1,17 +1,20 @@
 # Güz ara sınavı (vize): sınav öncesi tahmin
 
-Kaydedildi: 2026-11-28T22:33:51Z (commit d47cf06). Bu dosya sınavdan sonra değiştirilmez; `py -3 scripts/exam_forecast.py compare 2026-guz-vize` gerçek sorularla bunu ölçer.
+Kaydedildi: 2026-12-02T06:47:42Z (commit 35f622a). Bu dosya sınavdan sonra değiştirilmez; `py -3 scripts/exam_forecast.py compare 2026-guz-vize` gerçek sorularla bunu ölçer.
 
 ## İslam Mezhepleri Tarihi
 
-Kapsam: Ünite 1, 2, 3 · dayanak: 7 oturum, 5 yıl, 83 farklı soru
-En çok soru beklenen üniteler: 3, 1
+Kapsam: Ünite 1, 2, 3, 4, 5, 6 · dayanak: 7 oturum, 5 yıl, 83 farklı soru
+En çok soru beklenen üniteler: 3, 5
 
 | Ünite | Kapsam içi tahmini pay | Geçmişte soru |
 |---|---|---|
-| 1 | %29 | 15 |
-| 2 | %20 | 10 |
-| 3 | %51 | 26 |
+| 1 | %16 | 13 |
+| 2 | %13 | 11 |
+| 3 | %33 | 27 |
+| 4 | %16 | 13 |
+| 5 | %23 | 19 |
+| 6 | %0 | 0 |
 
 Sık çıkan cevaplar (ilk 10): İmâmet (5 yıl); Haricîlik (4 yıl); Mu’tezile (4 yıl); Tefrika (4 yıl); Ebû Mansur el-Matürîdî (v. 333/944) (3 yıl); Hadis ehli (3 yıl); Zeydiyye (3 yıl); Büyük günah işleyenin durumu meselesi (3 yıl); Vâsıl b. Atâ (3 yıl); Mezheplerin oluşumunda psiko-sosyal, politik ve ekonomik pek çok unsurun etkili olduğu (2 yıl)
 

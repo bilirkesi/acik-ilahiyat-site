@@ -99,7 +99,9 @@ class TestSnapshotOnDisk(unittest.TestCase):
     def test_vize_snapshot_is_frozen(self) -> None:
         snap = json.loads((ROOT / "data" / "forecasts" / "2026-guz-vize.json").read_text(encoding="utf-8"))
         self.assertLess(snap["createdAt"], "2026-12-05")
-        self.assertEqual(snap["courses"]["islam-mezhepleri-tarihi"]["scope"], [1, 2, 3])
+        self.assertEqual(snap["courses"]["islam-mezhepleri-tarihi"]["scope"],
+                         ef.scope_units("islam-mezhepleri-tarihi", "vize"))
+        self.assertEqual(snap["courses"]["islam-mezhepleri-tarihi"]["scope"], [1, 2, 3, 4, 5, 6])
         self.assertEqual(snap["courses"]["turk-dili-1"]["scope"], [1, 2, 3, 4])
 
     def test_pick_half_life_needs_real_gain(self) -> None:

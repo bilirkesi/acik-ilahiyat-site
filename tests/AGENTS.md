@@ -8,7 +8,7 @@
 - `test_indexer.py` — `fold`/`tokenize` (Turkish casing, diacritics, Arabic script) and `GraphBuilder` upsert/dedup.
 - `test_past_exams.py` — unit configs, keyword extraction, unit classification.
 - `test_coursegraph_extras.py` — `sitekeys.hash_str` equal to `app.js` `hashStr` (fixed values, plus a node run that skips without node), term matching, `order_units` and the Mezhepler sessions in unit order within units 1-5, the book-check unit map, `vize_chapters` in `exam_forecast.scope_units`, the graph's new layers and flag rules, and `site/graphx.js` ids plus its place in `SHELL_FILES`.
-- `test_exam_forecast.py` — `scripts/exam_forecast.py`: `norm`/vague-answer rules equal to `app.js`, unit shares, frequent answers and year half-life, the scorecard metrics, plain-text question input (refuses a question without an answer), `university.json` edits that touch only `forecast`, and the frozen `2026-guz-vize` snapshot (taken before the exam, vize scopes 1-3 / 1-4; Mezhepler's live default is now 1-6, the snapshot stays as frozen).
+- `test_exam_forecast.py` — `scripts/exam_forecast.py`: `norm`/vague-answer rules equal to `app.js`, unit shares, frequent answers and year half-life, the scorecard metrics, plain-text question input (refuses a question without an answer), `university.json` edits that touch only `forecast`, and the frozen `2026-guz-vize` snapshot (re-frozen on 2026-12-02, before the 2026-12-05 exam, so Mezhepler now carries its 1-6 scope; the test reads the scope from `scope_units()` and also pins it, so a live scope that moves after the freeze fails instead of drifting).
 - `test_graph.py` — `CourseGraph` query layer on a temporary fixture graph (search ranking, explore, impact, overview, chapter detail, missing-index error).
 - `test_quiz_data.py` — the quiz checker's own behavior on synthetic bad input, plus real-data integrity and `site/unit_quizzes.js` consistency.
 - `test_exports.py` — `chapter_meta`/`build_solution`, the unit-quiz export in a sandboxed `ROOT`, the `past_exams.js`/`unit_quizzes.js` bundle contracts, the OKF export's "a broken input leaves the bundle intact" guarantee, and the grounding helpers plus `audit_sources.audit`.
@@ -64,7 +64,7 @@
 - Keep the suite stdlib-only (`unittest`); do not add pytest.
 
 ## Verification
-- `py -3 -m unittest discover -s tests` — 260 tests, must exit 0. Run after any change to `data/`, `coursegraph/`, or the export scripts.
+- `py -3 -m unittest discover -s tests` — the whole suite must exit 0. Run after any change to `data/`, `coursegraph/`, or the export scripts.
 - CI runs the same command on every push to `main` and on every pull request (`.github/workflows/tests.yml`).
 
 ## Child DOX Index

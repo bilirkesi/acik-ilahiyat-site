@@ -6,8 +6,8 @@
     "end": "2026-12-06",
     "scope": "vize"
   },
-  "createdAt": "2026-11-28T22:33:51Z",
-  "commit": "d47cf06",
+  "createdAt": "2026-12-02T06:47:42Z",
+  "commit": "35f622a",
   "method": "app.js pastFreq (sikcikan)",
   "courses": {
     "islam-mezhepleri-tarihi": {
@@ -25,76 +25,71 @@
       "scope": [
         1,
         2,
-        3
+        3,
+        4,
+        5,
+        6
       ],
       "halfLife": null,
       "units": [
         {
           "unit": 1,
-          "n": 15,
-          "share": 0.1807,
-          "scopeShare": 0.2941,
+          "n": 13,
+          "share": 0.1566,
+          "scopeShare": 0.1566,
           "years": 5,
           "inScope": true
         },
         {
           "unit": 2,
-          "n": 10,
-          "share": 0.1205,
-          "scopeShare": 0.1961,
-          "years": 5,
+          "n": 11,
+          "share": 0.1325,
+          "scopeShare": 0.1325,
+          "years": 4,
           "inScope": true
         },
         {
           "unit": 3,
-          "n": 26,
-          "share": 0.3133,
-          "scopeShare": 0.5098,
+          "n": 27,
+          "share": 0.3253,
+          "scopeShare": 0.3253,
           "years": 5,
           "inScope": true
         },
         {
           "unit": 4,
-          "n": 9,
-          "share": 0.1084,
-          "scopeShare": null,
+          "n": 13,
+          "share": 0.1566,
+          "scopeShare": 0.1566,
           "years": 5,
-          "inScope": false
+          "inScope": true
         },
         {
           "unit": 5,
-          "n": 13,
-          "share": 0.1566,
-          "scopeShare": null,
+          "n": 19,
+          "share": 0.2289,
+          "scopeShare": 0.2289,
           "years": 5,
-          "inScope": false
+          "inScope": true
         },
         {
           "unit": 6,
-          "n": 1,
-          "share": 0.012,
-          "scopeShare": null,
-          "years": 1,
-          "inScope": false
-        },
-        {
-          "unit": 0,
-          "n": 9,
-          "share": 0.1084,
-          "scopeShare": null,
-          "years": 4,
-          "inScope": false
+          "n": 0,
+          "share": 0.0,
+          "scopeShare": 0.0,
+          "years": 0,
+          "inScope": true
         }
       ],
       "topUnits": [
         3,
-        1
+        5
       ],
       "frequent": [
         {
           "text": "İmâmet",
           "key": "imamet",
-          "unit": 1,
+          "unit": 5,
           "years": 5,
           "n": 7
         },
@@ -122,14 +117,14 @@
         {
           "text": "Ebû Mansur el-Matürîdî (v. 333/944)",
           "key": "ebu mansur el-maturidi v. 333 944",
-          "unit": 3,
+          "unit": 4,
           "years": 3,
           "n": 2
         },
         {
           "text": "Hadis ehli",
           "key": "hadis ehli",
-          "unit": 3,
+          "unit": 4,
           "years": 3,
           "n": 2
         },
@@ -164,7 +159,7 @@
         {
           "text": "Yalancı peygamberlerle ve zekat vermeyen kabilelerle mücadele etmek",
           "key": "yalanci peygamberlerle ve zekat vermeyen kabilelerle mucadele etmek",
-          "unit": 0,
+          "unit": 3,
           "years": 2,
           "n": 2
         },
@@ -199,7 +194,7 @@
         {
           "text": "Hâşimî-Emevî çekişmesi",
           "key": "hasimi-emevi cekismesi",
-          "unit": 0,
+          "unit": 3,
           "years": 2,
           "n": 1
         },
