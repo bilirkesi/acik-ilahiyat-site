@@ -169,6 +169,16 @@ def course_data(proj, slug):
             "aofInfographic": aof,
             "nlmInfographic": nlm_infographics.get(i),
         })
+    # Kitap kontrol notları (data/<slug>/book_checks.json): altyazı tabanlı kart ve Soru & Cevap içeriğinin
+    # ders kitabıyla karşılaştırması. Yalnız eklenir; mevcut içerik yeniden üretilmez. data.js'e gömülür (çevrimdışı).
+    checks = d / "book_checks.json"
+    if checks.exists():
+        bc = json.loads(checks.read_text(encoding="utf-8"))
+        meta = {k: bc[k] for k in ("kaynak", "kapsam", "tarih") if bc.get(k)}
+        for key, entry in (bc.get("chapters") or {}).items():
+            i = int(key)
+            if 1 <= i <= len(chapters) and entry.get("maddeler"):
+                chapters[i - 1]["bookCheck"] = {**meta, **entry}
     mode = c.get("mode", "lectures")
     # Dersin dili: site bu dili sesli okuma ve ekran okuyucu icin kullanir (İngilizce ders Türkçe okunmaz).
     lang = language_code(load_university(proj.root, slug))
@@ -177,6 +187,9 @@ def course_data(proj, slug):
             "kind": "lectures" if mode == "lectures" else "sources",
             "notebook": m["notebook_url"], "sourceCount": m["source_count"],
             "language": lang, "chapters": chapters, "quiz": questions}
+    # Varsayılan vize kapsamı (bölüm numaraları). Yoksa site bölümlerin ilk yarısını alır.
+    if c.get("vize_chapters"):
+        course["vizeChapters"] = [int(n) for n in c["vize_chapters"] if 1 <= int(n) <= len(chapters)]
     book_units = book_unit_images(proj, slug, out_dir)
     if book_units:
         course["bookUnits"] = book_units
@@ -188,6 +201,14 @@ def course_data(proj, slug):
     sozluk = d / "sozluk.json"
     if sozluk.exists():
         course["sozluk"] = json.loads(sozluk.read_text(encoding="utf-8"))
+    # Okuma parçaları: metinler okuma.js'e (ayrı paket), katalog için yalnız başlık listesi data.js'e.
+    okuma = d / "okuma.json"
+    if okuma.exists():
+        ok = json.loads(okuma.read_text(encoding="utf-8"))
+        course["okuma"] = [{"id": t["id"], "unite": t.get("unite"), "baslik": t["baslik"], "yazar": t.get("yazar", ""),
+                            "ceviri": t.get("ceviri", "")} for t in ok.get("metinler", [])]
+        if ok.get("kaynak"):
+            course["okumaKaynak"] = ok["kaynak"]
     audio = chapter_audio(proj, slug)
     if audio:
         course["audio"] = audio
@@ -195,6 +216,20 @@ def course_data(proj, slug):
     if (proj.root / "site" / "apps" / f"{slug}.html").exists():
         course["app"] = f"apps/{slug}.html"
     return course
+
+
+def write_okuma(root, site, order):
+    """data/<slug>/okuma.json (Osmanlıca okuma parçaları) -> site/okuma.js (window.OKUMA).
+
+    Uygulama kabuğuna girer: internetsiz de okunur. Metin yoksa boş nesne yazılır.
+    """
+    out = {}
+    for slug in order:
+        f = root / "data" / slug / "okuma.json"
+        if f.exists():
+            out[slug] = json.loads(f.read_text(encoding="utf-8"))
+    (site / "okuma.js").write_text("window.OKUMA = " + json.dumps(out, ensure_ascii=False, separators=(",", ":")) + ";\n",
+                                   encoding="utf-8")
 
 
 def chapter_audio(proj, slug):
@@ -235,7 +270,7 @@ def book_unit_images(proj, slug, out_dir):
 
 def public_config(u):
     keys = ["name", "shortName", "tagline", "headline", "issuer", "issuerUrl", "passMark", "codePrefix", "colors",
-            "showNotebookLinks", "plannedCourses", "storageKey", "exams", "grading"]
+            "showNotebookLinks", "plannedCourses", "storageKey", "exams", "grading", "repoUrl", "forecast"]
     return {k: u[k] for k in keys if k in u}
 
 
@@ -421,7 +456,7 @@ def og_image(site, uni, data):
 
 # Kurulumda önbelleğe alınan uygulama kabuğu (görseller hariç; onlar ders paketlerinde).
 SHELL_FILES = ["index.html", "boot.js", "styles.css", "app.js", "data.js", "interactive.js", "coursegraph.js",
-               "past_exams.js", "unit_quizzes.js", "manifest.webmanifest", "favicon.svg"]
+               "graphx.js", "past_exams.js", "unit_quizzes.js", "okuma.js", "manifest.webmanifest", "favicon.svg"]
 SHELL_DIRS = ["fonts", "icons"]
 # Kendi kaynağımızdan gelen üçüncü taraf dosyaları (KaTeX). Uygulama kabuğuna girmez:
 # içerikte formül yok, 550 KB'ı her kurulumda önbelleğe almak boşa yük olur. Yalnızca
@@ -469,6 +504,7 @@ if __name__ == "__main__":
                                   + json.dumps(chat_summary(proj.root, order), ensure_ascii=False) + ";\n"
                                   + "window.OFFLINE = " + json.dumps(offline, ensure_ascii=False)
                                   + ";\n")
+    write_okuma(proj.root, site, order)
     v = str(int(time.time()))
     shutil.copy2(TEMPLATE_DIR / "app.js", site / "app.js")
     shutil.copy2(TEMPLATE_DIR / "boot.js", site / "boot.js")
@@ -486,6 +522,7 @@ if __name__ == "__main__":
     # coursegraph.js proje verisidir: site export üretir; yoksa boş stub.
     for name, stub in (
         ("coursegraph.js", "window.CG = { items: [], edges: {} };\n"),
+        ("graphx.js", "window.CGX = { v: 1, checks: [], q: {}, ch: {}, k: [] };\n"),
         ("past_exams.js", "window.PAST_EXAMS = {};\n"),
         ("unit_quizzes.js", "window.UNIT_QUIZZES = {};\n"),
         ("chat.js", "window.CHAT = {};\n"),

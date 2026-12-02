@@ -1,0 +1,1550 @@
+{
+ "kaynak": "Ders kitabı (AÖF, Kitap.pdf); sayfa numaraları kitabın basılı sayfalarıdır",
+ "kapsam": "Bölümün çalışma kartları ve Soru & Cevap maddeleri kitapla karşılaştırıldı. Sesli ders, quiz ve NotebookLM infografikleri karşılaştırılmadı, yeniden üretilmedi.",
+ "tarih": "2026-11-28",
+ "chapters": {
+  "1": {
+   "uniteler": [
+    1
+   ],
+   "sayfalar": "2-31",
+   "maddeler": [
+    {
+     "durum": "dogru",
+     "metin": "Sapir-Whorf varsayımı (dil, dünyayı algılama biçimini belirler) ve Eflatun-Aristo'nun karşıt görüşü (düşünce dili belirler) kitapla aynı.",
+     "sayfa": "7, 22-23",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Safir-Whorf Varsayımı"
+      },
+      {
+       "tur": "soru",
+       "metin": "Safir Whorf varsayımı ile Eflatun ve Aristo'nun dil-düşünce ilişkisine yaklaşımları arasındaki fark nedir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Muharrem Ergin ve Tahsin Banguoğlu'nun dil tanımları kitaptaki tanımlarla aynı.",
+     "sayfa": "4",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Dil (Muharrem Ergin'in Tanımı)"
+      },
+      {
+       "tur": "soru",
+       "metin": "Dil bilgisi literatüründe dilin tanımı nasıl yapılmaktadır ve bilimsel açıdan temel özellikleri nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Ölçünlü dil, değişkelerin ortak çatı dilidir; Türkiye'de bu, İstanbul Türkçesidir.",
+     "sayfa": "3, 9-10",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Ölçünlü Dil"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Devlet dili / resmî dil ayrımı, İspanyolca-Baskça-Katalanca örneği ve Rumeli Türkçesinin yerli azınlık dili sayılması kitapla aynı.",
+     "sayfa": "11-12",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Devlet Dili ve Resmî Dil Ayrımı"
+      },
+      {
+       "tur": "soru",
+       "metin": "Devlet dili ile resmi dil arasındaki fark nedir ve bölgesel diller ile azınlık dillerine kaynaklarda hangi örnekler verilmiştir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Altay dilleri (Türk, Moğol, Mançu-Tunguz; Korece ve Japonca 'muhtemel' üye) ve dil aileleri listesi kitapla aynı.",
+     "sayfa": "14-15",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Altay Dilleri"
+      },
+      {
+       "tur": "soru",
+       "metin": "Dünya dilleri köken, yapı ve söz dizimi bakımından nasıl sınıflandırılmaktadır?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Yapı bakımından üç grup (bitişken, bükünlü, yalınlayan) ve söz dizimine göre altı grup; Türkçe ÖNY dilidir.",
+     "sayfa": "16-17",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Yapı Bakımından Dünya Dilleri"
+      },
+      {
+       "tur": "kart",
+       "metin": "Söz Dizimi Bakımından Türkçe"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Dil politikaları: tek dillilik (Almanya, Fransa, Türkiye), eşit çok dillilik (Belçika), ulusal/bölgesel sistem (Hindistan).",
+     "sayfa": "11",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Siyasal Dil Politikaları Türleri"
+      },
+      {
+       "tur": "soru",
+       "metin": "Ülke yönetimlerinin uyguladığı dil politikaları hangi türlere ayrılır ve bunlara hangi ülkeler örnek verilmektedir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Dilin doğuşu kuramları (tek köken, çok köken, yansıma, ünlem, etkileşim) kitapta var. Kitap ayrıca Ding-dong ve Güneş dil kuramını da sayar.",
+     "sayfa": "8",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Dillerin doğuşunu açıklamaya çalışan başlıca kuramlar nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Jargon ve kod değiştirme tanımları kitapla aynı.",
+     "sayfa": "6, 10",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Argo, jargon ve kod değiştirme kavramları ne anlama gelmektedir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Durumsal dil türü, konuşma bağdaşması ve kadınların dil kullanımı (ayrıntılı renk adları, dolaylı anlatım, standart biçim) kitapla aynı.",
+     "sayfa": "23-25",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Toplumsal yaşamın ve sosyal değişkenlerin dil kullanımı üzerindeki etkileri nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "duzeltme",
+     "metin": "Altyazıda 'en eski yazılı belge yaklaşık 6000 yıllık' deniyor. Kitap: en eski belge MÖ 3500 civarına ait Sümerce Kiş tabletidir; elimizde yalnızca 'son beş bin yıl'ın yazılı belgesi vardır.",
+     "sayfa": "8",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Safir Whorf varsayımı ile Eflatun ve Aristo'nun dil-düşünce ilişkisine yaklaşımları arasındaki fark nedir?"
+      }
+     ]
+    },
+    {
+     "durum": "duzeltme",
+     "metin": "Altyazıda argo için 'gizlilik amacı' deniyor; kitap bunu söylemez. Kitaba göre argo, belirli meslek ya da toplumsal gruplara özgü, grup dışından kolayca anlaşılamayan ve prestiji ölçünlü dile göre çok düşük olan özel dildir.",
+     "sayfa": "10",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Argo, jargon ve kod değiştirme kavramları ne anlama gelmektedir?"
+      }
+     ]
+    },
+    {
+     "durum": "duzeltme",
+     "metin": "Türkçenin Avrupa'da konuşulma süresi kitabın içinde iki farklı verilir: metinde 'en az bin yıl' (s. 12), özette 'en az bin beş yüz yıl' (s. 26). Altyazı 1500 yılı kullanıyor. Soruda iki rakam da çıkabilir, kitaptaki bağlama dikkat et.",
+     "sayfa": "12, 26",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Türkçenin dünya dilleri arasındaki yeri ve yapısal özellikleri nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "duzeltme",
+     "metin": "Altyazı Türkçeyi Altay ailesinin 'en önemli üyesi' diye anlatıyor. Kitap: Türkçe, Altay dillerinin yazı dili sayısı bakımından en kalabalık dilidir; Altay ailesine bağlılığı da 'köken bakımından tartışmalı'dır.",
+     "sayfa": "14, 26",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Türkçenin dünya dilleri arasındaki yeri ve yapısal özellikleri nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "eksik",
+     "metin": "Ölçünlü dilin oluşma aşamaları: seçim > kodlama > yerleştirme > seçkinleştirme.",
+     "sayfa": "10"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Lingua franca: farklı dilleri konuşanların ortak iletişim aracı (bugün İngilizce). Uluslararası dil = küresel dil = ortak dil.",
+     "sayfa": "9, 12"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Türkçe, MS 8. yüzyıla uzanan belgeleri ve kendine özgü Run alfabesiyle Avrupa'daki pek çok dilden daha eski yazılı belgelere sahiptir; 8. yüzyıldan beri devlet ve kültür dilidir.",
+     "sayfa": "26"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Türkiye Türkçesi, Azerbaycan Türkçesi ve Gagauzca ile birlikte Oğuz dillerinin batı koluna aittir. Resmî kaynaklarda 'Türkçe' yalnızca Türkiye Türkçesini anlatır; diğerleri 'Türki (Turkic)' diye anılır.",
+     "sayfa": "26-27"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Dil sürekli değişen doğal bir sistemdir; Ergin'in at-otomobil benzetmesi: dile ancak kendi yasalarının izin verdiği ölçüde müdahale edilebilir.",
+     "sayfa": "26"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Kültürün en kapsayıcı tanımı ve 'kolektif bilinç'; renklerin kültürden kültüre farklı anlam taşıması (kara/ak örnekleri).",
+     "sayfa": "20, 27"
+    }
+   ]
+  },
+  "2": {
+   "uniteler": [
+    2
+   ],
+   "sayfalar": "32-61",
+   "maddeler": [
+    {
+     "durum": "dogru",
+     "metin": "Eski Türkçe dönemi MS 5.-10. yüzyıllardır ve Köktürk ile Uygur evrelerine ayrılır.",
+     "sayfa": "36-37",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Eski Türkçe Dönemi"
+      },
+      {
+       "tur": "soru",
+       "metin": "Eski Türkçe dönemi hangi evrelere ayrılır ve bu evrelerin öne çıkan temel nitelikleri ile eserleri nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Orhun yazıtları: Orkun ırmağı kıyısında granit üzerine yazılmış, 1893'te V. Thomsen okumuş, ilk yayını W. Radloff yapmış. Dikiliş: Tonyukuk 725-726, Köl Tigin 732, Bilge Kağan 735.",
+     "sayfa": "36",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Orhun Yazıtları"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Yeni Lisan hareketi 1911'de Genç Kalemler'de Ömer Seyfettin ve Ali Canip'le başladı; İstanbul halkının konuşma dilini esas aldı.",
+     "sayfa": "49, 51",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Yeni Lisan Hareketi"
+      },
+      {
+       "tur": "soru",
+       "metin": "Yeni Lisan hareketi kimler tarafından başlatılmıştır ve temel prensipleri nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Şemsettin Sami 'Osmanî' yerine 'Türkî' adını kullandı; Kamus-ı Türkî en iyi Türkçe sözlüklerden biridir.",
+     "sayfa": "51",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Şemsettin Sami"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Dil Encümeni (10 Haziran 1928) 20 alfabeyi inceleyip dört esası belirledi; yeni alfabe 1 Kasım 1928'de kabul edildi, 1929 başından itibaren zorunlu oldu.",
+     "sayfa": "53",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "1 Kasım 1928"
+      },
+      {
+       "tur": "soru",
+       "metin": "Harf Devrimi sürecinde kurulan Dil Encümeni yeni alfabe için hangi temel esasları belirlemiştir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "1924'te Türkiyat Enstitüsü (Fuat Köprülü), 12 Temmuz 1932'de Türk Dili Tetkik Cemiyeti (TDK) kuruldu.",
+     "sayfa": "54, 57",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Türk Dil Kurumu"
+      },
+      {
+       "tur": "soru",
+       "metin": "Mustafa Kemal Atatürk'ün direktif ve öncülüğünde Türk dili ile ilgili kurulan ilk iki kurum ve tarihleri nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Orta Türkçe X. yüzyılda İslam'la başlar, Karahanlı ve Harezm olarak ikiye ayrılır; sonra Kuzey (Kıpçak), Doğu (Çağatay) ve Batı (Eski Oğuz) yazı dilleri oluşur.",
+     "sayfa": "37-38",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Orta Türkçe döneminin özellikleri nelerdir ve bu dönemde verilen temel eserler hangileridir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Soğd alfabesi 22 harflidir, sağdan sola yazılır, Türkçeyi yazmada yetersizdir; VIII. yüzyılda Türklere gelip Uygur alfabesine dönüştü.",
+     "sayfa": "44",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Soğd alfabesinin özellikleri nelerdir ve Uygur alfabesinin oluşumundaki rolü nedir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Hun döneminde Türkçenin izleri Çin kaynaklarındadır; MS 329 tarihli, Çince söyleyişle kaydedilmiş iki cümle Türkçenin ilk cümle örneğidir.",
+     "sayfa": "36",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Türk dilinin yazıyla izlenebilen ilk dönemi hangisidir ve bu dönemde Türkçeye ait hangi izler bulunmaktadır?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Anadolu'daki yazı dilinin dönemleri: XV. yüzyıl sonuna kadar Eski Oğuz Türkçesi, XX. yüzyıl başına kadar Osmanlı Türkçesi, sonrası Çağdaş Türkiye Türkçesi.",
+     "sayfa": "49",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Türkiye Türkçesinin tarihsel gelişim evreleri hangi adlarla dönemlendirilir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Türkçe belgelerle izlenebilen yaklaşık 1350 yılda 13 farklı alfabeyle yazıldı; nedeni göçler, fetihler ve din-kültür değişiklikleridir.",
+     "sayfa": "41",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Türklerin tarih boyunca çok sayıda farklı alfabe kullanmasının ana sebepleri nelerdir ve toplam kaç alfabe kullanılmıştır?"
+      }
+     ]
+    },
+    {
+     "durum": "kitapta_yok",
+     "metin": "Köktürk alfabesinde '4 ünlü işareti' ve 'iki nokta ile sözcük ayırma' bilgisi kitapta geçmiyor. Kitap şunu söyler: Köktürk alfabesi ilk düzenli, kuralları yerleşmiş yazı sistemidir ve Türkçenin seslerini yazmada tarih boyunca kullanılan bütün alfabelerden daha yeterlidir.",
+     "sayfa": "41-42",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Köktürk Alfabesi"
+      },
+      {
+       "tur": "soru",
+       "metin": "Türklerin tarih boyunca kullandığı ilk milli alfabe hangisidir ve bu alfabenin temel özellikleri nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "duzeltme",
+     "metin": "Eski Oğuz (Eski Anadolu) Türkçesinin başlangıcını kitap '12. yüzyıl sonları' olarak verir, bitişi 15. yüzyıl sonudur. Anadolu'da Oğuz temelli yazı dili ise XIII. yüzyıldan itibaren oluşur.",
+     "sayfa": "40, 48",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Eski Oğuz Türkçesi"
+      }
+     ]
+    },
+    {
+     "durum": "duzeltme",
+     "metin": "Altyazıdaki 'kelime başı kafiye' için kitaptaki terim 'mısra başı uyağı'dır (Altay aliterasyonu): dörtlükteki dizelerin aynı seslerle başlaması.",
+     "sayfa": "37",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Eski Türkçe dönemi hangi evrelere ayrılır ve bu evrelerin öne çıkan temel nitelikleri ile eserleri nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "eksik",
+     "metin": "Esik kurganı (Kazakistan) tasındaki 26 harflik yazı MÖ IV.-V. yüzyıla aittir ve Köktürk harflerinin tarihini Orhun yazıtlarından yaklaşık 1200 yıl geriye götürür.",
+     "sayfa": "35, 42"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Köktürk yazısının kökeni tartışmalıdır (Runik, Grek, Arami, Soğd-Pehlevi, Türk damgaları görüşleri); hiçbiri kesin kabul görmez.",
+     "sayfa": "42"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Mani alfabesi: Uygur kağanı Bögü 762'de Mani dinini kabul edince kullanıldı; din yoluyla gelen ilk alfabedir. Uygur alfabesi VIII.-XVII. yüzyıllar arasında kullanıldı.",
+     "sayfa": "43-44"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Kutadgu Bilig 1069'da Yusuf Has Hacip tarafından yazıldı (6645 beyit); Divanü Lugati't-Türk 1072-1077'de Kaşgarlı Mahmut tarafından yazıldı (7000'den fazla kelime).",
+     "sayfa": "38"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Türkler bugün üç alfabe kullanır: Latin, Kiril ve Arap. Türk-Latin alfabesi 29 harfle kabul edildi.",
+     "sayfa": "41, 53"
+    },
+    {
+     "durum": "eksik",
+     "metin": "TDK'nin ilk faaliyeti 26 Eylül 1932'de Dolmabahçe'deki dil kurultayıdır. 1926'da Bakü'de Birinci Türkoloji Kurultayı toplandı.",
+     "sayfa": "54, 57"
+    }
+   ]
+  },
+  "3": {
+   "uniteler": [
+    3
+   ],
+   "sayfalar": "62-93",
+   "maddeler": [
+    {
+     "durum": "dogru",
+     "metin": "Ses bilgisinin tanımı ve üç alanı (söyleyiş, akustik, işitsel ses bilgisi) kitapla aynı.",
+     "sayfa": "63",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Ses Bilgisi (Fonetik)"
+      },
+      {
+       "tur": "soru",
+       "metin": "Ses bilgisi (fonetik) nedir ve konuşma seslerinin üretimi ile algılanmasını araştıran alt dallar hangileridir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Konuşma sesi: akciğerden diyafram ve göğüs kaslarıyla pompalanan hava ses tellerinden geçer. m, n ve ñ geniz sesi, diğerleri ağız sesidir.",
+     "sayfa": "64, 69",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Konuşma sesleri insan vücudunda nasıl üretilir ve ağız ile geniz sesleri arasındaki temel fark nedir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Artlık-önlük ve dudak uyumu tanımları; Türkçe kökenli sözcüklerde ilk hece dışında o/ö bulunmaması; ünlü çatışmasında y ünsüzünün türemesi kitapla aynı.",
+     "sayfa": "71-73, 75",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Artlık-Önlük Uyumu (Büyük Ünlü Uyumu)"
+      },
+      {
+       "tur": "kart",
+       "metin": "Dudak Uyumu (Küçük Ünlü Uyumu)"
+      },
+      {
+       "tur": "soru",
+       "metin": "Türkçedeki ünlü uyumları nelerdir ve Türkçe kelimelerde ünlü çatışması nasıl önlenir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Ünlüler önlük-artlık, darlık-genişlik, düzlük-yuvarlaklık ve uzunluk-kısalığa göre sınıflanır. Uzun ünlüler alıntı sözcüklerde görülür ve ek alınca açık hecede ortaya çıkar (ha-yā-tım).",
+     "sayfa": "66-67, 73",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Türkçedeki ünlü sesler hangi temel ölçütlere göre sınıflandırılır ve Türkçe kökenli sözcüklerde uzun ünlü bulunur mu?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Türkçede altı çeşit hece vardır, bir hecede en çok dört ses bulunur; kök ya da hece sonunda üç ünsüz yan yana gelmez.",
+     "sayfa": "74, 76",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Türkçedeki Hece Yapısı"
+      },
+      {
+       "tur": "soru",
+       "metin": "Türkçede hece yapısı nasıldır ve bir hecede en fazla kaç ses yer alabilir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Ses olaylarının nedenleri: en az çaba yasası, telafi uzunluğu, seslerin birbirini etkilemesi, yabancı dillerin etkisi.",
+     "sayfa": "77-78",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "En Az Çaba Yasası"
+      },
+      {
+       "tur": "soru",
+       "metin": "Dilde ses olaylarının meydana gelme nedenleri nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Ötümsüzleşme: ötümlü ünsüzün ötümsüze dönüşmesi, özellikle eklenmelerde.",
+     "sayfa": "84",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Ötümsüzleşme (Ünsüz Sertleşmesi)"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Parçalar üstü birimler (vurgu, durak, tonlama); bölme (BÖLme / bölME) ve 'Yeşil / gözlere iyi gelir' örnekleri kitapta aynen var.",
+     "sayfa": "86-87",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Parçalar Üstü Ses Birimleri"
+      },
+      {
+       "tur": "soru",
+       "metin": "Parçalar üstü ses birimleri nelerdir ve anlatımdaki rolleri nasıl açıklanmaktadır?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Ünlü ve ünsüz ses olaylarının listesi kitaptaki özetle örtüşüyor.",
+     "sayfa": "89",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Türkçede ünlülerde ve ünsüzlerde görülen temel ses olayları nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Ünsüzlerin dört ölçütü: oluşum yeri, ötümlü/ötümsüz, sürekli/süreksiz, ağız/geniz. b, p, m çift dudak ünsüzüdür; Türkçede en az 21 ünsüz vardır.",
+     "sayfa": "68-69, 74",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Ölçünlü Türkçede ünsüz sesler hangi dört temel ölçüte göre sınıflandırılır?"
+      }
+     ]
+    },
+    {
+     "durum": "duzeltme",
+     "metin": "Söz başında bulunmayan ünsüzler listesinde altyazı z'yi atlıyor. Kitaptaki tam liste: c, f, ğ, h, j, l, m, n, ñ, p, r, ş, v, z (şimdi, nere, yansımalar gibi istisnalarla).",
+     "sayfa": "70",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Türkçe kökenli sözcüklerde söz başında, ortasında ve sonunda bulunmayan sesler ile ilgili kurallar nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "duzeltme",
+     "metin": "'Türkçe kökenli sözcüklerde birincil uzun ünlü yoktur' kuralının kitapta istisnası var: yad 'yabancı' ve yarın gibi bir iki sözcük.",
+     "sayfa": "73",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Birincil Uzun Ünlü"
+      },
+      {
+       "tur": "soru",
+       "metin": "Türkçedeki ünlü sesler hangi temel ölçütlere göre sınıflandırılır ve Türkçe kökenli sözcüklerde uzun ünlü bulunur mu?"
+      }
+     ]
+    },
+    {
+     "durum": "duzeltme",
+     "metin": "Kitap, yazım sistemine göre 8 ünlü kabul edildiğini, ses bilimsel olarak ise uzun ünlüler ve ön a ile birlikte bu sayının en az 12 olduğunu söyler.",
+     "sayfa": "66-67",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Türkçedeki ünlü sesler hangi temel ölçütlere göre sınıflandırılır ve Türkçe kökenli sözcüklerde uzun ünlü bulunur mu?"
+      }
+     ]
+    },
+    {
+     "durum": "eksik",
+     "metin": "Ses olaylarının nedenleri arasında kitap 'en çok çaba ilkesi'ni ve yazımın etkisini de sayar.",
+     "sayfa": "77"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Söz sonunda b, c, d, ġ, g bulunmaz (ad, od, sac, yad gibi birkaç istisna). j sesi yansımalar dışında yalnız alıntılarda görülür (Farsça, Fransızca).",
+     "sayfa": "70-71"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Göçüşme (metatez): iki sesin yer değiştirmesi (kirpik > kiprik, yanlış > *yalnış); ölçünlü dilde seyrek, ağızlarda yaygın.",
+     "sayfa": "83"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Ünsüz aykırılaşması (tepme > tekme, muşammaʿ > muşamba) ve ünsüz ikizleşmesi örnekleri.",
+     "sayfa": "85"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Türkçe genel olarak vurgusu sonda olan bir dildir; yapım eki eklendikçe vurgu sona kayar. Vurgu yer değiştirince anlam değişebilir (AYdın / ayDIN).",
+     "sayfa": "86"
+    }
+   ]
+  },
+  "4": {
+   "uniteler": [
+    4
+   ],
+   "sayfalar": "94-121",
+   "maddeler": [
+    {
+     "durum": "dogru",
+     "metin": "Biçim birim, ses ve yapı yönünden anlamlı en küçük ögedir; sözcük ve ek kavramlarını birlikte kapsar. Bağımsız (kök) ve bağımlı (ek) biçim birim ayrımı kitapla aynı.",
+     "sayfa": "95-96",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Biçim Birim"
+      },
+      {
+       "tur": "kart",
+       "metin": "Bağımsız ve Bağımlı Biçim Birimler"
+      },
+      {
+       "tur": "soru",
+       "metin": "Biçim birim nedir, bağımsız ve bağımlı biçim birimler arasındaki fark nasıldır?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Taban, ekin getirildiği yalın sözcüktür; kök ya da türemiş olabilir (göz > gözlük > gözlükçü > gözlükçülük).",
+     "sayfa": "96",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Taban"
+      },
+      {
+       "tur": "soru",
+       "metin": "Biçim bilgisinde kök, gövde ve taban kavramları nasıl tanımlanır ve aralarındaki ilişki nedir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "İşlek ek ve fosil biçim birim tanımları; altmış/yetmiş'teki -mIş örneği kitapta aynen var.",
+     "sayfa": "97-98",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "İşlek Ek ve Fosil Biçim Birim"
+      },
+      {
+       "tur": "soru",
+       "metin": "Yapım ekleri ne işe yarar, işlek ek ve fosilleşmiş ek kavramları ne anlama gelir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Ad çekim ekleri: durum, iyelik, çoğul, soru ve aitlik ekleri. 3. kişi iyelik ekiyle durum eki arasına zamir n'si girer (ev-i-n-e).",
+     "sayfa": "101-102",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Ad çekim ekleri hangi gruplara ayrılır ve cümlede ne tür işlevler üstlenir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Tarz, i- eyleminin geçmiş zamanlarda ve şart kipinde çekimlenmesiyle oluşur. Dört tarz: bildirme, öykü, rivayet, şart.",
+     "sayfa": "104",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Eylem Çekiminde Tarz"
+      },
+      {
+       "tur": "soru",
+       "metin": "Eylem çekiminde tarz nedir ve Türkçede kaç farklı tarz bulunmaktadır?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Çatı: etken / edilgen (duvarları boyadı / duvarlar boyandı); ayrıntıda dönüşlü, edilgen, işteş, ettirgen.",
+     "sayfa": "99-100",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Eylemden eylem yapım ekleriyle sağlanan çatı görünümleri nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Örnekseme, kırpma, karma, kısaltma, kalıplaşma tanımları kitapla aynı.",
+     "sayfa": "107-109, 115",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Örnekseme"
+      },
+      {
+       "tur": "soru",
+       "metin": "Türkçede ekleme dışındaki diğer sözcük yapımı yolları nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Yerlileştirme (halk etimolojisi) ve İstanbul'un 'İslam' ile 'bol'dan geldiği açıklaması kitapta aynen var.",
+     "sayfa": "111",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Anlam bakımından sözcük türleri nasıl sınıflandırılır ve yerlileştirme ne anlama gelir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Zamirler, Türkçeye başka dillerden kopyası olmayan tek sözcük türüdür.",
+     "sayfa": "113",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Tür ve görev bakımından sözcükler nasıl gruplandırılır ve Türkçede adlar ile zamirlerin dikkate değer özellikleri nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "duzeltme",
+     "metin": "Kartta eylemsilerin 'yan cümle oluşturmadığı' yazıyor. Kitap tam tersini söyler: eylemsiler ad, sıfat ve bağlaç işlevinde bulunabilen ve yan cümle kurabilen sözcüklerdir.",
+     "sayfa": "104",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Eylemsi (Fiilimsi)"
+      }
+     ]
+    },
+    {
+     "durum": "duzeltme",
+     "metin": "Kartta ad çekim eklerine ilgi eki, tamlama ekleri ve ek eylem de sayılmış. Kitabın listesi: durum, iyelik, çoğul, soru ve aitlik ekleri.",
+     "sayfa": "101",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Ad Çekim Ekleri"
+      }
+     ]
+    },
+    {
+     "durum": "eksik",
+     "metin": "Sözcük yapımı yolları kitapta daha geniş: kasıtlı yaratma, ters türetme, derleme, tarama, genelleşme ve kopyalama da sayılır.",
+     "sayfa": "107"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Eylem; zaman, tarz, görünüş, çatı ve kip kategorilerine göre çekime girer. Eylem çekim ekleri soru eki dışında ad çekim eklerinden tamamen farklıdır.",
+     "sayfa": "103"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Yalnız bir sözcükte bulunan eke 'tek örnek' denir. Tarihî değişime bakan yöntem art zamanlı, tek döneme bakan yöntem eş zamanlıdır.",
+     "sayfa": "97-98"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Çoğul eki çokluk dışında aile (Osmanlılar), abartma (dünyalar kadar) ve zaman (geceleri) anlamı da verebilir; diğer ad çekim eklerinden önce gelir.",
+     "sayfa": "102"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Çağrıştırma anlamı: bir sözcüğün akla getirdiği başka anlam (führer > Hitler).",
+     "sayfa": "111"
+    }
+   ]
+  },
+  "5": {
+   "uniteler": [
+    5
+   ],
+   "sayfalar": "122-157",
+   "maddeler": [
+    {
+     "durum": "dogru",
+     "metin": "Cümle bilgisi (söz dizimi) tanımı ve iki inceleme birimi (yargı taşımayan sözcük öbekleri ile yargı taşıyan cümle) kitapla aynı. Terim Eski Yunanca syn- 'birlikte' + táxis 'düzenleme'den gelen sentakstır.",
+     "sayfa": "123",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Cümle Bilgisi (Söz Dizimi)"
+      },
+      {
+       "tur": "soru",
+       "metin": "Cümle bilgisi (söz dizimi) nedir ve ilgilendiği temel inceleme birimleri nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Sözcük öbeği yargısızdır; yardımcı öge önce, asıl öge sonra gelir. Öbek olup olmadığını anlamak için öge dizilişi değiştirilir: sözcükler birlikte hareket ediyorsa öbektir.",
+     "sayfa": "124",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Sözcük Öbeği"
+      },
+      {
+       "tur": "soru",
+       "metin": "Sözcük öbeği nedir ve bir söz dizisinde yer alan sözcüklerin öbek oluşturup oluşturmadığı nasıl anlaşılır?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Ad tamlamasının üç türü: belirtili, belirtisiz, takısız. Belirtisiz tamlamada yalnız tamlanan iyelik eki alır ve süreklilik gereği araya başka sözcük girmez (limon ağacı).",
+     "sayfa": "125-126",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Ad tamlamaları kaç türe ayrılır ve belirtisiz ad tamlamasının temel özellikleri nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Bütün dillerde temel ögeler yüklem ve öznedir; özne ile yüklem tekillik-çoğulluk bakımından uyumlu olmalıdır. Belirsizlik zamiri ve topluluk ismi özne olunca, var/yok/gerek/lazım yüklem olunca yüklem tekil olur.",
+     "sayfa": "132, 136-137",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Cümlenin Temel Ögeleri"
+      },
+      {
+       "tur": "soru",
+       "metin": "Cümlenin temel ögeleri nelerdir ve yüklem ile özne arasındaki dil bilgisel uyum kuralları nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Tamamlayıcı ögeler nesne, yer tamlayıcısı ve zarf tümlecidir; bunları buldurmak için sorulan sorular kitaptakiyle aynı.",
+     "sayfa": "132, 150",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Cümlenin tamamlayıcı ögeleri nelerdir ve bu ögeleri bulmak için yükleme hangi sorular sorulur?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "İsim-fiil öbeği -mAk, -mA, -Iş ile kurulur ve zarf dışında bütün ögeleri oluşturabilir; sıfat-fiil öbeği bütün ögeleri oluşturabilir; zarf-fiil öbeği -ArAk, -Ip, -IncA, -mAdAn gibi eklerle kurulur.",
+     "sayfa": "128, 130-131",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Eylemsi öbekleri nelerdir ve eylemsi öbeklerinin cümlede üstlendikleri görevsel farklar nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Geçişli eylem edilgen çatıya girince nesne bulunmaz, işten etkilenen sözde öznedir. Gereklilik kipinin teklik 3. kişisiyle ve '-mAk gerek / -mAk lazım' kalıbıyla kurulan bazı cümlelerde özne bulunmaz.",
+     "sayfa": "134-135",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Geçişsiz eylemler ile edilgen çatılı eylemlerin kullanıldığı cümlelerde nesne ve özne durumu nasıldır?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Basit cümle tek yargılı, tek yüklemlidir. İçinde isim-fiil, sıfat-fiil veya zarf-fiil öbeği bulunsa da tek yargı bildirdiği için basit cümledir (kitap bunların 'girişik cümle' diye birleşik sayılmasına karşı çıkar).",
+     "sayfa": "143",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Basit Cümle"
+      },
+      {
+       "tur": "soru",
+       "metin": "İçinde eylemsi (fiilimsi) bulunan cümleler yapısına göre neden basit cümle olarak değerlendirilir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Birleşik cümle temel cümle ile onu şart, sebep, dilek, açıklama gibi anlamlarla tamamlayan yan cümle(ler)den oluşur. Türleri: şartlı, iç içe ve ki'li birleşik cümle.",
+     "sayfa": "143",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Birleşik Cümle"
+      },
+      {
+       "tur": "soru",
+       "metin": "Birleşik cümle nedir ve kaça ayrılır?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Sıralı cümleler virgül veya noktalı virgülle bağlanır, temel-yan cümle bağı yoktur; öge ortaklığı varsa bağımlı, yoksa bağımsız sıralı cümledir. Bağlı cümleler bağlama edatlarıyla bağlanır.",
+     "sayfa": "144-145",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Sıralı Cümle"
+      },
+      {
+       "tur": "kart",
+       "metin": "Bağlı Cümle"
+      },
+      {
+       "tur": "soru",
+       "metin": "Sıralı cümle ile bağlı cümle arasındaki temel yapısal fark nedir ve bağımlı sıralı cümle ne anlama gelir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Ad cümlesinde yüklem ek eylemle çekimlenen ad veya ad soylu öbektir; genellikle özne ve yüklemden oluşur ve genellikle nesne almaz.",
+     "sayfa": "146",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Ad Cümlesi"
+      }
+     ]
+    },
+    {
+     "durum": "duzeltme",
+     "metin": "Kitaptaki kural organ, bitki, hayvan ve zaman adları ile cansız varlıkların çoğulları özne olduğunda yüklemin tekil olmasıdır (Sonbaharın gelmesiyle bütün kuşlar göçtü). Cevapta 'çoğul' koşulu ve zaman adları eksik.",
+     "sayfa": "137",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Cümlenin temel ögeleri nelerdir ve yüklem ile özne arasındaki dil bilgisel uyum kuralları nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "eksik",
+     "metin": "Türkçede öge sırası özne-tümleç-yüklemdir. Bir cümlede birden fazla özne, nesne veya tümleç olabilir ama yüklem tektir; yüklem sayısı kadar cümle vardır.",
+     "sayfa": "132-133"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Ki'li birleşik cümlede temel cümle yan cümleden önce gelir; bu, Türkçenin 'yardımcı öge asıl ögeden önce' kuralına uymaz.",
+     "sayfa": "144"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Özne türleri: gerçek, gizli, sözde, gramerce, mantıkça, örtülü özne. 'Tarafından, yüzünden' gibi sözcüklerle verilen örtülü özne, çözümlemede zarf tümleci sayılır.",
+     "sayfa": "136"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Belirtili nesne yükleme sorulan 'neyi? kimi?' ile, belirtisiz nesne özne bulunduktan sonra sorulan 'ne?' ile bulunur. Cümle dışı ögeler yüklemi tamamlamaz, açıklama ve bağlama işleviyle cümleye yardım eder.",
+     "sayfa": "141, 150"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Tamlayan-tamlanan ilişkisi olmayan öbekler: unvan, edat, bağlama, sayı, tekrar öbeği, birleşik sözcük, birleşik eylem, isim-fiil, sıfat-fiil, zarf-fiil ve kısaltma öbeği.",
+     "sayfa": "127-128, 150"
+    }
+   ]
+  },
+  "6": {
+   "uniteler": [
+    6
+   ],
+   "sayfalar": "158-187",
+   "maddeler": [
+    {
+     "durum": "dogru",
+     "metin": "Söz varlığı yalnız sözlükteki sözcükler değil; deyimler, atasözleri, kalıp sözler, ikilemeler, terimler, argolaşmış sözler, ilişki sözleri, alkış ve kargışlardır. Söz varlığının ortaya koyduğu kavramlar dünyasına 'dil içi dünya görüşü' denir.",
+     "sayfa": "159",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Söz Varlığı"
+      },
+      {
+       "tur": "soru",
+       "metin": "Bir dilin söz varlığı denildiğinde ne anlaşılmalıdır ve Doğan Aksan'ın belirttiği üzere dillerin zenginliğinin temel ölçütü nedir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Dillerin zenginliğinin başta gelen ölçüsü duygu, düşünce ve kavramları anlatabilme gücüdür; sözcük sayısından önemlisi sözcük türetme ve soyutlama gücüdür.",
+     "sayfa": "159",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Bir dilin söz varlığı denildiğinde ne anlaşılmalıdır ve Doğan Aksan'ın belirttiği üzere dillerin zenginliğinin temel ölçütü nedir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Deyim tanımı kitapla aynı. Birleşik sözcüğün arasına öge giremez, deyimin arasına girebilir; deyimin ikinci sözcüğü normal fiil gibi çekimlenir. Deyimlerin büyük kısmı mastarla biter.",
+     "sayfa": "161-162, 164",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Deyim"
+      },
+      {
+       "tur": "soru",
+       "metin": "Deyim nedir ve deyimlerin atasözleri ile birleşik sözcüklerden ayrılan temel farkları nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Atasözleri ağızdan ağza aktarılarak kalıplaşır; hiçbir sözcüğü değiştirilemez, eş anlamlısıyla bile yer değiştirilemez.",
+     "sayfa": "166",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Atasözü"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "İkileme anlatımı güçlendirmek için aynı sözcüğün tekrarı veya yakın, karşıt ya da sesçe benzer iki sözcüğün yan yana kullanılmasıdır; dilin müzik yönüne katkı sağlar, atasözü ve deyimlerin ezberlenmesini kolaylaştırır.",
+     "sayfa": "167",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "İkileme"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Ağız, bir lehçenin ülke veya bölge içinde küçük ses farklılıklarıyla ayrılan kollarıdır. Dilin kendi ağız ve lehçelerinden yaptığı alıntılara iç alıntı denir; algın (cılız) ve sumsuk (yumruk) kitaptaki örnekler arasındadır.",
+     "sayfa": "171-172",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Ağız ve İç Alıntı"
+      },
+      {
+       "tur": "soru",
+       "metin": "Ağız nedir ve ölçünlü dilin oluşumunda ağız unsurlarından nasıl yararlanılır?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Türkçede m sesiyle sözcük başlamaz ama m maddesi sözlüklerin en hacimli maddesidir; bu sözcüklerin çok büyük kısmı Arapçadan alınmadır.",
+     "sayfa": "170",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Türkçe Sözlük'teki M maddesinin hacimsel genişliği diller arası etkileşim ve alıntı sözcükler bağlamında nasıl açıklanmaktadır?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Argo gizli ve sanatlı bir dildir, sövgü ise açık ve kaba anlatımdır. Türk argosundaki yabancı sözcüklerin çok büyük kısmı Rumcadır. 'Kaçmak' için kirişi kırmak, toz olmak, zamkinos etmek gibi argo karşılıklar kitapta var.",
+     "sayfa": "173-174",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Argo"
+      },
+      {
+       "tur": "soru",
+       "metin": "Argonun genel özellikleri nelerdir ve kaçmak kavramı için argoda hangi ifadelere yer verilir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "İlişki sözleri ('gözün aydın' vb.) toplumun kültür hayatını yansıtır. Alkış eski dilde dua (alkamak 'övmek'), kargış beddua demektir; kargış yerine ilenç de kullanılır. Kargışta kötülük edenler için Tanrı'dan ceza istenir.",
+     "sayfa": "175-177",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "İlişki Sözleri"
+      },
+      {
+       "tur": "kart",
+       "metin": "Alkış ve Kargış"
+      },
+      {
+       "tur": "soru",
+       "metin": "İlişki sözleri ile alkış ve kargış kavramları ne anlama gelmektedir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Türkçe yeni kavramları karşılamak için iki temel yol kullanır: ekleme (sözcük + ek) ve birleştirme (sözcük + sözcük).",
+     "sayfa": "178",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Türkçenin yapısı gereği yeni kavramları karşılamada kullandığı temel yollar nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "duzeltme",
+     "metin": "Kitaptaki Orhun deyimi 'ölü yitü kazganmak' (öle yite, ölecek gibi çalışıp kazanmak) biçimindedir, 'öleşe yiteşe' değil. Ayağı dolaşmak karşılığı 'adak kamşatmak'tır.",
+     "sayfa": "162",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Orhun Yazıtlarında yer alan deyim örnekleri nelerdir ve bunların günümüzdeki anlam karşılıkları nasıl açıklanmaktadır?"
+      }
+     ]
+    },
+    {
+     "durum": "duzeltme",
+     "metin": "Kitap atasözlerinin 'genellikle bir ya da iki cümle' olduğunu söyler. 'Birleşik cümle niteliği' ve 'ilk cümle ana fikri verir, ikincisi pekiştirir' açıklaması kitapta yok. 'Sabırla koruk helva olur, dut yaprağı atlas' kitapta sabır konusuna örnek olarak geçer.",
+     "sayfa": "165-166",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Atasözlerinin temel özellikleri nelerdir ve biçimsel olarak nasıl bir cümle yapısı gösterirler?"
+      }
+     ]
+    },
+    {
+     "durum": "kitapta_yok",
+     "metin": "İkilemelerin eski Uygurca yazmalarda çok sayıda örneği bulunduğu bilgisi kitapta geçmiyor.",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "İkileme nedir ve dil bilgisel ile anlamsal açıdan genel özellikleri nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "eksik",
+     "metin": "Söz varlığının çeşitlenmesinde en başta gelen unsur dilin mecaz dünyasıdır.",
+     "sayfa": "160"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Orhun Yazıtları'ndaki yabancı sözcükler: sengün (general), kunçuy (prenses), işgiti (ipekli kumaş), yençü (inci). Uygur döneminde yabancı sözcük artışı daha çok din metinlerindedir.",
+     "sayfa": "170"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Deniz balığı adlarının çoğu Rumca, denizcilik terimleri İtalyancadır. Türkçe yalnız Arapça ve İngilizce karşısında gerilemiştir (din, teknoloji, moda/özenti).",
+     "sayfa": "170-171"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Dünya dilleri yapıca bitişken (eklemeli), bükünlü ve yalınlayan diller olarak üçe ayrılır; Türkçe sondan eklemelidir.",
+     "sayfa": "177"
+    }
+   ]
+  },
+  "7": {
+   "uniteler": [
+    7
+   ],
+   "sayfalar": "188-207",
+   "maddeler": [
+    {
+     "durum": "dogru",
+     "metin": "Yeryüzünde hiçbir dil saf değildir; toplumsal etkileşim ve değişimler dillerin birbirini etkilemesini sağlar.",
+     "sayfa": "189",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Diller arasındaki etkileşimin temel nedenleri nelerdir ve kültür-dil ilişkisi bağlamında kaynaklarda nasıl açıklanmaktadır?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Her dil kendine yeterlidir; karşılaştırma işlenmişlik açısından yapılmalıdır. Yazı diline sahip olmak bir ölçüttür: 2015 verilerine göre 7.102 dilden ancak birkaç yüzü yazı dilidir.",
+     "sayfa": "190",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "İşlenmişlik Ölçütü"
+      },
+      {
+       "tur": "soru",
+       "metin": "Yeryüzündeki dil sayısı ve yazı dili varlığı ile ilgili 7. ünite kaynaklarında hangi veriler yer almaktadır?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Ses uyumları kitaptaki örneklerle aynı: büyük ünlü uyumu (ağaçlık, doğaçlama), küçük ünlü uyumu (yaşlılık, gecelik). Kitap Aydın Köksal'ın yaklaşık 2.500 bilişim terimi kazandırdığını da anar.",
+     "sayfa": "189-190",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Türkçedeki ses uyumları ve sözcük türetme yeteneği 7. ünite kaynaklarında nasıl örneklenmektedir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Türk dili yaklaşık 12 milyon km²lik alanda konuşulur; Türk soylu halklar 20 yazı dili hâlinde devlet dili, resmî dil veya özerk dil olarak dillerini kullanır.",
+     "sayfa": "191, 200, 204",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Türk Dilinin Coğrafi Yaygınlığı"
+      },
+      {
+       "tur": "kart",
+       "metin": "Türk Yazı Dilleri Sayısı"
+      },
+      {
+       "tur": "soru",
+       "metin": "Günümüzde Türk dilinin konuşulduğu coğrafi alanın büyüklüğü ve kullanılan yazı dili sayısı nedir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Akrabalık adlarının zenginliği (baldız, bacanak, elti, görümce, yenge), duruma özel ilişki sözleri ('kolay gelsin') ve Türkçede yaklaşık 4.500 atasözü bulunduğu kitapta var.",
+     "sayfa": "192-193",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Türkçedeki akrabalık adları, ilişki sözleri ve atasözü sayısı ile ilgili kaynaklarda hangi bilgiler verilmektedir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Türkçenin dünya dillerine verintisi on binin üzerindedir; divan, kahve, kervansaray, kubbe, sultan Türkçe aracılığıyla geçmiştir. En çok sözcük verilen dil Sırpçadır (bir zamanlar 9.000'e yakın, bugün 7.000'e yaklaşan). Macarca 15 alıntıya karşılık bine yakın sözcük almıştır (ağaççı/dülger, ark, erdem).",
+     "sayfa": "199, 204",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Alıntı ve Verinti"
+      },
+      {
+       "tur": "soru",
+       "metin": "Türkçenin dünya dillerine verdiği sözcükler (verintiler) ve en çok etkilediği diller hakkında kaynaklarda ne söylenmektedir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Osmanlı Türkçesinde Arapça/Farsça çokluk biçimleri kullanıldı (memurin, kütüb, şuara). Fransızcadan balkon, lamba, moda; İngilizceden e-mail, format, server gibi alıntılar kitapta örnekleniyor.",
+     "sayfa": "195-197",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Tarihsel süreçte Türkçenin yabancı dillerden aldığı alıntı sözcüklerin gelişimi ve farklı dönemlerdeki özellikleri nasıldır?"
+      }
+     ]
+    },
+    {
+     "durum": "duzeltme",
+     "metin": "'Ajun' (hayat, dünya) ve 'tamu' (cehennem) Çinceden değil, Soğdcadan alınmıştır. Kitaptaki Çince örnekler buşi (sadaka), toyın (rahip), tıtsı (öğrenci).",
+     "sayfa": "194",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Tarihsel süreçte Türkçenin yabancı dillerden aldığı alıntı sözcüklerin gelişimi ve farklı dönemlerdeki özellikleri nasıldır?"
+      }
+     ]
+    },
+    {
+     "durum": "duzeltme",
+     "metin": "Kitap Vambery'yi Türkçenin yaygınlığını dile getiren 'ilk kişilerden biri' olarak anar, 'ilk kişi' demez.",
+     "sayfa": "200",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Armin Vambery'nin Tespiti"
+      },
+      {
+       "tur": "soru",
+       "metin": "Macar Türkolog Armin Vambery'nin Türk dilinin coğrafi yaygınlığı ile ilgili tespiti nedir?"
+      }
+     ]
+    },
+    {
+     "durum": "eksik",
+     "metin": "Bir sözcük birkaç dile geçtiğinde ayrı ayrı sayılırsa toplam verintilerimiz otuz binin üzerindedir. Dünya dillerine verdiğimiz en bilinen sözcük yoğurttur.",
+     "sayfa": "199, 204"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Türkçedeki alıntıların dillere göre sayısı: Arapça 6.512, Fransızca 5.537, Farsça 1.375, İtalyanca 606, İngilizce 513, Rumca 447.",
+     "sayfa": "198"
+    },
+    {
+     "durum": "eksik",
+     "metin": "İngilizce alıntıların karşılıkları: e-mail > e-posta, format > biçim, server > sunucu, self-service > seçal, center > merkez.",
+     "sayfa": "197"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Orhon Yazıtları'nda deyimler ve atasözü niteliğinde kalıplar vardır; Kâşgarlı'daki 'tag tagka kavuşmas, kişi kişige kavuşur' gibi atasözleri bugün de küçük farklarla kullanılır.",
+     "sayfa": "191-192"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Akrabalık adları konuşurun cinsiyetini de gösterir: baldız/bacanak diyen erkek, elti/görümce diyen kadındır.",
+     "sayfa": "193"
+    }
+   ]
+  },
+  "8": {
+   "uniteler": [
+    8
+   ],
+   "sayfalar": "208-229",
+   "maddeler": [
+    {
+     "durum": "dogru",
+     "metin": "Türkçenin kullanımındaki sorunların başında Türkçeye karşı kayıtsızlık ve duyarsızlık, toplumda Türkçe bilincinin yaygınlaşmamış olması gelir.",
+     "sayfa": "211, 223",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Dil Sorunlarının Kaynağı"
+      },
+      {
+       "tur": "soru",
+       "metin": "Açıköğretim Fakültesi Türk Dili I dersi 8. ünite kaynaklarına göre günümüz Türkçesinin karşı karşıya olduğu temel dil sorunları dilden mi yoksa konuşurlardan mı kaynaklanmaktadır?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "1933 üniversite reformuyla öğretim üyelerine Türkçe ders malzemesi ve yayın yükümlülüğü getirildi; yabancı öğretim üyeleri üç yıl içinde Türkçe öğrenmek zorundaydı. Türkçenin bilim dili oluşu Uygurların X. yüzyıldaki eserlerine uzanır.",
+     "sayfa": "219",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "1933 Üniversite Reformu"
+      },
+      {
+       "tur": "soru",
+       "metin": "Türkçenin bir bilim dili olarak tarihsel gelişimi ve 1933 Üniversite Reformu ile Atatürk'ün bu alandaki katkıları nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Atatürk Geometri kitabında açı, açıortay, teğet, yamuk, eşkenar dörtgen gibi 129 terim kullandı; müselles > üçgen, zaviyetan-ı mütekabiletan-ı dahiletan > iç ters açılar, müselles-i mütesaviyü'l-adla > eşkenar üçgen.",
+     "sayfa": "219-220",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Atatürk'ün Geometri Terimleri Çalışması"
+      },
+      {
+       "tur": "soru",
+       "metin": "Türkçenin bir bilim dili olarak tarihsel gelişimi ve 1933 Üniversite Reformu ile Atatürk'ün bu alandaki katkıları nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Yabancı dille öğretim iletişimi ve öğretimi güçleştirir; çözüm olarak iyi bir yabancı dil öğretimi, hazırlık sınıfı ve lisans boyunca mesleki yabancı dil dersi önerilir.",
+     "sayfa": "217-218",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Yabancı Dille Öğretim ve Yabancı Dil Öğretimi Ayrımı"
+      },
+      {
+       "tur": "soru",
+       "metin": "Yabancı dille öğretim yapılması ile yabancı dil öğretimi arasındaki fark nedir ve yabancı dille öğretimin sakıncaları nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Show, trend, konsensüs, transformasyon, performans gibi sözler Türkçe karşılıkları varken kullanılan özenti alıntılarıdır.",
+     "sayfa": "217",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Özenti Alıntısı"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Çeviri yoluyla gelen kalıplar: çay içmek yerine çay almak, özür dilerim yerine üzgünüm, hoşça kal yerine kendine iyi bak. İngilizce aygıt adlarından fakslamak, zaplamak, zoomlamak türetildi; 'Çiçeks' gibi İngilizce çokluk ve 's ekleri dile girdi.",
+     "sayfa": "216-217",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Çeviri Yoluyla Yabancı Anlatım Kalıpları"
+      },
+      {
+       "tur": "soru",
+       "metin": "İngilizcenin Türkçe üzerindeki yoğun olumsuz etkileri yazım, söyleyiş ve söz diziminde ne tür bozulmalara yol açmaktadır?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "İş yeri adlarında yabancılaşma: Rainbow Kasabı, Coiffeur Angle, Börek Center; Derman Eczanesi yerine Eczane Derman, Divan Oteli yerine Hotel Divan söz dizimine aykırıdır.",
+     "sayfa": "220-221",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "İş Yaşamında Dil Yabancılaşması"
+      },
+      {
+       "tur": "soru",
+       "metin": "Sokaklarda, tabelalarda ve iş yaşamında görülen dil yabancılaşmasının sebepleri ve söz dizimi bozukluklarına verilen örnekler nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Ekranlarda söyleyiş bozuklukları ve 'müjdeli haber' gibi yanlış kullanımlar görülür; günlük televizyon izleme oranının beş saati aştığı ülkemizde etkisi en çok çocuk ve gençlerde görülür.",
+     "sayfa": "212, 216",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Kitle iletişim araçlarında ve haber programlarında Türkçe kullanımıyla ilgili 8. ünite kaynaklarında hangi olumsuzluklar dile getirilmiştir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "nāsip biçiminde uzatma ve edebiyātımızdaki uzun ā'nın kısa söylenmesi söyleyiş yanlışıdır. Uzun ünlülü âdet 'alışkanlık', kısa ünlülü adet 'sayı' demektir; uzunluk burada anlam ayırt eder.",
+     "sayfa": "214, 227",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Söyleyiş yanlışları ve düzeltme işaretinin kullanılmaması dilde nasıl bir anlam karışıklığına yol açmaktadır?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "TDK önerileri: anchorman > ana haber sunucusu, selfie > özçekim (ayrıca arboretum > ağaç parkı, mobbing > bezdiri, mortgage > tutsat). Akım, akışkan, alyuvar gibi binlerce terim söz varlığına katıldı.",
+     "sayfa": "217, 220",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Ünite 8 kaynaklarına göre Türk Dil Kurumunun İngilizce alıntı sözcüklere karşılık olarak türettiği ve yaygınlaştırmaya çalıştığı Türkçe sözcük örnekleri nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "duzeltme",
+     "metin": "TDK'nin RTÜK için 1999'da yaptığı araştırmaya göre haber programlarında yaklaşık bin sözcük kullanılıyor ve ilk yüz sözcük bunun neredeyse %50'sini oluşturuyor. 'Birkaç yüz sözcüğü geçmez' ifadesi kitapta yok.",
+     "sayfa": "211-212",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Kitle İletişim Araçlarında Söz Varlığı Kısırlığı"
+      },
+      {
+       "tur": "soru",
+       "metin": "Kitle iletişim araçlarında ve haber programlarında Türkçe kullanımıyla ilgili 8. ünite kaynaklarında hangi olumsuzluklar dile getirilmiştir?"
+      }
+     ]
+    },
+    {
+     "durum": "duzeltme",
+     "metin": "Kitaptaki ses türemesi örnekleri 'evdeykene' ve 'arabaylan'dır; 'evdeyken' doğru biçimdir. Ses düşmesi örnekleri alıyo, bakıyon kitapla aynı.",
+     "sayfa": "214",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Sosyal medya ortamı ve cep telefonu mesajlaşmalarında Türkçenin kullanımında ne tür özensizlikler ve yanlışlar karşımıza çıkmaktadır?"
+      }
+     ]
+    },
+    {
+     "durum": "duzeltme",
+     "metin": "'Eskicii' örneği kitapta yok. Kitap yabancı yazım kurallarına göre yazmaya Eskidji, Kitapchi, Kebabchi, Hotel Taxim gibi örnekler verir.",
+     "sayfa": "221",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Sokaklarda, tabelalarda ve iş yaşamında görülen dil yabancılaşmasının sebepleri ve söz dizimi bozukluklarına verilen örnekler nelerdir?"
+      }
+     ]
+    },
+    {
+     "durum": "eksik",
+     "metin": "Kameriye (çardak) ile kamelya (çiçek), muhatap yerine 'muhattap' gibi karıştırmalar kitle iletişiminde görülen yanlışlardır.",
+     "sayfa": "216"
+    },
+    {
+     "durum": "eksik",
+     "metin": "Dekan sözünün son hecesi kalın söylenmeli, hikâyedeki a ise ince söylenmelidir.",
+     "sayfa": "214"
+    },
+    {
+     "durum": "eksik",
+     "metin": "İthal ürünlerin kullanım kılavuzunda 15-20 dil olup Türkçenin bulunmaması ana dile duyarsızlığın göstergesidir.",
+     "sayfa": "221"
+    }
+   ]
+  }
+ }
+}

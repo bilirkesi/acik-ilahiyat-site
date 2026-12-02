@@ -19,6 +19,7 @@ WATCH_PATHS = [
     ROOT / "site" / "interactive.js",
     ROOT / "artifacts" / "catalog.json",
     ROOT / "data",
+    ROOT / "site" / "assets",
 ]
 
 DEBOUNCE_S = 1.5
@@ -34,7 +35,7 @@ def _snapshot() -> dict[str, float]:
             snap[str(p)] = p.stat().st_mtime
         else:
             for f in p.rglob("*"):
-                if f.is_file() and f.suffix in {".json", ".js", ".md"}:
+                if f.is_file() and f.suffix in {".json", ".js", ".md", ".jpg", ".png"}:
                     try:
                         snap[str(f)] = f.stat().st_mtime
                     except OSError:
@@ -46,18 +47,31 @@ def rebuild_all() -> dict:
     path = write_index()
     import coursegraph.graph as gg
     from .mindmap import build_mindmaps
-    from .site_export import write_site_cg, build_site_cg
+    from .site_export import build_site_cg, build_site_extras, write_site_cg, write_site_extras
 
     gg._cache = None
     g = gg.load()
     mm = build_mindmaps(g)
     site_path = write_site_cg(build_site_cg(g))
+    write_site_extras(build_site_extras(g))
     meta = json.loads((Path(path).parent / "meta.json").read_text(encoding="utf-8"))
     return {"graph": meta, "mindmap": mm, "site": str(site_path)}
 
 
 def run_once() -> dict:
     return rebuild_all()
+
+
+def is_stale() -> tuple[bool, str, str]:
+    """index/meta.json'daki girdi özeti bugünkü girdilerle aynı mı? (bayat, kayıtlı, güncel)"""
+    from .indexer import INDEX_DIR, inputs_sha
+
+    meta_path = INDEX_DIR / "meta.json"
+    saved = ""
+    if meta_path.exists():
+        saved = json.loads(meta_path.read_text(encoding="utf-8")).get("inputs_sha", "")
+    cur = inputs_sha()
+    return saved != cur, saved, cur
 
 
 def watch_loop(interval: float = 0.4) -> None:
@@ -89,7 +103,16 @@ def watch_loop(interval: float = 0.4) -> None:
 def main() -> int:
     ap = argparse.ArgumentParser(description="CourseGraph canlı izleyici")
     ap.add_argument("--once", action="store_true", help="tek sefer rebuild")
+    ap.add_argument("--check", action="store_true", help="graf girdilerden geride mi? (geride ise çıkış 1)")
     args = ap.parse_args()
+    if args.check:
+        stale, saved, cur = is_stale()
+        if stale:
+            print(f"coursegraph: graf bayat (kayıtlı {saved or '-'}, güncel {cur}). "
+                  "Yeniden üret: python -m coursegraph.watch --once")
+            return 1
+        print(f"coursegraph: graf güncel ({cur})")
+        return 0
     if args.once:
         print(json.dumps(run_once(), ensure_ascii=False))
         return 0
