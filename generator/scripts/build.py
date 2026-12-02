@@ -268,6 +268,38 @@ def book_unit_images(proj, slug, out_dir):
     return out
 
 
+def forecast_snapshots(root):
+    """data/forecasts/<sınav-id>.json → site kartı: sınavdan önce dondurulmuş tahmin.
+
+    `#/sikcikan` ve `#/puan` donmuş tahmini buradan gösterir (scope, ünite payları,
+    en çok soru beklenen üniteler). Yalnız kapsam içi üniteler taşınır; `-sonuc` (gerçek
+    sınavla karşılaştırma) ve `backtest` kart değildir. Bozuk dosya atlanır."""
+    out = {}
+    folder = Path(root) / "data" / "forecasts"
+    if not folder.is_dir():
+        return {}
+    for path in sorted(folder.glob("*.json")):
+        if path.name.endswith("-sonuc.json") or path.name == "backtest.json":
+            continue
+        try:
+            snap = json.loads(path.read_text(encoding="utf-8-sig"))
+        except (OSError, ValueError):
+            continue
+        courses = {}
+        for slug, c in (snap.get("courses") or {}).items():
+            b = c.get("basedOn") or {}
+            courses[slug] = {
+                "scope": c.get("scope") or [], "topUnits": c.get("topUnits") or [],
+                "units": [{"unit": u.get("unit"), "n": u.get("n"), "share": round(u.get("scopeShare") or 0, 4)}
+                          for u in c.get("units") or [] if u.get("inScope") and u.get("unit")],
+                "sessions": b.get("sessions"), "questions": b.get("questions")}
+        if courses:
+            out[(snap.get("exam") or {}).get("id") or path.stem] = {
+                "exam": snap.get("exam") or {}, "createdAt": snap.get("createdAt"),
+                "commit": snap.get("commit"), "method": snap.get("method"), "courses": courses}
+    return out
+
+
 def public_config(u):
     keys = ["name", "shortName", "tagline", "headline", "issuer", "issuerUrl", "passMark", "codePrefix", "colors",
             "showNotebookLinks", "plannedCourses", "storageKey", "exams", "grading", "repoUrl", "forecast"]
@@ -497,6 +529,9 @@ if __name__ == "__main__":
     order = proj.uni.get("order") or list(proj.courses)
     data = [dash(x) for x in (course_data(proj, s) for s in order if s in proj.courses) if x]
     uni = dash(public_config(proj.uni))
+    snaps = forecast_snapshots(proj.root)
+    if snaps:  # donmuş tahmin depoda kalmasın: site iki sayfada da gösterir
+        uni["forecast"] = dict(uni.get("forecast") or {}, snapshots=dash(snaps))
     offline = offline_packs(site, data, image_variants(site, data))
     (site / "data.js").write_text("window.UNIVERSITY = " + json.dumps(uni, ensure_ascii=False) + ";\n"
                                   + "window.COURSES = " + json.dumps(data, ensure_ascii=False) + ";\n"

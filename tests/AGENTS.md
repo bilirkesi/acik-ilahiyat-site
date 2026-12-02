@@ -33,7 +33,9 @@
   empty/oversized cards, an unparsable answer).
 - `test_extension.py` — `extensions/notebooklm-study-app/`: the MV3 manifest (popup exists, only `activeTab`/`scripting`, only the two NotebookLM hosts, no background worker or content script), no remote code or `eval` in the extension files, the generated `app-shell.js` equal to `scripts/export_app_shell.py`'s output, and a `node` run of `core.js` (payload from typed fields and from the pipeline's JSON, the question types it carries, the `qid` its `questionId()` computes against the builder's `_qid()` plus the empty `units` map, `</script>` escaping, `slugify` on Turkish letters, and a rendered page that matches `build_study_app.render_app`). The node checks skip when `node` is missing.
 - `test_build.py` — `generator/scripts/build.py`'s `clean()`: numbered and by-title citation markers are dropped, markdown links and the reference list survive, and an escaped product identifier (`V\\(CLUSTER_INTERCONNECTS`) is restored to `V$CLUSTER_INTERCONNECTS` while real LaTeX is kept. It also pins the offline split: `chat.js` is not in `SHELL_FILES`, and the built `data.js`
-  offers it as its own `soru` pack.
+  offers it as its own `soru` pack. `forecast_snapshots()` turns a frozen `data/forecasts/<exam-id>.json`
+  into one compact site card, keeps out-of-scope units out, skips `-sonuc`/`backtest`/broken files, and
+  returns nothing for a project without the folder.
 - `test_chat.py` — the question-and-answer corpus: the generator reads the model's JSON (including the invalid escapes it writes), the prompt asks for source citations, the export drops incomplete items, the OKF page groups the corpus by chapter, and the retrieval rule rejects a hit below a third of the best possible score or below 40% question-term coverage. The stop words and both thresholds are read from `app.js`, so the test cannot drift from the site.
 - `test_check_chat_corpus.py` — `scripts/check_chat_corpus.py`: a clean corpus has no findings, a missing answer or
   source, a citation outside the source list, a repeated question (case and spacing ignored), a placeholder answer and a

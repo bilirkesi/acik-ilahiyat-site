@@ -3653,6 +3653,56 @@
   // Tek başına konu söylemeyen cevaplar (I ve II, Yalnız III, tek harf) sık cevap listesine girmez.
   const vagueAnswer = (k) => k.length < 4 || !/[a-z]{3}/.test(k) || /^(yalniz |i ve |ii ve |i ii|hepsi|hicbiri|ikisi )/.test(k);
   const FORECAST = U.forecast || {};
+  // Dondurulmuş tahmin: build.py her data/forecasts/<sınav-id>.json için küçük bir kart
+  // üretip forecast.snapshots'a koyar. #/sikcikan sınavdan önceki tahmini, #/puan kısa
+  // satırlarını gösterir; dosya sınavdan sonra değişmediği için kart da değişmez.
+  const SNAPSHOTS = FORECAST.snapshots || {};
+  const pctOf = (x) => `%${Math.round((+x || 0) * 100)}`;
+  function snapshotSection(id, s, slug) {
+    const e = s.exam || {}, c = (s.courses || {})[slug];
+    if (!c) return "";
+    const units = c.units || [];
+    const top = (c.topUnits || []).map((n) => {
+      const u = units.find((x) => x.unit === n);
+      return `Ünite ${n}${u ? ` (${pctOf(u.share)})` : ""}`;
+    }).join(", ");
+    const rows = units.map((u) => `<tr><td>Ünite ${u.unit}</td><td>${pctOf(u.share)}</td><td>${u.n}</td></tr>`).join("");
+    return `<section class="forecast-card" id="donmus-${esc(id)}">
+      <h2>Dondurulmuş tahmin: ${esc(e.name || id)}</h2>
+      <p class="muted">${e.date ? `${fmtDate(e.date)} sınavı için ` : ""}${esc((s.createdAt || "").slice(0, 10))} tarihinde donduruldu (commit ${esc(s.commit || "-")}). Sınavdan önce kaydedildiği için sınavdan sonra değiştirilmez; sınav soruları eklenince <a href="#/sikcikan?ders=${slug}">tahmin karnesi</a> bu tahmini ölçer.</p>
+      <ul class="forecast-facts">
+        <li>Kapsam: Ünite ${(c.scope || []).join(", ")}</li>
+        <li>En çok soru beklenen üniteler: ${top || "-"}</li>
+        <li>Dayanak: ${c.sessions || 0} oturum · ${c.questions || 0} farklı soru</li>
+      </ul>
+      ${rows ? `<table class="forecast-table"><thead><tr><th>Ünite</th><th>Tahmini pay</th><th>Geçmişte soru</th></tr></thead><tbody>${rows}</tbody></table>` : ""}
+    </section>`;
+  }
+  function frozenForecastHtml(slug) {
+    return Object.entries(SNAPSHOTS).filter(([, s]) => s && s.courses && s.courses[slug])
+      .map(([id, s]) => snapshotSection(id, s, slug)).join("");
+  }
+  function frozenForecastRows() {
+    const rows = [];
+    for (const [id, s] of Object.entries(SNAPSHOTS)) {
+      for (const slug of Object.keys((s && s.courses) || {})) {
+        const c = s.courses[slug], e = s.exam || {};
+        if (!bySlug[slug] || !c) continue;
+        const units = c.units || [];
+        const top = (c.topUnits || []).map((n) => {
+          const u = units.find((x) => x.unit === n);
+          return `Ünite ${n}${u ? ` (${pctOf(u.share)})` : ""}`;
+        }).join(", ");
+        rows.push(`<li class="freq-row"><div class="freq-main">
+          <p class="freq-title"><b>${esc(bySlug[slug].subject)}</b> <span class="muted">${esc(e.name || id)}${e.date ? ` · ${fmtDate(e.date)}` : ""}</span></p>
+          <p class="muted small">${esc((s.createdAt || "").slice(0, 10))} tarihinde donduruldu · kapsam: Ünite ${(c.scope || []).join(", ")} · en çok soru beklenen: ${top || "-"}</p>
+        </div><div class="weak-actions"><a class="btn sm-mini" href="#/sikcikan?ders=${slug}">Sık çıkanlar</a></div></li>`);
+      }
+    }
+    return rows.length ? `<h2>Dondurulmuş tahmin</h2>
+      <p class="muted">Sınavdan önce dondurulan tahmin; sınavdan sonra gerçek sorularla karşılaştırılır.</p>
+      <ol class="freq-list">${rows.join("")}</ol>` : "";
+  }
   let freqCache = {}, freqSig = "";
   function pastFreq(slug) {
     const sig = Object.keys(PAST()).length + ":" + Object.keys(INTERACTIVE()).length;
@@ -3748,6 +3798,20 @@
     }).join("");
   }
 
+  function forecastTableHtml() {
+    const rows = [];
+    for (const [id, r] of Object.entries(FORECAST.results || {})) {
+      for (const slug of Object.keys((r && r.courses) || {})) {
+        const k = r.courses[slug];
+        if (!bySlug[slug] || !k || !k.n) continue;
+        rows.push(`<tr><td>${esc(r.name || id)}</td><td>${esc(bySlug[slug].subject)}</td><td>${pctOf(k.scopeHit)}</td><td><a href="#/sikcikan?ders=${slug}">karnede aç</a></td></tr>`);
+      }
+    }
+    return rows.length ? `<h2>Tahmin karnesi</h2>
+      <p class="muted">Sınavdan önce dondurulan tahmin, sınavda çıkan gerçek sorularla karşılaştırıldı.</p>
+      <div class="table-wrap"><table class="transcript unit-table"><thead><tr><th>Sınav</th><th>Ders</th><th>Kapsam isabeti</th><th></th></tr></thead><tbody>${rows.join("")}</tbody></table></div>` : "";
+  }
+
   function viewFrequent(query) {
     const withPast = COURSES.filter((c) => pastFor(c.slug).length);
     const head = `<p class="crumbs"><a href="#/sinavlar">Sınavlar</a> / Sık çıkan konular</p><p class="eyebrow">Çıkmış soru haritası</p>`;
@@ -3789,6 +3853,7 @@
       ${scope ? `<p class="muted small">Sınav planındaki kapsam (${plan.scope === "vize" ? "vize" : "final"}): Ünite ${[...scope].sort((a, b) => a - b).join(", ")}. "Önce bu", kapsamda payı büyük ve senin zayıf olduğun ünitelerdir.</p>` : `<p class="muted small">"Önce bu", sınavda payı büyük ve senin zayıf olduğun (ya da hiç çözmediğin) ünitelerdir.</p>`}
       ${+FORECAST.halfLife ? `<p class="muted small">Yüzdeler son yıllara daha çok ağırlık verir: ${FORECAST.halfLife} yıl önceki bir soru yarım sayılır (geçmiş sınavlarla yapılan testte bu yöntem daha isabetli çıktı).</p>` : ""}
       <ol class="freq-list">${unitRows}</ol>
+      ${frozenForecastHtml(slug)}
       ${forecastCard(slug)}
       <h2>Birden çok yıl sorulan konular</h2>
       ${f.frequent.length ? `<p class="muted">Aşağıdakiler en az iki farklı yılın vizesinde doğru cevap olarak çıktı. Dokununca sorunun çözümü açılır.</p>
@@ -3887,6 +3952,8 @@
         <div class="grade-list">${rows}</div>
         <p class="muted small">Başarı notu = vize × %${GRADING.midterm} + final × %${GRADING.final}. Geçme alt sınırı ${GRADING.passMin} kabul edildi. Bu değerler ${esc(GRADING.source || "basında aktarılan güncel kurallardır")}; AÖF'ün resmî duyurusunu kontrol et. Harf notları sınava girenlerin ortalamasına göre (bağıl) belirlendiği için burada harf notu verilmez. Yaz okulunda tek sınav %100 sayılır.</p>
       </form>
+      ${frozenForecastRows()}
+      ${forecastTableHtml()}
       <h2>Doğru ve yanlıştan puan</h2>
       <form class="desk-card net-form" id="net-form" autocomplete="off">
         <label>Doğru <input class="num-in" type="number" inputmode="numeric" min="0" max="${GRADING.questions}" name="d" value=""></label>

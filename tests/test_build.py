@@ -2,7 +2,10 @@
 from __future__ import annotations
 
 import importlib.util
+import json
+import shutil
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -74,4 +77,45 @@ class TestTheCorpusIsNotInTheShell(unittest.TestCase):
     def test_the_built_page_offers_it_as_its_own_pack(self) -> None:
         data = (ROOT / "site" / "data.js").read_text(encoding="utf-8")
         self.assertRegex(data, r'"soru": \{"bytes": \d+, "files": \[\["chat\.js"')
+
+
+class TestForecastSnapshots(unittest.TestCase):
+    """forecast_snapshots(): donmuş tahminin site kartı; sonuç ve backtest dosyaları kart değildir."""
+
+    def setUp(self) -> None:
+        self.tmp = Path(tempfile.mkdtemp())
+        d = self.tmp / "data" / "forecasts"
+        d.mkdir(parents=True)
+        snap = {"exam": {"id": "2026-guz-vize", "name": "Güz ara sınavı (vize)", "date": "2026-12-05", "scope": "vize"},
+                "createdAt": "2026-12-02T06:47:42Z", "commit": "8f8e0ae", "method": "app.js pastFreq",
+                "courses": {"kurs": {"scope": [1, 2], "topUnits": [2],
+                                     "basedOn": {"sessions": 7, "questions": 83},
+                                     "units": [{"unit": 1, "n": 13, "scopeShare": 0.4, "inScope": True},
+                                               {"unit": 3, "n": 5, "scopeShare": 0.2, "inScope": False}]}}}
+        (d / "2026-guz-vize.json").write_text(json.dumps(snap), encoding="utf-8")
+        (d / "2026-guz-vize-sonuc.json").write_text("{}", encoding="utf-8")
+        (d / "backtest.json").write_text("{}", encoding="utf-8")
+        (d / "bozuk.json").write_text("{", encoding="utf-8")
+
+    def tearDown(self) -> None:
+        shutil.rmtree(self.tmp)
+
+    def test_a_snapshot_becomes_one_compact_card(self) -> None:
+        cards = build_mod.forecast_snapshots(self.tmp)
+        self.assertEqual(list(cards), ["2026-guz-vize"])
+        card = cards["2026-guz-vize"]
+        self.assertEqual(card["exam"]["date"], "2026-12-05")
+        self.assertEqual(card["createdAt"], "2026-12-02T06:47:42Z")
+        course = card["courses"]["kurs"]
+        self.assertEqual(course["scope"], [1, 2])
+        self.assertEqual(course["topUnits"], [2])
+        self.assertEqual((course["sessions"], course["questions"]), (7, 83))
+
+    def test_out_of_scope_units_stay_out(self) -> None:
+        course = build_mod.forecast_snapshots(self.tmp)["2026-guz-vize"]["courses"]["kurs"]
+        self.assertEqual([u["unit"] for u in course["units"]], [1])
+        self.assertEqual(course["units"][0]["share"], 0.4)
+
+    def test_a_missing_folder_is_empty(self) -> None:
+        self.assertEqual(build_mod.forecast_snapshots(self.tmp / "yok"), {})
 

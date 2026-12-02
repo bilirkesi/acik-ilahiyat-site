@@ -62,6 +62,9 @@
       "scope": "final"
     }
   ],
+  "forecast": {
+    "results": {}
+  },
   "grading": {
     "midterm": 30,
     "final": 70,
