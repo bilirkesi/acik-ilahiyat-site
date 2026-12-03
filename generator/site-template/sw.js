@@ -10,7 +10,7 @@
  * - Önbellek anahtarları sorgu dizesi olmadan tutulur (app.js?v=... ile app.js aynı kayıttır).
  * - Yeni sürüm beklemede kalmaz: kurulum bitince SKIP_WAITING ile hemen devralır, activate eski
  *   pu-shell-* önbelleğini siler ve açık sekmeleri kendisi yeniden yükler (clients.navigate). Böylece
- *   düzeltme öncesi app.js'i çalıştıran bir sekme bile eski kodda kalmaz. Süren bir sınav/oyun
+ *   düzeltme öncesi app.js'i çalıştıran bir sekme bile eski kodda kalmaz. Süren bir sınav/deneme
  *   oturumu varsa sayfa {busy:true} der, yenileme oturum bitince sayfanın kendisine bırakılır.
  */
 const VERSION = "{{V}}";
@@ -65,7 +65,7 @@ self.addEventListener("install", (event) => {
   })());
 });
 
-// Açık pencere sınav/oyun ortasında mı? Sayfa PU_UPDATE mesajına {busy} ile cevap verir. Cevap
+// Açık pencere sınav/deneme ortasında mı? Sayfa PU_UPDATE mesajına {busy} ile cevap verir. Cevap
 // gelmezse (bu sürümden önceki app.js) false sayılır ve pencere hemen yenilenir.
 function askBusy(client) {
   return new Promise((resolve) => {

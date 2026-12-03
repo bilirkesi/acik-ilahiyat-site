@@ -10,11 +10,11 @@
  * - Önbellek anahtarları sorgu dizesi olmadan tutulur (app.js?v=... ile app.js aynı kayıttır).
  * - Yeni sürüm beklemede kalmaz: kurulum bitince SKIP_WAITING ile hemen devralır, activate eski
  *   pu-shell-* önbelleğini siler ve açık sekmeleri kendisi yeniden yükler (clients.navigate). Böylece
- *   düzeltme öncesi app.js'i çalıştıran bir sekme bile eski kodda kalmaz. Süren bir sınav/oyun
+ *   düzeltme öncesi app.js'i çalıştıran bir sekme bile eski kodda kalmaz. Süren bir sınav/deneme
  *   oturumu varsa sayfa {busy:true} der, yenileme oturum bitince sayfanın kendisine bırakılır.
  */
-const VERSION = "1796293010";
-const SHELL = [["index.html", "aece106cbc"], ["boot.js", "fdce24d89b"], ["styles.css", "bb5d508ec9"], ["app.js", "0f9bcde0e7"], ["data.js", "7f865c0760"], ["interactive.js", "96bd801555"], ["coursegraph.js", "d8863924ba"], ["graphx.js", "32e72e3265"], ["past_exams.js", "4a8be8e536"], ["unit_quizzes.js", "149476408d"], ["okuma.js", "6de814279f"], ["manifest.webmanifest", "367a1f17e6"], ["favicon.svg", "ea24055a8b"], ["fonts/eb-garamond-latin-ext-wght-italic.woff2", "fa866520f8"], ["fonts/eb-garamond-latin-ext-wght-normal.woff2", "f8d3fa06e2"], ["fonts/eb-garamond-latin-wght-italic.woff2", "c664773f7e"], ["fonts/eb-garamond-latin-wght-normal.woff2", "8860338416"], ["fonts/inter-latin-ext-wght-normal.woff2", "34b9c504ca"], ["fonts/inter-latin-wght-normal.woff2", "3100e775e8"], ["fonts/noto-naskh-arabic-arabic-wght-normal.woff2", "2a10d33e1f"], ["icons/apple-touch-icon.png", "8ef1b1ee84"], ["icons/icon-192.png", "399ab6a8d5"], ["icons/icon-512.png", "aa0c408645"], ["icons/icon-maskable-512.png", "4519727993"]];
+const VERSION = "1796295878";
+const SHELL = [["index.html", "610cb52d13"], ["boot.js", "fdce24d89b"], ["styles.css", "bb5d508ec9"], ["app.js", "3dde510437"], ["data.js", "7f865c0760"], ["interactive.js", "96bd801555"], ["coursegraph.js", "d8863924ba"], ["graphx.js", "32e72e3265"], ["past_exams.js", "4a8be8e536"], ["unit_quizzes.js", "149476408d"], ["okuma.js", "6de814279f"], ["manifest.webmanifest", "367a1f17e6"], ["favicon.svg", "ea24055a8b"], ["fonts/eb-garamond-latin-ext-wght-italic.woff2", "fa866520f8"], ["fonts/eb-garamond-latin-ext-wght-normal.woff2", "f8d3fa06e2"], ["fonts/eb-garamond-latin-wght-italic.woff2", "c664773f7e"], ["fonts/eb-garamond-latin-wght-normal.woff2", "8860338416"], ["fonts/inter-latin-ext-wght-normal.woff2", "34b9c504ca"], ["fonts/inter-latin-wght-normal.woff2", "3100e775e8"], ["fonts/noto-naskh-arabic-arabic-wght-normal.woff2", "2a10d33e1f"], ["icons/apple-touch-icon.png", "8ef1b1ee84"], ["icons/icon-192.png", "399ab6a8d5"], ["icons/icon-512.png", "aa0c408645"], ["icons/icon-maskable-512.png", "4519727993"]];
 const SHELL_PREFIX = "pu-shell-";
 const SHELL_CACHE = SHELL_PREFIX + VERSION;
 const PACK_PREFIX = "pu-pack-";
@@ -65,7 +65,7 @@ self.addEventListener("install", (event) => {
   })());
 });
 
-// Açık pencere sınav/oyun ortasında mı? Sayfa PU_UPDATE mesajına {busy} ile cevap verir. Cevap
+// Açık pencere sınav/deneme ortasında mı? Sayfa PU_UPDATE mesajına {busy} ile cevap verir. Cevap
 // gelmezse (bu sürümden önceki app.js) false sayılır ve pencere hemen yenilenir.
 function askBusy(client) {
   return new Promise((resolve) => {

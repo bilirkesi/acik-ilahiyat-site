@@ -6979,7 +6979,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     if (!actionLabel) toastTimer = setTimeout(() => { t.hidden = true; }, 6000);
   }
 
-  // Süren sınav/oyun oturumu varken sürüm yenilemesi ertelenir: worker activate'te sayfaya
+  // Süren sınav/deneme oturumu varken sürüm yenilemesi ertelenir: worker activate'te sayfaya
   // PU_UPDATE ile "meşgul müsün" diye sorar; oturum bitince (veya sayfadan çıkılınca) sayfa yenilenir.
   let sessionLive = false;
   let updatePending = false;
