@@ -6971,25 +6971,25 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     if (!actionLabel) toastTimer = setTimeout(() => { t.hidden = true; }, 6000);
   }
 
+  // sw.js kurulum bitince kendiliğinden devralır (skipWaiting). Zaten denetlenen bir sayfa bunu
+  // controllerchange'te yenilenerek karşılar; ilk kurulumda (henüz denetleyici yokken) sayfa yerinde kalır.
   function setupServiceWorker() {
     if (!("serviceWorker" in navigator) || !/^https?:$/.test(location.protocol)) return;
-    let updating = false;
+    const hadController = !!navigator.serviceWorker.controller;
+    let reloading = false;
     navigator.serviceWorker.addEventListener("controllerchange", () => {
-      if (updating) location.reload();
+      if (!hadController || reloading) return;
+      reloading = true;
+      location.reload();
     });
     navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then((reg) => {
-      const offer = (w) => showToast("Sitenin yeni sürümü hazır.", "Yenile", () => {
-        updating = true;
-        w.postMessage({ type: "SKIP_WAITING" });
-      });
-      if (reg.waiting && navigator.serviceWorker.controller) offer(reg.waiting);
+      // Bu sürümden önce kurulmuş bir worker beklemede kaldıysa devralmasını iste.
+      if (reg.waiting) reg.waiting.postMessage({ type: "SKIP_WAITING" });
       reg.addEventListener("updatefound", () => {
         const w = reg.installing;
-        if (!w) return;
+        if (!w || navigator.serviceWorker.controller) return; // güncelleme sayfayı kendisi yeniler
         w.addEventListener("statechange", () => {
-          if (w.state !== "installed") return;
-          if (navigator.serviceWorker.controller) offer(w);
-          else showToast("Site bu cihaza kaydedildi; artık internet olmadan da açılır.", "Görseller", () => { location.hash = "#/cevrimdisi"; });
+          if (w.state === "installed") showToast("Site bu cihaza kaydedildi; artık internet olmadan da açılır.", "Görseller", () => { location.hash = "#/cevrimdisi"; });
         });
       });
       document.addEventListener("visibilitychange", () => {

@@ -63,7 +63,7 @@
   chapter (`ch`, linked back to the chapter); an active exam plan lifts words from in-scope chapters first and
   the kicker counts them (`glossInPlan`/`glossNext`; a word saved before the chapter was recorded has no `ch`, so it stays out of the
   lift).
-- `sw.js` caches the app shell on first visit; new versions wait for the student to tap "Yenile" on the update toast. Course images are downloaded per course from the offline page.
+- `sw.js` caches the app shell on first visit and takes a new version over as soon as install finishes (`skipWaiting`), deleting the previous `pu-shell-*`; a page that was already controlled reloads itself on `controllerchange`, so a returning visitor does not keep the old `app.js`. Course images are downloaded per course from the offline page.
 - Backup reminder: `backupJson()` stamps `study.backupAt`; once 20+ cards and words exist and the last backup is a month old (or none was ever taken), `backupReminderHtml()` shows a card on the study desk, and `#backup-later` snoozes it for a week through `study.backupSnooze`.
 - Learner progress lives in `localStorage[CONFIG.storageKey]`; study state (concept-deck cards, mock exams, game results, entered grades `grades`, confidence counters `calib`) lives in `localStorage[CONFIG.storageKey + ".study"]`.
 - The study state defaults live in one place, `STUDY_DEFAULTS` in `app.js`; `loadStudy()` merges them under the stored object. The backup merge uses that list to tell "still at the default" from "chosen on this device": a setting that is still at its default takes the backup's value, a setting the learner changed is kept.

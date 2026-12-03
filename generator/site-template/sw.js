@@ -8,8 +8,9 @@
  * - Sesli dersler (audio/<ders>/) indirilirse "pu-pack-<ders>-ses" önbelleğinden aralıklı (206) yanıtla
  *   sunulur; Safari ses öğesine tam dosya değil Range yanıtı ister. İndirilmemiş ses ağdan gelir.
  * - Önbellek anahtarları sorgu dizesi olmadan tutulur (app.js?v=... ile app.js aynı kayıttır).
- * - Yeni sürüm kendiliğinden devreye girmez; sayfa "Yeni sürüm hazır" der ve kullanıcı onaylayınca
- *   SKIP_WAITING mesajı gelir.
+ * - Yeni sürüm beklemede kalmaz: kurulum bitince SKIP_WAITING ile hemen devralır, activate eski
+ *   pu-shell-* önbelleğini siler; denetlenen açık sayfa controllerchange ile kendini yeniler. Böylece
+ *   dönen ziyaretçi eski app.js ile devam etmez.
  */
 const VERSION = "{{V}}";
 const SHELL = /*SHELL*/[];
@@ -57,6 +58,9 @@ self.addEventListener("install", (event) => {
       }
     };
     await Promise.all([worker(), worker(), worker(), worker()]);
+    // Kabuk hazır: yeni sürüm bir sonraki ziyareti beklemeden devralsın. Eski önbellek activate'ta
+    // silinir; zaten denetlenen sayfa controllerchange görünce kendini yeniler.
+    await self.skipWaiting();
   })());
 });
 
