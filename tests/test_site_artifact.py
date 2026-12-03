@@ -10,6 +10,7 @@ import contextlib
 import importlib.util
 import io
 import json
+import re
 import sys
 import tempfile
 import unittest
@@ -232,6 +233,60 @@ class TestBuiltArtifact(unittest.TestCase):
             self.skipTest("site/ yok: önce build.py çalıştırılmalı")
         code, output = quiet(verify.main, [str(site)])
         self.assertEqual(code, 0, output)
+
+
+class TestServiceWorkerUpdateFlow(unittest.TestCase):
+    """Güncelleme akışı sessizce bozulmasın: devralma, eski kabuk temizliği, oturum sıkışması.
+
+    Sürüm damgasının `sw.js` `VERSION` ile eşitliği `verify_site.py`'nin işi (bu modüldeki
+    `TestBuiltArtifact` onu koşar), o yüzden burada tekrarlanmaz. Kalan üç sözleşme biçime
+    değil davranışa bakar: satır sonları, tırnaklar ve değişken adları değişse de geçer.
+    """
+
+    @classmethod
+    def setUpClass(cls) -> None:
+        site = ROOT / "site"
+        if not (site / "sw.js").exists() or not (site / "app.js").exists():
+            raise unittest.SkipTest("site/ yok: önce build.py çalıştırılmalı")
+        cls.sw = re.sub(r"\s+", " ", (site / "sw.js").read_text(encoding="utf-8"))
+        cls.app = re.sub(r"\s+", " ", (site / "app.js").read_text(encoding="utf-8"))
+
+    @classmethod
+    def body(cls, name: str) -> str:
+        """Bir `addEventListener("<name>"` dinleyicisinin gövdesi.
+
+        Gövde tanınmıyorsa (adlandırılmış dinleyici, başka bir kayıt biçimi) dosyanın tamamına
+        düşer: kapsam daralır ama biçim değişikliği testi kırmaz.
+        """
+        head = re.search(rf"""addEventListener\(\s*["']{name}["']""", cls.sw)
+        if not head:
+            return cls.sw
+        rest = cls.sw[head.end():]
+        following = re.search(r"""addEventListener\(\s*["']""", rest)
+        body = rest[: following.start()] if following else rest
+        return body if len(body) > 120 else cls.sw
+
+    def test_a_finished_install_takes_over_at_once(self) -> None:
+        """skipWaiting kurulumdan çıkarsa yeni sürüm bir sonraki ziyareti bekler: sessiz gerileme."""
+        self.assertRegex(self.body("install"), r"skipWaiting\s*\(")
+
+    def test_activate_drops_the_old_shells_and_claims_the_clients(self) -> None:
+        """Eski pu-shell-* silinmezse her sürüm diskte kalır; claim olmadan sekme eski kodda kalır."""
+        activate = self.body("activate")
+        self.assertRegex(activate, r"caches\.delete\s*\(")
+        self.assertIn("SHELL_PREFIX", activate)
+        self.assertRegex(self.sw, r"clients\.claim\s*\(")
+
+    def test_the_worker_and_the_page_share_the_PU_UPDATE_handshake(self) -> None:
+        """Worker sekmeye PU_UPDATE ile sorar, sayfa {busy} ile cevaplar; oturum sürerken yenileme kuyruğa girer."""
+        # Mesaj tipi yorumda değil kodda geçmeli: iki taraf aynı dizgeyi kullanır.
+        self.assertRegex(self.sw, r"""type:\s*["']PU_UPDATE["']""")
+        self.assertRegex(self.app, r"""["']PU_UPDATE["']""")
+        self.assertIn("MessageChannel", self.sw)
+        # Cevap sabit bir boolean değil, o anki oturum durumundan gelir.
+        self.assertRegex(self.app, r"postMessage\(\{\s*busy:")
+        self.assertNotRegex(self.app, r"postMessage\(\{\s*busy:\s*(?:true|false)\s*\}")
+        self.assertIn("updatePending", self.app)
 
 
 if __name__ == "__main__":

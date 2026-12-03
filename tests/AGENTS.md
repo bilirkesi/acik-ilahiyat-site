@@ -52,7 +52,12 @@
   script, a missing `pu-version`, a stale `sw.js` `VERSION`, a shell entry that is not on disk, KaTeX inside
   the shell, an oversized file, WebP files that `data.js` does not list (a Pillow-less build), a leaked
   `AGENTS.md` under `--deploy`, and a live release that still serves the old `pu-version`. The real built
-  `site/` must also pass the contract.
+  `site/` must also pass the contract. It also gates the service-worker update flow in the built `site/`,
+  without repeating the version check that `verify_site.py` already makes: install calls `skipWaiting`,
+  `activate` deletes `pu-shell-*` caches (matched on `SHELL_PREFIX`) and claims the clients, and the
+  `PU_UPDATE`/`{busy}` handshake exists on both sides (the worker asks over a `MessageChannel`, `app.js`
+  answers and queues the reload). The checks read whitespace-normalized source so formatting and renames
+  do not break them, and a listener body that cannot be located falls back to the whole file.
 - `__init__.py` — package marker for discovery.
 
 ## Local Contracts
