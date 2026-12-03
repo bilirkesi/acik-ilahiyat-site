@@ -10,10 +10,11 @@
  * - Önbellek anahtarları sorgu dizesi olmadan tutulur (app.js?v=... ile app.js aynı kayıttır).
  * - Yeni sürüm beklemede kalmaz: kurulum bitince SKIP_WAITING ile hemen devralır, activate eski
  *   pu-shell-* önbelleğini siler ve açık sekmeleri kendisi yeniden yükler (clients.navigate). Böylece
- *   düzeltme öncesi app.js'i çalıştıran bir sekme bile eski kodda kalmaz.
+ *   düzeltme öncesi app.js'i çalıştıran bir sekme bile eski kodda kalmaz. Süren bir sınav/oyun
+ *   oturumu varsa sayfa {busy:true} der, yenileme oturum bitince sayfanın kendisine bırakılır.
  */
-const VERSION = "1796292192";
-const SHELL = [["index.html", "435696f7a4"], ["boot.js", "fdce24d89b"], ["styles.css", "bb5d508ec9"], ["app.js", "9a727ebfe9"], ["data.js", "7f865c0760"], ["interactive.js", "96bd801555"], ["coursegraph.js", "d8863924ba"], ["graphx.js", "32e72e3265"], ["past_exams.js", "4a8be8e536"], ["unit_quizzes.js", "149476408d"], ["okuma.js", "6de814279f"], ["manifest.webmanifest", "367a1f17e6"], ["favicon.svg", "ea24055a8b"], ["fonts/eb-garamond-latin-ext-wght-italic.woff2", "fa866520f8"], ["fonts/eb-garamond-latin-ext-wght-normal.woff2", "f8d3fa06e2"], ["fonts/eb-garamond-latin-wght-italic.woff2", "c664773f7e"], ["fonts/eb-garamond-latin-wght-normal.woff2", "8860338416"], ["fonts/inter-latin-ext-wght-normal.woff2", "34b9c504ca"], ["fonts/inter-latin-wght-normal.woff2", "3100e775e8"], ["fonts/noto-naskh-arabic-arabic-wght-normal.woff2", "2a10d33e1f"], ["icons/apple-touch-icon.png", "8ef1b1ee84"], ["icons/icon-192.png", "399ab6a8d5"], ["icons/icon-512.png", "aa0c408645"], ["icons/icon-maskable-512.png", "4519727993"]];
+const VERSION = "1796293010";
+const SHELL = [["index.html", "aece106cbc"], ["boot.js", "fdce24d89b"], ["styles.css", "bb5d508ec9"], ["app.js", "0f9bcde0e7"], ["data.js", "7f865c0760"], ["interactive.js", "96bd801555"], ["coursegraph.js", "d8863924ba"], ["graphx.js", "32e72e3265"], ["past_exams.js", "4a8be8e536"], ["unit_quizzes.js", "149476408d"], ["okuma.js", "6de814279f"], ["manifest.webmanifest", "367a1f17e6"], ["favicon.svg", "ea24055a8b"], ["fonts/eb-garamond-latin-ext-wght-italic.woff2", "fa866520f8"], ["fonts/eb-garamond-latin-ext-wght-normal.woff2", "f8d3fa06e2"], ["fonts/eb-garamond-latin-wght-italic.woff2", "c664773f7e"], ["fonts/eb-garamond-latin-wght-normal.woff2", "8860338416"], ["fonts/inter-latin-ext-wght-normal.woff2", "34b9c504ca"], ["fonts/inter-latin-wght-normal.woff2", "3100e775e8"], ["fonts/noto-naskh-arabic-arabic-wght-normal.woff2", "2a10d33e1f"], ["icons/apple-touch-icon.png", "8ef1b1ee84"], ["icons/icon-192.png", "399ab6a8d5"], ["icons/icon-512.png", "aa0c408645"], ["icons/icon-maskable-512.png", "4519727993"]];
 const SHELL_PREFIX = "pu-shell-";
 const SHELL_CACHE = SHELL_PREFIX + VERSION;
 const PACK_PREFIX = "pu-pack-";
@@ -64,6 +65,19 @@ self.addEventListener("install", (event) => {
   })());
 });
 
+// Açık pencere sınav/oyun ortasında mı? Sayfa PU_UPDATE mesajına {busy} ile cevap verir. Cevap
+// gelmezse (bu sürümden önceki app.js) false sayılır ve pencere hemen yenilenir.
+function askBusy(client) {
+  return new Promise((resolve) => {
+    const channel = new MessageChannel();
+    let settled = false;
+    const done = (busy) => { if (settled) return; settled = true; resolve(busy); };
+    channel.port1.onmessage = (event) => done(!!(event.data && event.data.busy));
+    try { client.postMessage({ type: "PU_UPDATE" }, [channel.port2]); } catch (e) { done(false); }
+    setTimeout(() => done(false), 700);
+  });
+}
+
 self.addEventListener("activate", (event) => {
   event.waitUntil((async () => {
     const names = await caches.keys();
@@ -80,8 +94,10 @@ self.addEventListener("activate", (event) => {
     const windows = await self.clients.matchAll({ type: "window", includeUncontrolled: false });
     // navigate() promise'i beklenmez: yönlendirme bu worker'ın fetch'inden geçtiği için activate
     // bitmeden tamamlanmaz ve beklemek kilitlenir. Ateşle-bırak; hata olursa sayfa kendisi yenilenir.
-    windows.forEach((client) => {
-      if (client.navigate) client.navigate(client.url).catch(() => null);
+    windows.forEach(async (client) => {
+      if (!client.navigate) return;
+      if (await askBusy(client)) return; // süren sınav: sayfa oturum bitince kendini yeniler
+      client.navigate(client.url).catch(() => null);
     });
   })());
 });

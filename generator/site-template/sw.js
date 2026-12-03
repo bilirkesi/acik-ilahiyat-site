@@ -10,7 +10,8 @@
  * - Önbellek anahtarları sorgu dizesi olmadan tutulur (app.js?v=... ile app.js aynı kayıttır).
  * - Yeni sürüm beklemede kalmaz: kurulum bitince SKIP_WAITING ile hemen devralır, activate eski
  *   pu-shell-* önbelleğini siler ve açık sekmeleri kendisi yeniden yükler (clients.navigate). Böylece
- *   düzeltme öncesi app.js'i çalıştıran bir sekme bile eski kodda kalmaz.
+ *   düzeltme öncesi app.js'i çalıştıran bir sekme bile eski kodda kalmaz. Süren bir sınav/oyun
+ *   oturumu varsa sayfa {busy:true} der, yenileme oturum bitince sayfanın kendisine bırakılır.
  */
 const VERSION = "{{V}}";
 const SHELL = /*SHELL*/[];
@@ -64,6 +65,19 @@ self.addEventListener("install", (event) => {
   })());
 });
 
+// Açık pencere sınav/oyun ortasında mı? Sayfa PU_UPDATE mesajına {busy} ile cevap verir. Cevap
+// gelmezse (bu sürümden önceki app.js) false sayılır ve pencere hemen yenilenir.
+function askBusy(client) {
+  return new Promise((resolve) => {
+    const channel = new MessageChannel();
+    let settled = false;
+    const done = (busy) => { if (settled) return; settled = true; resolve(busy); };
+    channel.port1.onmessage = (event) => done(!!(event.data && event.data.busy));
+    try { client.postMessage({ type: "PU_UPDATE" }, [channel.port2]); } catch (e) { done(false); }
+    setTimeout(() => done(false), 700);
+  });
+}
+
 self.addEventListener("activate", (event) => {
   event.waitUntil((async () => {
     const names = await caches.keys();
@@ -80,8 +94,10 @@ self.addEventListener("activate", (event) => {
     const windows = await self.clients.matchAll({ type: "window", includeUncontrolled: false });
     // navigate() promise'i beklenmez: yönlendirme bu worker'ın fetch'inden geçtiği için activate
     // bitmeden tamamlanmaz ve beklemek kilitlenir. Ateşle-bırak; hata olursa sayfa kendisi yenilenir.
-    windows.forEach((client) => {
-      if (client.navigate) client.navigate(client.url).catch(() => null);
+    windows.forEach(async (client) => {
+      if (!client.navigate) return;
+      if (await askBusy(client)) return; // süren sınav: sayfa oturum bitince kendini yeniler
+      client.navigate(client.url).catch(() => null);
     });
   })());
 });

@@ -1034,6 +1034,7 @@
     const t0 = Date.now();
     let timer = null;
     const perQ = {}; // süreler
+    sessionBegin();
 
     const hud = (id) => document.getElementById(id);
     function paintHud() {
@@ -1111,6 +1112,7 @@
     }
 
     function finish() {
+      sessionEnd();
       clearInterval(timer);
       const totalGraded = questions.filter((q) => GRADED.has(q.type)).length;
       const score = gradedDone ? gradedRight / gradedDone : 0;
@@ -1477,6 +1479,7 @@
     const startQ = Math.max(1, Math.min(questions.length || 1, parseInt(String(parseLoc().query.soru || "1").split("#")[0], 10) || 1));
     let idx = startQ - 1, right = 0, streak = 0, bestStreakRun = 0, xp = 0, gradedDone = 0, gradedRight = 0;
     const t0 = Date.now();
+    sessionBegin();
     let timer = null;
     const hud = (id) => document.getElementById(id);
 
@@ -1603,6 +1606,7 @@
     }
 
     function finish() {
+      sessionEnd();
       clearInterval(timer);
       const score = gradedDone ? gradedRight / gradedDone : 0;
       const timeMs = Date.now() - t0;
@@ -3134,6 +3138,7 @@
 
   function runPractice(root, ids, o) {
     const bank = questionBank();
+    sessionBegin();
     const answers = ids.map(() => ({}));
     let idx = 0;
     const t0 = Date.now();
@@ -3180,6 +3185,7 @@
       root.querySelector("#px-skip").onclick = () => { answers[idx] = { picked: [] }; after(undefined); };
     };
     const done = () => {
+      sessionEnd();
       const d = answers.filter((a) => a.ok === true).length, y = answers.filter((a) => a.ok === false).length;
       const b = ids.length - d - y;
       root.innerHTML = `<div class="result ${d / ids.length >= CONFIG.passMark ? "pass" : "fail"} game-result">
@@ -3208,6 +3214,7 @@
     // o.conf: deneme vizesinde Eminim/Tahmin satırı açık kalır ("force" ayarı kapalıyken de gösterir).
     const confOpt = o.conf ? { conf: o.conf } : { conf: false };
     let timer = null, finished = false;
+    sessionBegin();
     root.classList.add("mock");
     root.innerHTML = `<div class="hud mock-hud">
         <div class="hud-item"><span class="hud-k">Soru</span><span class="hud-v" id="mk-idx"></span></div>
@@ -3292,6 +3299,7 @@
       const blanks = answers.filter((a) => !a.picked.length).length;
       if (!timeUp && !window.confirm(blanks ? `${blanks} soru boş. Sınavı bitirmek istiyor musun?` : "Sınavı bitirmek istiyor musun?")) return;
       finished = true;
+      sessionEnd();
       clearInterval(timer);
       document.removeEventListener("keydown", keys);
       // Puanla: soruları görünmez bir kapta işaretleyip ortak grade() ile değerlendir.
@@ -6971,16 +6979,36 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     if (!actionLabel) toastTimer = setTimeout(() => { t.hidden = true; }, 6000);
   }
 
+  // Süren sınav/oyun oturumu varken sürüm yenilemesi ertelenir: worker activate'te sayfaya
+  // PU_UPDATE ile "meşgul müsün" diye sorar; oturum bitince (veya sayfadan çıkılınca) sayfa yenilenir.
+  let sessionLive = false;
+  let updatePending = false;
+  function sessionBegin() { sessionLive = true; }
+  function sessionEnd() { sessionLive = false; applyPendingUpdate(); }
+  function applyPendingUpdate() {
+    if (!updatePending || sessionLive) return;
+    updatePending = false;
+    location.reload();
+  }
+
   // sw.js kurulum bitince kendiliğinden devralır (skipWaiting). Zaten denetlenen bir sayfa bunu
   // controllerchange'te yenilenerek karşılar; ilk kurulumda (henüz denetleyici yokken) sayfa yerinde kalır.
   function setupServiceWorker() {
     if (!("serviceWorker" in navigator) || !/^https?:$/.test(location.protocol)) return;
     const hadController = !!navigator.serviceWorker.controller;
     let reloading = false;
+    navigator.serviceWorker.addEventListener("message", (e) => {
+      const msg = e.data || {};
+      if (msg.type !== "PU_UPDATE" || !e.ports || !e.ports[0]) return;
+      e.ports[0].postMessage({ busy: sessionLive });
+      if (sessionLive) updatePending = true;
+    });
     navigator.serviceWorker.addEventListener("controllerchange", () => {
       // sw.js açık sayfaları activate'te kendisi yeniden yükler; bu yalnızca yedek: worker'ın
-      // navigate çağrısı desteklenmiyorsa sayfa bir saniye sonra kendini yeniler.
+      // navigate çağrısı desteklenmiyorsa sayfa bir saniye sonra kendini yeniler. Süren oturumda
+      // yedek yenileme de beklemede kalır.
       if (!hadController || reloading) return;
+      if (sessionLive) { updatePending = true; return; }
       reloading = true;
       setTimeout(() => location.reload(), 1000);
     });
@@ -8810,6 +8838,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
   let routeSeq = 0, routed = false;
   async function route() {
     const seq = ++routeSeq;
+    sessionEnd(); // sayfa değişti: süren oturum bitti
     vidSave(true);
     vp = null;
     lisStop();
