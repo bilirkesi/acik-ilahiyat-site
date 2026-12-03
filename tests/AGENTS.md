@@ -53,14 +53,14 @@
   the shell, an oversized file, WebP files that `data.js` does not list (a Pillow-less build), a leaked
   `AGENTS.md` under `--deploy`, and a live release that still serves the old `pu-version`. The real built
   `site/` must also pass the contract. It also gates the service-worker update flow in the built `site/`,
-  without repeating the version check that `verify_site.py` already makes: install calls `skipWaiting`,
-  `activate` deletes `pu-shell-*` caches (matched on `SHELL_PREFIX`) and claims the clients, and the
-  `PU_UPDATE`/`{busy}` handshake exists on both sides (the worker asks over a `MessageChannel`, `app.js`
-  answers and queues the reload). The checks read whitespace-normalized source and look for the call that
-  carries each role (`await self.skipWaiting(`, `caches.delete(` together with the shell-prefix filter
-  `SHELL_PREFIX` + `!== SHELL_CACHE`, the quoted `PU_UPDATE` type on both sides) instead of a listener body,
-  so formatting, renamed variables, a named listener (`addEventListener("install", onInstall)`) or a body
-  moved into a helper all still pass.
+  without repeating the version check that `verify_site.py` already makes: it runs `site/sw.js` under node on
+  fake `caches`, `clients`, `self` and `MessageChannel` objects, dispatches `install`/`activate` and reads the
+  outcome from the fakes — the shell is cached and `skipWaiting` is called, `activate` deletes the old
+  `pu-shell-*` plus `pu-runtime` and `pu-N` caches while keeping the current shell and the course packs, claims
+  the clients, navigates the idle window and leaves the one that answers `{busy:true}` alone. Because it is
+  behavioural, a named listener, a body moved into a helper or a renamed variable cannot break it. The page
+  side is not executed, so `app.js` is still read as source for the `PU_UPDATE` reply and the queued reload;
+  both node tests skip when `node` is missing.
 - `__init__.py` — package marker for discovery.
 
 ## Local Contracts

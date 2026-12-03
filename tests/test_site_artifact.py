@@ -11,6 +11,8 @@ import importlib.util
 import io
 import json
 import re
+import shutil
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -235,14 +237,95 @@ class TestBuiltArtifact(unittest.TestCase):
         self.assertEqual(code, 0, output)
 
 
+# sw.js'i node'da sahte bir ortamda koşan önsöz: `caches`, `clients`, `self`, `fetch` taklitleri.
+# Önsözün ardından dosyanın kendisi, en sonda senaryo gelir; böylece `VERSION`/`SHELL_CACHE`
+# gerçek koddan okunur, testte tekrar edilmez.
+SW_PRELUDE = """
+const H = {};
+const NAMES = [];
+const STORE = new Map();
+const DELETED = [];
+const FETCHED = [];
+let SKIPS = 0;
+let CLAIMS = 0;
+const busy = { url: "https://example.test/app/#/deneme", navigated: 0,
+  postMessage(msg, ports) { ports[0].postMessage({ busy: true }); },
+  navigate() { this.navigated += 1; return Promise.resolve(); } };
+const idle = { url: "https://example.test/app/#/sikcikan", navigated: 0,
+  postMessage(msg, ports) { setTimeout(() => ports[0].postMessage({ busy: false }), 5); },
+  navigate() { this.navigated += 1; return Promise.resolve(); } };
+const fakeCaches = {
+  async keys() { return NAMES.slice(); },
+  async open(name) {
+    if (!NAMES.includes(name)) NAMES.push(name);
+    return {
+      async match(key) { return STORE.get(name + "|" + key); },
+      async put(key, res) { STORE.set(name + "|" + key, res); },
+    };
+  },
+  async delete(name) { DELETED.push(name); const i = NAMES.indexOf(name); if (i >= 0) NAMES.splice(i, 1); return true; },
+};
+const fakeSelf = {
+  registration: { scope: "https://example.test/app/" },
+  addEventListener(type, handler) { H[type] = handler; },
+  async skipWaiting() { SKIPS += 1; },
+  clients: { async claim() { CLAIMS += 1; }, async matchAll() { return [busy, idle]; } },
+};
+// Gerçek MessagePort olay döngüsünü açık tuttuğu için kanal da taklit edilir.
+function FakeMessageChannel() {
+  const make = () => ({ onmessage: null, _peer: null,
+    postMessage(data) { const port = this; setImmediate(() => { if (port._peer.onmessage) port._peer.onmessage({ data }); }); } });
+  const a = make(); const b = make();
+  a._peer = b; b._peer = a;
+  this.port1 = a; this.port2 = b;
+}
+function define(name, value) {
+  try { Object.defineProperty(globalThis, name, { value, configurable: true, writable: true }); }
+  catch (e) { globalThis[name] = value; }
+}
+define("MessageChannel", FakeMessageChannel);
+define("self", fakeSelf);
+define("caches", fakeCaches);
+define("fetch", async (url) => { FETCHED.push(String(url)); return new Response("x", { status: 200 }); });
+"""
+
+SW_INSTALL = """
+(async () => {
+  const install = H["install"];
+  if (!install) throw new Error("install dinleyicisi yok");
+  let wait;
+  install({ waitUntil(p) { wait = p; } });
+  await wait;
+  console.log(JSON.stringify({ skipped: SKIPS, caches: NAMES, shell: "pu-shell-" + VERSION, entries: STORE.size }));
+})().catch((e) => { console.error(e && e.stack || e); process.exit(1); });
+"""
+
+SW_ACTIVATE = """
+(async () => {
+  NAMES.push("pu-shell-111", "pu-shell-" + VERSION, "pu-runtime", "pu-pack-turk-dili-1", "pu-42");
+  const activate = H["activate"];
+  if (!activate) throw new Error("activate dinleyicisi yok");
+  let wait;
+  activate({ waitUntil(p) { wait = p; } });
+  await wait;
+  await new Promise((r) => setTimeout(r, 120));
+  console.log(JSON.stringify({
+    deleted: DELETED, remaining: NAMES, claimed: CLAIMS,
+    busy: busy.navigated, idle: idle.navigated, shell: "pu-shell-" + VERSION,
+  }));
+})().catch((e) => { console.error(e && e.stack || e); process.exit(1); });
+"""
+
+
 class TestServiceWorkerUpdateFlow(unittest.TestCase):
     """Güncelleme akışı sessizce bozulmasın: devralma, eski kabuk temizliği, oturum sıkışması.
 
     Sürüm damgasının `sw.js` `VERSION` ile eşitliği `verify_site.py`'nin işi (bu modüldeki
-    `TestBuiltArtifact` onu koşar), o yüzden burada tekrarlanmaz. Kontroller dinleyicinin
-    yazılış biçimine değil akıştaki role bakar: boşluk, tırnak, değişken adı, adlandırılmış
-    dinleyici (`addEventListener("install", onInstall)`) ve yardımcı fonksiyona taşınmış gövde
-    testi kırmaz.
+    `TestBuiltArtifact` onu koşar), o yüzden burada tekrarlanmaz. `site/sw.js` sahte `caches`,
+    `clients`, `self` ve `MessageChannel` üzerinde node ile gerçekten koşar: `install`/`activate`
+    dinleyicileri çağrılır, sonuç kaynak metninden değil taklitlerin kaydından okunur —
+    adlandırılmış dinleyici, yardımcıya taşınmış gövde ya da yeniden adlandırma testi kırmaz.
+    `app.js` koşulmadığı için sayfa tarafı hâlâ kaynakta aranır; node yoksa davranış testleri atlanır.
     """
 
     @classmethod
@@ -250,37 +333,40 @@ class TestServiceWorkerUpdateFlow(unittest.TestCase):
         site = ROOT / "site"
         if not (site / "sw.js").exists() or not (site / "app.js").exists():
             raise unittest.SkipTest("site/ yok: önce build.py çalıştırılmalı")
-        cls.sw = re.sub(r"\s+", " ", (site / "sw.js").read_text(encoding="utf-8"))
         cls.app = re.sub(r"\s+", " ", (site / "app.js").read_text(encoding="utf-8"))
 
-    def test_a_finished_install_takes_over_at_once(self) -> None:
-        """skipWaiting kurulumdan çıkarsa yeni sürüm bir sonraki ziyareti bekler: sessiz gerileme.
+    def run_worker(self, suffix: str) -> dict:
+        """`site/sw.js`'i node'da sahte ortamda koşar, senaryonun JSON çıktısını döndürür."""
+        script = SW_PRELUDE + (ROOT / "site" / "sw.js").read_text(encoding="utf-8") + suffix
+        done = subprocess.run(["node", "-e", script], capture_output=True, text=True, timeout=60)
+        self.assertEqual(done.returncode, 0, done.stderr)
+        return json.loads(done.stdout)
 
-        `await self.skipWaiting(` kurulum yolunun işaretidir; mesaj dinleyicisindeki eski
-        `SKIP_WAITING` çağrısı beklemesiz olduğu için bu kontrolü tatmin etmez.
+    @unittest.skipUnless(shutil.which("node"), "node yok: service worker davranışı koşulamıyor")
+    def test_install_caches_the_shell_and_takes_over_at_once(self) -> None:
+        """Kurulum kabuğu önbelleğe alıp `skipWaiting` ile devralmalı; yoksa güncelleme bekler."""
+        result = self.run_worker(SW_INSTALL)
+        self.assertEqual(result["skipped"], 1)
+        self.assertEqual(result["caches"], [result["shell"]])
+        self.assertGreater(result["entries"], 10, "kabuk dosyaları önbelleğe girmemiş")
+
+    @unittest.skipUnless(shutil.which("node"), "node yok: service worker davranışı koşulamıyor")
+    def test_activate_drops_old_shells_and_spares_a_busy_tab(self) -> None:
+        """Eski kabuklar silinmeli, paketler kalmalı, süren oturumlu sekme yenilenmemeli."""
+        result = self.run_worker(SW_ACTIVATE)
+        self.assertEqual(sorted(result["deleted"]), ["pu-42", "pu-runtime", "pu-shell-111"])
+        self.assertEqual(result["remaining"], [result["shell"], "pu-pack-turk-dili-1"])
+        self.assertEqual(result["claimed"], 1)
+        self.assertEqual(result["busy"], 0, "süren sınavın sekmesi yenilenmiş")
+        self.assertEqual(result["idle"], 1, "boşta sekme yenilenmemiş")
+
+    def test_the_page_answers_the_session_question(self) -> None:
+        """app.js {busy} ile cevap vermeli ve yenilemeyi oturum sonuna kuyruklamalı.
+
+        Worker tarafı yukarıdaki davranış testinde koşuyor; sayfa koşulmadığı için burada
+        kaynakta aranır. Cevap sabit bir boolean değil, o anki oturum durumundan gelir.
         """
-        self.assertRegex(self.sw, r"""addEventListener\(\s*["']install["']""")
-        self.assertRegex(self.sw, r"await\s+self\.skipWaiting\s*\(")
-
-    def test_activate_drops_the_old_shells_and_claims_the_clients(self) -> None:
-        """Eski pu-shell-* silinmezse her sürüm diskte kalır; claim olmadan sekme eski kodda kalır.
-
-        `caches.delete(` ve `startsWith(SHELL_PREFIX)` bu dosyada yalnız bu temizlikte geçer,
-        bu yüzden gövdenin adı, yeri ya da değişken adı değişse de anlamlı kalır.
-        """
-        self.assertRegex(self.sw, r"caches\.delete\s*\(")
-        # Silinecek küme, adı SHELL_PREFIX ile başlayıp bugünkü kabuk olmayan kayıtlardır (değişken
-        # adı ve sıra serbest); bu eşleşme `install`'daki `previousCopy` çağrısıyla karışmaz.
-        self.assertRegex(self.sw, r"SHELL_PREFIX\)\s*&&\s*\w+\s*!==\s*SHELL_CACHE")
-        self.assertRegex(self.sw, r"clients\.claim\s*\(")
-
-    def test_the_worker_and_the_page_share_the_PU_UPDATE_handshake(self) -> None:
-        """Worker sekmeye PU_UPDATE ile sorar, sayfa {busy} ile cevaplar; oturum sürerken yenileme kuyruğa girer."""
-        # Mesaj tipi yorumda değil kodda geçmeli: iki taraf aynı dizgeyi kullanır.
-        self.assertRegex(self.sw, r"""type:\s*["']PU_UPDATE["']""")
         self.assertRegex(self.app, r"""["']PU_UPDATE["']""")
-        self.assertIn("MessageChannel", self.sw)
-        # Cevap sabit bir boolean değil, o anki oturum durumundan gelir.
         self.assertRegex(self.app, r"postMessage\(\{\s*busy:")
         self.assertNotRegex(self.app, r"postMessage\(\{\s*busy:\s*(?:true|false)\s*\}")
         self.assertIn("updatePending", self.app)
