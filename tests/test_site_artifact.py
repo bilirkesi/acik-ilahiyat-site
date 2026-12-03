@@ -239,8 +239,10 @@ class TestServiceWorkerUpdateFlow(unittest.TestCase):
     """Güncelleme akışı sessizce bozulmasın: devralma, eski kabuk temizliği, oturum sıkışması.
 
     Sürüm damgasının `sw.js` `VERSION` ile eşitliği `verify_site.py`'nin işi (bu modüldeki
-    `TestBuiltArtifact` onu koşar), o yüzden burada tekrarlanmaz. Kalan üç sözleşme biçime
-    değil davranışa bakar: satır sonları, tırnaklar ve değişken adları değişse de geçer.
+    `TestBuiltArtifact` onu koşar), o yüzden burada tekrarlanmaz. Kontroller dinleyicinin
+    yazılış biçimine değil akıştaki role bakar: boşluk, tırnak, değişken adı, adlandırılmış
+    dinleyici (`addEventListener("install", onInstall)`) ve yardımcı fonksiyona taşınmış gövde
+    testi kırmaz.
     """
 
     @classmethod
@@ -251,30 +253,25 @@ class TestServiceWorkerUpdateFlow(unittest.TestCase):
         cls.sw = re.sub(r"\s+", " ", (site / "sw.js").read_text(encoding="utf-8"))
         cls.app = re.sub(r"\s+", " ", (site / "app.js").read_text(encoding="utf-8"))
 
-    @classmethod
-    def body(cls, name: str) -> str:
-        """Bir `addEventListener("<name>"` dinleyicisinin gövdesi.
-
-        Gövde tanınmıyorsa (adlandırılmış dinleyici, başka bir kayıt biçimi) dosyanın tamamına
-        düşer: kapsam daralır ama biçim değişikliği testi kırmaz.
-        """
-        head = re.search(rf"""addEventListener\(\s*["']{name}["']""", cls.sw)
-        if not head:
-            return cls.sw
-        rest = cls.sw[head.end():]
-        following = re.search(r"""addEventListener\(\s*["']""", rest)
-        body = rest[: following.start()] if following else rest
-        return body if len(body) > 120 else cls.sw
-
     def test_a_finished_install_takes_over_at_once(self) -> None:
-        """skipWaiting kurulumdan çıkarsa yeni sürüm bir sonraki ziyareti bekler: sessiz gerileme."""
-        self.assertRegex(self.body("install"), r"skipWaiting\s*\(")
+        """skipWaiting kurulumdan çıkarsa yeni sürüm bir sonraki ziyareti bekler: sessiz gerileme.
+
+        `await self.skipWaiting(` kurulum yolunun işaretidir; mesaj dinleyicisindeki eski
+        `SKIP_WAITING` çağrısı beklemesiz olduğu için bu kontrolü tatmin etmez.
+        """
+        self.assertRegex(self.sw, r"""addEventListener\(\s*["']install["']""")
+        self.assertRegex(self.sw, r"await\s+self\.skipWaiting\s*\(")
 
     def test_activate_drops_the_old_shells_and_claims_the_clients(self) -> None:
-        """Eski pu-shell-* silinmezse her sürüm diskte kalır; claim olmadan sekme eski kodda kalır."""
-        activate = self.body("activate")
-        self.assertRegex(activate, r"caches\.delete\s*\(")
-        self.assertIn("SHELL_PREFIX", activate)
+        """Eski pu-shell-* silinmezse her sürüm diskte kalır; claim olmadan sekme eski kodda kalır.
+
+        `caches.delete(` ve `startsWith(SHELL_PREFIX)` bu dosyada yalnız bu temizlikte geçer,
+        bu yüzden gövdenin adı, yeri ya da değişken adı değişse de anlamlı kalır.
+        """
+        self.assertRegex(self.sw, r"caches\.delete\s*\(")
+        # Silinecek küme, adı SHELL_PREFIX ile başlayıp bugünkü kabuk olmayan kayıtlardır (değişken
+        # adı ve sıra serbest); bu eşleşme `install`'daki `previousCopy` çağrısıyla karışmaz.
+        self.assertRegex(self.sw, r"SHELL_PREFIX\)\s*&&\s*\w+\s*!==\s*SHELL_CACHE")
         self.assertRegex(self.sw, r"clients\.claim\s*\(")
 
     def test_the_worker_and_the_page_share_the_PU_UPDATE_handshake(self) -> None:

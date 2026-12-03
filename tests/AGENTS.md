@@ -56,8 +56,11 @@
   without repeating the version check that `verify_site.py` already makes: install calls `skipWaiting`,
   `activate` deletes `pu-shell-*` caches (matched on `SHELL_PREFIX`) and claims the clients, and the
   `PU_UPDATE`/`{busy}` handshake exists on both sides (the worker asks over a `MessageChannel`, `app.js`
-  answers and queues the reload). The checks read whitespace-normalized source so formatting and renames
-  do not break them, and a listener body that cannot be located falls back to the whole file.
+  answers and queues the reload). The checks read whitespace-normalized source and look for the call that
+  carries each role (`await self.skipWaiting(`, `caches.delete(` together with the shell-prefix filter
+  `SHELL_PREFIX` + `!== SHELL_CACHE`, the quoted `PU_UPDATE` type on both sides) instead of a listener body,
+  so formatting, renamed variables, a named listener (`addEventListener("install", onInstall)`) or a body
+  moved into a helper all still pass.
 - `__init__.py` — package marker for discovery.
 
 ## Local Contracts
