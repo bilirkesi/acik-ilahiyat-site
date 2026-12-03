@@ -9,8 +9,8 @@
  *   sunulur; Safari ses öğesine tam dosya değil Range yanıtı ister. İndirilmemiş ses ağdan gelir.
  * - Önbellek anahtarları sorgu dizesi olmadan tutulur (app.js?v=... ile app.js aynı kayıttır).
  * - Yeni sürüm beklemede kalmaz: kurulum bitince SKIP_WAITING ile hemen devralır, activate eski
- *   pu-shell-* önbelleğini siler; denetlenen açık sayfa controllerchange ile kendini yeniler. Böylece
- *   dönen ziyaretçi eski app.js ile devam etmez.
+ *   pu-shell-* önbelleğini siler ve açık sekmeleri kendisi yeniden yükler (clients.navigate). Böylece
+ *   düzeltme öncesi app.js'i çalıştıran bir sekme bile eski kodda kalmaz.
  */
 const VERSION = "{{V}}";
 const SHELL = /*SHELL*/[];
@@ -66,10 +66,23 @@ self.addEventListener("install", (event) => {
 
 self.addEventListener("activate", (event) => {
   event.waitUntil((async () => {
-    const old = (await caches.keys()).filter((name) =>
+    const names = await caches.keys();
+    // Bizden başka bir kabuk önbelleği varsa bu bir güncellemedir (ilk kurulumda yalnız kendi
+    // önbelleğimiz olur); o zaman açık sekmeler yeniden yüklenir.
+    const replaces = names.some((name) => name.startsWith(SHELL_PREFIX) && name !== SHELL_CACHE);
+    const old = names.filter((name) =>
       (name.startsWith(SHELL_PREFIX) && name !== SHELL_CACHE) || name === RUNTIME_CACHE || /^pu-\d+$/.test(name));
     await Promise.all(old.map((name) => caches.delete(name)));
     await self.clients.claim();
+    // Güncellemede açık sekmeler eski app.js ile kalmasın: controllerchange'i dinlemeyen (düzeltme
+    // öncesi) sayfaları da worker kendi yeniden yükler. İlk kurulumda ziyaretçinin sayfası yerinde kalır.
+    if (!replaces) return;
+    const windows = await self.clients.matchAll({ type: "window", includeUncontrolled: false });
+    // navigate() promise'i beklenmez: yönlendirme bu worker'ın fetch'inden geçtiği için activate
+    // bitmeden tamamlanmaz ve beklemek kilitlenir. Ateşle-bırak; hata olursa sayfa kendisi yenilenir.
+    windows.forEach((client) => {
+      if (client.navigate) client.navigate(client.url).catch(() => null);
+    });
   })());
 });
 

@@ -9,11 +9,11 @@
  *   sunulur; Safari ses öğesine tam dosya değil Range yanıtı ister. İndirilmemiş ses ağdan gelir.
  * - Önbellek anahtarları sorgu dizesi olmadan tutulur (app.js?v=... ile app.js aynı kayıttır).
  * - Yeni sürüm beklemede kalmaz: kurulum bitince SKIP_WAITING ile hemen devralır, activate eski
- *   pu-shell-* önbelleğini siler; denetlenen açık sayfa controllerchange ile kendini yeniler. Böylece
- *   dönen ziyaretçi eski app.js ile devam etmez.
+ *   pu-shell-* önbelleğini siler ve açık sekmeleri kendisi yeniden yükler (clients.navigate). Böylece
+ *   düzeltme öncesi app.js'i çalıştıran bir sekme bile eski kodda kalmaz.
  */
-const VERSION = "1796291051";
-const SHELL = [["index.html", "aba42897ec"], ["boot.js", "fdce24d89b"], ["styles.css", "bb5d508ec9"], ["app.js", "76137e64b9"], ["data.js", "7f865c0760"], ["interactive.js", "96bd801555"], ["coursegraph.js", "d8863924ba"], ["graphx.js", "32e72e3265"], ["past_exams.js", "4a8be8e536"], ["unit_quizzes.js", "149476408d"], ["okuma.js", "6de814279f"], ["manifest.webmanifest", "367a1f17e6"], ["favicon.svg", "ea24055a8b"], ["fonts/eb-garamond-latin-ext-wght-italic.woff2", "fa866520f8"], ["fonts/eb-garamond-latin-ext-wght-normal.woff2", "f8d3fa06e2"], ["fonts/eb-garamond-latin-wght-italic.woff2", "c664773f7e"], ["fonts/eb-garamond-latin-wght-normal.woff2", "8860338416"], ["fonts/inter-latin-ext-wght-normal.woff2", "34b9c504ca"], ["fonts/inter-latin-wght-normal.woff2", "3100e775e8"], ["fonts/noto-naskh-arabic-arabic-wght-normal.woff2", "2a10d33e1f"], ["icons/apple-touch-icon.png", "8ef1b1ee84"], ["icons/icon-192.png", "399ab6a8d5"], ["icons/icon-512.png", "aa0c408645"], ["icons/icon-maskable-512.png", "4519727993"]];
+const VERSION = "1796292192";
+const SHELL = [["index.html", "435696f7a4"], ["boot.js", "fdce24d89b"], ["styles.css", "bb5d508ec9"], ["app.js", "9a727ebfe9"], ["data.js", "7f865c0760"], ["interactive.js", "96bd801555"], ["coursegraph.js", "d8863924ba"], ["graphx.js", "32e72e3265"], ["past_exams.js", "4a8be8e536"], ["unit_quizzes.js", "149476408d"], ["okuma.js", "6de814279f"], ["manifest.webmanifest", "367a1f17e6"], ["favicon.svg", "ea24055a8b"], ["fonts/eb-garamond-latin-ext-wght-italic.woff2", "fa866520f8"], ["fonts/eb-garamond-latin-ext-wght-normal.woff2", "f8d3fa06e2"], ["fonts/eb-garamond-latin-wght-italic.woff2", "c664773f7e"], ["fonts/eb-garamond-latin-wght-normal.woff2", "8860338416"], ["fonts/inter-latin-ext-wght-normal.woff2", "34b9c504ca"], ["fonts/inter-latin-wght-normal.woff2", "3100e775e8"], ["fonts/noto-naskh-arabic-arabic-wght-normal.woff2", "2a10d33e1f"], ["icons/apple-touch-icon.png", "8ef1b1ee84"], ["icons/icon-192.png", "399ab6a8d5"], ["icons/icon-512.png", "aa0c408645"], ["icons/icon-maskable-512.png", "4519727993"]];
 const SHELL_PREFIX = "pu-shell-";
 const SHELL_CACHE = SHELL_PREFIX + VERSION;
 const PACK_PREFIX = "pu-pack-";
@@ -66,10 +66,23 @@ self.addEventListener("install", (event) => {
 
 self.addEventListener("activate", (event) => {
   event.waitUntil((async () => {
-    const old = (await caches.keys()).filter((name) =>
+    const names = await caches.keys();
+    // Bizden başka bir kabuk önbelleği varsa bu bir güncellemedir (ilk kurulumda yalnız kendi
+    // önbelleğimiz olur); o zaman açık sekmeler yeniden yüklenir.
+    const replaces = names.some((name) => name.startsWith(SHELL_PREFIX) && name !== SHELL_CACHE);
+    const old = names.filter((name) =>
       (name.startsWith(SHELL_PREFIX) && name !== SHELL_CACHE) || name === RUNTIME_CACHE || /^pu-\d+$/.test(name));
     await Promise.all(old.map((name) => caches.delete(name)));
     await self.clients.claim();
+    // Güncellemede açık sekmeler eski app.js ile kalmasın: controllerchange'i dinlemeyen (düzeltme
+    // öncesi) sayfaları da worker kendi yeniden yükler. İlk kurulumda ziyaretçinin sayfası yerinde kalır.
+    if (!replaces) return;
+    const windows = await self.clients.matchAll({ type: "window", includeUncontrolled: false });
+    // navigate() promise'i beklenmez: yönlendirme bu worker'ın fetch'inden geçtiği için activate
+    // bitmeden tamamlanmaz ve beklemek kilitlenir. Ateşle-bırak; hata olursa sayfa kendisi yenilenir.
+    windows.forEach((client) => {
+      if (client.navigate) client.navigate(client.url).catch(() => null);
+    });
   })());
 });
 

@@ -6978,9 +6978,11 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     const hadController = !!navigator.serviceWorker.controller;
     let reloading = false;
     navigator.serviceWorker.addEventListener("controllerchange", () => {
+      // sw.js açık sayfaları activate'te kendisi yeniden yükler; bu yalnızca yedek: worker'ın
+      // navigate çağrısı desteklenmiyorsa sayfa bir saniye sonra kendini yeniler.
       if (!hadController || reloading) return;
       reloading = true;
-      location.reload();
+      setTimeout(() => location.reload(), 1000);
     });
     navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then((reg) => {
       // Bu sürümden önce kurulmuş bir worker beklemede kaldıysa devralmasını iste.
