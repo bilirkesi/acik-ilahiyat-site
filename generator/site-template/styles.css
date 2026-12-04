@@ -1317,6 +1317,33 @@ main:focus, main:focus-visible { outline: none; }
 .net-form label { display: flex; align-items: center; gap: .5rem; }
 .net-out { flex-basis: 100%; margin: 0; }
 
+/* Vize karnem (#/karne) */
+.kn-card { margin: 1rem 0; }
+.kn-title { margin: 0 0 .5rem; font-size: 1.15rem; }
+.kn-head { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 1rem; }
+.kn-head select, .kn-key input { min-height: 40px; padding: .3rem .5rem; font: inherit; border: 1px solid var(--line-strong); border-radius: 6px; background: var(--surface); color: var(--ink); }
+.kn-key { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin: .5rem 0; }
+.kn-key input { flex: 1 1 12rem; letter-spacing: .08em; text-transform: uppercase; }
+.kn-answers summary { cursor: pointer; padding: .5rem 0; font-weight: 600; }
+.kn-list { list-style: none; margin: 0; padding: 0; }
+.kn-row { display: flex; align-items: center; gap: .4rem; padding: .2rem 0; border-bottom: 1px solid var(--line); }
+.kn-n { width: 1.8rem; text-align: right; font-variant-numeric: tabular-nums; }
+.kn-opts { display: flex; gap: .25rem; }
+.kn-opt { position: relative; }
+.kn-opt input { position: absolute; opacity: 0; inset: 0; margin: 0; }
+.kn-opt span { display: inline-flex; align-items: center; justify-content: center; min-width: 2.4rem; min-height: 40px; padding: 0 .3rem; border: 1px solid var(--line-strong); border-radius: 6px; background: var(--surface); font-size: .9rem; cursor: pointer; }
+.kn-opt input:checked + span { background: var(--navy); border-color: var(--navy); color: var(--surface); font-weight: 600; }
+.kn-opt input:focus-visible + span { outline: 2px solid var(--navy); outline-offset: 2px; }
+.kn-mark { min-width: 2.6rem; font-size: .85rem; font-weight: 600; }
+.kn-row[data-st="d"] .kn-mark { color: var(--ok); }
+.kn-row[data-st="y"] .kn-mark { color: var(--bad); }
+.kn-row[data-st="b"] .kn-mark { color: var(--muted); }
+.kn-out { margin-top: .6rem; }
+.kn-score { margin: 0 0 .3rem; }
+.kn-score b { font: 600 1.8rem/1 var(--serif); color: var(--navy); }
+.kn-units { margin: .5rem 0; }
+@media (max-width: 380px) { .kn-opt span { min-width: 2.1rem; } .kn-n { width: 1.4rem; } }
+
 /* Sesli ders oynatıcısı (bölüm raporu başında) */
 .ap { margin: .8rem 0 1rem; padding: .8rem .9rem; border: 1px solid var(--line); border-left: 3px solid var(--gold); background: var(--surface-2); }
 .ap-head { margin: 0 0 .5rem; }

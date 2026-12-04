@@ -1336,6 +1336,7 @@
         <span><b>${passedN}/${COURSES.length}</b>geçilen ders</span>
       </div>
       <div class="exam-cards">
+        <a class="exam-card" href="#/karne"><span class="exam-badge">Sınavdan sonra</span><h3>Vize karnem</h3><p>Vizede işaretlediğin cevapları gir; doğru, yanlış ve puanın çıksın, puan not hesaplayıcıya yazılsın.</p></a>
         <a class="exam-card" href="#/deneme"><span class="exam-badge">Sınav provası</span><h3>Deneme vizesi</h3><p>Her dersten 20 soru, ders başına 30 dakika, ünitelere çıkmış sınavlardaki gibi dağılmış. Sonunda tahmini notun not hesaplayıcıya yazılır.</p></a>
         <a class="exam-card" href="#/karisik?mod=deneme"><span class="exam-badge">AÖF formatı</span><h3>Deneme sınavı</h3><p>Seçtiğin derslerden 20 soru, 30 dakika. Sonunda net ve puan; 4 yanlış 1 doğruyu götürür.</p></a>
         <a class="exam-card" href="#/karisik?mod=alistirma"><span class="exam-badge">Karışık</span><h3>Karışık test</h3><p>Ders, kaynak ve ünite seçerek kendi testini oluştur; yanlışlarından ya da hiç çözmediklerinden.</p></a>
@@ -1654,7 +1655,7 @@
     v: 1, cards: {}, days: {}, frozen: [], goal: 20, newPerDay: 10, courses: null, goalDone: "",
     log: [], mocks: [], videos: {}, vrate: 1, listen: {}, lrate: 1, arate: 1, plan: null,
     kcards: {}, kdir: "kavram", games: {}, marks: {}, harf: null, gloss: {},
-    calib: { s: [0, 0], g: [0, 0] }, grades: {}, mix: null, nick: "", remind: null, confOff: false, aud: {}, okuma: {},
+    calib: { s: [0, 0], g: [0, 0] }, grades: {}, mix: null, nick: "", remind: null, confOff: false, aud: {}, okuma: {}, karne: {},
   };
   function loadStudy() {
     let s = {};
@@ -3942,7 +3943,7 @@
     const scopeName = plan ? (plan.scope === "vize" ? "vize" : "final") : "vize";
     const rows = COURSES.map((c) => {
       const g = grades[c.slug] || {};
-      return `<div class="grade-row" data-row="${esc(c.slug)}"><b class="grade-name">${esc(c.subject)}</b>${g.tahmin ? `<p class="grade-sim">Son deneme vizesi: <b>${g.tahmin.p}</b> puan · ${fmtDay(dayKey(g.tahmin.t))} · <a href="#/deneme">yeniden çöz</a></p>` : ""}
+      return `<div class="grade-row" data-row="${esc(c.slug)}"><b class="grade-name">${esc(c.subject)}</b>${g.kv ? `<p class="grade-sim">Vize puanı <a href="#/karne">vize karnenden</a> geldi.</p>` : ""}${g.tahmin ? `<p class="grade-sim">Son deneme vizesi: <b>${g.tahmin.p}</b> puan · ${fmtDay(dayKey(g.tahmin.t))} · <a href="#/deneme">yeniden çöz</a></p>` : ""}
         <div class="grade-cells">
           <label>Vize <input class="num-in" type="number" inputmode="numeric" min="0" max="100" step="1" name="vize" value="${g.vize ?? ""}"${g.tahmin ? ` placeholder="${g.tahmin.p}" data-tahmin="${g.tahmin.p}"` : ""}></label>
           <p class="grade-out"><span>Geçmek için final</span><span data-need></span></p>
@@ -3967,7 +3968,7 @@
     }).join("");
     return `<p class="crumbs"><a href="#/sinavlar">Sınavlar</a> / Not hesaplayıcı</p>
       <p class="eyebrow">Not hesaplayıcı</p><h1>Finalde kaç almalıyım?</h1>
-      <p class="lead muted">Vize puanını gir; geçmek için finalde en az kaç alman gerektiğini hesaplayalım. Final puanını da girersen başarı notunu görürsün.</p>
+      <p class="lead muted">Vize puanını gir (ya da <a href="#/karne">vize karnende</a> cevaplarını işaretle); geçmek için finalde en az kaç alman gerektiğini hesaplayalım. Final puanını da girersen başarı notunu görürsün.</p>
       <form class="desk-card" id="grade-form" autocomplete="off">
         <div class="grade-list">${rows}</div>
         <p class="muted small">Başarı notu = vize × %${GRADING.midterm} + final × %${GRADING.final}. Geçme alt sınırı ${GRADING.passMin} kabul edildi. Bu değerler ${esc(GRADING.source || "basında aktarılan güncel kurallardır")}; AÖF'ün resmî duyurusunu kontrol et. Harf notları sınava girenlerin ortalamasına göre (bağıl) belirlendiği için burada harf notu verilmez. Yaz okulunda tek sınav %100 sayılır.</p>
@@ -4019,6 +4020,8 @@
         const vize = num(tr.querySelector("[name=vize]")), fin = num(tr.querySelector("[name=final]"));
         const old = grades[tr.dataset.row] || {};
         const keep = old.tahmin ? { tahmin: old.tahmin } : {};
+        // Karneden gelen vize (kv) elle değiştirilmedikçe karneye bağlı kalır.
+        if (old.kv && vize === old.vize) keep.kv = 1;
         if (vize === null && fin === null && !old.tahmin) delete grades[tr.dataset.row];
         else grades[tr.dataset.row] = Object.assign(keep, vize === null ? {} : { vize }, fin === null ? {} : { final: fin });
       });
@@ -4032,6 +4035,190 @@
       if (d + y > GRADING.questions) { out.textContent = `Doğru ve yanlış toplamı ${GRADING.questions}'yi geçemez.`; return; }
       const r = netScore(d, y);
       out.innerHTML = `Net <b>${r.net.toFixed(2).replace(".", ",")}</b> · puan <b>${Math.round(r.puan)}</b> · ${GRADING.questions - d - y} boş`;
+    });
+  }
+
+  // ---- #/karne: vize karnesi ---------------------------------------------------------
+  // Öğrenci gerçek vizede işaretlediği cevapları girer; anahtar varsa D/Y/B, net ve puan çıkar.
+  // Anahtar iki yerden gelir: dönemin vizesi çıkmış soru arşivine (past_exams) eklenmişse oradan
+  // (o zaman ünite dökümü ve Hatalarım'a ekleme de açılır), yoksa öğrencinin AÖF'ten yazdığı anahtardan.
+  //   study.karne[examId][slug] = { g: "A"|"B", a: "AB-?…" (? işaretlenmedi, - boş), k: "elle anahtar", rec: arşiv exam_id, t }
+  // Puan not hesaplayıcıya vize olarak yazılır (grades[slug].kv = karneden geldi); elle girilmiş vize ezilmez.
+  const KARNE_LETTERS = ["A", "B", "C", "D", "E"];
+  function karneExam() {
+    const vizes = EXAMS.filter((e) => e.scope === "vize");
+    const past = vizes.filter((e) => daysUntil(e.date) <= 0);
+    return past[past.length - 1] || vizes[0] || null;
+  }
+  // "2026-guz-vize" (5 Aralık 2026) → arşivde year "2026-2027", term "guz" olan vize oturumları.
+  function karneSessions(exam, slug) {
+    if (!exam) return [];
+    const y = +exam.date.slice(0, 4), m = +exam.date.slice(5, 7);
+    const year = m >= 8 ? `${y}-${y + 1}` : `${y - 1}-${y}`;
+    const term = /bahar/.test(exam.id) ? "bahar" : /yaz/.test(exam.id) ? "yaz" : "guz";
+    return pastFor(slug).filter((s) => s.year === year && String(s.term || "guz") === term && /vize/.test(s.exam_id));
+  }
+  const keyOf = (q) => q.correct || ((q.options || []).find((o) => o.isCorrect) || {}).key || "";
+  // Okuma kayıt oluşturmaz: boş karneler yedeğe ve depoya girmesin.
+  const karneGet = (examId, slug) => ((study.karne || {})[examId] || {})[slug] || { g: "A", a: "", k: "", t: 0 };
+  function karneRec(examId, slug) {
+    const all = study.karne || (study.karne = {});
+    const ex = all[examId] || (all[examId] = {});
+    return ex[slug] || (ex[slug] = { g: "A", a: "", k: "", t: 0 });
+  }
+  // Seçili gruptaki arşiv oturumu (anahtarlıysa) ya da elle anahtar; ikisi de yoksa key boş.
+  function karneSource(exam, slug, r) {
+    const sessions = karneSessions(exam, slug);
+    const s = sessions.find((x) => (x.group || "A") === r.g && (x.questions || []).some(keyOf));
+    if (s) return { session: s, n: s.questions.length, key: s.questions.map(keyOf), groups: sessions.map((x) => x.group || "A") };
+    const k = String(r.k || "").toUpperCase().replace(/[^A-E]/g, "");
+    return { session: null, n: GRADING.questions, key: k ? k.split("") : [], groups: sessions.map((x) => x.group || "A") };
+  }
+  function karneScore(src, r) {
+    let d = 0, y = 0, b = 0, unset = 0;
+    const units = new Map(), wrong = [];
+    for (let i = 0; i < src.n; i++) {
+      const a = (r.a || "")[i] || "?", k = src.key[i];
+      if (a === "?") { unset++; continue; }
+      const q = src.session ? src.session.questions[i] : null;
+      const u = q && q.unit ? q.unit : 0;
+      const row = units.get(u) || units.set(u, { unit: u, d: 0, y: 0, b: 0 }).get(u);
+      if (!k) continue;
+      if (a === "-") { b++; row.b++; if (q) wrong.push(i); }
+      else if (a === k) { d++; row.d++; }
+      else { y++; row.y++; if (q) wrong.push(i); }
+    }
+    return Object.assign({ d, y, b, unset, units: [...units.values()].sort((p, q) => (p.unit || 99) - (q.unit || 99)), wrong, scored: !!src.key.length }, netScore(d, y));
+  }
+
+  function viewKarne() {
+    const exam = karneExam();
+    if (!exam) return `<p class="eyebrow">Vize karnem</p><h1>Vize karnem</h1><p class="muted">Takvimde vize yok.</p>`;
+    const days = daysUntil(exam.date);
+    const cards = COURSES.map((c) => {
+      const r = karneGet(exam.id, c.slug);
+      const src = karneSource(exam, c.slug, r);
+      const groups = Array.from(new Set(["A", "B"].concat(src.groups)));
+      const rows = Array.from({ length: src.n }, (_, i) => {
+        const a = (r.a || "")[i] || "?";
+        const opts = KARNE_LETTERS.concat("-").map((L) => `<label class="kn-opt"><input type="radio" name="${esc(c.slug)}-${i}" value="${L}"${a === L ? " checked" : ""}><span>${L === "-" ? "Boş" : L}</span></label>`).join("");
+        return `<li class="kn-row" data-i="${i}"><b class="kn-n">${i + 1}</b><span class="kn-opts">${opts}</span><span class="kn-mark" data-mark aria-hidden="true"></span></li>`;
+      }).join("");
+      return `<section class="desk-card kn-card" data-karne="${esc(c.slug)}">
+        <h2 class="kn-title">${esc(c.subject)}</h2>
+        <div class="kn-head">
+          <label>Kitapçık <select name="g">${groups.map((g) => `<option value="${g}"${r.g === g ? " selected" : ""}>${g} grubu</option>`).join("")}</select></label>
+          <p class="muted small" data-src></p>
+        </div>
+        <label class="kn-key" data-keybox${src.session ? " hidden" : ""}>Cevap anahtarı <input type="text" name="k" inputmode="text" autocapitalize="characters" spellcheck="false" maxlength="40" placeholder="ör. ACBDE BBAEC …" value="${esc(r.k || "")}"></label>
+        <details class="kn-answers"${(r.a || "").replace(/\?/g, "") ? "" : " open"}><summary>Cevaplarım <span class="muted small" data-count></span></summary>
+          <ol class="kn-list">${rows}</ol>
+          <div class="btn-row"><button class="btn ghost sm-mini" type="button" data-clear>Cevapları temizle</button></div>
+        </details>
+        <div class="kn-out" data-out aria-live="polite"></div>
+      </section>`;
+    }).join("");
+    return `<p class="crumbs"><a href="#/sinavlar">Sınavlar</a> / Vize karnem</p>
+      <p class="eyebrow">Vize karnem</p><h1>${esc(exam.name || "Vize")} karnem</h1>
+      <p class="lead muted">${days > 0 ? `Vize ${fmtDate(exam.date)} tarihinde. Sınavdan sonra buraya dön. ` : ""}Sınavda işaretlediğin cevapları gir; doğru, yanlış, boş ve puanını hemen gör. Puanın not hesaplayıcıya vize notu olarak yazılır.</p>
+      <p class="muted small">AÖF soru kitapçıklarını ve cevap anahtarını sınavdan birkaç gün sonra yayımlıyor. Bu dönemin soruları siteye eklenince anahtar kendiliğinden gelir, ünite ünite dökümün çıkar ve yanlışlarını Hatalarım'a ekleyebilirsin. O zamana kadar anahtarı AÖF'ün sayfasından kendin yazabilirsin. Boş bıraktığın soruyu "Boş" diye işaretle. Puan, bütün sorular işaretlenince not hesaplayıcıya yazılır.</p>
+      ${cards}
+      <p class="muted small">Karne bu tarayıcıda saklanır ve <a href="#/cevrimdisi?b=yedek">yedek koduna</a> dahildir. Puan, AÖF kuralıyla hesaplanır: 4 yanlış 1 doğruyu götürür, net × ${(100 / GRADING.questions).toLocaleString("tr-TR")}.</p>
+      <div class="btn-row"><a class="btn ghost" href="#/puan">Not hesaplayıcı</a><a class="btn ghost" href="#/hatalar">Hatalarım</a><a class="btn ghost" href="#/plan">Final planı</a></div>`;
+  }
+
+  function bindKarne() {
+    const exam = karneExam();
+    if (!exam) return;
+    document.querySelectorAll("[data-karne]").forEach((box) => {
+      const slug = box.dataset.karne;
+      const paint = () => {
+        const r = karneGet(exam.id, slug);
+        const src = karneSource(exam, slug, r);
+        const s = karneScore(src, r);
+        box.querySelector("[data-keybox]").hidden = !!src.session;
+        box.querySelector("[data-src]").textContent = src.session
+          ? `Cevap anahtarı sitede: ${src.session.year} ${src.session.group || "A"} grubu, ${src.n} soru.`
+          : src.key.length ? `Anahtarı sen girdin (${src.key.length} harf).` : "Bu dönemin cevap anahtarı sitede henüz yok.";
+        const marked = src.n - s.unset;
+        box.querySelector("[data-count]").textContent = `· ${marked}/${src.n} işaretli`;
+        box.querySelectorAll(".kn-row").forEach((li) => {
+          const i = +li.dataset.i, a = (r.a || "")[i] || "?", k = src.key[i];
+          const st = a === "?" || !k ? "" : a === "-" ? "b" : a === k ? "d" : "y";
+          li.dataset.st = st;
+          li.querySelector("[data-mark]").textContent = st === "d" ? "✓" : st === "y" ? `✗ ${k}` : st === "b" ? `· ${k}` : "";
+        });
+        const out = box.querySelector("[data-out]");
+        if (!s.scored) { out.innerHTML = `<p class="muted">Puanı görmek için cevap anahtarı gerekiyor.</p>`; return; }
+        if (!marked) { out.innerHTML = `<p class="muted">Cevaplarını işaretledikçe puanın burada görünür.</p>`; return; }
+        const puan = Math.round(s.puan);
+        const g = (study.grades || {})[slug] || {};
+        let gradeNote = "";
+        if (s.unset) {
+          gradeNote = `Bu şimdilik puan. ${s.unset} soru daha işaretleyince (hatırlamadıklarını "Boş" diye) not hesaplayıcıya vize olarak yazılır.`;
+        } else if (g.vize == null || g.kv) {
+          if (g.vize !== puan || !g.kv) {
+            const grades = study.grades || (study.grades = {});
+            grades[slug] = Object.assign({}, g, { vize: puan, kv: 1 });
+            saveStudy();
+          }
+          const need = needFinal(puan, GRADING.passMin);
+          gradeNote = `Not hesaplayıcıya vize <b>${puan}</b> yazıldı. Geçmek için finalde en az <b>${need > 100 ? "100'den fazla" : Math.max(0, need)}</b> gerekiyor.`;
+        } else {
+          gradeNote = `Not hesaplayıcıda elle girdiğin vize <b>${g.vize}</b> duruyor. <button class="btn ghost sm-mini" type="button" data-usegrade>Karnedeki ${puan} ile değiştir</button>`;
+        }
+        const unitRows = src.session && s.units.length
+          ? `<table class="transcript unit-table kn-units"><thead><tr><th>Ünite</th><th>D</th><th>Y</th><th>B</th><th></th></tr></thead><tbody>${s.units.map((u) => `<tr><td>${u.unit ? `Ünite ${u.unit}` : "Ünitesi belirsiz"}</td><td>${u.d}</td><td>${u.y}</td><td>${u.b}</td><td>${u.unit && u.y + u.b ? `<a href="#/karisik?ders=${slug}&unite=${u.unit}&mod=alistirma">Çalış</a>` : ""}</td></tr>`).join("")}</tbody></table>`
+          : "";
+        const eid = src.session ? encodeURIComponent(src.session.exam_id) : "";
+        const wrongLinks = src.session && s.wrong.length
+          ? `<p class="small">Yanlış ve boşların: ${s.wrong.map((i) => `<a href="#/course/${slug}/past/${eid}?mod=rehber&soru=${i + 1}">${i + 1}</a>`).join(" · ")}</p>`
+          : "";
+        const r2 = karneGet(exam.id, slug);
+        const done = src.session && r2.rec === src.session.exam_id;
+        const recBtn = src.session && s.wrong.length + s.d
+          ? done ? `<p class="muted small">Cevapların tekrar kartlarına eklendi; yanlışların Hatalarım'da.</p>`
+            : `<button class="btn sm-mini" type="button" data-rec>Yanlışlarımı Hatalarım'a ekle</button>`
+          : "";
+        out.innerHTML = `<p class="kn-score"><b>${puan}</b> puan <span class="muted">· ${s.d} doğru, ${s.y} yanlış, ${s.b} boş · net ${s.net.toFixed(2).replace(".", ",")}${s.unset ? ` · ${s.unset} soru işaretsiz` : ""}</span></p>
+          <p class="small">${gradeNote}</p>${unitRows}${wrongLinks}${recBtn}`;
+      };
+      const save = () => { karneRec(exam.id, slug).t = Date.now(); saveStudy(); paint(); };
+      box.addEventListener("change", (e) => {
+        const t = e.target, r = karneRec(exam.id, slug);
+        if (t.name === "g") { r.g = t.value; save(); route(); return; }
+        const m = /-(\d+)$/.exec(t.name || "");
+        if (t.type === "radio" && m) {
+          const i = +m[1], arr = (r.a || "").padEnd(i + 1, "?").split("");
+          arr[i] = t.value; r.a = arr.join("").replace(/\?+$/, "");
+          save();
+        }
+      });
+      box.addEventListener("input", (e) => { if (e.target.name === "k") { karneRec(exam.id, slug).k = e.target.value; save(); } });
+      box.addEventListener("click", (e) => {
+        const t = e.target;
+        if (t.matches("[data-clear]")) {
+          const r = karneRec(exam.id, slug); r.a = ""; save();
+          box.querySelectorAll(".kn-row input").forEach((x) => { x.checked = false; });
+          paint();
+        } else if (t.matches("[data-usegrade]")) {
+          const r = karneRec(exam.id, slug), s = karneScore(karneSource(exam, slug, r), r);
+          const grades = study.grades || (study.grades = {});
+          grades[slug] = Object.assign({}, grades[slug], { vize: Math.round(s.puan), kv: 1 });
+          saveStudy(); paint();
+        } else if (t.matches("[data-rec]")) {
+          // Her işaretli soru bir kez tekrar kartına işlenir: doğru "İyi", yanlış ve boş "Tekrar".
+          const r = karneRec(exam.id, slug), src = karneSource(exam, slug, r);
+          if (!src.session || r.rec === src.session.exam_id) return;
+          src.session.questions.forEach((q, i) => {
+            const a = (r.a || "")[i] || "?", k = src.key[i];
+            if (a === "?" || !k) return;
+            recordAnswer(pastToQuiz(q, slug, src.session, i)._qid, a === k, undefined, "exam");
+          });
+          r.rec = src.session.exam_id; save();
+        }
+      });
+      paint();
     });
   }
 
@@ -4278,7 +4465,7 @@
         // kartları, video notları, sınav planı) korunur.
         // Varsayılan nesneler kopyalanır: STUDY_DEFAULTS paylaşılan referans olmasın.
         const clone = (v) => (v && typeof v === "object" ? JSON.parse(JSON.stringify(v)) : v);
-        for (const k of ["cards", "days", "frozen", "log", "mocks", "games", "calib", "grades", "harf", "aud", "okuma"]) study[k] = clone(STUDY_DEFAULTS[k]);
+        for (const k of ["cards", "days", "frozen", "log", "mocks", "games", "calib", "grades", "harf", "aud", "okuma", "karne"]) study[k] = clone(STUDY_DEFAULTS[k]);
         saveStudy(); route(); return;
       }
       b.dataset.armed = "1";
@@ -6863,6 +7050,15 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       for (const k of ["s", "g"]) if (Array.isArray(b.calib[k]) && (!cal[k] || b.calib[k][0] > cal[k][0])) cal[k] = b.calib[k].slice(0, 2);
     }
     if (b.grades && typeof b.grades === "object") study.grades = Object.assign({}, b.grades, study.grades || {});
+    // Vize karnesi: her sınavda ve derste en son değiştirilen kayıt kalır.
+    if (b.karne && typeof b.karne === "object") {
+      const kr = study.karne || (study.karne = {});
+      for (const [ex, per] of Object.entries(b.karne)) {
+        if (!per || typeof per !== "object") continue;
+        const mine = kr[ex] || (kr[ex] = {});
+        for (const [slug, r] of Object.entries(per)) if (r && typeof r === "object" && (!mine[slug] || (r.t || 0) > (mine[slug].t || 0))) mine[slug] = r;
+      }
+    }
     // Vurgular: son değiştirilen sürüm kazanır; silinmiş kayıt da bir sürümdür, geri gelmez.
     const marks = study.marks || (study.marks = {});
     for (const [id, m] of Object.entries(b.marks || {})) if (m && typeof m === "object" && (!marks[id] || (m.u || 0) > (marks[id].u || 0))) marks[id] = m;
@@ -8922,7 +9118,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     else if (parts[0] === "okuma") need.add("okuma");
     else if (parts[0] === "oyunlar") { need.add("interactive"); if (parts[1]) needExamData(); }
     else if (parts[0] === "transcript" || parts[0] === "certificate" || parts[0] === "calisma") { /* data.js yeterli */ }
-    else if (["tekrar", "hatalar", "karisik", "analiz", "plan", "puan", "meydan", "deneme"].includes(parts[0])) needExamData();
+    else if (["tekrar", "hatalar", "karisik", "analiz", "plan", "puan", "meydan", "deneme", "karne"].includes(parts[0])) needExamData();
     else if (parts[0] === "zayif") { needExamData(); need.add("interactive"); }
     else if (parts[0] === "sikcikan") { needExamData(); need.add("interactive"); }
     else if (parts[0] === "course" && bySlug[parts[1]]) {
@@ -8957,6 +9153,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     else if (parts[0] === "plan") { html = viewPlan(); bind = bindPlan; }
     else if (parts[0] === "sikcikan") html = viewFrequent(query);
     else if (parts[0] === "puan") { html = viewGrades(); bind = bindGrades; }
+    else if (parts[0] === "karne") { html = viewKarne(); bind = bindKarne; }
     else if (parts[0] === "deneme") { html = viewVize(); bind = bindVize; }
     else if (parts[0] === "meydan") { html = viewChallenge(query); bind = bindChallenge; }
     else if (parts[0] === "eklenti") html = viewExtension();
@@ -9013,7 +9210,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       document.querySelectorAll(".nav a").forEach((a) => {
         const href = a.getAttribute("href");
         const key = parts[0] || "";
-        const on = href === "#/" + key || (href === "#/calisma" && ["tekrar", "hatalar", "analiz", "plan", "kavram", "notlarim", "harfler"].includes(key)) || (href === "#/sinavlar" && ["karisik", "sikcikan", "puan", "meydan", "deneme"].includes(key));
+        const on = href === "#/" + key || (href === "#/calisma" && ["tekrar", "hatalar", "analiz", "plan", "kavram", "notlarim", "harfler"].includes(key)) || (href === "#/sinavlar" && ["karisik", "sikcikan", "puan", "meydan", "deneme", "karne"].includes(key));
         a.classList.toggle("active", on);
         if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
       });
