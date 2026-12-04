@@ -1489,3 +1489,23 @@ html[data-ff="sans"] .notes, html[data-ff="sans"] .q .qt { font-family: var(--sa
 .vize-row .chip { font-size: .8rem; }
 .vize-conf { margin: 1rem 0; }
 .grade-sim { margin: .1rem 0 .4rem; color: var(--muted); font-size: .8rem; }
+
+/* ---- Modern Web Guidance: okunurluk, uzun listeler, sayfa geçişi ---- */
+/* Satır kırma (typography): başlıklarda dengeli satırlar, metinde tek kelimelik son satır yok.
+   balance kutusu olan öğelere verilmez; * yerine yalnızca metin öğelerine verilir. */
+h1, h2, h3, .lead { text-wrap: balance; }
+p, li, dd, blockquote, figcaption { text-wrap: pretty; }
+/* Ekran dışı öğeleri boyamayı ertele (defer-rendering-heavy-content): Osmanlıca sözlük (227 kelime)
+   ve okuma parçaları telefonda yüzlerce kutu çizer. auto içerik sayfa içi aramada bulunur;
+   contain-intrinsic-size "auto" görülen boyu hatırlar. Çözüm rehberi (.sol-item) bilerek dışarıda:
+   içindekiler bağlantısı yumuşak kaydırmayla soruya gider, tahmini boylar hedefi kaydırır. */
+.hf-dict > li { content-visibility: auto; contain-intrinsic-size: auto 130px; }
+.ok-p { content-visibility: auto; contain-intrinsic-size: auto 320px; }
+/* Sayfa geçişi (app.js route()): kısa çapraz geçiş; hareket azaltmada app.js geçişi hiç başlatmaz. */
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: .18s; }
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
+}
+@media print {
+  .hf-dict > li, .ok-p { content-visibility: visible; }
+}

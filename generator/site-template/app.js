@@ -8854,7 +8854,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     return { parts, query, path: parts.join("/") };
   }
 
-  let routeSeq = 0, routed = false;
+  let routeSeq = 0, routed = false, lastPath = null;
   async function route() {
     const seq = ++routeSeq;
     sessionEnd(); // sayfa değişti: süren oturum bitti
@@ -8950,27 +8950,52 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     } else html = viewNotFound();
     if (missing.length) html = `<div class="notice warn" role="alert"><b>Bu sayfanın bir kısmı yüklenemedi.</b> ${navigator.onLine === false ? "İnternet bağlantınız yok ve bu içerik henüz cihaza kaydedilmemiş." : "Bağlantı sorunu olabilir."} İnternete bağlanınca sayfayı yenileyin. Bir kez çevrimiçi açtıktan sonra site çevrimdışı da çalışır.</div>` + html;
     if (!parts.length) html = installBannerHtml() + todayStripHtml() + html;
-    app.innerHTML = pageToolsHtml() + html;
-    bind();
-    paintPacks();
-    paintStudyBadges();
-    typeset(app);
-    document.querySelectorAll(".nav a").forEach((a) => {
-      const href = a.getAttribute("href");
-      const key = parts[0] || "";
-      const on = href === "#/" + key || (href === "#/calisma" && ["tekrar", "hatalar", "analiz", "plan", "kavram", "notlarim", "harfler"].includes(key)) || (href === "#/sinavlar" && ["karisik", "sikcikan", "puan", "meydan", "deneme"].includes(key));
-      a.classList.toggle("active", on);
-      if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
-    });
-    const dueSum = document.querySelector(".nav-due > summary");
-    if (dueSum) dueSum.classList.toggle("active", ["calisma", "tekrar", "hatalar", "analiz", "plan", "kavram", "notlarim", "harfler"].includes(parts[0] || ""));
-    // Sayfa değişince başlığı güncelle ve odağı içeriğe taşı (ekran okuyucu yeni sayfayı okusun).
-    const h1 = app.querySelector("h1");
-    document.title = (h1 && parts.length ? h1.textContent.trim() + " · " : "") + CONFIG.name;
-    updateMeta(parts);
-    if (routed) app.focus({ preventScroll: true });
-    routed = true;
-    window.scrollTo(0, 0);
+    // Sayfa değişimi View Transitions ile kısa bir çapraz geçişle boyanır (Modern Web Guidance:
+    // faster-spa-view-transitions / directional-navigation-transitions). Yalnızca yol değişince
+    // (ör. #/sinavlar → #/ozet) canlanır; aynı sayfada süzgeç/sorgu değişimi ya da route() ile
+    // yeniden çizim anında boyanır. Destek yoksa, hareket azaltma açıksa ya da sekme gizliyse doğrudan
+    // boyanır. route() boyama bitmeden çözülmez: route().then(...) eskisi gibi yeni DOM'u görür.
+    const path = parts.slice(0, 3).join("/");
+    let painted = false;
+    const paint = () => {
+      if (seq !== routeSeq) return; // bu arada daha yeni bir rota başladı: o boyayacak
+      painted = true;
+      app.innerHTML = pageToolsHtml() + html;
+      bind();
+      paintPacks();
+      paintStudyBadges();
+      typeset(app);
+      document.querySelectorAll(".nav a").forEach((a) => {
+        const href = a.getAttribute("href");
+        const key = parts[0] || "";
+        const on = href === "#/" + key || (href === "#/calisma" && ["tekrar", "hatalar", "analiz", "plan", "kavram", "notlarim", "harfler"].includes(key)) || (href === "#/sinavlar" && ["karisik", "sikcikan", "puan", "meydan", "deneme"].includes(key));
+        a.classList.toggle("active", on);
+        if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+      });
+      const dueSum = document.querySelector(".nav-due > summary");
+      if (dueSum) dueSum.classList.toggle("active", ["calisma", "tekrar", "hatalar", "analiz", "plan", "kavram", "notlarim", "harfler"].includes(parts[0] || ""));
+      // Sayfa değişince başlığı güncelle ve odağı içeriğe taşı (ekran okuyucu yeni sayfayı okusun).
+      const h1 = app.querySelector("h1");
+      document.title = (h1 && parts.length ? h1.textContent.trim() + " · " : "") + CONFIG.name;
+      updateMeta(parts);
+      if (routed) app.focus({ preventScroll: true });
+      routed = true;
+      window.scrollTo(0, 0);
+      lastPath = path;
+    };
+    const animate = routed && path !== lastPath && typeof document.startViewTransition === "function"
+      && !document.hidden && !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!animate) { paint(); return; }
+    try {
+      const vt = document.startViewTransition(paint);
+      // Hızlı art arda gezinmede önceki geçiş atlanır; ready/finished o zaman reddedilir, sessizce yut.
+      vt.ready.catch(() => {});
+      vt.finished.catch(() => {});
+      await vt.updateCallbackDone;
+    } catch (e) {
+      if (painted) throw e; // boyamanın kendi hatası: eskisi gibi route()'tan yükselsin
+      paint(); // geçiş başlayamadı: geçişsiz boya
+    }
   }
   window.addEventListener("hashchange", route);
   route();
