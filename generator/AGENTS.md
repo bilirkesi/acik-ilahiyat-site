@@ -9,6 +9,7 @@
 - `scripts/build.py` — the entry point. Copies `site-template/` into `site/`, injects `university.json` branding, bundles every course that has a `data/<slug>/manifest.json` into `site/data.js`, writes `index.html`, `manifest.webmanifest`, and `sw.js`, compresses chapter infographics, and zips each `extensions/<name>/` into `site/downloads/<name>.zip`.
 - `site-template/crest.svg`, `site-template/favicon.svg`, `site-template/icons/*.png` — the brand emblem (an open book with light behind it), written by `scripts/render_brand_icons.py` from one geometry; `app.js`'s `crest()` carries the same coordinates and `tests/test_brand.py` compares them.
 - `scripts/common.py` — shared project/course helpers, incl. the grounding helpers `source_tier`, `excluded_from_grounding`, `with_authority`, `grounding_rules` that read `university.json` → `grounding`, the `notebook_source_id()` rule that maps a state source to the id NotebookLM knows (`nlm_id`, else the source's own `id`), the `Lock` that keeps a single pipeline runner per project, and `find_cli`/`require_cli` that locate the `notebooklm` CLI without hardcoded machine paths.
+- `scripts/content_check.py` + `schemas/content.schema.json` — the content gate. The schema describes the generated content `build.py` ships (`study_plan.json`, `quiz.json`/`exams/`/`unit_quizzes/`, `flashcards.json`, `chat.json`, `sozluk.json`, `interactive.json` and the `window.INTERACTIVE` panels in `site/interactive.js`); `content_check.py` validates it with a stdlib JSON Schema subset (type, required, properties, additionalProperties, items, minItems, minLength, pattern, enum, minimum, allOf, local `$ref`) plus the rules a schema cannot say: a panel quiz `answer` inside its `options`, panel/flashcard/corpus chapter numbers that exist in the study plan. Option-level quiz rules (one correct option, duplicate options) stay in `scripts/check_quiz_answers.py`.
 - `scripts/quiz_types.py` — the canonical list of quiz question types (`GRADED`, `KNOWN`); `qa.py` and `scripts/check_quiz_answers.py` both import it, and a test asserts it matches the site's `GRADED` set in `app.js`.
 - `scripts/pipeline.py`, `preflight.py`, `qa.py`, `redo.py`, `sheet.py` — full generation, validation, and contact-sheet tooling. Its `flashcards` stage is a chat ask per chapter (no Studio credit) that writes `data/<slug>/flashcards.json`, the deck `scripts/build_study_app.py` turns into the standalone app.
 - `scripts/add_course.py`, `new_project.py` — scaffold a course or a new project. `add_course.py --offline`
@@ -26,6 +27,7 @@
 
 ## Local Contracts
 - Run from the repo root: `py -3 generator/scripts/build.py .` (Python 3.8+ stdlib; Pillow only to compress new PNGs).
+- `build.py` runs `content_check.check_project()` before it writes anything: a broken item prints `FAIL` lines and the build exits 1 with `site/` untouched, so it never reaches the Pages deploy. `--skip-content-check` builds anyway (local experiments only). `site/interactive.js` is read with `node` and skipped with a `NOTE` when `node` is missing; CI has node. A new content field or file kind goes into `schemas/content.schema.json` in the same change; answer options and panel quiz items reject unknown keys, so a misspelt `isCorect` fails instead of silently grading wrong.
 - The template supports both content paths: `HAS_NOTEBOOK` (any course with `notebook`) and `HAS_QUIZ` gate
   every NotebookLM credit and the "pass the exam" sentence, so a hand-written project never advertises a
   notebook it does not have. Keep new copy behind the same flags.
@@ -67,6 +69,7 @@
 
 ## Verification
 - Rebuild and confirm `site/` regenerates cleanly: `py -3 generator/scripts/build.py .`
+- `py -3 generator/scripts/content_check.py .` runs the content gate alone (exit 1 on any problem).
 - `py -3 -m unittest discover -s tests` guards the site bundle contracts the build depends on.
 - `py -3 scripts/vendor_katex.py --check` confirms the vendored KaTeX files still match their pinned digests.
 

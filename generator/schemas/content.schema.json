@@ -1,0 +1,254 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$comment": "Shape of the generated course content that build.py bundles into site/. Checked by generator/scripts/content_check.py (stdlib subset: type, required, properties, additionalProperties, items, minItems, minLength, pattern, enum, minimum, $ref to #/$defs). Semantic rules a schema cannot say (answer index in range, chapter numbers that exist, one correct option) live in content_check.py and scripts/check_quiz_answers.py.",
+  "$defs": {
+    "text": {"type": "string", "minLength": 1, "pattern": "\\S"},
+    "texts": {"type": "array", "items": {"$ref": "#/$defs/text"}},
+    "chapterNo": {"type": "integer", "minimum": 1},
+
+    "answerOption": {
+      "type": "object",
+      "required": ["text", "isCorrect"],
+      "properties": {
+        "text": {"$ref": "#/$defs/text"},
+        "isCorrect": {"type": "boolean"},
+        "isPartiallyCorrect": {"type": "boolean"},
+        "partiallyCorrect": {"type": "boolean"},
+        "partial": {"type": "boolean"},
+        "status": {"type": "string"},
+        "rationale": {"type": "string"}
+      },
+      "additionalProperties": false
+    },
+    "question": {
+      "type": "object",
+      "required": ["question"],
+      "properties": {
+        "question": {"$ref": "#/$defs/text"},
+        "type": {"type": ["string", "null"], "enum": ["multiple_choice", "multiple_select", "fill_in_the_blank", "short_answer", "test", "true_false", "", null]},
+        "answerOptions": {"type": "array", "minItems": 2, "items": {"$ref": "#/$defs/answerOption"}},
+        "hint": {"type": "string"},
+        "bestAnswer": {"type": "string"},
+        "acceptableAnswers": {"type": "array", "items": {"type": "string"}},
+        "rationale": {"type": "string"},
+        "grading": {"type": "object"},
+        "solution": {"type": "string"},
+        "points": {"type": "number", "minimum": 0},
+        "tags": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "questionSet": {
+      "type": "object",
+      "required": ["questions"],
+      "properties": {
+        "title": {"type": "string"},
+        "unit": {"type": "integer", "minimum": 1},
+        "unitTitle": {"type": "string"},
+        "questions": {"type": "array", "items": {"$ref": "#/$defs/question"}}
+      }
+    },
+
+    "studyPlan": {
+      "type": "object",
+      "required": ["chapters"],
+      "properties": {
+        "chapters": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["title", "summary", "objectives"],
+            "properties": {
+              "title": {"$ref": "#/$defs/text"},
+              "summary": {"$ref": "#/$defs/text"},
+              "objectives": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/text"}},
+              "lectures": {"type": "array", "items": {"type": "string"}},
+              "source_ids": {"type": "array", "items": {"type": "string"}},
+              "lectures_raw": {"type": "array", "items": {"type": "integer"}},
+              "grounding": {"type": "object"},
+              "cites": {"type": "array", "items": {"type": "object"}}
+            }
+          }
+        }
+      }
+    },
+
+    "flashcards": {
+      "type": "object",
+      "required": ["cards"],
+      "properties": {
+        "cards": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["chapter", "front", "back"],
+            "properties": {
+              "chapter": {"$ref": "#/$defs/chapterNo"},
+              "chapterTitle": {"type": "string"},
+              "front": {"$ref": "#/$defs/text"},
+              "back": {"$ref": "#/$defs/text"}
+            },
+            "additionalProperties": false
+          }
+        }
+      }
+    },
+
+    "chat": {
+      "type": "object",
+      "required": ["items"],
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["key", "chapter", "q", "a", "sources"],
+            "properties": {
+              "key": {"$ref": "#/$defs/text"},
+              "chapter": {"$ref": "#/$defs/chapterNo"},
+              "chapterTitle": {"type": "string"},
+              "q": {"$ref": "#/$defs/text"},
+              "a": {"$ref": "#/$defs/text"},
+              "sources": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "required": ["title"],
+                  "properties": {"title": {"$ref": "#/$defs/text"}, "url": {"type": "string"}}
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+
+    "sozluk": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["tr", "ornek", "okunus", "anlam"],
+        "properties": {
+          "tr": {"$ref": "#/$defs/text"},
+          "ornek": {"$ref": "#/$defs/text"},
+          "okunus": {"$ref": "#/$defs/text"},
+          "anlam": {"$ref": "#/$defs/text"},
+          "kaynak": {"type": "string", "pattern": "^Öztürk-Çorak s\\. \\d+$"}
+        },
+        "additionalProperties": false
+      }
+    },
+
+    "term": {
+      "type": "object",
+      "required": ["term", "def"],
+      "properties": {"term": {"$ref": "#/$defs/text"}, "def": {"$ref": "#/$defs/text"}}
+    },
+    "takeaway": {
+      "type": "object",
+      "required": ["t", "d"],
+      "properties": {"t": {"$ref": "#/$defs/text"}, "d": {"$ref": "#/$defs/text"}}
+    },
+    "timelineItem": {
+      "type": "object",
+      "required": ["name"],
+      "properties": {"year": {"type": "string"}, "name": {"$ref": "#/$defs/text"}, "desc": {"type": "string"}}
+    },
+    "matrix": {
+      "type": "object",
+      "required": ["axes", "rows"],
+      "properties": {
+        "axes": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/text"}},
+        "rows": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["label", "cells"],
+            "properties": {"label": {"$ref": "#/$defs/text"}, "cells": {"type": "array", "items": {"type": "string"}}}
+          }
+        }
+      }
+    },
+    "treeNode": {
+      "type": "object",
+      "required": ["label"],
+      "properties": {
+        "label": {"$ref": "#/$defs/text"},
+        "desc": {"type": "string"},
+        "branches": {
+          "type": "array",
+          "items": {"type": "object", "required": ["label"], "properties": {"label": {"$ref": "#/$defs/text"}, "d": {"type": "string"}}}
+        }
+      }
+    },
+    "compareSide": {
+      "type": "object",
+      "required": ["title", "points"],
+      "properties": {
+        "title": {"$ref": "#/$defs/text"},
+        "points": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"type": "object", "required": ["k", "v"], "properties": {"k": {"$ref": "#/$defs/text"}, "v": {"$ref": "#/$defs/text"}}}
+        }
+      }
+    },
+    "panelQuiz": {
+      "type": "object",
+      "required": ["q", "options", "answer"],
+      "properties": {
+        "q": {"$ref": "#/$defs/text"},
+        "options": {"type": "array", "minItems": 2, "items": {"$ref": "#/$defs/text"}},
+        "answer": {"type": "integer", "minimum": 0},
+        "why": {"type": "string"}
+      },
+      "additionalProperties": false
+    },
+    "panelBody": {
+      "type": "object",
+      "properties": {
+        "title": {"type": "string"},
+        "labels": {"type": "object"},
+        "takeaways": {"type": "array", "items": {"$ref": "#/$defs/takeaway"}},
+        "concepts": {"type": "array", "items": {"$ref": "#/$defs/term"}},
+        "timeline": {"type": "array", "items": {"$ref": "#/$defs/timelineItem"}},
+        "matrix": {"$ref": "#/$defs/matrix"},
+        "tree": {"type": "array", "items": {"$ref": "#/$defs/treeNode"}},
+        "compare": {
+          "type": "object",
+          "required": ["left", "right"],
+          "properties": {"left": {"$ref": "#/$defs/compareSide"}, "right": {"$ref": "#/$defs/compareSide"}}
+        },
+        "factors": {
+          "type": "object",
+          "required": ["items"],
+          "properties": {
+            "items": {
+              "type": "array",
+              "minItems": 1,
+              "items": {"type": "object", "required": ["t", "d"], "properties": {"side": {"type": "string"}, "t": {"$ref": "#/$defs/text"}, "d": {"$ref": "#/$defs/text"}}}
+            }
+          }
+        },
+        "quiz": {"type": "array", "items": {"$ref": "#/$defs/panelQuiz"}}
+      }
+    },
+    "interactive": {
+      "type": "object",
+      "additionalProperties": {
+        "allOf": [
+          {"$ref": "#/$defs/panelBody"},
+          {
+            "type": "object",
+            "properties": {
+              "subtitle": {"type": "string"},
+              "chapters": {"type": "object", "additionalProperties": {"$ref": "#/$defs/panelBody"}}
+            }
+          }
+        ]
+      }
+    }
+  }
+}

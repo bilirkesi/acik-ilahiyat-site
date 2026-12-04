@@ -6,10 +6,13 @@ Usage: build.py PROJECT
 Copies site-template/ into PROJECT/site/, injects university.json, bundles every course that has a
 manifest.json into site/data.js, and compresses chapter infographics (sips, else Pillow, else PNG copy).
 Cleans NotebookLM text: drops citation markers, fixes doubled LaTeX delimiters, removes em dashes.
+Validates the course content first (content_check.py, generator/schemas/content.schema.json) and stops
+without touching site/ when an item is broken. `--skip-content-check` builds anyway.
 """
 import hashlib, html, json, re, shutil, subprocess, sys, time, zipfile
 from pathlib import Path
 from common import TEMPLATE_DIR, Project, language_code, load_university
+import content_check
 
 
 def dash(obj):
@@ -525,6 +528,12 @@ if __name__ == "__main__":
         sys.exit(__doc__)
     proj = Project(sys.argv[1])
     site = proj.root / "site"
+    if "--skip-content-check" not in sys.argv[2:]:
+        problems, notes = content_check.check_project(proj.root)
+        content_check.report(problems, notes)
+        if problems:
+            sys.exit(f"İçerik şeması: {len(problems)} sorun; site/ yazılmadı "
+                     "(düzelt ya da --skip-content-check ile yine de derle)")
     site.mkdir(exist_ok=True)
     order = proj.uni.get("order") or list(proj.courses)
     data = [dash(x) for x in (course_data(proj, s) for s in order if s in proj.courses) if x]
