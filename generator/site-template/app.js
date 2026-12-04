@@ -6229,7 +6229,7 @@
       return `<p class="eyebrow">Soru &amp; Cevap</p><h1>Derslerine sor</h1>
         <div class="desk-card empty-state"><h3>Korpus bu cihaza inmedi</h3>
         <p class="muted">${navigator.onLine === false ? "İnternet yok ve soru-cevap korpusu bu cihazda kayıtlı değil." : "Korpus yüklenemedi."} Korpusu bir kez indirdikten sonra internetsiz de soru sorabilirsin.</p>
-        <div class="btn-row"><a class="btn" href="#/cevrimdisi">Çevrimdışı sayfası</a><a class="btn ghost" href="#/soru">Yeniden dene</a></div></div>`;
+        <div class="btn-row"><a class="btn" href="#/cevrimdisi">Çevrimdışı sayfası</a><a class="btn ghost" href="#/">Kataloğa dön</a></div></div>`;
     }
     let body = "";
     if (q) {

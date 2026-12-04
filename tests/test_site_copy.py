@@ -152,6 +152,20 @@ class TestBothContentPaths(unittest.TestCase):
         self.assertNotIn("par-grid", (root / "generator" / "site-template" / "styles.css").read_text(encoding="utf-8"))
         self.assertNotIn('course["pair"]', (root / "generator" / "scripts" / "build.py").read_text(encoding="utf-8"))
 
+    def test_the_empty_corpus_card_only_links_to_pages_that_open(self) -> None:
+        """Boş korpus kartındaki her bağlantı başka bir rotaya gitmeli; `#/soru` ölü kalıyordu.
+
+        Korpusta `bindChat` erken döner (kartta `#chat-q` yok), yani karttaki hiçbir öğe
+        tıklama bağlayamaz: hepsi gerçek bir rota olmak zorunda.
+        """
+        src = template_source()
+        start = src.index("function viewChat(")
+        block = src[start:src.index("function bindChat(", start)]
+        self.assertIn("Korpus bu cihaza inmedi", block)
+        self.assertNotIn('href="#/soru"', block)
+        self.assertIn('href="#/cevrimdisi"', block)
+        self.assertIn('href="#/"', block)
+
     def test_a_missing_reading_pack_explains_itself_instead_of_404(self) -> None:
         """`okuma.js` yüklenemezse okuma sayfası 404 değil, okunur bir kart göstermeli."""
         src = template_source()
