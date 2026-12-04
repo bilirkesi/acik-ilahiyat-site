@@ -2418,12 +2418,21 @@
     });
   }
 
+  // Zaten açık olan adrese bağlantı vermek ölü tıklama üretir (boş-korpus kartındaki gibi):
+  // o çipi bağlantısız, aria-current ile işaretli göster.
+  function chipLink(href, on, label) {
+    const norm = (h) => (h || "").replace(/^#+/, "") || "/";
+    const cls = `chip${on ? " active" : ""}`;
+    if (norm(href) === norm(location.hash)) return `<span class="${cls}" aria-current="page">${label}</span>`;
+    return `<a class="${cls}" href="${href}">${label}</a>`;
+  }
+
   function courseFilterHtml(mode, active, counts) {
     const href = (slug) => `#/${mode}${slug ? "?ders=" + slug : ""}`;
     const total = Object.values(counts).reduce((a, b) => a + b, 0);
     return `<div class="chip-row filter-row" role="tablist">
-      <a class="chip${!active ? " active" : ""}" href="${href("")}">Tümü · ${total}</a>
-      ${COURSES.filter((c) => counts[c.slug]).map((c) => `<a class="chip${active === c.slug ? " active" : ""}" href="${href(c.slug)}">${esc(c.subject)} · ${counts[c.slug]}</a>`).join("")}
+      ${chipLink(href(""), !active, `Tümü · ${total}`)}
+      ${COURSES.filter((c) => counts[c.slug]).map((c) => chipLink(href(c.slug), active === c.slug, `${esc(c.subject)} · ${counts[c.slug]}`)).join("")}
     </div>`;
   }
   function countBy(entries) {
@@ -4135,7 +4144,7 @@
     if (!CGX().k.length) return `${head}<p class="muted">Kavram haritası yüklenemedi. İnternete bağlanınca sayfayı yenile.</p>`;
     const counts = {};
     rows.forEach((r) => (counts[r.k.s] = (counts[r.k.s] || 0) + 1));
-    const chips = `<div class="chip-row filter-row"><a class="chip${slug ? "" : " active"}" href="#/zayif${all ? "?tum=1" : ""}">Tümü</a>${COURSES.filter((c) => counts[c.slug] || c.slug === slug).map((c) => `<a class="chip${c.slug === slug ? " active" : ""}" href="#/zayif?ders=${c.slug}${all ? "&tum=1" : ""}">${esc(c.subject)}</a>`).join("")}</div>`;
+    const chips = `<div class="chip-row filter-row">${chipLink(`#/zayif${all ? "?tum=1" : ""}`, !slug, "Tümü")}${COURSES.filter((c) => counts[c.slug] || c.slug === slug).map((c) => chipLink(`#/zayif?ders=${c.slug}${all ? "&tum=1" : ""}`, c.slug === slug, esc(c.subject))).join("")}</div>`;
     const tried = rows.filter((r) => r.st.tries >= 2 && r.st.err > 0).sort((a, b) => b.st.w - a.st.w || b.st.err - a.st.err);
     const strong = rows.filter((r) => r.st.tries >= 3 && r.st.err === 0).length;
     const untouched = rows.filter((r) => !r.st.tries && (r.k.q || []).length).sort((a, b) => (b.k.q || []).length - (a.k.q || []).length);
@@ -7904,7 +7913,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     const tab = ["tani", "oku", "iz", "sozluk"].includes(query.mod) && (query.mod !== "sozluk" || c.sozluk) ? query.mod : "tablo";
     const st = harfStat();
     const tabs = [["tablo", "Harf tablosu"], ["tani", "Harfi tanı"], ["oku", "Kelime oku"], ["iz", "İz sür"]].concat(c.sozluk ? [["sozluk", "Sözlük"]] : [])
-      .map(([k, l]) => `<a class="chip${tab === k ? " active" : ""}" href="#/harfler${k === "tablo" ? "" : "?mod=" + k}">${l}</a>`).join("")
+      .map(([k, l]) => chipLink(`#/harfler${k === "tablo" ? "" : "?mod=" + k}`, tab === k, l)).join("")
       + (okCourse() ? `<a class="chip" href="#/okuma">Okuma parçaları</a>` : "");
     const head = `<p class="crumbs"><a href="#/">Katalog</a> / <a href="#/course/${c.slug}">${esc(c.subject)}</a> / Harf atölyesi</p>
       <p class="eyebrow">${esc(c.subject)}</p><h1>Harf atölyesi</h1>

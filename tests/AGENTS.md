@@ -18,6 +18,9 @@
   (`noun(c, n) + "yı"`), the "puanlık soru" quiz header, and the both-paths copy
   (`HAS_NOTEBOOK`/`HAS_QUIZ` guard every NotebookLM credit, a course only promises the exam it has),
   and a missing lazy reading pack: `#/okuma` must explain itself instead of falling back to the 404 view.
+  Two link contracts keep a card from offering a click that does nothing: the empty-corpus card may point only at
+  pages that open (`#/cevrimdisi`, `#/`; never back at `#/soru`), and filter chips and tabs must render through
+  `chipLink()`, whose already-open chip is a `<span aria-current="page">` instead of a link to the same address.
   It also checks `site/app.js` is the built template. The behavioural test runs the extracted JS
   block with `node` and skips itself when `node` is not on PATH. It also locks the closed quiz path:
   a course with no questions hides `Final (oyun)`, the `Sınav` row and `Sınavı çöz`, and its quiz

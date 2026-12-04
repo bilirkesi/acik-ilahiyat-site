@@ -152,6 +152,26 @@ class TestBothContentPaths(unittest.TestCase):
         self.assertNotIn("par-grid", (root / "generator" / "site-template" / "styles.css").read_text(encoding="utf-8"))
         self.assertNotIn('course["pair"]', (root / "generator" / "scripts" / "build.py").read_text(encoding="utf-8"))
 
+    def test_a_filter_chip_never_links_to_the_page_it_already_serves(self) -> None:
+        """Aktif filtre çipi kendi adresine bağlanınca tıklama ölü kalıyordu.
+
+        `#/zayif`, `#/kavram`, `#/harfler` gibi sayfalarda "Tümü"/aktif tab zaten açık olan
+        rotaya gidiyordu; boş-korpus kartındaki ölü `#/soru` bağlantısıyla aynı hata.
+        """
+        src = template_source()
+        start = src.index("function chipLink(")
+        helper = src[start:src.index("\n  }", start)]
+        self.assertIn("location.hash", helper)
+        self.assertIn('aria-current="page"', helper)
+        self.assertIn("<span", helper)
+        for fn in ("function courseFilterHtml(", "function viewZayif(", "function viewHarfler("):
+            block = src[src.index(fn):]
+            block = block[:block.index("\n  function ", 1)]
+            self.assertIn("chipLink(", block)
+        self.assertNotIn('<a class="chip${!active ? " active" : ""}"', src)
+        self.assertNotIn('<a class="chip${tab === k ? " active" : ""}"', src)
+        self.assertNotIn('<a class="chip${slug ? "" : " active"}"', src)
+
     def test_the_empty_corpus_card_only_links_to_pages_that_open(self) -> None:
         """Boş korpus kartındaki her bağlantı başka bir rotaya gitmeli; `#/soru` ölü kalıyordu.
 
