@@ -1438,6 +1438,8 @@ html[data-ff="sans"] .notes, html[data-ff="sans"] .q .qt { font-family: var(--sa
 .read-toggle .aa { font: 600 1.05rem/1 var(--serif); letter-spacing: .02em; }
 .read-panel { position: absolute; top: calc(100% + .4rem); left: 0; z-index: 60; width: min(300px, calc(100vw - 32px));
   background: var(--paper); color: var(--ink); border: 1px solid var(--line-strong); box-shadow: 0 10px 30px rgba(0, 0, 0, .25); padding: .9rem 1rem 1rem; }
+/* Popover olarak açıldığında üst katmandadır: konumu app.js düğmeye göre verir (top/left). */
+.read-panel[popover] { position: fixed; inset: auto; margin: 0; }
 .read-panel h2 { font: 600 .95rem/1.2 var(--sans); margin: 0 0 .6rem; color: var(--ink); }
 .read-panel .rp-label { margin: .7rem 0 .35rem; }
 .read-size { display: flex; align-items: center; gap: .5rem; }

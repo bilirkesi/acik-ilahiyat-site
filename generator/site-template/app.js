@@ -4777,6 +4777,18 @@
     if (act === "note") markNoteDialog(m);
     if (act === "card") markCardDialog(m);
   }
+  // Modal diyaloğu dışına dokununca (ya da Esc / Android geri ile) kapat. closedby="any" destekleyen
+  // tarayıcıda bunu tarayıcı yapar (Modern Web Guidance: light-dismiss-a-dialog). Desteklemeyende
+  // tıklama diyalog kutusunun dışına düştüyse kapat: e.target === dlg tek başına kutunun kendi iç
+  // boşluğuna dokunmayı da "dışarı" sayardı.
+  function lightDismiss(dlg) {
+    if ("closedBy" in HTMLDialogElement.prototype) { dlg.closedBy = "any"; return; }
+    dlg.addEventListener("click", (e) => {
+      if (e.target !== dlg) return;
+      const r = dlg.getBoundingClientRect();
+      if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) dlg.close("cancel");
+    });
+  }
   function markDialog(html, onSave) {
     let dlg = document.getElementById("mk-dlg");
     if (!dlg) {
@@ -4785,11 +4797,12 @@
       dlg.className = "dlg";
       dlg.setAttribute("aria-labelledby", "mk-h");
       document.body.appendChild(dlg);
-      dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close("cancel"); });
+      lightDismiss(dlg);
     }
     dlg.innerHTML = `<form method="dialog" class="pd mk-form">${html}
       <div class="btn-row"><button class="btn" value="ok">Kaydet</button><button class="btn ghost" value="cancel" formnovalidate>Vazgeç</button></div></form>`;
     dlg.onclose = () => { if (dlg.returnValue === "ok") { onSave(dlg.querySelector("form")); hlRepaint(); } };
+    dlg.returnValue = ""; // dışarı dokunma / Esc dönüş değeri vermez: önceki "ok" kalırsa kaydetmiş sayılırdı
     if (typeof dlg.showModal === "function") dlg.showModal(); else dlg.setAttribute("open", "");
     const first = dlg.querySelector("textarea, input");
     if (first) first.focus();
@@ -6483,6 +6496,10 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
   const isStandalone = () => window.matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
   const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
   let installEvent = null;
+  // Web Install API (navigator.install, Modern Web Guidance: install-web-app): destekleyen tarayıcıda
+  // kurulum düğmesi beforeinstallprompt beklemeden gösterilir; onay penceresini tarayıcı açar.
+  // Manifestte sabit "id" var; argümansız çağrı bu sitenin uygulamasını kurar.
+  const canWebInstall = () => typeof navigator.install === "function" && window.isSecureContext;
   const activeDownloads = {}; // slug -> { done, total }
 
   async function packStatus(slug) {
@@ -6647,7 +6664,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
 
   function installHtml() {
     if (isStandalone()) return `<p><span class="badge pass">Kurulu</span> Site uygulama olarak açık.</p>`;
-    if (installEvent) return `<p>Siteyi telefonunuza uygulama gibi kurun. Ana ekrandan tek dokunuşla, internetsiz açılır.</p>
+    if (installEvent || canWebInstall()) return `<p>Siteyi telefonunuza uygulama gibi kurun. Ana ekrandan tek dokunuşla, internetsiz açılır.</p>
       <div class="btn-row"><button class="btn" id="install-btn">Uygulamayı yükle</button></div>`;
     if (isIOS) return `<p>iPhone ve iPad'de siteyi ana ekrana ekleyin. Safari, ana ekrana eklenmemiş sitelerin kayıtlı verilerini bir süre girilmeyince silebiliyor; ana ekrandaki uygulama bundan korunur.</p>
       <ol class="steps"><li>Safari'de alttaki <b>Paylaş</b> düğmesine dokunun.</li><li><b>Ana Ekrana Ekle</b>'yi seçin.</li><li>Sonra siteyi ana ekrandaki simgeden açın ve dersleri oradan indirin.</li></ol>`;
@@ -6913,6 +6930,22 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     }
     const ib = document.getElementById("install-btn");
     if (ib) ib.onclick = async () => {
+      if (ib.getAttribute("aria-disabled") === "true") return;
+      if (canWebInstall()) {
+        ib.setAttribute("aria-disabled", "true");
+        let note = "";
+        try {
+          await navigator.install(); // tıklama içinde çağrılmalı: kullanıcı etkileşimi gerekir
+          note = "Uygulama kuruldu ya da açıldı.";
+        } catch (err) {
+          if (err && err.name === "AbortError") note = "Kurulum iptal edildi ya da tamamlanamadı.";
+          else if (installEvent) { ib.removeAttribute("aria-disabled"); installEvent.prompt(); return; }
+          else note = "Kurulum başlatılamadı. Tarayıcı menüsünden Uygulamayı yükle'yi deneyin.";
+        }
+        ib.removeAttribute("aria-disabled");
+        showToast(note);
+        return;
+      }
       if (!installEvent) return;
       installEvent.prompt();
       try { await installEvent.userChoice; } catch (e) { /* kapatıldı */ }
@@ -6956,7 +6989,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
   function installBannerHtml() {
     let dismissed = false;
     try { dismissed = localStorage.getItem(CONFIG.storageKey + ".installHint") === "0"; } catch (e) { /* yok */ }
-    if (dismissed || isStandalone() || !(isIOS || installEvent)) return "";
+    if (dismissed || isStandalone() || !(isIOS || installEvent || canWebInstall())) return "";
     return `<div class="notice" id="install-hint"><span>Siteyi ana ekrana ekleyin: internetsiz açılır, ilerlemeniz korunur.</span>
       <a class="btn" href="#/cevrimdisi">Nasıl?</a><button class="btn ghost" id="install-hint-x" aria-label="İpucunu kapat">Kapat</button></div>`;
   }
@@ -7510,7 +7543,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       dlg.className = "dlg";
       dlg.setAttribute("aria-labelledby", "pd-h");
       document.body.appendChild(dlg);
-      dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close("cancel"); }); // dışına dokununca kapan
+      lightDismiss(dlg);
     }
     dlg.innerHTML = printDialogHtml(t, p);
     const form = dlg.querySelector("form");
@@ -7526,6 +7559,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       try { localStorage.setItem(PRINT_KEY, JSON.stringify(prefs)); } catch (e) { /* yok */ }
       runPrint(form.what.value, t, prefs);
     };
+    dlg.returnValue = ""; // dışarı dokunma / Esc dönüş değeri vermez: önceki "ok" kalırsa kaydetmiş sayılırdı
     if (typeof dlg.showModal === "function") dlg.showModal(); else runPrint("page", t, p);
   }
 
@@ -7739,14 +7773,25 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       for (const f of forms) out.set(okWordKey(f), k);
     return out;
   }
-  // Sözlük kelimesinin geçtiği okuma parçaları: [{ m, p, i }]
+  // Sözlük kelimesinin geçtiği okuma parçaları: [{ m, p, i }]. Sözlük sayfası bunu 227 kelimenin her biri
+  // için sorar; her soruda tüm parçaları yeniden bölmek telefonda saniyeler sürüyordu. Dizin parça verisi
+  // başına bir kez kurulur (WeakMap: okuma.js yeniden yüklenirse yeni veriyle yeniden kurulur).
+  const okUsesIdx = new WeakMap();
   function okUses(slug, key) {
-    const d = OKUMA()[slug], bag = okBag(slug), res = [];
-    if (!d) return res;
-    for (const m of d.metinler) m.parcalar.forEach((p, i) => {
-      if (p.ota.split(/\s+/).some((w) => bag.get(okWordKey(w)) === key)) res.push({ m, p, i });
-    });
-    return res;
+    const d = OKUMA()[slug];
+    if (!d) return [];
+    let idx = okUsesIdx.get(d);
+    if (!idx) {
+      idx = new Map();
+      const bag = okBag(slug);
+      for (const m of d.metinler) m.parcalar.forEach((p, i) => {
+        const keys = new Set();
+        for (const w of p.ota.split(/\s+/)) { const k = bag.get(okWordKey(w)); if (k !== undefined) keys.add(k); }
+        for (const k of keys) { if (!idx.has(k)) idx.set(k, []); idx.get(k).push({ m, p, i }); }
+      });
+      okUsesIdx.set(d, idx);
+    }
+    return (idx.get(key) || []).slice();
   }
   // Uzun paragraf tek seferde okunursa bazı tarayıcılar yarıda keser: cümle cümle sıraya koy.
   function okSay(text, onEnd) {
@@ -9081,12 +9126,43 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
         <p class="rp-label">Ders notlarının yazı tipi</p>${seg("ff", [["", "Kitap", "read-serif"], ["sans", "Düz"]], r)}
         <button type="button" class="read-reset" data-read-reset>Varsayılana dön</button>`;
     }
+    const focusFirst = () => { const f = panel.querySelector("button:not([disabled])"); if (f) f.focus(); };
+    // Popover API olan tarayıcıda panel üst katmanda açılır; dışına dokunma, Esc ve Android geri
+    // tuşuyla kapanmayı tarayıcı yapar (Modern Web Guidance: declarative-dialog-popover-control).
+    // Olmayanda eski yol: hidden + belge tıklaması + Esc dinleyicisi.
+    const usePop = typeof panel.showPopover === "function";
+    const isOpen = () => (usePop ? panel.matches(":popover-open") : !panel.hidden);
     const open = (on) => {
+      if (usePop) { if (on !== isOpen()) panel.togglePopover(on); return; }
       panel.hidden = !on;
       btn.setAttribute("aria-expanded", String(on));
-      if (on) { paint(); const f = panel.querySelector("button:not([disabled])"); if (f) f.focus(); }
+      if (on) { paint(); focusFirst(); }
     };
-    btn.onclick = (e) => { e.stopPropagation(); open(panel.hidden); };
+    if (usePop) {
+      panel.popover = "auto";
+      panel.hidden = false; // popover kapalıyken kendini gizler
+      btn.popoverTargetElement = panel; // düğme çağıran sayılır: ona dokunmak paneli kapatıp yeniden açmaz
+      // Üst katmanda düğmeye göre konumla (genişlik CSS'teki min(300px, 100vw - 32px)); sayfa
+      // kayarken düğmeyle birlikte gitsin diye açıkken kaydırmada yeniden konumlanır.
+      const place = () => {
+        const r = btn.getBoundingClientRect(), w = Math.min(300, window.innerWidth - 32);
+        panel.style.top = Math.round(r.bottom + 6) + "px";
+        panel.style.left = Math.round(Math.max(8, Math.min(r.left, window.innerWidth - w - 8))) + "px";
+      };
+      panel.addEventListener("beforetoggle", (e) => {
+        if (e.newState !== "open") return;
+        paint();
+        place();
+      });
+      panel.addEventListener("toggle", (e) => {
+        const on = e.newState === "open";
+        btn.setAttribute("aria-expanded", String(on));
+        if (on) { focusFirst(); window.addEventListener("scroll", place, { passive: true }); window.addEventListener("resize", place); }
+        else { window.removeEventListener("scroll", place); window.removeEventListener("resize", place); }
+      });
+    } else {
+      btn.onclick = (e) => { e.stopPropagation(); open(panel.hidden); };
+    }
     panel.onclick = (e) => {
       e.stopPropagation();
       const b = e.target.closest("button");
@@ -9101,9 +9177,11 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       const again = panel.querySelector(sel + ":not([disabled])");
       if (again) again.focus();
     };
-    document.addEventListener("click", () => { if (!panel.hidden) open(false); });
-    document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !panel.hidden) { open(false); btn.focus(); } });
-    window.addEventListener("hashchange", () => open(false));
+    if (!usePop) {
+      document.addEventListener("click", () => { if (!panel.hidden) open(false); });
+      document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !panel.hidden) { open(false); btn.focus(); } });
+    }
+    window.addEventListener("hashchange", () => { if (isOpen()) open(false); });
     applyRead(readPrefs());
   })();
 
