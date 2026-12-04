@@ -286,7 +286,11 @@ function define(name, value) {
 define("MessageChannel", FakeMessageChannel);
 define("self", fakeSelf);
 define("caches", fakeCaches);
-define("fetch", async (url) => { FETCHED.push(String(url)); return new Response("x", { status: 200 }); });
+define("fetch", async (url) => {
+  FETCHED.push(String(url));
+  if (globalThis.NET_DOWN) throw new TypeError("ağ yok");
+  return new Response("x", { status: 200 });
+});
 """
 
 SW_INSTALL = """
@@ -312,6 +316,32 @@ SW_ACTIVATE = """
   console.log(JSON.stringify({
     deleted: DELETED, remaining: NAMES, claimed: CLAIMS,
     busy: busy.navigated, idle: idle.navigated, shell: "pu-shell-" + VERSION,
+  }));
+})().catch((e) => { console.error(e && e.stack || e); process.exit(1); });
+"""
+
+
+# Çevrimdışı senaryo: kabukta yalnız index.html var, ağ tamamen kopuk.
+SW_OFFLINE = """
+(async () => {
+  globalThis.NET_DOWN = true;
+  const shell = "pu-shell-" + VERSION;
+  NAMES.push(shell);
+  STORE.set(shell + "|https://example.test/app/index.html",
+    new Response("<html>kabuk</html>", { status: 200, headers: { "Content-Type": "text/html" } }));
+  const handler = H["fetch"];
+  const ask = async (request) => {
+    let answer;
+    handler({ request, respondWith(p) { answer = p; } });
+    return answer ? await answer : null;
+  };
+  const page = await ask({ method: "GET", url: "https://example.test/app/#/sikcikan", mode: "navigate", headers: new Headers() });
+  const missing = await ask({ method: "GET", url: "https://example.test/app/chat.js", mode: "no-cors", headers: new Headers() });
+  console.log(JSON.stringify({
+    pageStatus: page.status, pageBody: await page.text(),
+    missingStatus: missing.status,
+    missingType: missing.headers.get("content-type") || "",
+    missingBody: (await missing.text()).trim(),
   }));
 })().catch((e) => { console.error(e && e.stack || e); process.exit(1); });
 """
@@ -359,6 +389,21 @@ class TestServiceWorkerUpdateFlow(unittest.TestCase):
         self.assertEqual(result["claimed"], 1)
         self.assertEqual(result["busy"], 0, "süren sınavın sekmesi yenilenmiş")
         self.assertEqual(result["idle"], 1, "boşta sekme yenilenmemiş")
+
+    @unittest.skipUnless(shutil.which("node"), "node yok: service worker davranışı koşulamıyor")
+    def test_offline_navigation_serves_the_cached_shell(self) -> None:
+        """Ağ yokken gezinme kabuktaki index.html'e düşmeli: beyaz sayfa değil, site açılır."""
+        result = self.run_worker(SW_OFFLINE)
+        self.assertEqual(result["pageStatus"], 200)
+        self.assertIn("kabuk", result["pageBody"])
+
+    @unittest.skipUnless(shutil.which("node"), "node yok: service worker davranışı koşulamıyor")
+    def test_an_uncached_request_explains_the_offline_state(self) -> None:
+        """Önbellekte de ağda da olmayan istek boş bir 504 yerine okunur bir metin almalı."""
+        result = self.run_worker(SW_OFFLINE)
+        self.assertEqual(result["missingStatus"], 503)
+        self.assertIn("text/plain", result["missingType"])
+        self.assertIn("Çevrimdışı", result["missingBody"])
 
     def test_the_page_answers_the_session_question(self) -> None:
         """app.js {busy} ile cevap vermeli ve yenilemeyi oturum sonuna kuyruklamalı.

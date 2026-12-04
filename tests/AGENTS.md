@@ -58,9 +58,11 @@
   outcome from the fakes — the shell is cached and `skipWaiting` is called, `activate` deletes the old
   `pu-shell-*` plus `pu-runtime` and `pu-N` caches while keeping the current shell and the course packs, claims
   the clients, navigates the idle window and leaves the one that answers `{busy:true}` alone. Because it is
-  behavioural, a named listener, a body moved into a helper or a renamed variable cannot break it. The page
-  side is not executed, so `app.js` is still read as source for the `PU_UPDATE` reply and the queued reload;
-  both node tests skip when `node` is missing.
+  behavioural, a named listener, a body moved into a helper or a renamed variable cannot break it. The offline
+  path runs the same way with a broken network: a navigation falls back to the cached `index.html`, and a
+  request that is neither cached nor reachable answers with the short readable `503` text instead of an empty
+  body. The page side is not executed, so `app.js` is still read as source for the `PU_UPDATE` reply and the
+  queued reload; every node test skips when `node` is missing.
 - `__init__.py` — package marker for discovery.
 
 ## Local Contracts

@@ -8,6 +8,8 @@
  * - Sesli dersler (audio/<ders>/) indirilirse "pu-pack-<ders>-ses" önbelleğinden aralıklı (206) yanıtla
  *   sunulur; Safari ses öğesine tam dosya değil Range yanıtı ister. İndirilmemiş ses ağdan gelir.
  * - Önbellek anahtarları sorgu dizesi olmadan tutulur (app.js?v=... ile app.js aynı kayıttır).
+ * - Önbellekte olmayan bir istek ağa da ulaşamazsa boş bir 504 yerine ne olduğunu söyleyen kısa
+ *   bir 503 metni döner.
  * - Yeni sürüm beklemede kalmaz: kurulum bitince SKIP_WAITING ile hemen devralır, activate eski
  *   pu-shell-* önbelleğini siler ve açık sekmeleri kendisi yeniden yükler (clients.navigate). Böylece
  *   düzeltme öncesi app.js'i çalıştıran bir sekme bile eski kodda kalmaz. Süren bir sınav/deneme
@@ -126,6 +128,15 @@ async function remember(key, res) {
   } catch (e) { /* kota dolu: yalnızca bu görsel önbelleğe girmez */ }
 }
 
+// Önbellekte yok ve ağa da ulaşılamıyorsa boş bir hata yerine ne olduğunu söyleyen kısa bir yanıt.
+function offline() {
+  return new Response("Çevrimdışısınız ve bu dosya bu cihaza kaydedilmemiş.\n", {
+    status: 503,
+    statusText: "Offline",
+    headers: { "Content-Type": "text/plain; charset=utf-8" },
+  });
+}
+
 async function respond(req, url) {
   const key = url.origin + url.pathname;
   const hit = await match(key);
@@ -135,14 +146,14 @@ async function respond(req, url) {
     if (res.ok && url.pathname.includes("/assets/")) remember(key, res.clone());
     return res;
   } catch (e) {
-    return new Response("", { status: 504, statusText: "Offline" });
+    return offline();
   }
 }
 
 async function audio(req, url) {
   const hit = await match(url.origin + url.pathname);
   if (!hit) {
-    try { return await fetch(req); } catch (e) { return new Response("", { status: 504, statusText: "Offline" }); }
+    try { return await fetch(req); } catch (e) { return offline(); }
   }
   const range = req.headers.get("range");
   if (!range) return hit;

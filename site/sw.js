@@ -8,13 +8,15 @@
  * - Sesli dersler (audio/<ders>/) indirilirse "pu-pack-<ders>-ses" önbelleğinden aralıklı (206) yanıtla
  *   sunulur; Safari ses öğesine tam dosya değil Range yanıtı ister. İndirilmemiş ses ağdan gelir.
  * - Önbellek anahtarları sorgu dizesi olmadan tutulur (app.js?v=... ile app.js aynı kayıttır).
+ * - Önbellekte olmayan bir istek ağa da ulaşamazsa boş bir 504 yerine ne olduğunu söyleyen kısa
+ *   bir 503 metni döner.
  * - Yeni sürüm beklemede kalmaz: kurulum bitince SKIP_WAITING ile hemen devralır, activate eski
  *   pu-shell-* önbelleğini siler ve açık sekmeleri kendisi yeniden yükler (clients.navigate). Böylece
  *   düzeltme öncesi app.js'i çalıştıran bir sekme bile eski kodda kalmaz. Süren bir sınav/deneme
  *   oturumu varsa sayfa {busy:true} der, yenileme oturum bitince sayfanın kendisine bırakılır.
  */
-const VERSION = "1796295878";
-const SHELL = [["index.html", "610cb52d13"], ["boot.js", "fdce24d89b"], ["styles.css", "bb5d508ec9"], ["app.js", "3dde510437"], ["data.js", "7f865c0760"], ["interactive.js", "96bd801555"], ["coursegraph.js", "d8863924ba"], ["graphx.js", "32e72e3265"], ["past_exams.js", "4a8be8e536"], ["unit_quizzes.js", "149476408d"], ["okuma.js", "6de814279f"], ["manifest.webmanifest", "367a1f17e6"], ["favicon.svg", "ea24055a8b"], ["fonts/eb-garamond-latin-ext-wght-italic.woff2", "fa866520f8"], ["fonts/eb-garamond-latin-ext-wght-normal.woff2", "f8d3fa06e2"], ["fonts/eb-garamond-latin-wght-italic.woff2", "c664773f7e"], ["fonts/eb-garamond-latin-wght-normal.woff2", "8860338416"], ["fonts/inter-latin-ext-wght-normal.woff2", "34b9c504ca"], ["fonts/inter-latin-wght-normal.woff2", "3100e775e8"], ["fonts/noto-naskh-arabic-arabic-wght-normal.woff2", "2a10d33e1f"], ["icons/apple-touch-icon.png", "8ef1b1ee84"], ["icons/icon-192.png", "399ab6a8d5"], ["icons/icon-512.png", "aa0c408645"], ["icons/icon-maskable-512.png", "4519727993"]];
+const VERSION = "1796298035";
+const SHELL = [["index.html", "8f9a50c7a4"], ["boot.js", "fdce24d89b"], ["styles.css", "bb5d508ec9"], ["app.js", "3dde510437"], ["data.js", "7f865c0760"], ["interactive.js", "96bd801555"], ["coursegraph.js", "d8863924ba"], ["graphx.js", "32e72e3265"], ["past_exams.js", "4a8be8e536"], ["unit_quizzes.js", "149476408d"], ["okuma.js", "6de814279f"], ["manifest.webmanifest", "367a1f17e6"], ["favicon.svg", "ea24055a8b"], ["fonts/eb-garamond-latin-ext-wght-italic.woff2", "fa866520f8"], ["fonts/eb-garamond-latin-ext-wght-normal.woff2", "f8d3fa06e2"], ["fonts/eb-garamond-latin-wght-italic.woff2", "c664773f7e"], ["fonts/eb-garamond-latin-wght-normal.woff2", "8860338416"], ["fonts/inter-latin-ext-wght-normal.woff2", "34b9c504ca"], ["fonts/inter-latin-wght-normal.woff2", "3100e775e8"], ["fonts/noto-naskh-arabic-arabic-wght-normal.woff2", "2a10d33e1f"], ["icons/apple-touch-icon.png", "8ef1b1ee84"], ["icons/icon-192.png", "399ab6a8d5"], ["icons/icon-512.png", "aa0c408645"], ["icons/icon-maskable-512.png", "4519727993"]];
 const SHELL_PREFIX = "pu-shell-";
 const SHELL_CACHE = SHELL_PREFIX + VERSION;
 const PACK_PREFIX = "pu-pack-";
@@ -126,6 +128,15 @@ async function remember(key, res) {
   } catch (e) { /* kota dolu: yalnızca bu görsel önbelleğe girmez */ }
 }
 
+// Önbellekte yok ve ağa da ulaşılamıyorsa boş bir hata yerine ne olduğunu söyleyen kısa bir yanıt.
+function offline() {
+  return new Response("Çevrimdışısınız ve bu dosya bu cihaza kaydedilmemiş.\n", {
+    status: 503,
+    statusText: "Offline",
+    headers: { "Content-Type": "text/plain; charset=utf-8" },
+  });
+}
+
 async function respond(req, url) {
   const key = url.origin + url.pathname;
   const hit = await match(key);
@@ -135,14 +146,14 @@ async function respond(req, url) {
     if (res.ok && url.pathname.includes("/assets/")) remember(key, res.clone());
     return res;
   } catch (e) {
-    return new Response("", { status: 504, statusText: "Offline" });
+    return offline();
   }
 }
 
 async function audio(req, url) {
   const hit = await match(url.origin + url.pathname);
   if (!hit) {
-    try { return await fetch(req); } catch (e) { return new Response("", { status: 504, statusText: "Offline" }); }
+    try { return await fetch(req); } catch (e) { return offline(); }
   }
   const range = req.headers.get("range");
   if (!range) return hit;
