@@ -337,11 +337,15 @@ SW_OFFLINE = """
   };
   const page = await ask({ method: "GET", url: "https://example.test/app/#/sikcikan", mode: "navigate", headers: new Headers() });
   const missing = await ask({ method: "GET", url: "https://example.test/app/chat.js", mode: "no-cors", headers: new Headers() });
+  const sound = await ask({ method: "GET", url: "https://example.test/app/audio/turk-dili-1/chapter-1.mp3", mode: "no-cors", headers: new Headers() });
   console.log(JSON.stringify({
     pageStatus: page.status, pageBody: await page.text(),
     missingStatus: missing.status,
     missingType: missing.headers.get("content-type") || "",
     missingBody: (await missing.text()).trim(),
+    soundStatus: sound.status,
+    soundType: sound.headers.get("content-type") || "",
+    soundBody: (await sound.text()).trim(),
   }));
 })().catch((e) => { console.error(e && e.stack || e); process.exit(1); });
 """
@@ -404,6 +408,14 @@ class TestServiceWorkerUpdateFlow(unittest.TestCase):
         self.assertEqual(result["missingStatus"], 503)
         self.assertIn("text/plain", result["missingType"])
         self.assertIn("Çevrimdışı", result["missingBody"])
+
+    @unittest.skipUnless(shutil.which("node"), "node yok: service worker davranışı koşulamıyor")
+    def test_an_uncached_audio_request_explains_the_offline_state(self) -> None:
+        """Ses yolu da aynı okunur metni dönmeli: indirilmemiş ders kaydı boş hata vermesin."""
+        result = self.run_worker(SW_OFFLINE)
+        self.assertEqual(result["soundStatus"], 503)
+        self.assertIn("text/plain", result["soundType"])
+        self.assertIn("Çevrimdışı", result["soundBody"])
 
     def test_the_page_answers_the_session_question(self) -> None:
         """app.js {busy} ile cevap vermeli ve yenilemeyi oturum sonuna kuyruklamalı.
