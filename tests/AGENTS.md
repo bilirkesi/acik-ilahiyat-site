@@ -16,7 +16,8 @@
 - `test_site_copy.py` — the site template's copy contract: the Turkish noun table
   (`NOUN_FORMS`/`nounForm`: "0 kaynak", "kaynağı", "kaynakların"), the absence of glued suffixes
   (`noun(c, n) + "yı"`), the "puanlık soru" quiz header, and the both-paths copy
-  (`HAS_NOTEBOOK`/`HAS_QUIZ` guard every NotebookLM credit, a course only promises the exam it has).
+  (`HAS_NOTEBOOK`/`HAS_QUIZ` guard every NotebookLM credit, a course only promises the exam it has),
+  and a missing lazy reading pack: `#/okuma` must explain itself instead of falling back to the 404 view.
   It also checks `site/app.js` is the built template. The behavioural test runs the extracted JS
   block with `node` and skips itself when `node` is not on PATH. It also locks the closed quiz path:
   a course with no questions hides `Final (oyun)`, the `Sınav` row and `Sınavı çöz`, and its quiz

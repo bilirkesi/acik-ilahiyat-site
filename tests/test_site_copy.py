@@ -152,6 +152,15 @@ class TestBothContentPaths(unittest.TestCase):
         self.assertNotIn("par-grid", (root / "generator" / "site-template" / "styles.css").read_text(encoding="utf-8"))
         self.assertNotIn('course["pair"]', (root / "generator" / "scripts" / "build.py").read_text(encoding="utf-8"))
 
+    def test_a_missing_reading_pack_explains_itself_instead_of_404(self) -> None:
+        """`okuma.js` yüklenemezse okuma sayfası 404 değil, okunur bir kart göstermeli."""
+        src = template_source()
+        start = src.index("function viewOkuma(")
+        block = src[start:src.index("function bindOkuma(", start)]
+        self.assertIn("Okuma paketi bu cihaza inmedi", block)
+        self.assertIn("#/cevrimdisi", block)
+        self.assertNotIn("if (!d) return viewNotFound();", block)
+
     def test_the_glossary_deck_is_wired_to_the_course(self) -> None:
         """Kelime destesi dersten açılır ve seçim çubuğundan kelime alır."""
         src = template_source()

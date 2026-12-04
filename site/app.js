@@ -7769,7 +7769,17 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
   function viewOkuma(id, query) {
     const c = okCourse();
     const d = c && OKUMA()[c.slug];
-    if (!d) return viewNotFound();
+    // Okuma parçaları tembel `okuma.js` paketinde gelir. Paket yüklenemediğinde
+    // "Sayfa bulunamadı" yanıltıcı olur: sayfa var, verisi bu cihazda yok.
+    if (!d) {
+      const off = navigator.onLine === false;
+      return `<p class="eyebrow">Osmanlı Türkçesi</p><h1>Okuma parçaları</h1>
+        <div class="desk-card empty-state"><h3>Okuma paketi bu cihaza inmedi</h3>
+        <p class="muted">${off
+          ? "İnternet yok ve okuma parçaları bu cihazda kayıtlı değil."
+          : "Okuma paketi yüklenemedi."} Bir kez çevrimiçi açtıktan sonra çevrimdışı da okunur.</p>
+        <div class="btn-row"><a class="btn" href="#/cevrimdisi">Çevrimdışı sayfası</a><a class="btn ghost" href="#/">Kataloğa dön</a></div></div>`;
+    }
     const crumbs = `<p class="crumbs"><a href="#/">Katalog</a> / <a href="#/course/${c.slug}">${esc(c.subject)}</a> / <a href="#/harfler">Harf atölyesi</a> / ${id ? `<a href="#/okuma">Okuma parçaları</a> / ` : ""}`;
     if (!id) {
       const st = study.okuma || {};
