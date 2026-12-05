@@ -1795,7 +1795,7 @@
   let bankCache = null, bankSig = "";
   // id -> { q, slug, unit, label, href } ; çıkmış sorular past_exams.js yüklüyse eklenir.
   function questionBank() {
-    const sig = Object.keys(PAST()).length + ":" + Object.keys(UQ()).length;
+    const sig = Object.keys(PAST()).length + ":" + Object.keys(UQ()).length + ":" + Object.keys(window.CIZGI || {}).length;
     if (bankCache && sig === bankSig) return bankCache;
     tagUnitQuizzes();
     const bank = new Map();
@@ -1819,6 +1819,21 @@
           });
         });
       }
+    }
+    // Çizgi roman şerit sonu soruları (cizgi.js yüklüyse): id "z:slug:ünite:şerit:soru". Şeritte yanlış
+    // cevaplanan soru Hatalarım'a ve aralıklı tekrara girer; doğru şıkkın açıklaması panelin kancasıdır.
+    for (const [slug, d] of Object.entries(window.CIZGI || {})) {
+      if (!bySlug[slug]) continue;
+      for (const u of d.uniteler || []) for (const st of u.seritler) st.sorular.forEach((cq, qi) => {
+        let pi = st.paneller.findIndex((p) => String(p.sayfa) === String(cq.sayfa));
+        if (pi < 0) pi = st.paneller.length - 1;
+        const kanca = st.paneller[pi].kanca;
+        const q = {
+          _qid: `z:${slug}:${u.unite}:${st.id}:${qi}`, _slug: slug, type: "multiple_choice", question: cq.soru,
+          answerOptions: cq.secenekler.map((t, j) => ({ text: t, isCorrect: j === cq.cevap, rationale: j === cq.cevap ? `Kanca: ${kanca} (kitap s. ${cq.sayfa})` : "" })),
+        };
+        bank.set(q._qid, { q, slug, unit: u.unite, label: `Çizgi roman · Ünite ${u.unite}, Şerit ${st.id} · ${qi + 1}. soru`, href: `#/course/${slug}/cizgi/${u.unite}?p=s${st.id}p${pi + 1}` });
+      });
     }
     bankCache = bank; bankSig = sig;
     return bank;
@@ -2460,7 +2475,7 @@
   }
 
   function czLink(x, stem) {
-    if (!(bySlug[x.slug].cizgi || []).length) return "";
+    if (!(bySlug[x.slug].cizgi || []).length || x.q._qid.startsWith("z:")) return "";
     const right = (x.q.answerOptions || []).filter((o) => o.isCorrect).map((o) => o.text || "").join(" ");
     const href = czPanelFor(x.slug, x.unit, `${stem} ${right}`);
     return href ? `<a class="btn ghost sm-mini" href="${esc(href)}">Çizgi romanda gör</a>` : "";
@@ -8089,7 +8104,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
         <h2>Şerit ${s.id}: ${esc(s.baslik)}</h2>
         <p class="muted small">Kitap s. ${esc(s.sayfalar)}${s.not ? ". " + esc(s.not) : ""}</p>
         <div class="btn-row"><button type="button" class="btn ghost small" data-cz-say="${s.id}">Şeridi dinle</button>${s.ses ? `<span class="muted small">İki sesli kayıt, ${Math.max(1, Math.round(s.ses.sure / 60))} dk · ${esc(s.ses.kaynak)}</span>` : ""}</div>
-        <div class="cz-panels">${panels}</div>
+        <div class="cz-panels${study.czHide ? " cz-hide" : ""}">${panels}</div>
         <h3>Şerit sonu soruları</h3><ol class="cz-qs">${qs}</ol>
       </section>`;
     }).join("");
@@ -8101,6 +8116,8 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       <p class="muted small">${d.karakterler.map((k) => `<b>${esc(k.ad)}</b>: ${esc(k.tanim)}`).join(" ")} ${esc(d.not)}</p>
       <nav class="chip-row filter-row" aria-label="Şeritler">${u.seritler.map((s) => `<a class="chip" href="#s${s.id}" data-cz-jump="s${s.id}">Şerit ${s.id}</a>`).join("")}</nav>
       <p class="muted small" data-cz-score>Şerit sonu soruları: ${solved}/${total} doğru.</p>
+      <div class="btn-row"><button type="button" class="btn ghost small" data-cz-hide aria-pressed="${study.czHide ? "true" : "false"}">${study.czHide ? "Balonları göster" : "Balonları gizle"}</button>${u.seritler.some((s) => s.ses) ? `<button type="button" class="btn ghost small" data-cz-all>Üniteyi baştan dinle</button>` : ""}</div>
+      <p class="muted small">Balonlar gizliyken önce konuşmayı kendin söyle, sonra balona dokunup kontrol et.</p>
       <section class="desk-card cz-game">
         <h2>Hangi kanca?</h2>
         <p class="muted small">Balonları gizli bir panel gelir; panelin hangi kavramı anlattığını seç. Görsel kancayı hatırlamak, sınavda kavramı hatırlatır.</p>
@@ -8117,6 +8134,18 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     // ?p=s3p2 (Hatalarım'dan gelen bağlantı): o panele kaydır ve işaretle.
     const pk = query && /^s\d+p\d+$/.test(query.p || "") && document.getElementById(query.p);
     if (pk) { pk.classList.add("cz-now"); setTimeout(() => pk.scrollIntoView({ block: "center" }), 60); }
+    // Boş balon modu: balon metni bulanık; dokunulan balon açılır. Tercih study.czHide'da kalır.
+    const hideBtn = app.querySelector("[data-cz-hide]");
+    if (hideBtn) hideBtn.onclick = () => {
+      study.czHide = !study.czHide; saveStudy();
+      app.querySelectorAll(".cz-panels").forEach((x) => x.classList.toggle("cz-hide", study.czHide));
+      app.querySelectorAll(".cz-bal.cz-open").forEach((x) => x.classList.remove("cz-open"));
+      hideBtn.textContent = study.czHide ? "Balonları göster" : "Balonları gizle";
+      hideBtn.setAttribute("aria-pressed", study.czHide ? "true" : "false");
+    };
+    app.querySelectorAll(".cz-bal").forEach((x) => (x.onclick = () => { if (x.closest(".cz-hide")) x.classList.toggle("cz-open"); }));
+    const allBtn = app.querySelector("[data-cz-all]");
+    if (allBtn) allBtn.onclick = () => { const f = app.querySelector("[data-cz-say]"); if (f) f.click(); };
     // Panel oyunu: balonsuz panel + aynı ünitenin 4 kancası; puan yalnızca bu sayfada tutulur.
     const pool = u.seritler.flatMap((s) => s.paneller.map((p, i) => ({ s, p, i, l: czLabel(p.kanca) }))).filter((x) => x.l);
     const gBox = app.querySelector("[data-cz-game]"), gGo = app.querySelector("[data-cz-game-go]"), gSc = app.querySelector("[data-cz-game-score]");
@@ -8195,6 +8224,19 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
         // play() tıklamanın içinde, beklemeden çağrılır: iOS Safari başka türlü sesi engeller.
         const a = czEl || (czEl = new Audio());
         a.src = s.ses.dosya;
+        // Kilit ekranı: şerit adı + ilk panel; önceki/sonraki şerit düğmeleri sıradaki şeridi çalar.
+        if ("mediaSession" in navigator) try {
+          navigator.mediaSession.metadata = new MediaMetadata({
+            title: `Şerit ${s.id}: ${s.baslik}`, artist: c.subject, album: `Çizgi roman · Ünite ${u.unite}`,
+            artwork: [{ src: s.paneller[0].gorsel, sizes: "768x1029", type: "image/webp" }],
+          });
+          const all = [...app.querySelectorAll("[data-cz-say]")], at = all.indexOf(b);
+          const jump = (d) => () => { const t = all[at + d]; if (t) t.click(); };
+          navigator.mediaSession.setActionHandler("nexttrack", at < all.length - 1 ? jump(1) : null);
+          navigator.mediaSession.setActionHandler("previoustrack", at > 0 ? jump(-1) : null);
+          navigator.mediaSession.setActionHandler("play", () => a.play());
+          navigator.mediaSession.setActionHandler("pause", () => a.pause());
+        } catch (e) { /* eski tarayıcı */ }
         a.playbackRate = study.arate || 1;
         czAud = a;
         let k = -1;
@@ -8252,6 +8294,8 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       li.querySelector(".cz-fb").hidden = false;
       const st = study.cizgi || (study.cizgi = {});
       if (!(li.dataset.czQ in st)) { st[li.dataset.czQ] = ok ? 1 : 0; saveStudy(); }
+      // İlk cevap kart olarak da yazılır: yanlışsa Hatalarım'a düşer, doğruysa aralıklı tekrara girer.
+      if (!study.cards["z:" + li.dataset.czQ]) { recordAnswer("z:" + li.dataset.czQ, ok, ok ? 3 : 1, "fresh"); saveStudy(); }
     })));
   }
 
@@ -9418,7 +9462,8 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     else if (["tekrar", "hatalar", "karisik", "analiz", "plan", "puan", "meydan", "deneme", "karne"].includes(parts[0])) {
       needExamData();
       // Hatalarım her hatayı ilgili çizgi roman paneline bağlar (czPanelFor).
-      if (parts[0] === "hatalar" && COURSES.some((c) => (c.cizgi || []).length)) need.add("cizgi");
+      // Şerit soruları da soru bankasında: tekrar ve hata listesi cizgi paketini ister.
+      if (["hatalar", "tekrar"].includes(parts[0]) && COURSES.some((c) => (c.cizgi || []).length)) need.add("cizgi");
     }
     else if (parts[0] === "zayif") { needExamData(); need.add("interactive"); }
     else if (parts[0] === "sikcikan") { needExamData(); need.add("interactive"); }
