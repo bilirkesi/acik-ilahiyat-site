@@ -1,5 +1,7 @@
 # Açık İlahiyat: çizgi roman şeritlerini Gemini 3.1 Flash TTS ile iki sesli MP3'e çevirir.
-# Colab hücresinde çalıştır: os.environ["CZ_PROJECT"] = "<faturalı, Vertex AI açık proje>" (yoksa gcloud projesi).
+# Colab hücresinde çalıştır: os.environ["CZ_PROJECT"] = "<faturalı, Vertex AI açık proje>" (yoksa gcloud projesi),
+# os.environ["CZ_SLUG"] = "<ders>" (varsayılan ataturk-ilkeleri-1), isteğe bağlı os.environ["CZ_UNIT"] = "<ünite>".
+# Her balon tek sesli ayrı istekle okunur: çok konuşmacılı istek Nuri'yi de kadın sesiyle okuyordu (PR #86).
 # Çıktı: Drive klasörü acik-ilahiyat-cizgi-ses (u<ünite>-s<şerit>.mp3 + ses.json) -> scripts/cizgi_ses_ekle.py
 import json, os, re, subprocess, sys, time, urllib.request, wave
 from google.colab import auth
@@ -12,8 +14,10 @@ print("proje:", PID)
 client = genai.Client(vertexai=True, project=PID, location="global")
 MODEL = "gemini-3.1-flash-tts-preview"
 VOICE = {"Defne": "Leda", "Nuri": "Charon"}
-STYLE = "Aşağıdaki Türkçe sohbeti doğal, akıcı ve sıcak bir sesli kitap gibi seslendir; Defne meraklı, canlı bir genç öğrenci, Nuri sakin, bilge, gülümseyerek anlatan yaşlı bir arşivci:"
-SLUG = "ataturk-ilkeleri-1"
+STYLE = {"Defne": "Bu Türkçe cümleyi meraklı, canlı, sıcak bir genç kadın öğrenci gibi doğal biçimde seslendir:",
+         "Nuri": "Bu Türkçe cümleyi sakin, bilge, gülümseyerek anlatan yaşlı bir erkek arşivci gibi doğal biçimde seslendir:"}
+SLUG = os.environ.get("CZ_SLUG", "ataturk-ilkeleri-1")
+UNIT = os.environ.get("CZ_UNIT")
 src = json.load(urllib.request.urlopen(f"https://raw.githubusercontent.com/bilirkesi/acik-ilahiyat-site/main/data/{SLUG}/cizgi.json"))
 OUT = "/content/cz"
 os.makedirs(OUT, exist_ok=True)
@@ -35,14 +39,9 @@ def up(path, mime):
 def vc(name):
     return types.VoiceConfig(prebuilt_voice_config=types.PrebuiltVoiceConfig(voice_name=VOICE[name]))
 
-def tts(lines):
-    who = sorted({k for k, _ in lines})
-    text = STYLE + "\n\n" + "\n".join(k + ": " + re.sub(r"[\[\]]", "", t) for k, t in lines)
-    if len(who) == 2:
-        sc = types.SpeechConfig(multi_speaker_voice_config=types.MultiSpeakerVoiceConfig(speaker_voice_configs=[
-            types.SpeakerVoiceConfig(speaker=k, voice_config=vc(k)) for k in who]))
-    else:
-        sc = types.SpeechConfig(voice_config=vc(who[0]))
+def tts1(who, line):
+    text = STYLE[who] + "\n\n" + re.sub(r"[\[\]]", "", line)
+    sc = types.SpeechConfig(voice_config=vc(who))
     for a in range(6):
         try:
             r = client.models.generate_content(model=MODEL, contents=text, config=types.GenerateContentConfig(
@@ -52,8 +51,14 @@ def tts(lines):
             print("  tekrar:", str(e)[:120]); time.sleep(10 * (a + 1))
     raise RuntimeError("TTS başarısız")
 
+def tts(lines):
+    small = b"\0\0" * int(24000 * 0.35)
+    return small.join(tts1(k, t) for k, t in lines)
+
 meta = {"model": MODEL, "voices": VOICE, "units": {}}
 for u in src["uniteler"]:
+    if UNIT and str(u["unite"]) != UNIT:
+        continue
     for s in u["seritler"]:
         pcm, starts = b"", []
         gap = b"\0\0" * int(24000 * 0.6)

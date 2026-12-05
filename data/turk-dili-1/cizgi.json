@@ -1,0 +1,925 @@
+{
+ "kaynak": "TÜRK DİLİ I, Anadolu Üniversitesi AÖF ders kitabı, 3. Ünite: Ses Bilgisi (s. 62-93)",
+ "not": "Senaryo kitapla karşılaştırıldı; her balon ve kancanın yanında kitap sayfası var. Çıkmış sorular 2021-2025 güz vizelerinden (7 oturum) seçildi; ses olayları vizelerde en sık sorulan konudur. Görseller Google Flow ile üretildi (Nano Banana 2.1); panellerde yazı yoktur. Defne ve Nuri Hoca kurgusal anlatıcılardır.",
+ "karakterler": [
+  {
+   "ad": "Defne",
+   "tanim": "30'lu yaşlarda kurgusal bir AÖF öğrencisi; omuz hizasında koyu kahve saç, bordo atkı, hardal rengi hırka, elinde spiralli not defteri."
+  },
+  {
+   "ad": "Nuri Hoca",
+   "tanim": "kurgusal yaşlı arşivci; beyaz kısa bıyık, yuvarlak gözlük, gri yelek, belinde büyük pirinç anahtar destesi."
+  }
+ ],
+ "uniteler": [
+  {
+   "unite": 3,
+   "baslik": "Ses Bilgisi: Ses Mahallesi",
+   "sayfalar": "66-86",
+   "hafizaEvi": "Ses Mahallesi: cumbalı ahşap konakları, çeşmesi, camisi, çarşısı ve istasyonu olan eski bir Türk mahallesi. Duraklar ünitenin sırasıdır: konak kapısı (ünlü ve ünsüzlerin kimliği), Uyum Sokağı (ses uyumları), çarşının Dar Geçidi (ünlü daralması ve düşmesi), İstasyon (birleşme, türeme, yuvarlaklaşma, ön damaksıllaşma), Davulcu Meydanı (ötümlüleşme, ötümsüzleşme, süreklileşme), İkizler Evi (göçüşme, ikizleşme, tekleşme, benzeşme). Her olay mahallede bir sahnedir: geçit daraltır, top düşer, vagon birleşir, Ramazan davulu güm güm eder.",
+   "seritler": [
+    {
+     "id": 1,
+     "baslik": "Konak kapısı: ünlülerin ve ünsüzlerin kimlik kartı",
+     "sayfalar": "66-70",
+     "paneller": [
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u3-s1-p1.webp",
+       "sahne": "Arnavut kaldırımlı eski bir Türk mahallesinin girişi: cumbalı ahşap konaklar, köşede taş bir çeşme, arkada bir cami minaresi. Nuri Hoca anahtar destesiyle konağın ahşap kapısını açıyor, Defne not defteriyle merakla bakıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Burası Ses Mahallesi. Her ses bir sakin, her ses olayı bu sokakta yaşanmış bir olay."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Yani sokağı sırayla gezersem ses olaylarını da sırayla hatırlarım!"
+        }
+       ],
+       "kanca": "Ses Mahallesi = Ünite 3. Kapı: önce sakinlerin kimliğini öğren, sonra başlarına gelenleri.",
+       "sayfa": "66"
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u3-s1-p2.webp",
+       "sahne": "Konak kapısının ahşap kanadında sekiz pirinç kapı tokmağı iki sıra hâlinde: üst sırada dört büyük ve geniş halkalı tokmak, alt sırada dört küçük ve dar halkalı tokmak.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Türkçede sekiz ünlü var. Kalın a, ı, o, u; ince e, i, ö, ü."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Geniş halkalarda a, e, o, ö; dar halkalarda ı, i, u, ü. Dudak yuvarlanırsa o, ö, u, ü!"
+        }
+       ],
+       "kanca": "Sekiz tokmak: geniş halka = ağız açık (a e o ö), dar = ağız kısık (ı i u ü). 'Sene' = ön, düz, geniş. 'i, e' = ince düz.",
+       "sayfa": "66-67",
+       "cikmis": [
+        {
+         "konu": "'Sene' sözcüğündeki ünlülerin özellikleri: ön, düz, geniş",
+         "sinav": "2024 güz vizesi",
+         "sayfa": "67"
+        },
+        {
+         "konu": "'i, e' ünlüleri hangi gruptadır: ince düz",
+         "sinav": "2025 güz vizesi",
+         "sayfa": "66-67"
+        },
+        {
+         "konu": "Ünlü sınıflandırma ölçütü değildir: süreklilik-süreksizlik",
+         "sinav": "2025 güz vizesi",
+         "sayfa": "66"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u3-s1-p3.webp",
+       "sahne": "Defne iki eliyle kulaklarını kapatmış, gözleri kapalı, bir şey söylüyor; boğazında küçük titreşim çizgileri. Nuri Hoca yanında gülümseyerek dinliyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Kulaklarını kapat ve söyle. Ses içeriden rahat duyuluyorsa ünsüz ötümlüdür, yani titreşimli."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Ötümsüzler sessiz kalıyor: Fıstıkçı Şahap! ç, f, h, k, p, s, ş, t."
+        }
+       ],
+       "kanca": "FıSTıKÇı ŞaHaP = ötümsüz (titreşimsiz) ünsüzler. b-p, c-ç, d-t, g-k, v-f, z-s çiftlerini ayıran şey ötümlülüktür.",
+       "sayfa": "68",
+       "cikmis": [
+        {
+         "konu": "'p-b', 't-d', 'k-g' karşıtlıkları hangi ölçüte göre ayrılır: ötümlülük",
+         "sinav": "2025 güz vizesi",
+         "sayfa": "68"
+        },
+        {
+         "konu": "Bütün ünsüzleri titreşimsiz sözcük: kapı",
+         "sinav": "2024 güz vizesi",
+         "sayfa": "68"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u3-s1-p4.webp",
+       "sahne": "Konağın ahşap kapısı çarpılarak kapanıyor ve küçük bir toz bulutu kalkıyor; yanında duvardaki taş çeşmenin lülesinden su kesintisiz akıyor. Defne ikisini karşılaştırıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Bazı ünsüzlerde hava bir an kesilir, küçük bir patlama duyulur: b, c, ç, d, g, k, p, t. Bunlar süreksizdir."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Diğerlerinde hava sızar gibi akar, onlar sürekli. 'Peçete'nin bütün ünsüzleri kapı gibi çarpıyor!"
+        }
+       ],
+       "kanca": "Kapı çarpar = süreksiz (b c ç d g k p t). Çeşme akar = sürekli (f ğ h j l m n r s ş v y z). Diş ünsüzleri: d, n, s, t, z ('deniz' + s, t).",
+       "sayfa": "69",
+       "cikmis": [
+        {
+         "konu": "Bütün ünsüzleri süreksiz sözcük: peçete",
+         "sinav": "2025 güz vizesi",
+         "sayfa": "69"
+        },
+        {
+         "konu": "'d, n, s, t, z' ünsüzleri: diş ünsüzleri",
+         "sinav": "2025 güz vizesi",
+         "sayfa": "68"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u3-s1-p5.webp",
+       "sahne": "Konağın avlu kapısında ahşap bir kürsü üstünde eski bir misafir defteri ve önünde sıra olmuş ziyaretçiler (yüzleri dönük); Nuri Hoca bazı ziyaretçileri kibarca geri çeviriyor, Defne başını kaşıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Türkçe kökenli sözcükler bazı ünsüzlerle başlamaz: c, f, ğ, h, j, l, m, n, p, r, ş, v, z."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Demek 'ş, r, v' söz başında yok. 'Ver' ve 'var' da eskiden b ile başlıyordu!"
+        }
+       ],
+       "kanca": "Kapıdan giremeyenler = söz başında bulunmayan ünsüzler. Var, ver eskiden b- idi; şimdi, nere istisnadır.",
+       "sayfa": "70",
+       "cikmis": [
+        {
+         "konu": "Türkçede söz başında bulunmayan ünsüzler: ş, r, v",
+         "sinav": "2023 güz vizesi",
+         "sayfa": "70"
+        }
+       ]
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Aşağıdaki sözcüklerin hangisinde bütün ünsüzler titreşimsiz ünsüzlerdendir?",
+       "secenekler": [
+        "kapı",
+        "baca",
+        "dağ",
+        "mana",
+        "yazı"
+       ],
+       "cevap": 0,
+       "sayfa": "68",
+       "cikmis": "2024 güz vizesi"
+      },
+      {
+       "soru": "Aşağıdakilerden hangisi ünlülerin sınıflandırılmasında kullanılan ölçütlerden biri değildir?",
+       "secenekler": [
+        "Kalınlık-incelik",
+        "Düzlük-yuvarlaklık",
+        "Genişlik-darlık",
+        "Süreklilik-süreksizlik",
+        "Açıklık-kapalılık"
+       ],
+       "cevap": 3,
+       "sayfa": "66",
+       "cikmis": "2025 güz vizesi"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "baslik": "Uyum Sokağı: ünlüler ve ünsüzler yan yana",
+     "sayfalar": "71-73",
+     "paneller": [
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u3-s2-p1.webp",
+       "sahne": "Yokuşlu bir sokakta yan yana cumbalı ahşap Türk evleri: bir sıradaki evlerin hepsi koyu ceviz renginde, karşı sıradakilerin hepsi açık krem renginde; aralarında yalnızca bir ev başka renkte.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Türkçe sözcükte ilk hecedeki ünlü kalınsa sonrakiler de kalın, inceyse ince olur. Buna kalınlık-incelik uyumu denir."
+        },
+        {
+         "kim": "Defne",
+         "metin": "'Böl-ge-le-ri-miz-den' hep ince, 'baş-kan-la-rı-mız-dan' hep kalın!"
+        }
+       ],
+       "kanca": "Aynı sıradaki evler aynı renk = artlık-önlük (kalınlık-incelik) uyumu. Renk dışı ev = alıntı sözcük.",
+       "sayfa": "71"
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u3-s2-p2.webp",
+       "sahne": "Defne, cumbalı evler arasındaki tek farklı yapının, sivri çatılı yabancı tarzda bir köşkün kapısında duruyor. Nuri Hoca köşkü işaret ediyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "'Tamir'de kalın a'dan sonra ince i geliyor; demek uyuma aykırı."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Öyle sözcükler çoğunlukla alıntıdır. Ama anne, elma, kardeş gibi birkaç Türkçe sözcük de uyum dışıdır."
+        }
+       ],
+       "kanca": "Farklı renk ev = uyum dışı: tamir, kitap, istasyon. Türkçe ama uyum dışı: anne, elma, kardeş, -yor, -ken, -ki.",
+       "sayfa": "71-72",
+       "cikmis": [
+        {
+         "konu": "Kalınlık-incelik uyumuna aykırı sözcük: tamir",
+         "sinav": "2022 güz vizesi (iki grup)",
+         "sayfa": "71"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u3-s2-p3.webp",
+       "sahne": "Bir konağın cephesi: alt katta düz dikdörtgen ahşap kafesli pencereler dizisi, üst katta kemerli yuvarlak tepeli pencereler; Defne ile Nuri Hoca aşağıdan pencerelere bakıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Dudak uyumu: düz ünlüden sonra düz ünlü gelir. Yuvarlaktan sonra ya dar-yuvarlak ya da düz-geniş gelir."
+        },
+        {
+         "kim": "Defne",
+         "metin": "'Yalın' düz-düz, 'kuru' yuvarlak-dar: ikisi de uyumlu, ikisi de Türkçe."
+        }
+       ],
+       "kanca": "Kemerli (yuvarlak) pencereden sonra: küçük yuvarlak (u, ü) ya da geniş düz (a, e). Çamur, kavun, yağmur: dudak ünsüzü yüzünden aykırı.",
+       "sayfa": "72",
+       "cikmis": [
+        {
+         "konu": "Dudak uyumuna göre Türkçe sözcük: yalın (istasyon, talih, bahçe, kitap değil)",
+         "sinav": "2023 güz vizesi",
+         "sayfa": "72"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u3-s2-p4.webp",
+       "sahne": "Bakırcılar çarşısında bir bakırcı tezgâhı: keçeye sarılı bir çekiç parlak bir bakır tasa vuruyor ve tas çınlamıyor; Defne şaşkın, Nuri Hoca gülümsüyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Ünsüz uyumu: ötümsüzle biten sözcüğe ötümlüyle başlayan ek gelirse ekin ünsüzü de ötümsüzleşir."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Süt-cü olmuyor, sütçü oluyor; sabah-dan değil sabahtan, at-dı değil attı!"
+        }
+       ],
+       "kanca": "Keçeli çekiç tası da susturur: FıSTıKÇı ŞaHaP'la biten sözcük ekin c/d/g'sini ç/t/k yapar. tüp-çü, hoş-ça, baş-tan, ders-te.",
+       "sayfa": "73",
+       "cikmis": [
+        {
+         "konu": "Ünsüz uyumu (ekin ünsüzü ötümsüzleşir) örneği: sütçüden",
+         "sinav": "2024, 2025 güz vizesi",
+         "sayfa": "73"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u3-s2-p5.webp",
+       "sahne": "Bir derenin üstündeki eski taş Osmanlı köprüsü; Defne iki basamak taşının arasına bir taş daha koyuyor, Nuri Hoca izliyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Türkçede iki ünlü yan yana gelmez. Ünlüyle biten sözcüğe ünlüyle başlayan ek gelince araya y girer."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Ara-y-a, su-y-u! 'Saat, şiir' gibi iki ünlüsü yan yana duranlar alıntı."
+        }
+       ],
+       "kanca": "Araya konan taş = boşluk doldurucu y. Kaynaştırma ancak y'dir; s, n, ş eski ek kalıntısıdır.",
+       "sayfa": "73, 75"
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Aşağıdaki sözcüklerden hangisi kalınlık-incelik uyumuna aykırıdır?",
+       "secenekler": [
+        "kuru",
+        "bölüm",
+        "bora",
+        "sarı",
+        "tamir"
+       ],
+       "cevap": 4,
+       "sayfa": "71",
+       "cikmis": "2022 güz vizesi"
+      },
+      {
+       "soru": "Türkçe kökenli sözlerde dudak uyumu vardır. Buna göre aşağıdakilerden hangisi Türkçe sözcüktür?",
+       "secenekler": [
+        "istasyon",
+        "talih",
+        "bahçe",
+        "yalın",
+        "kitap"
+       ],
+       "cevap": 3,
+       "sayfa": "72",
+       "cikmis": "2023 güz vizesi"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "baslik": "Çarşının Dar Geçidi: ünlü daralması ve ünlü düşmesi (vizelerin bir numarası)",
+     "sayfalar": "78-80",
+     "paneller": [
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u3-s3-p1.webp",
+       "sahne": "Kapalı çarşıda iki taş han arasında çok dar, sivri kemerli bir geçit; kemerde lale motifi. Geniş bir sandık geçide sığmıyor, sıkışarak daralıyor; Defne ve Nuri Hoca yanında.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Daralma: geniş ünlünün dar ünlüye dönmesi. Bu geçidin bekçisi y sesidir; yanındaki ünlüyü daraltır."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Bekle-yor geçitten geçince bekliyor, gelme-yor gelmiyor oluyor!"
+        }
+       ],
+       "kanca": "Çarşının Dar Geçidi = /y/'nin daraltıcı etkisi. -a/-e + yor > -ı/-i/-u/-ü + yor. Vizelerde en sık sorulan ses olayı (6 oturumda).",
+       "sayfa": "78, 80",
+       "cikmis": [
+        {
+         "konu": "y'nin daraltıcı etkisiyle ünlü daralması: bekliyorum / gelmiyor",
+         "sinav": "2021 güz vizesi (iki grup)",
+         "sayfa": "78"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u3-s3-p2.webp",
+       "sahne": "Defne elinde iki kartla geçidin önünde: bir kartta ağlayan bir çocuk, ötekinde kitap okuyan bir genç; geçit yalnızca ağlayan çocuk kartını içeri alıyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "'Sen neden ağlıyorsun' cümlesinde ağla-yor var, daralma var. Ama 'okuyorum'da daralma yok."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Çünkü oku- zaten dar u ile bitiyor. Daralacak geniş a ya da e yoksa daralma da yoktur."
+        }
+       ],
+       "kanca": "Tuzak şık: okuyorum, seviyorum, götürüyordu, korkutuyordu = daralma yok. Doğru şık: ağlıyorsun, anlıyorum, bekliyor (-a/-e ile biten fiil + yor).",
+       "sayfa": "80",
+       "cikmis": [
+        {
+         "konu": "Altı çizili sözcükte ünlü daralması: 'ağlıyorsun' / 'anlıyorum'",
+         "sinav": "2021, 2022, 2023 güz vizesi",
+         "sayfa": "80"
+        },
+        {
+         "konu": "Ünlü daralması olan sözcük: bekliyor",
+         "sinav": "2023, 2024 güz vizesi",
+         "sayfa": "80"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u3-s3-p3.webp",
+       "sahne": "Nuri Hoca'nın arşiv masasında eski bir parşömen ile yeni bir defter yan yana; parşömendeki yokuş çizimi geniş, defterdeki aynı yokuş dar ve sivri.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Eski metinlerde 'yokarı, böyük, gövercin' yazıyordu. Bugün yukarı, büyük, güvercin diyoruz."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Yokarı'dan yukarı'ya: o ünlüsü dar u'ya dönmüş. Tarihî ünlü daralması!"
+        }
+       ],
+       "kanca": "Eski parşömen geniş, yeni defter dar: yokarı > yukarı, böyük > büyük, get > git, yörü > yürü.",
+       "sayfa": "79",
+       "cikmis": [
+        {
+         "konu": "'yokarı > yukarı' örneğindeki ses olayı: ünlü daralması",
+         "sinav": "2021, 2023, 2024 güz vizesi",
+         "sayfa": "79"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u3-s3-p4.webp",
+       "sahne": "Geçidin öbür ucunda taş merdivenden yuvarlak bir top yuvarlanıp düşüyor; Defne şaşkın, Nuri Hoca topu gösteriyor. Arkada iki sokağın birleştiği küçük bir kavşak.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Ünlü düşmesi: sözcükteki bir ünlünün kaybolması. Kavuşak kavşak, devirim devrim, yalınız yalnız oldu."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Isıcak da söz başındaki ı düşünce sıcak olmuş. Burun, burnu; alın, alnı!"
+        }
+       ],
+       "kanca": "Düşen top = ünlü düşmesi. Söz başı: ısıcak > sıcak. Söz içi: kavuşak > kavşak, burun > burnu (organ adları). Söz sonu: güveyi > güvey.",
+       "sayfa": "78-79",
+       "cikmis": [
+        {
+         "konu": "Söz başında ünlü düşmesi: sıcak",
+         "sinav": "2025 güz vizesi",
+         "sayfa": "79"
+        },
+        {
+         "konu": "'kavuşak > kavşak' örneğindeki ses olayı: ünlü düşmesi",
+         "sinav": "2023 güz vizesi",
+         "sayfa": "79"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u3-s3-p5.webp",
+       "sahne": "Defne geçidin girişinde notlarını tamamlıyor; Nuri Hoca parmağıyla geçidi ve düşen topu sırayla gösteriyor. Sıcak bir akşam ışığı.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Özet: geçitte sıkışan daralır, merdivenden yuvarlanan düşer."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Ve unutma: sorunun şıklarında -yor gördüğünde önce fiilin sonu geniş mi diye bak."
+        }
+       ],
+       "kanca": "Kontrol sorusu: fiil kökü a/e ile mi bitiyor? Evet + yor = daralma. Hayır = tuzak.",
+       "sayfa": "78-80"
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Aşağıdaki sözcüklerin hangisinde ünlü daralması vardır?",
+       "secenekler": [
+        "alkış",
+        "bekliyor",
+        "konuşulan",
+        "sarılış",
+        "görmeyecek"
+       ],
+       "cevap": 1,
+       "sayfa": "80",
+       "cikmis": "2023, 2024 güz vizesi"
+      },
+      {
+       "soru": "Aşağıdaki sözcüklerin hangisinde söz başında ünlü düşmesi vardır?",
+       "secenekler": [
+        "Yalnız",
+        "Burnu",
+        "Büyücek",
+        "Sıcak",
+        "Hastane"
+       ],
+       "cevap": 3,
+       "sayfa": "79",
+       "cikmis": "2025 güz vizesi"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "baslik": "İstasyon: birleşme, türeme, yuvarlaklaşma, incelme",
+     "sayfalar": "80-81",
+     "paneller": [
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u3-s4-p1.webp",
+       "sahne": "Eski taş Osmanlı istasyon binasının önünde iki buharlı tren vagonu birbirine kenetleniyor; Defne şaşkınlıkla kenetlenen yere bakıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Ünlü birleşmesi: iki sözcük birleşirken yan yana gelen ünlülerden biri düşer."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Ne asıl nasıl, cuma ertesi cumartesi, kahve altı kahvaltı, ne ara nere!"
+        }
+       ],
+       "kanca": "Kenetlenen vagonlar = ünlü birleşmesi: iki sözcük birleşir, aradaki bir ünlü kaybolur. nasıl, cumartesi, kahvaltı, nere.",
+       "sayfa": "81",
+       "cikmis": [
+        {
+         "konu": "Ünlü birleşmesine örnek: nasıl / cumartesi / kahvaltı",
+         "sinav": "2021, 2023, 2024 güz vizesi",
+         "sayfa": "81"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u3-s4-p2.webp",
+       "sahne": "İstasyonun bekleme salonunda iki ahşap sedirin arasına sonradan konmuş küçük bir tabure; Defne bir çocuğa ufacık bir lokum uzatıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Ünlü türemesi: sözcüğün aslında olmayan bir ünlünün sonradan ortaya çıkması. Azcık azıcık, dar daracık olur."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Sonradan eklenen tabure gibi! Station istasyon, resm resim de böyle."
+        }
+       ],
+       "kanca": "Eklenen tabure = ünlü türemesi. azcık > azıcık (orta ünlü türemesi), steam > istim, cebr > cebir. Tuzak: ufacık, küçücük, sıcacık başka bir şeydir.",
+       "sayfa": "80",
+       "cikmis": [
+        {
+         "konu": "Orta ünlü türemesi örneği: 'Azıcık aşım ağrımaz başım'",
+         "sinav": "2022 güz vizesi (iki grup)",
+         "sayfa": "80"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u3-s4-p3.webp",
+       "sahne": "İstasyonun yanındaki taş fırınlı mahalle fırını; fırıncı (yüzü dönük) yassı bir hamuru yoğurup top gibi yuvarlıyor, raflarda simitler ve pideler; Defne izliyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Yuvarlaklaşma: düz ünlünün yuvarlak ünlüye dönmesi. b, f, m, p, v gibi dudak ünsüzleri yanlarındaki ünlüyü yuvarlaklaştırır."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Hamir, m'nin yanında yuvarlanıp hamur olmuş. Divar da duvar!"
+        }
+       ],
+       "kanca": "Yuvarlanan hamur = ünlü yuvarlaklaşması: hamir > hamur, dīvār > duvar, müftü. Dudak ünsüzü = yuvarlak dudak.",
+       "sayfa": "78, 81",
+       "cikmis": [
+        {
+         "konu": "'hamir > hamur' örneğindeki ses olayı: ünlü yuvarlaklaşması",
+         "sinav": "2022, 2023 güz vizesi",
+         "sayfa": "81"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u3-s4-p4.webp",
+       "sahne": "İstasyon avlusunda bir çınar fidanı: bir yanı kuru kahverengi dallı, öbür yanı taze yeşil yapraklarla yeşermiş; Nuri Hoca fidanı bakır bir ibrikle suluyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Ön damaksıllaşma: kalın ünlünün inceye dönmesi. Yaşar- yeşer-, bıç- biç-, yanı yeni oldu."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Dal yeşerdi, a'lar e'ye döndü: kalın kahverengiden ince yeşile!"
+        }
+       ],
+       "kanca": "Yeşeren dal = ön damaksıllaşma (kalın > ince): yaşar- > yeşer-, bıt > bit. Tersi art damaksıllaşma: tenri > Tanrı.",
+       "sayfa": "80-81",
+       "cikmis": [
+        {
+         "konu": "'yaşar > yeşer' örneğindeki ses olayı: ön damaksıllaşma",
+         "sinav": "2021 güz vizesi (iki grup)",
+         "sayfa": "80"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u3-s4-p5.webp",
+       "sahne": "İstasyondaki ahşap bir sedirde Defne dört küçük nesneyi yan yana diziyor: iki kenetli oyuncak vagon, küçük bir tabure, yuvarlak bir hamur topu ve yeşil yapraklı bir dal.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Durakta dört olay: vagon birleşir, tabure türer, hamur yuvarlanır, dal yeşerir."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Şıklarda bu dört olay birbirinin tuzağıdır. Önce örneğin eski ve yeni hâlini yan yana yaz."
+        }
+       ],
+       "kanca": "İstasyon özeti: nasıl (birleşme), azıcık (türeme), hamur (yuvarlaklaşma), yeşer (ön damaksıllaşma).",
+       "sayfa": "80-81"
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "'hamir > hamur' örneğinde görülen ses olayı hangisidir?",
+       "secenekler": [
+        "Ünsüz benzeşmesi",
+        "Ön damaksıllaşma",
+        "Ünlü yuvarlaklaşması",
+        "Ünlü genişlemesi",
+        "Ünlü düzleşmesi"
+       ],
+       "cevap": 2,
+       "sayfa": "81",
+       "cikmis": "2022, 2023 güz vizesi"
+      },
+      {
+       "soru": "'yaşar > yeşer' örneğinde görülen ses olayı hangisidir?",
+       "secenekler": [
+        "Ünsüz benzeşmesi",
+        "Ünlü yuvarlaklaşması",
+        "Ön damaksıllaşma",
+        "Ünlü genişlemesi",
+        "Art damaksıllaşma"
+       ],
+       "cevap": 2,
+       "sayfa": "80",
+       "cikmis": "2021 güz vizesi"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "baslik": "Davulcu Meydanı: ötümlüleşme, ötümsüzleşme, süreklileşme",
+     "sayfalar": "83-85",
+     "paneller": [
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u3-s5-p1.webp",
+       "sahne": "Gece, mahalle meydanı; arkada caminin kubbesi ve minaresi. Nuri Hoca boynuna astığı büyük bir Ramazan davuluna tokmakla vuruyor, davulun zarı titreşiyor, etrafında ses dalgaları; Defne yanında.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Ötümlüleşme: ötümsüz ünsüzün ötümlü ünsüze dönmesi. Susan davulun zarı titreşmeye başlar."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Kel gel, kir gir, kör gör oldu: k sesi g olmuş!"
+        }
+       ],
+       "kanca": "Gümleyen Ramazan davulu = ötümlüleşme (ötümsüz > ötümlü). k > g: kel > gel, kir > gir, kör > gör.",
+       "sayfa": "83",
+       "cikmis": [
+        {
+         "konu": "'kir > gir' ötümlüleşme",
+         "sinav": "2021 güz vizesi (iki grup)",
+         "sayfa": "83"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u3-s5-p2.webp",
+       "sahne": "Nuri Hoca'nın arşiv odası, duvarda asılı bir davul; Defne bir elinde eski bir misvak, öbür elinde yeni bir diş fırçası tutup karşılaştırıyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Tiş eski metinlerde, bugün diş. Tal dal, te de oldu."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Bugün d ve g ile başlayan dün, gün gibi Türkçe sözcüklerin hepsi eskiden t ve k ile başlıyordu."
+        }
+       ],
+       "kanca": "Misvaktan diş fırçasına: tiş > diş, tal > dal, tegül > değil. 'yokarı > yukarı / tiş > diş' sorusunun cevabı: ünlü daralması - ötümlüleşme.",
+       "sayfa": "83",
+       "cikmis": [
+        {
+         "konu": "'yokarı > yukarı / tiş > diş': ünlü daralması - ötümlüleşme",
+         "sinav": "2023, 2024 güz vizesi",
+         "sayfa": "79, 83"
+        },
+        {
+         "konu": "'kirpik > kiprik / tiş > diş': göçüşme - ötümlüleşme",
+         "sinav": "2021 güz vizesi",
+         "sayfa": "83"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u3-s5-p3.webp",
+       "sahne": "Konağın ahşap merdiveninde iki basamak arasında kalan bir kuş kanadı tüyü yumuşayıp kıvrılıyor; Defne bir kitabın kapağını açıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Çok heceli sözcüğün sonundaki ötümsüz ünsüz, ünlüyle başlayan ek alınca iki ünlü arasında ötümlüleşir: kanat, kanadı."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Kitap kitabı, dört dördüncü... Ama anıt, anıtı kalıyor!"
+        }
+       ],
+       "kanca": "İki ünlü arasında yumuşar: kanat > kanadı, dört > dördüncü, kurt > kurdu, elektrik > elektriği. -t ile yeni yapılanlar değişmez: anıtı, konutu.",
+       "sayfa": "84"
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u3-s5-p4.webp",
+       "sahne": "Defne avucunu davulun zarına bastırıp susturuyor; yanında Nuri Hoca parmağını dudağına götürmüş, davulun titreşim çizgileri kayboluyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Tersi ötümsüzleşme: ötümlü ünsüz ötümsüzleşir. Barmak parmak, reng renk, ilac ilaç oldu."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Ekte de olur: git-di gitti, sabah-dan sabahtan. Keçeli çekiç yine iş başında!"
+        }
+       ],
+       "kanca": "Avuçla susturulan davul = ötümsüzleşme (ötümlü > ötümsüz): barmak > parmak, reng > renk, git-di > gitti.",
+       "sayfa": "84",
+       "cikmis": [
+        {
+         "konu": "Ünsüz uyumuyla ötümsüzleşme: sütçüden",
+         "sinav": "2024, 2025 güz vizesi",
+         "sayfa": "73, 84"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u3-s5-p5.webp",
+       "sahne": "Meydandaki mermer Osmanlı çeşmesi; Nuri Hoca tunç musluğu açıyor ve kesik kesik damlayan su kesintisiz akmaya başlıyor; Defne izliyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Süreklileşme: süreksiz ünsüzün sürekli ünsüze dönmesi. Öpke öfke oldu: p, f'ye döndü."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Damlayan su akmaya başladı! Takı da dahi oldu. Aktar ise başka bir olay: aykırılaşma."
+        }
+       ],
+       "kanca": "Açılan çeşme musluğu = süreklileşme (süreksiz > sürekli): öpke > öfke, takı > dahi, beg > bey. Tuzak şıklar: aktar, tekme (aykırılaşma), kolektif (tekleşme), pembe (benzeşme).",
+       "sayfa": "85",
+       "cikmis": [
+        {
+         "konu": "'öpke > öfke' süreklileşme",
+         "sinav": "2022, 2023 güz vizesi",
+         "sayfa": "85"
+        },
+        {
+         "konu": "Süreklileşmeye örnek: öfke",
+         "sinav": "2024, 2025 güz vizesi",
+         "sayfa": "85"
+        }
+       ]
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "'yokarı > yukarı / tiş > diş' örneklerinde görülen ses olayları sırasıyla hangi seçenekte doğru verilmiştir?",
+       "secenekler": [
+        "Ötümlüleşme - süreksizleşme",
+        "Benzeşme - göçüşme",
+        "Ötümsüzleşme - benzeşme",
+        "Süreklileşme - göçüşme",
+        "Ünlü daralması - ötümlüleşme"
+       ],
+       "cevap": 4,
+       "sayfa": "79, 83",
+       "cikmis": "2023, 2024 güz vizesi"
+      },
+      {
+       "soru": "Süreklileşme, süreksiz ünsüzlerin akıcı ya da sızıcı sürekli ünsüzlere dönüşmesidir. Aşağıdakilerden hangisinde bu duruma örnek vardır?",
+       "secenekler": [
+        "öfke",
+        "kolektif",
+        "aktar",
+        "pembe",
+        "elli"
+       ],
+       "cevap": 0,
+       "sayfa": "85",
+       "cikmis": "2024, 2025 güz vizesi"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "baslik": "İkizler Evi: göçüşme, ikizleşme, tekleşme, benzeşme",
+     "sayfalar": "83-85",
+     "paneller": [
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u3-s6-p1.webp",
+       "sahne": "Sokağın sonunda yan yana iki küçük cumbalı ev; iki komşu (yüzleri dönük) ellerinde bohçalar ve sandıklarla evlerini birbiriyle değiştiriyor; Defne ve Nuri Hoca kenardan izliyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Göçüşme: sözcükteki iki sesin yer değiştirmesi. Kirpik kiprik, ekşi eşki, kibrit kirbit olur."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Komşular ev değiştirmiş! Yalnız, yanlız; yanlış, yalnış diye söylenince de göçüşme var."
+        }
+       ],
+       "kanca": "Ev değiştiren komşular = göçüşme (metatez). Genellikle l, p, r. kirpik > kiprik, ekşi > eşki. Uzak: lanet > nalet, bulgur > burgul.",
+       "sayfa": "83",
+       "cikmis": [
+        {
+         "konu": "'kirpik > kiprik' örneğindeki ses olayı: göçüşme",
+         "sinav": "2021, 2023, 2024 güz vizesi",
+         "sayfa": "83"
+        },
+        {
+         "konu": "'ekşi > eşki / kir > gir': göçüşme - ötümlüleşme",
+         "sinav": "2021 güz vizesi",
+         "sayfa": "83"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u3-s6-p2.webp",
+       "sahne": "İkizler Evi'nin avlusunda bir sedirin üstünde birbirinin aynısı iki bakır ibrik yan yana; Defne birini eline alıp öbürüyle karşılaştırıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "İkizleşme: sözcükteki bir sesin yan yana iki kez yer alması. Ana anne, elig elli oldu."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Anne'de n ikizlenmiş! Bu soru 2025'te çıktı: anne = ünsüz ikizleşmesi."
+        }
+       ],
+       "kanca": "İki aynı ibrik = ikizleşme: ana > anne, elig > elli. Arapça cüzam > cüzzam söyleyişte.",
+       "sayfa": "85",
+       "cikmis": [
+        {
+         "konu": "'Anne' sözcüğündeki ses olayı: ünsüz ikizleşmesi",
+         "sinav": "2025 güz vizesi",
+         "sayfa": "85"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u3-s6-p3.webp",
+       "sahne": "Aynı sedirde artık yalnızca tek bir bakır ibrik kalmış; Nuri Hoca eski, kalın bir kitabı açmış gösteriyor, Defne bakıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Tekleşme: aslında ikiz ünsüz olan sözcükte birinin düşmesi. Edebiyyat edebiyat, collectif kolektif oldu."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Bir ibrik gitmiş, tek kalmış. 'Edebiyat' şıkkını görünce tekleşme diyeceğim!"
+        }
+       ],
+       "kanca": "Tek kalan ibrik = ünsüz tekleşmesi: edebiyyat > edebiyat, collectif > kolektif. Had, hak, his ek alınca eski ikiz hâline döner: haddi, hakkı.",
+       "sayfa": "85, 75",
+       "cikmis": [
+        {
+         "konu": "Ünsüz tekleşmesine örnek: edebiyat",
+         "sinav": "2024, 2025 güz vizesi",
+         "sayfa": "85"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u3-s6-p4.webp",
+       "sahne": "İkizler Evi'nin avlusunda ipe asılı iki tülbent: pembe tülbent yanındaki beyaz tülbente rengini geçirmiş, ikisi de pembeye dönmüş; Defne tülbentlere dokunuyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Ünsüz benzeşmesi: bir ünsüzün yanındakine benzemesi. Penbe pembe oldu: b, önündeki n'yi kendisi gibi dudak sesi m yaptı."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Tesbit de tespit! Beşte, yarışta da benzeşme. Ama 'insanca'da yok: n ötümlü, ekteki c'yi değiştirmiyor."
+        }
+       ],
+       "kanca": "Rengini yanındakine geçiren tülbent = ünsüz benzeşmesi: penbe > pembe (gerileyici), tesbit > tespit (ilerleyici), kitap-da > kitapta. İnsanca'da benzeşme yok.",
+       "sayfa": "84",
+       "cikmis": [
+        {
+         "konu": "Ünsüz benzeşmesi olmayan sözcük: insanca",
+         "sinav": "2025 güz vizesi",
+         "sayfa": "84"
+        },
+        {
+         "konu": "Dizelerdeki ses olayları: ünsüz benzeşmesi - ötümlüleşme ('Sokaktayım...')",
+         "sinav": "2024, 2025 güz vizesi",
+         "sayfa": "83-84"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u3-s6-p5.webp",
+       "sahne": "Ses Mahallesi'nin çıkışında gün batımı; Defne not defterini kapatıyor, Nuri Hoca anahtar destesini cebine koyuyor; arkada cumbalı evler, cami minaresi, istasyon ve çarşının kemerli geçidi uzaktan görünüyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Sokağı baştan sona gezdim: geçit daraltır, top düşer, vagon birleşir, davul güm güm eder, komşular yer değiştirir, ibrik tek kalır."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Sınavda bir örnek gördüğünde mahallede o olayın yaşandığı yeri hatırla. Cevap orada bekliyor."
+        }
+       ],
+       "kanca": "Hafıza yolu: Konak kapısı (ses kimlikleri) > Uyum Sokağı > Çarşının Dar Geçidi > İstasyon > Davulcu Meydanı > İkizler Evi.",
+       "sayfa": "77-86"
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "'kirpik > kiprik' örneğinde görülen ses olayı aşağıdakilerden hangisidir?",
+       "secenekler": [
+        "ötümlüleşme",
+        "ötümsüzleşme",
+        "göçüşme",
+        "süreklileşme",
+        "süreksizleşme"
+       ],
+       "cevap": 2,
+       "sayfa": "83",
+       "cikmis": "2021, 2023, 2024 güz vizesi"
+      },
+      {
+       "soru": "Aşağıdaki sözcüklerin hangisinde 'ünsüz tekleşmesi'ne örnek vardır?",
+       "secenekler": [
+        "edebiyat",
+        "anne",
+        "dahi",
+        "tuzsuz",
+        "tekme"
+       ],
+       "cevap": 0,
+       "sayfa": "85",
+       "cikmis": "2024, 2025 güz vizesi"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

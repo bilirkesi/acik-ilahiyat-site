@@ -18,7 +18,7 @@ school: Anadolu Üniversitesi Açıköğretim Fakültesi
 mode: own
 language: tr
 status: active
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-11-12T06:36:15Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-05T22:10:31Z }
 resource: "https://www.youtube.com/playlist?list=PLfFz63YLe29p6tY65NyEc37KZVhSW63ey"
 notebook: "https://notebooklm.google.com/notebook/c702ed26-fe17-463d-b217-202acd0c3d26"
 sources:
@@ -49,6 +49,7 @@ Resmî AÖF Konu Anlatımı playlist'i (Ünite 1-8, 21 video) kullanıldı. 16 v
 # Yapı
 
 * [Bölümler](/courses/turk-dili-1/chapters/index.md) (8)
+* [Çizgi roman senaryoları](/courses/turk-dili-1/cizgi.md) (1 ünite)
 * [Quiz](/courses/turk-dili-1/quiz.md)
 * [Ünite quizleri](/courses/turk-dili-1/unit-quizzes/index.md) (8 ünite, 100 soru)
 * [Soru & Cevap](/courses/turk-dili-1/chat.md) (80 soru)

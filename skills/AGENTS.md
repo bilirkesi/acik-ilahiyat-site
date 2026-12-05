@@ -1,0 +1,14 @@
+# skills/
+
+## Purpose
+Agent skills (Claude Code / opencode `SKILL.md` format) for content workflows that repeat across courses. Each skill is a folder with one `SKILL.md`; the steps it names run the repository's own scripts.
+
+## Ownership
+- `cizgi-roman/` — turns a textbook unit into comic strips (`data/<slug>/cizgi.json` + textless WebP panels, optional Gemini TTS audio) shown at `#/course/<slug>/cizgi/<unit>`. Data contract: `data/AGENTS.md`; scripts: `scripts/cizgi_flow_prompts.py`, `scripts/cizgi_panel_ekle.py`, `scripts/cizgi_ses_colab.py`, `scripts/cizgi_ses_ekle.py`.
+
+## Local Contracts
+- A skill describes a workflow; it does not duplicate data contracts. When a script or data format a skill names changes, update the skill in the same change.
+- Skills are written in Turkish (the owner's working language); file and script names stay as they are in the repo.
+
+## Verification
+- `python3 -m unittest tests.test_cizgi` checks every course's `cizgi.json` against the rules `cizgi-roman` relies on.

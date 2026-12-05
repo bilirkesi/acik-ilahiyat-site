@@ -112,3 +112,4 @@ Rules for the bundle itself live in `okf/AGENTS.md`.
 - [extensions/notebooklm-study-app/](extensions/notebooklm-study-app/AGENTS.md) — Manifest V3 exporter that turns the open NotebookLM notebook into the same single-file study app `scripts/build_study_app.py` writes, entirely in the browser.
 - [okf/](okf/AGENTS.md) — Open Knowledge Format v0.2 Markdown bundle exported from course data.
 - [tests/](tests/AGENTS.md) — stdlib `unittest` suite over the graph, quiz data, and export scripts.
+- [skills/](skills/AGENTS.md) — agent skills for repeatable content workflows (`cizgi-roman`: a book unit → comic strips on the site).
