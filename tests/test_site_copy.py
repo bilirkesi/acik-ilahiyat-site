@@ -237,7 +237,7 @@ class TestBothContentPaths(unittest.TestCase):
         self.assertIn("Sözlükte henüz kelime yok.", src)
 
     def gloss_block(self) -> str:
-        """`glossInPlan` + `glossNext`: sıranın seçildiği blok, `activePlan` stub'lanarak koşulur."""
+        """`glossInPlan` + `glossPick`: sıranın seçildiği blok, `activePlan` stub'lanarak koşulur."""
         src = template_source()
         start = src.index("function glossInPlan(slug, ch) {")
         return src[start:src.index("function viewGloss(c) {", start)]
@@ -254,9 +254,9 @@ const due = [
   { w: "kapsam", ch: 1, due: 9, t: 9 },
   { w: "disi", ch: 2, due: 5, t: 5 },
 ];
-const lifted = glossNext(due, "c");
+const lifted = glossPick(due, "c");
 PLAN = null;
-const plain = glossNext(due, "c");
+const plain = glossPick(due, "c");
 console.log(JSON.stringify({
   cur: lifted.cur.w,
   planned: lifted.planned.map((x) => x.w),
@@ -285,6 +285,25 @@ console.log(JSON.stringify({
             self.skipTest("site/app.js yok: önce build.py çalıştırılmalı")
         self.assertEqual(BUILT.read_text(encoding="utf-8").replace("\r\n", "\n"),
                          template_source().replace("\r\n", "\n"))
+
+
+class TestNoShadowedFunctions(unittest.TestCase):
+    def test_app_js_declares_each_top_level_function_once(self) -> None:
+        """Aynı adla iki `function` bildirimi sessizce birini ezer (sözlükte "İyi" düğmesi böyle çöktü)."""
+        names = re.findall(r"^  (?:async )?function ([A-Za-z0-9_$]+)\(", template_source(), re.M)
+        dupes = sorted({n for n in names if names.count(n) > 1})
+        self.assertEqual(dupes, [])
+
+
+class TestSwipeRate(unittest.TestCase):
+    def test_flash_cards_swipe_to_rate(self) -> None:
+        """Kavram ve sözlük kartları kaydırma izinde; sağa İyi, sola Bilemedim/Bilmiyorum."""
+        src = template_source()
+        self.assertIn('rate(dir === "right" ? 3 : 1)', src)
+        self.assertIn('dir === "right" ? "good" : "again"', src)
+        self.assertEqual(src.count('class="sw-track'), 2)
+        css = (TEMPLATE.parent / "styles.css").read_text(encoding="utf-8")
+        self.assertIn("scroll-snap-type: x mandatory", css)
 
 
 if __name__ == "__main__":
