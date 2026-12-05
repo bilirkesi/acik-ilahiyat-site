@@ -2,7 +2,7 @@
 """Ders verisini OKF (Open Knowledge Format) v0.2 bundle'ına çevirir.
 
 Kaynak:
-  courses.json, data/<slug>/{study_plan,quiz,manifest,unit_infographics,sozluk}.json,
+  courses.json, data/<slug>/{study_plan,quiz,manifest,unit_infographics,sozluk,cizgi}.json,
   site/interactive.js (window.INTERACTIVE), artifacts/catalog.json
 
 assets/ ve artifacts/ git'e girmez. Bulunmadıklarında (ör. temiz bir klon)
@@ -484,6 +484,8 @@ def main() -> int:
         book_units = load_book_units(slug)
         sozluk_path = ROOT / "data" / slug / "sozluk.json"
         sozluk = load_json(sozluk_path) if sozluk_path.exists() else {}
+        cizgi_path = ROOT / "data" / slug / "cizgi.json"
+        cizgi = load_json(cizgi_path) if cizgi_path.exists() else {}
         unit_quizzes = load_unit_quizzes(slug)
         chapter_audio = load_chapter_audio(slug)
         chat_items = load_chat(slug)
@@ -535,6 +537,7 @@ def main() -> int:
             f"# Yapı\n\n* [Bölümler](/courses/{slug}/chapters/index.md) ({len(chapters)})\n"
             + (f"* [Ders kitabı üniteleri](/courses/{slug}/units.md) ({len(book_units)})\n" if book_units else "")
             + (f"* [Kelime sözlüğü](/courses/{slug}/sozluk.md) ({len(sozluk)})\n" if sozluk else "")
+            + (f"* [Çizgi roman senaryoları](/courses/{slug}/cizgi.md) ({len(cizgi.get('uniteler', []))} ünite)\n" if cizgi else "")
             + f"* [Quiz](/courses/{slug}/quiz.md)\n"
             + (f"* [Ünite quizleri](/courses/{slug}/unit-quizzes/index.md) "
                f"({len(unit_quizzes)} ünite, {sum(len(u['questions']) for u in unit_quizzes)} soru)\n" if unit_quizzes else "")
@@ -725,6 +728,30 @@ def main() -> int:
                 ("generated", f"{{ by: {ACTOR}, at: {NOW} }}"),
             ]
             write(OKF / "courses" / slug / "sozluk.md", fm(s_fm) + "\n".join(s_lines) + "\n")
+
+        # çizgi roman (cizgi.json): şerit şerit panel balonları, hafıza kancaları, kitap sayfaları, sorular
+        if cizgi:
+            c_lines = [f"# {meta.get('subject', slug)} çizgi roman senaryoları\n", f"{cizgi.get('not', '')}\n"]
+            for u in cizgi.get("uniteler", []):
+                c_lines.append(f"## Ünite {u['unite']}: {u['baslik']}\n\nKitap s. {u['sayfalar']}. {u['hafizaEvi']}\n")
+                for st in u["seritler"]:
+                    c_lines.append(f"### Şerit {st['id']}: {st['baslik']}\n\nKitap s. {st['sayfalar']}.\n")
+                    c_lines += ["| # | Balon | Hafıza kancası | Sayfa |", "|---|---|---|---|"]
+                    for i, pnl in enumerate(st["paneller"], 1):
+                        bal = " ".join(f"{b['kim']}: {b['metin']}" for b in pnl["balon"])
+                        c_lines.append("| " + " | ".join(md_escape_cell(x) for x in (str(i), bal, pnl["kanca"], pnl["sayfa"])) + " |")
+                    c_lines.append("")
+                    for j, q in enumerate(st["sorular"], 1):
+                        c_lines.append(f"{j}. {q['soru']} Cevap: {q['secenekler'][q['cevap']]} (s. {q['sayfa']})")
+                    c_lines.append("")
+            c_fm = [
+                ("type", "Guide"),
+                ("title", f"{meta.get('subject', slug)} çizgi roman senaryoları"),
+                ("course", slug),
+                ("status", "stable"),
+                ("generated", f"{{ by: {ACTOR}, at: {NOW} }}"),
+            ]
+            write(OKF / "courses" / slug / "cizgi.md", fm(c_fm) + "\n".join(c_lines) + "\n")
 
         # quiz
         questions = quiz.get("questions", [])

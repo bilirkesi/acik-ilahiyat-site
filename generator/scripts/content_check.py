@@ -144,6 +144,21 @@ def semantic_chapters(label: str, items: list, n_chapters: int) -> list[str]:
     return [f"{label}: bölüm {bad} planda yok ({n_chapters} bölüm)"] if bad else []
 
 
+def semantic_cizgi(root: Path, rel: str, data: dict) -> list[str]:
+    """Çizgi roman: cevap seçeneklerin içinde, panel görseli site/ altında var."""
+    out = []
+    for u in data.get("uniteler") or []:
+        for s in u.get("seritler") or []:
+            for i, q in enumerate(s.get("sorular") or []):
+                if isinstance(q.get("cevap"), int) and not 0 <= q["cevap"] < len(q.get("secenekler") or []):
+                    out.append(f"{rel}: ünite {u.get('unite')} şerit {s.get('id')} soru {i + 1}: cevap seçeneklerin dışında")
+            for p in s.get("paneller") or []:
+                g = p.get("gorsel")
+                if isinstance(g, str) and not (root / "site" / g).exists():
+                    out.append(f"{rel}: görsel yok: site/{g}")
+    return out
+
+
 def check_project(root: Path, interactive="auto") -> tuple[list[str], list[str]]:
     """Return (problems, notes). `interactive` is the parsed window.INTERACTIVE, None to skip, or
     "auto" to read site/interactive.js with node."""
@@ -178,6 +193,10 @@ def check_project(root: Path, interactive="auto") -> tuple[list[str], list[str]]
                     problems += semantic_chapters(f"data/{slug}/{name}", data[key], n)
         if (d / "sozluk.json").exists():
             check(d / "sozluk.json", "sozluk")
+        if (d / "cizgi.json").exists():
+            data = check(d / "cizgi.json", "cizgi")
+            if isinstance(data, dict):
+                problems += semantic_cizgi(root, f"data/{slug}/cizgi.json", data)
         if (d / "interactive.json").exists():
             data = check(d / "interactive.json", "panelBody")
             if isinstance(data, dict):

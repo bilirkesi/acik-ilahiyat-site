@@ -18,7 +18,7 @@ school: Anadolu Üniversitesi Açıköğretim Fakültesi
 mode: own
 language: tr
 status: active
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-11-12T06:36:15Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-05T03:50:05Z }
 resource: "https://www.youtube.com/playlist?list=PLfFz63YLe29pwZQOQ_IezppbdazyVOoPO"
 notebook: "https://notebooklm.google.com/notebook/436f4e9d-25d4-4441-98f1-ed97d01b9b7f"
 sources:
@@ -49,6 +49,7 @@ Resmî AÖF Konu Anlatımı playlist'i (Ünite 1-8, 15 video) kullanıldı. Tüm
 # Yapı
 
 * [Bölümler](/courses/ataturk-ilkeleri-1/chapters/index.md) (8)
+* [Çizgi roman senaryoları](/courses/ataturk-ilkeleri-1/cizgi.md) (1 ünite)
 * [Quiz](/courses/ataturk-ilkeleri-1/quiz.md)
 * [Ünite quizleri](/courses/ataturk-ilkeleri-1/unit-quizzes/index.md) (8 ünite, 96 soru)
 * [Soru & Cevap](/courses/ataturk-ilkeleri-1/chat.md) (80 soru)

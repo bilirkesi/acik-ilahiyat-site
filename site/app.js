@@ -20,6 +20,7 @@
     unit_quizzes: "unit_quizzes.js",
     chat: "chat.js",
     okuma: "okuma.js",
+    cizgi: "cizgi.js",
     graphx: "graphx.js",
   };
   const loadedBundles = {};
@@ -527,6 +528,7 @@
             <a class="btn ghost" href="#/oyunlar?ders=${c.slug}">Bulmaca ve oyunlar</a>
             ${c.okunus ? `<a class="btn ghost" href="#/harfler">Harf atölyesi</a>` : ""}
             ${(c.okuma || []).length ? `<a class="btn ghost" href="#/okuma">Okuma parçaları (${c.okuma.length})</a>` : ""}
+            ${(c.cizgi || []).map((u) => `<a class="btn ghost" href="#/course/${c.slug}/cizgi/${u.unite}">Çizgi roman: Ünite ${u.unite}</a>`).join("")}
             <a class="btn ghost" href="#/course/${c.slug}/sozluk">Sözlük destesi${glossDeck(c.slug).length ? ` (${glossDeck(c.slug).length})` : ""}</a>
             ${c.app ? `<a class="btn ghost" href="${esc(c.app)}" download>Çalışma uygulaması</a>` : ""}
           </div>
@@ -1655,7 +1657,7 @@
     v: 1, cards: {}, days: {}, frozen: [], goal: 20, newPerDay: 10, courses: null, goalDone: "",
     log: [], mocks: [], videos: {}, vrate: 1, listen: {}, lrate: 1, arate: 1, plan: null,
     kcards: {}, kdir: "kavram", games: {}, marks: {}, harf: null, gloss: {},
-    calib: { s: [0, 0], g: [0, 0] }, grades: {}, mix: null, nick: "", remind: null, confOff: false, aud: {}, okuma: {}, karne: {},
+    calib: { s: [0, 0], g: [0, 0] }, grades: {}, mix: null, nick: "", remind: null, confOff: false, aud: {}, okuma: {}, karne: {}, cizgi: {},
   };
   function loadStudy() {
     let s = {};
@@ -4503,7 +4505,7 @@
         // kartları, video notları, sınav planı) korunur.
         // Varsayılan nesneler kopyalanır: STUDY_DEFAULTS paylaşılan referans olmasın.
         const clone = (v) => (v && typeof v === "object" ? JSON.parse(JSON.stringify(v)) : v);
-        for (const k of ["cards", "days", "frozen", "log", "mocks", "games", "calib", "grades", "harf", "aud", "okuma", "karne"]) study[k] = clone(STUDY_DEFAULTS[k]);
+        for (const k of ["cards", "days", "frozen", "log", "mocks", "games", "calib", "grades", "harf", "aud", "okuma", "karne", "cizgi"]) study[k] = clone(STUDY_DEFAULTS[k]);
         saveStudy(); route(); return;
       }
       b.dataset.armed = "1";
@@ -8000,6 +8002,94 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
   // ---- #/okuma: Osmanlıca okuma parçaları (data/<slug>/okuma.json → okuma.js) ----------------
   // Kitaptaki görsel sayfalardan yazıya geçirilmiş Arap harfli metin + çeviri yazı. Paragrafa dokununca
   // çeviri yazı cihazın Türkçe sesiyle okunur; sözlükte olan kelimeler işaretlidir.
+  // ---- çizgi roman (#/course/<slug>/cizgi/<ünite>) ------------------------------
+  // Senaryo tembel `cizgi.js` paketinde (window.CIZGI); panel görselleri yazısızdır, konuşma
+  // balonları burada HTML olarak basılır: sesli okunur, aranır, düzeltilebilir. Her balon ve
+  // kanca kitap sayfasıyla gelir; şerit sonu soruları study.cizgi'de "slug:ünite:şerit:soru" → 1/0.
+  const CIZGI = () => window.CIZGI || {};
+  function cizgiUnit(c, n) {
+    const d = CIZGI()[c.slug];
+    const us = (d && d.uniteler) || [];
+    return { d, u: us.find((x) => x.unite === n) || (us.length === 1 && !n ? us[0] : null), us };
+  }
+  function viewCizgi(c, n) {
+    const { d, u, us } = cizgiUnit(c, n);
+    const crumbs = `<p class="crumbs"><a href="#/">Katalog</a> / <a href="#/course/${c.slug}">${esc(c.subject)}</a> / `;
+    if (!d) {
+      const off = navigator.onLine === false;
+      return `${crumbs}Çizgi roman</p><h1>Çizgi roman</h1>
+        <div class="desk-card empty-state"><h3>Çizgi roman paketi bu cihaza inmedi</h3>
+        <p class="muted">${off ? "İnternet yok ve çizgi roman bu cihazda kayıtlı değil." : "Çizgi roman paketi yüklenemedi."} Bir kez çevrimiçi açtıktan sonra çevrimdışı da okunur; görseller için dersin çevrimdışı paketini indir.</p>
+        <div class="btn-row"><a class="btn" href="#/cevrimdisi">Çevrimdışı sayfası</a><a class="btn ghost" href="#/course/${c.slug}">Derse dön</a></div></div>`;
+    }
+    if (!u) {
+      return `${crumbs}Çizgi roman</p><p class="eyebrow">${esc(c.subject)}</p><h1>Çizgi roman</h1>
+        <ul class="ok-list">${us.map((x) => `<li><a href="#/course/${c.slug}/cizgi/${x.unite}"><b>Ünite ${x.unite}: ${esc(x.baslik)}</b><span>${x.seritler.length} şerit · kitap s. ${esc(x.sayfalar)}</span></a></li>`).join("")}</ul>`;
+    }
+    const st = study.cizgi || {};
+    const who = (k) => (/^defne/i.test(k) ? "defne" : "nuri");
+    const strips = u.seritler.map((s) => {
+      const panels = s.paneller.map((p, i) => `<figure class="cz-panel" id="s${s.id}p${i + 1}">
+          <div class="cz-bals">${p.balon.map((b) => `<p class="cz-bal cz-${who(b.kim)}"><b>${esc(b.kim)}:</b> ${esc(b.metin)}</p>`).join("")}</div>
+          <img src="${esc(p.gorsel)}" alt="${esc(p.sahne)}" width="768" height="1029" loading="lazy" decoding="async">
+          <figcaption><span class="cz-no">${i + 1}</span> <b>Hafıza kancası:</b> ${esc(p.kanca)} <span class="muted small">Kitap s. ${esc(p.sayfa)}</span>
+            ${(p.cikmis || []).map((x) => `<span class="cz-exam"><b>Sınavda çıktı</b> ${esc(x.sinav)}: ${esc(x.konu)} <span class="muted">(kitap s. ${esc(x.sayfa)})</span></span>`).join("")}</figcaption>
+        </figure>`).join("");
+      const qs = s.sorular.map((q, qi) => {
+        const key = `${c.slug}:${u.unite}:${s.id}:${qi}`;
+        const done = key in st;
+        return `<li class="cz-q" data-cz-q="${esc(key)}" data-cz-a="${q.cevap}">
+          <p>${esc(q.soru)}${q.cikmis ? ` <span class="cz-tag">Çıkmış: ${esc(q.cikmis)}</span>` : ""}</p>
+          <div class="cz-opts">${q.secenekler.map((o, oi) => `<button type="button" class="btn ghost small${done && oi === q.cevap ? " right" : ""}" data-cz-o="${oi}">${"ABCDE"[oi]}) ${esc(o)}</button>`).join("")}</div>
+          <p class="cz-fb muted small"${done ? "" : " hidden"}>Doğru cevap: ${"ABCDE"[q.cevap]}) ${esc(q.secenekler[q.cevap])} · kitap s. ${esc(q.sayfa)}</p>
+        </li>`;
+      }).join("");
+      return `<section class="cz-strip" id="s${s.id}">
+        <h2>Şerit ${s.id}: ${esc(s.baslik)}</h2>
+        <p class="muted small">Kitap s. ${esc(s.sayfalar)}${s.not ? ". " + esc(s.not) : ""}</p>
+        <div class="btn-row"><button type="button" class="btn ghost small" data-cz-say="${s.id}">Şeridi dinle</button></div>
+        <div class="cz-panels">${panels}</div>
+        <h3>Şerit sonu soruları</h3><ol class="cz-qs">${qs}</ol>
+      </section>`;
+    }).join("");
+    const solved = u.seritler.reduce((a, s) => a + s.sorular.filter((q, qi) => st[`${c.slug}:${u.unite}:${s.id}:${qi}`] === 1).length, 0);
+    const total = u.seritler.reduce((a, s) => a + s.sorular.length, 0);
+    return `${crumbs}Çizgi roman: Ünite ${u.unite}</p>
+      <p class="eyebrow">${esc(c.subject)} · Ünite ${u.unite}</p><h1>${esc(u.baslik)}</h1>
+      <p class="lead muted">${esc(u.hafizaEvi)}</p>
+      <p class="muted small">${d.karakterler.map((k) => `<b>${esc(k.ad)}</b>: ${esc(k.tanim)}`).join(" ")} ${esc(d.not)}</p>
+      <nav class="chip-row filter-row" aria-label="Şeritler">${u.seritler.map((s) => `<a class="chip" href="#s${s.id}" data-cz-jump="s${s.id}">Şerit ${s.id}</a>`).join("")}</nav>
+      <p class="muted small" data-cz-score>Şerit sonu soruları: ${solved}/${total} doğru.</p>
+      ${strips}
+      <p class="muted small">Kaynak: ${esc(d.kaynak)}, s. ${esc(u.sayfalar)}.</p>
+      <div class="btn-row"><a class="btn ghost" href="#/course/${c.slug}">Derse dön</a></div>`;
+  }
+  function bindCizgi(c, n) {
+    const { u } = cizgiUnit(c, n);
+    if (!u) return;
+    app.querySelectorAll("[data-cz-jump]").forEach((a) => (a.onclick = (e) => {
+      e.preventDefault();
+      const t = document.getElementById(a.dataset.czJump);
+      if (t) t.scrollIntoView({ behavior: "smooth", block: "start" });
+    }));
+    app.querySelectorAll("[data-cz-say]").forEach((b) => (b.onclick = () => {
+      const s = u.seritler.find((x) => String(x.id) === b.dataset.czSay);
+      if (!s) return;
+      if (!("speechSynthesis" in window)) { showToast("Bu tarayıcı sesli okumayı desteklemiyor."); return; }
+      if (b.dataset.on) { speechSynthesis.cancel(); delete b.dataset.on; b.textContent = "Şeridi dinle"; return; }
+      b.dataset.on = "1"; b.textContent = "Durdur";
+      okSay(s.paneller.map((p) => p.balon.map((x) => `${x.kim}: ${x.metin}`).join(" ")).join(" "), () => { delete b.dataset.on; b.textContent = "Şeridi dinle"; });
+    }));
+    app.querySelectorAll("[data-cz-q]").forEach((li) => li.querySelectorAll("[data-cz-o]").forEach((b) => (b.onclick = () => {
+      const a = +li.dataset.czA, pick = +b.dataset.czO, ok = pick === a;
+      li.querySelectorAll("[data-cz-o]").forEach((x) => { x.classList.remove("right", "wrong"); if (+x.dataset.czO === a) x.classList.add("right"); });
+      if (!ok) b.classList.add("wrong");
+      li.querySelector(".cz-fb").hidden = false;
+      const st = study.cizgi || (study.cizgi = {});
+      if (!(li.dataset.czQ in st)) { st[li.dataset.czQ] = ok ? 1 : 0; saveStudy(); }
+    })));
+  }
+
   const OKUMA = () => window.OKUMA || {};
   const okCourse = () => COURSES.find((c) => (c.okuma || []).length);
   const okWordKey = (w) => otaBare(otaKey(w.replace(/[،؛؟.,:;!?«»()\[\]﴾﴿"“”…–-]/g, "")));
@@ -9169,6 +9259,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       else if (parts[2] === "unit-quiz") need.add("unit_quizzes");
       else if (parts[2] === "exams") needExamData();
       else if (parts[2] === "past") need.add("past_exams");
+      else if (parts[2] === "cizgi") need.add("cizgi");
     }
     let missing = [];
     if (need.size) {
@@ -9215,6 +9306,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       if (parts[2] === "chapter") { html = viewChapter(c, +parts[3]); bind = () => { bindReport(); bindMarks(query); bindListen(query); bindVideos(c); }; }
       else if (parts[2] === "sozluk") { html = viewGloss(c); bind = () => bindGloss(c); }
       else if (parts[2] === "videolar") { html = viewVideos(c, query); bind = () => bindVideos(c); }
+      else if (parts[2] === "cizgi") { html = viewCizgi(c, +parts[3] || 0); bind = () => bindCizgi(c, +parts[3] || 0); }
       else if (parts[2] === "quiz") {
         if ((c.quiz || []).length) { html = viewQuiz(c); bind = () => bindQuiz(c); }
         else html = viewNoQuiz(c);
