@@ -14,7 +14,7 @@
 - `courses/<slug>/exams/` — practice exams (vize/final/yaz-kursu) as Markdown.
 - `courses/<slug>/unit-quizzes/` — unit quizzes, one page per unit plus an index.
 - `courses/<slug>/chat.md` — the course's question-and-answer corpus (from `data/<slug>/chat.json`), grouped by chapter, with each answer's source list.
-- `courses/<slug>/quiz.md`, `units.md`, `sozluk.md`, `artifacts.md` — final quiz, book unit summaries (from `unit_infographics.json`), letter-workshop glossary (from `sozluk.json`), and artifact catalog.
+- `courses/<slug>/quiz.md`, `units.md`, `sozluk.md`, `cizgi.md`, `artifacts.md` — final quiz, book unit summaries (from `unit_infographics.json`), letter-workshop glossary (from `sozluk.json`), comic-strip scripts with book pages and strip questions (from `cizgi.json`), and artifact catalog.
 - `log.md` — export log.
 - `artifacts/` — artifact catalog index.
 

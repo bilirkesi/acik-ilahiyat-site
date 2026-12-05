@@ -212,6 +212,14 @@ def course_data(proj, slug):
                             "ceviri": t.get("ceviri", "")} for t in ok.get("metinler", [])]
         if ok.get("kaynak"):
             course["okumaKaynak"] = ok["kaynak"]
+    # Çizgi roman: senaryo cizgi.js'e (ayrı paket); data.js'e ünite listesi ve panel görselleri
+    # (offline_packs() görselleri bu yollardan bulup dersin çevrimdışı paketine koyar).
+    cizgi = d / "cizgi.json"
+    if cizgi.exists():
+        cz = json.loads(cizgi.read_text(encoding="utf-8"))
+        course["cizgi"] = [{"unite": u["unite"], "baslik": u["baslik"], "seritler": len(u["seritler"]),
+                            "gorseller": [p["gorsel"] for s in u["seritler"] for p in s["paneller"]]}
+                           for u in cz.get("uniteler", [])]
     audio = chapter_audio(proj, slug)
     if audio:
         course["audio"] = audio
@@ -232,6 +240,20 @@ def write_okuma(root, site, order):
         if f.exists():
             out[slug] = json.loads(f.read_text(encoding="utf-8"))
     (site / "okuma.js").write_text("window.OKUMA = " + json.dumps(out, ensure_ascii=False, separators=(",", ":")) + ";\n",
+                                   encoding="utf-8")
+
+
+def write_cizgi(root, site, order):
+    """data/<slug>/cizgi.json (çizgi roman senaryoları) -> site/cizgi.js (window.CIZGI).
+
+    Uygulama kabuğuna girer; panel görselleri dersin çevrimdışı paketindedir.
+    """
+    out = {}
+    for slug in order:
+        f = root / "data" / slug / "cizgi.json"
+        if f.exists():
+            out[slug] = json.loads(f.read_text(encoding="utf-8"))
+    (site / "cizgi.js").write_text("window.CIZGI = " + json.dumps(out, ensure_ascii=False, separators=(",", ":")) + ";\n",
                                    encoding="utf-8")
 
 
@@ -491,7 +513,8 @@ def og_image(site, uni, data):
 
 # Kurulumda önbelleğe alınan uygulama kabuğu (görseller hariç; onlar ders paketlerinde).
 SHELL_FILES = ["index.html", "boot.js", "styles.css", "app.js", "data.js", "interactive.js", "coursegraph.js",
-               "graphx.js", "past_exams.js", "unit_quizzes.js", "okuma.js", "manifest.webmanifest", "favicon.svg"]
+               "graphx.js", "past_exams.js", "unit_quizzes.js", "okuma.js", "cizgi.js",
+               "manifest.webmanifest", "favicon.svg"]
 SHELL_DIRS = ["fonts", "icons"]
 # Kendi kaynağımızdan gelen üçüncü taraf dosyaları (KaTeX). Uygulama kabuğuna girmez:
 # içerikte formül yok, 550 KB'ı her kurulumda önbelleğe almak boşa yük olur. Yalnızca
@@ -549,6 +572,7 @@ if __name__ == "__main__":
                                   + "window.OFFLINE = " + json.dumps(offline, ensure_ascii=False)
                                   + ";\n")
     write_okuma(proj.root, site, order)
+    write_cizgi(proj.root, site, order)
     v = str(int(time.time()))
     shutil.copy2(TEMPLATE_DIR / "app.js", site / "app.js")
     shutil.copy2(TEMPLATE_DIR / "boot.js", site / "boot.js")
