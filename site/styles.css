@@ -1592,4 +1592,6 @@ p, li, dd, blockquote, figcaption { text-wrap: pretty; }
 .cz-opts .btn.right { border-color: var(--ok); background: var(--ok-bg-2); }
 .cz-opts .btn.wrong { border-color: var(--bad); background: var(--bad-bg-2); }
 @media print { .cz-panels { grid-template-columns: repeat(2, 1fr); } .cz-panel { break-inside: avoid; } }
+.cz-game { margin: 1rem 0 1.5rem; }
+.cz-game-img { display: block; width: min(100%, 340px); height: auto; aspect-ratio: 768 / 1029; border: 2px solid var(--ink); border-radius: 6px; margin: .5rem 0 .75rem; background: var(--surface-3); }
 .cz-panel.cz-now { outline: 3px solid var(--gold); outline-offset: 3px; }

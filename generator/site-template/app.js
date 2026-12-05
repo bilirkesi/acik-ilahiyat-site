@@ -2459,6 +2459,12 @@
       <div id="session" data-mode="tekrar" data-course="${esc(slug)}"></div>`;
   }
 
+  function czLink(x, stem) {
+    if (!(bySlug[x.slug].cizgi || []).length) return "";
+    const right = (x.q.answerOptions || []).filter((o) => o.isCorrect).map((o) => o.text || "").join(" ");
+    const href = czPanelFor(x.slug, x.unit, `${stem} ${right}`);
+    return href ? `<a class="btn ghost sm-mini" href="${esc(href)}">Çizgi romanda gör</a>` : "";
+  }
   function viewMistakes(query) {
     const slug = bySlug[query.ders] ? query.ders : "";
     const all = openMistakes().filter(([id]) => bySlug[courseOfId(id)]);
@@ -2484,6 +2490,7 @@
         <div class="mistake-actions">
           <button class="btn sm-mini" type="button" data-ask="${esc(id)}">Soruyu sor</button>
           <a class="btn ghost sm-mini" href="${esc(x.href)}">Çözüme bak</a>
+          ${czLink(x, stem)}
           <button class="btn ghost sm-mini" type="button" data-drop="${esc(id)}">Listeden çıkar</button>
         </div>
       </li>`;
@@ -8012,6 +8019,40 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     const us = (d && d.uniteler) || [];
     return { d, u: us.find((x) => x.unite === n) || (us.length === 1 && !n ? us[0] : null), us };
   }
+  // Kancanın "imge = kavram" ilk cümlesi: panel oyununun şıkkı. "=" yoksa panel oyuna girmez.
+  function czLabel(k) {
+    const t = String(k || "").split(/\.\s|\s(?:SINAVDA|Tuzak)/)[0];
+    return / = /.test(t) ? (t.length > 120 ? t.slice(0, 117) + "…" : t) : "";
+  }
+  // Hatalarım → çizgi roman: sorunun kökü + doğru şıkkı ile panel metni (kanca + balonlar) arasında ortak
+  // sözcük başları (4+ harfli sözcüğün ilk 5 harfi), her biri kaç panelde geçtiğinin tersiyle ağırlıklı
+  // (hamir, kirpik gibi tek panelde geçen örnek sözcük ağır basar). Eşik 1,5 (ünite bilinmiyorsa 2) ve
+  // ikinci adaydan açık fark: emin olunmayan eşleşmede bağlantı gösterilmez.
+  const CZ_STOP = new Set(["sözcü", "aşağı", "hangi", "örnek", "olmuş", "bulun", "veril", "cümle", "türkç", "değil", "dilin", "yazıl", "olara", "olduğ", "bunla", "şekli", "ünite", "kitap", "sınav", "şerit", "nuri", "defne", "hoca", "için", "olan", "gibi", "daha", "eski", "sonra", "önce", "burad", "bunu"]);
+  const czStems = (t) => new Set((String(t).toLocaleLowerCase("tr").match(/[a-zçğıöşüâîû]{4,}/g) || []).map((w) => w.slice(0, 5)).filter((w) => !CZ_STOP.has(w) && !CZ_STOP.has(w.slice(0, 4))));
+  const czIdx = new WeakMap();
+  function czPanelFor(slug, unit, text) {
+    const d = CIZGI()[slug];
+    if (!d) return null;
+    let idx = czIdx.get(d);
+    if (!idx) {
+      const panels = [], df = new Map();
+      for (const u of d.uniteler) for (const s of u.seritler) s.paneller.forEach((p, i) => {
+        const st = czStems(p.kanca + " " + p.balon.map((b) => b.metin).join(" "));
+        st.forEach((w) => df.set(w, (df.get(w) || 0) + 1));
+        panels.push({ unit: u.unite, href: `#/course/${slug}/cizgi/${u.unite}?p=s${s.id}p${i + 1}`, st });
+      });
+      czIdx.set(d, (idx = { panels, df }));
+    }
+    const q = czStems(text);
+    const scored = idx.panels.filter((p) => !unit || p.unit === unit).map((p) => {
+      let n = 0;
+      q.forEach((w) => { if (p.st.has(w)) n += 1 / idx.df.get(w); });
+      return [n, p.href];
+    }).sort((a, b) => b[0] - a[0]);
+    const [best, second] = [scored[0] || [0], scored[1] || [0]];
+    return best[0] >= (unit ? 1.5 : 2) && best[0] >= 1.4 * second[0] ? best[1] : null;
+  }
   function viewCizgi(c, n) {
     const { d, u, us } = cizgiUnit(c, n);
     const crumbs = `<p class="crumbs"><a href="#/">Katalog</a> / <a href="#/course/${c.slug}">${esc(c.subject)}</a> / `;
@@ -8060,13 +8101,53 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       <p class="muted small">${d.karakterler.map((k) => `<b>${esc(k.ad)}</b>: ${esc(k.tanim)}`).join(" ")} ${esc(d.not)}</p>
       <nav class="chip-row filter-row" aria-label="Şeritler">${u.seritler.map((s) => `<a class="chip" href="#s${s.id}" data-cz-jump="s${s.id}">Şerit ${s.id}</a>`).join("")}</nav>
       <p class="muted small" data-cz-score>Şerit sonu soruları: ${solved}/${total} doğru.</p>
+      <section class="desk-card cz-game">
+        <h2>Hangi kanca?</h2>
+        <p class="muted small">Balonları gizli bir panel gelir; panelin hangi kavramı anlattığını seç. Görsel kancayı hatırlamak, sınavda kavramı hatırlatır.</p>
+        <div data-cz-game></div>
+        <div class="btn-row"><button type="button" class="btn small" data-cz-game-go>Oyunu başlat</button><span class="muted small" data-cz-game-score></span></div>
+      </section>
       ${strips}
       <p class="muted small">Kaynak: ${esc(d.kaynak)}, s. ${esc(u.sayfalar)}.</p>
       <div class="btn-row"><a class="btn ghost" href="#/course/${c.slug}">Derse dön</a></div>`;
   }
-  function bindCizgi(c, n) {
+  function bindCizgi(c, n, query) {
     const { u } = cizgiUnit(c, n);
     if (!u) return;
+    // ?p=s3p2 (Hatalarım'dan gelen bağlantı): o panele kaydır ve işaretle.
+    const pk = query && /^s\d+p\d+$/.test(query.p || "") && document.getElementById(query.p);
+    if (pk) { pk.classList.add("cz-now"); setTimeout(() => pk.scrollIntoView({ block: "center" }), 60); }
+    // Panel oyunu: balonsuz panel + aynı ünitenin 4 kancası; puan yalnızca bu sayfada tutulur.
+    const pool = u.seritler.flatMap((s) => s.paneller.map((p, i) => ({ s, p, i, l: czLabel(p.kanca) }))).filter((x) => x.l);
+    const gBox = app.querySelector("[data-cz-game]"), gGo = app.querySelector("[data-cz-game-go]"), gSc = app.querySelector("[data-cz-game-score]");
+    const gTally = [0, 0];
+    let gLast = null;
+    const gRound = () => {
+      const cand = pool.filter((x) => x !== gLast);
+      const ans = cand[Math.floor(Math.random() * cand.length)];
+      gLast = ans;
+      const opts = shuffle([ans, ...shuffle(pool.filter((x) => x.l !== ans.l)).slice(0, 3)]);
+      gBox.innerHTML = `<img class="cz-game-img" src="${esc(ans.p.gorsel)}" alt="Balonları gizlenmiş çizgi roman paneli" width="768" height="1029" decoding="async">
+        <div class="cz-opts">${opts.map((o, k) => `<button type="button" class="btn ghost small" data-cz-g="${k}">${esc(o.l)}</button>`).join("")}</div>
+        <p class="cz-fb muted small" hidden></p>`;
+      gGo.hidden = true;
+      gBox.querySelectorAll("[data-cz-g]").forEach((b) => (b.onclick = () => {
+        if (gBox.dataset.done) return;
+        gBox.dataset.done = "1";
+        const ok = opts[+b.dataset.czG] === ans;
+        gBox.querySelectorAll("[data-cz-g]").forEach((x) => { if (opts[+x.dataset.czG] === ans) x.classList.add("right"); });
+        if (!ok) b.classList.add("wrong");
+        gTally[0] += ok ? 1 : 0; gTally[1]++;
+        gSc.textContent = `${gTally[0]}/${gTally[1]} doğru`;
+        const fb = gBox.querySelector(".cz-fb");
+        fb.hidden = false;
+        fb.innerHTML = `${ok ? "Doğru." : "Bu panel başka kancayı anlatıyor."} Şerit ${ans.s.id}, panel ${ans.i + 1} · kitap s. ${esc(ans.p.sayfa)} · <a href="#s${ans.s.id}p${ans.i + 1}" data-cz-see="s${ans.s.id}p${ans.i + 1}">panele git</a>`;
+        fb.querySelector("[data-cz-see]").onclick = (e) => { e.preventDefault(); const t = document.getElementById(e.target.dataset.czSee); if (t) t.scrollIntoView({ behavior: "smooth", block: "center" }); };
+        gGo.hidden = false; gGo.textContent = "Sonraki panel";
+      }));
+      delete gBox.dataset.done;
+    };
+    if (gGo) { if (pool.length < 4) gGo.closest(".cz-game").hidden = true; else gGo.onclick = gRound; }
     app.querySelectorAll("[data-cz-jump]").forEach((a) => (a.onclick = (e) => {
       e.preventDefault();
       const t = document.getElementById(a.dataset.czJump);
@@ -9334,7 +9415,11 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     else if (parts[0] === "okuma") need.add("okuma");
     else if (parts[0] === "oyunlar") { need.add("interactive"); if (parts[1]) needExamData(); }
     else if (parts[0] === "transcript" || parts[0] === "certificate" || parts[0] === "calisma") { /* data.js yeterli */ }
-    else if (["tekrar", "hatalar", "karisik", "analiz", "plan", "puan", "meydan", "deneme", "karne"].includes(parts[0])) needExamData();
+    else if (["tekrar", "hatalar", "karisik", "analiz", "plan", "puan", "meydan", "deneme", "karne"].includes(parts[0])) {
+      needExamData();
+      // Hatalarım her hatayı ilgili çizgi roman paneline bağlar (czPanelFor).
+      if (parts[0] === "hatalar" && COURSES.some((c) => (c.cizgi || []).length)) need.add("cizgi");
+    }
     else if (parts[0] === "zayif") { needExamData(); need.add("interactive"); }
     else if (parts[0] === "sikcikan") { needExamData(); need.add("interactive"); }
     else if (parts[0] === "course" && bySlug[parts[1]]) {
@@ -9390,7 +9475,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       if (parts[2] === "chapter") { html = viewChapter(c, +parts[3]); bind = () => { bindReport(); bindMarks(query); bindListen(query); bindVideos(c); }; }
       else if (parts[2] === "sozluk") { html = viewGloss(c); bind = () => bindGloss(c); }
       else if (parts[2] === "videolar") { html = viewVideos(c, query); bind = () => bindVideos(c); }
-      else if (parts[2] === "cizgi") { html = viewCizgi(c, +parts[3] || 0); bind = () => bindCizgi(c, +parts[3] || 0); }
+      else if (parts[2] === "cizgi") { html = viewCizgi(c, +parts[3] || 0); bind = () => bindCizgi(c, +parts[3] || 0, query); }
       else if (parts[2] === "quiz") {
         if ((c.quiz || []).length) { html = viewQuiz(c); bind = () => bindQuiz(c); }
         else html = viewNoQuiz(c);

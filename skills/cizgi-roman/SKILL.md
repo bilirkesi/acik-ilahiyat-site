@@ -9,6 +9,7 @@ Bir AÖF ünitesini hafıza teknikli kısa çizgi roman şeritlerine çevirir. �
 
 ## Kırmızı çizgiler
 - Gerçek tarihî kişi (Atatürk dahil) yapay zekâyla çizilmez; anlatıcılar kurgusal **Defne** ve **Nuri Hoca**'dır, gerçek kişiler yalnızca adıyla anılır. Kalabalık figürlerin yüzü seçilmez ya da dönüktür.
+- Peygamberler, sahabe, ehl-i beyt, mezhep imamları ve din büyükleri hiçbir biçimde (yüzsüz, silüet, ışık, sembolik beden dahil) çizilmez; Mezhepler gibi derslerde yalnızca adları balonda geçer, sahne mekân ve nesneyle kurulur (medrese, kütüphane, el yazması, rahle). Kutsal metin (âyet, hadis, Kur'an sayfası) da panele konmaz.
 - Panelde hiçbir yazı, harf, rakam olmaz. Balonlar sitede HTML olarak basılır (okunur, aranır, düzeltilir, sesli okunur). Bu yüzden harf ya da sözcük gösteren sahne yazma; kavramı nesneyle anlat (çalan çan = ötümlüleşme, dar geçit = daralma).
 - **Türk-İslam kültürü:** bina, atmosfer, dükkân, nesne ve semboller Türk-İslam kültürüne ve ananelerine uygun olur: cumbalı ahşap konaklar, arnavut kaldırımı, mermer Osmanlı çeşmesi, çarşı ve han kemerleri, uzakta cami kubbesi ve minaresi, bakır ibrik, tülbent, Ramazan davulu, simit fırını, misvak gibi. Kilise, haç, çan kulesi, Avrupa dükkân cepheleri kullanılmaz. Metaforu da buna göre seç (ör. ötümlüleşme için çan değil Ramazan davulunun titreşen zarı).
 - Her balon, kanca ve soru ders kitabının sayfasını taşır (`sayfa`). Kaynak sırası `university.json` `grounding`: Kitap > AÖF özet/infografik > çıkmış > altyazı. Kitapla çelişen çıkmış soru anahtarı kullanılmaz.
