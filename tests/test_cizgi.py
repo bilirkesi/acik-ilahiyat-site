@@ -1,4 +1,4 @@
-"""Çizgi roman: data/ataturk-ilkeleri-1/cizgi.json, build.py'nin cizgi.js çıktısı ve app.js rotası."""
+"""Çizgi roman: data/<slug>/cizgi.json (her ders), build.py'nin cizgi.js çıktısı ve app.js rotası."""
 from __future__ import annotations
 
 import importlib.util
@@ -18,6 +18,7 @@ spec.loader.exec_module(build_mod)
 import content_check  # noqa: E402
 
 DATA = ROOT / "data" / "ataturk-ilkeleri-1" / "cizgi.json"
+ALL = sorted((ROOT / "data").glob("*/cizgi.json"))
 APP = (ROOT / "generator" / "site-template" / "app.js").read_text(encoding="utf-8")
 
 
@@ -70,6 +71,30 @@ class TestCizgiData(unittest.TestCase):
         self.assertTrue(any("dosya yok" in e for e in errs), errs)
         self.assertTrue(any("panel başlangıç sayısı" in e for e in errs), errs)
         self.assertTrue(any("artan ve süreden küçük" in e for e in errs), errs)
+
+
+class TestEveryCourseCizgi(unittest.TestCase):
+    """Skill (skills/cizgi-roman) ile eklenen her dersin senaryosu aynı kurallara uyar."""
+
+    def test_schema_pages_and_images(self) -> None:
+        self.assertGreaterEqual(len(ALL), 2)
+        v = content_check.load_schema()
+        for f in ALL:
+            slug = f.parent.name
+            d = json.loads(f.read_text(encoding="utf-8"))
+            with self.subTest(slug=slug):
+                self.assertEqual(v.errors(d, v.resolve("#/$defs/cizgi")), [])
+                self.assertEqual(content_check.semantic_cizgi(ROOT, "cizgi.json", d), [])
+                for u in d["uniteler"]:
+                    for s in u["seritler"]:
+                        for i, p in enumerate(s["paneller"], 1):
+                            self.assertEqual(p["gorsel"], f"assets/{slug}/cizgi/u{u['unite']}-s{s['id']}-p{i}.webp")
+                            self.assertRegex(p["sayfa"], r"\d")
+                            for b in p["balon"]:
+                                self.assertIn(b["kim"], ("Defne", "Nuri"))
+                        for q in s["sorular"]:
+                            self.assertEqual(len(q["secenekler"]), 5)
+                            self.assertRegex(q["sayfa"], r"\d")
 
 
 class TestCizgiBundle(unittest.TestCase):
