@@ -1,4 +1,4 @@
-# Açık İlahiyat: çizgi roman şeritlerini Gemini 3.1 Flash TTS ile iki sesli MP3'e çevirir.
+# Açık İlahiyat: çizgi roman şeritlerini Gemini 3.1 Flash TTS ile iki sesli MP3'e çevirir, sonra kayıtları yazıya döküp metinle karşılaştırır.
 # Colab hücresinde çalıştır: os.environ["CZ_PROJECT"] = "<faturalı, Vertex AI açık proje>" (yoksa gcloud projesi),
 # os.environ["CZ_SLUG"] = "<ders>" (varsayılan ataturk-ilkeleri-1), isteğe bağlı os.environ["CZ_UNIT"] = "<ünite>".
 # Her balon tek sesli ayrı istekle okunur: çok konuşmacılı istek Nuri'yi de kadın sesiyle okuyordu (PR #86).
@@ -76,3 +76,27 @@ for u in src["uniteler"]:
         up(f"{OUT}/{base}.mp3", "audio/mpeg"); up(f"{OUT}/ses.json", "application/json")
         print(base, "Drive'a yüklendi", meta["units"][str(u["unite"])][str(s["id"])]["duration"], "sn")
 print("BİTTİ", "Drive klasörü: acik-ilahiyat-cizgi-ses", FOLDER)
+
+# Kontrol: her şerit kaydını gemini-2.5-flash ile yazıya döker ve metinle karşılaştırır (CZ_CHECK=0 kapatır).
+# Uyarı verir: döküm uzunluğu metinden %15'ten fazla saparsa (eksik/fazla okuma) ya da stil talimatı sesli okunmuşsa.
+if os.environ.get("CZ_CHECK", "1") != "0":
+    import difflib
+    def words(t):
+        return re.findall(r"\w+", t.lower())
+    for u in src["uniteler"]:
+        if UNIT and str(u["unite"]) != UNIT:
+            continue
+        for s in u["seritler"]:
+            base = f"u{u['unite']}-s{s['id']}"
+            r = client.models.generate_content(model="gemini-2.5-flash", contents=[
+                types.Part.from_bytes(data=open(f"{OUT}/{base}.mp3", "rb").read(), mime_type="audio/mpeg"),
+                "Bu Türkçe ses kaydını kelimesi kelimesine yazıya dök. Yalnızca dökümü ver."])
+            got = r.text.strip()
+            exp = " ".join(b["metin"] for p in s["paneller"] for b in p["balon"])
+            sim = difflib.SequenceMatcher(None, words(exp), words(got), autojunk=False).ratio()
+            leak = [w for w in ("seslendir", "doğal biçimde", "gibi doğal") if w in got.lower()]
+            off = abs(len(got) - len(exp)) / max(len(exp), 1) > 0.15
+            print(base, "sözcük benzerliği", round(sim, 2), "uzunluk", len(exp), "->", len(got), "UYARI" if (leak or off) else "tamam", leak or "")
+            if leak or off:
+                print("  döküm:", got[:1200])
+    print("KONTROL BİTTİ")
