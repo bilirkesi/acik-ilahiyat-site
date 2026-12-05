@@ -218,7 +218,7 @@ def course_data(proj, slug):
     if cizgi.exists():
         cz = json.loads(cizgi.read_text(encoding="utf-8"))
         course["cizgi"] = [{"unite": u["unite"], "baslik": u["baslik"], "seritler": len(u["seritler"]),
-                            "gorseller": [p["gorsel"] for s in u["seritler"] for p in s["paneller"]],
+                            "gorseller": ([u["harita"]["gorsel"]] if u.get("harita") else []) + [p["gorsel"] for s in u["seritler"] for p in s["paneller"]],
                             "sesler": [s["ses"]["dosya"] for s in u["seritler"] if s.get("ses")]}
                            for u in cz.get("uniteler", [])]
     audio = chapter_audio(proj, slug)

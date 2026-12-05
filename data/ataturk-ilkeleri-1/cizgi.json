@@ -17,6 +17,36 @@
    "baslik": "Türk İstiklal Harbi: Ya İstiklal Ya Ölüm",
    "sayfalar": "137-141, 154-190",
    "hafizaEvi": "Hafıza Evi: Ankara'da iki katlı eski bir konak. Odalar ünitenin sırasıdır: giriş holü (düzenli ordu), doğu penceresi (Doğu Cephesi), mutfak (Güney ve Elcezire), salon (Batı Cephesi 1921 başı), üst kat (Sakarya'dan İzmir'e). Kiler (Millî Mücadele'nin kasası: mali kaynaklar, vizelerin en sık sorduğu ekonomi konusu).",
+   "harita": {
+    "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u5-harita.webp",
+    "duraklar": [
+     {
+      "serit": 1,
+      "x": 22,
+      "y": 63
+     },
+     {
+      "serit": 2,
+      "x": 44,
+      "y": 59
+     },
+     {
+      "serit": 3,
+      "x": 32,
+      "y": 43
+     },
+     {
+      "serit": 4,
+      "x": 73,
+      "y": 41
+     },
+     {
+      "serit": 5,
+      "x": 40,
+      "y": 88
+     }
+    ]
+   },
    "seritler": [
     {
      "id": 1,
