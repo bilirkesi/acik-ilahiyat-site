@@ -8047,7 +8047,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       return `<section class="cz-strip" id="s${s.id}">
         <h2>Şerit ${s.id}: ${esc(s.baslik)}</h2>
         <p class="muted small">Kitap s. ${esc(s.sayfalar)}${s.not ? ". " + esc(s.not) : ""}</p>
-        <div class="btn-row"><button type="button" class="btn ghost small" data-cz-say="${s.id}">Şeridi dinle</button></div>
+        <div class="btn-row"><button type="button" class="btn ghost small" data-cz-say="${s.id}">Şeridi dinle</button>${s.ses ? `<span class="muted small">İki sesli kayıt, ${Math.max(1, Math.round(s.ses.sure / 60))} dk · ${esc(s.ses.kaynak)}</span>` : ""}</div>
         <div class="cz-panels">${panels}</div>
         <h3>Şerit sonu soruları</h3><ol class="cz-qs">${qs}</ol>
       </section>`;
@@ -8072,22 +8072,51 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       const t = document.getElementById(a.dataset.czJump);
       if (t) t.scrollIntoView({ behavior: "smooth", block: "start" });
     }));
-    // Şeridi dinle: "Notları dinle" ile aynı yol. Mobil tarayıcılar (Android Chrome, iOS Safari) ses
-    // listesini geç yükler ve birden çok sözceyi tek seferde kuyruğa alınca çoğu zaman sessiz kalır;
-    // bu yüzden ses hazır olunca balonları birer birer, bir önceki bitince okur.
-    let czTok = 0;
-    const czReset = (b) => { delete b.dataset.on; b.textContent = "Şeridi dinle"; };
+    // Şeridi dinle: şeridin hazır kaydı (s.ses, Gemini TTS ile iki sesli MP3) varsa onu çalar ve
+    // konuşulan paneli işaretler. Kayıt yoksa ya da açılamazsa (çevrimdışı, ses paketi inmemiş)
+    // cihaz sesine döner: mobil tarayıcılar ses listesini geç yükler ve birden çok sözceyi tek
+    // seferde kuyruğa alınca çoğu zaman sessiz kalır; bu yüzden balonlar birer birer okunur.
+    let czTok = 0, czAud = null;
+    const czMark = (sid, k) => {
+      app.querySelectorAll(".cz-panel.cz-now").forEach((x) => x.classList.remove("cz-now"));
+      const el = k >= 0 && document.getElementById(`s${sid}p${k + 1}`);
+      if (el) { el.classList.add("cz-now"); el.scrollIntoView({ behavior: "smooth", block: "nearest" }); }
+    };
+    const czReset = (b) => { delete b.dataset.on; b.textContent = "Şeridi dinle"; czMark(0, -1); };
     app.querySelectorAll("[data-cz-say]").forEach((b) => (b.onclick = async () => {
       const s = u.seritler.find((x) => String(x.id) === b.dataset.czSay);
       if (!s) return;
       const synth = window.speechSynthesis;
-      if (!synth) { showToast("Bu tarayıcı sesli okumayı desteklemiyor."); return; }
       const tok = ++czTok;
       if (lis && lis.playing) lisStop();
-      synth.cancel();
+      if (synth) synth.cancel();
+      if (czAud) { czAud.pause(); czAud = null; }
       if (b.dataset.on) { czReset(b); return; }
       app.querySelectorAll("[data-cz-say][data-on]").forEach(czReset);
       b.dataset.on = "1"; b.textContent = "Durdur";
+      if (s.ses) {
+        // play() tıklamanın içinde, beklemeden çağrılır: iOS Safari başka türlü sesi engeller.
+        const a = new Audio(s.ses.dosya);
+        a.playbackRate = study.arate || 1;
+        czAud = a;
+        let k = -1;
+        a.ontimeupdate = () => {
+          if (!b.isConnected) { a.pause(); return; }
+          let j = 0;
+          s.ses.paneller.forEach((t, i) => { if (a.currentTime >= t) j = i; });
+          if (j !== k) { k = j; czMark(s.id, j); }
+        };
+        a.onended = () => { if (tok === czTok) { czAud = null; czReset(b); } };
+        try {
+          await a.play();
+          return;
+        } catch (e) {
+          if (tok !== czTok) return;
+          czAud = null;
+          showToast("Şerit kaydı açılamadı; cihaz sesiyle okunuyor.");
+        }
+      }
+      if (!synth) { czReset(b); showToast("Bu tarayıcı sesli okumayı desteklemiyor."); return; }
       const vs = await voicesReady(1500);
       if (tok !== czTok) return;
       const v = pickVoice(vs, "tr");
@@ -8096,12 +8125,15 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
         showToast("Bu cihazda Türkçe okuma sesi bulunamadı.", "Nasıl eklerim?", () => { location.hash = "#/ses"; });
         return;
       }
-      const parts = s.paneller.flatMap((p) => p.balon.flatMap((x) => listenChunks(sayText(`${x.kim}: ${x.metin}`.replace(/[[\]]/g, "")))));
+      const parts = s.paneller.flatMap((p, k) => p.balon.flatMap((x) => listenChunks(sayText(`${x.kim}: ${x.metin}`.replace(/[[\]]/g, ""))).map((t) => ({ t, k }))));
       let i = 0;
       const next = () => {
         if (tok !== czTok) return;
+        if (!b.isConnected) { synth.cancel(); return; }
         if (i >= parts.length) { czReset(b); return; }
-        const ut = new SpeechSynthesisUtterance(parts[i++]);
+        const part = parts[i++];
+        czMark(s.id, part.k);
+        const ut = new SpeechSynthesisUtterance(part.t);
         ut.lang = "tr-TR"; ut.rate = study.lrate || 1;
         try { ut.voice = v; } catch (e) { /* yalnız dil ile oku */ }
         ut.onend = next;

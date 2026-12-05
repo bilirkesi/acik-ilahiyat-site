@@ -48,7 +48,47 @@ class TestCizgiData(unittest.TestCase):
                     self.assertTrue((ROOT / "site" / p["gorsel"]).exists(), p["gorsel"])
 
 
+    def test_strip_audio_lines_up_with_panels(self) -> None:
+        """Şerit kaydı (s.ses) varsa: dosya site/audio altında, panel başına bir başlangıç zamanı."""
+        for u in self.d["uniteler"]:
+            for s in u["seritler"]:
+                z = s.get("ses")
+                if not z:
+                    continue
+                self.assertEqual(z["dosya"], f"audio/ataturk-ilkeleri-1/cizgi-u{u['unite']}-s{s['id']}.mp3")
+                self.assertTrue((ROOT / "site" / z["dosya"]).exists(), z["dosya"])
+                self.assertEqual(len(z["paneller"]), len(s["paneller"]))
+                self.assertEqual(z["paneller"][0], 0)
+
+    def test_semantic_check_flags_bad_audio(self) -> None:
+        d = json.loads(json.dumps(self.d))
+        s = d["uniteler"][0]["seritler"][0]
+        s["ses"] = {"dosya": "audio/ataturk-ilkeleri-1/cizgi-yok.mp3", "sure": 1, "paneller": [0, 2], "kaynak": "x"}
+        v = content_check.load_schema()
+        self.assertEqual(v.errors(d, v.resolve("#/$defs/cizgi")), [])
+        errs = content_check.semantic_cizgi(ROOT, "cizgi.json", d)
+        self.assertTrue(any("dosya yok" in e for e in errs), errs)
+        self.assertTrue(any("panel başlangıç sayısı" in e for e in errs), errs)
+        self.assertTrue(any("artan ve süreden küçük" in e for e in errs), errs)
+
+
 class TestCizgiBundle(unittest.TestCase):
+    def test_player_prefers_recording_then_device_voice(self) -> None:
+        i = APP.index("function bindCizgi")
+        body = APP[i:APP.index("data-cz-q", i)]
+        self.assertLess(body.index("new Audio(s.ses.dosya)"), body.index("await voicesReady"))
+        self.assertIn("czMark(s.id", body)
+
+    def test_strip_audio_goes_into_the_audio_pack(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            site = Path(tmp)
+            (site / "audio" / "x").mkdir(parents=True)
+            (site / "audio" / "x" / "cizgi-u1-s1.mp3").write_bytes(b"ID3abc")
+            course = {"slug": "x", "cizgi": [{"unite": 1, "baslik": "b", "seritler": 1, "gorseller": [],
+                                               "sesler": ["audio/x/cizgi-u1-s1.mp3"]}]}
+            packs = build_mod.offline_packs(site, [course], {})["packs"]
+            self.assertEqual([f[0] for f in packs["x-ses"]["files"]], ["audio/x/cizgi-u1-s1.mp3"])
+
     def test_cizgi_js_is_a_shell_file_and_lazy_bundle(self) -> None:
         self.assertIn("cizgi.js", build_mod.SHELL_FILES)
         self.assertRegex(APP, r'cizgi: "cizgi\.js"')
