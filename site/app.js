@@ -8072,13 +8072,48 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       const t = document.getElementById(a.dataset.czJump);
       if (t) t.scrollIntoView({ behavior: "smooth", block: "start" });
     }));
-    app.querySelectorAll("[data-cz-say]").forEach((b) => (b.onclick = () => {
+    // Şeridi dinle: "Notları dinle" ile aynı yol. Mobil tarayıcılar (Android Chrome, iOS Safari) ses
+    // listesini geç yükler ve birden çok sözceyi tek seferde kuyruğa alınca çoğu zaman sessiz kalır;
+    // bu yüzden ses hazır olunca balonları birer birer, bir önceki bitince okur.
+    let czTok = 0;
+    const czReset = (b) => { delete b.dataset.on; b.textContent = "Şeridi dinle"; };
+    app.querySelectorAll("[data-cz-say]").forEach((b) => (b.onclick = async () => {
       const s = u.seritler.find((x) => String(x.id) === b.dataset.czSay);
       if (!s) return;
-      if (!("speechSynthesis" in window)) { showToast("Bu tarayıcı sesli okumayı desteklemiyor."); return; }
-      if (b.dataset.on) { speechSynthesis.cancel(); delete b.dataset.on; b.textContent = "Şeridi dinle"; return; }
+      const synth = window.speechSynthesis;
+      if (!synth) { showToast("Bu tarayıcı sesli okumayı desteklemiyor."); return; }
+      const tok = ++czTok;
+      if (lis && lis.playing) lisStop();
+      synth.cancel();
+      if (b.dataset.on) { czReset(b); return; }
+      app.querySelectorAll("[data-cz-say][data-on]").forEach(czReset);
       b.dataset.on = "1"; b.textContent = "Durdur";
-      okSay(s.paneller.map((p) => p.balon.map((x) => `${x.kim}: ${x.metin}`).join(" ")).join(" "), () => { delete b.dataset.on; b.textContent = "Şeridi dinle"; });
+      const vs = await voicesReady(1500);
+      if (tok !== czTok) return;
+      const v = pickVoice(vs, "tr");
+      if (!v) {
+        czReset(b);
+        showToast("Bu cihazda Türkçe okuma sesi bulunamadı.", "Nasıl eklerim?", () => { location.hash = "#/ses"; });
+        return;
+      }
+      const parts = s.paneller.flatMap((p) => p.balon.flatMap((x) => listenChunks(sayText(`${x.kim}: ${x.metin}`.replace(/[[\]]/g, "")))));
+      let i = 0;
+      const next = () => {
+        if (tok !== czTok) return;
+        if (i >= parts.length) { czReset(b); return; }
+        const ut = new SpeechSynthesisUtterance(parts[i++]);
+        ut.lang = "tr-TR"; ut.rate = study.lrate || 1;
+        try { ut.voice = v; } catch (e) { /* yalnız dil ile oku */ }
+        ut.onend = next;
+        ut.onerror = (e) => {
+          if (tok !== czTok) return;
+          czReset(b);
+          if (e.error && e.error !== "interrupted" && e.error !== "canceled") showToast("Okuma durdu. Tekrar denemek için Şeridi dinle düğmesine dokun.");
+        };
+        synth.speak(ut);
+        if (synth.paused) synth.resume();
+      };
+      next();
     }));
     app.querySelectorAll("[data-cz-q]").forEach((li) => li.querySelectorAll("[data-cz-o]").forEach((b) => (b.onclick = () => {
       const a = +li.dataset.czA, pick = +b.dataset.czO, ok = pick === a;
