@@ -8076,13 +8076,29 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     // konuşulan paneli işaretler. Kayıt yoksa ya da açılamazsa (çevrimdışı, ses paketi inmemiş)
     // cihaz sesine döner: mobil tarayıcılar ses listesini geç yükler ve birden çok sözceyi tek
     // seferde kuyruğa alınca çoğu zaman sessiz kalır; bu yüzden balonlar birer birer okunur.
-    let czTok = 0, czAud = null;
+    // Bir şerit bitince 2 sn sonra sıradakine geçer; bekleme sırasında sıradaki düğme "Durdur" olur.
+    // Tek bir ses öğesi yeniden kullanılır: iOS Safari dokunuşla açılan öğede sonraki şeritleri de çalar.
+    let czTok = 0, czAud = null, czEl = null;
     const czMark = (sid, k) => {
       app.querySelectorAll(".cz-panel.cz-now").forEach((x) => x.classList.remove("cz-now"));
       const el = k >= 0 && document.getElementById(`s${sid}p${k + 1}`);
       if (el) { el.classList.add("cz-now"); el.scrollIntoView({ behavior: "smooth", block: "nearest" }); }
     };
     const czReset = (b) => { delete b.dataset.on; b.textContent = "Şeridi dinle"; czMark(0, -1); };
+    const czDone = (b, tok) => {
+      czReset(b);
+      const all = [...app.querySelectorAll("[data-cz-say]")];
+      const nb = all[all.indexOf(b) + 1];
+      if (!nb) return;
+      nb.dataset.on = "1"; nb.textContent = "Durdur";
+      const strip = nb.closest(".cz-strip");
+      if (strip) strip.scrollIntoView({ behavior: "smooth", block: "start" });
+      setTimeout(() => {
+        if (tok !== czTok || !nb.isConnected || !nb.dataset.on) return;
+        delete nb.dataset.on;
+        nb.click();
+      }, 2000);
+    };
     app.querySelectorAll("[data-cz-say]").forEach((b) => (b.onclick = async () => {
       const s = u.seritler.find((x) => String(x.id) === b.dataset.czSay);
       if (!s) return;
@@ -8096,7 +8112,8 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       b.dataset.on = "1"; b.textContent = "Durdur";
       if (s.ses) {
         // play() tıklamanın içinde, beklemeden çağrılır: iOS Safari başka türlü sesi engeller.
-        const a = new Audio(s.ses.dosya);
+        const a = czEl || (czEl = new Audio());
+        a.src = s.ses.dosya;
         a.playbackRate = study.arate || 1;
         czAud = a;
         let k = -1;
@@ -8106,7 +8123,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
           s.ses.paneller.forEach((t, i) => { if (a.currentTime >= t) j = i; });
           if (j !== k) { k = j; czMark(s.id, j); }
         };
-        a.onended = () => { if (tok === czTok) { czAud = null; czReset(b); } };
+        a.onended = () => { if (tok === czTok) { czAud = null; czDone(b, tok); } };
         try {
           await a.play();
           return;
@@ -8130,7 +8147,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       const next = () => {
         if (tok !== czTok) return;
         if (!b.isConnected) { synth.cancel(); return; }
-        if (i >= parts.length) { czReset(b); return; }
+        if (i >= parts.length) { czDone(b, tok); return; }
         const part = parts[i++];
         czMark(s.id, part.k);
         const ut = new SpeechSynthesisUtterance(part.t);
