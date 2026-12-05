@@ -145,7 +145,7 @@ def semantic_chapters(label: str, items: list, n_chapters: int) -> list[str]:
 
 
 def semantic_cizgi(root: Path, rel: str, data: dict) -> list[str]:
-    """Çizgi roman: cevap seçeneklerin içinde, panel görseli site/ altında var."""
+    """Çizgi roman: cevap seçeneklerin içinde, panel görseli ve şerit kaydı site/ altında var."""
     out = []
     for u in data.get("uniteler") or []:
         for s in u.get("seritler") or []:
@@ -156,6 +156,16 @@ def semantic_cizgi(root: Path, rel: str, data: dict) -> list[str]:
                 g = p.get("gorsel")
                 if isinstance(g, str) and not (root / "site" / g).exists():
                     out.append(f"{rel}: görsel yok: site/{g}")
+            z = s.get("ses")
+            if isinstance(z, dict):
+                where = f"{rel}: ünite {u.get('unite')} şerit {s.get('id')} ses"
+                if isinstance(z.get("dosya"), str) and not (root / "site" / z["dosya"]).exists():
+                    out.append(f"{where}: dosya yok: site/{z['dosya']}")
+                t = z.get("paneller") or []
+                if len(t) != len(s.get("paneller") or []):
+                    out.append(f"{where}: panel başlangıç sayısı panel sayısına eşit değil")
+                if t != sorted(t) or (t and isinstance(z.get("sure"), (int, float)) and t[-1] >= z["sure"]):
+                    out.append(f"{where}: panel başlangıçları artan ve süreden küçük olmalı")
     return out
 
 

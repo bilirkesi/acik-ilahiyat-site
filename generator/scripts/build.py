@@ -218,7 +218,8 @@ def course_data(proj, slug):
     if cizgi.exists():
         cz = json.loads(cizgi.read_text(encoding="utf-8"))
         course["cizgi"] = [{"unite": u["unite"], "baslik": u["baslik"], "seritler": len(u["seritler"]),
-                            "gorseller": [p["gorsel"] for s in u["seritler"] for p in s["paneller"]]}
+                            "gorseller": [p["gorsel"] for s in u["seritler"] for p in s["paneller"]],
+                            "sesler": [s["ses"]["dosya"] for s in u["seritler"] if s.get("ses")]}
                            for u in cz.get("uniteler", [])]
     audio = chapter_audio(proj, slug)
     if audio:
@@ -423,6 +424,13 @@ def offline_packs(site, data, images):
         packs[slug] = {"bytes": sum(x[2] for x in files), "files": files}
         # Sesli dersler ayrı paket: görsellerden bağımsız indirilip silinebilsin.
         audio = [[a["src"], rev(site / a["src"]), a["bytes"]] for _, a in sorted((course.get("audio") or {}).items(), key=lambda x: int(x[0]))]
+        # Çizgi roman şerit kayıtları (audio/<ders>/cizgi-*.mp3) da ses paketine girer.
+        for src in (x for u in course.get("cizgi") or [] for x in u.get("sesler", [])):
+            f = site / src
+            if f.exists():
+                audio.append([src, rev(f), f.stat().st_size])
+            else:
+                print(f"warning: {src} is referenced but missing", file=sys.stderr)
         if audio:
             packs[slug + "-ses"] = {"bytes": sum(x[2] for x in audio), "files": audio}
     # Soru-cevap korpusu kabukta değil: soru soran öğrenci tek dosyalık paketi kendisi indirir.

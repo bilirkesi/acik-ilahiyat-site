@@ -167,7 +167,20 @@
        "cevap": 3,
        "sayfa": "156"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/ataturk-ilkeleri-1/cizgi-u5-s1.mp3",
+      "sure": 78.9,
+      "paneller": [
+       0.0,
+       8.36,
+       20.88,
+       32.36,
+       47.84,
+       61.2
+      ],
+      "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
+     }
     },
     {
      "id": 2,
@@ -292,7 +305,20 @@
        "cevap": 2,
        "sayfa": "162"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/ataturk-ilkeleri-1/cizgi-u5-s2.mp3",
+      "sure": 98.0,
+      "paneller": [
+       0.0,
+       17.16,
+       31.36,
+       53.28,
+       71.12,
+       83.24
+      ],
+      "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
+     }
     },
     {
      "id": 3,
@@ -420,7 +446,20 @@
        "cevap": 2,
        "sayfa": "170"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/ataturk-ilkeleri-1/cizgi-u5-s3.mp3",
+      "sure": 81.0,
+      "paneller": [
+       0.0,
+       12.52,
+       20.48,
+       36.68,
+       57.88,
+       68.68
+      ],
+      "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
+     }
     },
     {
      "id": 4,
@@ -574,7 +613,20 @@
        "cevap": 1,
        "sayfa": "179"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/ataturk-ilkeleri-1/cizgi-u5-s4.mp3",
+      "sure": 92.3,
+      "paneller": [
+       0.0,
+       14.56,
+       28.68,
+       47.84,
+       64.84,
+       77.36
+      ],
+      "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
+     }
     },
     {
      "id": 5,
@@ -746,7 +798,20 @@
        "cikmis": "2023 güz vizesi"
       }
      ],
-     "not": "Kitap bu bölümü Ünite 4'te anlatır; Ünite 5'teki savaşların parası buradan çıktığı için Hafıza Evi'nin kileri yapıldı."
+     "not": "Kitap bu bölümü Ünite 4'te anlatır; Ünite 5'teki savaşların parası buradan çıktığı için Hafıza Evi'nin kileri yapıldı.",
+     "ses": {
+      "dosya": "audio/ataturk-ilkeleri-1/cizgi-u5-s5.mp3",
+      "sure": 84.2,
+      "paneller": [
+       0.0,
+       11.44,
+       34.08,
+       45.68,
+       59.08,
+       71.4
+      ],
+      "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
+     }
     }
    ]
   }
