@@ -76,8 +76,15 @@ class TestCizgiBundle(unittest.TestCase):
     def test_player_prefers_recording_then_device_voice(self) -> None:
         i = APP.index("function bindCizgi")
         body = APP[i:APP.index("data-cz-q", i)]
-        self.assertLess(body.index("new Audio(s.ses.dosya)"), body.index("await voicesReady"))
+        self.assertLess(body.index("a.src = s.ses.dosya"), body.index("await voicesReady"))
         self.assertIn("czMark(s.id", body)
+
+    def test_strip_end_moves_on_to_the_next_strip(self) -> None:
+        i = APP.index("function bindCizgi")
+        body = APP[i:APP.index("data-cz-q", i)]
+        self.assertIn("czDone(b, tok)", body[body.index("a.onended"):])
+        self.assertIn("if (i >= parts.length) { czDone(b, tok); return; }", body)
+        self.assertRegex(body, r"setTimeout\(\(\) => \{[^}]*tok !== czTok[\s\S]*?nb\.click\(\);\s*\}, 2000\)")
 
     def test_strip_audio_goes_into_the_audio_pack(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
