@@ -1,0 +1,758 @@
+{
+ "kaynak": "İSLAM MEZHEPLERİ TARİHİ, Anadolu Üniversitesi AÖF ders kitabı, 3. Ünite: Yönetim, İman-Küfür ve Kader Meseleleri Etrafında Oluşan İlk Mezhepler (s. 36-55)",
+ "not": "Senaryo kitapla karşılaştırıldı; her balon ve kancanın yanında kitap sayfası var. Çıkmış konular 2021-2025 güz vizelerinden seçildi ve cevapları kitapla doğrulandı. Görseller Google Flow ile üretildi (Nano Banana 2.1); panellerde yazı yoktur. Defne ve Nuri Hoca kurgusal anlatıcılardır. Hz. Ali, sahabe, imamlar ve âlimler çizilmez, yalnızca adlarıyla anılır; Kur'an sayfası da çizilmez.",
+ "karakterler": [
+  {
+   "ad": "Defne",
+   "tanim": "30'lu yaşlarda kurgusal bir AÖF öğrencisi; omuz hizasında koyu kahve saç, bordo atkı, hardal rengi hırka, elinde spiralli not defteri."
+  },
+  {
+   "ad": "Nuri Hoca",
+   "tanim": "kurgusal yaşlı arşivci; beyaz kısa bıyık, yuvarlak gözlük, gri yelek, belinde büyük pirinç anahtar destesi."
+  }
+ ],
+ "uniteler": [
+  {
+   "unite": 3,
+   "baslik": "İlk Mezhepler: Hariciler, Mürcie, Kaderiyye, Mu'tezile",
+   "sayfalar": "36-55",
+   "hafizaEvi": "Dört Eyvanlı Medrese: Selçuklu usulü, ortası açık avlulu bir medrese. Avlu meselenin doğduğu yer (tahkimin kırık terazisi, Harici fırkalarının çınarı); dört eyvan dört ilk mezhep: Doğu = Hariciler (kapıdan çıkan izler), Batı = Mürcie (mühürlü sandık), Kuzey = Kaderiyye (Karagöz perdesi), Güney = Mu'tezile (beş kandil). Yeni teknikler: kelime kökü kancası (hurûc = çıkmak, ircâ' = ertelemek, i'tizâl = ayrılmak), karşıtlık üçlüsü (büyük günah: küfür / ertele / arada), kısaltma (MA-MU-HA-VE adları, TAV-ME beş esası, Mihne'nin üç kilidi) ve 'boş yer' kancası (altıncı kandil yok: İmamet beş esastan değil).",
+   "harita": {
+    "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u3-harita.webp",
+    "duraklar": [
+     {
+      "serit": 1,
+      "x": 86,
+      "y": 40
+     },
+     {
+      "serit": 2,
+      "x": 64,
+      "y": 38
+     },
+     {
+      "serit": 3,
+      "x": 28,
+      "y": 42
+     },
+     {
+      "serit": 4,
+      "x": 63,
+      "y": 26
+     },
+     {
+      "serit": 5,
+      "x": 36,
+      "y": 64
+     }
+    ]
+   },
+   "seritler": [
+    {
+     "id": 1,
+     "baslik": "Avlu ve Doğu Eyvanı: Hariciler kapıdan çıkıyor",
+     "sayfalar": "36-41",
+     "paneller": [
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u3-s1-p1.webp",
+       "sahne": "Selçuklu tarzı taş taç kapılı eski bir medresenin girişi; Nuri Hoca pirinç anahtar destesiyle kapıyı açıyor, Defne not defteriyle yanında. Kapının ardında dört büyük kemerli eyvanı olan açık avlu görünüyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Bu dört eyvanlı medrese ilk mezheplerin evi. Avluda soru doğar, her eyvan bir cevap verir."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Dört eyvan: Hariciler, Mürcie, Kaderiyye, Mu'tezile. Hepsi yönetim, iman-küfür ve kader meselesinden doğmuş."
+        }
+       ],
+       "kanca": "Dört eyvan = dört ilk mezhep (Hariciler doğu, Mürcie batı, Kaderiyye kuzey, Mu'tezile güney). SINAVDA: Bahailik ve Kâdıyânîlik ilk mezheplerden değildir; bu medresede odaları yoktur.",
+       "sayfa": "36",
+       "cikmis": [
+        {
+         "konu": "İlk dönem mezheplerinden biri değildir: Bahailik",
+         "sinav": "2024 güz vizesi",
+         "sayfa": "36"
+        },
+        {
+         "konu": "İlk dönem mezheplerinden biri değildir: Kâdıyânîlik",
+         "sinav": "2025 güz vizesi",
+         "sayfa": "36"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u3-s1-p2.webp",
+       "sahne": "Avlunun ortasında mermer bir şadırvan; şadırvanın kenarında iki kefesi boş, ortadan kırılmış pirinç bir terazi ve yanında kurdeleyle bağlı iki boş, yazısız rulo kâğıt. Defne eğilmiş, teraziye bakıyor; Nuri Hoca arkada.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Sıffîn Savaşı, 37/657. Savaş tahkimle, yani hakem kararıyla durduruldu."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Iraklıların, yani Hz. Ali tarafının hakemi Ebû Mûsâ el-Eş'arî; Muâviye'nin hakemi Amr b. el-Âs."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Bu kırık terazi, mezheplerin doğduğu kırılmadır."
+        }
+       ],
+       "kanca": "Kırık terazi = tahkim (Sıffîn, 37/657). İki rulo = iki hakem: Ali tarafı Ebû Mûsâ el-Eş'arî, Muâviye tarafı Amr b. el-Âs. Ezber kancası: 'Eş'arî, Ali'nin eşi (yanındaki) hakem'.",
+       "sayfa": "38",
+       "cikmis": [
+        {
+         "konu": "Tahkimde Hz. Ali tarafının hakemi: Ebû Mûsâ el-Eş'arî",
+         "sinav": "2021 güz vizesi",
+         "sayfa": "38"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u3-s1-p3.webp",
+       "sahne": "Doğu eyvanından avlu kapısına ve dışarıdaki çöle doğru uzanan, tozda bırakılmış çok sayıda ayak izi. Defne izlerin başında çömelmiş, parmağıyla izleri gösteriyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Tahkimi kabul etmeyen yaklaşık 12.000 kişi Hz. Ali'nin ordusundan ayrılıp Kûfe yakınındaki Harûrâ'da toplandı."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Sloganları 'Lâ hükme illâ lillâh', yani hüküm yalnız Allah'ındır. Hz. Ali 'Hak bir söz, ama bununla batıl kastediliyor' dedi."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Sonra Nehrevan, 38/658. Hz. Ali'yi 40 yılında şehit eden de bir Hariciydi: İbn Mülcem."
+        }
+       ],
+       "kanca": "Kapıdan çıkan ayak izleri = Hariciler (hurûc: çıkmak, isyan etmek). Tahkimden sonra doğan ilk fırka budur. İzler Harûrâ'ya gider: Harûriyye adı oradan.",
+       "sayfa": "38-39",
+       "cikmis": [
+        {
+         "konu": "Tahkim olayından sonra ortaya çıkan fırka: Haricilik",
+         "sinav": "2022 güz vizesi",
+         "sayfa": "38"
+        },
+        {
+         "konu": "Tahkim sonrası ayrılanlar: Hariciler",
+         "sinav": "2023 güz vizesi",
+         "sayfa": "38"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u3-s1-p4.webp",
+       "sahne": "Doğu eyvanının iç duvarında yan yana dört ahşap askı; her askıda farklı renkte bir yolculuk pelerini asılı, beşinci askıda yeşil bir kemer. Nuri Hoca askıları sayıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Muhalifleri onlara Mârika, yani dinden çıkmışlar dedi. Hakemleri reddettikleri için Muhakkime, Harûrâ'ya göre Harûriyye, reisleri Abdullah b. Vehb'e göre Vehbiyye."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Kendilerine ise 'canını Allah'a satanlar' anlamında Ehl-i şurât demişler."
+        }
+       ],
+       "kanca": "Dört pelerin = dört ad: MA-MU-HA-VE (Mârika, Muhakkime, Harûriyye, Vehbiyye). Yeşil kemer = kendi verdikleri ad: Ehl-i şurât. SINAVDA: Harûriyye bir ADDIR, temel Harici fırkası değildir.",
+       "sayfa": "37"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u3-s1-p5.webp",
+       "sahne": "Doğu eyvanında bir rahlenin üstünde tek küçük taşla çatlamış toprak bir testi; testiden su sızıyor. Arka planda medresenin kemerleri. Defne testiye şaşkın bakıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "İlk Hariciler'e göre büyük günah işleyen kâfir olur. Tek taş bütün testiyi kırar."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Hz. Osman ve Hz. Ali'den teberrî ettiler; sünnete aykırı imama karşı hurûcu görev saydılar; kendilerinden olmayanı kâfir saydılar."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Çoğu yeni Müslüman olmuş bedevi kökenliydi. Sert mizaçları mezhebi de sertleştirdi."
+        }
+       ],
+       "kanca": "Çatlak testi = büyük günah = küfür (Haricilerin ortak görüşü). Sert bedevi mizacı = mezhepleşmede 'insanın tabiatı' etkeni. SINAVDA: 'Tâatın kâfire faydası olmadığı gibi...' Harici görüşü DEĞİL, Mürcie'nindir.",
+       "sayfa": "40-41",
+       "cikmis": [
+        {
+         "konu": "İlk Haricilerin ortak görüşlerinden değildir: 'Tâatın kâfire faydası...'",
+         "sinav": "2024 güz vizesi",
+         "sayfa": "40"
+        },
+        {
+         "konu": "Haricilerin sert mizacı, mezhep oluşumunda insanın tabiatı etkeni",
+         "sinav": "2021 güz vizesi",
+         "sayfa": "41"
+        }
+       ]
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Sıffîn Savaşı'ndaki tahkim olayından sonra Hz. Ali'nin ordusundan ayrılarak ortaya çıkan fırka hangisidir?",
+       "secenekler": [
+        "Mürcie",
+        "Mu'tezile",
+        "Hariciler",
+        "Kaderiyye",
+        "Cebriyye"
+       ],
+       "cevap": 2,
+       "sayfa": "38",
+       "cikmis": "2022 güz vizesi"
+      },
+      {
+       "soru": "Sıffîn'deki tahkimde Hz. Ali tarafının (Iraklıların) hakemi kimdir?",
+       "secenekler": [
+        "Amr b. el-Âs",
+        "Ebû Mûsâ el-Eş'arî",
+        "Abdullah b. Vehb er-Râsibî",
+        "Vâsıl b. Atâ",
+        "Abdullah b. İbâd"
+       ],
+       "cevap": 1,
+       "sayfa": "38",
+       "cikmis": "2021 güz vizesi"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "baslik": "Avludaki çınar: Harici fırkaları ve İbâdiyye",
+     "sayfalar": "41-43",
+     "paneller": [
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u3-s2-p1.webp",
+       "sahne": "Medrese avlusunda geniş, yaşlı bir çınar; dallarının hepsi kurumuş ve yapraksız, yalnız bir dalı yemyeşil yapraklı. Defne yeşil dalı işaret ediyor, Nuri Hoca ağacın gövdesine elini koymuş.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Hariciler hadislerin ve lafızların zâhirine bakarak hüküm verdi, durmadan bölündü."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Ana fırkalar: Muhakkime, Ezârika, Necedât, Sufriyye, Beyhesiyye, Acâride, Seâlibe ve İbâdiyye."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Hepsi kurudu; bugün yaşayan tek dal İbâdiyye."
+        }
+       ],
+       "kanca": "Çınar = Harici fırkaları. Kuru dallar = tarihe karışanlar; tek yeşil dal = İbâdiyye, varlığını sürdüren tek Harici fırkası.",
+       "sayfa": "41"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u3-s2-p2.webp",
+       "sahne": "Çınarın en kalın kuru dalı dikenli ve keskin; altında kırık çömlek parçaları. Yanında daha ince iki kuru dal. Defne dikenli daldan çekinerek uzak duruyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "En katı ve en sert olan Nâfi' b. Ezrak'ın Ezârika'sı."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Necde b. Âmir'in Necedât'ı ve Sufriyye de Abbasiler döneminde isyan etti ama Emeviler dönemindeki kadar başarılı olamadı, zamanla silindi."
+        }
+       ],
+       "kanca": "Dikenli dal = Ezârika: 'EZer' gibi en sert fırka (Nâfi' b. Ezrak). Necedât = Necde b. Âmir. Sertlik sırası: Ezârika en katı, Sufriyye ondan ılımlı, İbâdiyye en ılımlı.",
+       "sayfa": "41, 55"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u3-s2-p3.webp",
+       "sahne": "Yeşil dal bir medrese penceresine doğru uzanıyor; pencereden mavi bir deniz, palmiyeler ve yelkenli ahşap bir dhow teknesi görünüyor. Defne pencerenin önünde, dalın yapraklarına dokunuyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Adını kurucusu kabul edilen Abdullah b. İbâd'dan alır. Basra'da doğdu, Hicrî 65 sularında."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Bugün Uman'da, Doğu Afrika'da Zengibar adasında ve Kuzey Afrika'da yaşıyor."
+        }
+       ],
+       "kanca": "Denize uzanan yeşil dal = İbâdiyye: Uman, Zengibar, Kuzey Afrika. 'İbâd' kanca: İBÂDiyye bugün hâlâ İBÂDet eden tek Harici kolu.",
+       "sayfa": "41-42"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u3-s2-p4.webp",
+       "sahne": "Bir sofra bezinin üstünde bir somun ekmek; ekmekten bir lokma eksik ve yanında devrilmiş bir su tası. Defne ekmeği eline almış, Nuri Hoca yanında oturuyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "İbâdiyye'ye göre büyük günah küfürdür ama 'nimet küfrü', yani nankörlük. Kişiyi dinden çıkarmaz."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Tövbe ederse Müslümanlığa döner. Nimet küfründeki Müslümanın canı, malı, ırzı haramdır."
+        }
+       ],
+       "kanca": "Lokması eksik ekmek = nimet küfrü (nankörlük): İbâdiyye'de büyük günah şirk küfrü değil, kişiyi dinden çıkarmaz. Testi kırılmaz, sadece çatlar.",
+       "sayfa": "42"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u3-s2-p5.webp",
+       "sahne": "Medrese avlusunda halka şeklinde dizilmiş minderler ortasında içi çakıl taşlarıyla dolu bakır bir kâse; Defne kâseye bir çakıl bırakıyor, Nuri Hoca başıyla onaylıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "İbâdîler'e göre imam seçimle, yani biatla gelir. İmamın Kureyş'ten olması şartını kesinlikle reddederler."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Soy değil; iman, ilim, zühd ve adalet önemli. Bu yüzden pek çok Arap olmayan Müslüman onlara katıldı."
+        }
+       ],
+       "kanca": "Çakıl kâsesi = seçim: İbâdiyye'de imamet biatla, Kureyş şartı yok. Kur'an'ın mahlûk olması ve şefaatin inkârı Mu'tezile etkisidir; kulların fiilleri konusunda ise Mu'tezile'den ayrılırlar.",
+       "sayfa": "42"
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Varlığını günümüze kadar sürdürebilen tek Harici fırkası hangisidir?",
+       "secenekler": [
+        "Ezârika",
+        "Necedât",
+        "Sufriyye",
+        "İbâdiyye",
+        "Acâride"
+       ],
+       "cevap": 3,
+       "sayfa": "41-42"
+      },
+      {
+       "soru": "Aşağıdakilerden hangisi temel Harici fırkalarından biri değildir?",
+       "secenekler": [
+        "Ezârika",
+        "Harûriyye",
+        "Necedât",
+        "Sufriyye",
+        "İbâdiyye"
+       ],
+       "cevap": 1,
+       "sayfa": "37, 41"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "baslik": "Batı Eyvanı: Mürcie hükmü erteliyor",
+     "sayfalar": "43-46",
+     "paneller": [
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u3-s3-p1.webp",
+       "sahne": "Batı eyvanında ağır, kilitli ve kırmızı mühür mumuyla mühürlenmiş ahşap bir sandık; üstünde bir kum saati. Nuri Hoca sandığın yanında; Defne kum saatini tutuyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "İrcâ' erteleme demek. Mürcie, büyük günah işleyenin hükmünü ahirete, Allah'a bırakır."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Yani sandık burada açılmıyor; hüküm kıyamete kadar mühürlü."
+        }
+       ],
+       "kanca": "Mühürlü sandık + kum saati = ircâ' (tehir, erteleme): mürtekib-i kebîrenin hükmü Allah'a bırakılır.",
+       "sayfa": "43"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u3-s3-p2.webp",
+       "sahne": "Batı eyvanının kemerinde yan yana iki kandil: soldaki parlak yanıyor, camında küçük bir mürekkep lekesi var; sağdaki sönük, dibinde bir avuç altın para duruyor. Defne iki kandil arasında düşünüyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Mürcie'nin ilkesi: 'Tâatın kâfire faydası olmadığı gibi günahın da imana zararı yoktur.'"
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Altın sönük kandili yakmaz; leke de yanan kandili söndürmez."
+        }
+       ],
+       "kanca": "Sönük kandildeki altın = kâfirin tâatı fayda vermez; yanan kandildeki leke = günah imana zarar vermez. Bu cümle görülürse cevap Mürcie'dir.",
+       "sayfa": "45",
+       "cikmis": [
+        {
+         "konu": "'Tâatın kâfire faydası olmadığı gibi günahın da imana zararı yoktur' ilkesi: Mürcie",
+         "sinav": "2021 güz vizesi",
+         "sayfa": "45"
+        },
+        {
+         "konu": "Aynı ilke yine soruldu: Mürcie",
+         "sinav": "2022 güz vizesi",
+         "sayfa": "45"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u3-s3-p3.webp",
+       "sahne": "Medrese avlusunda kaynayıp taşmak üzere olan büyük bir bakır kazan; Defne kazanın altındaki ateşi küçültüp üstüne kapağını örtüyor. Nuri Hoca yanında sakin.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Mürcie, Muâviye'nin başlattığı Hz. Ali'yi lanetleme ve Hz. Osman'ı övme kampanyasına bir tepkiydi."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Tarafsızlar Hz. Osman ve Hz. Ali hakkındaki hükmü Allah'a bıraktı. Mezhep 60-75 (680-694) yılları arasında doğdu."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Hasan b. Muhammed b. el-Hanefiyye'nin Kitâbü'l-İrcâ'ı bu tartışmanın kitabıdır."
+        }
+       ],
+       "kanca": "Kapağı örtülen kazan = Mürcie'nin doğuşu: lanet kampanyasının kaynattığı kavgaya karşı tarafsız kalmak. Tarih: 60-75 (680-694).",
+       "sayfa": "45",
+       "cikmis": [
+        {
+         "konu": "Mürcie'nin ortaya çıkışında etkili olay: Muâviye'nin Ali'yi lanetleme, Osman'ı övme kampanyası",
+         "sinav": "2022 güz vizesi",
+         "sayfa": "45"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u3-s3-p4.webp",
+       "sahne": "Medresenin batı kapısından içeri, keçe çadırlarıyla ve develeriyle bir Türk kervanı giriyor; Nuri Hoca kapıyı ardına kadar açmış, Defne kervanı karşılıyor. Uzakta bozkır.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Mürcie daha çok Horasan ve Mâverâünnehir'de yayıldı."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Kimseyi kolayca dışlamayan kuşatıcı tavrı, Türklerin İslamlaşmasında olumlu bir etki yaptı."
+        }
+       ],
+       "kanca": "Ardına kadar açık kapı = Mürcie'nin kuşatıcılığı: Horasan ve Mâverâünnehir, Türklerin İslamlaşmasına olumlu katkı.",
+       "sayfa": "45, 53",
+       "cikmis": [
+        {
+         "konu": "Mürcie hakkında doğru: Türklerin İslamlaşmasında kuşatıcı, olumlu etkisi",
+         "sinav": "2023 güz vizesi",
+         "sayfa": "53"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u3-s3-p5.webp",
+       "sahne": "Ahşap bir rahle üstünde büyük bir bakır kazan ve hemen yanında, ona değmeyen küçük bir bakır tas; Defne iki kabı ayrı ayrı gösteriyor, Nuri Hoca parmağını kaldırmış uyarıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Ebû Hanîfe'ye göre amel imanın zorunlu parçası değil, iman amelden üstündür. Bu noktada ilk Mürciîler'le aynı."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Ama kendisi 'Mürciî' sıfatını kabul etmedi. Ona Mürciî demek doğru değil."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Hükmü Allah'a bırakan ve ameli önemsizleştiren Mürcie-i Hâlisa ise başka gruptur."
+        }
+       ],
+       "kanca": "Büyük kazan ile ayrı tas = iman ve amel ayrı (Ebû Hanîfe ve Mürcie). SINAVDA tuzak: 'Ebû Hanîfe Mürciî vasfını kabul etmiştir' YANLIŞ.",
+       "sayfa": "45-46",
+       "cikmis": [
+        {
+         "konu": "Ebû Hanîfe ve Mürcie hakkında yanlış: 'Mürciî vasfını kabul etmiştir'",
+         "sinav": "2025 güz vizesi",
+         "sayfa": "45"
+        }
+       ]
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "'Tâatın kâfire faydası olmadığı gibi günahın da imana zararı yoktur' ilkesi hangi mezhebe aittir?",
+       "secenekler": [
+        "Hariciler",
+        "Mu'tezile",
+        "Mürcie",
+        "Kaderiyye",
+        "İbâdiyye"
+       ],
+       "cevap": 2,
+       "sayfa": "45",
+       "cikmis": "2022 güz vizesi"
+      },
+      {
+       "soru": "Mürcie hakkında aşağıdakilerden hangisi doğrudur?",
+       "secenekler": [
+        "Büyük günah işleyeni kâfir sayar.",
+        "Kuşatıcı tavrıyla Türklerin İslamlaşmasında olumlu etkisi olmuştur.",
+        "Kurucusu Vâsıl b. Atâ'dır.",
+        "İnsanın fiillerini kendisinin yarattığını söyler.",
+        "Abbasiler döneminde Mihne'yi başlatmıştır."
+       ],
+       "cevap": 1,
+       "sayfa": "45, 53",
+       "cikmis": "2023 güz vizesi"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "baslik": "Kuzey Eyvanı: Kaderiyye ipleri kesiyor",
+     "sayfalar": "46-47",
+     "paneller": [
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u3-s4-p1.webp",
+       "sahne": "Kuzey eyvanında aydınlatılmış beyaz bir Karagöz perdesi; perdenin arkasında çubuklara bağlı renkli deri gölge oyunu figürleri. Çubukları tutan eller görünmüyor, sadece çubuklar. Defne ve Nuri Hoca perdeyi izliyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Emevîler zulmün sorumluluğunu Allah'a yüklemeye çalıştı: 'Olan her şey kaderdir, itiraz etmeyin.' Buna cebrî ideoloji denir."
+        },
+        {
+         "kim": "Defne",
+         "metin": "İnsan çubuklarla oynatılan gölge figürü gibi mi yani?"
+        }
+       ],
+       "kanca": "Çubuklu gölge figürleri = cebir (Emevîlerin cebrî ideolojisi): insan iradesiz, sorumluluk Allah'a yükleniyor.",
+       "sayfa": "47"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u3-s4-p2.webp",
+       "sahne": "Karagöz perdesinin önünde Defne bir figürün çubuğunu nazikçe ayırmış; figür kendi başına ayakta duruyor. Nuri Hoca elinde kamış kalemle Defne'ye bakıyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Kaderiyye buna karşı çıktı: insan sorumlu olduğu fiillerinde hürdür, onları kendisi yapar. Kaderi bu fiillerde reddettiler."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Bu soruyu ilk açan Ma'bed el-Cühenî; Haccâc onu öldürttü, 80/699. Sonra Hişâm döneminde Geylân ed-Dımeşkî sistemleştirdi."
+        }
+       ],
+       "kanca": "Çubuğu kesilen figür = Kaderiyye: kul fiilinde hür, sorumlu. Ezber: önce MA'BED (ilk soru), sonra GEYLÂN (Dımaşk, Şam). Kaderiyye bir tepkiydi: Emevî cebrine karşı.",
+       "sayfa": "46-47"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u3-s4-p3.webp",
+       "sahne": "Medresenin kuzey eyvanının önünden geçen küçük bir su kanalı, avludaki daha büyük bir kanala akıp karışıyor; büyük kanal güney eyvanına doğru uzanıyor. Defne küçük kanalın kenarında yürüyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Kaderiyye ayrı bir mezhep olarak uzun yaşamadı. Fikirleri Mu'tezile'nin içinde devam etti."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Küçük dere büyük ırmağa karıştı; Mu'tezile'ye bu yüzden Kaderiyye de denmiş."
+        }
+       ],
+       "kanca": "Büyük kanala karışan küçük dere = Kaderiyye'nin Mu'tezile içinde erimesi. Mu'tezile'nin 'adl' esası bu suyun devamıdır.",
+       "sayfa": "47, 53"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u3-s4-p4.webp",
+       "sahne": "Avlunun ortasında üç yöne ayrılan taş döşeli yol; her yolun ucunda farklı bir kapı. Yol ayrımının ortasında tek bir kırmızı minder duruyor. Defne mindere, Nuri Hoca üç kapıya bakıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Aynı soru, üç cevap: Büyük günah işleyen kimdir?"
+        },
+        {
+         "kim": "Defne",
+         "metin": "Hariciler 'kâfir', Mürcie 'mümin, hükmü Allah'a', Mu'tezile 'ikisinin arası: fâsık' der."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Üçüncü kapı güney eyvanına açılıyor."
+        }
+       ],
+       "kanca": "Yol ayrımındaki minder = mürtekib-i kebîre. Üç kapı: Harici = KÜFÜR, Mürcie = ERTELE, Mu'tezile = ARADA. Bu üçlü vizelerde sürekli birbirine karıştırılır.",
+       "sayfa": "40, 43, 52"
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Emevîlerin zulmün sorumluluğunu Allah'a yükleyen cebrî ideolojisine tepki olarak ortaya çıkan ve kulun fiillerinde hür olduğunu savunan fırka hangisidir?",
+       "secenekler": [
+        "Mürcie",
+        "Kaderiyye",
+        "Hariciler",
+        "İbâdiyye",
+        "Necedât"
+       ],
+       "cevap": 1,
+       "sayfa": "47"
+      },
+      {
+       "soru": "Kader konusunu ilk gündeme getiren ve Haccâc tarafından öldürülen kişi kimdir?",
+       "secenekler": [
+        "Geylân ed-Dımeşkî",
+        "Vâsıl b. Atâ",
+        "Ma'bed el-Cühenî",
+        "Amr b. Ubeyd",
+        "Nâfi' b. Ezrak"
+       ],
+       "cevap": 2,
+       "sayfa": "46"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "baslik": "Güney Eyvanı: Mu'tezile ve beş kandil",
+     "sayfalar": "47-53",
+     "paneller": [
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u3-s5-p1.webp",
+       "sahne": "Büyük bir caminin ya da medresenin taş sütunlu iç mekânı; bir sütunun dibinde halka hâlinde dizilmiş boş minderler, bu halkadan uzakta başka bir sütunun dibinde tek başına bir minder. Defne tek minderin yanında, Nuri Hoca halkanın yanında.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Hasan-ı Basrî'nin ders halkasında büyük günah işleyen soruldu. Vâsıl b. Atâ 'O ne mümin ne kâfirdir' dedi ve başka bir sütunun dibine çekildi."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Hasan-ı Basrî 'Vâsıl bizden ayrıldı (i'tezele)' deyince adları Mu'tezile kaldı: ayrılanlar."
+        }
+       ],
+       "kanca": "Halkadan uzak tek minder = Mu'tezile (i'tizâl: ayrılmak). Kurucu: Vâsıl b. Atâ. Bazı rivayetler Amr b. Ubeyd der.",
+       "sayfa": "47-48",
+       "cikmis": [
+        {
+         "konu": "Mu'tezile'nin kurucusu: Vâsıl b. Atâ",
+         "sinav": "2021 güz vizesi",
+         "sayfa": "47"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u3-s5-p2.webp",
+       "sahne": "Güney eyvanının kemerinde bir sıra hâlinde asılı beş bronz kandil, hepsi yanıyor; sırada altıncı bir kanca boş duruyor. Defne parmaklarıyla kandilleri sayıyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Usûl-i hamse: Tevhid, Adl, Va'd ve vaîd, el-Menzile beyne'l-menzileteyn, Emir bi'l-ma'ruf nehy ani'l-münker."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Altıncı kanca boş: İmamet bu beş esasın içinde değildir."
+        }
+       ],
+       "kanca": "Beş kandil = beş esas, kısaltması TAV-ME (Tevhid, Adl, Va'd-vaîd, Menzile, Emir). Boş altıncı kanca = İmamet YOK.",
+       "sayfa": "51-52",
+       "cikmis": [
+        {
+         "konu": "Mu'tezile'nin beş esasından biri değildir: İmamet",
+         "sinav": "2023 güz vizesi",
+         "sayfa": "51"
+        },
+        {
+         "konu": "Yine soruldu: İmamet beş esastan değil",
+         "sinav": "2025 güz vizesi",
+         "sayfa": "51"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u3-s5-p3.webp",
+       "sahne": "İki oda arasındaki ahşap kapı eşiğinde, tam ortada duran tek bir minder; sol odada kapkaranlık, sağ oda aydınlık. Defne eşiğin üstünde duruyor, iki odaya da bakıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "el-Menzile beyne'l-menzileteyn: Büyük günah işleyen ne mümindir ne kâfir. İkisinin arasında bir yerde, fâsıktır."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Tövbe etmeden ölürse ebediyen cehennemde kalır. Vâsıl bu esasla Hariciler ile Mürcie arasında orta yol aradı."
+        }
+       ],
+       "kanca": "Eşikteki minder = iki menzil arasında menzil: büyük günah işleyenin durumu, fâsık. Beş esasın ortaya çıkış sırasına göre ilkidir.",
+       "sayfa": "52",
+       "cikmis": [
+        {
+         "konu": "Menzile beyne'l-menzileteyn ilkesi: büyük günah işleyenin durumuyla ilgilidir",
+         "sinav": "2022 güz vizesi",
+         "sayfa": "52"
+        },
+        {
+         "konu": "Aynı konu yine soruldu",
+         "sinav": "2024 güz vizesi",
+         "sayfa": "52"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u3-s5-p4.webp",
+       "sahne": "Medresenin bir odasının kalın ahşap kapısı zincirle bağlanmış; zincirde üç ağır demir asma kilit, kapının yanındaki çivide tek bir büyük pirinç anahtar asılı. Nuri Hoca anahtara uzanıyor, Defne kilitleri sayıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Me'mûn 218/833'ten itibaren Kur'an'ın mahlûk olduğu görüşünü kadılara ve âlimlere zorla kabul ettirmeye çalıştı."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Mu'tasım ve Vâsık da sürdürdü. Bu baskının adı Mihne. 232/847'de Mütevekkil sona erdirdi."
+        }
+       ],
+       "kanca": "Üç kilit = üç halife: Me'mûn, Mu'tasım, Vâsık (MMV). Tek anahtar = Mütevekkil (232/847). Kilitli kapı = Mihne: 'Kur'an mahlûktur' baskısı.",
+       "sayfa": "49",
+       "cikmis": [
+        {
+         "konu": "Me'mûn, Mu'tasım ve Vâsık dönemlerinde kadılara uygulanan baskı: Mihne",
+         "sinav": "2025 güz vizesi",
+         "sayfa": "49"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u3-s5-p5.webp",
+       "sahne": "Medrese kütüphanesi: ahşap raflarda deri ciltli el yazmaları, bir rahlenin üstünde kapalı kalın bir cilt; iki pencerenin her birinde birer yağ kandili yanıyor. Defne raflar arasında, Nuri Hoca kandillerin yanında.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Mu'tezile Sünnî dünyadan uzaklaştı ama yok olmadı. Zemahşerî'nin el-Keşşâf tefsiriyle düşünceleri sürdü."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "İki kandil iki okul: Basra okulu Vâsıl'la başladı, Bağdat okulu Bişr b. Mu'temir'le. Onlarda akıl hükmün ölçüsüdür."
+        }
+       ],
+       "kanca": "Raflarda süren kitaplar = Mu'tezile silinmedi: Yemen Zeydîliği ve kısmen İmâmiyye içinde sürdü, İbâdiyye de ondan etkilendi. SINAVDA: 'hiçbir mezhebi etkilemeden silindi' YANLIŞ. İki kandil = Basra ve Bağdat okulları.",
+       "sayfa": "42, 49-50",
+       "cikmis": [
+        {
+         "konu": "Mu'tezile hakkında yanlış: 'Hiçbir mezhebi etkilemeden silinmiştir'",
+         "sinav": "2021 güz vizesi",
+         "sayfa": "49"
+        }
+       ]
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Aşağıdakilerden hangisi Mu'tezile'nin beş esasından (usûl-i hamse) biri değildir?",
+       "secenekler": [
+        "Tevhid",
+        "Adl",
+        "İmamet",
+        "Va'd ve vaîd",
+        "el-Menzile beyne'l-menzileteyn"
+       ],
+       "cevap": 2,
+       "sayfa": "51",
+       "cikmis": "2025 güz vizesi"
+      },
+      {
+       "soru": "Me'mûn, Mu'tasım ve Vâsık dönemlerinde Kur'an'ın mahlûk olduğu görüşünü kabul ettirmek için kadı ve âlimlere uygulanan baskıya ne ad verilir?",
+       "secenekler": [
+        "Tahkim",
+        "Mihne",
+        "İrcâ'",
+        "Hurûc",
+        "Teberrî"
+       ],
+       "cevap": 1,
+       "sayfa": "49",
+       "cikmis": "2025 güz vizesi"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
