@@ -179,7 +179,19 @@
        "sayfa": "66",
        "cikmis": "2025 güz vizesi"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/turk-dili-1/cizgi-u3-s1.mp3",
+      "sure": 118.3,
+      "paneller": [
+       0.0,
+       15.31,
+       43.06,
+       64.41,
+       89.88
+      ],
+      "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
+     }
     },
     {
      "id": 2,
@@ -315,7 +327,19 @@
        "sayfa": "72",
        "cikmis": "2023 güz vizesi"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/turk-dili-1/cizgi-u3-s2.mp3",
+      "sure": 90.7,
+      "paneller": [
+       0.0,
+       19.23,
+       36.7,
+       54.85,
+       73.32
+      ],
+      "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
+     }
     },
     {
      "id": 3,
@@ -468,7 +492,19 @@
        "sayfa": "79",
        "cikmis": "2025 güz vizesi"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/turk-dili-1/cizgi-u3-s3.mp3",
+      "sure": 95.2,
+      "paneller": [
+       0.0,
+       19.03,
+       38.26,
+       56.53,
+       79.8
+      ],
+      "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
+     }
     },
     {
      "id": 4,
@@ -611,7 +647,19 @@
        "sayfa": "80",
        "cikmis": "2021 güz vizesi"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/turk-dili-1/cizgi-u3-s4.mp3",
+      "sure": 95.6,
+      "paneller": [
+       0.0,
+       14.87,
+       34.06,
+       57.17,
+       77.16
+      ],
+      "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
+     }
     },
     {
      "id": 5,
@@ -764,7 +812,19 @@
        "sayfa": "85",
        "cikmis": "2024, 2025 güz vizesi"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/turk-dili-1/cizgi-u3-s5.mp3",
+      "sure": 98.5,
+      "paneller": [
+       0.0,
+       17.43,
+       38.14,
+       57.93,
+       78.36
+      ],
+      "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
+     }
     },
     {
      "id": 6,
@@ -917,7 +977,19 @@
        "sayfa": "85",
        "cikmis": "2024, 2025 güz vizesi"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/turk-dili-1/cizgi-u3-s6.mp3",
+      "sure": 104.0,
+      "paneller": [
+       0.0,
+       22.07,
+       41.26,
+       59.85,
+       83.72
+      ],
+      "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
+     }
     }
    ]
   }
