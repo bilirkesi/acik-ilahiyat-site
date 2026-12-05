@@ -17,6 +17,41 @@
    "baslik": "Ses Bilgisi: Ses Mahallesi",
    "sayfalar": "66-86",
    "hafizaEvi": "Ses Mahallesi: cumbalı ahşap konakları, çeşmesi, camisi, çarşısı ve istasyonu olan eski bir Türk mahallesi. Duraklar ünitenin sırasıdır: konak kapısı (ünlü ve ünsüzlerin kimliği), Uyum Sokağı (ses uyumları), çarşının Dar Geçidi (ünlü daralması ve düşmesi), İstasyon (birleşme, türeme, yuvarlaklaşma, ön damaksıllaşma), Davulcu Meydanı (ötümlüleşme, ötümsüzleşme, süreklileşme), İkizler Evi (göçüşme, ikizleşme, tekleşme, benzeşme). Her olay mahallede bir sahnedir: geçit daraltır, top düşer, vagon birleşir, Ramazan davulu güm güm eder.",
+   "harita": {
+    "gorsel": "assets/turk-dili-1/cizgi/u3-harita.webp",
+    "duraklar": [
+     {
+      "serit": 1,
+      "x": 81,
+      "y": 87
+     },
+     {
+      "serit": 2,
+      "x": 29,
+      "y": 66
+     },
+     {
+      "serit": 3,
+      "x": 50.5,
+      "y": 52
+     },
+     {
+      "serit": 4,
+      "x": 26,
+      "y": 34
+     },
+     {
+      "serit": 5,
+      "x": 63,
+      "y": 25
+     },
+     {
+      "serit": 6,
+      "x": 27,
+      "y": 14
+     }
+    ]
+   },
    "seritler": [
     {
      "id": 1,

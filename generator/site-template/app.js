@@ -8113,6 +8113,9 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     return `${crumbs}Çizgi roman: Ünite ${u.unite}</p>
       <p class="eyebrow">${esc(c.subject)} · Ünite ${u.unite}</p><h1>${esc(u.baslik)}</h1>
       <p class="lead muted">${esc(u.hafizaEvi)}</p>
+      ${u.harita ? `<figure class="cz-map"><div class="cz-map-box"><img src="${esc(u.harita.gorsel)}" alt="Hafıza yolu haritası: ${esc(u.hafizaEvi)}" width="768" height="1029" decoding="async">
+        ${u.harita.duraklar.map((h) => { const s = u.seritler.find((x) => x.id === h.serit); return s ? `<a class="cz-pin" href="#s${s.id}" data-cz-jump="s${s.id}" style="left:${h.x}%;top:${h.y}%" title="Şerit ${s.id}: ${esc(s.baslik)}"><span>${s.id}</span></a>` : ""; }).join("")}</div>
+        <figcaption class="muted small">Hafıza yolu: duraklar ünite sırasıdır. Bir durağa dokun, o şeride git.${u.harita.duraklar.length ? " " + u.harita.duraklar.map((h) => { const s = u.seritler.find((x) => x.id === h.serit); return s ? `<b>${s.id}</b> ${esc(s.baslik.split(":")[0])}` : ""; }).join(" · ") : ""}</figcaption></figure>` : ""}
       <p class="muted small">${d.karakterler.map((k) => `<b>${esc(k.ad)}</b>: ${esc(k.tanim)}`).join(" ")} ${esc(d.not)}</p>
       <nav class="chip-row filter-row" aria-label="Şeritler">${u.seritler.map((s) => `<a class="chip" href="#s${s.id}" data-cz-jump="s${s.id}">Şerit ${s.id}</a>`).join("")}</nav>
       <p class="muted small" data-cz-score>Şerit sonu soruları: ${solved}/${total} doğru.</p>

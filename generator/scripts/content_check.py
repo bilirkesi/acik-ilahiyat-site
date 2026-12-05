@@ -145,9 +145,17 @@ def semantic_chapters(label: str, items: list, n_chapters: int) -> list[str]:
 
 
 def semantic_cizgi(root: Path, rel: str, data: dict) -> list[str]:
-    """Çizgi roman: cevap seçeneklerin içinde, panel görseli ve şerit kaydı site/ altında var."""
+    """Çizgi roman: cevap seçeneklerin içinde, panel/harita görseli ve şerit kaydı site/ altında var, harita durakları var olan şeritler."""
     out = []
     for u in data.get("uniteler") or []:
+        h = u.get("harita")
+        if isinstance(h, dict):
+            if isinstance(h.get("gorsel"), str) and not (root / "site" / h["gorsel"]).exists():
+                out.append(f"{rel}: harita görseli yok: site/{h['gorsel']}")
+            ids = {s.get("id") for s in u.get("seritler") or []}
+            for d in h.get("duraklar") or []:
+                if d.get("serit") not in ids:
+                    out.append(f"{rel}: ünite {u.get('unite')} haritasında olmayan şerit: {d.get('serit')}")
         for s in u.get("seritler") or []:
             for i, q in enumerate(s.get("sorular") or []):
                 if isinstance(q.get("cevap"), int) and not 0 <= q["cevap"] < len(q.get("secenekler") or []):

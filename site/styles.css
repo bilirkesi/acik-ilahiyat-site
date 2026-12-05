@@ -1597,3 +1597,9 @@ p, li, dd, blockquote, figcaption { text-wrap: pretty; }
 .cz-game { margin: 1rem 0 1.5rem; }
 .cz-game-img { display: block; width: min(100%, 340px); height: auto; aspect-ratio: 768 / 1029; border: 2px solid var(--ink); border-radius: 6px; margin: .5rem 0 .75rem; background: var(--surface-3); }
 .cz-panel.cz-now { outline: 3px solid var(--gold); outline-offset: 3px; }
+.cz-map { margin: 1rem 0 1.5rem; max-width: 420px; }
+.cz-map-box { position: relative; }
+.cz-map img { display: block; width: 100%; height: auto; aspect-ratio: 768 / 1029; border: 2px solid var(--ink); border-radius: 6px; background: var(--surface-3); }
+.cz-pin { position: absolute; transform: translate(-50%, -50%); width: 2.4rem; height: 2.4rem; border-radius: 50%; background: var(--gold); color: var(--ink); border: 2px solid var(--ink); display: grid; place-items: center; font-weight: 700; text-decoration: none; box-shadow: 0 2px 6px rgb(0 0 0 / .35); }
+.cz-pin:focus-visible, .cz-pin:hover { outline: 3px solid var(--ink); outline-offset: 2px; }
+.cz-map figcaption { margin-top: .5rem; }
