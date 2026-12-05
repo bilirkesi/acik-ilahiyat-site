@@ -2792,6 +2792,38 @@
     synth.speak(u);
   }
 
+  // ---- kaydırarak değerlendirme (flash kartlar) -------------------------------------
+  // modern-web-guidance "swipe-to-remove": kart, üç sütunlu yatay bir scroll-snap izinin ortasındadır
+  // (sol boşluk | kart | sağ boşluk). Kaydırma tarayıcının kendi kaydırmasıdır (jest kütüphanesi yok);
+  // kartın izde görünen payı %40'ın altına inince (yarıyı geçen kart bırakılınca zaten boşluğa oturur) IntersectionObserver karar verir. Sağa = İyi,
+  // sola = Bilemedim. Düğmeler ve 1-4 tuşları aynen kalır: kaydırma yalnızca kısayoldur.
+  const SWIPE_HINT = `<p class="sw-hint" aria-hidden="true">Kartı kaydır: sağa <b>İyi</b>, sola <b>Bilemedim</b></p>`;
+  function swipeRate(track, onSwipe) {
+    const off = () => {};
+    if (!track || !("IntersectionObserver" in window)) return off;
+    const content = track.querySelector(".sw-content");
+    track.classList.add("on");
+    const w = track.clientWidth;
+    if (!content || !w) { track.classList.remove("on"); return off; }
+    track.scrollLeft = w; // ortadaki karta otur (scroll-initial-target her tarayıcıda yok)
+    let done = false;
+    const io = new IntersectionObserver((entries) => {
+      const e = entries[entries.length - 1];
+      if (done || !e.rootBounds) return;
+      const dx = e.boundingClientRect.x - e.rootBounds.x;
+      if (e.intersectionRatio < 0.4 && Math.abs(dx) > w / 2) {
+        done = true;
+        io.disconnect();
+        onSwipe(dx > 0 ? "right" : "left");
+        return;
+      }
+      track.classList.toggle("hot", e.intersectionRatio < 0.85);
+      if (Math.abs(dx) > 1) track.dataset.dir = dx > 0 ? "right" : "left";
+    }, { root: track, threshold: [0.4, 0.85] });
+    io.observe(content);
+    return () => { done = true; io.disconnect(); };
+  }
+
   function runKavram(root) {
     const decks = conceptDecks();
     const slug = root.dataset.course, n = +root.dataset.n;
@@ -2837,20 +2869,23 @@
           <div class="hud-item"><span class="hud-k">Bitti</span><span class="hud-v">${tally.done}</span></div>
           <div class="hud-bar" aria-hidden="true"><i style="width:${Math.min(100, (tally.done / (tally.done + left)) * 100)}%"></i></div>
         </div>
-        <div class="k-flash${reverse ? " rev" : ""}">
+        <div class="sw-track" data-r="İyi" data-l="Bilemedim"><div class="k-flash sw-content${reverse ? " rev" : ""}">
           <p class="review-src"><span class="chip">${esc(bySlug[k.slug].subject)}</span> <span>${k.n}. bölüm</span>${card ? "" : ` <span class="badge none">Yeni</span>`}</p>
           <p class="k-q">${txt(front)}${speak ? ` <button class="lp-btn k-say" type="button" data-say-k="f" aria-label="Sesli oku">🔊</button>` : ""}</p>
           <div class="k-a" hidden><p>${txt(back)}${speak ? ` <button class="lp-btn k-say" type="button" data-say-k="b" aria-label="Sesli oku">🔊</button>` : ""}</p></div>
           <div class="btn-row game-actions" id="k-actions"><button class="btn" type="button" id="k-show">${reverse ? "Kavramı göster" : "Tanımı göster"}</button></div>
-        </div>`;
+        </div></div>`;
       root.querySelectorAll("[data-say-k]").forEach((b) => (b.onclick = () => kSpeak(b.dataset.sayK === "f" ? front : back, k.slug)));
       const actions = root.querySelector("#k-actions");
       const show = () => {
         root.querySelector(".k-a").hidden = false;
         const grades = [[1, "Bilemedim"], [2, "Zor"], [3, "İyi"], [4, "Kolay"]];
         actions.innerHTML = `<p class="rate-q">Ne kadar iyi hatırladın?</p>
-          <div class="rate-row">${grades.map(([g, label]) => `<button class="btn${g === 3 ? "" : " ghost"} rate" type="button" data-g="${g}"><span>${label}</span><small>${fmtInterval(card || {}, g)}</small></button>`).join("")}</div>`;
+          <div class="rate-row">${grades.map(([g, label]) => `<button class="btn${g === 3 ? "" : " ghost"} rate" type="button" data-g="${g}"><span>${label}</span><small>${fmtInterval(card || {}, g)}</small></button>`).join("")}</div>
+          ${SWIPE_HINT}`;
+        let unswipe = () => {};
         const rate = (g) => {
+          unswipe();
           const now = Date.now();
           const key = dayKey(now), wasActive = isActive(key);
           const nc = fsrsNext(card, g, now);
@@ -2866,8 +2901,11 @@
         actions.querySelectorAll("[data-g]").forEach((b) => (b.onclick = () => rate(+b.dataset.g)));
         actions.querySelector('[data-g="3"]').focus();
         setKeys((e) => { const g = +e.key; if (g >= 1 && g <= 4) { e.preventDefault(); rate(g); } });
+        unswipe = swipeRate(root.querySelector(".sw-track"), (dir) => rate(dir === "right" ? 3 : 1));
       };
       root.querySelector("#k-show").onclick = show;
+      // Telefonda tek elle: kartın önyüzüne dokunmak da cevabı açar (🔊 düğmesi hariç).
+      root.querySelector(".k-q").onclick = (e) => { if (!e.target.closest("button") && root.querySelector(".k-a").hidden) show(); };
       root.querySelector("#k-show").focus();
       setKeys((e) => { if ((e.key === " " || e.key === "Enter") && e.target.tagName !== "A") { e.preventDefault(); show(); } });
     }
@@ -5161,7 +5199,7 @@
   }
 
   // Sıradaki kelime: sınav kapsamındakiler önce, sonra en eski tekrar; kapsam listesi de döner (sayaç için).
-  function glossNext(due, slug) {
+  function glossPick(due, slug) {
     const planned = due.filter((x) => glossInPlan(slug, x.ch));
     const cur = due.slice().sort((a, b) => (planned.includes(b) ? 1 : 0) - (planned.includes(a) ? 1 : 0)
       || (a.due || 0) - (b.due || 0) || (a.t || 0) - (b.t || 0))[0];
@@ -5183,9 +5221,9 @@
         <div class="btn-row"><a class="btn ghost" href="#/course/${c.slug}/chapter/1">İlk bölüme git</a></div></div>`;
     }
     const now = Date.now();
-    const { planned, cur } = glossNext(due, c.slug);
+    const { planned, cur } = glossPick(due, c.slug);
     const boxes = GLOSS_STEPS.map((_, i) => deck.filter((x) => (x.box || 0) === i).length);
-    const card = cur ? `<section class="gl-card" data-gl-w="${esc(cur.w)}">
+    const card = cur ? `<div class="sw-track sw-gl" data-r="İyi" data-l="Bilmiyorum"><section class="gl-card sw-content" data-gl-w="${esc(cur.w)}">
         <p class="gl-kicker">${due.length} kelime sırada${planned.length ? ` · ${planned.length} tanesi sınav kapsamında` : ""}</p>
         <p class="gl-front" lang="${c.language || "tr"}">${esc(cur.w)}</p>
         ${cur.src ? `<p class="muted small">${cur.src}. bölümden</p>` : ""}
@@ -5199,9 +5237,10 @@
             <button type="button" class="btn" data-gl-rate="good">İyi</button>
             <button type="button" class="btn ghost" data-gl-rate="easy">Kolay</button>
           </div>
+          ${SWIPE_HINT.replace("Bilemedim", "Bilmiyorum")}
         </div>
         <div class="btn-row gl-start"><button type="button" class="btn" data-gl-show>Anlamı göster</button></div>
-      </section>` : `<section class="desk-card"><h3>Bugünlük bitti</h3><p class="muted">Tekrarı gelmiş kelime yok. Yeni kelime ekleyebilir ya da okumaya dönebilirsin.</p></section>`;
+      </section></div>` : `<section class="desk-card"><h3>Bugünlük bitti</h3><p class="muted">Tekrarı gelmiş kelime yok. Yeni kelime ekleyebilir ya da okumaya dönebilirsin.</p></section>`;
     const rows = deck.slice().sort((a, b) => (a.box || 0) - (b.box || 0) || (a.due || 0) - (b.due || 0)).map((x) => {
       const when = (x.due || 0) <= now ? "şimdi" : fmtDay(dayKey(x.due));
       return `<li class="gl-row">
@@ -5237,11 +5276,14 @@
     if (card) {
       const w = card.dataset.glW;
       const show = card.querySelector("[data-gl-show]");
+      let unswipe = () => {};
       if (show) show.onclick = () => {
         card.querySelector(".gl-reveal").hidden = false;
         card.querySelector(".gl-start").hidden = true;
+        unswipe = swipeRate(card.closest(".sw-track"), (dir) => card.querySelector(`[data-gl-rate="${dir === "right" ? "good" : "again"}"]`).click());
       };
       card.querySelectorAll("[data-gl-rate]").forEach((b) => (b.onclick = () => {
+        unswipe();
         const item = glossDeck(c.slug).find((x) => GLOSS_KEY(x.w) === GLOSS_KEY(w));
         if (item) {
           glossNext(item, b.dataset.glRate);

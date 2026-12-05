@@ -1538,3 +1538,33 @@ p, li, dd, blockquote, figcaption { text-wrap: pretty; }
 @media print {
   .hf-dict > li, .ok-p { content-visibility: visible; }
 }
+
+/* Kaydırarak değerlendirme (kavram ve sözlük kartları; modern-web-guidance swipe-to-remove).
+   İz, JS kartı açıp .on ekleyene kadar düz bir kutudur; sonra üç sütunlu yatay scroll-snap olur. */
+.sw-gl { max-width: 620px; margin: 1.2rem 0; }
+.sw-gl > .gl-card { margin: 0; max-width: none; }
+.sw-track.on {
+  display: grid;
+  grid-template-columns: 100% 100% 100%;
+  overflow: scroll clip;
+  overscroll-behavior-x: none;
+  scrollbar-width: none;
+  scroll-snap-type: x mandatory;
+}
+.sw-track.on::-webkit-scrollbar { display: none; }
+.sw-track.on::before, .sw-track.on::after {
+  display: flex; align-items: center; padding: 0 1.4rem;
+  font: 600 1.05rem var(--sans); color: var(--paper);
+  scroll-snap-align: start;
+}
+/* Sağa kaydırınca soldaki boşluk (İyi), sola kaydırınca sağdaki (Bilemedim) görünür; yazı karta yakın kenarda. */
+.sw-track.on::before { content: "✓ " attr(data-r); justify-content: flex-end; background: var(--ok); }
+.sw-track.on::after { content: "↺ " attr(data-l); justify-content: flex-start; background: var(--bad); }
+.sw-track.on > .sw-content { scroll-snap-align: start; margin: 0; position: relative; z-index: 1; }
+.sw-track.hot::before, .sw-track.hot::after { transition: font-size .15s ease; font-size: 1.25rem; }
+.sw-track:focus-visible > .sw-content { outline: 2px solid var(--gold); outline-offset: -2px; }
+.sw-hint { display: none; width: 100%; margin: .5rem 0 0; font-size: .82rem; color: var(--muted); text-align: center; }
+@media (pointer: coarse) { .sw-hint { display: block; } }
+@media (prefers-reduced-motion: reduce) { .sw-track.hot::before, .sw-track.hot::after { transition: none; } }
+@media (forced-colors: active) { .sw-track.on::before, .sw-track.on::after { forced-color-adjust: none; background: Canvas; color: CanvasText; border: 2px solid CanvasText; } }
+@media print { .sw-hint { display: none !important; } .sw-track.on { display: block; overflow: visible; } .sw-track.on::before, .sw-track.on::after { display: none; } }
