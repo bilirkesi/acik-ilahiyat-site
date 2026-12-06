@@ -42,3 +42,34 @@ window.czByTitle = async (pairs) => {
   }
   return out;
 };
+// Izgara sanal kaydırmalıdır (cdk-virtual-scrollable): ekranda olmayan kart DOM'da yoktur.
+// czByTitle2 kartı bulana kadar ızgarayı yukarıdan aşağı kaydırır; çok görselli projede bunu kullan.
+window.czScroller = () => {
+  const b = [...document.querySelectorAll('button')].find(b => b.textContent.trim().startsWith('image'));
+  let e = b;
+  while (e && !(e.scrollHeight > e.clientHeight + 50 && getComputedStyle(e).overflowY != 'visible')) e = e.parentElement;
+  return e || document.scrollingElement;
+};
+window.czSeek = async (title) => {
+  const sleep = ms => new Promise(r => setTimeout(r, ms));
+  for (let w = 0; w < 6 && !czTile(title); w++) await sleep(500);
+  if (czTile(title)) return czTile(title);
+  const s = czScroller(); s.scrollTop = 0; await sleep(800);
+  for (let i = 0; i < 40; i++) {
+    if (czTile(title)) return czTile(title);
+    s.scrollTop += s.clientHeight * 0.6; await sleep(700);
+  }
+  return null;
+};
+window.czByTitle2 = async (pairs) => {
+  const sleep = ms => new Promise(r => setTimeout(r, ms));
+  const out = [];
+  for (const [t, n] of pairs) {
+    const img = await czSeek(t);
+    if (!img) { out.push([n, 'no tile']); continue; }
+    img.scrollIntoView(); await sleep(300); img.click();
+    out.push(await czSaveBig(n));
+    history.back(); await sleep(3000);
+  }
+  return out;
+};
