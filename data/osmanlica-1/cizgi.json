@@ -1,0 +1,536 @@
+{
+ "kaynak": "OSMANLI TÜRKÇESİ I, Anadolu Üniversitesi AÖF ders kitabı, 1. Bölüm: Osmanlı Türkçesi Alfabesi (s. 2-16)",
+ "not": "Senaryo kitapla karşılaştırıldı; her balon ve kancanın yanında kitap sayfası var. Çıkmış konular 2021-2025 güz vizelerinden seçildi. Görseller Google Flow ile üretildi; panellerde yazı ve harf yoktur, Osmanlıca harfler balonlarda HTML olarak gösterilir. Defne ve Nuri Hoca kurgusal anlatıcılardır.",
+ "karakterler": [
+  {
+   "ad": "Defne",
+   "tanim": "30'lu yaşlarda kurgusal bir AÖF öğrencisi; omuz hizasında koyu kahve saç, bordo atkı, hardal rengi hırka, elinde spiralli not defteri."
+  },
+  {
+   "ad": "Nuri Hoca",
+   "tanim": "kurgusal yaşlı arşivci; beyaz kısa bıyık, yuvarlak gözlük, gri yelek, belinde büyük pirinç anahtar destesi."
+  }
+ ],
+ "uniteler": [
+  {
+   "unite": 1,
+   "baslik": "Harf Çarşısı: Osmanlı Türkçesi Alfabesi",
+   "sayfalar": "2-16",
+   "hafizaEvi": "Harf Çarşısı: üç kemerli girişi, arastası, kuyumcusu, bakırcısı, simitçisi ve hattatı olan eski bir Osmanlı çarşısı. Her dükkân bir harf grubu ya da işarettir; harfin biçimi bir nesneye bağlanır (be-pe-te-se = susamlı kayık çörekler, med = elif sütununun tepesindeki uzun şerit, cezm = kavanoz kapağı, şedde = tek basışta iki desen çıkaran mühür). Bitişmeyen sekiz harf, sol yanı boş sekiz dükkândır.",
+   "harita": {
+    "gorsel": "assets/osmanlica-1/cizgi/u1-harita.webp",
+    "duraklar": [
+     {
+      "serit": 1,
+      "x": 50,
+      "y": 88
+     },
+     {
+      "serit": 2,
+      "x": 73,
+      "y": 66
+     },
+     {
+      "serit": 3,
+      "x": 40,
+      "y": 36
+     },
+     {
+      "serit": 4,
+      "x": 76,
+      "y": 44
+     }
+    ]
+   },
+   "seritler": [
+    {
+     "id": 1,
+     "baslik": "Çarşı kapısı: Osmanlı Türkçesi ve alfabe",
+     "sayfalar": "3",
+     "paneller": [
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u1-s1-p1.webp",
+       "sahne": "Eski bir Osmanlı çarşısının girişinde yan yana üç taş kemer: soldaki sade ve eski, ortadaki en büyük ve süslü, sağdaki daha yeni ve sade. Nuri Hoca anahtar destesiyle ortadaki kemeri gösteriyor, Defne not defteriyle yanında.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Osmanlı Türkçesi ayrı bir dil değil; Osmanlı zamanında yazılan ve konuşulan Türkçedir. Bu çarşıya üç kemerden girilir."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Eski Anadolu Türkçesi 13. yüzyıldan İstanbul'un fethine; Klâsik Osmanlı Türkçesi 15. yüzyıl ortasından 19. yüzyıla; Yeni Osmanlı Türkçesi Tanzimat'tan 1908'e."
+        }
+       ],
+       "kanca": "Üç kemer = üç dönem. En büyük ve süslü orta kemer = Klâsik Osmanlı Türkçesi (15. yy ortası-19. yy). Sonuncusu Yeni Osmanlı Türkçesi (Tanzimat-1908); ondan sonrası Yeni Türkiye Türkçesi.",
+       "sayfa": "3",
+       "cikmis": [
+        {
+         "konu": "XV. yüzyıl ortasından XIX. yüzyıla kadarki dönem: Klâsik Osmanlı Türkçesi",
+         "sinav": "2021 güz vizesi",
+         "sayfa": "3"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u1-s1-p2.webp",
+       "sahne": "Çarşının içinde uzun bir sıra hâlinde birbirinin aynı yirmi sekiz küçük ahşap dükkân; sıranın sonunda üstü İran halılarıyla süslü üç farklı dükkân: birinde deri pabuçlar, birinde mavi çiniler, birinde çiy damlalı güller. Defne üç farklı dükkâna bakıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Alfabenin temeli 28 harfli Arap alfabesi. İranlılar üç harf ekledi: pe پ, çe چ, je ژ."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Pabuççu pe, çinici çe, jâle yani çiy damlası je. Halılı üç dükkân!"
+        }
+       ],
+       "kanca": "Yirmi sekiz aynı dükkân = 28 harfli Arap alfabesi. Halılı üç dükkân = İranlıların eklediği pe (pabuç), çe (çini), je (jâle). SINAVDA: 'Arap alfabesinde bulunmayan harf' sorulursa cevap bu üçünden biridir.",
+       "sayfa": "3",
+       "cikmis": [
+        {
+         "konu": "Arap alfabesinde bulunmayan harf: je ژ",
+         "sinav": "2022 güz vizesi",
+         "sayfa": "3"
+        },
+        {
+         "konu": "İranlıların eklediği harf: pe پ",
+         "sinav": "2021 güz vizesi",
+         "sayfa": "3"
+        },
+        {
+         "konu": "Arap alfabesinde bulunmayan harf yine soruldu: je ژ",
+         "sinav": "2025 güz vizesi",
+         "sayfa": "3"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u1-s1-p3.webp",
+       "sahne": "Çarşının köşesinde bir demirci dükkânı: örsün üstünde yeni dövülmüş iki ayrı demir kanca ve iç içe geçmiş iki halka biçiminde bir zincir; çırağın yerinde Defne meraklı, Nuri Hoca örsün yanında.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Türkler de eksikleri tamamladı: genizden gelen ñ için kâf-ı nûnî ڭ, ince sesli kelimelerdeki yumuşak g için kâf-ı fârisî گ."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Bir de lam ile elifin birleşmesinden doğan lamelif لا. İç içe geçmiş iki halka gibi."
+        }
+       ],
+       "kanca": "Demircide dövülen yeni kancalar = sonradan eklenen harfler: kâf-ı nûnî ڭ (ñ, sağır kef), kâf-ı fârisî گ (gef). İç içe iki halka = lamelif لا (lam + elif). Yardımcı harfler: hemze ء, yuvarlak te ة, ha-i resmiye.",
+       "sayfa": "3-4"
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Osmanlı Türkçesinin XV. yüzyılın ortasından XIX. yüzyıla kadar devam eden dönemine ne ad verilir?",
+       "secenekler": [
+        "Eski Anadolu Türkçesi",
+        "Klâsik Osmanlı Türkçesi",
+        "Yeni Osmanlı Türkçesi",
+        "Yeni Türkiye Türkçesi",
+        "Batı Oğuzcası"
+       ],
+       "cevap": 1,
+       "sayfa": "3",
+       "cikmis": "2021 güz vizesi"
+      },
+      {
+       "soru": "Aşağıdaki harflerden hangisi İranlılar tarafından Arap alfabesine ilave edilmiştir?",
+       "secenekler": [
+        "ح (ha)",
+        "ق (kaf)",
+        "پ (pe)",
+        "ش (şın)",
+        "غ (gayın)"
+       ],
+       "cevap": 2,
+       "sayfa": "3",
+       "cikmis": "2021 güz vizesi"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "baslik": "Kuyumcu Çarşısı: harekeler ve işaretler",
+     "sayfalar": "4-6",
+     "paneller": [
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u1-s2-p1.webp",
+       "sahne": "Kuyumcu dükkânında kadife bir tepside üç küçük altın süs: biri eğik bir çizgi gibi tepsideki bir çubuğun üstünde, biri küçük kıvrık bir kanca gibi yine üstte, biri eğik bir çizgi gibi çubuğun altında. Kuyumcu tezgâhında Nuri Hoca büyüteçle bakıyor, Defne eğilmiş.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Kısa ünlüler yazılmaz; doğru okunsun diye hareke konur. Üstün harfin üstüne konur, a/e okutur. Ötre de üstte durur, o/ö/u/ü okutur."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Esre ise harfin altına konur ve ı/i okutur. Eşiğin altındaki süs!"
+        }
+       ],
+       "kanca": "Üç süs = üç hareke. Üstün (fetha) üstte = a/e; ötre (damme) üstte, küçük kıvrım = o/ö/u/ü; esre (kesre) ALTTA = ı/i. Kanca: ESre = ESik altı.",
+       "sayfa": "4",
+       "cikmis": [
+        {
+         "konu": "Harfin altına konan hareke: esre",
+         "sinav": "2021 güz vizesi",
+         "sayfa": "4"
+        },
+        {
+         "konu": "Esre harfin altına konur ve ı/i okutur",
+         "sinav": "2022 güz vizesi",
+         "sayfa": "4"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u1-s2-p2.webp",
+       "sahne": "Kuyumcu tezgâhında her biri çift taşlı üç küpe: üstünde iki eğik çizgi olan, altında iki eğik çizgi olan ve üstünde iki küçük kıvrım olan. Defne üstünde çift çizgi olan küpeyi kaldırmış; yanında ince uzun bir altın çubuk duruyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Hareke çift yazılırsa tenvin olur. Üstünlü tenvin sona -an/-en, esreli tenvin -ın/-in, ötreli tenvin -un/-ün okutur."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Üstünlü tenvinde kelimenin sonuna tenvin elifi gelir: sâlim, sâlimen olur. Umûmen, haricen gibi."
+        }
+       ],
+       "kanca": "Çift taşlı küpe = tenvin. Üstünlü tenvinin yanındaki uzun altın çubuk = tenvin elifi (sâlimen, umûmen). Esreli tenvin = -ın/-in.",
+       "sayfa": "4",
+       "cikmis": [
+        {
+         "konu": "Son harfi 'ın-in' okutan işaret: esreli tenvin",
+         "sinav": "2023 güz vizesi",
+         "sayfa": "4"
+        },
+        {
+         "konu": "Aynı soru: esreli tenvin",
+         "sinav": "2025 güz vizesi",
+         "sayfa": "4"
+        },
+        {
+         "konu": "sâlim + üstünlü tenvin = sâlimen",
+         "sinav": "2022 güz vizesi",
+         "sayfa": "4"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u1-s2-p3.webp",
+       "sahne": "Çarşının girişinde ince uzun, dimdik bir mermer sütun; sütunun tepesine dalgalı, uzun bir ipek şerit asılmış ve rüzgârda yatay uzanıyor. Defne sütunun dibinde ağzını açıp uzun bir ses çıkarıyor gibi, Nuri Hoca gülümsüyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Med elif harfinin üstüne konur ve uzun â sesi verir: âmir, âkil."
+        },
+        {
+         "kim": "Defne",
+         "metin": "İlk sesi a olan Türkçe kelimelerde de elifin üstüne med konur: at, âş, âk."
+        }
+       ],
+       "kanca": "Dimdik sütun = elif; tepesindeki uzun şerit = med: 'aaaa' diye uzatır (â). İlk sesi a olan Türkçe kelimenin başındaki elif de med alır.",
+       "sayfa": "5",
+       "cikmis": [
+        {
+         "konu": "Med işareti: elifin üstüne konup uzun â okutur",
+         "sinav": "2021 güz vizesi",
+         "sayfa": "5"
+        },
+        {
+         "konu": "İlk sesi a olan Türkçe kelimelerde elifin üstündeki işaret: med",
+         "sinav": "2022 güz vizesi",
+         "sayfa": "5"
+        },
+        {
+         "konu": "Med işaretinin görevi",
+         "sinav": "2023 güz vizesi",
+         "sayfa": "5"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u1-s2-p4.webp",
+       "sahne": "Bakır ustası tezgâhında üç dişli küçük bir mühür, bir hamur parçasına bir kez bastırılmış ve hamurda yan yana iki aynı desen çıkmış. Defne iki deseni gösteriyor, Nuri Hoca mührü tutuyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Şedde, yan yana gelen aynı ünsüz tek yazılıp iki okunsun diye konur. Tek basış, çift desen."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Cennet, millet, şiddet, Mekke, şirret! Türkçe kelimelerde ise genellikle harf iki kez yazılır: elli, belli."
+        }
+       ],
+       "kanca": "Üç dişli mühür = şedde (ّ): bir harf yazılır, iki okunur. Arapça kelimelerde: cennet, millet, şiddet, Mekke, şirret. 'külfet' ve 'nedamet'te şedde yok.",
+       "sayfa": "5-6",
+       "cikmis": [
+        {
+         "konu": "Arap harfli yazımında şedde kullanılan kelime: Mekke",
+         "sinav": "2021 güz vizesi",
+         "sayfa": "6"
+        },
+        {
+         "konu": "Şedde olanlar: millet ve şiddet",
+         "sinav": "2022 güz vizesi",
+         "sayfa": "6"
+        },
+        {
+         "konu": "Hem şedde hem cezm kullanılan: şirret",
+         "sinav": "2024 güz vizesi",
+         "sayfa": "6"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u1-s2-p5.webp",
+       "sahne": "Baharatçı dükkânında açık ağızlı bakır kavanozlar; Defne bir kavanozun ağzına küçük yuvarlak bir bakır kapak kapatıyor, yanındaki kavanozlar açık. Nuri Hoca başıyla onaylıyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Cezm, yani sükûn, harfin üstüne konur ve harfi ünlüsüz okutur. Kapalı heceyi kapatan kapak!"
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Bir, terk, kibr. Millet kelimesinde sıra: esre, şedde, cezm. Âmir'de: med, esre, cezm."
+        }
+       ],
+       "kanca": "Yuvarlak kapak = cezm (sükûn): ünsüz okutur, heceyi kapatır. Sıralı okuma: mil-let = esre-şedde-cezm; â-mir = med-esre-cezm.",
+       "sayfa": "5",
+       "cikmis": [
+        {
+         "konu": "Harfin üstüne konup ünsüz okutan işaret: cezm",
+         "sinav": "2024 güz vizesi",
+         "sayfa": "5"
+        },
+        {
+         "konu": "'âmir' harekeleri: med-esre-cezm",
+         "sinav": "2024 güz vizesi",
+         "sayfa": "5"
+        },
+        {
+         "konu": "'millet' harekeleri: esre-şedde-cezm",
+         "sinav": "2025 güz vizesi",
+         "sayfa": "5"
+        }
+       ]
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Kelimenin son harfini 'ın-in' sesleri ile okutan işaret hangisidir?",
+       "secenekler": [
+        "Üstünlü tenvin",
+        "Ötreli tenvin",
+        "Esreli tenvin",
+        "Şedde",
+        "Med"
+       ],
+       "cevap": 2,
+       "sayfa": "4",
+       "cikmis": "2025 güz vizesi"
+      },
+      {
+       "soru": "Arap harfli yazımında millet (ملّت) kelimesindeki işaretler sırasıyla hangisidir?",
+       "secenekler": [
+        "tenvin-ötre-cezm",
+        "üstün-esre-med",
+        "esre-şedde-cezm",
+        "esre-cezm-şedde",
+        "med-ötre-üstün"
+       ],
+       "cevap": 2,
+       "sayfa": "5-6",
+       "cikmis": "2025 güz vizesi"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "baslik": "Arasta: bitişen ve bitişmeyen dükkânlar",
+     "sayfalar": "8-9",
+     "paneller": [
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u1-s3-p1.webp",
+       "sahne": "Uzun bir arasta sokağı; dükkânların çoğunun saçakları ve duvarları birbirine bitişik, kesintisiz bir sıra hâlinde. Defne sağ baştan sola doğru yürüyor, parmağıyla saçağı izliyor; Nuri Hoca sağ başta.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Osmanlı Türkçesi sağdan sola yazılır ve harfler birbirine bitişir. Başta ve ortada şekil değişir, sonda yalın hâl kalır."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Yani dükkânlar el ele tutuşmuş bir sıra gibi."
+        }
+       ],
+       "kanca": "Bitişik saçaklar = harflerin bitişmesi; sağdan sola yürümek = yazı yönü. Harfin başta, ortada ve sondaki şekli farklıdır.",
+       "sayfa": "8"
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u1-s3-p2.webp",
+       "sahne": "Aynı arastada sekiz dükkânın sol yanında daracık bir boşluk var; bu dükkânlar sağdaki komşusuna bitişik ama soldakine bitişmiyor. Sekiz dükkânın önünde sırayla ince bir mum, eğri bir dal, vazo, kalemler ve renkli kâğıtlar duruyor. Defne boşlukları sayıyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Kendisinden sonraki harfle bitişmeyenler: elif, dal, zel, re, ze, je, vav, he."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Cümleyle ezberle: 'Ali Dede Zekâyla Ressam Zehra'ya Jale Vazosu Hediye etti.'"
+        }
+       ],
+       "kanca": "Solunda boşluk olan sekiz dükkân = bitişmeyen harfler ا د ذ ر ز ژ و ه. Baş harfler: Ali Dede Zekâyla Ressam Zehra'ya Jale Vazosu Hediye etti (A-D-Z-R-Z-J-V-H). Bunların başta, ortada ve sondaki şekli aynıdır.",
+       "sayfa": "8, 13",
+       "cikmis": [
+        {
+         "konu": "Kendisinden sonraki harfle bitişmeyen: vav و",
+         "sinav": "2023 güz vizesi",
+         "sayfa": "8"
+        },
+        {
+         "konu": "Yine soruldu: vav و",
+         "sinav": "2025 güz vizesi",
+         "sayfa": "8"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u1-s3-p3.webp",
+       "sahne": "Arastanın ortasında iki yanındaki dükkânlarla da duvar paylaşan, iki komşusuna kolları açık bir dükkân; tezgâhında bir yay ve ok. Defne iki kolunu iki yana açmış, Nuri Hoca gülümsüyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Geri kalan harfler hem öncekine hem sonrakine bitişir. Mesela ye ى."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Ye'nin yayı iki yana kol açar: bitişkendir."
+        }
+       ],
+       "kanca": "Kolları açık dükkân = iki yana bitişen harfler (be, cim, sin, ye...). SINAVDA: 'hem önceki hem sonraki harfle birleşir' sorusunun cevabı ye ى; elif, dal, vav, ze olamaz.",
+       "sayfa": "8",
+       "cikmis": [
+        {
+         "konu": "Hem önceki hem sonraki harfle birleşen: ye ى",
+         "sinav": "2024 güz vizesi",
+         "sayfa": "8"
+        }
+       ]
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Aşağıdaki harflerden hangisi kendisinden sonra gelen harfle bitişmez?",
+       "secenekler": [
+        "ح (ha)",
+        "ش (şın)",
+        "ص (sad)",
+        "و (vav)",
+        "ق (kaf)"
+       ],
+       "cevap": 3,
+       "sayfa": "8",
+       "cikmis": "2023 güz vizesi"
+      },
+      {
+       "soru": "Aşağıdaki harflerden hangisi hem kendisinden önceki hem de sonraki harfle birleşir?",
+       "secenekler": [
+        "ا (elif)",
+        "د (dal)",
+        "و (vav)",
+        "ز (ze)",
+        "ى (ye)"
+       ],
+       "cevap": 4,
+       "sayfa": "8",
+       "cikmis": "2024 güz vizesi"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "baslik": "Simitçi ve Nokta Çarşısı: benzer harfler",
+     "sayfalar": "7, 13",
+     "paneller": [
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u1-s4-p1.webp",
+       "sahne": "Simitçi tezgâhında aynı biçimde dört yassı, kayık biçimli çörek yan yana: birinin altında bir susam, birinin altında üç susam, birinin üstünde iki susam, birinin üstünde üç susam. Defne çörekleri sayıyor, Nuri Hoca tezgâhın arkasında.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Bazı harfler şekilce aynıdır, yalnızca noktalarla ayrılır. Sıralanışlarına da dikkat: be ب, pe پ, te ت, se ث."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Altta bir nokta be, altta üç pe, üstte iki te, üstte üç se!"
+        }
+       ],
+       "kanca": "Dört kayık çörek = be-pe-te-se: aynı gövde, farklı susam (nokta). Altta 1 = be, altta 3 = pe, üstte 2 = te, üstte 3 = se.",
+       "sayfa": "7"
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u1-s4-p2.webp",
+       "sahne": "Bakırcı dükkânında aynı biçimde dört kulplu bakır kepçe yan yana duvara asılı: birinin içinde bir fındık, birinin altında üç fındık, birinde hiç yok, birinin üstünde bir fındık. Defne kepçeleri gösteriyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Cim ج, çim چ, ha ح, hı خ: aynı kepçe, noktalar ayırıyor."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Dal-zel, re-ze-je, sin-şın, sad-dad, tı-zı, ayın-gayın, fe-kaf da böyle ikiz ve üçüzlerdir."
+        }
+       ],
+       "kanca": "Dört kepçe = cim-çim-ha-hı. Nokta çiftleri: dal/zel, re/ze/je, sin/şın, sad/dad, tı/zı, ayın/gayın, fe/kaf. Noktayı unutan harfi karıştırır.",
+       "sayfa": "7, 13"
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u1-s4-p3.webp",
+       "sahne": "Çarşının sonunda küçük bir hattat dükkânı: tezgâhta boş kâğıtlar, hokka ve kamış kalemler; Defne kamış kalemi ilk kez eline almış, Nuri Hoca arkasında gülümsüyor. Kapıdan bütün çarşı geriye doğru görünüyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Çarşıyı baştan geç: üç kemer, halılı dükkânlar, kuyumcu, bitişmeyen sekiz dükkân, noktalı çörekler."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Alfabe artık bir harita gibi aklımda."
+        }
+       ],
+       "kanca": "Hattat dükkânı = ünitenin özeti: dönemler, ilave harfler, harekeler (üstün, ötre, esre, tenvin), med-şedde-cezm, bitişmeyen 8 harf, noktalı benzer harfler.",
+       "sayfa": "12-13"
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Aşağıdakilerden hangisi med işaretinin doğru tanımıdır?",
+       "secenekler": [
+        "Harfin altına konur, ı/i okutur.",
+        "Elif harfinin üzerine konarak uzun â okutur.",
+        "Aynı ünsüzün iki kez okunmasını sağlar.",
+        "Harfi ünlüsüz okutur.",
+        "Kelimenin sonunu -an/-en okutur."
+       ],
+       "cevap": 1,
+       "sayfa": "5",
+       "cikmis": "2021 güz vizesi"
+      },
+      {
+       "soru": "Aşağıdaki kelimelerden hangisinin Arap harfleriyle yazımında şedde kullanılır?",
+       "secenekler": [
+        "kalem",
+        "Mekke",
+        "vatan",
+        "kitap",
+        "sabah"
+       ],
+       "cevap": 1,
+       "sayfa": "6",
+       "cikmis": "2021 güz vizesi"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
