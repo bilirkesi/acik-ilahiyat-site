@@ -2188,7 +2188,7 @@
       const saved = exam.id === p.exam && p.units && Array.isArray(p.units[slug]) ? p.units[slug].filter((n) => n >= 1 && n <= unitCount(c)) : null;
       units[slug] = saved && saved.length ? saved : defaultUnits(c, scope);
     }
-    return { exam, scope, courses, units, days: daysUntil(exam.date), saved: !!p.exam };
+    return { exam, scope, courses, units, days: Math.max(0, daysUntil(exam.date)), saved: !!p.exam }; // çok günlü sınavın 2. günü de "sınav bugün"
   }
 
   // Bir soru plan kapsamında mı? Ünitesi bilinmeyen çıkmış vize soruları her zaman, final soruları finalde sayılır.
