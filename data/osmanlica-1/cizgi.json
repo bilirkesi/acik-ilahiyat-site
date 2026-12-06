@@ -148,7 +148,17 @@
        "sayfa": "3",
        "cikmis": "2021 güz vizesi"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/osmanlica-1/cizgi-u1-s1.mp3",
+      "sure": 66.4,
+      "paneller": [
+       0.0,
+       26.99,
+       46.1
+      ],
+      "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
+     }
     },
     {
      "id": 2,
@@ -343,7 +353,19 @@
        "sayfa": "5-6",
        "cikmis": "2025 güz vizesi"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/osmanlica-1/cizgi-u1-s2.mp3",
+      "sure": 109.4,
+      "paneller": [
+       0.0,
+       22.27,
+       46.54,
+       63.85,
+       85.12
+      ],
+      "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
+     }
     },
     {
      "id": 3,
@@ -445,7 +467,17 @@
        "sayfa": "8",
        "cikmis": "2024 güz vizesi"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/osmanlica-1/cizgi-u1-s3.mp3",
+      "sure": 50.6,
+      "paneller": [
+       0.0,
+       17.47,
+       37.94
+      ],
+      "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
+     }
     },
     {
      "id": 4,
@@ -528,7 +560,17 @@
        "sayfa": "6",
        "cikmis": "2021 güz vizesi"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/osmanlica-1/cizgi-u1-s4.mp3",
+      "sure": 57.6,
+      "paneller": [
+       0.0,
+       20.55,
+       41.18
+      ],
+      "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
+     }
     }
    ]
   }
