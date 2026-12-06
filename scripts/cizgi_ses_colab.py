@@ -39,8 +39,16 @@ def up(path, mime):
 def vc(name):
     return types.VoiceConfig(prebuilt_voice_config=types.PrebuiltVoiceConfig(voice_name=VOICE[name]))
 
+# Balonlardaki Arap harfli yazım (Osmanlıca harf örnekleri) okunmaz: Türkçe adı zaten yanında yazar.
+ARAP = re.compile(r"\s*[\u0600-\u06FF\u0750-\u077F\uFB50-\uFDFF\uFE70-\uFEFF]+")
+
+
+def spoken(line):
+    return ARAP.sub("", re.sub(r"[\[\]]", "", line)).replace("()", "").strip()
+
+
 def tts1(who, line):
-    text = STYLE[who] + "\n\n" + re.sub(r"[\[\]]", "", line)
+    text = STYLE[who] + "\n\n" + spoken(line)
     sc = types.SpeechConfig(voice_config=vc(who))
     for a in range(6):
         try:
@@ -92,7 +100,7 @@ if os.environ.get("CZ_CHECK", "1") != "0":
                 types.Part.from_bytes(data=open(f"{OUT}/{base}.mp3", "rb").read(), mime_type="audio/mpeg"),
                 "Bu Türkçe ses kaydını kelimesi kelimesine yazıya dök. Yalnızca dökümü ver."])
             got = r.text.strip()
-            exp = " ".join(b["metin"] for p in s["paneller"] for b in p["balon"])
+            exp = " ".join(spoken(b["metin"]) for p in s["paneller"] for b in p["balon"])
             sim = difflib.SequenceMatcher(None, words(exp), words(got), autojunk=False).ratio()
             leak = [w for w in ("seslendir", "doğal biçimde", "gibi doğal") if w in got.lower()]
             off = abs(len(got) - len(exp)) / max(len(exp), 1) > 0.15
