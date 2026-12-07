@@ -2451,11 +2451,14 @@
   }
 
   // Zaten açık olan adrese bağlantı vermek ölü tıklama üretir (boş-korpus kartındaki gibi):
-  // o çipi bağlantısız, aria-current ile işaretli göster.
-  function chipLink(href, on, label) {
+  // hedef location.hash ile aynıysa bağlantı değil, o anki durumu gösteren bir öğe çizilir.
+  function sameRoute(href) {
     const norm = (h) => (h || "").replace(/^#+/, "") || "/";
+    return norm(href) === norm(location.hash);
+  }
+  function chipLink(href, on, label) {
     const cls = `chip${on ? " active" : ""}`;
-    if (norm(href) === norm(location.hash)) return `<span class="${cls}" aria-current="page">${label}</span>`;
+    if (sameRoute(href)) return `<span class="${cls}" aria-current="page">${label}</span>`;
     return `<a class="${cls}" href="${href}">${label}</a>`;
   }
 
@@ -3763,7 +3766,7 @@
     const rows = units.map((u) => `<tr><td>Ünite ${u.unit}</td><td>${pctOf(u.share)}</td><td>${u.n}</td></tr>`).join("");
     return `<section class="forecast-card" id="donmus-${esc(id)}">
       <h2>Dondurulmuş tahmin: ${esc(e.name || id)}</h2>
-      <p class="muted">${e.date ? `${fmtDate(e.date)} sınavı için ` : ""}${esc((s.createdAt || "").slice(0, 10))} tarihinde donduruldu (commit ${esc(s.commit || "-")}). Sınavdan önce kaydedildiği için sınavdan sonra değiştirilmez; sınav soruları eklenince <a href="#/sikcikan?ders=${slug}">tahmin karnesi</a> bu tahmini ölçer.</p>
+      <p class="muted">${e.date ? `${fmtDate(e.date)} sınavı için ` : ""}${esc((s.createdAt || "").slice(0, 10))} tarihinde donduruldu (commit ${esc(s.commit || "-")}). Sınavdan önce kaydedildiği için sınavdan sonra değiştirilmez; sınav soruları eklenince ${sameRoute(`#/sikcikan?ders=${slug}`) ? "<b>tahmin karnesi</b>" : `<a href="#/sikcikan?ders=${slug}">tahmin karnesi</a>`} bu tahmini ölçer.</p>
       <ul class="forecast-facts">
         <li>Kapsam: Ünite ${(c.scope || []).join(", ")}</li>
         <li>En çok soru beklenen üniteler: ${top || "-"}</li>
@@ -3941,7 +3944,7 @@
     }).join("");
     const ansRow = (a) => `<li${outOfVize(a) ? ` class="out"` : ""}><a href="${esc(a.href)}">${esc(a.text)}</a> <span class="muted small">${a.years.size} yıl${a.n > a.years.size ? ` · ${a.n} soru` : ""}${a.unit ? ` · Ünite ${a.unit}` : ""}</span>${outOfVize(a) ? ` <span class="badge none">Vize kapsamı dışı</span>` : ""}</li>`;
     const conRow = (k) => `<li><a href="#/course/${slug}/chapter/${k.n}">${esc(k.term)}</a> <span class="muted small">${k.years} yıl · ${k.q} soru · ${k.n}. bölüm</span> <a class="small" href="#/kavram?ders=${slug}&bolum=${k.n}&calis=1">desteyle çalış</a></li>`;
-    const chips = withPast.map((x) => `<a class="chip${x.slug === slug ? " active" : ""}" href="#/sikcikan?ders=${x.slug}">${esc(x.subject)}</a>`).join("");
+    const chips = withPast.map((x) => chipLink(`#/sikcikan?ders=${x.slug}`, x.slug === slug, esc(x.subject))).join("");
     return `${head}<h1>Sık çıkan konular</h1>
       <p class="lead muted">Çıkmış vizelerde hangi üniteden kaç soru geldiği ve hangi konuların yıllar içinde tekrar tekrar sorulduğu. Zamanın azsa önce buradan başla.</p>
       <div class="chip-row filter-row">${chips}</div>
@@ -4472,7 +4475,7 @@
     }).filter((r) => r.seen);
     const bySource = MIX_SOURCES.map(([k, label]) => ({ label, ...accuracyOf(cards.filter(([id]) => sourceOf(id) === k).map(([, c]) => c)) })).filter((s) => s.n);
     const mocks = (study.mocks || []).slice(-20);
-    const tabs = [7, 30, 90].map((d) => `<a class="chip${d === range ? " active" : ""}" href="#/analiz?gun=${d}">${d} gün</a>`).join("");
+    const tabs = [7, 30, 90].map((d) => chipLink(`#/analiz?gun=${d}`, d === range, `${d} gün`)).join("");
     return `<p class="eyebrow">Analiz</p><h1>Gelişim paneli</h1>
       <p class="lead muted">Hangi derste ve ünitede güçlü, nerede zayıf olduğunu gör; zayıf konulara tek dokunuşla karışık test başlat. Sınavda neyin çok sorulduğunu <a href="#/sikcikan">sık çıkan konular</a> sayfasında görebilirsin.</p>
       <div class="chip-row filter-row">${tabs}</div>
@@ -8423,8 +8426,8 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       <p class="eyebrow">${m.unite}. ünite · ${esc(m.yazar)}</p><h1>${esc(m.baslik)}</h1>
       <p class="muted">${esc(m.aciklama || "")} Kitapta s. ${esc(m.sayfalar)}; çeviri yazı ${m.ceviri === "kitap" ? `kitabın s. ${esc(m.ceviriSayfalar)} sayfalarından` : "Claude'un okuması (kitapta yok, emin olunamayan kelimeler işaretli)"}.</p>
       <div class="chip-row filter-row">
-        <a class="chip${hide ? "" : " active"}" href="#/okuma/${esc(m.id)}">Okunuş açık</a>
-        <a class="chip${hide ? " active" : ""}" href="#/okuma/${esc(m.id)}?gizle=1">Önce kendim okuyayım</a>
+        ${chipLink(`#/okuma/${esc(m.id)}`, !hide, "Okunuş açık")}
+        ${chipLink(`#/okuma/${esc(m.id)}?gizle=1`, hide, "Önce kendim okuyayım")}
       </div>
       ${hide ? `<p class="muted small">Okunuşlar gizli: Arap harfli metni oku, sonra okunuşa dokunup kontrol et.</p>` : ""}
       ${words.length ? `<details class="ok-words"><summary>Bu metindeki sözlük kelimeleri (${words.length})</summary><p>${words.map((k) => `<button type="button" class="chip ok-w" data-ok-w="${esc(k)}"><span class="ota" lang="ota" dir="rtl">${esc(k)}</span> ${esc((c.sozluk[k] || {}).tr || "")}</button>`).join(" ")}</p><p class="muted small"><a href="#/harfler?mod=sozluk">Sözlüğün tamamı</a></p></details>` : ""}

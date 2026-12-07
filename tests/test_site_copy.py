@@ -159,8 +159,8 @@ class TestBothContentPaths(unittest.TestCase):
         rotaya gidiyordu; boş-korpus kartındaki ölü `#/soru` bağlantısıyla aynı hata.
         """
         src = template_source()
-        start = src.index("function chipLink(")
-        helper = src[start:src.index("\n  }", start)]
+        start = src.index("function sameRoute(")
+        helper = src[start:src.index("\n  }", src.index("function chipLink(")) + 4]
         self.assertIn("location.hash", helper)
         self.assertIn('aria-current="page"', helper)
         self.assertIn("<span", helper)
@@ -171,6 +171,45 @@ class TestBothContentPaths(unittest.TestCase):
         self.assertNotIn('<a class="chip${!active ? " active" : ""}"', src)
         self.assertNotIn('<a class="chip${tab === k ? " active" : ""}"', src)
         self.assertNotIn('<a class="chip${slug ? "" : " active"}"', src)
+
+    def test_a_chip_that_can_be_active_is_never_hand_written_as_a_link(self) -> None:
+        """Aktif olabilen her çip `chipLink`'ten geçmeli; elle `<a>` ölü tıklama üretiyordu.
+
+        Analiz sekmeleri (`#/analiz?gun=…`), sık çıkan konular (`#/sikcikan?ders=…`) ve
+        okuma sayfası (`#/okuma/<id>`) çipleri açık olan rotaya bağlanıyordu.
+        """
+        src = template_source()
+        hand = re.findall(r'<a class="chip\$\{[^}]*?" active"', src)
+        self.assertEqual(hand, [], hand)
+        # Sık çıkan konular sayfasındaki “tahmin karnesi” cümlesi de kendi adresine bağlanıyordu.
+        snapshot = src[src.index("function snapshotSection("):]
+        snapshot = snapshot[:snapshot.index("\n  function ", 1)]
+        self.assertIn("sameRoute(", snapshot)
+        for fn in ("function viewFrequent(", "function viewAnalysis(", "function viewOkuma("):
+            block = src[src.index(fn):]
+            block = block[:block.index("\n  function ", 1)]
+            self.assertIn("chipLink(", block, fn)
+
+    @unittest.skipUnless(shutil.which("node"), "node yok: çip davranışı koşulamıyor")
+    def test_the_active_chip_is_inert_while_siblings_stay_links(self) -> None:
+        """Aynı adrese giden çip span döner; farklı adrese giden kardeşi bağlantı kalır."""
+        src = template_source()
+        start = src.index("function sameRoute(")
+        helper = src[start:src.index("\n  }", src.index("function chipLink(")) + 4]
+        script = "const location = { hash: '#/analiz?gun=30' };\n" + helper + """
+console.log(JSON.stringify([
+  chipLink("#/analiz?gun=30", true, "30 gün"),
+  chipLink("#/analiz?gun=7", false, "7 gün"),
+  chipLink("#/analiz?gun=30", false, "aynı adres, pasif çip"),
+]));
+"""
+        run = subprocess.run(["node", "-e", script], capture_output=True, text=True, timeout=60)
+        self.assertEqual(run.returncode, 0, run.stderr)
+        self.assertEqual(json.loads(run.stdout), [
+            '<span class="chip active" aria-current="page">30 gün</span>',
+            '<a class="chip" href="#/analiz?gun=7">7 gün</a>',
+            '<span class="chip" aria-current="page">aynı adres, pasif çip</span>',
+        ])
 
     def test_the_empty_corpus_card_only_links_to_pages_that_open(self) -> None:
         """Boş korpus kartındaki her bağlantı başka bir rotaya gitmeli; `#/soru` ölü kalıyordu.
