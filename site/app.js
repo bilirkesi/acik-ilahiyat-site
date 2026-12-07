@@ -5271,9 +5271,9 @@
     const card = cur ? `<div class="sw-track sw-gl" data-r="İyi" data-l="Bilmiyorum"><section class="gl-card sw-content" data-gl-w="${esc(cur.w)}">
         <p class="gl-kicker">${due.length} kelime sırada${planned.length ? ` · ${planned.length} tanesi sınav kapsamında` : ""}</p>
         <p class="gl-front" lang="${c.language || "tr"}">${esc(cur.w)}</p>
-        ${cur.src ? `<p class="muted small">${cur.src}. bölümden</p>` : ""}
+        ${Number(cur.src) > 0 ? `<p class="muted small">${Number(cur.src)}. bölümden</p>` : ""}
         ${cur.ctx ? `<blockquote class="gl-ctx">${esc(cur.ctx)}</blockquote>` : ""}
-        ${cur.ch ? `<p class="muted small"><a href="#/course/${c.slug}/chapter/${cur.ch}">Bağlamı bölümde aç</a></p>` : ""}
+        ${Number(cur.ch) > 0 ? `<p class="muted small"><a href="#/course/${c.slug}/chapter/${Number(cur.ch)}">Bağlamı bölümde aç</a></p>` : ""}
         <div class="gl-reveal" hidden>
           <p class="gl-back" lang="tr">${cur.m ? esc(cur.m) : '<span class="muted">Anlam yazmamışsın.</span>'}</p>
           <div class="btn-row">
@@ -5287,10 +5287,11 @@
         <div class="btn-row gl-start"><button type="button" class="btn" data-gl-show>Anlamı göster</button></div>
       </section></div>` : `<section class="desk-card"><h3>Bugünlük bitti</h3><p class="muted">Tekrarı gelmiş kelime yok. Yeni kelime ekleyebilir ya da okumaya dönebilirsin.</p></section>`;
     const rows = deck.slice().sort((a, b) => (a.box || 0) - (b.box || 0) || (a.due || 0) - (b.due || 0)).map((x) => {
-      const when = (x.due || 0) <= now ? "şimdi" : fmtDay(dayKey(x.due));
+      const due = Number(x.due) || 0, box = Number(x.box) || 0, src = Number(x.src) || 0, seen = Number(x.seen) || 0;
+      const when = due <= now ? "şimdi" : fmtDay(dayKey(due));
       return `<li class="gl-row">
         <div><b lang="${c.language || "tr"}">${esc(x.w)}</b>${x.m ? ` <span class="muted">· ${esc(x.m)}</span>` : ""}
-        <div class="muted small">Kutu ${(x.box || 0) + 1} · ${when}${x.src ? ` · ${x.src}. bölüm` : ""}${x.seen ? ` · ${x.seen} tekrar` : " · yeni"}</div></div>
+        <div class="muted small">Kutu ${box + 1} · ${when}${src ? ` · ${src}. bölüm` : ""}${seen ? ` · ${seen} tekrar` : " · yeni"}</div></div>
         <button type="button" class="btn ghost sm-mini" data-gl-del="${esc(x.w)}">Sil</button>
       </li>`;
     }).join("");
@@ -7185,16 +7186,131 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     saveStudy();
   }
 
-  function restoreBackup(text) {
+  // ---- yedek geri yükleme: şema zorlaması ----
+  // Yedek kodu dışarıdan gelir (WhatsApp, e-posta, dosya): içindeki her alan güvenilmez veridir.
+  // Geri yüklemeden önce yalnız tanınan derslerin, beklenen tipteki alanları kalır. Sayı beklenen
+  // yerde sayı olmayan değer atılır; metinler kısaltılır; __proto__ gibi anahtarlar düşer. Böylece
+  // yedekteki bir metin, kaçışsız basılan bir sayı alanına (ör. sözlükte src/ch/box/seen) sızamaz.
+  const BACKUP_MAX_CHARS = 8 * 1024 * 1024;
+  const BAD_KEYS = new Set(["__proto__", "constructor", "prototype"]);
+  const isNum = (v) => typeof v === "number" && Number.isFinite(v);
+  const isInt = (v, lo, hi) => Number.isInteger(v) && v >= lo && v <= hi;
+  const shortStr = (v, n) => (typeof v === "string" ? v.slice(0, n) : undefined);
+  // Genel temizlik: derinlik, liste boyu ve metin boyu sınırlı; sonlu olmayan sayı ve tehlikeli anahtar düşer.
+  function cleanAny(v, depth) {
+    if (depth > 8) return undefined;
+    if (typeof v === "string") return v.slice(0, 4000);
+    if (typeof v === "boolean" || v === null) return v;
+    if (typeof v === "number") return Number.isFinite(v) ? v : undefined;
+    if (Array.isArray(v)) return v.slice(0, 5000).map((x) => cleanAny(x, depth + 1)).filter((x) => x !== undefined);
+    if (v && typeof v === "object") {
+      const out = {};
+      for (const k of Object.keys(v).slice(0, 20000)) {
+        if (BAD_KEYS.has(k)) continue;
+        const x = cleanAny(v[k], depth + 1);
+        if (x !== undefined) out[k] = x;
+      }
+      return out;
+    }
+    return undefined;
+  }
+  // Yalnız sayı ve doğru/yanlış tutan kayıt (tekrar kartları, gün sayaçları).
+  function numBoolRecord(r) {
+    if (!r || typeof r !== "object" || Array.isArray(r)) return null;
+    const out = {};
+    for (const [k, v] of Object.entries(r)) if (!BAD_KEYS.has(k) && (isNum(v) || typeof v === "boolean")) out[k] = v;
+    return out;
+  }
+  function cleanMap(m, fn) {
+    const out = {};
+    if (!m || typeof m !== "object" || Array.isArray(m)) return out;
+    for (const [k, v] of Object.entries(m)) {
+      if (BAD_KEYS.has(k)) continue;
+      const x = fn(v, k);
+      if (x !== null && x !== undefined) out[k.slice(0, 200)] = x;
+    }
+    return out;
+  }
+  // progress[slug] = { best, attempts, passed, lastAt, read: [bölüm no], game: { … sayılar } }
+  function cleanProgressRec(r) {
+    if (!r || typeof r !== "object" || Array.isArray(r)) return null;
+    const out = {};
+    for (const [k, v] of Object.entries(r)) {
+      if (BAD_KEYS.has(k)) continue;
+      if (isNum(v) || typeof v === "boolean") out[k] = v;
+      else if (k === "lastAt" && typeof v === "string" && /^\d{4}-\d\d-\d\dT[\d:.]+Z$/.test(v)) out[k] = v;
+      else if (Array.isArray(v)) out[k] = v.filter((x) => isInt(x, 0, 1000)).slice(0, 1000);
+      else if (v && typeof v === "object") out[k] = numBoolRecord(v);
+    }
+    return out;
+  }
+  // Sözlük destesi öğesi: w/m/ctx metin, src/ch/box/due/t/seen sayı.
+  function cleanGlossItem(x) {
+    if (!x || typeof x !== "object") return null;
+    const w = shortStr(x.w, 200);
+    if (!w || !w.trim()) return null;
+    const out = { w };
+    const m = shortStr(x.m, 2000), ctx = shortStr(x.ctx, 2000);
+    if (m !== undefined) out.m = m;
+    if (ctx !== undefined) out.ctx = ctx;
+    for (const k of ["src", "ch", "seen"]) out[k] = isInt(x[k], 0, 100000) ? x[k] : 0;
+    out.box = isInt(x.box, 0, GLOSS_STEPS.length - 1) ? x.box : 0;
+    for (const k of ["due", "t"]) out[k] = isNum(x[k]) ? x[k] : Date.now();
+    return out;
+  }
+  // Ayarlar: varsayılanıyla aynı tipte ya da izinli değerlerden biri olmalı.
+  const SETTING_CHECK = {
+    goal: (v) => GOAL_OPTIONS.includes(v), newPerDay: (v) => NEW_OPTIONS.includes(v),
+    courses: (v) => Array.isArray(v) && v.every((x) => typeof x === "string" && bySlug[x]),
+    goalDone: (v) => typeof v === "string" && /^(\d{4}-\d\d-\d\d)?$/.test(v),
+    kdir: (v) => v === "kavram" || v === "tanim",
+    vrate: (v) => isNum(v) && v >= 0.25 && v <= 4, lrate: (v) => isNum(v) && v >= 0.25 && v <= 4, arate: (v) => isNum(v) && v >= 0.25 && v <= 4,
+    nick: (v) => typeof v === "string" && v.length <= 60, confOff: (v) => typeof v === "boolean",
+    mix: (v) => v === null || (typeof v === "object" && !Array.isArray(v)), remind: (v) => v === null || (typeof v === "object" && !Array.isArray(v)),
+  };
+  // Dışa açık: test ve geri yükleme aynı temizliği kullanır. Hata metni ya da temiz yedek döner.
+  function cleanBackup(text) {
+    const raw = String(text || "").trim();
+    if (raw.length > BACKUP_MAX_CHARS) return { error: "Yedek çok büyük (8 MB sınırı). Doğru dosyayı seçtiğinizden emin olun." };
     let data;
-    try { data = JSON.parse(String(text).trim()); } catch (e) { return "Bu bir yedek kodu değil. Kodun tamamını yapıştırdığınızdan emin olun."; }
-    if (!data || typeof data.progress !== "object" || data.progress === null) return "Yedekte ilerleme bilgisi bulunamadı.";
+    try { data = JSON.parse(raw); } catch (e) { return { error: "Bu bir yedek kodu değil. Kodun tamamını yapıştırdığınızdan emin olun." }; }
+    if (!data || typeof data !== "object" || Array.isArray(data)) return { error: "Bu bir yedek kodu değil." };
+    if (data.app !== CONFIG.storageKey) return { error: "Bu yedek bu siteye ait değil; geri yüklenmedi." };
+    if (!data.progress || typeof data.progress !== "object" || Array.isArray(data.progress)) return { error: "Yedekte ilerleme bilgisi bulunamadı." };
+    const known = (m, fn) => cleanMap(m, (v, k) => (bySlug[k] ? fn(v) : null));
+    const out = { progress: known(data.progress, cleanProgressRec), name: shortStr(data.name, 80) || "" };
+    const b = data.study;
+    if (b && typeof b === "object" && !Array.isArray(b)) {
+      const st = cleanAny(b, 0) || {};
+      st.cards = cleanMap(b.cards, numBoolRecord);
+      st.kcards = cleanMap(b.kcards, numBoolRecord);
+      st.days = cleanMap(b.days, numBoolRecord);
+      st.frozen = Array.isArray(b.frozen) ? b.frozen.filter((k) => typeof k === "string" && /^\d{4}-\d\d-\d\d$/.test(k)) : [];
+      st.gloss = known(b.gloss, (list) => (Array.isArray(list) ? list.slice(0, 5000).map(cleanGlossItem).filter(Boolean) : null));
+      // Video kaydı { t, d, done, at, notes: [{ t: saniye, s: not }] }: t notta kaçışsız data-seek'e basılır.
+      st.videos = cleanMap(b.videos, (v) => {
+        const r = numBoolRecord(v);
+        if (!r) return null;
+        r.notes = Array.isArray(v.notes) ? v.notes.filter((n) => n && isNum(n.t) && typeof n.s === "string").slice(0, 500).map((n) => ({ t: n.t, s: n.s.slice(0, 2000) })) : [];
+        return r;
+      });
+      st.okuma = cleanMap(b.okuma, (list) => (Array.isArray(list) ? list.filter((x) => isInt(x, 0, 100000)) : null));
+      for (const [k, ok] of Object.entries(SETTING_CHECK)) if (k in st && !ok(st[k])) delete st[k];
+      out.study = st;
+    }
+    return { data: out };
+  }
+
+  function restoreBackup(text, ask) {
+    const res = cleanBackup(text);
+    if (res.error) return res.error;
+    const data = res.data;
+    if (ask && !ask("Yedek, bu cihazdaki ilerlemeyle birleştirilecek. Yalnız güvendiğiniz bir yedeği yükleyin. Devam edilsin mi?")) return "Geri yükleme iptal edildi.";
     for (const [slug, rec] of Object.entries(data.progress)) {
-      if (!rec || typeof rec !== "object") continue;
       progress[slug] = progress[slug] ? mergeRecord(progress[slug], rec) : rec;
     }
     save(progress);
-    if (data.study && typeof data.study === "object") mergeStudy(data.study);
+    if (data.study) mergeStudy(data.study);
     try {
       if (data.name && !localStorage.getItem(CONFIG.storageKey + ".name")) localStorage.setItem(CONFIG.storageKey + ".name", data.name);
     } catch (e) { /* yok */ }
@@ -7257,12 +7373,13 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     if (file) file.onchange = () => {
       const f = file.files && file.files[0];
       if (!f) return;
+      if (f.size > BACKUP_MAX_CHARS) { document.getElementById("backup-msg").textContent = "Bu dosya yedek olamayacak kadar büyük (8 MB sınırı)."; file.value = ""; return; }
       f.text().then((t) => { document.getElementById("backup-text").value = t; });
     };
     const rs = document.getElementById("backup-restore");
     if (rs) rs.onclick = () => {
       const msg = document.getElementById("backup-msg");
-      const err = restoreBackup(document.getElementById("backup-text").value);
+      const err = restoreBackup(document.getElementById("backup-text").value, (q) => window.confirm(q));
       msg.textContent = err || "Yedek yüklendi. Transkriptinizde görebilirsiniz.";
     };
     const q = parseLoc().query;
@@ -7405,7 +7522,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     const r = vidPeek(id);
     const notes = (r && r.notes) || [];
     return notes.length
-      ? `<ul class="vid-notes">${notes.map((n, i) => `<li><button type="button" class="vid-stamp" data-seek="${n.t}" aria-label="${fmtClock(n.t)} anına git">${fmtClock(n.t)}</button><span>${txt(n.s)}</span><button type="button" class="vid-del" data-del-note="${i}" aria-label="Notu sil">×</button></li>`).join("")}</ul>`
+      ? `<ul class="vid-notes">${notes.map((n, i) => `<li><button type="button" class="vid-stamp" data-seek="${Number(n.t) || 0}" aria-label="${fmtClock(n.t)} anına git">${fmtClock(n.t)}</button><span>${txt(n.s)}</span><button type="button" class="vid-del" data-del-note="${i}" aria-label="Notu sil">×</button></li>`).join("")}</ul>`
       : `<p class="muted small">Henüz not yok. Video oynarken bir şey yazıp "Not ekle"ye bas; not o saniyeyle kaydedilir, dokununca videoda oraya gidersin.</p>`;
   }
 
