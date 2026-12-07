@@ -190,6 +190,28 @@ class TestBothContentPaths(unittest.TestCase):
             block = block[:block.index("\n  function ", 1)]
             self.assertIn("chipLink(", block, fn)
 
+    def test_replaying_a_past_exam_starts_at_the_first_question(self) -> None:
+        """“Tekrar oyna” son sorudan başlıyordu: sonuç kartı adreste `?soru=20` bırakıyordu.
+
+        `bindPastExam` her soruda adresi `?soru=<n>` yapıyor; sonuç kartı bu sorguyu
+        temizlemezse `route()` onu yeniden okuyup sınavı kaldığı yerden açıyor.
+        """
+        src = template_source()
+        block = src[src.index("function bindPastExam("):]
+        block = block[:block.index("\n  function ", 1)]
+        # Sorgusuz taban adres tek yerde tanımlanır; `?soru=` yalnız oyun sırasında eklenir.
+        base = "const base = `#/course/${c.slug}/past/${encodeURIComponent(exam.exam_id)}`;"
+        self.assertEqual(block.count(base), 1)
+        self.assertEqual(block.count("history.replaceState("), 2)
+        show = block[block.index("function showQuestion(i) {"):]
+        show = show[:show.index("\n    }")]
+        self.assertIn("+ base + hashQ", show)
+        finish = block[block.index("function finish() {"):]
+        finish = finish[:finish.index("\n    }")]
+        self.assertIn('history.replaceState(null, "", location.pathname + location.search + base);', finish)
+        # Düğme hâlâ `route()` çağırır; temizlenen adres sayesinde 1. sorudan başlar.
+        self.assertIn('document.getElementById("retry").onclick = () => route();', finish)
+
     @unittest.skipUnless(shutil.which("node"), "node yok: çip davranışı koşulamıyor")
     def test_the_active_chip_is_inert_while_siblings_stay_links(self) -> None:
         """Aynı adrese giden çip span döner; farklı adrese giden kardeşi bağlantı kalır."""
