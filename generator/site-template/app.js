@@ -1495,6 +1495,7 @@
     const questions = (exam.questions || []).map((q, i) => pastToQuiz(q, c.slug, exam, i));
     const hasKey = questions.some((q) => q.answerOptions.some((o) => o.isCorrect));
     const startQ = Math.max(1, Math.min(questions.length || 1, parseInt(String(parseLoc().query.soru || "1").split("#")[0], 10) || 1));
+    const base = `#/course/${c.slug}/past/${encodeURIComponent(exam.exam_id)}`;
     let idx = startQ - 1, right = 0, streak = 0, bestStreakRun = 0, xp = 0, gradedDone = 0, gradedRight = 0;
     const t0 = Date.now();
     sessionBegin();
@@ -1533,7 +1534,6 @@
       if (!q) { finish(); return; }
       if (q._examId == null) q._examId = exam.exam_id;
       const hashQ = `?soru=${i + 1}`;
-      const base = `#/course/${c.slug}/past/${encodeURIComponent(exam.exam_id)}`;
       history.replaceState(null, "", location.pathname + location.search + base + hashQ);
       if (hasKey) {
         stage.innerHTML = `<div class="q game-q" data-q="${i}">${questionHTML(q, i)}
@@ -1626,6 +1626,9 @@
     function finish() {
       sessionEnd();
       clearInterval(timer);
+      // Oyun boyunca adres `?soru=N` taşır. Sonuç kartı bu sorguyu temizler: “Tekrar oyna”
+      // (ve sayfa yenileme) son sorudan değil 1. sorudan başlasın.
+      history.replaceState(null, "", location.pathname + location.search + base);
       const score = gradedDone ? gradedRight / gradedDone : 0;
       const timeMs = Date.now() - t0;
       const avgMs = gradedDone ? Math.round(timeMs / Math.max(1, idx)) : 0;

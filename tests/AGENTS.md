@@ -36,6 +36,9 @@
   the template), plus the glossary deck's route, pick action, Leitner schedule and its share of the streak. A second
   node-run check drives the word queue: with an exam plan the in-scope word comes first, without a plan the
   oldest review wins, and a word with no recorded chapter never counts as in scope.
+  A third link contract keeps the replay button from resuming at the last question: a past vize writes
+  `?soru=<n>` into the address while playing, and the result card replaces it with the bare exam address,
+  so “Tekrar oyna” (a plain `route()`) starts at question 1.
 - `test_study_app.py` — `scripts/build_study_app.py`: one self-contained HTML file (no `<link>`, no external `src`/`href`), the embedded data the page ships (chapters, cards, quiz, sources), the deck fallback (`flashcards.json` → `chat.json` → quiz), citation markers dropped from notes, a note containing `</script>` that cannot break out of the data block, and all four question types reaching the page with their answer (option, blank, select, short answer), and a source option marked `isPartiallyCorrect` reaching the app as a partly correct option. It also pins the review contract: every question gets a `qid` derived from its normalized stem (whitespace and case do not change it), unit titles travel once in `units`, and the page ships the Tekrar tab, the `STEPS = [0, 1, 3, 7, 16]` schedule, the `q`/`pick` log, a due queue that only takes already answered questions, and   the panel's question analysis with its two option lists (partly correct kept apart from traps), the JSON
   backup the panel downloads and restores (`app`/`st` envelope, `readAsText`, the reload after a restore) and
   today's due count on the Tekrar tab's label, and the per-course progress key with its one-time move
