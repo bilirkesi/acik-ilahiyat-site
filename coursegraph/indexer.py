@@ -22,13 +22,17 @@ INDEX_DIR = Path(__file__).resolve().parent / "index"
 SEMESTER_TR = {"guz": "Güz", "bahar": "Bahar", "yaz": "Yaz"}
 
 
+# Türkçe katlama tablosu: tek kaynak. scripts/exam_forecast.py bunu içe aktarır; site/app.js'teki
+# CG_FOLD ve TR_FOLD aynı eşlemeyi taşır (tests/test_indexer.py ikisini karşılaştırır).
+TR_FOLD_MAP = {
+    "ç": "c", "Ç": "c", "ğ": "g", "Ğ": "g", "ı": "i", "İ": "i", "I": "i", "ö": "o", "Ö": "o",
+    "ş": "s", "Ş": "s", "ü": "u", "Ü": "u", "â": "a", "Â": "a", "î": "i", "Î": "i", "û": "u", "Û": "u",
+}
+TR_FOLD = str.maketrans(TR_FOLD_MAP)
+
+
 def fold(s: str) -> str:
-    s = str(s)
-    tr = str.maketrans(
-        "ıİşŞğĞüÜöÖçÇâîû",
-        "iissgguuoocciiu",
-    )
-    s = s.translate(tr).lower()
+    s = str(s).translate(TR_FOLD).lower()
     s = unicodedata.normalize("NFD", s)
     s = "".join(c for c in s if not unicodedata.combining(c))
     return s

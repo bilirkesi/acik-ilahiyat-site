@@ -1,13 +1,15 @@
 """coursegraph.indexer birim testleri: fold, tokenize, GraphBuilder."""
 from __future__ import annotations
 
+import json
+import re
 import sys
 import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from coursegraph.indexer import GraphBuilder, fold, tokenize
+from coursegraph.indexer import ROOT, TR_FOLD_MAP, GraphBuilder, fold, tokenize
 
 
 class TestFold(unittest.TestCase):
@@ -20,14 +22,24 @@ class TestFold(unittest.TestCase):
         self.assertEqual(fold("İstanbul"), "istanbul")
 
     def test_translate_table_circumflex(self) -> None:
-        # fold maketrans tablosu â/î/û harflerini i/i/u'ya eşler (NFD öncesi)
-        self.assertEqual(fold("Mâbed"), "mibed")
-        self.assertEqual(fold("Hâlid"), "hilid")
+        # â/î/û -> a/i/u (eskiden â yanlışlıkla i'ye gidiyordu: "İslâm" -> "islim")
+        self.assertEqual(fold("Mâbed"), "mabed")
+        self.assertEqual(fold("Hâlid"), "halid")
+        self.assertEqual(fold("İslâm"), "islam")
+        self.assertEqual(fold("ÂLİM Îman Ûmmet"), "alim iman ummet")
 
     def test_combining_marks_stripped(self) -> None:
         # Tabloda olmayan aksanlı harfler NFD ile soyulur (é→e, ā→a)
         self.assertEqual(fold("café"), "cafe")
-        self.assertEqual(fold("kâr"), "kir")  # â tabloda i'ye eşlenir
+        self.assertEqual(fold("kâr"), "kar")
+
+    def test_matches_site_fold_tables(self) -> None:
+        # app.js CG_FOLD (arama) ve TR_FOLD (sınav eşleme) Python tablosuyla aynı olmalı
+        app = (ROOT / "generator" / "site-template" / "app.js").read_text(encoding="utf-8")
+        for name in ("CG_FOLD", "TR_FOLD"):
+            m = re.search(r"const %s = (\{[^}]*\});" % name, app)
+            self.assertIsNotNone(m, name)
+            self.assertEqual(json.loads(m.group(1)), TR_FOLD_MAP, name)
 
     def test_arabic_script_preserved(self) -> None:
         # Osmanlıca Arap harfleri silinmemeli (arama bunları da kapsar)
