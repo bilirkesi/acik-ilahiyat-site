@@ -193,7 +193,7 @@ def course_data(proj, slug):
     # Varsayılan vize kapsamı (bölüm numaraları). Yoksa site bölümlerin ilk yarısını alır.
     if c.get("vize_chapters"):
         course["vizeChapters"] = [int(n) for n in c["vize_chapters"] if 1 <= int(n) <= len(chapters)]
-    book_units = book_unit_images(proj, slug, out_dir)
+    book_units = hap_bilgi(proj, slug, out_dir, book_unit_images(proj, slug, out_dir))
     if book_units:
         course["bookUnits"] = book_units
     # Osmanlıca sesli okunuş sözlüğü (Arap harfli dizi → Latin okunuş); site cihazın TTS'iyle okur.
@@ -276,6 +276,31 @@ def chapter_audio(proj, slug):
     return out or None
 
 
+def hap_bilgi(proj, slug, out_dir, book_units):
+    """data/<slug>/hap_bilgi.json → ünite başına "Hap Bilgi" infografiği (hafıza yolu haritası).
+
+    Kitap ünite infografiği olan ünitede onun yanına sekme olur (alts); olmayan ünitede
+    tek başına gösterilir (image yok, yalnız alts). Görsel site/assets/<slug>/<file> JPG'sidir.
+    """
+    spec = proj.root / "data" / slug / "hap_bilgi.json"
+    units = list(book_units or [])
+    if not spec.exists():
+        return units or None
+    by_unit = {u["unit"]: u for u in units}
+    for h in json.loads(spec.read_text(encoding="utf-8")).get("units", []):
+        if not h.get("file") or not (out_dir / h["file"]).exists():
+            continue
+        alt = {"label": "Hap Bilgi", "title": h.get("title") or "", "note": h.get("note") or "",
+               "image": f"assets/{slug}/{h['file']}"}
+        u = by_unit.get(h["unit"])
+        if u is None:
+            u = {"unit": h["unit"], "title": h.get("title") or "", "chapter": h.get("chapter")}
+            by_unit[h["unit"]] = u
+            units.append(u)
+        u.setdefault("alts", []).append(alt)
+    return sorted(units, key=lambda u: u["unit"]) or None
+
+
 def book_unit_images(proj, slug, out_dir):
     """Ders kitabı ünite özeti infografikleri (scripts/render_unit_infographics.py üretir).
 
@@ -289,15 +314,8 @@ def book_unit_images(proj, slug, out_dir):
     for u in json.loads(spec.read_text(encoding="utf-8")).get("units", []):
         name = f"kitap-unite-{u['unit']}.jpg"
         if (out_dir / name).exists():
-            item = {"unit": u["unit"], "title": u["title"], "chapter": u.get("chapter"),
-                    "image": f"assets/{slug}/{name}"}
-            # Farklı versiyonlar (ör. hafıza sarayı haritası): kitap infografiğinin yanında sekme olur.
-            alts = [{"label": a.get("label") or "Farklı versiyon", "note": a.get("note") or "",
-                     "image": f"assets/{slug}/{a['file']}"}
-                    for a in u.get("alternatives") or [] if a.get("file") and (out_dir / a["file"]).exists()]
-            if alts:
-                item["alts"] = alts
-            out.append(item)
+            out.append({"unit": u["unit"], "title": u["title"], "chapter": u.get("chapter"),
+                        "image": f"assets/{slug}/{name}"})
     return out
 
 
