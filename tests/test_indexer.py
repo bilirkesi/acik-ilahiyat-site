@@ -33,13 +33,13 @@ class TestFold(unittest.TestCase):
         self.assertEqual(fold("café"), "cafe")
         self.assertEqual(fold("kâr"), "kar")
 
-    def test_matches_site_fold_tables(self) -> None:
-        # app.js CG_FOLD (arama) ve TR_FOLD (sınav eşleme) Python tablosuyla aynı olmalı
+    def test_matches_site_fold_table(self) -> None:
+        # app.js CG_FOLD tek tablodur (TR_FOLD ve chatNorm onu kullanır); Python tablosuyla aynı olmalı.
+        # Depo genelindeki kopyaları tests/test_turkish_fold.py denetler.
         app = (ROOT / "generator" / "site-template" / "app.js").read_text(encoding="utf-8")
-        for name in ("CG_FOLD", "TR_FOLD"):
-            m = re.search(r"const %s = (\{[^}]*\});" % name, app)
-            self.assertIsNotNone(m, name)
-            self.assertEqual(json.loads(m.group(1)), TR_FOLD_MAP, name)
+        m = re.search(r"const CG_FOLD = (\{[^}]*\});", app)
+        self.assertIsNotNone(m)
+        self.assertEqual(json.loads(m.group(1)), TR_FOLD_MAP)
 
     def test_arabic_script_preserved(self) -> None:
         # Osmanlıca Arap harfleri silinmemeli (arama bunları da kapsar)

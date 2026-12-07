@@ -54,16 +54,13 @@ NOISE_FOLD = {
 }
 
 
+from coursegraph.indexer import TR_FOLD_MAP  # noqa: E402  (tek Türkçe katlama tablosu)
+
+_FOLD = str.maketrans({**TR_FOLD_MAP, "\u00ad": ""})  # + yumuşak tire
+
+
 def fold(s: str) -> str:
-    tr = str.maketrans(
-        {
-            "ı": "i", "İ": "i", "ş": "s", "Ş": "s", "ğ": "g", "Ğ": "g",
-            "ü": "u", "Ü": "u", "ö": "o", "Ö": "o", "ç": "c", "Ç": "c",
-            "â": "a", "Â": "a", "î": "i", "Î": "i", "û": "u", "Û": "u",
-            "\u00ad": "",
-        }
-    )
-    s = (s or "").translate(tr).lower()
+    s = (s or "").translate(_FOLD).lower()
     return re.sub(r"[^a-z0-9]+", " ", s).strip()
 
 
