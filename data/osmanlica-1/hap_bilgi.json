@@ -1,0 +1,12 @@
+{
+  "not": "Hap Bilgi: ünitenin hafıza yolunu (çizgi romandaki mekânlar) tek sayfada özetleyen infografik. İçerik kitaba ve kitapla karşılaştırılmış çizgi roman senaryosuna dayanır; düzen/stil baoyu-infographic (MIT) tanımlarından, görsel Google Flow'da çizildi. Kaynak promptlar: infografik-v2/.",
+  "units": [
+    {
+      "unit": 1,
+      "chapter": 1,
+      "title": "Harf Çarşısı",
+      "file": "hap-bilgi-unite-1.jpg",
+      "note": "Çizgi romandaki Harf Çarşısı: çarşı kapısı (28 Arap harfi ve İranlıların eklediği pe, çe, je), kuyumcu (üstün, ötre, esre, med, şedde, cezm), arasta (bitişmeyen 8 harf), simitçi (noktası farklı benzer harfler)."
+    }
+  ]
+}

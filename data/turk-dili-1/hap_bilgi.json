@@ -1,0 +1,12 @@
+{
+  "not": "Hap Bilgi: ünitenin hafıza yolunu (çizgi romandaki mekânlar) tek sayfada özetleyen infografik. İçerik kitaba ve kitapla karşılaştırılmış çizgi roman senaryosuna dayanır; düzen/stil baoyu-infographic (MIT) tanımlarından, görsel Google Flow'da çizildi. Kaynak promptlar: infografik-v2/.",
+  "units": [
+    {
+      "unit": 3,
+      "chapter": 3,
+      "title": "Ses Mahallesi",
+      "file": "hap-bilgi-unite-3.jpg",
+      "note": "Çizgi romandaki Ses Mahallesi, kitap sırasıyla altı durak: 1 Konak kapısı (ünlülerin ve ünsüzlerin kimlik kartı, s. 66-70), 2 Uyum Sokağı (ses uyumları, s. 71-73), 3 Dar Geçit (ünlü daralması ve ünlü düşmesi, s. 78-80), 4 İstasyon (birleşme, türeme, yuvarlaklaşma, incelme, s. 80-81), 5 Davulcu Meydanı (ötümlüleşme, ötümsüzleşme, süreklileşme, s. 83-85), 6 İkizler Evi (göçüşme, ikizleşme, tekleşme, benzeşme, s. 83-85)."
+    }
+  ]
+}

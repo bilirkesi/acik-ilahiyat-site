@@ -543,16 +543,19 @@
 
   // Ders kitabı ünite özetlerinden üretilen infografikler (AÖF'ün yayınlamadığı dersler için).
   function bookUnitFigure(c, u, cls) {
-    const main = `<figure class="${cls} aof-figure">${imgTag(u.image, `${u.title} ünite infografiği`, " data-zoom")}<figcaption><b>Ünite ${u.unit} özeti.</b> ${esc(u.title)}. AÖF ders kitabının ünite özetinden bu site için hazırlandı; resmî AÖF infografiği değildir.</figcaption></figure>`;
     const alts = u.alts || [];
+    // Hap Bilgi: ünitenin hafıza yolunu tek sayfada toplayan infografik (data/<slug>/hap_bilgi.json).
+    const altFig = (a) => `<figure class="${cls} aof-figure">${imgTag(a.image, `Ünite ${u.unit} ${a.label}: ${a.title}`, " data-zoom")}<figcaption><b>${esc(a.label)} · Ünite ${u.unit}${a.title ? `: ${esc(a.title)}` : ""}.</b> ${esc(a.note)}</figcaption></figure>`;
+    if (!u.image) return alts.map(altFig).join("");
+    const main = `<figure class="${cls} aof-figure">${imgTag(u.image, `${u.title} ünite infografiği`, " data-zoom")}<figcaption><b>Ünite ${u.unit} özeti.</b> ${esc(u.title)}. AÖF ders kitabının ünite özetinden bu site için hazırlandı; resmî AÖF infografiği değildir.</figcaption></figure>`;
     if (!alts.length) return main;
-    // Farklı versiyonlar: kitap infografiği varsayılan sekme kalır, diğerleri yanında seçilir.
+    // Kitap özeti varsayılan sekme kalır; Hap Bilgi yanında seçilir.
     const uid = `bu-${u.unit}-${Math.random().toString(36).slice(2, 7)}`;
     const tabs = [`<button type="button" class="inf-tab is-active" data-pane="${uid}-0">Kitap özeti</button>`];
     const panes = [`<div class="inf-pane is-active" id="${uid}-0">${main}</div>`];
     alts.forEach((a, i) => {
       tabs.push(`<button type="button" class="inf-tab" data-pane="${uid}-${i + 1}">${esc(a.label)}</button>`);
-      panes.push(`<div class="inf-pane" id="${uid}-${i + 1}"><figure class="${cls} aof-figure">${imgTag(a.image, `${u.title} ${a.label}`, " data-zoom")}<figcaption><b>Ünite ${u.unit}, farklı versiyon: ${esc(a.label)}.</b> ${esc(a.note)}</figcaption></figure></div>`);
+      panes.push(`<div class="inf-pane" id="${uid}-${i + 1}">${altFig(a)}</div>`);
     });
     return `<div class="inf-toggle" data-uid="${uid}"><div class="inf-tabs">${tabs.join("")}</div>${panes.join("")}</div>`;
   }

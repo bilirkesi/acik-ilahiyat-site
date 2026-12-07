@@ -1,0 +1,12 @@
+{
+  "not": "Hap Bilgi: ünitenin hafıza yolunu (çizgi romandaki mekânlar) tek sayfada özetleyen infografik. İçerik kitaba ve kitapla karşılaştırılmış çizgi roman senaryosuna dayanır; düzen/stil baoyu-infographic (MIT) tanımlarından, görsel Google Flow'da çizildi. Kaynak promptlar: infografik-v2/.",
+  "units": [
+    {
+      "unit": 5,
+      "chapter": 5,
+      "title": "Hafıza Evi",
+      "file": "hap-bilgi-unite-5.jpg",
+      "note": "Çizgi romandaki Hafıza Evi: giriş holü (Kuvayı Milliye'den düzenli orduya), doğu penceresi (Gümrü, KAŞIĞA: Maraş, Urfa, Antep), salon (I. ve II. İnönü, İstiklal Marşı, Moskova), üst kat (Sakarya'dan Büyük Taarruz'a ve İzmir'e), kiler (7 iç, 3 dış kaynak)."
+    }
+  ]
+}

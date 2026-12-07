@@ -1,0 +1,12 @@
+{
+  "not": "Hap Bilgi: ünitenin hafıza yolunu (çizgi romandaki mekânlar) tek sayfada özetleyen infografik. İçerik kitaba dayanır; düzen/stil baoyu-infographic (MIT) tanımlarından, görsel Google Flow'da çizildi. Kaynak promptlar: infografik-v2/.",
+  "units": [
+    {
+      "unit": 3,
+      "chapter": 3,
+      "title": "Dört Eyvanlı Medrese",
+      "file": "hap-bilgi-unite-3.jpg",
+      "note": "Her eyvan bir mezhep: Doğu Haricîlik (tahkim, çıkış), Batı Mürcie (irca), Kuzey Kaderiyye (fiil insan iradesiyle), Güney Mu'tezile (iki menzil arası). Kitap özetiyle uyumlu; özeti okuduktan sonra tekrar için."
+    }
+  ]
+}
