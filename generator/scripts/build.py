@@ -289,8 +289,15 @@ def book_unit_images(proj, slug, out_dir):
     for u in json.loads(spec.read_text(encoding="utf-8")).get("units", []):
         name = f"kitap-unite-{u['unit']}.jpg"
         if (out_dir / name).exists():
-            out.append({"unit": u["unit"], "title": u["title"], "chapter": u.get("chapter"),
-                        "image": f"assets/{slug}/{name}"})
+            item = {"unit": u["unit"], "title": u["title"], "chapter": u.get("chapter"),
+                    "image": f"assets/{slug}/{name}"}
+            # Farklı versiyonlar (ör. hafıza sarayı haritası): kitap infografiğinin yanında sekme olur.
+            alts = [{"label": a.get("label") or "Farklı versiyon", "note": a.get("note") or "",
+                     "image": f"assets/{slug}/{a['file']}"}
+                    for a in u.get("alternatives") or [] if a.get("file") and (out_dir / a["file"]).exists()]
+            if alts:
+                item["alts"] = alts
+            out.append(item)
     return out
 
 
