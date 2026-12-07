@@ -42,9 +42,7 @@ FORECASTS = "data/forecasts"
 HALF_LIVES = [None, 4, 3, 2, 1]
 
 # ---- app.js ile aynı normalleştirme -------------------------------------------------------------
-TR_FOLD = str.maketrans({"ç": "c", "Ç": "c", "ğ": "g", "Ğ": "g", "ı": "i", "İ": "i", "I": "i", "ö": "o", "Ö": "o",
-                         "ş": "s", "Ş": "s", "ü": "u", "Ü": "u", "â": "a", "Â": "a", "î": "i", "Î": "i",
-                         "û": "u", "Û": "u"})
+from coursegraph.indexer import TR_FOLD  # noqa: E402  (tek katlama tablosu)
 
 
 def norm(s) -> str:

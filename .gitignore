@@ -3,6 +3,11 @@
 /assets/
 /logs/
 
+# Yerel checkout'ta duran, bu repoya ait olmayan klasörler (silinmez, yalnız izlenmez):
+# GitHub'dan indirilmiş eski bir zip kopyası ve ayrı bir proje.
+/acik-ilahiyat-site-main/
+/FrameWise/
+
 # Pipeline kilidi (calisma aninda olusur)
 /.pipeline.lock
 
