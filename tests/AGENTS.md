@@ -3,9 +3,12 @@
 ## Purpose
 - Guards the graph, quiz data, and export contracts so content and bundle edits do not silently break the site.
 - Uses only the Python standard library; no test framework dependency.
+- **A test pins intended behaviour, not whatever the code prints today.** Before writing an expected value, check it is right by the domain (Turkish, the exam, the book). An expectation that looks odd (`"Mâbed" → "mibed"`) is a bug report, not a contract: fix the code, never pin the output. The 2026-12-07 `â → i` fold bug survived because a test and `coursegraph/AGENTS.md` pinned it.
+- When the same rule lives in Python and in the browser (`app.js`), add a test that compares the two (a table comparison, and a node run where behaviour matters), not two separate fixed-value tests.
 
 ## Ownership
-- `test_indexer.py` — `fold`/`tokenize` (Turkish casing, diacritics, Arabic script) and `GraphBuilder` upsert/dedup.
+- `test_indexer.py` — `fold`/`tokenize` (Turkish casing, `â/î/û → a/i/u`, diacritics, Arabic script), `app.js` `CG_FOLD` equal to `TR_FOLD_MAP`, and `GraphBuilder` upsert/dedup.
+- `test_turkish_fold.py` — repo-wide guard for the one Turkish fold table (`coursegraph.indexer.TR_FOLD_MAP`): every fold dict/object in `coursegraph/`, `scripts/`, `generator/`, `extensions/`, `tests/` must agree with it letter by letter, a two-string `str.maketrans("…", "…")` with Turkish letters is refused (a shifted letter is invisible there), the site template has a single fold table, and a node run checks `app.js` `fold`, `norm` and `chatNorm` against Python `fold()` (skips without node).
 - `test_past_exams.py` — unit configs, keyword extraction, unit classification.
 - `test_coursegraph_extras.py` — `sitekeys.hash_str` equal to `app.js` `hashStr` (fixed values, plus a node run that skips without node), term matching, `order_units` and the Mezhepler sessions in unit order within units 1-5, the book-check unit map, `vize_chapters` in `exam_forecast.scope_units`, the graph's new layers and flag rules, and `site/graphx.js` ids plus its place in `SHELL_FILES`.
 - `test_exam_forecast.py` — `scripts/exam_forecast.py`: `norm`/vague-answer rules equal to `app.js`, unit shares, frequent answers and year half-life, the scorecard metrics, plain-text question input (refuses a question without an answer), `university.json` edits that touch only `forecast`, and the frozen `2026-guz-vize` snapshot (re-frozen on 2026-12-02, before the 2026-12-05 exam, so Mezhepler now carries its 1-6 scope; the test reads the scope from `scope_units()` and also pins it, so a live scope that moves after the freeze fails instead of drifting).
