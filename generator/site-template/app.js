@@ -8427,7 +8427,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
         <p class="muted small">Kitap s. ${esc(s.sayfalar)}${s.not ? ". " + esc(s.not) : ""}</p>
         <div class="btn-row"><button type="button" class="btn ghost small" data-cz-say="${s.id}">Şeridi dinle</button>${s.ses ? `<span class="muted small">İki sesli kayıt, ${Math.max(1, Math.round(s.ses.sure / 60))} dk · ${esc(s.ses.kaynak)}</span>` : ""}</div>
         <div class="cz-panels${study.czHide ? " cz-hide" : ""}">${panels}</div>
-        ${s.video ? `<figure class="cz-video"><video controls preload="none" playsinline width="720" height="1280" poster="${esc((s.paneller[0] || {}).gorsel || "")}" src="${esc(s.video)}">Tarayıcınız videoyu oynatamıyor. <a href="${esc(s.video)}">Videoyu indir</a>.</video><figcaption class="muted small">Şeridin videosu: paneller ve iki sesli anlatım birlikte.</figcaption></figure>` : ""}
+        ${s.video ? `<figure class="cz-video"><video controls preload="none" playsinline width="720" height="1280" poster="${esc((s.paneller[0] || {}).gorsel || "")}" src="${esc(s.video)}"><track kind="captions" src="${esc(s.video.replace(/\.mp4$/, ".vtt"))}" srclang="tr" label="Türkçe" default>Tarayıcınız videoyu oynatamıyor. <a href="${esc(s.video)}">Videoyu indir</a>.</video><figcaption class="muted small">Şeridin videosu: paneller ve iki sesli anlatım birlikte.</figcaption></figure>` : ""}
         <h3>Şerit sonu soruları</h3><ol class="cz-qs">${qs}</ol>
       </section>`;
     }).join("");

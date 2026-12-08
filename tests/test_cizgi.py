@@ -152,6 +152,27 @@ class TestCizgiBundle(unittest.TestCase):
             self.assertEqual(seritler[0]["video"], "assets/x/cizgi-video/u2-s1.mp4")
             self.assertNotIn("video", seritler[1])
 
+    def test_write_cizgi_writes_captions_for_each_video(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "data" / "x").mkdir(parents=True)
+            (root / "data" / "x" / "cizgi.json").write_text(
+                '{"uniteler": [{"unite": 1, "seritler": [{"id": 1, "video": "assets/x/cizgi-video/u1-s1.mp4",'
+                ' "ses": {"sure": 10.0, "paneller": [0.0, 4.0]},'
+                ' "paneller": [{"balon": [{"kim": "D", "metin": "Birinci."}], "sahne": "x"},'
+                ' {"sahne": "İkinci sahne.", "balon": []}]}]}]}',
+                encoding="utf-8")
+            video = root / "site" / "assets" / "x" / "cizgi-video"
+            video.mkdir(parents=True)
+            (video / "u1-s1.mp4").write_bytes(b"\x00")
+            build_mod.write_cizgi(root, root / "site", ["x"])
+            vtt = (video / "u1-s1.vtt").read_text(encoding="utf-8")
+            self.assertTrue(vtt.startswith("WEBVTT"))
+            self.assertIn("00:00:00.000 --> 00:00:04.000", vtt)
+            self.assertIn("00:00:04.000 --> 00:00:10.000", vtt)
+            self.assertIn("Birinci.", vtt)
+            self.assertIn("İkinci sahne.", vtt)
+
     def test_strip_video_references_point_at_existing_files(self) -> None:
         seen = 0
         for path in sorted((ROOT / "data").glob("*/cizgi.json")):

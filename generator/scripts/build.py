@@ -245,6 +245,43 @@ def write_okuma(root, site, order):
                                    encoding="utf-8")
 
 
+def _vtt_time(seconds):
+    ms = int(round(float(seconds) * 1000))
+    h, ms = divmod(ms, 3600000)
+    m, ms = divmod(ms, 60000)
+    s, ms = divmod(ms, 1000)
+    return f"{h:02d}:{m:02d}:{s:02d}.{ms:03d}"
+
+
+def _cue_text(panel):
+    balon = " ".join((b.get("metin") or "").strip() for b in panel.get("balon") or []).strip()
+    return balon or (panel.get("sahne") or "").strip()
+
+
+def write_strip_captions(site, rel, strip):
+    """Şerit videosunun altyazısı: ses.paneller zamanları + panel metni -> <video>.vtt."""
+    ses = strip.get("ses") or {}
+    starts = ses.get("paneller") or []
+    paneller = strip.get("paneller") or []
+    if not starts or not paneller:
+        return None
+    out = site / (rel[:-4] + ".vtt" if rel.endswith(".mp4") else rel + ".vtt")
+    lines = ["WEBVTT", ""]
+    for i, start in enumerate(starts):
+        end = starts[i + 1] if i + 1 < len(starts) else (ses.get("sure") or float(start) + 5)
+        if end <= start:
+            continue
+        text = _cue_text(paneller[i]) if i < len(paneller) else ""
+        if not text:
+            continue
+        lines += [f"{_vtt_time(start)} --> {_vtt_time(end)}", text, ""]
+    if len(lines) <= 2:
+        return None
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text("\n".join(lines), encoding="utf-8")
+    return out
+
+
 def write_cizgi(root, site, order):
     """data/<slug>/cizgi.json (çizgi roman senaryoları) -> site/cizgi.js (window.CIZGI).
 
@@ -262,6 +299,7 @@ def write_cizgi(root, site, order):
                     rel = s.get("video") or f"assets/{slug}/cizgi-video/u{u.get('unite')}-s{s.get('id')}.mp4"
                     if (site / rel).exists():
                         s["video"] = rel
+                        write_strip_captions(site, rel, s)
                     else:
                         s.pop("video", None)
             out[slug] = d
