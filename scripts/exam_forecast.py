@@ -326,8 +326,11 @@ def git_head(root: Path) -> str:
 
 
 def session_kind(exam: dict) -> str:
-    """app.js pastKind(): dönem sonu oturumları "exam": "final" / "-final-" kimliği taşır, gerisi vize."""
-    return "final" if exam.get("exam") == "final" or re.search(r"-final(-|$)", exam.get("exam_id") or "") else "vize"
+    """app.js pastKind(): dönem sonu ("exam": "final" / "-final-") ve yaz okulu ("exam": "yaz" / "-yaz-") oturumları
+    tüm üniteleri kapsadığı için final sayılır, gerisi vize."""
+    if exam.get("exam") in ("final", "yaz") or re.search(r"-(final|yaz)(-|$)", exam.get("exam_id") or ""):
+        return "final"
+    return "vize"
 
 
 def kind_sessions(sessions: list[dict], kind: str) -> list[dict]:

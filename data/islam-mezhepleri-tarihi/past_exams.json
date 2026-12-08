@@ -2688,6 +2688,2694 @@
   ]
  },
  {
+  "exam_id": "20252026-yaz-d",
+  "year": "2025-2026",
+  "term": "yaz",
+  "group": "D",
+  "file": "İSLÂM MEZHEPLERİ TARİHİ - Çıkmış Sınav Soruları (5).pdf",
+  "exam": "yaz",
+  "answer_key": {
+   "1": "B",
+   "2": "E",
+   "3": "C",
+   "4": "E",
+   "5": "B",
+   "6": "E",
+   "7": "D",
+   "8": "C",
+   "9": "C",
+   "10": "A",
+   "11": "B",
+   "12": "C",
+   "13": "E",
+   "14": "A",
+   "15": "D",
+   "16": "D",
+   "17": "D",
+   "18": "A",
+   "19": "A",
+   "20": "B"
+  },
+  "questions": [
+   {
+    "n": 1,
+    "stem": "İSLÂM MEZHEPLERİ TARİHİ D Aşağıdakilerden hangisi İslam mezhepleri tarihi biliminin amaçlarından biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Müslüman toplumların dinî, siyasî, sosyolojik ve psikolojik bakımlardan karşılaştıkları sorunlara çözümler üretmek",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Hangi mezhebin kurtuluşa eren fırka olduğunu tespit etmek",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Ortaya koyduğu objektif bulgularla mezhep ve gruplar arasındaki önyargıları gidermek",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Mezheplerin düşünce ve faaliyetleriyle İslâm medeniyetinin gelişimine sağladı ğı katkıları ortaya koymak",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Günümüz Müslümanlarının sahip oldu ğu farklı düşünce biçimlerini daha iyi anlama ya katkı sağlamak",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 2,
+    "stem": "Müteşâbihat olarak adlandırılan ayetlerin zahirî anlamlarına göre yorumlanması anlayışı aşağıdaki mezheplerden hangisinin doğmasına yol açmıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Maturidilik",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Haricilik",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Mu'tezile",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "İsmailiyye",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Mücessime",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 3,
+    "stem": "Mezhepler, bireysel ve toplumsal bir kişilik olarak insanın, dini anlama ve yorumlama biçimlerinin zamanla kurumsallaşması üzerine kuruludur. Yukarıdaki cümle mezheplerin doğuşu üzerinde etkisi olan faktörlerden hangisi hakkında bilgi içerir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Fizîki faktörler",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Politik faktörler",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Psiko-sosyal faktörler",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Dinî faktörler",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Ekonomik faktörler",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 4,
+    "stem": "Dinin özündeki ve Müslüman toplumun bütünlüğündeki bozulmayı ifade eden kavram aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Bid’at",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Dalâlet",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "İttifak",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Makâlât",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Tefrika",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 5,
+    "stem": "Mu‘tezile mezhebinin kurucusu aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ebü’l-Kâsım el-Belhî",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Vâsıl b. Atâ",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Bişr b. el-Mu‘temir",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Amr b. Osman",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Hasan-ı Basrî",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 6,
+    "stem": "Aşağıdakilerden hangisi Ashâb-ı Hadis'in takip ettikleri metodik prensipler den biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Sükut",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Acz-i itiraf",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Tasdik",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "İmsak",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Cedel",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 7,
+    "stem": "Aşağıdakilerden hangisi Ehl-i Sünnet düşünce ekolünün şekillenmesinde etkili olan isimlerden biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ebû Hanife",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Hâris el-Muhâsibî",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ebû Ali el-Kerâbîsî",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Kâdî Abdülcebbâr",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Ahmed b. Hanbel",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 8,
+    "stem": "hakem tayinini, yani tahkimi kabul etmesinden dolayı Hz. Ali'yi suçlayıp ondan ayrılanların meydana getirdiği bir fırkadır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ahmediyye",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Mürcie",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Haricîlik",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Sünnîlik",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Mu’tezile",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 9,
+    "stem": "İmamiyye Şiası'na göre bir insanın can ve malını kurtarmak için, hakikatte sahip olduğu görüş ve inancını saklaması veya aksini söylemesi aşağıdakilerden hangisi ile izah edilebilir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Bedâ",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Rec‘at",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Takiyye",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Gaybet-i suğra",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Gaybet-i kübra",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 10,
+    "stem": "Şii itikadında ilâhî ruhun Hz. Peygamber’e, sonra da Ali ve evlatlarına intikal etmesi inancına ne ad verilir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Hulul",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Teşbih",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Hudus'ul-ilm",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Beda",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Rec'at",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 11,
+    "stem": "2026 YAZ OKULU - D D Şia'yı diğer mezheplerden ayıran en temel görüşü aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "İmanda eşitlik",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "İmamet",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Emr bi’l-ma‘rûf ve nehy ‘ani’l-münker",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Nübüvvet",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Halku'l-Kur'an",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 12,
+    "stem": "İmamiyye'ye göre ölümden sonra ahiret hayatının hak olduğu inancını açıklayan inanç esası aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tevhid",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Nübüvvet",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Mead",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Adalet",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "İmamet",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 13,
+    "stem": "Alevilikte ''Hak-Muhammed-Ali'' üçleri ile kastedilen aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Mana, isim, bab",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Uluhiyet, velayet, mehdiyyet",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Nübüvvet, velayet, samimiyet",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Eline, beline, diline sahip olmak",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Uluhiyet, nübüvvet, velayet",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 14,
+    "stem": "Ali b. Ebî Talib’ten den başka ilah, Muhammed Mahmûd’dan başka hicâb, Selmân-ı Fârisî’den başka bâb olmadığına şehadet etmek hangi fırkanın temel akidesini oluşturur?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Nusayrîlik",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Yezidîlik",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Şiîlik",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Dürzîlik",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "İsmâîlîlik",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 15,
+    "stem": "Nusayrilikte ergenlik çağına gelen erkekler, “sırları” öğrenmek üzere ------- adı verilen, Nusayrîliği bilen kimsenin yanına gönderilir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+    "options": [
+     {
+      "key": "A",
+      "text": "nakib ü necib",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "din alimi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "din şeyhi",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "din amcası",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "nükebâ-i din",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 16,
+    "stem": "Alevîlik’te ve Bektaşîlik geleneğinde Hakk'a yürüyen bir kimse için “helallık alma” temelli yapılan erkana ne ad verilir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Görgü erkanı",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Baş okutma erkanı",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Koldan kopan erkanı",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Dardan indirme erkanı",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Düşkünlük erkanı",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 17,
+    "stem": "Aşağıdakilerden hangisi İslâmcılığın temel meselelerinden biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Eğitimde ıslah",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Bilimde ilerleme",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Halkın yönetime katılması",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Hilafetin korunması",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Müslümanların birliği",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 18,
+    "stem": "Osmanlı ülkesinde bir fikir akımı olarak İslamcılığın çıkışı hangi olayla başlatılmaktadır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Sırât-ı Müstakîm dergisinin yayın hayatına başlaması",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "II. Abdülhamid’in tahttan indirilişi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "93 Osmanlı - Rus Harbi",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "31 Mart Vak’ası",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Tanzimat’ın ilanı",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 19,
+    "stem": "Aşağıdakilerden hangisi Ahmedîliğin sosyo-kültürel arka planıyla ilgili tarihsel gerçeklerden biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "İran’dan Hindistan’a doğru büyük göçlerin olması",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Ekber Şah’ın dîn-i ilâhî kurma çabası",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Hint mistisizmi",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Sipâhi isyanının başarısızlıkla sonuçlanması",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Hindistan’ın çok farklı din ve etnik unsura sahip olması",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 20,
+    "stem": "Yasal olarak Ahmediyye mensuplarının “İslam dışı azınlık” olarak kabul edildiği ülke aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Türkiye",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Pakistan",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Hindistan",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Endonezya",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Rusya",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   }
+  ]
+ },
+ {
+  "exam_id": "20252026-yaz-c",
+  "year": "2025-2026",
+  "term": "yaz",
+  "group": "C",
+  "file": "İSLÂM MEZHEPLERİ TARİHİ - Çıkmış Sınav Soruları (5).pdf",
+  "exam": "yaz",
+  "answer_key": {
+   "1": "A",
+   "2": "C",
+   "3": "C",
+   "4": "C",
+   "5": "E",
+   "6": "B",
+   "7": "D",
+   "8": "B",
+   "9": "B",
+   "10": "D",
+   "11": "E",
+   "12": "E",
+   "13": "D",
+   "14": "A",
+   "15": "A",
+   "16": "E",
+   "17": "A",
+   "18": "D",
+   "19": "B",
+   "20": "C"
+  },
+  "questions": [
+   {
+    "n": 1,
+    "stem": "İSLÂM MEZHEPLERİ TARİHİ C Aşağıdakilerden hangisi İslam mezhepleri tarihi biliminin amaçlarından biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Hangi mezhebin kurtuluşa eren fırka olduğunu tespit etmek",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Günümüz Müslümanlarının sahip oldu ğu farklı düşünce biçimlerini daha iyi anlama ya katkı sağlamak",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ortaya koyduğu objektif bulgularla mezhep ve gruplar arasındaki önyargıları gidermek",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Müslüman toplumların dinî, siyasî, sosyolojik ve psikolojik bakımlardan karşılaştıkları sorunlara çözümler üretmek",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Mezheplerin düşünce ve faaliyetleriyle İslâm medeniyetinin gelişimine sağladı ğı katkıları ortaya koymak",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 2,
+    "stem": "Dinin özündeki ve Müslüman toplumun bütünlüğündeki bozulmayı ifade eden kavram aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Makâlât",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Bid’at",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Tefrika",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "İttifak",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Dalâlet",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 3,
+    "stem": "Mezhepler, bireysel ve toplumsal bir kişilik olarak insanın, dini anlama ve yorumlama biçimlerinin zamanla kurumsallaşması üzerine kuruludur. Yukarıdaki cümle mezheplerin doğuşu üzerinde etkisi olan faktörlerden hangisi hakkında bilgi içerir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Fizîki faktörler",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Politik faktörler",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Psiko-sosyal faktörler",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Dinî faktörler",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Ekonomik faktörler",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 4,
+    "stem": "Müteşâbihat olarak adlandırılan ayetlerin zahirî anlamlarına göre yorumlanması anlayışı aşağıdaki mezheplerden hangisinin doğmasına yol açmıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Mu'tezile",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "İsmailiyye",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Mücessime",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Maturidilik",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Haricilik",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 5,
+    "stem": "Aşağıdakilerden hangisi Ashâb-ı Hadis'in takip ettikleri metodik prensipler den biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Sükut",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Acz-i itiraf",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Tasdik",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "İmsak",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Cedel",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 6,
+    "stem": "hakem tayinini, yani tahkimi kabul etmesinden dolayı Hz. Ali'yi suçlayıp ondan ayrılanların meydana getirdiği bir fırkadır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Sünnîlik",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Haricîlik",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Mürcie",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Mu’tezile",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Ahmediyye",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 7,
+    "stem": "Mu‘tezile mezhebinin kurucusu aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Bişr b. el-Mu‘temir",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Ebü’l-Kâsım el-Belhî",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Hasan-ı Basrî",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Vâsıl b. Atâ",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Amr b. Osman",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 8,
+    "stem": "Aşağıdakilerden hangisi Ehl-i Sünnet düşünce ekolünün şekillenmesinde etkili olan isimlerden biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ebû Hanife",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Kâdî Abdülcebbâr",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Ebû Ali el-Kerâbîsî",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Ahmed b. Hanbel",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Hâris el-Muhâsibî",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 9,
+    "stem": "İmamiyye Şiası'na göre bir insanın can ve malını kurtarmak için, hakikatte sahip olduğu görüş ve inancını saklaması veya aksini söylemesi aşağıdakilerden hangisi ile izah edilebilir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Bedâ",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Takiyye",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Rec‘at",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Gaybet-i suğra",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Gaybet-i kübra",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 10,
+    "stem": "Şia'yı diğer mezheplerden ayıran en temel görüşü aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Nübüvvet",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "İmanda eşitlik",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Emr bi’l-ma‘rûf ve nehy ‘ani’l-münker",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "İmamet",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Halku'l-Kur'an",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 11,
+    "stem": "2026 YAZ OKULU - C C İmamiyye'ye göre ölümden sonra ahiret hayatının hak olduğu inancını açıklayan inanç esası aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Nübüvvet",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Adalet",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Tevhid",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "İmamet",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Mead",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 12,
+    "stem": "Şii itikadında ilâhî ruhun Hz. Peygamber’e, sonra da Ali ve evlatlarına intikal etmesi inancına ne ad verilir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Hudus'ul-ilm",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Rec'at",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Teşbih",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Beda",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Hulul",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 13,
+    "stem": "Alevîlik’te ve Bektaşîlik geleneğinde Hakk'a yürüyen bir kimse için “helallık alma” temelli yapılan erkana ne ad verilir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Görgü erkanı",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Koldan kopan erkanı",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Baş okutma erkanı",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Dardan indirme erkanı",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Düşkünlük erkanı",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 14,
+    "stem": "Alevilikte ''Hak-Muhammed-Ali'' üçleri ile kastedilen aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Uluhiyet, nübüvvet, velayet",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Uluhiyet, velayet, mehdiyyet",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Nübüvvet, velayet, samimiyet",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Eline, beline, diline sahip olmak",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Mana, isim, bab",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 15,
+    "stem": "Nusayrilikte ergenlik çağına gelen erkekler, “sırları” öğrenmek üzere ------- adı verilen, Nusayrîliği bilen kimsenin yanına gönderilir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+    "options": [
+     {
+      "key": "A",
+      "text": "din amcası",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "din şeyhi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "nükebâ-i din",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "nakib ü necib",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "din alimi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 16,
+    "stem": "Ali b. Ebî Talib’ten den başka ilah, Muhammed Mahmûd’dan başka hicâb, Selmân-ı Fârisî’den başka bâb olmadığına şehadet etmek hangi fırkanın temel akidesini oluşturur?",
+    "options": [
+     {
+      "key": "A",
+      "text": "İsmâîlîlik",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Şiîlik",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Dürzîlik",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Yezidîlik",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Nusayrîlik",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 17,
+    "stem": "Osmanlı ülkesinde bir fikir akımı olarak İslamcılığın çıkışı hangi olayla başlatılmaktadır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Sırât-ı Müstakîm dergisinin yayın hayatına başlaması",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "II. Abdülhamid’in tahttan indirilişi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "93 Osmanlı - Rus Harbi",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "31 Mart Vak’ası",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Tanzimat’ın ilanı",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 18,
+    "stem": "Aşağıdakilerden hangisi İslâmcılığın temel meselelerinden biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Eğitimde ıslah",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Bilimde ilerleme",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Halkın yönetime katılması",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Hilafetin korunması",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Müslümanların birliği",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 19,
+    "stem": "Aşağıdakilerden hangisi Ahmedîliğin sosyo-kültürel arka planıyla ilgili tarihsel gerçeklerden biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ekber Şah’ın dîn-i ilâhî kurma çabası",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "İran’dan Hindistan’a doğru büyük göçlerin olması",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Sipâhi isyanının başarısızlıkla sonuçlanması",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Hindistan’ın çok farklı din ve etnik unsura sahip olması",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Hint mistisizmi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 20,
+    "stem": "Yasal olarak Ahmediyye mensuplarının “İslam dışı azınlık” olarak kabul edildiği ülke aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Rusya",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Türkiye",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Pakistan",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Endonezya",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Hindistan",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   }
+  ]
+ },
+ {
+  "exam_id": "20252026-yaz-b",
+  "year": "2025-2026",
+  "term": "yaz",
+  "group": "B",
+  "file": "İSLÂM MEZHEPLERİ TARİHİ - Çıkmış Sınav Soruları (5).pdf",
+  "exam": "yaz",
+  "answer_key": {
+   "1": "E",
+   "2": "C",
+   "3": "D",
+   "4": "B",
+   "5": "D",
+   "6": "E",
+   "7": "B",
+   "8": "B",
+   "9": "C",
+   "10": "A",
+   "11": "A",
+   "12": "C",
+   "13": "E",
+   "14": "A",
+   "15": "E",
+   "16": "B",
+   "17": "A",
+   "18": "D",
+   "19": "D",
+   "20": "C"
+  },
+  "questions": [
+   {
+    "n": 1,
+    "stem": "İSLÂM MEZHEPLERİ TARİHİ B Aşağıdakilerden hangisi İslam mezhepleri tarihi biliminin amaçlarından biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Müslüman toplumların dinî, siyasî, sosyolojik ve psikolojik bakımlardan karşılaştıkları sorunlara çözümler üretmek",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Mezheplerin düşünce ve faaliyetleriyle İslâm medeniyetinin gelişimine sağladı ğı katkıları ortaya koymak",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Günümüz Müslümanlarının sahip oldu ğu farklı düşünce biçimlerini daha iyi anlama ya katkı sağlamak",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Ortaya koyduğu objektif bulgularla mezhep ve gruplar arasındaki önyargıları gidermek",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Hangi mezhebin kurtuluşa eren fırka olduğunu tespit etmek",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 2,
+    "stem": "Mezhepler, bireysel ve toplumsal bir kişilik olarak insanın, dini anlama ve yorumlama biçimlerinin zamanla kurumsallaşması üzerine kuruludur. Yukarıdaki cümle mezheplerin doğuşu üzerinde etkisi olan faktörlerden hangisi hakkında bilgi içerir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Fizîki faktörler",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Politik faktörler",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Psiko-sosyal faktörler",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Dinî faktörler",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Ekonomik faktörler",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 3,
+    "stem": "Müteşâbihat olarak adlandırılan ayetlerin zahirî anlamlarına göre yorumlanması anlayışı aşağıdaki mezheplerden hangisinin doğmasına yol açmıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Haricilik",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Mu'tezile",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Maturidilik",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Mücessime",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "İsmailiyye",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 4,
+    "stem": "Dinin özündeki ve Müslüman toplumun bütünlüğündeki bozulmayı ifade eden kavram aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Bid’at",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Tefrika",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "İttifak",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Makâlât",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Dalâlet",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 5,
+    "stem": "Aşağıdakilerden hangisi Ehl-i Sünnet düşünce ekolünün şekillenmesinde etkili olan isimlerden biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ebû Hanife",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Hâris el-Muhâsibî",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ebû Ali el-Kerâbîsî",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Kâdî Abdülcebbâr",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Ahmed b. Hanbel",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 6,
+    "stem": "Aşağıdakilerden hangisi Ashâb-ı Hadis'in takip ettikleri metodik prensipler den biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Sükut",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Acz-i itiraf",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Tasdik",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "İmsak",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Cedel",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 7,
+    "stem": "Mu‘tezile mezhebinin kurucusu aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Bişr b. el-Mu‘temir",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Vâsıl b. Atâ",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Ebü’l-Kâsım el-Belhî",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Amr b. Osman",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Hasan-ı Basrî",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 8,
+    "stem": "hakem tayinini, yani tahkimi kabul etmesinden dolayı Hz. Ali'yi suçlayıp ondan ayrılanların meydana getirdiği bir fırkadır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Mu’tezile",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Haricîlik",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Mürcie",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Ahmediyye",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Sünnîlik",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 9,
+    "stem": "Şia'yı diğer mezheplerden ayıran en temel görüşü aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "İmanda eşitlik",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Emr bi’l-ma‘rûf ve nehy ‘ani’l-münker",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "İmamet",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Nübüvvet",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Halku'l-Kur'an",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 10,
+    "stem": "Şii itikadında ilâhî ruhun Hz. Peygamber’e, sonra da Ali ve evlatlarına intikal etmesi inancına ne ad verilir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Hulul",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Teşbih",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Hudus'ul-ilm",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Beda",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Rec'at",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 11,
+    "stem": "İmamiyye'ye göre ölümden sonra ahiret hayatının hak olduğu inancını açıklayan inanç esası aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Mead",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Tevhid",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Adalet",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "İmamet",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Nübüvvet",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 12,
+    "stem": "2026 YAZ OKULU - B İmamiyye Şiası'na göre bir insanın can ve malını kurtarmak için, hakikatte sahip olduğu görüş ve inancını saklaması veya aksini söylemesi aşağıdakilerden hangisi ile izah edilebilir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Rec‘at",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Bedâ",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Takiyye",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Gaybet-i suğra",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Gaybet-i kübra",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 13,
+    "stem": "Alevîlik’te ve Bektaşîlik geleneğinde Hakk'a yürüyen bir kimse için “helallık alma” temelli yapılan erkana ne ad verilir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Görgü erkanı",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Koldan kopan erkanı",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Baş okutma erkanı",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Düşkünlük erkanı",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Dardan indirme erkanı",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 14,
+    "stem": "Alevilikte ''Hak-Muhammed-Ali'' üçleri ile kastedilen aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Uluhiyet, nübüvvet, velayet",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Uluhiyet, velayet, mehdiyyet",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Nübüvvet, velayet, samimiyet",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Eline, beline, diline sahip olmak",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Mana, isim, bab",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 15,
+    "stem": "Ali b. Ebî Talib’ten den başka ilah, Muhammed Mahmûd’dan başka hicâb, Selmân-ı Fârisî’den başka bâb olmadığına şehadet etmek hangi fırkanın temel akidesini oluşturur?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Dürzîlik",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Yezidîlik",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "İsmâîlîlik",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Şiîlik",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Nusayrîlik",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 16,
+    "stem": "Nusayrilikte ergenlik çağına gelen erkekler, “sırları” öğrenmek üzere ------- adı verilen, Nusayrîliği bilen kimsenin yanına gönderilir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+    "options": [
+     {
+      "key": "A",
+      "text": "nükebâ-i din",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "din amcası",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "nakib ü necib",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "din şeyhi",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "din alimi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 17,
+    "stem": "Osmanlı ülkesinde bir fikir akımı olarak İslamcılığın çıkışı hangi olayla başlatılmaktadır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Sırât-ı Müstakîm dergisinin yayın hayatına başlaması",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "II. Abdülhamid’in tahttan indirilişi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "93 Osmanlı - Rus Harbi",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "31 Mart Vak’ası",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Tanzimat’ın ilanı",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 18,
+    "stem": "Aşağıdakilerden hangisi İslâmcılığın temel meselelerinden biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Eğitimde ıslah",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Bilimde ilerleme",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Halkın yönetime katılması",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Hilafetin korunması",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Müslümanların birliği",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 19,
+    "stem": "Aşağıdakilerden hangisi Ahmedîliğin sosyo-kültürel arka planıyla ilgili tarihsel gerçeklerden biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Hindistan’ın çok farklı din ve etnik unsura sahip olması",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Ekber Şah’ın dîn-i ilâhî kurma çabası",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Sipâhi isyanının başarısızlıkla sonuçlanması",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "İran’dan Hindistan’a doğru büyük göçlerin olması",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Hint mistisizmi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 20,
+    "stem": "Yasal olarak Ahmediyye mensuplarının “İslam dışı azınlık” olarak kabul edildiği ülke aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Rusya",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Hindistan",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Pakistan",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Endonezya",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Türkiye",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   }
+  ]
+ },
+ {
+  "exam_id": "20252026-yaz-a",
+  "year": "2025-2026",
+  "term": "yaz",
+  "group": "A",
+  "file": "İSLÂM MEZHEPLERİ TARİHİ - Çıkmış Sınav Soruları (5).pdf",
+  "exam": "yaz",
+  "answer_key": {
+   "1": "A",
+   "2": "B",
+   "3": "E",
+   "4": "C",
+   "5": "D",
+   "6": "E",
+   "7": "B",
+   "8": "E",
+   "9": "B",
+   "10": "D",
+   "11": "C",
+   "12": "E",
+   "13": "A",
+   "14": "D",
+   "15": "B",
+   "16": "A",
+   "17": "C",
+   "18": "C",
+   "19": "D",
+   "20": "A"
+  },
+  "questions": [
+   {
+    "n": 1,
+    "stem": "İSLÂM MEZHEPLERİ TARİHİ A Dinin özündeki ve Müslüman toplumun bütünlüğündeki bozulmayı ifade eden kavram aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tefrika",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Bid’at",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Dalâlet",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "İttifak",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Makâlât",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 2,
+    "stem": "Mezhepler, bireysel ve toplumsal bir kişilik olarak insanın, dini anlama ve yorumlama biçimlerinin zamanla kurumsallaşması üzerine kuruludur. Yukarıdaki cümle mezheplerin doğuşu üzerinde etkisi olan faktörlerden hangisi hakkında bilgi içerir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Fizîki faktörler",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Psiko-sosyal faktörler",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Politik faktörler",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Dinî faktörler",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Ekonomik faktörler",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 3,
+    "stem": "Müteşâbihat olarak adlandırılan ayetlerin zahirî anlamlarına göre yorumlanması anlayışı aşağıdaki mezheplerden hangisinin doğmasına yol açmıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Haricilik",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "İsmailiyye",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Maturidilik",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Mu'tezile",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Mücessime",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 4,
+    "stem": "Aşağıdakilerden hangisi İslam mezhepleri tarihi biliminin amaçlarından biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ortaya koyduğu objektif bulgularla mezhep ve gruplar arasındaki önyargıları gidermek",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Günümüz Müslümanlarının sahip oldu ğu farklı düşünce biçimlerini daha iyi anlama ya katkı sağlamak",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Hangi mezhebin kurtuluşa eren fırka olduğunu tespit etmek",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Mezheplerin düşünce ve faaliyetleriyle İslâm medeniyetinin gelişimine sağladı ğı katkıları ortaya koymak",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Müslüman toplumların dinî, siyasî, sosyolojik ve psikolojik bakımlardan karşılaştıkları sorunlara çözümler üretmek",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 5,
+    "stem": "Aşağıdakilerden hangisi Ehl-i Sünnet düşünce ekolünün şekillenmesinde etkili olan isimlerden biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ebû Hanife",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Hâris el-Muhâsibî",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ebû Ali el-Kerâbîsî",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Kâdî Abdülcebbâr",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Ahmed b. Hanbel",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 6,
+    "stem": "hakem tayinini, yani tahkimi kabul etmesinden dolayı Hz. Ali'yi suçlayıp ondan ayrılanların meydana getirdiği bir fırkadır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Sünnîlik",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Mürcie",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ahmediyye",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Mu’tezile",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Haricîlik",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 7,
+    "stem": "Aşağıdakilerden hangisi Ashâb-ı Hadis'in takip ettikleri metodik prensipler den biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tasdik",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Cedel",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Acz-i itiraf",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "İmsak",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Sükut",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 8,
+    "stem": "Mu‘tezile mezhebinin kurucusu aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Bişr b. el-Mu‘temir",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Ebü’l-Kâsım el-Belhî",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Amr b. Osman",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Hasan-ı Basrî",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Vâsıl b. Atâ",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 9,
+    "stem": "İmamiyye Şiası'na göre bir insanın can ve malını kurtarmak için, hakikatte sahip olduğu görüş ve inancını saklaması veya aksini söylemesi aşağıdakilerden hangisi ile izah edilebilir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Bedâ",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Takiyye",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Rec‘at",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Gaybet-i suğra",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Gaybet-i kübra",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 10,
+    "stem": "İmamiyye'ye göre ölümden sonra ahiret hayatının hak olduğu inancını açıklayan inanç esası aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "İmamet",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Nübüvvet",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Tevhid",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Mead",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Adalet",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 11,
+    "stem": "2026 YAZ OKULU - A Şia'yı diğer mezheplerden ayıran en temel görüşü aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Nübüvvet",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Emr bi’l-ma‘rûf ve nehy ‘ani’l-münker",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "İmamet",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "İmanda eşitlik",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Halku'l-Kur'an",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 12,
+    "stem": "Şii itikadında ilâhî ruhun Hz. Peygamber’e, sonra da Ali ve evlatlarına intikal etmesi inancına ne ad verilir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Teşbih",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Beda",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Hudus'ul-ilm",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Rec'at",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Hulul",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 13,
+    "stem": "Alevilikte ''Hak-Muhammed-Ali'' üçleri ile kastedilen aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Uluhiyet, nübüvvet, velayet",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Uluhiyet, velayet, mehdiyyet",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Nübüvvet, velayet, samimiyet",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Eline, beline, diline sahip olmak",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Mana, isim, bab",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 14,
+    "stem": "Alevîlik’te ve Bektaşîlik geleneğinde Hakk'a yürüyen bir kimse için “helallık alma” temelli yapılan erkana ne ad verilir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Görgü erkanı",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Koldan kopan erkanı",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Baş okutma erkanı",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Dardan indirme erkanı",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Düşkünlük erkanı",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 15,
+    "stem": "Nusayrilikte ergenlik çağına gelen erkekler, “sırları” öğrenmek üzere ------- adı verilen, Nusayrîliği bilen kimsenin yanına gönderilir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+    "options": [
+     {
+      "key": "A",
+      "text": "din alimi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "din amcası",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "nükebâ-i din",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "nakib ü necib",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "din şeyhi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 16,
+    "stem": "Ali b. Ebî Talib’ten den başka ilah, Muhammed Mahmûd’dan başka hicâb, Selmân-ı Fârisî’den başka bâb olmadığına şehadet etmek hangi fırkanın temel akidesini oluşturur?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Nusayrîlik",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "İsmâîlîlik",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Yezidîlik",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Dürzîlik",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Şiîlik",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 17,
+    "stem": "Yasal olarak Ahmediyye mensuplarının “İslam dışı azınlık” olarak kabul edildiği ülke aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Hindistan",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Endonezya",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Pakistan",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Rusya",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Türkiye",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 18,
+    "stem": "Aşağıdakilerden hangisi Ahmedîliğin sosyo-kültürel arka planıyla ilgili tarihsel gerçeklerden biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Hindistan’ın çok farklı din ve etnik unsura sahip olması",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Ekber Şah’ın dîn-i ilâhî kurma çabası",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "İran’dan Hindistan’a doğru büyük göçlerin olması",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Hint mistisizmi",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Sipâhi isyanının başarısızlıkla sonuçlanması",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 19,
+    "stem": "Aşağıdakilerden hangisi İslâmcılığın temel meselelerinden biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Eğitimde ıslah",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Bilimde ilerleme",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Halkın yönetime katılması",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Hilafetin korunması",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Müslümanların birliği",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 20,
+    "stem": "Osmanlı ülkesinde bir fikir akımı olarak İslamcılığın çıkışı hangi olayla başlatılmaktadır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Sırât-ı Müstakîm dergisinin yayın hayatına başlaması",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Tanzimat’ın ilanı",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "31 Mart Vak’ası",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "II. Abdülhamid’in tahttan indirilişi",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "93 Osmanlı - Rus Harbi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   }
+  ]
+ },
+ {
   "exam_id": "20252026-guz-final-d",
   "year": "2025-2026",
   "term": "guz",
@@ -6047,6 +8735,678 @@
   ]
  },
  {
+  "exam_id": "20242025-yaz-a",
+  "year": "2024-2025",
+  "term": "yaz",
+  "group": "A",
+  "file": "İSLÂM MEZHEPLERİ TARİHİ - Çıkmış Sınav Soruları (4).pdf",
+  "exam": "yaz",
+  "answer_key": {
+   "1": "C",
+   "2": "A",
+   "3": "E",
+   "4": "E",
+   "5": "C",
+   "6": "E",
+   "7": "D",
+   "8": "B",
+   "9": "D",
+   "10": "C",
+   "11": "D",
+   "12": "E",
+   "13": "D",
+   "14": "A",
+   "15": "B",
+   "16": "A",
+   "17": "A",
+   "18": "B",
+   "19": "B",
+   "20": "C"
+  },
+  "questions": [
+   {
+    "n": 1,
+    "stem": "İSLÂM MEZHEPLERİ TARİHİ A Aşağıdakilerden hangisi İslam Mezhepleri Tarihi disiplininin ele aldığı başlıca konulardan biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Mezheplerin yayıldıkları bölgeleri tespit etmek",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Mezheplerin edebiyatını ortaya koymak",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Mezheplerin sapkın yönlerini açıklamak",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Mezhepler hakkında yapılmış çağdaş araştırmaları ortaya koymak",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Mezheplerin teşekkül süreçlerini aydınlatmak",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 2,
+    "stem": "Aşağıdakilerden hangisi İslam mezhepleri tarihi disiplininin amaçlarından biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Hangi mezheplerin hak, hangilerinin batıl olduğunu tespit etmek",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Mezhep ve dini grupların tarihte bıraktıkları izleri sürmek",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Mezheplerin İslam medeniyetine katkılarını gün yüzüne çıkartmak",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Müslümanlar arasındaki mezhepsel ve grupsal çatışma ve sorunlara çözümler bulmak",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Müslüman toplumların sosyal ve psikolojik kuvvet ve zaafları hakkında verilere ulaşmak",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 3,
+    "stem": "Aşağıdakilerden hangisi İbadiyye'nin kurucusu olarak kabul edilmektedir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Mirdâs b. Udeyye",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Abdallâh b. Saffâr",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Necde b. Âmir",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Nafi b. el-Ezrak",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Abdullah b. İbâd",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 4,
+    "stem": "Hz. Ebû Bekir’in halife olduktan sonra çözmesi gereken ilk sorun aşağıdakilerden hangisi olmuştur?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ensar’a kendisinden sonra halife olabileceklerini bildirmek",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Hz. Ali’yi Kûfe valisi olarak atamak",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Sa’d b. Ubâde’yi cezalandırmak",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Ali ve Haşimoğullarından bir kişiyi yardımcısı olarak atamak",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Yalancı peygamberler ve zekat vermeyi reddeden kabilelerle mücadele etmek",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 5,
+    "stem": "Büyük günah işleyen kimse hakkında \"Tâatın kâfire bir faydası olmadığı gibi, günahın da imana bir zararı yoktur.\" ilkesini kabul eden fırka aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "İsmailiyye",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "İbâdiyye",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Mürcie",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Ehl-i Hak",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Mu’tezile",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 6,
+    "stem": "İslâm mezheplerinin oluşumunda etkili olan unsurların başında insanın kişisel özelliklerinden kaynaklanan farklılıklar gelmektedir . İnsanın yapısının diğer insanlardan farklı ve kendine özgü olması, kendisi ve kendisi dışındaki dünyayı algılama biçimlerini doğrudan etkiler. Yukarıdaki paragraf mezheplerin ortaya çıkış sebeplerinden hangisini açıklar?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Zaman-mekan değişimi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Politik anlayışlar",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Çevresel şartlar",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Nassların tabiatı",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "İnsanın tabiatı",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 7,
+    "stem": "Aşağıdakilerden hangisi imamiye şiasına göre kabul edilen on iki imamdan biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ali el-Hâdî en-Nakî",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Hasan el-Askerî b. Ali",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Mûsâ el-Kâzım",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "İsmail b. Cafer es-Sadık",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Muhammed Cevâd et-Takî",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 8,
+    "stem": "Şia kökenli bütün mezheplerin paylaşt ığı ortak itikat aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Kıyamete kadar Müslümanların idaresi Hz. Hüseyin soyundan olan imamlarca yürütülecektir.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Hz. Muhammed’in dini ve dünyevi işlerin idaresindeki halefi Hz. Ali’dir.",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Her zâhirin mutlaka bir bâtını vardır.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Hz. Muhammed’in soyundan Muhammed adlı bir mehdi kıyamete yakın çıkacaktır.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Şiiler dışındaki Müslümanlar ebedi cehennemde kalacaklardır.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 9,
+    "stem": "2025 YAZ OKULU - A Aşağıdakilerden hangisi Ehl-i Sünnet düşünce ekolünün şekillenmesinde etkili olan isimlerden biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ebû Hanife",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Hâris el-Muhâsibî",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ebû Ali el-Kerâbîsî",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Kâdî Abdülcebbâr",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Ahmed b. Hanbel",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 10,
+    "stem": "I. Ehl-i hüdâ II. Ehl-i kıble III. Sevâd-ı a’zam IV. Ehl-i beyt Yukarıdakilerden hangisi/hangileri Ehl-i Sünnet ve’l-Cemaat'i isimlendirmek için kullanılan kavramlardandır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Yalnız I",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Yalnız II",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "I ve III",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "II ve IV",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "II, III ve IV",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 11,
+    "stem": "Şii itikadında ilâhî ruhun Hz. Peygamber’e, sonra da Ali ve evlatlarına intikal etmesi inancına ne ad verilir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Beda",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Hudus'ul-ilm",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Teşbih",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Hulul",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Rec'at",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 12,
+    "stem": "İmamiyye Şiası'na göre bir insanın can ve malını kurtarmak için, hakikatte sahip olduğu görüş ve inancını saklaması veya aksini söylemesi aşağıdakilerden hangisi ile izah edilebilir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Gaybet-i kübra",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Gaybet-i suğra",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Bedâ",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Rec‘at",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Takiyye",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 13,
+    "stem": "Yaratılış, ilah kabul edilen Ali’ye nispet edilir. Kitâbü’l-Mecmu’daki anlatımlarla, Ali kendi zâtının nurundan Muhammed’i, Muhammed kendi nurundan Selman’ı, Selman beş yetimi, onlar da bütün alemi yaratmıştır. Yukarıdaki paragrafta yaratılış inancından söz edilen fırka aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ahmediyye",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Şiilik",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Müsta’liyye",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Nusayriyye",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Alevîlik",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 14,
+    "stem": "Alevilikte evli iki çiftin birbiriyle yol kardeşliği kurması ve bu suretle yol mensubu olmaları amacıyla düzenlenen erkâna ne ad verilir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Müsahiplik erkanı",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Baş okutma erkanı",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Görgü erkanı",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Nasip alma cemi",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "İkrar cemi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 15,
+    "stem": "Yezidîlik'te, her yıl Melek Tavus’un yeryüzüne inmesi ve her şeyi yönetimine alması münasebetiyle Nisan ayının ilk Çarşamba gününden ay sonuna kadar devam eden ve en büyük bayram olarak kabul edilen bayram hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Bülende bayramı",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Sare Sale (Sarsaliya) bayramı",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Şeyh Adî bayramı",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Cemai bayramı",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Yezid bayramı",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 16,
+    "stem": "Aşağıdakilerden hangisi Aleviliğe On İki İmam Şiiliğinden geçen unsurlardan değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ruh göçü itikadı",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "İlk üç halifenin yerilmesi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Hz. Ali’nin ilk halife olması gerektiği",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "On Dört Masum kavramı",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Kerbela olayına önem verilmesi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 17,
+    "stem": "2025 YAZ OKULU - A Mehdi teriminin sözlük anlamı aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Hidayete erdirilmiş kimse",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Kutsal mabedi inşa eden kimse",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "İdareci, hükümdar kimse",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Zulme mani olan kimse",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Sezgi yeteneğine sahip kimse",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 18,
+    "stem": "Aşağıdakilerden hangisi XX. yüzyılda ortaya çıkan İslami hareketlerin amaçları ndan biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Müslümanlardaki taklitçi anlayışı zihinlerden sökmek",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "İslam dünyasındaki gelişmişliği dünyaya duyurmak",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "İslam kurumlarını ihya ve ıslah etmek",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Olumsuz gidişatı tersine çevirmek",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "İlim ve fikir sahasında tarihteki dinamizmi tekrardan yakalamak",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 19,
+    "stem": "Tarihselci Modernizmin öncüsü aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Rene Guenon",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Fazlurrahman",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Seyyid Ahmed Han",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Seyyid Hüseyin Nasr",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Muhammed Abduh",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 20,
+    "stem": "Bâbîlik-Bahâîlik hareketi mensuplarının Mehdi'nin gelişini kesin olarak beklemeye başladıkları hadise aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Mirza Ali Muhammed'in tarikatın başına geçmesi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Şeyh Ahmed el-Ahsaî’nin doğumu",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Kazım Reşti'nin ölümü",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Mirza Ali Muhammed'in İran'dan ayrılması",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Şeyh Ahmed el-Ahsaî’nin İsmailiye'den ayrılması",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   }
+  ]
+ },
+ {
   "exam_id": "20242025-guz-final-a",
   "year": "2024-2025",
   "term": "guz",
@@ -7381,6 +10741,678 @@
      }
     ],
     "correct": "E"
+   }
+  ]
+ },
+ {
+  "exam_id": "20232024-yaz-a",
+  "year": "2023-2024",
+  "term": "yaz",
+  "group": "A",
+  "file": "İSLÂM MEZHEPLERİ TARİHİ - Çıkmış Sınav Soruları (3).pdf",
+  "exam": "yaz",
+  "answer_key": {
+   "1": "B",
+   "2": "C",
+   "3": "A",
+   "4": "E",
+   "5": "E",
+   "6": "D",
+   "7": "B",
+   "8": "D",
+   "9": "A",
+   "10": "E",
+   "11": "C",
+   "12": "D",
+   "13": "C",
+   "14": "A",
+   "15": "A",
+   "16": "D",
+   "17": "B",
+   "18": "E",
+   "19": "C",
+   "20": "B"
+  },
+  "questions": [
+   {
+    "n": 1,
+    "stem": "İSLÂM MEZHEPLERİ TARİHİ A Aşağıdakilerden hangisi İslam Mezhepleri Tarihi disiplininin ele aldığı başlıca konulardan biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Mezheplerin teşekkül süreçlerini aydınlatmak",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Mezheplerin sapkın yönlerini açıklamak",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Mezhepler hakkında yapılmış çağdaş araştırmaları ortaya koymak",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Mezheplerin edebiyatını ortaya koymak",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Mezheplerin yayıldıkları bölgeleri tespit etmek",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 2,
+    "stem": "Büyük günah işleyen kimse hakkında \"Tâatın kâfire bir faydası olmadığı gibi, günahın da imana bir zararı yoktur.\" ilkesini kabul eden fırka aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "İbâdiyye",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "İsmailiyye",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Mürcie",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Ehl-i Hak",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Mu’tezile",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 3,
+    "stem": "Aşağıdakilerden hangisi Hz. Osman’ın ölümünü takip eden süreçte Müslümanlar arasında meydana gelen Cemel ve Sıffîn savaşları sonrasında ortaya çıkan problemlerden biridir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Mürtekeb-i kebîre meselesi",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "İmâmet inancı",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Halku’l-Kur’an tartışması",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Hadislerin yazılması",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Kur’ân’ın çoğaltılması",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 4,
+    "stem": "Bedevilerin ç öl ortamının ürünü olan sert kişilik ve miza çlarının, yeni dini algılama biçimlerine doğrudan tesir ederek Hariciliğin doğuşuna zemin hazırlam ası mezhepleri ortaya çıkaran faktörlerden hangisine örnektir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Çevresel koşullar",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Sosyo-politik değişimler",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Farklı kültürle karşılaşmak",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Nassların tabiatı",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "İnsanın tabiatı",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 5,
+    "stem": "Aşağıdakilerden hangisi Mu’tezile’nin kurucuları arasındadır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Câhiz (v. 255/869)",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Ebû Mûsâ el-Murdâr (v. 226/840)",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "İbn Ebî Duâd (v. 240/854)",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Ebü'l-Hüzeyl el-Allâf (v. 235/850)",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Vâsıl b. Atâ (v. 131/748)",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 6,
+    "stem": "I. el-Bâisü’l-Hasîs II. el-Fark beyne’l-Fırak III. Dürerü’l-Hukkâm IV. Makâlâtü’l-İslâmiyyîn Yukarıdakilerden hangisi ya da hangileri İslam Mezhepleri Tarihi’nin klasik kaynakları arasındadır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Yalnız I",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Yalnız II",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "I ve II",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "II ve IV",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "III ve IV",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 7,
+    "stem": "Hanefîlik, Şâfiîlik, Hanbelîlik ve Mâlikîlik gibi fıkıh mezhepleri ile, Selefîlik, Eş‘arîlik ve Mâtürîdîlik gibi itikadî mezhepler hangi ana mezhebin alt kollarıdır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Mürcie",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Ehl-i Sünnet ve’l-Cemaat",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Mu’tezile",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Şiîlik",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Haricilik",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 8,
+    "stem": "Aşağıdakilerden hangisi “Kitâbü't-Tevhîd” ve “Te'vîlâtü'I-Kur'ân” adlı eserlerin yazarıdır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ebû’l-Hasan el-Eş‘arî (260/324-873/936)",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Ebû Yûsuf (v. 182/798)",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "İmam-ı A’zam Ebû Hanife (v. 150/",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Ebû Mansur el-Matürîdî (v. 333/944)",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Ebû'l-Mu’în en-Nesefî (v. 508/1111)",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 9,
+    "stem": "Şia kökenli bütün mezheplerin paylaşt ığı ortak itikat aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Hz. Muhammed’in dini ve dünyevi işlerin idaresindeki halefi Hz. Ali’dir.",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Her zâhirin mutlaka bir bâtını vardır.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Kıyamete kadar Müslümanların idaresi Hz. Hüseyin soyundan olan imamlarca yürütülecektir.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Şiiler dışındaki Müslümanlar ebedi cehennemde kalacaklardır.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Hz. Muhammed’in soyundan Muhammed adlı bir mehdi kıyamete yakın çıkacaktır.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 10,
+    "stem": "İmamiyye Şiası'na göre bir insanın can ve malını kurtarmak için, hakikatte sahip olduğu görüş ve inancını saklaması veya aksini söylemesi aşağıdakilerden hangisi ile izah edilebilir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Bedâ",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Gaybet-i suğra",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Rec‘at",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Gaybet-i kübra",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Takiyye",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 11,
+    "stem": "2024 YAZ OKULU - A Şii itikadında ilâhî ruhun Hz. Peygamber’e, sonra da Ali ve evlatlarına intikal etmesi inancına ne ad verilir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Teşbih",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Hudus'ul-ilm",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Hulul",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Rec'at",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Beda",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 12,
+    "stem": "Aşağıdakilerden hangisi imamiye şiasına göre kabul edilen on iki imamdan biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ali el-Hâdî en-Nakî",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Hasan el-Askerî b. Ali",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Mûsâ el-Kâzım",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "İsmail b. Cafer es-Sadık",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Muhammed Cevâd et-Takî",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 13,
+    "stem": "Aşağıdakilerden hangisi Aleviliğe On İki İmam Şiiliğinden geçen unsurlardan değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Hz. Ali’nin ilk halife olması gerektiği",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "On Dört Masum kavramı",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ruh göçü itikadı",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Kerbela olayına önem verilmesi",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "İlk üç halifenin yerilmesi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 14,
+    "stem": "Alevilikte evli iki çiftin birbiriyle yol kardeşliği kurması ve bu suretle yol mensubu olmaları amacıyla düzenlenen erkâna ne ad verilir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Müsahiplik erkanı",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Nasip alma cemi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Görgü erkanı",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Baş okutma erkanı",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "İkrar cemi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 15,
+    "stem": "Yezidîlik'te, her yıl Melek Tavus’un yeryüzüne inmesi ve her şeyi yönetimine alması münasebetiyle Nisan ayının ilk Çarşamba gününden ay sonuna kadar devam eden ve en büyük bayram olarak kabul edilen bayram hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Sare Sale (Sarsaliya) bayramı",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Cemai bayramı",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Yezid bayramı",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Bülende bayramı",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Şeyh Adî bayramı",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 16,
+    "stem": "Yaratılış, ilah kabul edilen Ali’ye nispet edilir. Kitâbü’l-Mecmu’daki anlatımlarla, Ali kendi zâtının nurundan Muhammed’i, Muhammed kendi nurundan Selman’ı, Selman beş yetimi, onlar da bütün alemi yaratmıştır. Yukarıdaki paragrafta yaratılış inancından söz edilen fırka aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ahmediyye",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Şiilik",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Müsta’liyye",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Nusayriyye",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Alevîlik",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 17,
+    "stem": "Mehdi teriminin sözlük anlamı aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Kutsal mabedi inşa eden kimse",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Hidayete erdirilmiş kimse",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Zulme mani olan kimse",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Sezgi yeteneğine sahip kimse",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "İdareci, hükümdar kimse",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 18,
+    "stem": "Aşağıdakilerden hangisi XX. yüzyılda ortaya çıkan İslami hareketlerin amaçları ndan biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "İslam kurumlarını ihya ve ıslah etmek",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "İlim ve fikir sahasında tarihteki dinamizmi tekrardan yakalamak",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Olumsuz gidişatı tersine çevirmek",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Müslümanlardaki taklitçi anlayışı zihinlerden sökmek",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "İslam dünyasındaki gelişmişliği dünyaya duyurmak",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 19,
+    "stem": "Bâbîlik-Bahâîlik hareketi mensuplarının Mehdi'nin gelişini kesin olarak beklemeye başladıkları hadise aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Mirza Ali Muhammed'in tarikatın başına geçmesi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Şeyh Ahmed el-Ahsaî’nin İsmailiye'den ayrılması",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Kazım Reşti'nin ölümü",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Şeyh Ahmed el-Ahsaî’nin doğumu",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Mirza Ali Muhammed'in İran'dan ayrılması",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 20,
+    "stem": "Tarihselci Modernizmin öncüsü aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Rene Guenon",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Fazlurrahman",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Seyyid Ahmed Han",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Seyyid Hüseyin Nasr",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Muhammed Abduh",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
    }
   ]
  },
@@ -8724,6 +12756,678 @@
      }
     ],
     "correct": "D"
+   }
+  ]
+ },
+ {
+  "exam_id": "20222023-yaz-a",
+  "year": "2022-2023",
+  "term": "yaz",
+  "group": "A",
+  "file": "İSLÂM MEZHEPLERİ TARİHİ - Çıkmış Sınav Soruları (2).pdf",
+  "exam": "yaz",
+  "answer_key": {
+   "1": "B",
+   "2": "A",
+   "3": "E",
+   "4": "C",
+   "5": "C",
+   "6": "E",
+   "7": "B",
+   "8": "B",
+   "9": "E",
+   "10": "E",
+   "11": "C",
+   "12": "D",
+   "13": "D",
+   "14": "A",
+   "15": "D",
+   "16": "B",
+   "17": "A",
+   "18": "D",
+   "19": "C",
+   "20": "A"
+  },
+  "questions": [
+   {
+    "n": 1,
+    "stem": "İSLÂM MEZHEPLERİ TARİHİ A Aşağıdakilerden hangisi İslam Mezhepleri Tarihi disiplininin ele aldığı başlıca konulardan biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Mezheplerin teşekkül süreçlerini aydınlatmak",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Mezheplerin sapkın yönlerini açıklamak",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Mezheplerin edebiyatını ortaya koymak",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Mezhepler hakkında yapılmış çağdaş araştırmaları ortaya koymak",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Mezheplerin yayıldıkları bölgeleri tespit etmek",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 2,
+    "stem": "Ebû’l-Hasan el-Eş‘arî 'nin İslâm mezheplerini ve onların g örüşlerini tanıttığı me şhur eseri aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Makâlâtü’l-İslâmiyyîn",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "el-Milel ve’n-Nihal",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ashâbü’l- makâlât",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "İlmu Makâlâti’l-Fırak",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "el-Fark beyne’l-Fırak",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 3,
+    "stem": "Aşağıdaki tarihi gelişmelerden hangisi İslam Mezheplerini doğuran sosyo-politik etkenler arasında sayılamaz?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Cemel savaşı",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Sıffin savaşı",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Tahkim olayı",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Hz. Osman'ın öldürülmesi",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Mekke'nin fethi",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 4,
+    "stem": "Bedevilerin ç öl ortamının ürünü olan sert kişilik ve miza çlarının, yeni dini algılama biçimlerine doğrudan tesir ederek Hariciliğin doğuşuna zemin hazırlam ası örneği mezhepleri ortaya çıkaran faktörlerden hangisine dahil edilebilir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Farklı kültürle karşılaşmak",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Nassların tabiatı",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "İnsanın tabiatı",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Sosyo-politik değişimler",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Çevresel koşullar",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 5,
+    "stem": "Aşağıdakilerden hangisi Eş‘arî’nin görüşlerinden biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Allah’ın ezelî sıfatları vardır.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Dinden olduğu zaruri olarak bilinen esaslar dışında nasların yorumuna bağlı görüş ayrılıkları tekfire sebep teşkil etmez.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Müslümanların, din ve dünya işlerini yürütecek bir kimseyi imam seçmeleri farz değildir.",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Kur’an mahluk değildir.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Kullara ait fiiller Allah tarafından yaratılmıştır.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 6,
+    "stem": "Aşağıdakilerden hangisi Hanefî ekolünün inanç esaslarını sistemleştirerek Maverâünnehir bölgesinde kendi kurmuş olduğu kelam ekolünü yaymıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Hâris el-Muhâsıbî (v. 243/857)",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "İmam-ı A’zam Ebû Hanife (v. 150/767)",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ebû’l-Hasan el-Eş‘arî (v. 324/936)",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Abdülkâhir Bağdâdî (v. 429/1037)",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Ebû Mansur el-Maturîdî (v. 333/944)",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 7,
+    "stem": "Aşağıdakilerden hangisi Kur'an’ın yaratılmış (mahlûk) olduğu fikrini reddeden kadılara ve âlimlere baskı uygulama (mihne) siyasetine son vermiştir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Halife Me’mun",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Halife Mütevekkil",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Halife Harun Reşid",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Halife Vasık billah",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Halife Mu’tasım",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 8,
+    "stem": "Mu'tezile mezhebinin kurucusu aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Cehm b. Safvân",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Vâsıl b. Atâ",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Ebû'l-Hüzeyl el-Allâf",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Bişr b. el-Mu'temir",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Hasan-ı Basrî",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 9,
+    "stem": "Şiilikte mezhebini gizlemek anlam ına gelen kavrama ------- adı verilir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+    "options": [
+     {
+      "key": "A",
+      "text": "bedâ",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "gaybet",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "rec’at",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "meâd",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "takiyye",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 10,
+    "stem": "Kulun irade ve fiillerinde hür ve muhtar olduğu anlayışı İmamiyye’nin hangi prensibi ile doğrudan alakalıdır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Bedâ",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "İmamet",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Tevhid",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Me’âd",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Adalet",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 11,
+    "stem": "2023 YAZ OKULU - A Şii itikadında ilâhî ruhun Hz. Peygamber’e, sonra da Ali ve evlatlarına intikal etmesi inancına ne ad verilir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Teşbih",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Hudus'ul-ilm",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Hulul",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Rec'at",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Beda",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 12,
+    "stem": "İsmailiyye imamları, Ubeydullah el-Mehdî’nin Fâtımî devletini kurduğu 296/908 tarihine kadar -------, yani gizlenme dönemini devam ettirdiler. Yukarıdaki cümledeki boş bıakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+    "options": [
+     {
+      "key": "A",
+      "text": "perde",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "mektûm",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "bâb",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "setr",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "hicâb",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 13,
+    "stem": "Aşağıdakilerden hangisi “temel karakteristiği bakımından Hz. Ali’ye bir çeşit uluhiyet nispet eden” batınî fırkalardandır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Yezidîlik",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Selefîlik",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Şiilik",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Nusayrîlik",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Eş’arîlik",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 14,
+    "stem": "Alevilikte “insan-ı kâmil” olmak için aşağıdakilerden hangisini bilip uygulamak gerekir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Dört kapı - kırk makamı",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Üç sünnet - yedi farzı",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "İslam’ın beş şartını",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Yolun 12 esasını",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "İmanın altı şartını",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 15,
+    "stem": "Aşağıdakilerden hangisi Alevilikte “evli iki çiftin birbiriyle yol kardeşliği kurmasını” ifade eder?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Koldan kopan erkanı",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Nikah erkanı",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Görgü erkanı",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Musahiplik erkanı",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Cem erkanı",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 16,
+    "stem": "Dürzilikte “doğru sözlülük” hangi ibadet yerine ikame edilmiştir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Zekat",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Namaz",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Hac",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Oruç",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Kurban",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 17,
+    "stem": "Aşağıdakilerden hangisi İslam modernizminin ilk temsilcilerinden sayılır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Seyyid Ahmed Han",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Muhammed Kâsım Nânevtevî",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Muhammed İlyas Kandehlevî",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Hasan el-Bennâ",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Mustafa Sabri Efendi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 18,
+    "stem": "Bâbîlikle ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Şiî anlayışı çerçevesinde gelişmiştir.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Hareketin arka planında şeyhîlik tarikatı vardır.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Mehdi söyleminin dillendirildiği bir kaos ortamında şekillenmiştir.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Hareketin tasavvufî bir yönü yoktur.",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "İran'da ortaya çıkmıştır.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 19,
+    "stem": "Aşağıdakilerden hangisi çağdaş gelenekselci söylemin savunuc usu olan düşünürlerden biridir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Fazlurrahman",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Ahmed Perviz",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Seyyid Hüseyin Nasr",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Ahmed Subhî Mansur",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Muhammed Tevfik Sıdkî",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 20,
+    "stem": "Aşağıdakilerden hangisi Bahâilerin kutsal kitaplarından biridir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "El-Akdes",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Berâhin-i Ahmediyye",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Berâhin",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Meşriku’l-Envâr",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Burhân",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
    }
   ]
  },
@@ -11344,6 +16048,678 @@
      }
     ],
     "correct": "B"
+   }
+  ]
+ },
+ {
+  "exam_id": "20212022-yaz-a",
+  "year": "2021-2022",
+  "term": "yaz",
+  "group": "A",
+  "file": "İSLÂM MEZHEPLERİ TARİHİ - Çıkmış Sınav Soruları (1).pdf",
+  "exam": "yaz",
+  "answer_key": {
+   "1": "B",
+   "2": "B",
+   "3": "E",
+   "4": "B",
+   "5": "A",
+   "6": "C",
+   "7": "B",
+   "8": "A",
+   "9": "A",
+   "10": "D",
+   "11": "E",
+   "12": "C",
+   "13": "A",
+   "14": "C",
+   "15": "D",
+   "16": "D",
+   "17": "E",
+   "18": "E",
+   "19": "D",
+   "20": "C"
+  },
+  "questions": [
+   {
+    "n": 1,
+    "stem": "İSLÂM MEZHEPLERİ TARİHİ A Aşağıdakilerden hangisi İslam Mezhepleri Tarihi disiplininin ele aldığı başlıca konulardan biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Mezheplerin teşekkül süreçlerini aydınlatmak",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Mezheplerin sapkın yönlerini açıklamak",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Mezheplerin edebiyatını ortaya koymak",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Mezheplerin yayıldıkları bölgeleri tespit etmek",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Mezhepler hakkında yapılmış çağdaş araştırmaları ortaya koymak",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 2,
+    "stem": "Aşağıdakilerden hangisi Hz. Osman’ın hilafetinin zayıflamasının sonuçlarından biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Fetihlerin durması",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Hz. Osman'ın yapı itibariyle son derece sakin zühd ehli ve ince ruhlu biri olması",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Hz. Osman'ın otoritesinin sorgulanması",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Hz. Osman'ın önceki halifeler ile kıyaslanması",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Abdullah b. Sebe'nin halkı örgütlemesi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 3,
+    "stem": "Aşağıdaki tarihi gelişmelerden hangisi İslam Mezheplerini doğuran sosyo-politik etkenler arasında sayılamaz?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tahkim olayı",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Hz. Osman'ın öldürülmesi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Sıffin savaşı",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Cemel savaşı",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Mekke'nin fethi",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 4,
+    "stem": "Aşağıdakilerden hangisi inanç ve siyaset ekseninde oluşan mezheplerden biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Eşarilik",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Hanbelilik",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Nizarilik",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "İsmaililik",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Haricilik",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 5,
+    "stem": "Hakkında nass bulunmayan herhangi bir meselede asla görüş belirtmeyen, sadece haberle (âsârla) yetinenlere verilen isim aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ashâb-ı hadis",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Ehl-i Bid’at",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ehl-i Necat",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Fırka-i Dâlle",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Ehl-i Re’y",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 6,
+    "stem": "Hanefîlik, Şâfiîlik, Hanbelîlik ve Mâlikîlik gibi fıkıh mezhepleri ile, Selefîlik, Eş‘arîlik ve Mâtürîdîlik gibi itikadî mezhepler hangi ana mezhebin alt kollarıdır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Haricilik",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Şiîlik",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ehl-i Sünnet ve’l-Cemaat",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Mu’tezile",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Mürcie",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 7,
+    "stem": "Mutezili fırkanın kendilerine verdikleri isim aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ehlü’l îmân ve’l-istikâme",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Ehlü'l adl ve't-tevhid",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Ehlü'ş-Şurât",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Ehlü'l adl ve'd-da'vet",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Ehlü'l adl ve'l-istikame",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 8,
+    "stem": "Mu'tezile mezhebinin kurucusu aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Vâsıl b. Atâ",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Bişr b. el-Mu'temir",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Hasan-ı Basrî",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Cehm b. Safvân",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Ebû'l-Hüzeyl el-Allâf",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 9,
+    "stem": "Aşağıdakilerden hangisi Ca’ferî mezhebi ile Sünnî fıkıh mezhepleri arasında, ibadetlerin ifası konusunda görülen farklılıklardan biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Kıblenin Kâbe olarak tayini",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Ezanın lafızları",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Abdestte âzâların yıkanışı",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Üzerine secde edilecek maddenin mahiyeti",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Beş vakit namazın vakitlere göre kılınışı",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 10,
+    "stem": "Aşağıdakilerden hangisi imamiye şiasına göre kabul edilen on iki imamdan biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Mûsâ el-Kâzım",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Ali el-Hâdî en-Nakî",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Hasan el-Askerî b. Ali",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "İsmail b. Cafer es-Sadık",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Muhammed Cevâd et-Takî",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 11,
+    "stem": "Şiiliğe göre Hz. Ali'nin imametinin belirlendiği olay aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Kırtas hadisesi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Hayber'in fethi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Haccın farziyetini tebliğ görevi",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Hz. Peygamber'in vefatı",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Gadir hum hadisesi",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 12,
+    "stem": "2022 YAZ OKULU - A Şîa’yı diğer İslamî fırkalardan ayıran en önemli itikat esası aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tevhid",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Adâlet",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "İmâmet",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Meâd",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Nübüvvet",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 13,
+    "stem": "Alevilikte “insan-ı kâmil” olmak için aşağıdakilerden hangisini bilip uygulamak gerekir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Dört kapı - kırk makamı",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Üç sünnet - yedi farzı",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Yolun 12 esasını",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "İslam’ın beş şartını",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "İmanın altı şartını",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 14,
+    "stem": "Dürzilikte “doğru sözlülük” hangi ibadet yerine ikame edilmiştir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Oruç",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Zekat",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Namaz",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Hac",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Kurban",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 15,
+    "stem": "Aşağıdakilerden hangisi “temel karakteristiği bakımından Hz. Ali’ye bir çeşit uluhiyet nispet eden” batınî fırkalardandır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Şiilik",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Selefîlik",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Eş’arîlik",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Nusayrîlik",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Yezidîlik",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 16,
+    "stem": "Alevilikte yola giren canların, yılda bir kez pîrin önderliğinde toplum huzurunda sorgulamadan ge çip aklanması amacıyla yapılan erkâna ne ad verilir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Dülkünlük Erkanı",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "İkrar Cemi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Daldan İndirme Erkanı",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Görgü Erkanı",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Baş Okutma Erkanı",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 17,
+    "stem": "Aşağıdakilerden hangisi Bahâilerin kutsal kitaplarından biridir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Meşriku’l-Envâr",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Burhân",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Berâhin",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Berâhin-i Ahmediyye",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "El-Akdes",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 18,
+    "stem": "Aşağıdakilerden hangisi İslam modernizminin ilk temsilcilerinden sayılır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Muhammed Kâsım Nânevtevî",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Hasan el-Bennâ",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Mustafa Sabri Efendi",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Muhammed İlyas Kandehlevî",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Seyyid Ahmed Han",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 19,
+    "stem": "Aşağıdakilerden hangisi çağdaş gelenekselci söylemin savunuc usu olan düşünürlerden biridir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Muhammed Tevfik Sıdkî",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Fazlurrahman",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ahmed Perviz",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Seyyid Hüseyin Nasr",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Ahmed Subhî Mansur",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 20,
+    "stem": "Bâbîlikle ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Mehdi söyleminin dillendirildiği bir kaos ortamında şekillenmiştir.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Hareketin arka planında şeyhîlik tarikatı vardır.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Hareketin tasavvufî bir yönü yoktur.",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "İran'da ortaya çıkmıştır.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Şiî anlayışı çerçevesinde gelişmiştir.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
    }
   ]
  },
@@ -14026,6 +19402,645 @@
      {
       "key": "E",
       "text": "Tevvabun hareketi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   }
+  ]
+ },
+ {
+  "exam_id": "20202021-yaz-a",
+  "year": "2020-2021",
+  "term": "yaz",
+  "group": "A",
+  "file": "İSLÂM MEZHEPLERİ TARİHİ - Çıkmış Sınav Soruları.pdf",
+  "exam": "yaz",
+  "answer_key": {
+   "1": "D",
+   "2": "C",
+   "3": "A",
+   "4": "D",
+   "5": "B",
+   "6": "D",
+   "7": "B",
+   "8": "E",
+   "9": "C",
+   "10": "B",
+   "11": "A",
+   "12": "A",
+   "13": "E",
+   "14": "E",
+   "16": "E",
+   "17": "B",
+   "18": "C",
+   "19": "C",
+   "20": "D"
+  },
+  "questions": [
+   {
+    "n": 1,
+    "stem": "İSLÂM MEZHEPLERİ TARİHİ A Aşağıdaki isimlerden hangisi Cumhuriyet döneminde İslam Mezhepleri Tarihi disiplininin gelişimine katkıda bulunan ilim adamlarından değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Şerafeddin Yaltkaya",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Yaşar Kutluay",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ethem Ruhi Fığlalı",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Şemseddin Günaltay",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Yusuf Ziya Yörükan",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 2,
+    "stem": "Hz. Osman’ın katli ve akabindeki iç savaşlar, aşağıdaki meselelerden hangisinin tartışılmasına zemin hazırlamıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Halkü’l-Kur’an meselesi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Kabir azabı meselesi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Kaza - kader meselesi",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Ru’yetullâh meselesi",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Husun - Kubuh meselesi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 3,
+    "stem": "Tarihte ortaya çıkan tüm mezheplerin kendi görüşlerini Kur’ân’a atıfta bulunarak doğrulamaya çalışmaları, mezheplerin ortaya çıkışında etkili olan sebeplerden hangisi için örnek gösterilebilir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Nasların tabiatı",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "İslam coğrafyasının genişlemesi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Sosyo-politik sebepler",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Farklı kültürlerle karşılaşma",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "İnsanın tabiatı",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 4,
+    "stem": "Nakşibendiyye tarikatının iki büyük kolunun kurucuları sayılan İmam Rabbânî ile Mevlâna Hâlid Bağdâdî’nin “hak mezhep ve kurtuluşa eren fırka” olarak Ehl-i Sünnet üzerinde yapmış oldukları kuvvetli vurgu ------- dönemi Mezhepler Tarihi eserlerine güçlü şekilde yansımıştır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Emeviler",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Abbasiler",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Cumhuriyet",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Osmanlılar",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Safeviler",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 5,
+    "stem": "Mürcie hakkında aşağıdaki yargılardan hangisi doğrudur?",
+    "options": [
+     {
+      "key": "A",
+      "text": "İslam alimleri üzerinde ciddi bir etkisi olmamıştır.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Kuşatmacı tavrıyla Türklerin İslamlaşmasında müsbet bir tesir göstermiştir.",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Tekfirci bir yaklaşımı benimsemiştir.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "İman dairesini hayli daraltmıştır.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Ameli imandan bir cüz/parça saymıştır.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 6,
+    "stem": "Aşağıdakilerden hangisi İmam Mâtüridî’nin imamet konusundaki görüşlerinden biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Başkan âdil ve liyakatli olanlardan seçilir.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Halifenin Kureyşîliği, ashâb döneminde problemin çözümünü kolaylaştırmaya yönelik bir prensiptir.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Hz. Ali ve soyunun devlet başkanı olmasına dair nass bulunduğu iddiası asılsızdır.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Hz. Peygamberden sonra hilafete en layık olanlar Ehl-i beyt mensuplarıdır.",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Müslümanlar bir devlet düzeni içinde yaşamalı ve mutlaka devlet başkanı seçmelidir.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 7,
+    "stem": "Sıffîn Savaşı’nda Muâviye’nin ordusu mağlubiyete uğratılmak üzere iken, mushafı mızrakların ucuna bağlatarak Hz. Ali’nin ordusundaki Iraklıların, Allah'ın kitabının hakemliğine davet edilmesi planını teklif eden aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ali b. Ebî Talib",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Eş'as b. Kays",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Ebû Mûsâ el-Eş‘arî",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Hasan b. Ali",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Amr b. el-Âs",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 8,
+    "stem": "2021 YAZ OKULU - A Selefiyye inancı, kim tarafından Vehhâbiyye adı altında yeniden seslendirilmiş; Selefîliğin siyasallaşması ve Suud hanedanı nezdinde bir devlet mezhebine dönüşmesi sağlanmıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "İbnü’l-Vezîr (v. 840/1436)",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Şevkânî (v. 1250/1834)",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "İbn Kayyım el-Cevziyye (v. 751/1350)",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Ahmed b. Hanbel (v. 241/855)",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Muhammed b. Abdülvahhâb (v. 1206/1792)",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 9,
+    "stem": "Aşağıdakilerden hangisi Şiiliğin ortaya çıkışı ve teşekkülüyle doğrudan ilişkili değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Hucr b. Adiyy isyanı",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Kerbela hadisesi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ezrakiyye fırkası",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Muhtar es-Sakafi hareketi",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Tevvabun hareketi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 10,
+    "stem": "İmamiyye Şiası ilk defa hangi devlet zamanında resmi mezhep ilan edilmiştir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "İran İslam Cumhuriyeti",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Safeviler",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Moğollar",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Kaçarlar",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Büveyhiler",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 11,
+    "stem": "Şîa’da gaybet fikrini savunan ilk fırka aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Keysâniyye",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Bâtıniyye",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Zeydiyye",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "İmâmiyye",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "İsmâiliyye",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 12,
+    "stem": "İmâmiyye Şiası’na “Ashâbü’l-intizâr” denilmesinin nedeni aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "On ikinci İmam’ın dönüşünü beklemeleri",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Emevî karşıtı olmaları",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Aşura gününü kutsal saymaları",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Takiyye pratikleri uygulamaları",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "İmamlara itaatı farz saymaları",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 13,
+    "stem": "Dürzilikte “doğru sözlülük” hangi ibadet yerine ikame edilmiştir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Oruç",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Hac",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Kurban",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Zekat",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Namaz",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 14,
+    "stem": "Bektaşilik’te Hacı Bektaş Veli’den sonra ikinci pîr kabul edilen şahsiyet ------- olup 1516 yılında vefat etmiştir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ahmed Yesevî",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Hızır Bali",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Abdal Musa",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Geyikli Baba",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Balım Sultan",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 16,
+    "stem": "Yaratılış, ilah kabul edilen Ali’ye nispet edilir. Kitâbü’l-Mecmu’daki anlatımlarla, Ali kendi zâtının nurundan Muhammed’i, Muhammed kendi nurundan Selman’ı, Selman beş yetimi, onlar da bütün alemi yaratmıştır. Yukarıdaki paragrafta yaratılış inancından söz edilen fırka aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Müsta’liyye",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Alevîlik",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ahmediyye",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Şiilik",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Nusayriyye",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 17,
+    "stem": "2021 YAZ OKULU - A Cemaleddin Efgani gibi düşünürlerin hac ibadetine verdikleri önemin asıl nedeni aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Araplar üzerindeki İngiliz etkisinin zayıflatılması",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "İslam birliği",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Hilafetin Hicaz’a taşınması",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Hicaz’da önemli eğitim kurumlarının bulunması",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "İslam devletinin başkentinin Mekke olması",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 18,
+    "stem": "Yasal olarak Ahmediyye mensuplarının “İslam dışı azınlık” olarak kabul edildiği ülke aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Rusya",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Türkiye",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Pakistan",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Endonezya",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Hindistan",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 19,
+    "stem": "kökeni Diyobendîliğe dayanan ve bugün küresel çapta faaliyetleri olan bir cemaattir. 1926’da Delhi’nin güneybatısındaki Mevat’ta Mevlâna Muhammed İlyas Kandehlevî tarafından kurulmuştur. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Taliban",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Cemaat-i İslami",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Cemaat-i Tebliğ",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Cemaat-i İzâle",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Birelviyye",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 20,
+    "stem": "Ahmedilik ibadet konusunda hangi mezhebin yaklaşımını benimsemektedir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Haricilik",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Şiilik",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Bahailik",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Hanefilik",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Caferilik",
       "isCorrect": false
      }
     ],
