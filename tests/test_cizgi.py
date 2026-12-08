@@ -152,6 +152,24 @@ class TestCizgiBundle(unittest.TestCase):
             self.assertEqual(seritler[0]["video"], "assets/x/cizgi-video/u2-s1.mp4")
             self.assertNotIn("video", seritler[1])
 
+    def test_strip_video_references_point_at_existing_files(self) -> None:
+        seen = 0
+        for path in sorted((ROOT / "data").glob("*/cizgi.json")):
+            slug = path.parent.name
+            d = json.loads(path.read_text(encoding="utf-8"))
+            for u in d.get("uniteler") or []:
+                for s in u.get("seritler") or []:
+                    if "video" not in s:
+                        continue
+                    seen += 1
+                    self.assertIn(f"assets/{slug}/cizgi-video/", s["video"])
+                    self.assertTrue((ROOT / "site" / s["video"]).exists(), s["video"])
+        self.assertGreater(seen, 0)
+
+    def test_only_one_strip_video_plays_at_a_time(self) -> None:
+        self.assertIn('document.addEventListener("play"', APP)
+        self.assertIn("v.pause()", APP)
+
     def test_progress_is_reset_with_results(self) -> None:
         self.assertTrue(re.search(r'"karne", "cizgi"\]\) study\[k\]', APP))
 

@@ -228,7 +228,8 @@
        100.7
       ],
       "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
-     }
+     },
+     "video": "assets/islam-mezhepleri-tarihi/cizgi-video/u3-s1.mp4"
     },
     {
      "id": 2,
@@ -357,7 +358,8 @@
        78.67
       ],
       "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
-     }
+     },
+     "video": "assets/islam-mezhepleri-tarihi/cizgi-video/u3-s2.mp4"
     },
     {
      "id": 3,
@@ -525,7 +527,8 @@
        77.35
       ],
       "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
-     }
+     },
+     "video": "assets/islam-mezhepleri-tarihi/cizgi-video/u3-s3.mp4"
     },
     {
      "id": 4,
@@ -637,7 +640,8 @@
        56.21
       ],
       "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
-     }
+     },
+     "video": "assets/islam-mezhepleri-tarihi/cizgi-video/u3-s4.mp4"
     },
     {
      "id": 5,
@@ -809,7 +813,8 @@
        86.36
       ],
       "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
-     }
+     },
+     "video": "assets/islam-mezhepleri-tarihi/cizgi-video/u3-s5.mp4"
     }
    ]
   }

@@ -259,9 +259,11 @@ def write_cizgi(root, site, order):
             # site/assets/<slug>/cizgi-video/u<ünite>-s<şerit>.mp4. Dosya yoksa şeritte video olmaz.
             for u in d.get("uniteler") or []:
                 for s in u.get("seritler") or []:
-                    rel = f"assets/{slug}/cizgi-video/u{u.get('unite')}-s{s.get('id')}.mp4"
+                    rel = s.get("video") or f"assets/{slug}/cizgi-video/u{u.get('unite')}-s{s.get('id')}.mp4"
                     if (site / rel).exists():
                         s["video"] = rel
+                    else:
+                        s.pop("video", None)
             out[slug] = d
     (site / "cizgi.js").write_text("window.CIZGI = " + json.dumps(out, ensure_ascii=False, separators=(",", ":")) + ";\n",
                                    encoding="utf-8")

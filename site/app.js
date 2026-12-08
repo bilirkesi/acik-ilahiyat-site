@@ -5571,6 +5571,12 @@
     e.preventDefault();
     speakOta(e.target);
   });
+  // Sayfada tek video oynasın: yeni bir şerit videosu başlayınca öncekini durdur.
+  document.addEventListener("play", (e) => {
+    const playing = e.target;
+    if (!(playing instanceof HTMLVideoElement)) return;
+    document.querySelectorAll("video").forEach((v) => { if (v !== playing && !v.paused) v.pause(); });
+  }, true);
 
   // ---- sesli dersler: bölümün NotebookLM sesli özeti (gerçek ses dosyası) ---------------------
   // data/<slug>/audio.json → c.audio["n"] = { src, dur, bytes } (build.py). <audio> öğesiyle çalınır; cihaz

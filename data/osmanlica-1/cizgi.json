@@ -158,7 +158,8 @@
        46.1
       ],
       "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
-     }
+     },
+     "video": "assets/osmanlica-1/cizgi-video/u1-s1.mp4"
     },
     {
      "id": 2,
@@ -365,7 +366,8 @@
        85.12
       ],
       "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
-     }
+     },
+     "video": "assets/osmanlica-1/cizgi-video/u1-s2.mp4"
     },
     {
      "id": 3,
@@ -477,7 +479,8 @@
        37.94
       ],
       "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
-     }
+     },
+     "video": "assets/osmanlica-1/cizgi-video/u1-s3.mp4"
     },
     {
      "id": 4,
@@ -570,7 +573,8 @@
        41.18
       ],
       "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
-     }
+     },
+     "video": "assets/osmanlica-1/cizgi-video/u1-s4.mp4"
     }
    ]
   }

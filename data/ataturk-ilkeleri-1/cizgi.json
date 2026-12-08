@@ -210,7 +210,8 @@
        61.2
       ],
       "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
-     }
+     },
+     "video": "assets/ataturk-ilkeleri-1/cizgi-video/u5-s1.mp4"
     },
     {
      "id": 2,
@@ -348,7 +349,8 @@
        83.24
       ],
       "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
-     }
+     },
+     "video": "assets/ataturk-ilkeleri-1/cizgi-video/u5-s2.mp4"
     },
     {
      "id": 3,
@@ -489,7 +491,8 @@
        68.68
       ],
       "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
-     }
+     },
+     "video": "assets/ataturk-ilkeleri-1/cizgi-video/u5-s3.mp4"
     },
     {
      "id": 4,
@@ -656,7 +659,8 @@
        77.36
       ],
       "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
-     }
+     },
+     "video": "assets/ataturk-ilkeleri-1/cizgi-video/u5-s4.mp4"
     },
     {
      "id": 5,
@@ -841,7 +845,8 @@
        71.4
       ],
       "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
-     }
+     },
+     "video": "assets/ataturk-ilkeleri-1/cizgi-video/u5-s5.mp4"
     }
    ]
   }
