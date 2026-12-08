@@ -556,6 +556,20 @@ SHELL_DIRS = ["fonts", "icons"]
 VENDOR_DIRS = ["vendor"]
 
 
+def write_sitemap(site, site_url, noindex):
+    """Tek sayfalık uygulama: içerik #/ adreslerinde, Google karma (#) sonrasını ayrı sayfa
+    saymaz. Bu yüzden site haritasında yalnızca kök adres var. Proje alt yolunda
+    (github.io/<repo>/) robots.txt okunmaz; tarama izni meta robots ile verilir."""
+    out = site / "sitemap.xml"
+    if noindex or not site_url:
+        out.unlink(missing_ok=True)
+        return
+    out.write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
+                   '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+                   f'  <url><loc>{html.escape(site_url)}</loc><lastmod>{time.strftime("%Y-%m-%d", time.gmtime())}</lastmod></url>\n'
+                   '</urlset>\n', encoding="utf-8")
+
+
 def shell_manifest(site):
     files = [site / n for n in SHELL_FILES if (site / n).exists()]
     for d in SHELL_DIRS:
@@ -637,7 +651,9 @@ if __name__ == "__main__":
         issuer = f'<a href="{html.escape(uni["issuerUrl"])}" target="_blank" rel="noopener">{issuer}</a>'
     n = len(data)
     has_past = (site / "past_exams.js").exists() and (site / "past_exams.js").stat().st_size > 200
-    desc = (f"{n} ücretsiz ders: çalışma notları, infografikler, ders videoları"
+    subjects = ", ".join(x.get("subject") or x.get("title") or x["slug"] for x in data)
+    desc = ("AÖF İlahiyat ön lisans için " + f"{n} ücretsiz ders" + (f" ({subjects})" if subjects else "")
+            + ": çalışma notları, infografikler, ders videoları"
             + (", çıkmış sorular" if has_past else "") + " ve deneme sınavları. Telefona kurulur, internetsiz de çalışır.")
     og_image(site, uni, data)
     site_url = (proj.uni.get("siteUrl") or "").strip()
@@ -647,10 +663,18 @@ if __name__ == "__main__":
     primary = colors.get("primary", "#1b2a4a")
     paper = colors.get("paper", "#f8f4ea")
     short = uni.get("shortName") or (uni["name"].split()[0] if uni.get("name") else "PU")
+    # Arama motorları: varsayılan dizine açık. university.json "noindex": true geri kapatır.
+    # "googleSiteVerification": Search Console'un HTML etiketi yöntemindeki content değeri.
+    noindex = bool(uni.get("noindex"))
+    robots = "noindex" if noindex else "index, follow, max-image-preview:large"
+    gsv = (uni.get("googleSiteVerification") or "").strip()
+    gsv_tag = f'<meta name="google-site-verification" content="{html.escape(gsv)}">\n' if gsv else ""
+    write_sitemap(site, site_url, noindex)
     page = (TEMPLATE_DIR / "index.html").read_text()
     for k, val in {"{{NAME}}": html.escape(uni["name"]), "{{TAGLINE}}": html.escape(uni.get("tagline", "")),
                    "{{DESCRIPTION}}": html.escape(desc), "{{ISSUER}}": issuer, "{{V}}": v,
-                   "{{PRIMARY}}": primary, "{{SHORT}}": html.escape(short), "{{URL}}": html.escape(site_url)}.items():
+                   "{{PRIMARY}}": primary, "{{SHORT}}": html.escape(short), "{{URL}}": html.escape(site_url),
+                   "{{ROBOTS}}": robots, "{{GSV}}": gsv_tag}.items():
         page = page.replace(k, val)
     if not site_url:  # adres bilinmiyorsa mutlak adres isteyen etiketleri at (görsel göreli kalır)
         page = re.sub(r'<link rel="canonical" href="">\n|<meta property="og:url" content="">\n', "", page)

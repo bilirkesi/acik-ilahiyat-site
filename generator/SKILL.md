@@ -160,7 +160,7 @@ cd PROJECT/site && python3 -m http.server 8000      # then open http://localhost
 Open it in a browser and click through: catalog, one syllabus, one chapter, one quiz, transcript, certificate.
 Tell the user how to share: upload the `site/` folder to any static host (Netlify Drop, GitHub Pages,
 Cloudflare Pages, Vercel) or publish it as a Claude artifact. Ask before you publish anywhere.
-The site has `noindex` by default. Progress lives in each visitor's browser.
+The site is open to search engines by default (meta robots index, sitemap.xml at siteUrl); set `"noindex": true` in university.json to hide it, and `"googleSiteVerification"` for the Search Console HTML tag. Progress lives in each visitor's browser.
 
 ## Request patterns
 
