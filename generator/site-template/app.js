@@ -6484,7 +6484,7 @@
       if (aof) items.push("Ders infografikleri: üniversitenin yayımladığı özgün görseller, telif hakkı yayıncısına aittir.");
       if (c.audio) items.push(`${Object.keys(c.audio).length} sesli özet: NotebookLM Audio Overview ile kaynaklardan üretildi.`);
       if (c.okumaKaynak) {
-        const t = (c.okuma || []).map((m) => `${esc(m.baslik)}${m.yazar ? ` (${esc(m.yazar)})` : ""}${m.ceviri === "kitap" ? ", çeviri yazı kitaptan" : ""}`).join("; ");
+        const t = (c.okuma || []).map((m) => `${esc(m.baslik)}${m.yazar ? ` (${esc(m.yazar)})` : ""}${m.ceviri === "kitap" ? ", çeviri yazı kitaptan" : ""}${m.kaynak ? `, kaynak: ${esc(m.kaynak)}` : ""}`).join("; ");
         items.push(`Okuma parçaları: ${esc(c.okumaKaynak)}. Metinler: ${t}.`);
       }
       return `<h3>${esc(c.subject)}</h3><ul>${items.map((x) => `<li>${x}</li>`).join("")}</ul>`;
@@ -8671,12 +8671,12 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       const st = study.okuma || {};
       return `${crumbs}Okuma parçaları</p>
         <p class="eyebrow">${esc(c.subject)}</p><h1>Okuma parçaları</h1>
-        <p class="lead muted">${esc(d.kaynakKisa)} kitabındaki örnek metinler, kitaptaki görsel sayfalardan yazıya geçirildi. Her paragrafın Arap harfli hâli ve çeviri yazısı yan yana durur; paragrafa dokununca okunuşu sesli okunur. Altı çizili kelimeler sözlükte var.</p>
+        <p class="lead muted">${esc(d.kaynakKisa)} kitabındaki örnek metinler (ve telif süresi dolmuş ek metinler), Arap harfli sayfalardan yazıya geçirildi. Her paragrafın Arap harfli hâli ve çeviri yazısı yan yana durur; paragrafa dokununca okunuşu sesli okunur. Altı çizili kelimeler sözlükte var.</p>
         <ul class="ok-list">${d.metinler.map((m) => {
           const seen = (st[m.id] || []).length;
-          return `<li><a href="#/okuma/${esc(m.id)}"><b>${esc(m.baslik)}</b><span>${m.unite}. ünite · ${esc(m.yazar)} · s. ${esc(m.sayfalar)}</span>
+          return `<li><a href="#/okuma/${esc(m.id)}"><b>${esc(m.baslik)}</b><span>${m.unite}. ünite · ${esc(m.yazar)} · ${m.kaynak ? esc(m.kaynakKisa || "ek metin") : `s. ${esc(m.sayfalar)}`}</span>
             <span class="muted">${esc(m.aciklama || "")}</span>
-            <span class="ok-meta">${m.parcalar.filter((p) => !p.baslik).length} paragraf${seen ? ` · ${seen} paragraf okundu` : ""} · çeviri yazı: ${m.ceviri === "kitap" ? "kitaptan" : "Claude okuması, kitapta yok"}</span></a></li>`;
+            <span class="ok-meta">${m.parcalar.filter((p) => !p.baslik).length} paragraf${seen ? ` · ${seen} paragraf okundu` : ""} · çeviri yazı: ${m.ceviri === "kitap" ? "kitaptan" : m.kaynak ? "Claude okuması" : "Claude okuması, kitapta yok"}</span></a></li>`;
         }).join("")}</ul>
         <p class="muted small">${esc(d.not || "")} Kaynak: ${esc(d.kaynak)}.</p>`;
     }
@@ -8695,11 +8695,14 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
           <p class="ok-lat${hide ? " hidden-lat" : ""}" ${hide ? `tabindex="0" title="Okunuşu göster"` : ""}>${esc(p.latin)}</p>
           ${p.not ? `<p class="ok-not muted">${esc(p.not)}</p>` : ""}
           ${(p.belirsiz || []).length ? `<p class="ok-not warn">Emin olunamayan okuma: <span class="ota" lang="ota" dir="rtl">${p.belirsiz.map(esc).join("، ")}</span></p>` : ""}
-          <div class="ok-bar"><button type="button" class="btn ghost small" data-ok-say="${i}">Dinle</button><span class="muted">Kaynak: ${esc(d.kaynakKisa)} s. ${esc(p.s)}</span></div>
+          <div class="ok-bar"><button type="button" class="btn ghost small" data-ok-say="${i}">Dinle</button><span class="muted">Kaynak: ${esc(m.kaynakKisa || d.kaynakKisa)}${p.s ? ` s. ${esc(p.s)}` : ""}</span></div>
         </section>`).join("");
     return `${crumbs}${esc(m.baslik)}</p>
       <p class="eyebrow">${m.unite}. ünite · ${esc(m.yazar)}</p><h1>${esc(m.baslik)}</h1>
-      <p class="muted">${esc(m.aciklama || "")} Kitapta s. ${esc(m.sayfalar)}; çeviri yazı ${m.ceviri === "kitap" ? `kitabın s. ${esc(m.ceviriSayfalar)} sayfalarından` : "Claude'un okuması (kitapta yok, emin olunamayan kelimeler işaretli)"}.</p>
+      <p class="muted">${esc(m.aciklama || "")} ${m.kaynak
+        ? `Kaynak: ${m.kaynakUrl ? `<a href="${esc(m.kaynakUrl)}" target="_blank" rel="noopener">${esc(m.kaynak)}</a>` : esc(m.kaynak)}`
+        : `Kitapta s. ${esc(m.sayfalar)}; çeviri yazı ${m.ceviri === "kitap" ? `kitabın s. ${esc(m.ceviriSayfalar)} sayfalarından` : "Claude'un okuması (kitapta yok, emin olunamayan kelimeler işaretli)"}.`}</p>
+      ${m.kaynakNot ? `<p class="muted small">${esc(m.kaynakNot)}</p>` : ""}
       <div class="chip-row filter-row">
         ${chipLink(`#/okuma/${esc(m.id)}`, !hide, "Okunuş açık")}
         ${chipLink(`#/okuma/${esc(m.id)}?gizle=1`, hide, "Önce kendim okuyayım")}
@@ -8850,8 +8853,9 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     const uses = okUses(c.slug, w);
     if (!uses.length) return "";
     const seen = new Set();
-    const links = uses.filter((u) => !seen.has(u.m.id + u.p.s) && seen.add(u.m.id + u.p.s)).slice(0, 4)
-      .map((u) => `<a href="#/okuma/${esc(u.m.id)}?p=${u.i}">${esc(u.m.baslik)} s. ${esc(u.p.s)}</a>`);
+    // Kitap dışı ek metinlerde sayfa yok: aynı metnin ilk geçtiği yer yeter.
+    const links = uses.filter((u) => !seen.has(u.m.id + (u.p.s || "")) && seen.add(u.m.id + (u.p.s || ""))).slice(0, 4)
+      .map((u) => `<a href="#/okuma/${esc(u.m.id)}?p=${u.i}">${esc(u.m.baslik)}${u.p.s ? ` s. ${esc(u.p.s)}` : ""}</a>`);
     return `<p class="hf-src muted">Okuma parçalarında: ${links.join(", ")}${uses.length > 4 ? " …" : ""}</p>`;
   }
 

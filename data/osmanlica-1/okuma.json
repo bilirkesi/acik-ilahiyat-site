@@ -1,7 +1,7 @@
 {
  "kaynak": "Ali Öztürk, Reyhan Çorak: Osmanlı Türkçesi (İstanbul Üniversitesi AUZEF, İlahiyat Lisans Tamamlama)",
  "kaynakKisa": "Öztürk-Çorak",
- "not": "Arap harfli metin kitaptaki görsellerden okunarak yazıldı. 10-11. ünitelerde çeviri yazı kitaptan alındı; 12. üniteden itibaren kitapta çeviri yazı yok, okuma Claude'a aittir ve emin olunamayan kelimeler işaretlidir. Köşeli parantezli âyet ve Arapça okunuşları eklendi. Sayfa numaraları kitabın PDF'indeki baskı sayfasıdır.",
+ "not": "Arap harfli metin kitaptaki görsellerden okunarak yazıldı. 10. ünitede çeviri yazı kitaptan alındı; 11. ünitede kitabın metni yerine Ömer Seyfettin'in “Diyet” hikâyesi var (kaynağı kendi sayfasında); 12. üniteden itibaren kitapta çeviri yazı yok, okuma Claude'a aittir ve emin olunamayan kelimeler işaretlidir. Köşeli parantezli âyet ve Arapça okunuşları eklendi. Sayfa numaraları kitabın PDF'indeki baskı sayfasıdır.",
  "metinler": [
   {
    "id": "hulasatul-ihlas",
@@ -267,146 +267,116 @@
    ]
   },
   {
-   "id": "tevhid-i-bari",
+   "id": "diyet",
    "unite": 11,
-   "baslik": "Tevhîd-i Bârî",
-   "yazar": "Ömer Nasûhî Bilmen",
-   "aciklama": "Allah’ın sıfatlarını (hayy, kayyûm, alîm, semî‘, basîr, mürîd, kadîr, mütekellim, mükevvin) sayan mensur bir münâcât.",
-   "sayfalar": "277-287",
-   "ceviri": "kitap",
-   "ceviriSayfalar": "288-291",
+   "baslik": "Diyet",
+   "yazar": "Ömer Seyfettin (ö. 1920)",
+   "aciklama": "Kılıç ustası Koca Ali'nin kimseye minnet etmeyen hayatı ve mescitte Mesnevî dinlediği gece: hikâyenin ilk bölümü.",
+   "sayfalar": "",
+   "ceviri": "claude",
+   "kaynak": "Ömer Seyfettin, “Diyet”, Yeni Mecmua, sayı 27, 10 Ocak 1918; Arap harfli metin Vikikaynak'tan",
+   "kaynakKisa": "Yeni Mecmua 1918 · Vikikaynak",
+   "kaynakUrl": "https://wikisource.org/wiki/%D8%AF_%D9%8A%D8%AA",
+   "kaynakNot": "Arap harfli metin Vikikaynak'taki gönüllü yazımından alındı; harf biçimleri öteki metinlerle aynı yazıma getirildi, ekler bitiştirildi ve açık dizgi hataları düzeltildi (ör. ‘âdî, mısır yaprağı, beylerbeyi olan, Anadolu'da, tak tak). Çeviri yazı ve kelime notları Claude'a aittir.",
    "parcalar": [
     {
-     "s": "277",
-     "ota": "توحید باری",
-     "latin": "Tevhîd-i Bârî",
+     "ota": "دیت",
+     "latin": "Diyet",
      "baslik": true
     },
     {
-     "s": "277",
-     "ota": "ای كرسیٔ عظمتی اوكنده بوتون مكوناتك سجدهٔ تقدیسه قاپانمقده اولدیغی معبود ذیشانم! سنك وجود اقدسك، وحدانیت الٰهیه‌ك اك بدیهی حقیقتلردن دها بدیهیدر. سنك وارلغكدركه شو عضویاته حیات ویرمش، شو كوردیكمز الواح طبیعتی وجوده مظهر ایتمشدر.",
-     "latin": "Ey kürsî-i ‘azameti önünde bütün mükevvenâtın secde-i takdîse kapanmakda olduğu ma‘bûd-ı zî-şânım! Senin vücûd-ı akdesin, vahdâniyyet-i ilâhiyyen en bedîhî hakīkatlerden daha bedîhîdir. Senin varlığındır ki şu ‘uzviyyâta hayât vermiş, şu gördüğümüz elvâh-ı tabî‘atı vücûda mazhar etmişdir."
+     "ota": "دار قاپیسندن باشقه آیدینلق كیره‌جك هیچ بر یری اولمیان دكاننده، تك باشنه، كیجه كوندوز، قیویلجیملر صاچارق چالیشان قوجا علی، قفسه قونمش تربیه‌لی بر آرسلانی آندیرییوردی. اوزون بویلی، ایری پنچه‌لی، قالین پازولی، كنیش اوموزلی بر پهلواندی!",
+     "latin": "Dar kapısından başka aydınlık girecek hiçbir yeri olmayan dükkânında, tek başına, gece gündüz kıvılcımlar saçarak çalışan Koca Ali, kafese konmuş terbiyeli bir arslanı andırıyordu. Uzun boylu, iri pençeli, kalın pazulu, geniş omuzlu bir pehlivandı!",
+     "not": "Kelimeler: andırmak: benzemek; pazu (bâzû): kol kası; pehlivan: güçlü, iri yapılı adam."
     },
     {
-     "s": "277",
-     "ota": "الٰهی! سن بر « موجود حقیقی » سین. هر ذره، بر مؤثرك وجودینه شهادت ایدر طورور كن شو بی نهایه اجسام و اجرامك تشكیل ایتمكده اولدیغی بو قوص قوجه منظومهٔ كائنات، سنك وارلغكه اك مكمل بر شاهد دكلمیدر؟",
-     "latin": "İlâhî! Sen bir “mevcûd-ı hakīki”sin. Her zerre, bir mü’essirin vücûduna şehâdet eder dururken şu bî-nihâye ecsâm ü ecrâmın teşkîl etmekde olduğu bu koskoca manzûme-i kâ’inât, senin varlığına en mükemmel bir şâhid değil midir?"
+     "ota": "اون سنه‌در بو قاراكلق این ایچنده خام دمیردن دوكدیكی قیلیچ ناملیلری، بوتون آناطولیده، بوتون روم ایلیده، سرحد بویلرنده بویوك بر نام قازانمشدی. حتی استانبولده بیله یكیچریلر، صاتین آلاجقلری قامالرك، صالدیرمالرك، یاتاغانلرك اوستنده «عمل علی اوستا» دامغه‌سنی آرایورلردی.",
+     "latin": "On senedir bu karanlık in içinde ham demirden dövdüğü kılıç namluları, bütün Anadolu'da, bütün Rumeli'de, serhad boylarında büyük bir nâm kazanmıştı. Hattâ İstanbul'da bile yeniçeriler, satın alacakları kamaların, saldırmaların, yatağanların üstünde “‘Amel-i Ali Usta” damgasını arıyorlardı.",
+     "not": "Kelimeler: serhad: sınır; nâm: ün; kama, saldırma, yatağan: bıçak ve kısa kılıç türleri; ‘amel-i: “… işi, … yapımı” (ustanın imzası)."
     },
     {
-     "s": "277",
-     "ota": "هیچ شبهه یوقكه شو بی‌پایان حادثاتك ظهوری، شو سلسلهٔ مصنوعاتك نظام و انتظامی، بوتون ذرات كونیه‌نك برر غایه‌یه متوجه، برر حكمته مستند اولماسی، سنك وجود عزتكه پك آچیق بر طرزده شهادت ایدوب طورمقده‌در.",
-     "latin": "Hiç şübhe yok ki şu bî-pâyân hâdisâtın zuhûru, şu silsile-i masnû‘âtın nizâm u intizâmı, bütün zerrât-ı kevniyyenin birer gâyeye müteveccih, birer hikmete müstenid olması, senin vücûd-ı ‘izzetine pek açık bir tarzda şehâdet edip durmaktadır."
+     "ota": "او، چلیكه «چیفته صو ویرمه»سنی بیلیوردی. اوزون قیلیچلر دكل، یاپدیغی قیصه‌جق بیچاقلر بیله ایكی قات اولور، ینه قیریلمازدی. «چیفته صو ویرمك»، صنعتنك یالكز اوكا مخصوص بر سرّی ایدی. یاننه چیراق آلماز، كیمسه‌یله قونوشماز، دكانندن دیشاری چیقماز... هابره اوغراشیردی.",
+     "latin": "O, çeliğe “çifte su vermesini” biliyordu. Uzun kılıçlar değil, yaptığı kısacık bıçaklar bile iki kat olur, yine kırılmazdı. “Çifte su vermek”, san‘atının yalnız ona mahsus bir sırrı idi. Yanına çırak almaz, kimseyle konuşmaz, dükkânından dışarı çıkmaz... habire uğraşırdı.",
+     "not": "Kelimeler: su vermek: kızgın çeliği suya daldırıp sertleştirmek; mahsus: özgü; habire: durmadan."
     },
     {
-     "s": "278",
-     "ota": "آرتق ناصل غافلدركه سنك موجودیتكی بیلوب اعتراف ایتمسین! اكر سنك وجود ربوبیتك اولماسیدی بشریت بر خیالدن عبارت قالمازمی ایدی؟ شو بی‌عدد الواح بدیعه، برر طیف زائلدن عبارت بولنمش اولمازمی ایدی؟ دها طوغریسی بو خیالدن بیله بر اثر كوریله‌بیلیرمی ایدی؟ بو طیف زائلدن بیله بر نشانه بولونابیلیرمی ایدی؟",
-     "latin": "Artık nasıl gâfildir ki senin mevcûdiyyetini bilip i‘tirâf etmesin! Eğer senin vücûd-ı rubûbiyyetin olmasaydı beşeriyyet bir hayâlden ibâret kalmaz mı idi? Şu bî-‘aded elvâh-ı bedî‘a, birer tayf-ı zâ’ilden ibâret bulunmuş olmaz mı idi? Daha doğrusu bu hayâlden bile bir eser görülebilir mi idi? Bu tayf-ı zâ’ilden bile bir nişâne bulunabilir mi idi?"
+     "ota": "بكاردی. خیصیمی اقرباسی یوقدی. مملكتك یابانجیسیدی. قیلیچدن، دمیردن، چلیكدن، آتشدن باشقه لاف بیلمز، پازارلغه كیرشمز، مشتریلری نه ویررسه آلیردی. یالكز محاربه زمانلری اوجاغنی سوندیرر، دكاننك قاپیسنی كلیدلر، غائب اولور، محاربه‌دن صوكره میدانه چیقاردی.",
+     "latin": "Bekârdı. Hısımı akrabası yoktu. Memleketin yabancısıydı. Kılıçtan, demirden, çelikten, ateşten başka lâf bilmez, pazarlığa girişmez, müşterileri ne verirse alırdı. Yalnız muhârebe zamanları ocağını söndürür, dükkânının kapısını kilitler, gâib olur, muhârebeden sonra meydana çıkardı.",
+     "not": "Kelimeler: hısım: akraba; muhârebe: savaş; gâib olmak: ortadan kaybolmak."
     },
     {
-     "s": "278",
-     "ota": "عجبا سنك وجود ذی عظمتكه قائل اولمایانلر شو معمای خلقتی ناصل ایضاح ایده‌بیلیرلر؟ بو كائناتك مغفل بر سرابدن عبارت اولمادیغنی ناصل كسدیره‌بیلیرلر؟ طبیعتده‌كی اطراده؛ قوای فطرتده‌كی تحوله، بو منتظم قانونلرك موجودیتنه ناصل اولورده قانع اولابیلیرلر؟ ( اولم ینظروا فی ملكوت السموات والارض وما خلق الله من شیٔ )",
-     "latin": "‘Acabâ senin vücûd-ı zî-‘azametine kā’il olmayanlar şu mu‘ammâ-yı hilkati nasıl îzâh edebilirler? Bu kâ’inâtın muğfil bir serâbdan ‘ibâret olmadığını nasıl kesdirebilirler? Tabî‘atdaki ıttırada; kuvâ-yı fıtratdaki tahavvüle, bu muntazam kânunların mevcûdiyyetine nasıl olur da kāni‘ olabilirler? [E ve lem yenzurû fî melekûti’s-semâvâti ve’l-arzı ve mâ halaka’llâhu min şey’]",
-     "not": "Kitabın çeviri yazısında âyet “(…)” ile atlanmış; köşeli parantezdeki okunuş eklendi."
+     "ota": "شهرده اوكا دائر بر چوق حكایه‌لر سویلنیردی. كیمی «جلاد الندن قاچمش بر چلبی»، كیمی «سوكیلیسی اولدیكی ایچون وقتسز دنیایی ترك ایتمش بر غریب» دیردی. سیاه، بویوك كوزلرینك یوكسك باقشندن، كبار طورندن، مغرور سكونندن، دوزكون سوزلرندن اونك اویله عادی بر آدم اولمادیغی بللیدی. اما كیمدی؟ نره‌لیدی؟ نره‌دن كلمشدی؟ بونلری بیلن یوقدی.",
+     "latin": "Şehirde ona dâir birçok hikâyeler söylenirdi. Kimi “cellâd elinden kaçmış bir çelebi”, kimi “sevgilisi öldüğü için vakitsiz dünyayı terk etmiş bir garîb” derdi. Siyah, büyük gözlerinin yüksek bakışından, kibar tavrından, mağrur sükûnundan, düzgün sözlerinden onun öyle âdî bir adam olmadığı belliydi. Ama kimdi? Nereliydi? Nereden gelmişti? Bunları bilen yoktu.",
+     "not": "Kelimeler: çelebi: kibar, okumuş kimse; garîb: kimsesiz yabancı; mağrur: gururlu; sükûn: sessizlik, durgunluk; âdî: sıradan."
     },
     {
-     "s": "279",
-     "ota": "یاربی! سن بر « حی قیوم » سین. حیات عمومیهٔ كائنات؛ سنك نفخهٔ روحكله حاصلدر. بوتون مكونات؛ اولانجه لطافتیله، اولانجه احتشام و انتظامیله برابر آنجاق سنك فیض قیومیتكله قائمدر. ( الله لا اله الا هو الحی القیوم )",
-     "latin": "Yâ Rabbî! Sen bir “hayy-ı kayyûm”sun. Hayât-ı ‘umûmiyye-i kâ’inât; senin nefha-i rûhunla hâsıldır. Bütün mükevvenât; olanca letâfetiyle, olanca ihtişâm ve intizâmıyla ber-â-ber ancak senin feyz-i kayyûmiyyetinle kā’imdir. [Allâhu lâ ilâhe illâ hüve’l-hayyu’l-kayyûm]",
-     "not": "Kitabın çeviri yazısında âyet “(…)” ile atlanmış; köşeli parantezdeki okunuş eklendi."
+     "ota": "خلق كندیسنی سوییوردی. شهرده بویله مشهور بر اوستانك بولنماسی هركس ایچون آیری بر افتخاردی: — بزم علی... — بزم قوجا اوستا... — دنیاده اشی یوقدر! — ذوالفقارك سرّی اونده‌در! دیرلردی.",
+     "latin": "Halk kendisini seviyordu. Şehirde böyle meşhur bir ustanın bulunması herkes için ayrı bir iftihardı: — Bizim Ali... — Bizim koca usta... — Dünyada eşi yoktur! — Zülfikâr'ın sırrı ondadır! derlerdi.",
+     "not": "Kelimeler: iftihâr: övünç; Zülfikâr: Hz. Ali'nin meşhur iki uçlu kılıcı."
     },
     {
-     "s": "279",
-     "ota": "ای حكیم متعال! سن « علیم » سین، بوتون كلیات و جزئیاته مطلعسین، بوتون ذوی العقولك علم و عرفانی سنك بحر محیط علمكدن بر قطره‌در. اك بویوك حكما و فضلانك شعشعهٔ كمالاتی، سنك فروغ حكمتكدن بر ذره‌در. سن بوتون قوللركك سرائر دروننی بیلیرسین، حجرهٔ انزواده دمگذار عبودیت اولان بالجمله سالكلرك مناجاتنه، مافی الضمیرینه حسیات قلبیه‌سنه واقفسین.",
-     "latin": "Ey hakîm-i müte‘âl! Sen “alîm”sin, bütün külliyyât ve cüz’iyyâta muttali‘sin, bütün zevi’l-ukûlün ‘ilm ü irfânı senin bahr-i muhît-i ‘ilminden bir katredir. En büyük hükemâ ve fuzalânın şa‘şa‘a-i kemâlâtı, senin fürûğ-ı hikmetinden bir zerredir. Sen bütün kullarının serâ’ir-i derûnunu bilirsin, hücre-i inzivâda dem-güzâr-ı ‘ubûdiyyet olan bi’l-cümle sâliklerin münâcâtına, mâ-fi’z-zamîrine hissiyât-ı kalbiyyesine vâkıfsın."
+     "ota": "قوجا علی اك قالین، اك قاتی دمیرلری مصر یاپراغی كبی اینجلتن، كاغد كبی یوموشاتان صنعتنی كیمسه‌دن اوكرنممش، كندی كندینه بولمشدی. دها اون ایكی یاشنده ایكن، سرت بر بكلربكی اولان باباسنك باشی اورلمش، اوكسز قالمشدی. عمجه‌سی چوق زنكیندی. دبدبه‌لی بر وزیردی. اونی یانه آلدی. اوقوتمق ایستدی. بلكه دولت قاتنده یتشدیره‌جك، بویوك موقعلره چیقاراجقدی.",
+     "latin": "Koca Ali en kalın, en katı demirleri mısır yaprağı gibi incelten, kâğıd gibi yumuşatan san‘atını kimseden öğrenmemiş, kendi kendine bulmuştu. Daha on iki yaşında iken, sert bir beylerbeyi olan babasının başı vurulmuş, öksüz kalmıştı. Amcası çok zengindi. Debdebeli bir vezîrdi. Onu yanına aldı. Okutmak istedi. Belki devlet katında yetiştirecek, büyük mevkı‘lere çıkaracaktı.",
+     "not": "Kelimeler: beylerbeyi: büyük eyalet yöneticisi; debdebeli: gösterişli, şatafatlı; mevkı‘: makam. Metindeki “urulmuş” vurulmuş demektir."
     },
     {
-     "s": "280",
-     "ota": "ای رب لایزال! سن « سمیع » سین، سن عاشقلرك أنیننی، قدسیلرك تضرعاتنی، بی‌چاره‌لرك حزن آمیز كریه‌سنی، نحیف قوشجغزلرك ترانه‌سنی، اك كوچوك بر یاپراغك بیله صدای اهتزازینی ایشیدیرسین. كائناتك بوتون آهنگی، بوتون ترنماتی سنی تسبیح ایدر، سنك عظمتكی تبجیله چالشیر. بوتون مكوناتك اضطراباتی، تهیجاتی آنجاق سنك نشوهٔ وصلتكله سكونتیاب اولور. ( وهو السمیع العلیم )، ( یسبح لله ما فی السموات وما فی الارض الملك القدوس العزیز الحكیم )",
-     "latin": "Ey Rabb-i lâ-yezâl! Sen “semî‘”sin, sen ‘âşıkların enînini, kudsîlerin tazarru‘âtını, bî-çârelerin hüzn-âmiz giryesini, nahif kuşcağızların terânesini, en küçük bir yaprağın bile sadâ-yı ihtizâzını işidirsin. Kâ’inâtın bütün âhengi, bütün terennümâtı seni tesbîh eder, senin ‘azametini tebcîle çalışır. Bütün mükevvenâtın ıztırâbâtı, teheyyücâtı ancak senin neşve-i vuslatınla sükûnet-yâb olur. [Ve hüve’s-semî‘u’l-‘alîm], [Yüsebbihu li’llâhi mâ fi’s-semâvâti ve mâ fi’l-arzı’l-meliki’l-kuddûsi’l-‘azîzi’l-hakîm]",
-     "not": "Kitabın çeviri yazısında âyetler “(…)” ile atlanmış; köşeli parantezdeki okunuşlar eklendi."
+     "ota": "فقط علینك مزاجنده «باشقه‌سنه منتدار قالمق» احتمالی درین بر الم صیزلاتیوردی. «بن كیمسه‌یه ایواللّه ایتمیه‌جكم» دیدی. بر كیجه عمجه‌سنك قوناغندن قاچدی. سرسری بر آدسز كبی داغلر، تپه‌لر، دره‌لر آشدی. اسمنی بیلمدیكی مملكتلری دولاشدی. نهایت ارضرومده اختیار بر دمیرجینك یاننه كیردی.",
+     "latin": "Fakat Ali'nin mizâcında “başkasına minnetdâr kalmak” ihtimâli derin bir elem sızlatıyordu. “Ben kimseye eyvallah etmeyeceğim” dedi. Bir gece amcasının konağından kaçtı. Serseri bir adsız gibi dağlar, tepeler, dereler aştı. İsmini bilmediği memleketleri dolaştı. Nihâyet Erzurum'da ihtiyar bir demircinin yanına girdi.",
+     "not": "Kelimeler: mizâc: huy, yaradılış; minnetdâr: iyilik görüp borçlu kalan; elem: acı; eyvallah etmek: birine boyun eğmek, minnet etmek."
     },
     {
-     "s": "280-281",
-     "ota": "ای صانع قدیم! سن « بصیر » سین. شو میلیونلرجه هیاكل و اجرامك تجلیگاهی اولان فضای لایتناهیده هیچ بر ذره بولوناماز كه بر سترهٔ ظلمتله استتار ایده‌رك كندیسنی سندن اخفایه قادر اولابیلسین. سن بالعموم ذوی الحیاتك حركاتنی كوریرسین، بالعموم عوالمك شؤوناتنی مشاهده ایدرسین. سنك پرتو التفاتكه مظهر اولان هر حركت، بویوك بر سعادتدن نشانه‌در. سنك شرر قهركه اوغرایان هر حادثه، پك عظیم بر فلاكتك بر مقدمه‌سیدر. ( وهو السمیع البصیر )، ( ان الله لا یخفی علیه شیٔ فی الارض ولا فی السماء )",
-     "latin": "Ey sâni‘-i kadîm! Sen “basîr”sin. Şu milyonlarca heyâkil ve ecrâmın tecellî-gâhı olan fezâ-yı lâ-yetenâhîde hiçbir zerre bulunamaz ki bir sütre-i zulmetle istitâr ederek kendisini senden ihfâya kâdir olabilsin. Sen bi’l-‘umûm zevi’l-hayâtın harekâtını görürsün, bi’l-‘umûm ‘avâlimin şu’ûnâtını müşâhede edersin. Senin pertev-i iltifâtına mazhar olan her hareket, büyük bir sa‘âdetden nişânedir. Senin şerer-i kahrına uğrayan her hâdise, pek ‘azîm bir felâketin bir mukaddimesidir. [Ve hüve’s-semî‘u’l-basîr], [İnna’llâhe lâ yahfâ ‘aleyhi şey’un fi’l-arzı ve lâ fi’s-semâ’]",
-     "not": "Kitabın çeviri yazısında âyetler “(…)” ile atlanmış; köşeli parantezdeki okunuşlar eklendi."
+     "ota": "اوتوز یاشنه قدر آناطولیده اوغرامادیغی شهر قالمادی. كیمسه‌یه بویون اكمدی، منتدار قالمادی. اكمكنی طاشدن چیقاردی. آلننك تریله قازاندی. چوق چالیشدی. امثالسز ایشلر میدانه كتیردی. پك آز قازانجه قناعت ایتدی. ایچنده «مقدس آتش»دن بر شعله بولنان هر موجد كبی پارا ایچون دكل، صنعتی، صنعتنك ذوقی ایچون چالیشیوردی. «چلیكه چیفته صو ویرمك» اونك عشقی ایدی.",
+     "latin": "Otuz yaşına kadar Anadolu'da uğramadığı şehir kalmadı. Kimseye boyun eğmedi, minnetdâr kalmadı. Ekmeğini taştan çıkardı. Alnının teriyle kazandı. Çok çalıştı. Emsalsiz işler meydana getirdi. Pek az kazanca kanâat etti. İçinde “mukaddes ateş”ten bir şu‘le bulunan her mûcid gibi para için değil, san‘atı, san‘atının zevki için çalışıyordu. “Çeliğe çifte su vermek” onun aşkı idi.",
+     "not": "Kelimeler: emsalsiz: eşsiz; kanâat: yetinme; şu‘le: alev, ışık; mûcid: bir şeyi ilk bulan, yaratıcı."
     },
     {
-     "s": "281",
-     "ota": "ای خالق عظیم! سن « مرید » سین. بوتون عوالم، بوتون حوادث، ارادهٔ ازلیه‌كك حكمت قرین برر اثریدر. شو كائنات ایچنده هیچ بر ذره یوقدركه سنك ارادهٔ ازلیه‌كه اقتران ایتمكسزین وجود بولمش اولسون، ینه هیچ بر ذره متصور دكلدركه سنك ارادهٔ جلیله‌كه رغماً ساحهٔ وجوده كلمه‌یه‌بیلسین. ( وهو الغفور الودود ذو العرش المجید فعال لما یرید )",
-     "latin": "Ey hâlık-ı azîm! Sen “mürîd”sin. Bütün ‘avâlim, bütün havâdis, irâde-i ezeliyyenin hikmet-karîn birer eseridir. Şu kâ’inât içinde hiçbir zerre yokdur ki senin irâde-i ezeliyyene iktirân etmeksizin vücûd bulmuş olsun. Yine hiçbir zerre mutasavver değildir ki senin irâde-i celîlene rağmen sâha-i vücûda gelmeyebilsin. [Ve hüve’l-ğafûru’l-vedûd, zü’l-‘arşi’l-mecîd, fa‘‘âlün limâ yürîd]",
-     "not": "Kitabın çeviri yazısında âyet “(…)” ile atlanmış; köşeli parantezdeki okunuş eklendi."
+     "ota": "كوكوللو كبی محاربه‌لره كیتدیكی زمانلر یكیچریلرك، سپاهیلرك، سكبانلرك ایچنده «علی اوستا» ایشنك مدحنی ایشیتدكجه طادی دیله آكلاتیلماز معنوی بر ذوق دویاردی. اولونجیه قدر بویله هیچ دورمادن چالیشیرسه دها بر قاچ بیك غازی‌یه قیریلماز قیلیچلر، قالقانلری پارچالایان چلیك یاتاغانلر، زره‌لری كسن آغیر صالدیرمالر یاپاجقدی. بونی دوشوندكجه كولومسر، طاتلی طاتلی یوركی چارپار، روحندن قوپان بر حمله ایله اورسنك اوزرنده میلیونلرجه قیویلجیملر طوتوشدیرردی.",
+     "latin": "Gönüllü gibi muhârebelere gittiği zamanlar yeniçerilerin, sipâhîlerin, sekbanların içinde “Ali Usta” işinin medhini işittikçe tadı dile anlatılmaz ma‘nevî bir zevk duyardı. Ölünceye kadar böyle hiç durmadan çalışırsa daha birkaç bin gâzîye kırılmaz kılıçlar, kalkanları parçalayan çelik yatağanlar, zırhları kesen ağır saldırmalar yapacaktı. Bunu düşündükçe gülümser, tatlı tatlı yüreği çarpar, rûhundan kopan bir hamle ile örsünün üzerinde milyonlarca kıvılcımlar tutuştururdu.",
+     "not": "Kelimeler: sipâhî: atlı asker; sekban: yaya asker sınıfı; medh: övgü; gâzî: savaşçı, savaştan sağ dönen; hamle: atılış, güç; örs: demirci örsü."
     },
     {
-     "s": "282",
-     "ota": "ای مؤثر كائنات! سن « قدیر » سین. سنك قدرتك غیر متناهیدر. سن نیجه عالملری بر آنده وجوده كتیره‌بیلیرسین، نیجه عالملری‌ده بر آنده عدم آباده كوتوره‌بیلیرسین. سن دركاه الوهیتكه باش قویوب عرض عبودیتده بولونان هرهانكی ناتوان بر قولكی بر آنده پك عظیم بر شكوه و اجلاله نائل ایده‌بیلیرسین، بالعكس « انا ربكم الاعلی » داعیه‌سنده بولونان نیجه فرعونلری، نمرودلری‌ده صرصر قهركله خروشان اولان بر دریای جلالك آتشین طالغه‌لری آراسنده درحال نابود ایلیه‌بیلیرسین.",
-     "latin": "Ey mü’essir-i kâ’inât! Sen “kadîr”sin. Senin kudretin gayr-i mütenâhîdir. Sen nice ‘âlemleri bir anda vücûda getirebilirsin, nice ‘âlemleri de bir anda adem-âbâda götürebilirsin. Sen dergâh-ı ulûhiyyetine baş koyup ‘arz-ı ubûdiyyetde bulunan herhangi nâ-tüvân bir kulunu bir anda pek ‘azîm bir şükûh ve iclâle nâ’il edebilirsin, bi’l-‘aks “Ene Rabbukumu’l-a‘lâ” dâ‘iyesinde bulunan nice fir‘avnları, nemrûdları da sarsar-ı kahrınla hurûşân olan bir deryâ-yı celâlin âteşîn dalgaları arasında derhâl nâ-bûd eyleyebilirsin."
+     "ota": "— طاق! — طاق طاق! — طاق طاق...",
+     "latin": "— Tak! — Tak tak! — Tak tak...",
+     "not": "Çekicin örse vuruşunun sesi."
     },
     {
-     "s": "283",
-     "ota": "( تبارك الذی بیده الملك وهو علی كل شیٔ قدیر )",
-     "latin": "[Tebâreke’llezî bi-yedihi’l-mülkü ve hüve ‘alâ külli şey’in kadîr]",
-     "not": "Kitabın çeviri yazısında âyet “(…)” ile atlanmış; okunuş eklendi."
+     "ota": "ایشته بوكون ده صباح نمازندن بری دورمادن اون ساعت اوغراشمشدی. دوكدیكی اكری ناملیی اورسنك یاننده‌كی صو فوچیسنه دالدیردی. اوجاغنك سونمكه باشلایان آتشنه باقدی. چكیجی بیراقان الیله ترلرینی سیلدی، قاپی‌یه دوندی.",
+     "latin": "İşte bugün de sabah namazından beri durmadan on saat uğraşmıştı. Dövdüğü eğri namluyu örsünün yanındaki su fıçısına daldırdı. Ocağının sönmeye başlayan ateşine baktı. Çekici bırakan eliyle terlerini sildi, kapıya döndü."
     },
     {
-     "s": "283",
-     "ota": "ای مربیٔ موجودات! سن « متكلم » سین. سنك مقدس كلامك بوتون خلائق ایچون بر رهبر هدایتدر. سنك مشرق الانوار اولان كلمات ازلیه‌ك تجلیخانهٔ عزتكك مقبولی اولان نیجه موسالری دمبستهٔ حیرت ایتمش، نیجه پرسكون سینالری اهتزازه كتیرمش، نیجه دلنشین وادیلری زلال حكمتله لبریز ایتمشدر.",
-     "latin": "Ey mürebbî-i mevcûdât! Sen “mütekellim”sin. Senin mukaddes kelâmın bütün halâ’ik için bir reh-ber-i hidâyetdir. Senin maşrıku’l-envâr olan kelimât-ı ezeliyyen tecellîhâne-i ‘izzetinin makbûlü olan nice Mûsâları dem-beste-i hayret etmiş, nice pür-sükûn Sînâları ihtizâza getirmiş, nice dil-nişîn vâdîleri zülâl-i hikmetle leb-rîz etmişdir."
+     "ota": "قارشیكی مسجدده حزین حزین آقشام اذانی اوقونیور، چاتیسنك اوستنده‌كی یواده لیلكلر نهایتسز بر طاقیردی قوپارییوردی. ایكندی آبدستی دها دورییوردی. یالكز اللرینی ییقادی، قورولادی، یكلرینی ایندیردی. صالتاسنی اوموزلرینه آتدی. دیشاری چیقدی. قاپیسنی اییجه چكدی. كلیدلمكه لزوم كورمدی.",
+     "latin": "Karşıki mescidde hazîn hazîn akşam ezanı okunuyor, çatısının üstündeki yuvada leylekler nihâyetsiz bir takırtı koparıyordu. İkindi abdesti daha duruyordu. Yalnız ellerini yıkadı, kuruladı, yenlerini indirdi. Saltasını omuzlarına attı. Dışarı çıktı. Kapısını iyice çekti. Kilitlemeye lüzum görmedi.",
+     "not": "Kelimeler: hazîn: hüzünlü; nihâyetsiz: sonsuz; yen: elbise kolu; salta: kısa, kolsuz üst giysi."
     },
     {
-     "s": "283",
-     "ota": "اك نطوق خطیبلرك او پرمعالی سوزلری، سنك كلامكك بر لمعهٔ الهامیدر. نزیه الطبع ادیبلرك سنوحات فكریه‌سی، سنك رحیق كلامكدن بر رشحه‌در. فضیلتپرور حكیملرك لآلیٔ افكاری، سنك خزائن كلماتكدن برر دردانه‌در.",
-     "latin": "En natûk hatîblerin o pür-ma‘âlî sözleri senin kelâmının bir lem‘a-i ilhâmıdır. Nezîhü’t-tab‘ edîblerin sünûhât-ı fikriyyesi, senin rahîk-ı kelâmından bir reşhadır. Fazîlet-perver hakîmlerin le’âlî-i efkârı, senin hazâ’in-i kelimâtından birer dürdânedir.",
-     "not": "Kitabın çeviri yazısında tekrarlanan “sözleri” düzeltildi."
+     "ota": "اوزون میداندن مسجده دوغرو یورودی. شهرك كنارنده‌كی بو متواضع معبده هپ فقیرلر كلیردی. مناره‌سی صوقاغه باقان كوچوك بر پنجره ایدی. مؤذن بورادن باشنی چیقاریر، اذاننی اوقوردی.",
+     "latin": "Uzun meydandan mescide doğru yürüdü. Şehrin kenarındaki bu mütevâzı‘ ma‘bede hep fakirler gelirdi. Minaresi sokağa bakan küçük bir pencere idi. Müezzin buradan başını çıkarır, ezanını okurdu.",
+     "not": "Kelimeler: mütevâzı‘: alçakgönüllü, gösterişsiz; ma‘bed: ibadet yeri."
     },
     {
-     "s": "284",
-     "ota": "ای مبدع حكیم! سن « مكون كائنات » سین. كوزلرمزك اوكنده پارلایان لوحهٔ سما، شو اوزرنده یاشادیغمز كرهٔ زمین ایله اونی محیط اولان طبقهٔ هوا بوتون سنك فیض تكوینكله وجوده كلمش شیلردر.",
-     "latin": "Ey mübdi‘-i hakîm! Sen “mükevvin-i kâ’inât”sın. Gözlerimizin önünde parlayan levha-i semâ, şu üzerinde yaşadığımız küre-i zemîn ile onu muhît olan tabaka-i hevâ bütün senin feyz-i tekvîninle vücûda gelmiş şeylerdir."
+     "ota": "قوجا علی مسجده كیرنجه هر وقتكندن زیاده بر غلبه‌لق كوردی. دائما اوچ قندیل یاقیلیركن بو آقشام رمضان كبی بوتون قندیللر یانمشدی. دها نماز صفلری دیزیلممشدی. قاپینك یاننه دیز چوكدی. یاننده آلچاق سسله قونوشانلرك سوزلرینه ایستمیه‌رك قولاق قابارتدی. یاتسی نمازینه قدر مقامله مثنوی اوقوناجغنی دویدی.",
+     "latin": "Koca Ali mescide girince her vakitkinden ziyâde bir kalabalık gördü. Dâimâ üç kandil yakılırken bu akşam Ramazan gibi bütün kandiller yanmıştı. Daha namaz safları dizilmemişti. Kapının yanına diz çöktü. Yanında alçak sesle konuşanların sözlerine istemeyerek kulak kabarttı. Yatsı namazına kadar makamla Mesnevî okunacağını duydu.",
+     "not": "Kelimeler: ziyâde: fazla; galebelik: kalabalık; makamla: musiki makamıyla, ezgili; Mesnevî: Mevlânâ'nın eseri."
     },
     {
-     "s": "284-285",
-     "ota": "اسرار آلود كیجه‌لر، حساس طبیعتلره نشوه بخش اولان ییلدیزلر، طاتلی بر اویقودن اویانارق او سماوی كوزلریله اطرافی مخمورانه بر طرزده تماشایه طالان طلوعلر، نشر ایتدیكی زرین ضیالریله افقلری یالدیزلایان كونشلر، بتون سنك برر اثر حكمتكدر. سنك فیض قدرتكله بهار اولور، شكوفه‌زار جهان یكیدن نما بولور، خزانك حلولیله كوشهٔ عدمه چكلمش اولان چمنلر، یاپراقلر، چیچكلر یكیدن باش كوستریر، بوتون بونلر بزم‌ده قرین فنا اولدقدن صوكرا تكرار سنك قدرت معظمه‌كله ساحهٔ وجوده كله‌جكمزی كندیلرینه خاص بر لسان ایله بزه افهامه چالیشیرلر. هر ورقی بر كتاب لدنیدن نشانه اولان آغاجلر، یشیل جامه‌لره بورونه‌رك سنك خالقیتكی بوتون خاكدانه اعلان ایدرلر.",
-     "latin": "Esrâr-âlûd geceler, hassâs tabî‘atlere neşve-bahş olan yıldızlar, tatlı bir uykudan uyanarak o semâvî gözleriyle etrâfı mahmûr-âne bir tarzda temâşâya dalan tulû‘lar, neşretdiği zerrîn ziyâlarıyla ufukları yaldızlayan güneşler, bütün senin birer eser-i hikmetindir. Senin feyz-i kudretinle bahâr olur, şükûfe-zâr-ı cihân yeniden nemâ bulur, hazânın hulûliyle kûşe-i ‘ademe çekilmiş olan çemenler, yapraklar, çiçekler yeniden baş gösterir, bütün bunlar bizim de karîn-i fenâ olduktan sonra tekrâr senin kudret-i mu‘azzamanla sâha-i vücûda geleceğimizi kendilerine has bir lisân ile bize ifhâma çalışırlar. Her varakı bir kitâb-ı ledünnîden nişâne olan ağaçlar, yeşil câmelere bürünerek senin hâlikıyyetini bütün hâk-dâne i‘lân ederler."
+     "ota": "آقشام نمازی قیلینوب بیتدكدن صوكره جماعتك بر قسمی چیقدی. قوجا علی یرندن اوینامادی. ذاتاً براز باشی آغرییوردی؛ «مثنوی دیكلر، آچیلیرم!» دیدی. بویوك بر خضوع ایچنده، روحی اورپرتن نغمه‌لرله غشی اولدی.",
+     "latin": "Akşam namazı kılınıp bittikten sonra cemaatin bir kısmı çıktı. Koca Ali yerinden oynamadı. Zâten biraz başı ağrıyordu; “Mesnevî dinler, açılırım!” dedi. Büyük bir huzû‘ içinde, rûhu ürperten nağmelerle gaşy oldu.",
+     "not": "Kelimeler: huzû‘: Allah'a saygıyla boyun eğiş; nağme: ezgi; gaşy olmak: kendinden geçmek."
     },
     {
-     "s": "285",
-     "ota": "تازه داللرده یووا یاپان رنگارنگ قوشلر، حسیات عاشقانه تهییج ایدن لطیف ترانه‌لریله سنی تمجیده چالیشیرلر.",
-     "latin": "Tâze dallarda yuva yapan reng-â-reng kuşlar, hissiyyât-ı ‘âşıkāne tehyîc eden latîf terâneleriyle seni temcîde çalışırlar."
+     "ota": "هر عاشق كبی اونك قلبنده ده نهایتسز بر وجد، بر هیجان، بر غلیان استعدادی واردی. اك كوچوك بر وسیله ایله جوشاردی. معناسنی آكلامادیغی بو لسانك اخروی آهنكی اونك ساكن قاننی صولر آلتنده صاقلی درین بر كرداب كبی قایناتدی. هر طرفی سببسز بر صارسنتی ایله تیتره‌یور، سوكولمز بر هیچقیریق بوغازینه طیقیلیر كبی اولیوردی.",
+     "latin": "Her âşık gibi onun kalbinde de nihâyetsiz bir vecd, bir heyecan, bir galeyan isti‘dâdı vardı. En küçük bir vesîle ile coşardı. Ma‘nâsını anlamadığı bu lisânın uhrevî âhengi onun sâkin kanını sular altında saklı derin bir girdâb gibi kaynattı. Her tarafı sebebsiz bir sarsıntı ile titriyor, sökülmez bir hıçkırık boğazına tıkılır gibi oluyordu.",
+     "not": "Kelimeler: vecd: coşkuyla kendinden geçiş; galeyan: coşma, kaynama; isti‘dâd: yatkınlık; vesîle: sebep, bahane; uhrevî: âhirete ait; girdâb: girdap. “Anlamadığı lisan” Mesnevî'nin Farsçasıdır."
     },
     {
-     "s": "285",
-     "ota": "طاغلرك تپه‌لرنده‌كی منبعلردن فیشقیره‌رق قایالره چارپنه چارپنه آشاغی‌یه دوكیلن شفاف شلاله‌لر، پك روحپرور بر آهنك ایله سنی تسبیحه دوام ایدرلر.",
-     "latin": "Dağların tepelerindeki menba‘lardan fışkırarak kayalara çarpına çarpına aşağıya dökülen şeffâf şelâleler, pek rûh-perver bir âheng ile seni tesbîhe devâm ederler."
+     "ota": "یاتسی نمازینی قیلدقدن صوكره مسجددن چیقنجه دوغرو دكاننه كیرمدی. یورودی. اویقوسی یوقدی. ایلیق، ییلدیزلی بر كیجه ایدی. صامان اوغروسی، صاری آلتین طوزندن نهایتسز بر بولوت كبی كوكك بر طرفندن اوبر طرفنه اوزانیوردی.",
+     "latin": "Yatsı namazını kıldıktan sonra mescidden çıkınca doğru dükkânına girmedi. Yürüdü. Uykusu yoktu. Ilık, yıldızlı bir gece idi. Saman uğrusu, sarı altın tozundan nihâyetsiz bir bulut gibi göğün bir tarafından öbür tarafına uzanıyordu.",
+     "not": "Kelimeler: Saman uğrusu (Samanyolu): gökyüzündeki yıldız kuşağı."
     },
     {
-     "s": "285-286",
-     "ota": "یشیل دره‌لرك آره‌سندن شوق انگیز بر كورولتی ایله جریان ایدن ایرماقلر، گاه مضطرب وگاه سكونپرور برر منظره كوسترن انگین دكزلر، بتون سنی توحید و تهلیله قوشارلر.",
-     "latin": "Yeşil derelerin arasından şevk-engîz bir gürültü ile cereyân eden ırmaklar, gâh muztarib gâh sükûn-perver birer manzara gösteren engîn denizler, bütün seni tevhîd ve tehlîle koşarlar."
-    },
-    {
-     "s": "286",
-     "ota": "زمردین یاپراقلرك اوزرنده برر پرلانطه كبی پارلایوب طوران ژاله‌لر یا نه قدر صفاپروردر. او ژاله‌لركه هر بری بر كوچوك، براق كره‌جكدر. بو الماس كره‌جكلرك ایچنه شو لاجوردی سمانك بر پارچه‌سی عكس ایده‌رك او طاتلی لمعاتیله انسانه نه قدر انشراح ویریر، انسان بو پارلاق قطره‌لره باقدقجه بونلری تجلیات حقه مظهر اولان مقربینك كوزلرندن سرپیلمش بر اشكابهٔ تحیر كبی تلقی ایتمك ایستر، ایشته بو نورانی ژاله‌لرده یاربی! سنی تقدیس و تسبیحه چالیشیرلر. بو ژاله‌لر او قدر كوچوكلكلریله برابر یاربی! سنك قدرت و عظمتكه دلالت خصوصنده اك بویوك، اك شعشعه‌لی كره‌لره معادل دكلمیدر؟",
-     "latin": "Zümürrüdîn yaprakların üzerinde birer pırlanta gibi parlayıp duran jâleler ya ne kadar safâ-perverdir. O jâleler ki her biri bir küçük, berrâk kürecikdir. Bu elmâs küreciklerin içine şu lâceverdî semânın bir parçası ‘aks ederek o tatlı leme‘âtıyle insâna ne kadar inşirâh verir, insân bu parlak katrelere bakdıkca bunları tecelliyât-ı Hakk’a mazhar olan mukarrebînin gözlerinden serpilmiş birer eşk-âbe-i tahayyür gibi telakkī etmek ister, işte bu nûrânî jâleler de yâ Rabbî, seni takdîs ve tesbîha çalışırlar. Bu jâleler o kadar küçüklükleriyle ber-â-ber yâ Rabbî, senin kudret ü ‘azametine delâlet husûsunda en büyük, en şa‘şa‘alı kürelere mu‘âdil değil midir?",
-     "not": "“Eşk-âbe-i tahayyür” kelimesini kitabın çeviri yazısı da soru işaretiyle veriyor; görselde “بر اشكابهٔ تحیر” okunuyor (tek bir “bir”), kitapta “birer”.",
-     "belirsiz": [
-      "اشكابهٔ"
-     ]
-    },
-    {
-     "s": "287",
-     "ota": "الحاصل : ای معبود ذیشانم! سنك او شریك و نظیردن منزه اولان وجودكه، سنك عظمت ذات و صفاتكه بوتون بو مختلف، بو متنوع موجوداتك بلیغ برر لسان ایله شهادت ایدوب طورمقده‌در. شو قدر واركه هیچ بر مخلوق سنك كنه ذاتكی، اسرار الوهیتكی ادراك ایده‌میور. سنك اك گزیده قوللرك اولان پیغمبران عظام بیله سنك حقیقت ازلیه‌كی بحق ادراكه قادر اولامیور، سنك حلیهٔ جمالكی بحق تصویره، لوحهٔ جلالكی بحق ترسیمه مقتدر بولونمیور، اونلرده : ( ما عرفناك حق معرفتك یا معروف! ) دییه اظهار عجز ایدییورلر.",
-     "latin": "El-hâsıl: Ey ma‘bûd-ı zî-şânım! Senin o şerîk ve nazîrden münezzeh olan vücûduna, senin ‘azamet-i zât ve sıfâtına bütün bu muhtelif, bu mütenevvi‘ mevcûdât en belîğ birer lisân ile şehâdet edip durmakdadır. Şu kadar var ki hiçbir mahlûk senin künh-i zâtını, esrâr-ı ulûhiyyetini idrâk edemiyor. Senin en güzîde kulların olan peygamberân-ı ‘izâm bile senin hakīkat-i ezeliyyeni bi-hakkın idrâke kâdir olamıyor, senin hilye-i cemâlini bi-hakkın tasvîre, levha-i celâlini bi-hakkın tersîme muktedir bulunmuyor, onlar da: “Mâ ‘arefnâke hakka ma‘rifetike yâ Ma‘rûf!” diye izhâr-ı ‘acz ediyorlar.",
-     "not": "Asıl baskıdaki “اك” (en) kelimesi görselde “بلیغ” önünde kesik görünüyor; kitabın çeviri yazısına göre okundu.",
-     "belirsiz": [
-      "اك"
-     ]
-    },
-    {
-     "s": "287",
-     "ota": "آرتق سنك پیش ملكوتكده كمال عجز ایله استغراقه طالان، سنك كوكبهٔ جبروتكه قارشی مبهوت اولان بو ناچیز قولك، سنی ناصل تعریف و توصیفه قدرتیاب اولابیلیر؟ بو عاجز قولك آنجاق سنك منبع …",
-     "latin": "Artık senin pîş-i melekûtunda kemâl-i ‘acz ile istiğrâka dalan, senin kevkebe-i ceberûtuna karşı mebhût olan bu nâ-çîz kulun, seni nasıl ta‘rîf ve tavsîfe kudret-yâb olabilir? Bu ‘âciz kulun ancak senin menba‘-i merâhim olan bâr-gâh-ı ehadiyyetine dehâlet eder. Senin icâbet-gâh-ı sermediyyetinden ‘afvlar, keremler niyâz eyler. Bu za‘îf kulunun âmâl-i kalbiyyesine, temenniyât-ı rûhiyyesine vâkıfsın. Bu günâh-kâr, bî-çâre mahlûkunu ‘afv et. Sarsar-ı hatî’ât ile solmuş olan gonce-i fu’âdına pertev-i tevhîdinle küşâyiş ver Allah’ım! ‘Ömer Nasûhî",
-     "not": "Kitaptaki görseller “سنك منبع” kelimelerinde bitiyor; metnin sonu yalnızca kitabın çeviri yazısında var (s. 290-291)."
+     "ota": "یورودی، یورودی، شهردن ماندیرالره كیدن یولك كچدیكی تحته كوپروده دوردی. كناره دایاندی. كنیش دره‌نك دیبنه عكس ایدن ییلدیزلر نوردن چاقیل طاشلری كبی پارلایور، صولر شیرلدایوردی. كنارلرده‌كی قارانلق طوپ سوكودلرده بلبللر اوتیوردی. دالدی، كیتدی. ساعتلرجه قیمیلدامادی. دیكله‌دیكی نغمه‌لرك روحنده قالان آهنكلرینی ایشیدییور، طبقی مسجدده كبی غشی اولیوردی.",
+     "latin": "Yürüdü, yürüdü, şehirden mandıralara giden yolun geçtiği tahta köprüde durdu. Kenara dayandı. Geniş derenin dibine akseden yıldızlar nurdan çakıl taşları gibi parlıyor, sular şırıldıyordu. Kenarlardaki karanlık top söğütlerde bülbüller ötüyordu. Daldı, gitti. Saatlerce kımıldamadı. Dinlediği nağmelerin rûhunda kalan âhenklerini işitiyor, tıpkı mescidde gibi gaşy oluyordu.",
+     "not": "Kelimeler: mandıra: koyun ağılı, süt işlenen çiftlik; aksetmek: yansımak; nur: ışık. Hikâye bu gecenin sabahında Ali'nin haksız yere hırsızlıkla suçlanmasıyla sürer."
     }
    ]
   },
@@ -1409,8 +1379,7 @@
     "عرفانی"
    ],
    "علم": [
-    "علم",
-    "علمكدن"
+    "علم"
    ],
    "علما": [
     "علمای"
@@ -1428,34 +1397,11 @@
    "وقت": [
     "وقت"
    ],
-   "درحال": [
-    "درحال"
-   ],
    "آلتون": [
     "آلتوندنمیدر"
    ],
-   "اخفا": [
-    "اخفایه"
-   ],
-   "افكار": [
-    "افكاری"
-   ],
-   "اونلر": [
-    "اونلرده"
-   ],
-   "ایرماق": [
-    "ایرماقلر"
-   ],
-   "دره": [
-    "دره‌لرك"
-   ],
    "طوت": [
     "طوتلمشدر"
-   ],
-   "كوزلر": [
-    "كوزلرمزك",
-    "كوزلرندن",
-    "كوزلریله"
    ],
    "وار": [
     "واركه"
@@ -1549,7 +1495,9 @@
    "محاربه": [
     "محاربه",
     "محاربه‌ده",
-    "محاربه‌یه"
+    "محاربه‌یه",
+    "محاربه‌لره",
+    "محاربه‌دن"
    ],
    "مسئوليت": [
     "مسئولیت"
@@ -1603,6 +1551,19 @@
    ],
    "جميل": [
     "جمیل"
+   ],
+   "رمضان": [
+    "رمضان"
+   ],
+   "موجد": [
+    "موجد"
+   ],
+   "دره": [
+    "دره‌لر",
+    "دره‌نك"
+   ],
+   "كوزلر": [
+    "كوزلرینك"
    ]
   }
  }
