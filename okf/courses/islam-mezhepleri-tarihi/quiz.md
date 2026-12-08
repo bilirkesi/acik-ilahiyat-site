@@ -6,7 +6,7 @@ course: islam-mezhepleri-tarihi
 question_count: 27
 pass_mark: 0.7
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T18:22:38Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T18:41:41Z }
 resource: /courses/islam-mezhepleri-tarihi/quiz.md
 ---
 
@@ -297,7 +297,7 @@ E) Tarikatın siyasileşmesi
 
 *İpucu:* Gaybet fikrini düşün.
 
-A) Mehdinin Şam'daki beyaz minareye ineceği
+A) Mehdinin Kâdiyân'da zuhur edeceği
 B) Mehdinin adının Muhammed b. Abdullah olacağı
 C) Mehdi kabul edilen imamların ölmediği, gizlendiği ve zamanı gelince döneceği *
 D) Mehdinin yeryüzünde kırk yıl kalacağı

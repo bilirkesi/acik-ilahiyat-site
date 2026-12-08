@@ -1100,6 +1100,324 @@
      "sayfa": "95-96"
     }
    ]
+  },
+  "7": {
+   "uniteler": [
+    7
+   ],
+   "sayfalar": "129-146",
+   "maddeler": [
+    {
+     "durum": "dogru",
+     "metin": "Nusayrîliği 9. yüzyılda Muhammed b. Nusayr en-Nemirî (ö. 270/883) kurdu; kutsal kitabı Hamdan el-Hasîbî'nin düzenlediği Kitâbü'l-Mecmû'dur.",
+     "sayfa": "129",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Nusayrîlik"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Nusayrî şehadeti: 'Ali'den başka ilah, Muhammed'den başka hicâb, Selmân-ı Fârisî'den başka bâb yoktur.' Ali mânâ, Muhammed isim (hicâb), Selmân bâb.",
+     "sayfa": "131",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Mânâ-İsim-Bâb"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Nusayrî bayramları arasında Ğadîr (18 Zilhicce), Firâş, Nevruz, Mihricân ve İsa'nın doğumu bayramları vardır.",
+     "sayfa": "133",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Gadîr Bayramı"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Nusayrîler bugün Suriye (nüfusun tahminen %8-12'si), Türkiye (Hatay, kısmen Adana ve Mersin) ve Lübnan'ın kuzeyinde yaşar.",
+     "sayfa": "131",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Nusayrîlik"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Dürzîlik Hâkim-Biemrillah döneminde (996-1021) onun ilah olduğunu ileri süren gâlî bir fırkadır; adını Anuş Tekin (Neştekin) ed-Derezî'den alır, kendilerine Muvahhidûn, Ehlü't-tevhîd, Benû Marûf derler.",
+     "sayfa": "134",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Dürzîlik"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Dürzîlik Hâkim'in veziri Hamza b. Ali tarafından kurulmuştur. Hamza fırkanın teşekkülü ve yayılmasında merkezî rol oynadı, Hâkim'in uluhiyetinin duyurulduğu gün hareketin imamı ilan edildi; Dürzî sisteminde Hâkim'den sonra 'emr' makamındadır.",
+     "sayfa": "134-135",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Hamza b. Ali"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Dürzîler ruhun hayvan ve bitkilere geçtiğini reddeder; tenasüh yerine takammus (yalnız insandan insana geçiş) kabul edilir. Yezidîlikte ruh hayvan bedenine de geçebilir.",
+     "sayfa": "137",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Tenasüh"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Yezidî bayramları: Sare Sale (Sarsaliya, en büyüğü), Cemâî, Yezid, Şeyh Adî ve Bülende bayramları. Horoz Melek Tavus'u simgelediği için kutsaldır.",
+     "sayfa": "142",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Melek Tâvus"
+      }
+     ]
+    }
+   ]
+  },
+  "8": {
+   "uniteler": [
+    8
+   ],
+   "sayfalar": "147-164",
+   "maddeler": [
+    {
+     "durum": "dogru",
+     "metin": "Alevîlik-Bektaşîlik itikadi ya da fıkhi ihtilaflara bağlı ortaya çıkmadığı için bir mezhep değildir; işlenmiş teolojik ya da fıkhi metodolojisi yoktur.",
+     "sayfa": "152",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Alevîlik ve Bektaşîliğin bir mezhep sayılmamasının temel sebebi aşağıdakilerden hangisidir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Babaî isyanı 1240'ta II. Gıyâseddin Keyhusrev döneminde çıktı; Türkmenlerin çoğu Kırşehir'de Malya ovasında kılıçtan geçirildi.",
+     "sayfa": "149",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Babaî İsyanı"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Hacı Bektaş 'Horasan erenleri' denen Kalenderî sûfîlerdendir; Baba İlyas'a intisap etti, isyana katılmadı, 1250 dolaylarında Sulucakarahöyük'e yerleşti. Ona başta Makâlât olmak üzere eserler nispet edilir.",
+     "sayfa": "149",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Hacı Bektaş Veli"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Safevî müritleri On İki İmam'ı temsil eden on iki dilimli kırmızı börk giydiği için Kızılbaş diye anıldı.",
+     "sayfa": "150",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Kızılbaş"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Hurûfî anlayışlar 15. yüzyılın ilk yarısında nüfuz etti; Hurûfîlik Kızılbaşlığa daha sınırlı, Bektaşîliğe daha güçlü sirayet etti.",
+     "sayfa": "152",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Alevîlik ve Bektaşîlik"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Görgü erkânı, yola giren canların yılda bir kez pîrin önderliğinde toplum huzurunda sorgulanıp aklanmasıdır.",
+     "sayfa": "158",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Görgü Erkânı"
+      }
+     ]
+    }
+   ]
+  },
+  "9": {
+   "uniteler": [
+    9
+   ],
+   "sayfalar": "165-182",
+   "maddeler": [
+    {
+     "durum": "dogru",
+     "metin": "Mehdi kavramı Şiî çevrelerde ilk kez Muhammed b. el-Hanefiyye ile ilişkili kullanıldı.",
+     "sayfa": "167",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Mehdi"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "260-318 arası küçük gaybet (gaybet-i suğrâ) dönemidir; sonra büyük gaybet başlar.",
+     "sayfa": "167",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Gaybet"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Ahmedîliği Mirza Gulam Ahmed Kâdiyânî (1835-1908) Hindistan Pencap-Kâdiyân'da kurdu.",
+     "sayfa": "168",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Ahmedîlik"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Kâdiyân kolu Gulam Ahmed'in nebîlik iddiasını öne çıkarır ve inanmayanları kâfir sayar; Lahor kolu nebîliği reddeder, onu müceddid ve veli sayar.",
+     "sayfa": "171",
+     "ilgili": [
+      {
+       "tur": "soru",
+       "metin": "Ahmedîlerin Lahor ve Kâdiyân kollarına ayrılmasının temel sebebi aşağıdakilerden hangisidir?"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Pakistan Parlamentosu 1974'te aldığı kararla Ahmedîleri 'İslâm dışı azınlık' kabul etti.",
+     "sayfa": "171",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Ahmedîlik"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Bâbîlik ve Bahâîliğin arka planında Şeyhîlik tarikatı vardır; Bâb'ın esasları el-Beyân'da, Bahâullah'ın görüşleri el-İkan ve el-Akdes'te yer alır. Oruç 19 gündür, Allah günde üç defa anılır.",
+     "sayfa": "171",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Bâbîlik"
+      }
+     ]
+    }
+   ]
+  },
+  "10": {
+   "uniteler": [
+    10
+   ],
+   "sayfalar": "183-204",
+   "maddeler": [
+    {
+     "durum": "dogru",
+     "metin": "Afgânî'ye göre İttihad-ı İslâm'ın üç dayanağı din bağı, hac ve hilafettir.",
+     "sayfa": "184",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "İttihad-ı İslam"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Seyyid Ahmed Han Tehzîbü'l-Ahlâk adlı aylık bir dergi çıkardı, Aligarh Mektebi'ni kurdu, İslam'ın bir Luther'e ihtiyacı olduğunu söyledi.",
+     "sayfa": "185",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Seyyid Ahmed Han"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Osmanlı'da İslamcılık, II. Meşrutiyet sonrasında Sırât-ı Müstakîm dergisinin 14 Ağustos 1908'de yayına başlamasıyla başlatılır.",
+     "sayfa": "188",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Sırât-ı Müstakîm"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Cemaat-i Tebliğ'i 1926'da Delhi'nin güneybatısındaki Mevat'ta Diyobend mezunu Mevlâna Muhammed İlyas Kandehlevî kurdu.",
+     "sayfa": "192",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Cemaat-i Tebliğ"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Fazlurrahman tarihselci İslam modernizminin öncüsüdür; ibadetler dışındaki tekil ayet hükümlerini tarihsel sayar.",
+     "sayfa": "199",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Fazlurrahman"
+      }
+     ]
+    },
+    {
+     "durum": "dogru",
+     "metin": "Metinselci modernistler hadisleri 'akla yahut tabiata arz' yöntemiyle sınar; Kur'an'ın herkesin anlayabileceği kolaylıkta olduğunu söyler.",
+     "sayfa": "198",
+     "ilgili": [
+      {
+       "tur": "kart",
+       "metin": "Modernizm"
+      }
+     ]
+    }
+   ]
   }
  }
 }
