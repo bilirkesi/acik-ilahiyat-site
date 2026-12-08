@@ -5597,35 +5597,71 @@
     document.querySelectorAll("video").forEach((v) => { if (v !== playing && !v.paused) v.pause(); });
   }, true);
   // Şerit videosu araçları: hız ve uyku sayacı.
+  const VIDEO_CACHE = "pu-cizgi-video";
+  const videoKey = (rel) => new URL(rel, location.origin + location.pathname).href;
+  function videoCaches() { return "caches" in window && /^https?:$/.test(location.protocol); }
+  async function hydrateCizgiVideos() {
+    if (!videoCaches()) return;
+    for (const v of document.querySelectorAll("figure.cz-video video[data-rel]")) {
+      const cache = await caches.open(VIDEO_CACHE);
+      const hit = await cache.match(videoKey(v.dataset.rel));
+      const btn = v.closest("figure").querySelector(".cz-off");
+      if (hit) {
+        v.src = URL.createObjectURL(await hit.blob());
+        if (btn) btn.textContent = "Çevrimdışından çıkar";
+      }
+    }
+  }
   let sleepTimer = 0;
-  document.addEventListener("click", (e) => {
-    const rate = e.target.closest(".cz-rate");
-    if (rate) {
-      const fig = rate.closest("figure");
-      const v = fig && fig.querySelector("video");
-      const r = Number(rate.dataset.rate) || 1;
-      if (v) v.playbackRate = r;
-      study.vrate = r;
-      saveStudy();
-      if (fig) fig.querySelectorAll(".cz-rate").forEach((b) => b.setAttribute("aria-pressed", String(b === rate)));
-      return;
-    }
-    const sleep = e.target.closest(".cz-sleep");
-    if (!sleep) return;
-    clearTimeout(sleepTimer);
-    const mins = Number(sleep.dataset.sleep) || 30;
-    if (sleep.getAttribute("aria-pressed") === "true") {
-      sleep.removeAttribute("aria-pressed");
-      sleep.textContent = `${mins} dk sonra dur`;
-      return;
-    }
-    sleep.setAttribute("aria-pressed", "true");
-    sleep.textContent = `${mins} dk: açık`;
-    sleepTimer = setTimeout(() => {
-      document.querySelectorAll("video, audio").forEach((m) => m.pause());
-      document.querySelectorAll(".cz-sleep").forEach((b) => { b.removeAttribute("aria-pressed"); b.textContent = `${mins} dk sonra dur`; });
-    }, mins * 60000);
-  });
+  function bindCizgiPlayer(fig) {
+    const v = fig.querySelector("video");
+    fig.querySelectorAll(".cz-rate").forEach((b) => {
+      b.addEventListener("click", () => {
+        const r = Number(b.dataset.rate) || 1;
+        if (v) v.playbackRate = r;
+        study.vrate = r;
+        saveStudy();
+        fig.querySelectorAll(".cz-rate").forEach((o) => o.setAttribute("aria-pressed", String(o === b)));
+      });
+    });
+    const sleep = fig.querySelector(".cz-sleep");
+    if (sleep) sleep.addEventListener("click", () => {
+      clearTimeout(sleepTimer);
+      const mins = Number(sleep.dataset.sleep) || 30;
+      if (sleep.getAttribute("aria-pressed") === "true") {
+        sleep.removeAttribute("aria-pressed");
+        sleep.textContent = `${mins} dk sonra dur`;
+        return;
+      }
+      sleep.setAttribute("aria-pressed", "true");
+      sleep.textContent = `${mins} dk: açık`;
+      sleepTimer = setTimeout(() => {
+        document.querySelectorAll("video, audio").forEach((m) => m.pause());
+        document.querySelectorAll(".cz-sleep").forEach((b) => { b.removeAttribute("aria-pressed"); b.textContent = `${mins} dk sonra dur`; });
+      }, mins * 60000);
+    });
+    const off = fig.querySelector(".cz-off");
+    if (off) off.addEventListener("click", async () => {
+      if (!videoCaches()) { off.textContent = "Tarayıcı desteklemiyor"; return; }
+      const rel = off.dataset.off;
+      off.textContent = "Kaydediliyor…";
+      try {
+        const cache = await caches.open(VIDEO_CACHE);
+        const key = videoKey(rel);
+        if (await cache.match(key)) {
+          await cache.delete(key);
+          off.textContent = "Çevrimdışına al";
+          return;
+        }
+        const res = await fetch(rel, { cache: "no-store" });
+        if (!res.ok) throw new Error(String(res.status));
+        await cache.put(key, new Response(await res.blob(), { status: 200, headers: res.headers }));
+        off.textContent = "Çevrimdışından çıkar";
+      } catch (err) {
+        off.textContent = "Kaydedilemedi";
+      }
+    });
+  }
 
   // ---- sesli dersler: bölümün NotebookLM sesli özeti (gerçek ses dosyası) ---------------------
   // data/<slug>/audio.json → c.audio["n"] = { src, dur, bytes } (build.py). <audio> öğesiyle çalınır; cihaz
@@ -8476,8 +8512,8 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
         <p class="muted small">Kitap s. ${esc(s.sayfalar)}${s.not ? ". " + esc(s.not) : ""}</p>
         <div class="btn-row"><button type="button" class="btn ghost small" data-cz-say="${s.id}">Şeridi dinle</button>${s.ses ? `<span class="muted small">İki sesli kayıt, ${Math.max(1, Math.round(s.ses.sure / 60))} dk · ${esc(s.ses.kaynak)}</span>` : ""}</div>
         <div class="cz-panels${study.czHide ? " cz-hide" : ""}">${panels}</div>
-        ${s.video ? `<figure class="cz-video"><video controls preload="none" playsinline width="720" height="1280" poster="${esc((s.paneller[0] || {}).gorsel || "")}" src="${esc(s.video)}"><track kind="captions" src="${esc(s.video.replace(/\.mp4$/, ".vtt"))}" srclang="tr" label="Türkçe" default></video>
-          <div class="cz-tools"><span class="muted small">Hız</span>${[0.75, 1, 1.25, 1.5].map((r) => `<button type="button" class="cz-rate" data-rate="${r}" aria-pressed="${(study.vrate || 1) === r}">${r}×</button>`).join("")}<button type="button" class="cz-sleep" data-sleep="30">30 dk sonra dur</button></div>
+        ${s.video ? `<figure class="cz-video"><video controls preload="none" playsinline width="720" height="1280" data-rel="${esc(s.video)}" poster="${esc((s.paneller[0] || {}).gorsel || "")}" src="${esc(s.video)}"><track kind="captions" src="${esc(s.video.replace(/\.mp4$/, ".vtt"))}" srclang="tr" label="Türkçe" default></video>
+          <div class="cz-tools"><span class="muted small">Hız</span>${[0.75, 1, 1.25, 1.5].map((r) => `<button type="button" class="cz-rate" data-rate="${r}" aria-pressed="${(study.vrate || 1) === r}">${r}×</button>`).join("")}<button type="button" class="cz-sleep" data-sleep="30">30 dk sonra dur</button><button type="button" class="cz-off" data-off="${esc(s.video)}">Çevrimdışına al</button></div>
           <figcaption class="muted small">Şeridin videosu: paneller ve iki sesli anlatım birlikte. <a href="${esc(s.video)}" download>Videoyu indir</a>.</figcaption></figure>` : ""}
         <h3>Şerit sonu soruları</h3><ol class="cz-qs">${qs}</ol>
       </section>`;
@@ -8508,6 +8544,8 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
   function bindCizgi(c, n, query) {
     const { u } = cizgiUnit(c, n);
     if (!u) return;
+    hydrateCizgiVideos();
+    document.querySelectorAll("figure.cz-video").forEach(bindCizgiPlayer);
     // ?p=s3p2 (Hatalarım'dan gelen bağlantı): o panele kaydır ve işaretle.
     const pk = query && /^s\d+p\d+$/.test(query.p || "") && document.getElementById(query.p);
     if (pk) { pk.classList.add("cz-now"); setTimeout(() => pk.scrollIntoView({ block: "center" }), 60); }
