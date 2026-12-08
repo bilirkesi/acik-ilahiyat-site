@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-08",
   "best": "None",
   "courses": {
     "islam-mezhepleri-tarihi": {
@@ -9,7 +9,7 @@
             "year": "2023",
             "questions": 20,
             "scopeHit": 1.0,
-            "unitMAE": 0.0571,
+            "unitMAE": 0.0492,
             "uniformMAE": 0.0611,
             "frequent": 0.15,
             "answerRepeat": 0.65,
@@ -19,7 +19,7 @@
             "year": "2024",
             "questions": 20,
             "scopeHit": 1.0,
-            "unitMAE": 0.047,
+            "unitMAE": 0.0318,
             "uniformMAE": 0.0944,
             "frequent": 0.35,
             "answerRepeat": 0.35,
@@ -29,17 +29,27 @@
             "year": "2025",
             "questions": 20,
             "scopeHit": 1.0,
-            "unitMAE": 0.0568,
+            "unitMAE": 0.0722,
             "uniformMAE": 0.1,
             "frequent": 0.3,
             "answerRepeat": 0.45,
             "concepts": 1
+          },
+          {
+            "year": "2026",
+            "questions": 28,
+            "scopeHit": 1.0,
+            "unitMAE": 0.0384,
+            "uniformMAE": 0.0833,
+            "frequent": 0.3571,
+            "answerRepeat": 0.5357,
+            "concepts": 2
           }
         ],
-        "unitMAE": 0.0536,
-        "uniformMAE": 0.0852,
-        "frequent": 0.2667,
-        "answerRepeat": 0.4833,
+        "unitMAE": 0.0479,
+        "uniformMAE": 0.0847,
+        "frequent": 0.2893,
+        "answerRepeat": 0.4964,
         "scopeHit": 1.0
       },
       "4": {
@@ -48,7 +58,7 @@
             "year": "2023",
             "questions": 20,
             "scopeHit": 1.0,
-            "unitMAE": 0.0564,
+            "unitMAE": 0.0464,
             "uniformMAE": 0.0611,
             "frequent": 0.15,
             "answerRepeat": 0.65,
@@ -58,7 +68,7 @@
             "year": "2024",
             "questions": 20,
             "scopeHit": 1.0,
-            "unitMAE": 0.0479,
+            "unitMAE": 0.0327,
             "uniformMAE": 0.0944,
             "frequent": 0.35,
             "answerRepeat": 0.35,
@@ -68,17 +78,27 @@
             "year": "2025",
             "questions": 20,
             "scopeHit": 1.0,
-            "unitMAE": 0.0523,
+            "unitMAE": 0.0713,
             "uniformMAE": 0.1,
             "frequent": 0.3,
             "answerRepeat": 0.45,
             "concepts": 1
+          },
+          {
+            "year": "2026",
+            "questions": 28,
+            "scopeHit": 1.0,
+            "unitMAE": 0.0376,
+            "uniformMAE": 0.0833,
+            "frequent": 0.3571,
+            "answerRepeat": 0.5357,
+            "concepts": 2
           }
         ],
-        "unitMAE": 0.0522,
-        "uniformMAE": 0.0852,
-        "frequent": 0.2667,
-        "answerRepeat": 0.4833,
+        "unitMAE": 0.047,
+        "uniformMAE": 0.0847,
+        "frequent": 0.2893,
+        "answerRepeat": 0.4964,
         "scopeHit": 1.0
       },
       "3": {
@@ -87,7 +107,7 @@
             "year": "2023",
             "questions": 20,
             "scopeHit": 1.0,
-            "unitMAE": 0.0561,
+            "unitMAE": 0.0455,
             "uniformMAE": 0.0611,
             "frequent": 0.15,
             "answerRepeat": 0.65,
@@ -97,7 +117,7 @@
             "year": "2024",
             "questions": 20,
             "scopeHit": 1.0,
-            "unitMAE": 0.0481,
+            "unitMAE": 0.033,
             "uniformMAE": 0.0944,
             "frequent": 0.35,
             "answerRepeat": 0.35,
@@ -107,17 +127,27 @@
             "year": "2025",
             "questions": 20,
             "scopeHit": 1.0,
-            "unitMAE": 0.0509,
+            "unitMAE": 0.0709,
             "uniformMAE": 0.1,
             "frequent": 0.3,
             "answerRepeat": 0.45,
             "concepts": 1
+          },
+          {
+            "year": "2026",
+            "questions": 28,
+            "scopeHit": 1.0,
+            "unitMAE": 0.0383,
+            "uniformMAE": 0.0833,
+            "frequent": 0.3571,
+            "answerRepeat": 0.5357,
+            "concepts": 2
           }
         ],
-        "unitMAE": 0.0517,
-        "uniformMAE": 0.0852,
-        "frequent": 0.2667,
-        "answerRepeat": 0.4833,
+        "unitMAE": 0.0469,
+        "uniformMAE": 0.0847,
+        "frequent": 0.2893,
+        "answerRepeat": 0.4964,
         "scopeHit": 1.0
       },
       "2": {
@@ -126,7 +156,7 @@
             "year": "2023",
             "questions": 20,
             "scopeHit": 1.0,
-            "unitMAE": 0.0556,
+            "unitMAE": 0.0437,
             "uniformMAE": 0.0611,
             "frequent": 0.15,
             "answerRepeat": 0.65,
@@ -136,7 +166,7 @@
             "year": "2024",
             "questions": 20,
             "scopeHit": 1.0,
-            "unitMAE": 0.049,
+            "unitMAE": 0.0335,
             "uniformMAE": 0.0944,
             "frequent": 0.35,
             "answerRepeat": 0.35,
@@ -146,17 +176,27 @@
             "year": "2025",
             "questions": 20,
             "scopeHit": 1.0,
-            "unitMAE": 0.0482,
+            "unitMAE": 0.0702,
             "uniformMAE": 0.1,
             "frequent": 0.3,
             "answerRepeat": 0.45,
             "concepts": 1
+          },
+          {
+            "year": "2026",
+            "questions": 28,
+            "scopeHit": 1.0,
+            "unitMAE": 0.0406,
+            "uniformMAE": 0.0833,
+            "frequent": 0.3571,
+            "answerRepeat": 0.5357,
+            "concepts": 2
           }
         ],
-        "unitMAE": 0.0509,
-        "uniformMAE": 0.0852,
-        "frequent": 0.2667,
-        "answerRepeat": 0.4833,
+        "unitMAE": 0.047,
+        "uniformMAE": 0.0847,
+        "frequent": 0.2893,
+        "answerRepeat": 0.4964,
         "scopeHit": 1.0
       },
       "1": {
@@ -165,7 +205,7 @@
             "year": "2023",
             "questions": 20,
             "scopeHit": 1.0,
-            "unitMAE": 0.0562,
+            "unitMAE": 0.0385,
             "uniformMAE": 0.0611,
             "frequent": 0.15,
             "answerRepeat": 0.65,
@@ -175,7 +215,7 @@
             "year": "2024",
             "questions": 20,
             "scopeHit": 1.0,
-            "unitMAE": 0.052,
+            "unitMAE": 0.0345,
             "uniformMAE": 0.0944,
             "frequent": 0.35,
             "answerRepeat": 0.35,
@@ -185,17 +225,27 @@
             "year": "2025",
             "questions": 20,
             "scopeHit": 1.0,
-            "unitMAE": 0.0417,
+            "unitMAE": 0.0681,
             "uniformMAE": 0.1,
             "frequent": 0.3,
             "answerRepeat": 0.45,
             "concepts": 1
+          },
+          {
+            "year": "2026",
+            "questions": 28,
+            "scopeHit": 1.0,
+            "unitMAE": 0.0512,
+            "uniformMAE": 0.0833,
+            "frequent": 0.3571,
+            "answerRepeat": 0.5357,
+            "concepts": 2
           }
         ],
-        "unitMAE": 0.05,
-        "uniformMAE": 0.0852,
-        "frequent": 0.2667,
-        "answerRepeat": 0.4833,
+        "unitMAE": 0.0481,
+        "uniformMAE": 0.0847,
+        "frequent": 0.2893,
+        "answerRepeat": 0.4964,
         "scopeHit": 1.0
       }
     },
@@ -231,13 +281,23 @@
             "frequent": 0.2333,
             "answerRepeat": 0.5,
             "concepts": 7
+          },
+          {
+            "year": "2026",
+            "questions": 80,
+            "scopeHit": 0.8375,
+            "unitMAE": 0.0987,
+            "uniformMAE": 0.1063,
+            "frequent": 0.075,
+            "answerRepeat": 0.2875,
+            "concepts": 8
           }
         ],
-        "unitMAE": 0.0509,
-        "uniformMAE": 0.0797,
-        "frequent": 0.1506,
-        "answerRepeat": 0.477,
-        "scopeHit": 0.7356
+        "unitMAE": 0.0628,
+        "uniformMAE": 0.0864,
+        "frequent": 0.1317,
+        "answerRepeat": 0.4296,
+        "scopeHit": 0.7611
       },
       "4": {
         "years": [
@@ -270,13 +330,23 @@
             "frequent": 0.2333,
             "answerRepeat": 0.5,
             "concepts": 7
+          },
+          {
+            "year": "2026",
+            "questions": 80,
+            "scopeHit": 0.8375,
+            "unitMAE": 0.0998,
+            "uniformMAE": 0.1063,
+            "frequent": 0.075,
+            "answerRepeat": 0.2875,
+            "concepts": 8
           }
         ],
-        "unitMAE": 0.0513,
-        "uniformMAE": 0.0797,
-        "frequent": 0.1506,
-        "answerRepeat": 0.477,
-        "scopeHit": 0.7356
+        "unitMAE": 0.0634,
+        "uniformMAE": 0.0864,
+        "frequent": 0.1317,
+        "answerRepeat": 0.4296,
+        "scopeHit": 0.7611
       },
       "3": {
         "years": [
@@ -309,13 +379,23 @@
             "frequent": 0.2333,
             "answerRepeat": 0.5,
             "concepts": 7
+          },
+          {
+            "year": "2026",
+            "questions": 80,
+            "scopeHit": 0.8375,
+            "unitMAE": 0.1002,
+            "uniformMAE": 0.1063,
+            "frequent": 0.075,
+            "answerRepeat": 0.2875,
+            "concepts": 8
           }
         ],
-        "unitMAE": 0.0514,
-        "uniformMAE": 0.0797,
-        "frequent": 0.1506,
-        "answerRepeat": 0.477,
-        "scopeHit": 0.7356
+        "unitMAE": 0.0636,
+        "uniformMAE": 0.0864,
+        "frequent": 0.1317,
+        "answerRepeat": 0.4296,
+        "scopeHit": 0.7611
       },
       "2": {
         "years": [
@@ -348,13 +428,23 @@
             "frequent": 0.2333,
             "answerRepeat": 0.5,
             "concepts": 7
+          },
+          {
+            "year": "2026",
+            "questions": 80,
+            "scopeHit": 0.8375,
+            "unitMAE": 0.1012,
+            "uniformMAE": 0.1063,
+            "frequent": 0.075,
+            "answerRepeat": 0.2875,
+            "concepts": 8
           }
         ],
-        "unitMAE": 0.0515,
-        "uniformMAE": 0.0797,
-        "frequent": 0.1506,
-        "answerRepeat": 0.477,
-        "scopeHit": 0.7356
+        "unitMAE": 0.0639,
+        "uniformMAE": 0.0864,
+        "frequent": 0.1317,
+        "answerRepeat": 0.4296,
+        "scopeHit": 0.7611
       },
       "1": {
         "years": [
@@ -387,13 +477,23 @@
             "frequent": 0.2333,
             "answerRepeat": 0.5,
             "concepts": 7
+          },
+          {
+            "year": "2026",
+            "questions": 80,
+            "scopeHit": 0.8375,
+            "unitMAE": 0.1043,
+            "uniformMAE": 0.1063,
+            "frequent": 0.075,
+            "answerRepeat": 0.2875,
+            "concepts": 8
           }
         ],
-        "unitMAE": 0.051,
-        "uniformMAE": 0.0797,
-        "frequent": 0.1506,
-        "answerRepeat": 0.477,
-        "scopeHit": 0.7356
+        "unitMAE": 0.0643,
+        "uniformMAE": 0.0864,
+        "frequent": 0.1317,
+        "answerRepeat": 0.4296,
+        "scopeHit": 0.7611
       }
     },
     "ataturk-ilkeleri-1": {
@@ -403,38 +503,48 @@
             "year": "2023",
             "questions": 59,
             "scopeHit": 0.7627,
-            "unitMAE": 0.0535,
+            "unitMAE": 0.0419,
             "uniformMAE": 0.1167,
-            "frequent": 0.0339,
-            "answerRepeat": 0.322,
+            "frequent": 0.1017,
+            "answerRepeat": 0.5085,
             "concepts": 8
           },
           {
             "year": "2024",
             "questions": 60,
-            "scopeHit": 0.7333,
-            "unitMAE": 0.0451,
-            "uniformMAE": 0.1705,
-            "frequent": 0.0833,
-            "answerRepeat": 0.3167,
+            "scopeHit": 0.7667,
+            "unitMAE": 0.0397,
+            "uniformMAE": 0.1739,
+            "frequent": 0.1333,
+            "answerRepeat": 0.4,
             "concepts": 10
           },
           {
             "year": "2025",
             "questions": 59,
-            "scopeHit": 0.661,
-            "unitMAE": 0.0749,
-            "uniformMAE": 0.0865,
+            "scopeHit": 0.6949,
+            "unitMAE": 0.0637,
+            "uniformMAE": 0.0915,
             "frequent": 0.1186,
-            "answerRepeat": 0.2542,
+            "answerRepeat": 0.2373,
             "concepts": 8
+          },
+          {
+            "year": "2026",
+            "questions": 78,
+            "scopeHit": 0.7564,
+            "unitMAE": 0.0242,
+            "uniformMAE": 0.1292,
+            "frequent": 0.2692,
+            "answerRepeat": 0.6154,
+            "concepts": 9
           }
         ],
-        "unitMAE": 0.0578,
-        "uniformMAE": 0.1246,
-        "frequent": 0.0786,
-        "answerRepeat": 0.2976,
-        "scopeHit": 0.719
+        "unitMAE": 0.0424,
+        "uniformMAE": 0.1278,
+        "frequent": 0.1557,
+        "answerRepeat": 0.4403,
+        "scopeHit": 0.7452
       },
       "4": {
         "years": [
@@ -442,38 +552,48 @@
             "year": "2023",
             "questions": 59,
             "scopeHit": 0.7627,
-            "unitMAE": 0.0517,
+            "unitMAE": 0.0405,
             "uniformMAE": 0.1167,
-            "frequent": 0.0339,
-            "answerRepeat": 0.322,
+            "frequent": 0.1017,
+            "answerRepeat": 0.5085,
             "concepts": 8
           },
           {
             "year": "2024",
             "questions": 60,
-            "scopeHit": 0.7333,
-            "unitMAE": 0.0448,
-            "uniformMAE": 0.1705,
-            "frequent": 0.0833,
-            "answerRepeat": 0.3167,
+            "scopeHit": 0.7667,
+            "unitMAE": 0.0415,
+            "uniformMAE": 0.1739,
+            "frequent": 0.1333,
+            "answerRepeat": 0.4,
             "concepts": 10
           },
           {
             "year": "2025",
             "questions": 59,
-            "scopeHit": 0.661,
-            "unitMAE": 0.0728,
-            "uniformMAE": 0.0865,
+            "scopeHit": 0.6949,
+            "unitMAE": 0.0647,
+            "uniformMAE": 0.0915,
             "frequent": 0.1186,
-            "answerRepeat": 0.2542,
+            "answerRepeat": 0.2373,
             "concepts": 8
+          },
+          {
+            "year": "2026",
+            "questions": 78,
+            "scopeHit": 0.7564,
+            "unitMAE": 0.0249,
+            "uniformMAE": 0.1292,
+            "frequent": 0.2692,
+            "answerRepeat": 0.6154,
+            "concepts": 9
           }
         ],
-        "unitMAE": 0.0564,
-        "uniformMAE": 0.1246,
-        "frequent": 0.0786,
-        "answerRepeat": 0.2976,
-        "scopeHit": 0.719
+        "unitMAE": 0.0429,
+        "uniformMAE": 0.1278,
+        "frequent": 0.1557,
+        "answerRepeat": 0.4403,
+        "scopeHit": 0.7452
       },
       "3": {
         "years": [
@@ -481,38 +601,48 @@
             "year": "2023",
             "questions": 59,
             "scopeHit": 0.7627,
-            "unitMAE": 0.0511,
+            "unitMAE": 0.041,
             "uniformMAE": 0.1167,
-            "frequent": 0.0339,
-            "answerRepeat": 0.322,
+            "frequent": 0.1017,
+            "answerRepeat": 0.5085,
             "concepts": 8
           },
           {
             "year": "2024",
             "questions": 60,
-            "scopeHit": 0.7333,
-            "unitMAE": 0.0448,
-            "uniformMAE": 0.1705,
-            "frequent": 0.0833,
-            "answerRepeat": 0.3167,
+            "scopeHit": 0.7667,
+            "unitMAE": 0.0422,
+            "uniformMAE": 0.1739,
+            "frequent": 0.1333,
+            "answerRepeat": 0.4,
             "concepts": 10
           },
           {
             "year": "2025",
             "questions": 59,
-            "scopeHit": 0.661,
-            "unitMAE": 0.0723,
-            "uniformMAE": 0.0865,
+            "scopeHit": 0.6949,
+            "unitMAE": 0.0651,
+            "uniformMAE": 0.0915,
             "frequent": 0.1186,
-            "answerRepeat": 0.2542,
+            "answerRepeat": 0.2373,
             "concepts": 8
+          },
+          {
+            "year": "2026",
+            "questions": 78,
+            "scopeHit": 0.7564,
+            "unitMAE": 0.0259,
+            "uniformMAE": 0.1292,
+            "frequent": 0.2692,
+            "answerRepeat": 0.6154,
+            "concepts": 9
           }
         ],
-        "unitMAE": 0.0561,
-        "uniformMAE": 0.1246,
-        "frequent": 0.0786,
-        "answerRepeat": 0.2976,
-        "scopeHit": 0.719
+        "unitMAE": 0.0436,
+        "uniformMAE": 0.1278,
+        "frequent": 0.1557,
+        "answerRepeat": 0.4403,
+        "scopeHit": 0.7452
       },
       "2": {
         "years": [
@@ -520,38 +650,48 @@
             "year": "2023",
             "questions": 59,
             "scopeHit": 0.7627,
-            "unitMAE": 0.0518,
+            "unitMAE": 0.042,
             "uniformMAE": 0.1167,
-            "frequent": 0.0339,
-            "answerRepeat": 0.322,
+            "frequent": 0.1017,
+            "answerRepeat": 0.5085,
             "concepts": 8
           },
           {
             "year": "2024",
             "questions": 60,
-            "scopeHit": 0.7333,
-            "unitMAE": 0.0449,
-            "uniformMAE": 0.1705,
-            "frequent": 0.0833,
-            "answerRepeat": 0.3167,
+            "scopeHit": 0.7667,
+            "unitMAE": 0.0436,
+            "uniformMAE": 0.1739,
+            "frequent": 0.1333,
+            "answerRepeat": 0.4,
             "concepts": 10
           },
           {
             "year": "2025",
             "questions": 59,
-            "scopeHit": 0.661,
-            "unitMAE": 0.0716,
-            "uniformMAE": 0.0865,
+            "scopeHit": 0.6949,
+            "unitMAE": 0.0661,
+            "uniformMAE": 0.0915,
             "frequent": 0.1186,
-            "answerRepeat": 0.2542,
+            "answerRepeat": 0.2373,
             "concepts": 8
+          },
+          {
+            "year": "2026",
+            "questions": 78,
+            "scopeHit": 0.7564,
+            "unitMAE": 0.0279,
+            "uniformMAE": 0.1292,
+            "frequent": 0.2692,
+            "answerRepeat": 0.6154,
+            "concepts": 9
           }
         ],
-        "unitMAE": 0.0561,
-        "uniformMAE": 0.1246,
-        "frequent": 0.0786,
-        "answerRepeat": 0.2976,
-        "scopeHit": 0.719
+        "unitMAE": 0.0449,
+        "uniformMAE": 0.1278,
+        "frequent": 0.1557,
+        "answerRepeat": 0.4403,
+        "scopeHit": 0.7452
       },
       "1": {
         "years": [
@@ -559,38 +699,48 @@
             "year": "2023",
             "questions": 59,
             "scopeHit": 0.7627,
-            "unitMAE": 0.054,
+            "unitMAE": 0.0451,
             "uniformMAE": 0.1167,
-            "frequent": 0.0339,
-            "answerRepeat": 0.322,
+            "frequent": 0.1017,
+            "answerRepeat": 0.5085,
             "concepts": 8
           },
           {
             "year": "2024",
             "questions": 60,
-            "scopeHit": 0.7333,
-            "unitMAE": 0.0464,
-            "uniformMAE": 0.1705,
-            "frequent": 0.0833,
-            "answerRepeat": 0.3167,
+            "scopeHit": 0.7667,
+            "unitMAE": 0.0496,
+            "uniformMAE": 0.1739,
+            "frequent": 0.1333,
+            "answerRepeat": 0.4,
             "concepts": 10
           },
           {
             "year": "2025",
             "questions": 59,
-            "scopeHit": 0.661,
-            "unitMAE": 0.0744,
-            "uniformMAE": 0.0865,
+            "scopeHit": 0.6949,
+            "unitMAE": 0.0698,
+            "uniformMAE": 0.0915,
             "frequent": 0.1186,
-            "answerRepeat": 0.2542,
+            "answerRepeat": 0.2373,
             "concepts": 8
+          },
+          {
+            "year": "2026",
+            "questions": 78,
+            "scopeHit": 0.7564,
+            "unitMAE": 0.0338,
+            "uniformMAE": 0.1292,
+            "frequent": 0.2692,
+            "answerRepeat": 0.6154,
+            "concepts": 9
           }
         ],
-        "unitMAE": 0.0583,
-        "uniformMAE": 0.1246,
-        "frequent": 0.0786,
-        "answerRepeat": 0.2976,
-        "scopeHit": 0.719
+        "unitMAE": 0.0496,
+        "uniformMAE": 0.1278,
+        "frequent": 0.1557,
+        "answerRepeat": 0.4403,
+        "scopeHit": 0.7452
       }
     },
     "osmanlica-1": {
@@ -625,13 +775,23 @@
             "frequent": 0.05,
             "answerRepeat": 0.2,
             "concepts": 3
+          },
+          {
+            "year": "2026",
+            "questions": 20,
+            "scopeHit": 1.0,
+            "unitMAE": 0.1154,
+            "uniformMAE": 0.1,
+            "frequent": 0.0,
+            "answerRepeat": 0.15,
+            "concepts": 3
           }
         ],
-        "unitMAE": 0.0414,
-        "uniformMAE": 0.0406,
-        "frequent": 0.0167,
-        "answerRepeat": 0.0667,
-        "scopeHit": 0.9167
+        "unitMAE": 0.0599,
+        "uniformMAE": 0.0555,
+        "frequent": 0.0125,
+        "answerRepeat": 0.0875,
+        "scopeHit": 0.9375
       },
       "4": {
         "years": [
@@ -664,13 +824,23 @@
             "frequent": 0.05,
             "answerRepeat": 0.2,
             "concepts": 3
+          },
+          {
+            "year": "2026",
+            "questions": 20,
+            "scopeHit": 1.0,
+            "unitMAE": 0.1205,
+            "uniformMAE": 0.1,
+            "frequent": 0.0,
+            "answerRepeat": 0.15,
+            "concepts": 3
           }
         ],
-        "unitMAE": 0.0393,
-        "uniformMAE": 0.0406,
-        "frequent": 0.0167,
-        "answerRepeat": 0.0667,
-        "scopeHit": 0.9167
+        "unitMAE": 0.0596,
+        "uniformMAE": 0.0555,
+        "frequent": 0.0125,
+        "answerRepeat": 0.0875,
+        "scopeHit": 0.9375
       },
       "3": {
         "years": [
@@ -703,13 +873,23 @@
             "frequent": 0.05,
             "answerRepeat": 0.2,
             "concepts": 3
+          },
+          {
+            "year": "2026",
+            "questions": 20,
+            "scopeHit": 1.0,
+            "unitMAE": 0.1221,
+            "uniformMAE": 0.1,
+            "frequent": 0.0,
+            "answerRepeat": 0.15,
+            "concepts": 3
           }
         ],
-        "unitMAE": 0.0386,
-        "uniformMAE": 0.0406,
-        "frequent": 0.0167,
-        "answerRepeat": 0.0667,
-        "scopeHit": 0.9167
+        "unitMAE": 0.0595,
+        "uniformMAE": 0.0555,
+        "frequent": 0.0125,
+        "answerRepeat": 0.0875,
+        "scopeHit": 0.9375
       },
       "2": {
         "years": [
@@ -742,13 +922,23 @@
             "frequent": 0.05,
             "answerRepeat": 0.2,
             "concepts": 3
+          },
+          {
+            "year": "2026",
+            "questions": 20,
+            "scopeHit": 1.0,
+            "unitMAE": 0.1249,
+            "uniformMAE": 0.1,
+            "frequent": 0.0,
+            "answerRepeat": 0.15,
+            "concepts": 3
           }
         ],
-        "unitMAE": 0.0374,
-        "uniformMAE": 0.0406,
-        "frequent": 0.0167,
-        "answerRepeat": 0.0667,
-        "scopeHit": 0.9167
+        "unitMAE": 0.0593,
+        "uniformMAE": 0.0555,
+        "frequent": 0.0125,
+        "answerRepeat": 0.0875,
+        "scopeHit": 0.9375
       },
       "1": {
         "years": [
@@ -781,13 +971,23 @@
             "frequent": 0.05,
             "answerRepeat": 0.2,
             "concepts": 3
+          },
+          {
+            "year": "2026",
+            "questions": 20,
+            "scopeHit": 1.0,
+            "unitMAE": 0.1314,
+            "uniformMAE": 0.1,
+            "frequent": 0.0,
+            "answerRepeat": 0.15,
+            "concepts": 3
           }
         ],
-        "unitMAE": 0.0344,
-        "uniformMAE": 0.0406,
-        "frequent": 0.0167,
-        "answerRepeat": 0.0667,
-        "scopeHit": 0.9167
+        "unitMAE": 0.0586,
+        "uniformMAE": 0.0555,
+        "frequent": 0.0125,
+        "answerRepeat": 0.0875,
+        "scopeHit": 0.9375
       }
     }
   }

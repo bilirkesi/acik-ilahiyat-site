@@ -5,7 +5,7 @@ description: AÖF TAR111U Osmanlı Türkçesi I ders kitabı, bölüm özetleri
 course: osmanlica-1
 unit_count: 8
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T08:27:11Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
 ---
 
 # Osmanlı Türkçesi I Ders Kitabı Üniteleri

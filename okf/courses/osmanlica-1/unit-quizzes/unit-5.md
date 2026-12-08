@@ -6,7 +6,7 @@ course: osmanlica-1
 unit: 5
 question_count: 13
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T08:27:11Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
 resource: /courses/osmanlica-1/unit-quizzes/unit-5.md
 ---
 

@@ -6,7 +6,7 @@ course: islam-mezhepleri-tarihi
 unit: 6
 question_count: 15
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T08:27:11Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
 resource: /courses/islam-mezhepleri-tarihi/unit-quizzes/unit-6.md
 ---
 

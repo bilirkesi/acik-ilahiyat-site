@@ -14,7 +14,7 @@ pass_mark: 0.7
 has_answer_key: false
 has_solutions: false
 status: draft
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T08:27:11Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
 resource: /courses/turk-dili-1/exams/vize.md
 ---
 
