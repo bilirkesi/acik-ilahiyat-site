@@ -19,7 +19,7 @@ proj = Project(sys.argv[1]) if len(sys.argv) > 1 else sys.exit(__doc__)
 site = proj.root / "site"
 fails, warns = [], []
 
-js = (site / "data.js").read_text() if (site / "data.js").exists() else sys.exit("No site/data.js. Run build.py first.")
+js = (site / "data.js").read_text(encoding="utf-8-sig") if (site / "data.js").exists() else sys.exit("No site/data.js. Run build.py first.")
 # data.js birden fazla global içerir (UNIVERSITY, COURSES, OFFLINE); her birini sırayla çöz.
 dec = json.JSONDecoder()
 
@@ -37,17 +37,17 @@ except (ValueError, json.JSONDecodeError):
     sys.exit("data.js does not have the expected shape")
 
 for name in ("index.html", "app.js", "styles.css", "data.js"):
-    text = (site / name).read_text()
+    text = (site / name).read_text(encoding="utf-8-sig")
     if "\u2014" in text:
         fails.append(f"em dash in {name} ({text.count(chr(0x2014))}x)")
 for name in ("index.html", "app.js"):
-    for hit in BANNED.findall((site / name).read_text()):
+    for hit in BANNED.findall((site / name).read_text(encoding="utf-8-sig")):
         fails.append(f"banned word '{hit}' in {name}")
 for k in ("name", "tagline", "issuer"):
     if BANNED.search(str(uni.get(k, ""))):
         fails.append(f"banned word in university.json {k}: {uni[k]!r}")
 
-page = (site / "index.html").read_text()
+page = (site / "index.html").read_text(encoding="utf-8-sig")
 if "{{" in page:
     fails.append("unfilled placeholder in index.html")
 if uni["name"] not in page.replace("&amp;", "&").replace("&#x27;", "'"):

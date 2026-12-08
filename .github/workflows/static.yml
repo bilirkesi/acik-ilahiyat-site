@@ -52,6 +52,10 @@ jobs:
       # site/interactive.js'i node ile okur (ubuntu-latest'te kurulu).
       - name: Rebuild CourseGraph
         run: python -m coursegraph.watch --once
+      # Çıkmış sınav ünite etiketleri içerikten (past_exams.json + study_plan.json) yeniden çıkarılır;
+      # commit'li site/past_exams.js geride kalsa da yayın güncel etiketlerle çıkar.
+      - name: Export past exams
+        run: python scripts/export_past_exams_site.py
       - name: Build the site
         run: python generator/scripts/build.py .
       - name: Run the unittest suite
