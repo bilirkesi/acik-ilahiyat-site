@@ -1993,6 +1993,7 @@
       <a class="ts-item" href="#/tekrar"><span><b>${due}</b> tekrar bekliyor</span></a>
       <a class="ts-item" href="#/hatalar"><span><b>${mist}</b> açık hata</span></a>
       ${plan ? `<a class="ts-item ts-plan" href="#/plan" title="${esc(plan.exam.name)}"><span>${plan.days === 0 ? "<b>Sınav bugün</b>" : `${plan.scope === "vize" ? "Vizeye" : "Finale"} <b>${plan.days}</b> gün`}</span></a>` : ""}
+      ${plan && plan.days <= 3 ? `<a class="ts-item" href="#/son72" title="Sınav haftası"><span>Son 72 saat</span></a>` : ""}
       <a class="btn ts-cta" href="#/tekrar">${due ? "Tekrara başla" : "Yeni kart öğren"}</a>
     </section>`;
   }
@@ -2317,6 +2318,23 @@
 
   function planTaskHtml(done, title, body, cta) {
     return `<li class="plan-task${done ? " done" : ""}"><span class="plan-check" aria-hidden="true">${done ? "✓" : ""}</span><div><b>${title}</b>${body ? `<p class="muted">${body}</p>` : ""}</div>${cta || ""}</li>`;
+  }
+
+  function viewSon72() {
+    const plan = activePlan();
+    const cards = Object.values(study.cards);
+    const wrong = cards.filter((c) => c.ok === false).length;
+    const due = dueCards().length;
+    const steps = [
+      { href: "#/hatalar", t: "Hataları kapat", d: wrong ? `${wrong} soru hâlâ yanlış` : "Açık hata yok" },
+      { href: "#/tekrar", t: "Tekrar oturumu", d: due ? `${due} kart sırada` : "Tekrar bekleyen kart yok" },
+      { href: "#/sikcikan", t: "Sık çıkan konular", d: "Geçmiş sınav ağırlığına göre" },
+      { href: "#/deneme", t: "Bir deneme çöz", d: "Vize kapsamından kısa sınav" },
+    ];
+    const head = `<p class="crumbs"><a href="#/calisma">Çalışma masan</a> / Son 72 saat</p>
+      <p class="eyebrow">Sınav haftası</p><h1>Son 72 saat</h1>
+      <p class="lead muted">${plan ? `${esc(plan.exam.name)} · ${plan.days <= 0 ? "sınav bugün" : `${plan.days} gün kaldı`}. ` : ""}Yeni konu yok: kapatılacak hatalar, tekrar kartları ve kısa bir deneme.</p>`;
+    return `${head}<ol class="son72">${steps.map((s, i) => `<li><a href="${s.href}"><span class="son72-n" aria-hidden="true">${i + 1}</span><span><b>${esc(s.t)}</b><span class="muted"> ${esc(s.d)}</span></span></a></li>`).join("")}</ol>`;
   }
 
   function viewPlan() {
@@ -9796,6 +9814,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       if (["hatalar", "tekrar"].includes(parts[0]) && COURSES.some((c) => (c.cizgi || []).length)) need.add("cizgi");
     }
     else if (parts[0] === "zayif") { needExamData(); need.add("interactive"); }
+    else if (parts[0] === "son72") needExamData();
     else if (parts[0] === "sikcikan") { needExamData(); need.add("interactive"); }
     else if (parts[0] === "course" && bySlug[parts[1]]) {
       if (parts[2] === "chapter") { need.add("interactive"); need.add("past_exams"); }
@@ -9827,6 +9846,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     else if (parts[0] === "karisik") { html = viewMix(query); bind = bindMix; }
     else if (parts[0] === "analiz") { html = viewAnalysis(query); bind = () => {}; }
     else if (parts[0] === "zayif") { html = viewZayif(query); bind = bindZayif; }
+    else if (parts[0] === "son72") html = viewSon72();
     else if (parts[0] === "plan") { html = viewPlan(); bind = bindPlan; }
     else if (parts[0] === "sikcikan") html = viewFrequent(query);
     else if (parts[0] === "puan") { html = viewGrades(); bind = bindGrades; }
