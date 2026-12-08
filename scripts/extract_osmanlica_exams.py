@@ -22,8 +22,18 @@ import re
 import sys
 from pathlib import Path
 
-import pymupdf
-from PIL import Image
+try:
+    import pymupdf
+    from PIL import Image
+except ImportError:  # yalnızca çıkarım için gerekir; saf yardımcılar (merge_exams vb.) dep istemez
+    pymupdf = None  # type: ignore[assignment]
+    Image = None  # type: ignore[assignment]
+
+
+def _deps() -> None:
+    """Çıkarımın pymupdf/PIL olmadan çalıştırılmasını anlaşılır bir hatayla durdurur."""
+    if pymupdf is None or Image is None:
+        raise SystemExit("Bu script için pymupdf ve pillow gerekir: pip install pymupdf pillow")
 
 ROOT = Path(__file__).resolve().parent.parent
 SLUG = "osmanlica-1"
@@ -202,6 +212,7 @@ def answer_key(page):
 
 def extract_pdf(pdf: Path, notes: dict | None = None) -> list[dict]:
     """Bir PDF'teki oturumlar (vize ya da final, A-E grupları); resimler IMG_DIR'e yazılır."""
+    _deps()
     notes = notes if notes is not None else (json.loads(NOTES.read_text(encoding="utf-8")) if NOTES.exists() else {})
     IMG_DIR.mkdir(parents=True, exist_ok=True)
     doc = pymupdf.open(pdf)
@@ -242,17 +253,92 @@ def extract_pdf(pdf: Path, notes: dict | None = None) -> list[dict]:
     return exams
 
 
+ANNOTATIONS = ("unit", "explanation", "stem")
+
+
+def carry_annotations(new: list[dict], old: list[dict]) -> list[dict]:
+    """Elle yazılmış alanları taşır.
+
+    `unit`, `explanation` ve `stem` yalnızca past_exams.json içinde duran oturumlar var
+    (final notları past_exams_notes.json'da değil); yeniden çıkarım onları silmesin diye
+    yeni soruda boş kalan alan eski dosyadan gelir.
+    """
+    by_id = {e.get("exam_id"): e for e in old}
+    for exam in new:
+        prev = by_id.get(exam["exam_id"])
+        if not prev:
+            continue
+        by_n = {q["n"]: q for q in prev.get("questions", [])}
+        for q in exam["questions"]:
+            p = by_n.get(q["n"])
+            if not p:
+                continue
+            for k in ANNOTATIONS:
+                if not q.get(k) and p.get(k):
+                    q[k] = p[k]
+    return new
+
+
+def merge_exams(new: list[dict], old: list[dict]) -> list[dict]:
+    """Yeniden üretilmeyen oturumları korur.
+
+    PDF klasörü her zaman bütün sınavları içermez; dosyada olup bu çalıştırmada
+    üretilmeyen bir oturum silinmez.
+    """
+    produced = {e["exam_id"] for e in new}
+    return new + [e for e in old if e.get("exam_id") not in produced]
+
+
+def image_refs(exams: list[dict]) -> set[str]:
+    """JSON içinde geçen bütün görsel yolları (assets/... biçiminde) toplar."""
+    refs: set[str] = set()
+
+    def walk(o: object) -> None:
+        if isinstance(o, dict):
+            for k, v in o.items():
+                if k in ("img", "image") and isinstance(v, str):
+                    refs.add(v)
+                else:
+                    walk(v)
+        elif isinstance(o, list):
+            for v in o:
+                walk(v)
+
+    walk(exams)
+    return refs
+
+
+def prune_images(exams: list[dict], img_dir: Path = IMG_DIR) -> int:
+    """Yalnızca JSON'da artık geçmeyen PNG'leri siler; korunan oturumların görselleri kalır."""
+    keep = {Path(r).name for r in image_refs(exams)}
+    removed = 0
+    for p in img_dir.glob("*.png"):
+        if p.name not in keep:
+            p.unlink()
+            removed += 1
+    return removed
+
+
 def main() -> int:
     # Eski resimleri silme: SRC'de olmayan PDF'lerin (ör. yalnız import_aof_exams.py ile eklenen oturumlar)
     # resimleri de burada durur. Kullanılmayan bir resim zararsızdır; eksik resim sitede kırık görünür.
+    _deps()
     IMG_DIR.mkdir(parents=True, exist_ok=True)
     notes = json.loads(NOTES.read_text(encoding="utf-8")) if NOTES.exists() else {}
-    exams = []
+    produced: list[dict] = []
     for pdf in sorted(SRC.glob("*Sınav Soruları*.pdf")):
-        exams.extend(extract_pdf(pdf, notes))
+        produced.extend(extract_pdf(pdf, notes))
+    old = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else []
+    kept = [e["exam_id"] for e in old if e.get("exam_id") not in {x["exam_id"] for x in produced}]
+    if kept:
+        print(f"{len(kept)} oturum bu klasördeki PDF'lerde yok, dosyada korunuyor: " + ", ".join(kept))
+    exams = merge_exams(carry_annotations(produced, old), old)
     exams.sort(key=lambda e: (e["year"], e["group"]), reverse=True)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(exams, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    removed = prune_images(exams)
+    if removed:
+        print(f"{removed} kullanılmayan görsel silindi")
     nq = sum(len(e["questions"]) for e in exams)
     ni = len(list(IMG_DIR.glob("*.png")))
     print(f"{OUT.relative_to(ROOT)}: {len(exams)} exam(s), {nq} question(s), {ni} image(s)")

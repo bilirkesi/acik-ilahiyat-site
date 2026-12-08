@@ -1,6 +1,7 @@
 """coursegraph.past_exams birim testleri: ünite konfigürasyonu ve soru eşleme."""
 from __future__ import annotations
 
+import json
 import sys
 import unittest
 from pathlib import Path
@@ -129,6 +130,83 @@ class TestAnswerKeysAgreeAcrossYears(unittest.TestCase):
                         bad.append((f.parent.name, e["exam_id"], q["n"], seen[k][1]))
                     seen.setdefault(k, (a, (e["exam_id"], q["n"])))
         self.assertEqual(bad, [])
+
+
+class TestScanImagesExist(unittest.TestCase):
+    """Her soruda/şıkta anılan tarama görseli diskte olmalı.
+
+    30adbe5'te (ve extract_osmanlica_exams.py'nin eski hâlinde) 248 görsel silinmiş,
+    12 vize oturumunun görsel şıkları boş kalmıştı; bu test o sessiz kaybı yakalar.
+    """
+
+    def test_every_referenced_image_exists(self) -> None:
+        root = Path(__file__).resolve().parent.parent
+        site = root / "site"
+        missing: list[tuple[str, str]] = []
+        for f in sorted((root / "data").glob("*/past_exams.json")):
+            for path in _image_refs(json.loads(f.read_text(encoding="utf-8"))):
+                if not (site / path).exists():
+                    missing.append((f.parent.name, path))
+        self.assertEqual(missing, [])
+
+
+def _image_refs(o: object, acc: set[str] | None = None) -> set[str]:
+    acc = set() if acc is None else acc
+    if isinstance(o, dict):
+        for k, v in o.items():
+            if k in ("img", "image") and isinstance(v, str):
+                acc.add(v)
+            else:
+                _image_refs(v, acc)
+    elif isinstance(o, list):
+        for v in o:
+            _image_refs(v, acc)
+    return acc
+
+
+class TestOsmanlicaExtractor(unittest.TestCase):
+    """scripts/extract_osmanlica_exams.py: yeniden çıkarım veriyi silmemeli."""
+
+    def setUp(self) -> None:
+        import importlib.util
+
+        path = Path(__file__).resolve().parent.parent / "scripts" / "extract_osmanlica_exams.py"
+        spec = importlib.util.spec_from_file_location("extract_osmanlica_exams", path)
+        assert spec and spec.loader
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        self.mod = mod
+
+    def test_unparsed_sessions_are_kept(self) -> None:
+        new = [{"exam_id": "20252026-guz-final-a", "year": "2025-2026"}]
+        old = [
+            {"exam_id": "20252026-guz-final-a", "year": "2025-2026", "stale": True},
+            {"exam_id": "20262027-guz-vize-a", "year": "2026-2027"},
+        ]
+        merged = self.mod.merge_exams(new, old)
+        self.assertEqual([e["exam_id"] for e in merged],
+                         ["20252026-guz-final-a", "20262027-guz-vize-a"])
+        self.assertNotIn("stale", merged[0])
+
+    def test_prune_keeps_referenced_images_only(self) -> None:
+        import tempfile
+
+        with tempfile.TemporaryDirectory() as tmp:
+            d = Path(tmp)
+            for name in ("keep.png", "drop.png"):
+                (d / name).write_bytes(b"x")
+            removed = self.mod.prune_images(
+                [{"questions": [{"options": [{"image": "assets/x/sinav/keep.png"}]}]}], d)
+            self.assertEqual(removed, 1)
+            self.assertEqual([p.name for p in d.glob("*.png")], ["keep.png"])
+
+    def test_annotations_survive_reextraction(self) -> None:
+        old = [{"exam_id": "e1", "questions": [{"n": 1, "unit": 6, "explanation": "açıklama"}]}]
+        new = [{"exam_id": "e1", "questions": [{"n": 1, "unit": None, "stem": "yeni"}]}]
+        out = self.mod.carry_annotations(new, old)
+        self.assertEqual(out[0]["questions"][0]["unit"], 6)
+        self.assertEqual(out[0]["questions"][0]["explanation"], "açıklama")
+        self.assertEqual(out[0]["questions"][0]["stem"], "yeni")
 
 
 if __name__ == "__main__":

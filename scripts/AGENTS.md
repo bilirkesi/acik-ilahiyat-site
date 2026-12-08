@@ -6,7 +6,7 @@
 
 ## Ownership
 Extraction (PDF → `data/`):
-- `extract_turk_dili_exams.py`, `extract_ataturk_exams.py`, `extract_osmanlica_exams.py` — past-exam PDFs → `data/<slug>/past_exams.json`. A key that the PDF parse gets wrong is fixed in the extractor, not only in the JSON: `extract_ataturk_exams.py` `KEY_FIXES` (2021-2022 key shifted by one question; Q1 from the textbook) runs after extraction and sets the session's `key_note`. `tests/test_past_exams.py` fails when a question repeated in another year (same stem and options) has a different answer.
+- `extract_turk_dili_exams.py`, `extract_ataturk_exams.py`, `extract_osmanlica_exams.py` — past-exam PDFs → `data/<slug>/past_exams.json`. `extract_osmanlica_exams.py` is non-destructive: a session whose PDF is not in `assets/osmanlica-1/aof/` stays in the JSON (`merge_exams`), `unit`/`explanation`/`stem` written straight into the JSON survive a re-extraction (`carry_annotations`), and `prune_images` deletes only scans no longer referenced — a bare "wipe the image folder and rewrite the file" run once deleted 248 scans and blanked 453 image-only options across the 12 vize sessions (restored, and `tests/test_past_exams.py` now fails on a missing scan). A key that the PDF parse gets wrong is fixed in the extractor, not only in the JSON: `extract_ataturk_exams.py` `KEY_FIXES` (2021-2022 key shifted by one question; Q1 from the textbook) runs after extraction and sets the session's `key_note`. `tests/test_past_exams.py` fails when a question repeated in another year (same stem and options) has a different answer.
 - `extract_aof_infographics.py` — AÖF infographic PDFs → high-DPI page PNGs.
 
 Generation (`data/` → richer content):
