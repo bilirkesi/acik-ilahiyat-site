@@ -399,5 +399,26 @@ class TestDisclaimerFooter(unittest.TestCase):
         self.assertIn("disclaimer footer missing", run.stdout)
 
 
+class TestMockExamFlow(unittest.TestCase):
+    """Deneme sınavı tek dokunuşla biter, kendi başında açılır ve sonuç tekrar ağırlığını yazar."""
+
+    def mock_block(self) -> str:
+        src = template_source()
+        return src[src.index("function runMock("):src.index("function vizeResultHtml(")]
+
+    def test_finishing_a_mock_does_not_wait_on_a_native_dialog(self) -> None:
+        # Tarayıcı otomasyonu window.confirm'i kapatır; onay varsa sınav hiç bitmez.
+        self.assertNotIn("window.confirm", self.mock_block())
+
+    def test_the_mock_opens_at_its_own_top(self) -> None:
+        self.assertIn('mockRoot.scrollIntoView({ block: "start" })', template_source())
+
+    def test_the_repetition_weight_reaches_the_result_page(self) -> None:
+        block = self.mock_block()
+        self.assertIn("freq: o.freq", block)
+        self.assertIn("tekrar eden konulardan seçildi", template_source())
+        self.assertIn("ağırlık devreye girmedi", template_source())
+
+
 if __name__ == "__main__":
     unittest.main()

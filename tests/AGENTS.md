@@ -29,6 +29,10 @@
   `<span aria-current="page">` instead of a link to the same address; the same `sameRoute()` guard covers the
   prose “tahmin karnesi” link on `#/sikcikan`. A node-run check also pins that behaviour: the chip for the open
   address is a span even when it is not the active tab, and a sibling pointing elsewhere stays an anchor.
+  The mock-exam flow is pinned as source too: `runMock` carries no `window.confirm` (a browser automation
+  dismisses it and the exam would never finish), the exam scrolls itself to its own top on start, and the
+  repetition weight reaches the result page (`freq: o.freq`, both the chosen and the “ağırlık devreye
+  girmedi” wording).
   A pre-share gate test runs `generator/scripts/qa.py` on this repository and expects exit 0, so its
   disclaimer check must accept the footer wording the template renders (`üniversiteyle bağlantılı
   değildir`); a second test rewrites that sentence to a bare `birbirine bağlantılı değildir` and expects

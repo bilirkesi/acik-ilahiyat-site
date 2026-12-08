@@ -3431,8 +3431,6 @@
     function finish(timeUp) {
       if (finished) return;
       save();
-      const blanks = answers.filter((a) => !a.picked.length).length;
-      if (!timeUp && !window.confirm(blanks ? `${blanks} soru boş. Sınavı bitirmek istiyor musun?` : "Sınavı bitirmek istiyor musun?")) return;
       finished = true;
       sessionEnd();
       clearInterval(timer);
@@ -3466,7 +3464,7 @@
           ${o.challenge ? challengeCompareHtml(o.challenge, "deneme", { d, n: ids.length, score }) : ""}
           <div class="btn-row"><button class="btn ghost on-dark" type="button" id="mx-again">Yeni deneme</button><a class="btn ghost on-dark" href="#/analiz">Analiz</a>${y ? `<a class="btn ghost on-dark" href="#/hatalar">Hatalarım</a>` : ""}</div>
         </div>
-        ${o.extraResult ? o.extraResult(ids, answers) : ""}
+        ${o.extraResult ? o.extraResult(ids, answers, o) : ""}
         ${challengeShareHtml(!!o.challenge)}
         <h2>Ünitelere göre</h2>${unitBreakdownHtml(ids, answers)}
         <h2>Soru soru inceleme</h2>${reviewListHtml(ids)}`;
@@ -3540,17 +3538,27 @@
     const total = w.reduce((a, b) => a + b, 0) || 1;
     return units.map((u, i) => ({ unit: u, k: k[i], avail: cap[i], share: w[i] / total, guessed: !known[i] }));
   }
-  // Ders içinde üniteler sırayla (gerçek kitapçık gibi), ünite içinde önce hiç çözülmemiş sorular, sonra çıkmışlar.
-  function vizePick(slug, units, preferNew) {
+  // Ders içinde üniteler sırayla gelir (gerçek kitapçık gibi). Ünite içinde seçim eşit değil ağırlıklıdır:
+  // cevabı çıkmış vizelerde birden çok yıl tekrar eden soru (pastFreq.frequentKeys, yarı ömürle) FREQ_W kat,
+  // hiç çözülmemiş soru NEW_W kat, çıkmış soru ünite quizine göre EXAM_W kat olasıdır. Ağırlıklı çekiliş
+  // Efraimidis–Spirakis anahtarıyla yapılır (u^(1/w), en büyükler alınır), böylece aynı soru iki kez gelmez.
+  const FREQ_W = 2.2, NEW_W = 0.3, EXAM_W = 1.2;
+  function vizePick(slug, units, preferNew, weightFreq) {
     const pools = vizePools(slug, units);
     const alloc = vizeAllocate(slug, units, pools, GRADING.questions);
+    const bank = questionBank();
+    const wOf = (id) => {
+      let w = 1;
+      if (weightFreq) { const x = bank.get(id); if (x && isFrequentQ(x)) w *= FREQ_W; }
+      if (preferNew && study.cards[id]) w *= NEW_W;
+      if (sourceOf(id) === "p") w *= EXAM_W;
+      return w;
+    };
+    const draw = (list, k) => list
+      .map((id) => ({ id, key: Math.pow(Math.random(), 1 / wOf(id)) }))
+      .sort((a, b) => b.key - a.key).slice(0, k).map((e) => e.id);
     const ids = [];
-    for (const a of alloc) {
-      const list = shuffle(pools.get(a.unit).slice());
-      const rank = (id) => (preferNew && study.cards[id] ? 2 : 0) + (sourceOf(id) === "p" ? 0 : 1);
-      list.sort((x, y) => rank(x) - rank(y));
-      ids.push(...shuffle(list.slice(0, a.k)));
-    }
+    for (const a of alloc) ids.push(...draw(pools.get(a.unit), a.k));
     return ids;
   }
 
@@ -3574,7 +3582,7 @@
     const pre = new Set((chosen.length ? chosen : avail).map((c) => c.slug));
     const d = exam ? daysUntil(exam.date) : null;
     return `${head}<h1>${name}</h1>
-      <p class="lead muted">Gerçek sınavın provası: her dersten ${GRADING.questions} soru, ders başına ${Math.round(GRADING.questions * MOCK_MIN_PER_Q)} dakika, tek kitapçıkta ortak süre. Sorular ${examScopeName(scope)} kapsamındaki ünitelere çıkmış sınavlardaki paylarına göre dağılır. Bitirince her dersin tahmini ${examScopeName(scope)} puanı not hesaplayıcıya yazılır.</p>
+      <p class="lead muted">Gerçek sınavın provası: her dersten ${GRADING.questions} soru, ders başına ${Math.round(GRADING.questions * MOCK_MIN_PER_Q)} dakika, tek kitapçıkta ortak süre. Sorular ${examScopeName(scope)} kapsamındaki ünitelere çıkmış sınavlardaki paylarına göre dağılır; ünite içinde çıkmış vizelerde birden çok yıl tekrar eden cevaplara sahip sorular daha olasıdır. Bitirince her dersin tahmini ${examScopeName(scope)} puanı not hesaplayıcıya yazılır.</p>
       ${exam ? `<p class="freq-sum"><b>${esc(exam.name)}</b> · ${fmtDate(exam.date)}${d > 0 ? ` · ${d} gün kaldı` : d === 0 ? " · bugün" : ""}</p>` : ""}
       <form class="mix-form desk-card" id="vize-form">
         <fieldset><legend>Dersler</legend><div class="chk-row">
@@ -3582,6 +3590,7 @@
         </div></fieldset>
         <fieldset><legend>Seçenekler</legend>
           <label class="chk-inline"><input type="checkbox" name="fresh" checked> Önce hiç çözmediğim sorular gelsin</label>
+          <label class="chk-inline"><input type="checkbox" name="freq" checked> Ünite içinde yıllarca tekrar sorulan konulara ağırlık ver</label>
           <label class="chk-inline"><input type="checkbox" name="conf"${study.confOff ? "" : " checked"}> Her soruda Eminim / Tahmin işaretleyeyim (sonunda tahminlerimin puana etkisini gör)</label>
         </fieldset>
         <div id="vize-dist" class="vize-dist"></div>
@@ -3600,18 +3609,24 @@
     const read = () => ({
       courses: [...f.querySelectorAll("[name=course]:checked")].map((x) => x.value),
       fresh: f.fresh.checked,
+      freq: f.freq.checked,
       conf: f.conf.checked,
     });
     const paint = () => {
       const o = read();
+      const bank = questionBank();
       let total = 0;
       document.getElementById("vize-dist").innerHTML = o.courses.map((slug) => {
         const us = units(slug);
-        const alloc = vizeAllocate(slug, us, vizePools(slug, us), GRADING.questions);
+        const pools = vizePools(slug, us);
+        const alloc = vizeAllocate(slug, us, pools, GRADING.questions);
         const n = alloc.reduce((a, x) => a + x.k, 0);
         total += n;
+        const poolIds = [...pools.values()].flat();
+        const freqN = o.freq ? poolIds.filter((id) => { const x = bank.get(id); return x && isFrequentQ(x); }).length : 0;
         return `<p class="vize-row"><b>${esc(bySlug[slug].subject)}</b> <span class="muted small">${n} soru${n < GRADING.questions ? ` (havuzda yalnız ${n} uygun soru var)` : ""}</span><br>
-          ${alloc.map((a) => `<span class="chip" title="Çıkmış sınav payı %${Math.round(a.share * 100)}${a.guessed ? ", çıkmış verisi yok, ortalama pay verildi" : ""}">Ünite ${a.unit}: ${a.k}</span>`).join(" ")}</p>`;
+          ${alloc.map((a) => `<span class="chip" title="Çıkmış sınav payı %${Math.round(a.share * 100)}${a.guessed ? ", çıkmış verisi yok, ortalama pay verildi" : ""}">Ünite ${a.unit}: ${a.k}</span>`).join(" ")}
+          ${o.freq ? `<span class="chip chip-soft" title="Havuzunda cevabı çıkmış vizelerde birden çok yıl tekrar eden soru sayısı; bu sorular ${FREQ_W} kat ağırlıkla çekilir">Tekrar eden: ${freqN}</span>` : ""}</p>`;
       }).join("");
       const info = document.getElementById("vize-info");
       info.innerHTML = o.courses.length ? `Toplam <b>${total}</b> soru, süre <b>${Math.round(o.courses.length * GRADING.questions * MOCK_MIN_PER_Q)} dakika</b>.` : "En az bir ders seç.";
@@ -3622,24 +3637,27 @@
     f.addEventListener("submit", (e) => {
       e.preventDefault();
       const o = read();
-      const ids = o.courses.flatMap((slug) => vizePick(slug, units(slug), o.fresh));
+      const ids = o.courses.flatMap((slug) => vizePick(slug, units(slug), o.fresh, o.freq));
       if (!ids.length) return;
       f.hidden = true;
       const hist = document.querySelector(".mock-hist");
       if (hist) hist.hidden = true;
       const title = scope === "final" ? "Deneme finali" : "Deneme vizesi";
-      runMock(document.getElementById("vize-root"), ids, {
-        mode: "deneme", kind: "vize", title, courses: o.courses,
+      const mockRoot = document.getElementById("vize-root");
+      runMock(mockRoot, ids, {
+        mode: "deneme", kind: "vize", title, courses: o.courses, freq: o.freq,
         minutes: o.courses.length * GRADING.questions * MOCK_MIN_PER_Q,
         conf: o.conf ? "force" : false,
-        extraResult: (ids2, answers) => vizeResultHtml(ids2, answers, scope),
+        extraResult: (ids2, answers, opts) => vizeResultHtml(ids2, answers, scope, opts),
       });
+      mockRoot.scrollIntoView({ block: "start" });
     });
   }
 
   // Ders ders puan + tahmini nota yazma + Eminim/Tahmin özeti.
-  function vizeResultHtml(ids, answers, scope) {
+  function vizeResultHtml(ids, answers, scope, opts) {
     const bank = questionBank();
+    const freqN = ids.filter((id) => { const x = bank.get(id); return x && isFrequentQ(x); }).length;
     const per = new Map();
     const cal = { s: [0, 0, 0], g: [0, 0, 0] }; // [cevap, doğru, yanlış]
     ids.forEach((id, i) => {
@@ -3673,6 +3691,9 @@
     return `<h2>Ders ders</h2>
       <div class="table-wrap"><table class="transcript unit-table"><thead><tr><th>Ders</th><th>D</th><th>Y</th><th>B</th><th>Net</th><th>Puan</th><th>${scope === "final" ? "Sonuç" : "Geçmek için final"}</th></tr></thead><tbody>${rows}</tbody></table></div>
       <p class="muted small">${scope === "final" ? `Sonuç, not hesaplayıcıdaki vize puanınla (yoksa deneme vizesiyle) %${GRADING.midterm} / %${GRADING.final} hesaplanır.` : `Bu puanlar tahmini ${sc} notu olarak <a href="#/puan">not hesaplayıcıya</a> yazıldı; gerçek vize puanını girene kadar finalde kaç alman gerektiği onlarla hesaplanır.`}</p>
+      ${opts && opts.freq ? (freqN
+        ? `<p class="muted small">Soruların <b>${freqN}/${ids.length}</b> tanesi çıkmış vizelerde birden çok yıl tekrar eden konulardan seçildi.</p>`
+        : `<p class="muted small">Bu havuzda çıkmış vizelerde birden çok yıl tekrar eden soru az olduğu için bu denemede ağırlık devreye girmedi.</p>`) : ""}
       ${confHtml2}`;
   }
 
