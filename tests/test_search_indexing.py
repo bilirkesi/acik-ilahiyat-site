@@ -28,6 +28,12 @@ class SearchIndexingTest(unittest.TestCase):
             build.write_sitemap(site, "https://example.org/x/", True)
             self.assertFalse((site / "sitemap.xml").exists())
 
+    def test_settings_read_from_full_config(self):
+        # public_config() bu anahtarları süzer; build.py tam yapılandırmadan okumalı.
+        src = (ROOT / "generator/scripts/build.py").read_text(encoding="utf-8")
+        self.assertIn('proj.uni.get("noindex")', src)
+        self.assertIn('proj.uni.get("googleSiteVerification")', src)
+
     def test_published_page_is_indexable(self):
         page = (ROOT / "site/index.html").read_text(encoding="utf-8")
         self.assertIn('content="index, follow', page)
