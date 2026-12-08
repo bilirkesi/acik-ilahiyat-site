@@ -3750,12 +3750,8 @@
     const d = exam ? daysUntil(exam.date) : null;
     const lead = `Gerçek sınavın provası: ${ders ? "tek dersten" : "her dersten"} ${GRADING.questions} soru, ${ders ? "bu ders için" : "ders başına"} ${Math.round(GRADING.questions * MOCK_MIN_PER_Q)} dakika, tek kitapçıkta ortak süre. Sorular ${examScopeName(scope)} kapsamındaki ünitelere çıkmış sınavlardaki paylarına göre dağılır; ünite içinde çıkmış vizelerde birden çok yıl tekrar eden cevaplara sahip sorular daha olasıdır. ${scope === "final" ? "Bitirince puanın, not hesaplayıcıdaki (yoksa deneme vizesinden gelen) vize puanınla birleşip dönem sonucunu gösterir; vize tahminini değiştirmez." : `Bitirince her dersin tahmini ${examScopeName(scope)} puanı not hesaplayıcıya yazılır.`}`;
     return `${head}<h1>${name}</h1>
-<<<<<<< HEAD
-      <p class="lead muted">Gerçek sınavın provası: her dersten ${GRADING.questions} soru, ders başına ${Math.round(GRADING.questions * MOCK_MIN_PER_Q)} dakika, tek kitapçıkta ortak süre. Sorular ${examScopeName(scope)} kapsamındaki ünitelere çıkmış sınavlardaki paylarına göre dağılır; ünite içinde çıkmış sınavlarda birden çok yıl tekrar eden cevaplara sahip sorular daha olasıdır. Bitirince her dersin tahmini ${examScopeName(scope)} puanı not hesaplayıcıya yazılır.</p>
-=======
       <p class="lead muted">${lead}</p>
       ${explicit ? `<p class="freq-sum">Kapsam: <b>${examScopeName(scope)}</b>, adresten elle seçildi${over ? ` (sınav planındaki ${examScopeName(plan ? plan.scope : "vize")} yerine)` : ""}. Planlı provaya dönmek için <a href="#/deneme">deneme sayfasını</a> normal aç.</p>` : ""}
->>>>>>> origin/main
       ${exam ? `<p class="freq-sum"><b>${esc(exam.name)}</b> · ${fmtDate(exam.date)}${d > 0 ? ` · ${d} gün kaldı` : d === 0 ? " · bugün" : ""}</p>` : ""}
       <form class="mix-form desk-card" id="vize-form">
         <fieldset><legend>Dersler</legend><div class="chk-row">
