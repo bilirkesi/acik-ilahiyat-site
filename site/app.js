@@ -5593,8 +5593,39 @@
   document.addEventListener("play", (e) => {
     const playing = e.target;
     if (!(playing instanceof HTMLVideoElement)) return;
+    playing.playbackRate = study.vrate || 1;
     document.querySelectorAll("video").forEach((v) => { if (v !== playing && !v.paused) v.pause(); });
   }, true);
+  // Şerit videosu araçları: hız ve uyku sayacı.
+  let sleepTimer = 0;
+  document.addEventListener("click", (e) => {
+    const rate = e.target.closest(".cz-rate");
+    if (rate) {
+      const fig = rate.closest("figure");
+      const v = fig && fig.querySelector("video");
+      const r = Number(rate.dataset.rate) || 1;
+      if (v) v.playbackRate = r;
+      study.vrate = r;
+      saveStudy();
+      if (fig) fig.querySelectorAll(".cz-rate").forEach((b) => b.setAttribute("aria-pressed", String(b === rate)));
+      return;
+    }
+    const sleep = e.target.closest(".cz-sleep");
+    if (!sleep) return;
+    clearTimeout(sleepTimer);
+    const mins = Number(sleep.dataset.sleep) || 30;
+    if (sleep.getAttribute("aria-pressed") === "true") {
+      sleep.removeAttribute("aria-pressed");
+      sleep.textContent = `${mins} dk sonra dur`;
+      return;
+    }
+    sleep.setAttribute("aria-pressed", "true");
+    sleep.textContent = `${mins} dk: açık`;
+    sleepTimer = setTimeout(() => {
+      document.querySelectorAll("video, audio").forEach((m) => m.pause());
+      document.querySelectorAll(".cz-sleep").forEach((b) => { b.removeAttribute("aria-pressed"); b.textContent = `${mins} dk sonra dur`; });
+    }, mins * 60000);
+  });
 
   // ---- sesli dersler: bölümün NotebookLM sesli özeti (gerçek ses dosyası) ---------------------
   // data/<slug>/audio.json → c.audio["n"] = { src, dur, bytes } (build.py). <audio> öğesiyle çalınır; cihaz
@@ -8445,7 +8476,9 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
         <p class="muted small">Kitap s. ${esc(s.sayfalar)}${s.not ? ". " + esc(s.not) : ""}</p>
         <div class="btn-row"><button type="button" class="btn ghost small" data-cz-say="${s.id}">Şeridi dinle</button>${s.ses ? `<span class="muted small">İki sesli kayıt, ${Math.max(1, Math.round(s.ses.sure / 60))} dk · ${esc(s.ses.kaynak)}</span>` : ""}</div>
         <div class="cz-panels${study.czHide ? " cz-hide" : ""}">${panels}</div>
-        ${s.video ? `<figure class="cz-video"><video controls preload="none" playsinline width="720" height="1280" poster="${esc((s.paneller[0] || {}).gorsel || "")}" src="${esc(s.video)}"><track kind="captions" src="${esc(s.video.replace(/\.mp4$/, ".vtt"))}" srclang="tr" label="Türkçe" default>Tarayıcınız videoyu oynatamıyor. <a href="${esc(s.video)}">Videoyu indir</a>.</video><figcaption class="muted small">Şeridin videosu: paneller ve iki sesli anlatım birlikte.</figcaption></figure>` : ""}
+        ${s.video ? `<figure class="cz-video"><video controls preload="none" playsinline width="720" height="1280" poster="${esc((s.paneller[0] || {}).gorsel || "")}" src="${esc(s.video)}"><track kind="captions" src="${esc(s.video.replace(/\.mp4$/, ".vtt"))}" srclang="tr" label="Türkçe" default></video>
+          <div class="cz-tools"><span class="muted small">Hız</span>${[0.75, 1, 1.25, 1.5].map((r) => `<button type="button" class="cz-rate" data-rate="${r}" aria-pressed="${(study.vrate || 1) === r}">${r}×</button>`).join("")}<button type="button" class="cz-sleep" data-sleep="30">30 dk sonra dur</button></div>
+          <figcaption class="muted small">Şeridin videosu: paneller ve iki sesli anlatım birlikte. <a href="${esc(s.video)}" download>Videoyu indir</a>.</figcaption></figure>` : ""}
         <h3>Şerit sonu soruları</h3><ol class="cz-qs">${qs}</ol>
       </section>`;
     }).join("");
