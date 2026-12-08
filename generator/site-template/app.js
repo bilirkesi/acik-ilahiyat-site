@@ -1947,9 +1947,17 @@
     // Üst çubuk: "Çalışma" menüsü masa kartının satırlarını her sayfadan açar.
     const glossRows = glossCourses();
     document.querySelectorAll("[data-gloss-list]").forEach((box) => {
+      const nav = box.closest("details");
+      // Kapalı menünün içeriği boş kalır: gizli kutu ölçülmesin, açılınca paintStudyBadges doldurur.
+      if (nav && !nav.open) { box.innerHTML = ""; return; }
       box.innerHTML = glossRows.length
         ? `<p class="nav-due-title">Sözlük destesi</p>${glossRows.map((x) => glossRowHtml(x, "nav-due-row")).join("")}`
-        : `<p class="nav-due-empty muted">Sözlükte henüz kelime yok.</p>`;
+        : `<p class="nav-due-empty">Sözlükte henüz kelime yok.</p>`;
+    });
+    document.querySelectorAll("[data-gloss-nav]").forEach((d) => {
+      if (d.dataset.glossWired) return;
+      d.dataset.glossWired = "1";
+      d.addEventListener("toggle", () => { if (d.open) paintStudyBadges(); });
     });
     // Ana ekrana eklenmiş uygulamanın simgesinde bekleyen tekrar sayısı (destekleyen cihazlarda; iPhone'da bildirim izni ister).
     try {
