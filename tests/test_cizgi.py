@@ -140,5 +140,50 @@ class TestCizgiBundle(unittest.TestCase):
         self.assertTrue(re.search(r'"karne", "cizgi"\]\) study\[k\]', APP))
 
 
+def _load_video_module():
+    spec = importlib.util.spec_from_file_location(
+        "cizgi_video_mod", ROOT / "scripts" / "cizgi_video.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+class TestCizgiVideo(unittest.TestCase):
+    """scripts/cizgi_video.py: panel pencereleri, Arapça koşular, boş bant kırpma."""
+
+    @classmethod
+    def setUpClass(cls) -> None:
+        cls.mod = _load_video_module()
+
+    def test_windows_follow_the_audio(self) -> None:
+        for starts, sure, actual in (([0.0, 15.31, 40.2], 60.0, 63.4),
+                                     ([0.0, 10.0], 22.5, 22.5),
+                                     ([0.0], 30.0, 12.0)):
+            w = self.mod.panel_windows(starts, sure, actual)
+            self.assertEqual([s for s, _ in w], starts)
+            self.assertEqual(w[-1][1], max(actual, sure))
+            self.assertTrue(all(e > s for s, e in w))
+
+    def test_arabic_runs_are_split_right_to_left(self) -> None:
+        text = "İranlılar üç harf ekledi: pe پ, çe چ, je ژ."
+        runs = self.mod.segs(text)
+        self.assertEqual("".join(t for t, _ in runs), text)
+        self.assertEqual([d for _, d in runs if d], ["rtl", "rtl", "rtl"])
+        self.assertGreater(self.mod.seg_width(self.mod.font(self.mod.SANS, 32), text), 100)
+
+    def test_trim_blank_top_only_cuts_a_reserved_band(self) -> None:
+        from PIL import Image
+        flat = Image.new("RGB", (300, 300), (247, 241, 226))
+        for x in range(300):
+            for y in range(120, 300):
+                flat.putpixel((x, y), ((x * 7) % 200, (y * 5) % 180, (x * y) % 160))
+        self.assertEqual(self.mod.trim_blank_top(flat).height, 180)
+        busy = Image.new("RGB", (300, 300), (20, 40, 60))
+        for x in range(300):
+            for y in range(300):
+                busy.putpixel((x, y), ((x * 3) % 255, (y * 2) % 255, (x + y) % 255))
+        self.assertEqual(self.mod.trim_blank_top(busy).height, 300)
+
+
 if __name__ == "__main__":
     unittest.main()

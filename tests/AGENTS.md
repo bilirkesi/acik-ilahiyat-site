@@ -29,6 +29,10 @@
   `<span aria-current="page">` instead of a link to the same address; the same `sameRoute()` guard covers the
   prose “tahmin karnesi” link on `#/sikcikan`. A node-run check also pins that behaviour: the chip for the open
   address is a span even when it is not the active tab, and a sibling pointing elsewhere stays an anchor.
+  A pre-share gate test runs `generator/scripts/qa.py` on this repository and expects exit 0, so its
+  disclaimer check must accept the footer wording the template renders (`üniversiteyle bağlantılı
+  değildir`); a second test rewrites that sentence to a bare `birbirine bağlantılı değildir` and expects
+  the gate to fail, so the phrase alone cannot pass for the disclaimer.
   It also checks `site/app.js` is the built template. The behavioural test runs the extracted JS
   block with `node` and skips itself when `node` is not on PATH. It also locks the closed quiz path:
   a course with no questions hides `Final (oyun)`, the `Sınav` row and `Sınavı çöz`, and its quiz
@@ -52,6 +56,7 @@
   offers it as its own `soru` pack. `forecast_snapshots()` turns a frozen `data/forecasts/<exam-id>.json`
   into one compact site card, keeps out-of-scope units out, skips `-sonuc`/`backtest`/broken files, and
   returns nothing for a project without the folder.
+- `test_cizgi.py` — the comic strips: `data/<slug>/cizgi.json` against the schema, every panel citing a book page and a real textless WebP, strip audio matching the panel starts, `build.py`'s `cizgi.js` bundle and the site route, and `scripts/cizgi_video.py` itself — panel windows that always end on the real MP3 length, Arabic runs split right-to-left, and `trim_blank_top` cutting only a reserved balloon band.
 - `test_chat.py` — the question-and-answer corpus: the generator reads the model's JSON (including the invalid escapes it writes), the prompt asks for source citations, the export drops incomplete items, the OKF page groups the corpus by chapter, and the retrieval rule rejects a hit below a third of the best possible score or below 40% question-term coverage. The stop words and both thresholds are read from `app.js`, so the test cannot drift from the site.
 - `test_check_chat_corpus.py` — `scripts/check_chat_corpus.py`: a clean corpus has no findings, a missing answer or
   source, a citation outside the source list, a repeated question (case and spacing ignored), a placeholder answer and a

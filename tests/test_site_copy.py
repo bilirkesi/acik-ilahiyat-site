@@ -10,6 +10,8 @@ import json
 import re
 import shutil
 import subprocess
+import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -365,6 +367,36 @@ class TestSwipeRate(unittest.TestCase):
         self.assertEqual(src.count('class="sw-track'), 2)
         css = (TEMPLATE.parent / "styles.css").read_text(encoding="utf-8")
         self.assertIn("scroll-snap-type: x mandatory", css)
+
+
+class TestDisclaimerFooter(unittest.TestCase):
+    def test_qa_accepts_the_rendered_disclaimer(self) -> None:
+        """qa.py yayına hazır siteyi reddetmemeli: altlıktaki metin şablonun yazdığı metindir."""
+        run = subprocess.run([sys.executable, str(ROOT / "generator" / "scripts" / "qa.py"), str(ROOT)],
+                             capture_output=True, text=True)
+        self.assertNotIn("disclaimer", run.stdout + run.stderr)
+        self.assertEqual(run.returncode, 0, run.stdout + run.stderr)
+
+    def test_a_sentence_that_is_not_the_disclaimer_fails(self) -> None:
+        """'bağlantılı değildir' tek başına yetmez: altlık cümlesi üniversite bağını söyler."""
+        page = (ROOT / "site" / "index.html").read_text(encoding="utf-8")
+        self.assertIn("üniversiteyle bağlantılı değildir", page)
+        broken = page.replace("üniversiteyle bağlantılı değildir", "birbirine bağlantılı değildir")
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            for name in ("university.json", "courses.json", "universities.json"):
+                shutil.copy2(ROOT / name, root / name)
+            site = root / "site"
+            site.mkdir()
+            for entry in (ROOT / "site").iterdir():
+                if entry.name != "index.html":
+                    (site / entry.name).symlink_to(entry, target_is_directory=entry.is_dir())
+            (site / "index.html").write_text(broken, encoding="utf-8")
+            (root / "data").symlink_to(ROOT / "data", target_is_directory=True)
+            run = subprocess.run([sys.executable, str(ROOT / "generator" / "scripts" / "qa.py"), str(root)],
+                                 capture_output=True, text=True)
+        self.assertEqual(run.returncode, 1, run.stdout + run.stderr)
+        self.assertIn("disclaimer footer missing", run.stdout)
 
 
 if __name__ == "__main__":

@@ -52,7 +52,8 @@ if "{{" in page:
     fails.append("unfilled placeholder in index.html")
 if uni["name"] not in page.replace("&amp;", "&").replace("&#x27;", "'"):
     fails.append("university name not applied to index.html")
-if "ilişkilendirilen değildir" not in page and "not affiliated with" not in page:
+DISCLAIMER = re.compile(r"üniversite\w*(?:\s+ile)?\s+(?:bağlantılı|ilişkilendirilen)\s+değildir|not affiliated with", re.I)
+if not DISCLAIMER.search(page):
     fails.append("disclaimer footer missing")
 if abs(uni["passMark"] - proj.uni["passMark"]) > 1e-9:
     fails.append(f"pass mark mismatch: site {uni['passMark']} vs config {proj.uni['passMark']}")
