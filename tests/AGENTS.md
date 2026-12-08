@@ -32,7 +32,10 @@
   The mock-exam flow is pinned as source too: `runMock` carries no `window.confirm` (a browser automation
   dismisses it and the exam would never finish), the exam scrolls itself to its own top on start, and the
   repetition weight reaches the result page (`freq: o.freq`, both the chosen and the “ağırlık devreye
-  girmedi” wording).
+  girmedi” wording). The frequent-answer labels follow the plan's scope (`scopeSet` = plan units,
+  else `defaultUnits(c, "vize")`), so a final plan prints no `Vize kapsamı dışı` badge on a
+  second-half unit, and each answer row carries an `.ans-line` whose first child takes the full
+  row (CSS pinned too), so a wrapped answer never shares a line box with its `3 yıl · Ünite 4` meta.
   A pre-share gate test runs `generator/scripts/qa.py` on this repository and expects exit 0, so its
   disclaimer check must accept the footer wording the template renders (`üniversiteyle bağlantılı
   değildir`); a second test rewrites that sentence to a bare `birbirine bağlantılı değildir` and expects
