@@ -5,7 +5,7 @@ description: Osmanlı Devleti'nin 17. ve 18. yüzyıllardaki dönüşüm süreci
 course: ataturk-ilkeleri-1
 chapter: 1
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-11-27T08:28:47Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T07:46:18Z }
 notebook: "https://notebooklm.google.com/notebook/436f4e9d-25d4-4441-98f1-ed97d01b9b7f"
 ---
 
@@ -190,13 +190,13 @@ Metindeki ⟦n⟧ işaretleri bu listeye açılır. Alıntıya tıklayınca çö
 - [3] **2025/2026 · Soru 4**: II. Meşrutiyet'in ilanından sonra, Osmanlı Devleti ile Avrupalı devletler arasında yaşanan gelişmelerden savaşla sonuçlanan ilk olay aşağıda
 - [4] **2025/2026 · Soru 7**: Askeri yeniliklere karşı bir direnç oluşturan Yeniçerilik kurumu hangi padişah döneminde kaldırılmıştır?
 - [5] **2025/2026 · Soru 8**: Osmanlı Devleti'nde eşit vatandaş prensibine dayanan bir iç düzen girişimi olmakla beraber Paris Antlaşması'nda yer almasıyla siyasi bir nit
-- [6] **2025/2026 · Soru 23**: Kılıçzade Hakkı'nın 1913'te kaleme aldığı "Pek Uyanık Bir Uyku" başlıklı yazısı Osmanlı Devleti'ni kurtarmaya yönelik aşağıdaki fikir akımla
-- [7] **2025/2026 · Soru 25**: Sultan Abdülmecit döneminde yayımlanan, geleneksel yapıyı kökten sarsacak yenilikler içeren mülki ıslahat programı aşağıdakilerden hangisidi
-- [8] **2025/2026 · Soru 30**: Osmanlı Devleti’nin ilk resmî gazetesidir. Birinci sayısı 25 Cemâziyelevvel 1247’de (1 Kasım 1831) Türkçe olarak yayımlanmış, çok düzenli ol
-- [9] **2025/2026 · Soru 32**: I. Yeniçeri Ocağı kaldırılıp yerine Asakir-i Mansure-i Muhammediye kuruldu II. Divan-ı Hümayun kaldırılıp yerine nezaretler kuruldu. III. İl
-- [10] **2025/2026 · Soru 42**: Sultan II. Abdülhamit'i 23 Temmuz 1908’de Kanun-ı Esasi’yi yeniden yürürlüğe koyup II. Meşrutiyet’i ilan etmek zorunda bırakan güç aşağıdaki
-- [11] **2025/2026 · Soru 43**: 1912 yılının Ekim ayında Karadağ, Bulgaristan, Sırbistan ve Yunanistan'ın Osmanlı Devleti'ne savaş ilan etmesiyle başlayan ve Osmanlı Devlet
-- [12] **2025/2026 · Soru 44**: Aşağıdakilerden hangisi Osmanlı Devleti'ni kurtarmaya yönelik fikir akımlarından biri olan İslamcılığı savunan aydınların cevap aradıkları s
+- [6] **2025/2026 · Soru 24**: Kılıçzade Hakkı'nın 1913'te kaleme aldığı "Pek Uyanık Bir Uyku" başlıklı yazısı Osmanlı Devleti'ni kurtarmaya yönelik aşağıdaki fikir akımla
+- [7] **2025/2026 · Soru 26**: Sultan Abdülmecit döneminde yayımlanan, geleneksel yapıyı kökten sarsacak yenilikler içeren mülki ıslahat programı aşağıdakilerden hangisidi
+- [8] **2025/2026 · Soru 31**: Osmanlı Devleti’nin ilk resmî gazetesidir. Birinci sayısı 25 Cemâziyelevvel 1247’de (1 Kasım 1831) Türkçe olarak yayımlanmış, çok düzenli ol
+- [9] **2025/2026 · Soru 33**: I. Yeniçeri Ocağı kaldırılıp yerine Asakir-i Mansure-i Muhammediye kuruldu II. Divan-ı Hümayun kaldırılıp yerine nezaretler kuruldu. III. İl
+- [10] **2025/2026 · Soru 43**: Sultan II. Abdülhamit'i 23 Temmuz 1908’de Kanun-ı Esasi’yi yeniden yürürlüğe koyup II. Meşrutiyet’i ilan etmek zorunda bırakan güç aşağıdaki
+- [11] **2025/2026 · Soru 44**: 1912 yılının Ekim ayında Karadağ, Bulgaristan, Sırbistan ve Yunanistan'ın Osmanlı Devleti'ne savaş ilan etmesiyle başlayan ve Osmanlı Devlet
+- [12] **2025/2026 · Soru 45**: Aşağıdakilerden hangisi Osmanlı Devleti'ni kurtarmaya yönelik fikir akımlarından biri olan İslamcılığı savunan aydınların cevap aradıkları s
 
 # Kaynaklar
 

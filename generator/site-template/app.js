@@ -628,6 +628,7 @@
             examId: exam.exam_id,
             year: exam.year || exam.exam_id,
             num: i + 1,
+            no: pastNo(q, i),
             stem: q.stem || q.question || "",
           });
         }
@@ -661,7 +662,7 @@
     const items = cites.map((ct, j) => {
       const href = citeHref(c.slug, ct);
       const short = ct.stem.length > 88 ? ct.stem.slice(0, 85).trimEnd() + "…" : ct.stem;
-      return `<li class="cite-item"><a class="cite-link" href="${href}" title="${esc(ct.stem)}"><sup class="cite-num">[${j + 1}]</sup> <span class="cite-year">${esc(ct.year)}</span> · Soru ${ct.num}<span class="cite-stem">${esc(short)}</span></a></li>`;
+      return `<li class="cite-item"><a class="cite-link" href="${href}" title="${esc(ct.stem)}"><sup class="cite-num">[${j + 1}]</sup> <span class="cite-year">${esc(ct.year)}</span> · Soru ${ct.no || ct.num}<span class="cite-stem">${esc(short)}</span></a></li>`;
     }).join("");
     return `<section class="cite-block">
       <h2>Çıkmış vize alıntıları</h2>
@@ -808,7 +809,7 @@
       <label class="conf-opt"><input type="radio" name="conf${i}" value="0"><span>Tahmin</span></label></div>`;
   }
   function questionHTML(q, i, opts) {
-    const head = `<div class="qn">Soru ${i + 1}${GRADED.has(q.type) ? "" : " · Tartışma, puanlanmaz"}</div><div class="qt">${stemHtml(q)}</div>`;
+    const head = `<div class="qn">Soru ${(opts && opts.no) || i + 1}${GRADED.has(q.type) ? "" : " · Tartışma, puanlanmaz"}</div><div class="qt">${stemHtml(q)}</div>`;
     if ((q.type === "multiple_choice" || q.type === "multiple_select") && Array.isArray(q.answerOptions)) {
       const type = q.type === "multiple_choice" ? "radio" : "checkbox";
       const opts2 = q.answerOptions.map((o, j) => `<label class="opt" data-opt="${j}"><input type="${type}" name="q${i}" value="${j}"><span>${optHtml(o, true)}</span></label><div class="rationale" data-rat="${j}" hidden>${txt(o.rationale || "")}</div>`).join("");
@@ -1365,10 +1366,19 @@
       <ul class="past-list">${rows}</ul>`;
   }
 
+  // Adreste sınav adı yoksa en yeni oturum açılır; bilinmeyen bir ad sessizce başka sınava düşmez.
+  function pastExamFor(slug, examId) {
+    const sessions = pastFor(slug);
+    if (!examId) return sessions[0] || null;
+    return sessions.find((s) => s.exam_id === examId) || null;
+  }
+
   function viewPastExam(c, examId, query) {
-    const sessions = pastFor(c.slug);
-    const exam = sessions.find((s) => s.exam_id === examId) || sessions[0];
-    if (!exam) return viewNotFound();
+    const exam = pastExamFor(c.slug, examId);
+    if (!exam) {
+      return `<h1>Sınav bulunamadı</h1><p class="muted">Bu bağlantıdaki çıkmış sınav artık yok ya da adı değişti.</p>
+        <p><a class="btn" href="#/course/${c.slug}/exams">${esc(c.subject)} sınavlarına dön</a></p>`;
+    }
     const n = (exam.questions || []).length;
     const hasKey = exam.hasAnswerKey !== false && (exam.questions || []).some((q) => q.correct || (q.options || []).some((o) => o.isCorrect));
     const grp = exam.group && exam.group !== "A" ? ` · ${exam.group} grup` : "";
@@ -1382,7 +1392,7 @@
         </div>
         <div class="btn-row"><a class="btn ghost" href="#/course/${c.slug}/past/${eid}">Oyun moduna geç</a></div>
         <ol class="sol-toc" id="sol-toc">
-          ${Array.from({ length: n }, (_, i) => `<li><a href="#/course/${c.slug}/past/${eid}?mod=rehber&amp;soru=${i + 1}">${i + 1}. soru</a></li>`).join("")}
+          ${(exam.questions || []).map((q, i) => `<li><a href="#/course/${c.slug}/past/${eid}?mod=rehber&amp;soru=${i + 1}">${pastNo(q, i)}. soru</a></li>`).join("")}
         </ol>
         <div id="sol-guide" data-exam="${esc(exam.exam_id)}" data-course="${esc(c.slug)}" data-n="${n}"></div>`;
     }
@@ -1400,12 +1410,18 @@
       </div>`;
   }
 
+  // Kitapçıktaki soru numarası. Bazı PDF'lerde bir soru çıkarılamadı (ör. 11 yok); o zaman sıra ile
+  // numara ayrışır: etiket kitapçık numarasını, adres (`?soru=`) sıradaki yeri gösterir.
+  function pastNo(q, i) {
+    return (q && +q.n) || i + 1;
+  }
+
   function pastQuestionHtml(q, i) {
     const letters = ["A", "B", "C", "D", "E", "F"];
     const opts = (q.options || []).map((o, j) => `<label class="opt" data-opt="${j}"><input type="radio" name="q${i}" value="${j}"><span><b>${esc(o.key || letters[j])})</b> ${optHtml(o, true)}</span></label>`).join("");
     const chLinks = (q.chapters || []).map((n) => `<a href="#/course/${q._slug}/chapter/${n}">${n}. bölüm</a>`).join(" · ");
     const kw = (q.keywords || []).map((k) => `<span class="chip">${esc(k)}</span>`).join("");
-    return `<div class="qn">Soru ${i + 1}${q.unit ? ` · Ünite ${q.unit}` : ""}</div>
+    return `<div class="qn">Soru ${pastNo(q, i)}${q.unit ? ` · Ünite ${q.unit}` : ""}</div>
       <div class="qt">${stemHtml(q)}</div>
       ${opts ? opts : `<p class="muted">Bu soru için okunabilir seçenek metni yok. Aklınızdaki cevabı düşünüp alttaki butonla işaretleyin.</p>`}
       ${q.unitTitle ? `<p class="muted" style="font-size:.85rem;margin:.6rem 0 0">İlgili ünite: <strong>${esc(q.unitTitle)}</strong>${chLinks ? " · " + chLinks : ""}</p>` : ""}
@@ -1434,7 +1450,7 @@
       : "";
     return `<article class="q sol-item" id="soru-${i + 1}" data-soru="${i + 1}">
       <div class="sol-item-head">
-        <div class="qn">Soru ${i + 1}${q.unit ? ` · Ünite ${q.unit}` : ""}</div>
+        <div class="qn">Soru ${pastNo(q, i)}${q.unit ? ` · Ünite ${q.unit}` : ""}</div>
         <button type="button" class="sol-copy" data-link="${esc(link)}" title="Bu sorunun linkini kopyala">Linki kopyala</button>
       </div>
       <div class="qt">${stemHtml(q)}</div>
@@ -1451,7 +1467,7 @@
   function bindSolutionGuide(c, examId) {
     const root = document.getElementById("sol-guide");
     if (!root) return;
-    const exam = pastFor(c.slug).find((s) => s.exam_id === examId) || pastFor(c.slug)[0];
+    const exam = pastExamFor(c.slug, examId);
     if (!exam) return;
     const questions = exam.questions || [];
     root.innerHTML = questions.map((q, i) => {
@@ -1490,7 +1506,7 @@
     const root = document.getElementById("game-root");
     const stage = document.getElementById("game-stage");
     if (!root || !stage) return;
-    const exam = pastFor(c.slug).find((s) => s.exam_id === examId) || pastFor(c.slug)[0];
+    const exam = pastExamFor(c.slug, examId);
     if (!exam) return;
     const questions = (exam.questions || []).map((q, i) => pastToQuiz(q, c.slug, exam, i));
     const hasKey = questions.some((q) => q.answerOptions.some((o) => o.isCorrect));
@@ -1536,7 +1552,7 @@
       const hashQ = `?soru=${i + 1}`;
       history.replaceState(null, "", location.pathname + location.search + base + hashQ);
       if (hasKey) {
-        stage.innerHTML = `<div class="q game-q" data-q="${i}">${questionHTML(q, i)}
+        stage.innerHTML = `<div class="q game-q" data-q="${i}">${questionHTML(q, i, { no: pastNo(q, i) })}
           <div class="btn-row game-actions">
             <button class="btn" type="button" id="check-ans">Kontrol et</button>
             <button class="btn ghost" type="button" id="skip-q">Geç</button>
@@ -1632,10 +1648,10 @@
       const score = gradedDone ? gradedRight / gradedDone : 0;
       const timeMs = Date.now() - t0;
       const avgMs = gradedDone ? Math.round(timeMs / Math.max(1, idx)) : 0;
-      const run = { xp, streak: bestStreakRun, score, passed: score >= 0.7, timeMs, right: gradedRight, total: gradedDone };
+      const run = { xp, streak: bestStreakRun, score, passed: score >= CONFIG.passMark, timeMs, right: gradedRight, total: gradedDone };
       const g = saveGameStats(c.slug, run);
       const isRecord = xp >= g.bestXp && xp > 0;
-      document.getElementById("result").innerHTML = `<div class="result ${score >= 0.7 ? "pass" : "fail"} game-result">
+      document.getElementById("result").innerHTML = `<div class="result ${score >= CONFIG.passMark ? "pass" : "fail"} game-result">
         <p class="eyebrow">Çıkmış vize tamamlandı${isRecord ? " · Yeni rekor!" : ""}</p>
         <h2>${xp} XP · ${gradedRight}/${gradedDone} bildim · ${pct(score)}</h2>
         <ul class="game-stats">
@@ -1832,7 +1848,7 @@
           if (!q.answerOptions.some((o) => o.isCorrect)) return;
           bank.set(q._qid, {
             q, slug: c.slug, unit: +raw.unit || 0,
-            label: `${exam.year || exam.exam_id} ${termName(exam.term)} vize${exam.group && exam.group !== "A" ? " " + exam.group + " grup" : ""} · ${i + 1}. soru`,
+            label: `${exam.year || exam.exam_id} ${termName(exam.term)} vize${exam.group && exam.group !== "A" ? " " + exam.group + " grup" : ""} · ${pastNo(raw, i)}. soru`,
             href: `#/course/${c.slug}/past/${encodeURIComponent(exam.exam_id)}?mod=rehber&soru=${i + 1}`,
           });
         });
@@ -4255,7 +4271,7 @@
           : "";
         const eid = src.session ? encodeURIComponent(src.session.exam_id) : "";
         const wrongLinks = src.session && s.wrong.length
-          ? `<p class="small">Yanlış ve boşların: ${s.wrong.map((i) => `<a href="#/course/${slug}/past/${eid}?mod=rehber&soru=${i + 1}">${i + 1}</a>`).join(" · ")}</p>`
+          ? `<p class="small">Yanlış ve boşların: ${s.wrong.map((i) => `<a href="#/course/${slug}/past/${eid}?mod=rehber&soru=${i + 1}">${pastNo((src.session.questions || [])[i], i)}</a>`).join(" · ")}</p>`
           : "";
         const r2 = karneGet(exam.id, slug);
         const done = src.session && r2.rec === src.session.exam_id;
@@ -6046,7 +6062,7 @@
       if (cites.length) {
         const items = cites.map((ct, j) => {
           const short = ct.stem.length > 92 ? ct.stem.slice(0, 89).trimEnd() + "…" : ct.stem;
-          return `<li class="cite-item"><a class="cite-link" href="${citeHref(c.slug, ct)}" title="${esc(ct.stem)}"><sup class="cite-num">[${j + 1}]</sup> <span class="cite-year">${esc(ct.year)}</span> · Soru ${ct.num}<span class="cite-stem">${esc(short)}</span></a></li>`;
+          return `<li class="cite-item"><a class="cite-link" href="${citeHref(c.slug, ct)}" title="${esc(ct.stem)}"><sup class="cite-num">[${j + 1}]</sup> <span class="cite-year">${esc(ct.year)}</span> · Soru ${ct.no || ct.num}<span class="cite-stem">${esc(short)}</span></a></li>`;
         }).join("");
         bits.push(`<p class="sm-label">Çıkmış vize alıntıları</p><ul class="cite-list">${items}</ul>`);
       }
@@ -8043,7 +8059,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
         const set = unitQuizMap(c.slug)[String(+parts[3])];
         if (set) out.sheet = { title: `${c.subject} · Ünite ${+parts[3]}`, sub: set.unitTitle || "Ünite quiz'i", questions: set.questions || [] };
       } else if (parts[2] === "past") {
-        const exam = pastFor(c.slug).find((s) => s.exam_id === safeDecode(parts[3] || "")) || pastFor(c.slug)[0];
+        const exam = pastExamFor(c.slug, safeDecode(parts[3] || ""));
         if (exam) out.sheet = {
           title: `${c.subject} · ${exam.year || exam.exam_id} ${termName(exam.term)} vize${exam.group && exam.group !== "A" ? " " + exam.group + " grup" : ""}`,
           sub: "Çıkmış sınav", minutes: Math.round((exam.questions || []).length * MOCK_MIN_PER_Q), scoring: true,

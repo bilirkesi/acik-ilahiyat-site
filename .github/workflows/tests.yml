@@ -38,3 +38,9 @@ jobs:
       # bu uyarı yereldeki MCP sunucusunun ve commit'li site/coursegraph.js'in tazeliği için).
       - name: Check that CourseGraph is up to date
         run: python -m coursegraph.watch --check || echo "::warning::CourseGraph bayat. python -m coursegraph.watch --once ile yeniden üretip commit et."
+      # Ünite eşlemesi ya da bölüm özetleri değişip site/past_exams.js yeniden üretilmediyse
+      # #/sikcikan ve ünite çalışması bayat etiketle çalışır. Yeniden export no-op olmalı.
+      - name: Check that site/past_exams.js is up to date
+        run: |
+          python scripts/export_past_exams_site.py
+          git diff --exit-code site/past_exams.js || { echo "::error::site/past_exams.js bayat. python scripts/export_past_exams_site.py çalıştırıp commit et."; exit 1; }

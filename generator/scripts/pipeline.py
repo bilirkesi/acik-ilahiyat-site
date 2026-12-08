@@ -33,10 +33,10 @@ class LimitHit(Exception):
 class State:
     def __init__(self, proj, slug):
         self.path = proj.data(slug) / "state.json"
-        self.d = json.loads(self.path.read_text()) if self.path.exists() else {}
+        self.d = json.loads(self.path.read_text(encoding="utf-8-sig")) if self.path.exists() else {}
 
     def save(self):
-        self.path.write_text(json.dumps(self.d, indent=2, ensure_ascii=False))
+        self.path.write_text(json.dumps(self.d, indent=2, ensure_ascii=False), encoding="utf-8")
 
 
 class Runner:
@@ -166,7 +166,7 @@ class Runner:
 
     def _report_failed(self, total):
         failed = [{"key": k, **s} for k, s in self.st.d["sources"].items() if s.get("status") != "ready"]
-        (self.p.data(self.slug) / "failed_sources.json").write_text(json.dumps(failed, indent=2, ensure_ascii=False))
+        (self.p.data(self.slug) / "failed_sources.json").write_text(json.dumps(failed, indent=2, ensure_ascii=False), encoding="utf-8")
         self.log(f"sources ready {total - len(failed)}/{total}, not ready {len(failed)}")
         if total - len(failed) == 0:
             self.log("No ready sources. Stop here and fix the sources before planning.")
@@ -201,7 +201,7 @@ class Runner:
         if code != 0 or not data:
             self.log(f"plan ask failed: {(err or out)[-300:]}")
             sys.exit(1)
-        (self.p.data(self.slug) / "study_plan_raw.json").write_text(json.dumps(data, indent=2, ensure_ascii=False))
+        (self.p.data(self.slug) / "study_plan_raw.json").write_text(json.dumps(data, indent=2, ensure_ascii=False), encoding="utf-8")
         text = data.get("answer", "")
         snippet = text[text.find("{"): text.rfind("}") + 1]
         # NotebookLM sometimes returns ranges like [1-3] instead of [1, 2, 3]
@@ -245,14 +245,14 @@ class Runner:
             "empty_chapters": [ch["title"] for ch in plan["chapters"] if not ch["source_ids"]],
             "duplicates": sorted({s["title"] for s in srcs if assigned.count(s["id"]) > 1}) if n >= lo else [],
         }
-        (self.p.data(self.slug) / "study_plan.json").write_text(json.dumps(plan, indent=2, ensure_ascii=False))
+        (self.p.data(self.slug) / "study_plan.json").write_text(json.dumps(plan, indent=2, ensure_ascii=False), encoding="utf-8")
         self.log(f"plan: {len(plan['chapters'])} chapters, validation {plan['validation']}")
 
     def _plan(self):
         path = self.p.data(self.slug) / "study_plan.json"
         if not path.exists():
             sys.exit(f"{self.slug}: no study plan yet. Run the plan stage first.")
-        return path, json.loads(path.read_text())
+        return path, json.loads(path.read_text(encoding="utf-8-sig"))
 
     def ground(self):
         """Pure-JSON asks return 0 citations, so re-ask each chapter against only its own sources.
@@ -281,7 +281,7 @@ class Runner:
             top = sum(1 for r in refs if self.tiers and source_tier(by_id.get(r.get("source_id"), {}), self.tiers) == 0)
             ch["grounding"] = {"answer": data["answer"], "references": refs}
             self.log(f"ground ch{i}: {len(refs)} citations, {top} from top-tier sources, {len(outside)} outside chapter")
-            path.write_text(json.dumps(plan, indent=2, ensure_ascii=False))
+            path.write_text(json.dumps(plan, indent=2, ensure_ascii=False), encoding="utf-8")
 
     def generate(self, key, args):
         """One generate call at a time. On failure back off, then retry. Stops the run if the usage limit is hit."""
@@ -448,14 +448,14 @@ class Runner:
     def manifest(self):
         d = self.p.data(self.slug)
         _, plan = self._plan()
-        quiz = json.loads((d / "quiz.json").read_text()) if (d / "quiz.json").exists() else {}
+        quiz = json.loads((d / "quiz.json").read_text(encoding="utf-8-sig")) if (d / "quiz.json").exists() else {}
         qs = quiz.get("questions", quiz if isinstance(quiz, list) else [])
         imgs = sorted(p.name for p in self.p.assets(self.slug).glob("chapter-*.png"))
         m = {"slug": self.slug, "subject": self.c["subject"], "course": self.c["course"], "mode": self.c.get("mode", "lectures"),
              "notebook_id": self.nb, "notebook_url": f"https://notebooklm.google.com/notebook/{self.nb}",
              "source_count": len(self.ready_sources()), "source_total": len(self.st.d.get("sources", {})),
              "chapter_count": len(plan["chapters"]), "quiz_question_count": len(qs), "infographics": imgs}
-        (d / "manifest.json").write_text(json.dumps(m, indent=2, ensure_ascii=False))
+        (d / "manifest.json").write_text(json.dumps(m, indent=2, ensure_ascii=False), encoding="utf-8")
         gaps = []
         if not qs:
             gaps.append("no quiz")
@@ -552,5 +552,5 @@ if __name__ == "__main__":
     gl = proj.root / "logs" / "generations.jsonl"
     if gl.exists():
         today = time.strftime("%Y-%m-%d")
-        n = sum(1 for line in gl.read_text().splitlines() if line.startswith('{"at": "' + today))
+        n = sum(1 for line in gl.read_text(encoding="utf-8-sig").splitlines() if line.startswith('{"at": "' + today))
         print(f"NotebookLM generations (quiz + infographic calls) logged today for this project: {n}")

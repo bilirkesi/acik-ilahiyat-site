@@ -5,7 +5,7 @@ description: Mudanya Mütarekesi sonrası toplanan Lozan Barış Konferansı ön
 course: ataturk-ilkeleri-1
 chapter: 6
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-11-27T08:28:47Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T07:46:18Z }
 notebook: "https://notebooklm.google.com/notebook/436f4e9d-25d4-4441-98f1-ed97d01b9b7f"
 ---
 
@@ -175,12 +175,12 @@ zorunda kalmasıdır.… ⟦4⟧ ⟦5⟧ ⟦6⟧
 
 ### İlgili çıkmış vize soruları
 Metindeki ⟦n⟧ işaretleri bu listeye açılır. Alıntıya tıklayınca çözüm rehberinde soru açılır ve çözümü vurgulanır.
-- [1] **2025/2026 · Soru 16**: Aşağıdakilerden hangisi Misak-ı Milli'nin esaslarından biri değildir?
-- [2] **2025/2026 · Soru 18**: sonra Anadolu’da idareyi ele almış olan Heyet-i Temsiliye, Anadolu’daki mali kaynakları da kontrol altına almıştır. Bu amaç doğrultusunda ya
-- [3] **2025/2026 · Soru 40**: Osmanlı Devleti’nin Sevr Barış Antlaşması’nın imzalanmasını hızlandıran olay aşağıdakilerden hangisidir?
-- [4] **2025/2026 · Soru 45**: Megali İdea’ya göre, Yunanlılar bir gün birleşecek ve Yunan Krallığı “İonya” adı verdikleri devlet, Batı Anadolu’dan Karadeniz’e kadar uzana
-- [5] **2025/2026 · Soru 52**: Doğu Anadolu’da bir Ermenistan kurulması tehlikesine karşı Erzurum’da ------- Cemiyeti kurulmuş, bu Cemiyet Albayrak Gazetesini yayımlayarak
-- [6] **2025/2026 · Soru 56**: Misak-ı Milli ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+- [1] **2025/2026 · Soru 17**: Aşağıdakilerden hangisi Misak-ı Milli'nin esaslarından biri değildir?
+- [2] **2025/2026 · Soru 19**: sonra Anadolu’da idareyi ele almış olan Heyet-i Temsiliye, Anadolu’daki mali kaynakları da kontrol altına almıştır. Bu amaç doğrultusunda ya
+- [3] **2025/2026 · Soru 41**: Osmanlı Devleti’nin Sevr Barış Antlaşması’nın imzalanmasını hızlandıran olay aşağıdakilerden hangisidir?
+- [4] **2025/2026 · Soru 46**: Megali İdea’ya göre, Yunanlılar bir gün birleşecek ve Yunan Krallığı “İonya” adı verdikleri devlet, Batı Anadolu’dan Karadeniz’e kadar uzana
+- [5] **2025/2026 · Soru 53**: Doğu Anadolu’da bir Ermenistan kurulması tehlikesine karşı Erzurum’da ------- Cemiyeti kurulmuş, bu Cemiyet Albayrak Gazetesini yayımlayarak
+- [6] **2025/2026 · Soru 57**: Misak-ı Milli ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?
 - [7] **2024/2025 · Soru 18**: bir bağımsızlık bildirisidir. Millî Mücadele’nin nihai hedefidir. İtilaf devletlerine karşı Türk milletinin direneceğinin, boyun eğmeyerek k
 - [8] **2024/2025 · Soru 40**: III. Selim döneminde yeniden yapılanmanın (Nizâm-ı Cedîd) en önemli kurumlarından biri olarak 1795’te Hasköy’de açılmıştır. İmparatorluğun i
 - [9] **2023/2024 · Soru 1**: 10 Ağustos 1920'de imzalanan ------- Antlaşması, şartları dikkate alındığında Türklerin yaşaması için öngörülen topraklarda bağımsız bir dev

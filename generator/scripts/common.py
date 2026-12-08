@@ -83,10 +83,10 @@ class Project:
             sys.exit(f"Not a Personal University project: {self.root} (no university.json). Run new_project.py first.")
         self.uni = load_university(self.root)
         cpath = self.root / "courses.json"
-        self.courses = json.loads(cpath.read_text()) if cpath.exists() else {}
+        self.courses = json.loads(cpath.read_text(encoding="utf-8-sig")) if cpath.exists() else {}
 
     def save_courses(self):
-        (self.root / "courses.json").write_text(json.dumps(self.courses, indent=2, ensure_ascii=False))
+        (self.root / "courses.json").write_text(json.dumps(self.courses, indent=2, ensure_ascii=False), encoding="utf-8")
 
     def uni_for(self, slug: str) -> dict:
         """The university config with this course's own overrides applied (see `course_config`)."""

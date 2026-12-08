@@ -5,7 +5,7 @@ description: "Cumhuriyetin ilanının ardından çok partili siyasi hayata geçi
 course: ataturk-ilkeleri-1
 chapter: 7
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-11-27T08:28:47Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T07:46:18Z }
 notebook: "https://notebooklm.google.com/notebook/436f4e9d-25d4-4441-98f1-ed97d01b9b7f"
 ---
 
@@ -154,8 +154,8 @@ iken “Gazi Paşa’nın bir tarafa çekilmesi koşuluyla kendisine bir saray v
 ### İlgili çıkmış vize soruları
 Metindeki ⟦n⟧ işaretleri bu listeye açılır. Alıntıya tıklayınca çözüm rehberinde soru açılır ve çözümü vurgulanır.
 - [1] **2025/2026 · Soru 3**: Aşağıdakilerden hangisi TBMM’ye karşı çıkarılan isyanlardan biri değildir?
-- [2] **2025/2026 · Soru 13**: Aşağıdakilerden hangisi Takvîm-i Vekâyi'yi doğru şekilde tanımlar?
-- [3] **2025/2026 · Soru 41**: Takvîm-i Vekâyi ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+- [2] **2025/2026 · Soru 14**: Aşağıdakilerden hangisi Takvîm-i Vekâyi'yi doğru şekilde tanımlar?
+- [3] **2025/2026 · Soru 42**: Takvîm-i Vekâyi ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?
 - [4] **2024/2025 · Soru 45**: Takvîm-i Vekâyi ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?
 - [5] **2024/2025 · Soru 57**: Arapça şart kökünden türetilmiş bir kavram olan ------- kelimesi, 19. yüzyılın ikinci yarısından itibaren Osmanlı siyasi hayatında anayasalı
 - [6] **2023/2024 · Soru 53**: 1913'te Türk Yurdu dergisinde neşredilen "Türkleşmek, İslâmlaşmak, Muâsırlaşmak" adlı çalışmanın sahibi olan Türk aydını aşağıdakilerden han

@@ -297,6 +297,8 @@ def related_cites(slug: str, chapter_n: int, past: list[dict], limit: int = 12) 
                         "exam_id": exam.get("exam_id"),
                         "year": exam.get("year") or exam.get("exam_id"),
                         "num": i + 1,
+                        # Kitapçık numarası: çıkarılamayan soru varsa sıradan (num) ayrışır.
+                        "no": q.get("n") or i + 1,
                         "stem": (q.get("stem") or q.get("question") or "").strip()[:140],
                     }
                 )
@@ -375,7 +377,7 @@ def build_notes(slug: str, idx: int, ch: dict, units: dict[int, dict], cites: li
         )
         for j, ct in enumerate(cites, 1):
             stem = re.sub(r"\s+", " ", ct["stem"]).strip()
-            parts.append(f"- [{j}] **{ct['year']} · Soru {ct['num']}**: {stem}")
+            parts.append(f"- [{j}] **{ct['year']} · Soru {ct.get('no') or ct['num']}**: {stem}")
         parts.append("")
 
     text = "\n".join(parts).strip() + "\n"

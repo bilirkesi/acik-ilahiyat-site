@@ -5,7 +5,7 @@ description: Lozan sonrası dönemde Türkiye, barışçı ve millî bir dış p
 course: ataturk-ilkeleri-1
 chapter: 8
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-11-27T08:28:47Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T07:46:18Z }
 notebook: "https://notebooklm.google.com/notebook/436f4e9d-25d4-4441-98f1-ed97d01b9b7f"
 ---
 
@@ -168,8 +168,8 @@ yabancı müdahalesi olmadan her medeni biri gibi… ⟦4⟧ ⟦5⟧ ⟦6⟧
 
 ### İlgili çıkmış vize soruları
 Metindeki ⟦n⟧ işaretleri bu listeye açılır. Alıntıya tıklayınca çözüm rehberinde soru açılır ve çözümü vurgulanır.
-- [1] **2025/2026 · Soru 27**: 10 Ağustos 1920’de Osmanlı Devleti ile İngiltere, Fransa, İtalya, Japonya, Ermenistan, Belçika, Yunanistan, Polonya, Romanya, Sırp-Hırvat-Sl
-- [2] **2025/2026 · Soru 35**: Yunan emperyalizminin amacı olarak bilinen --------, Büyük Yunanistan hedefi anlamına gelmektedir. Amacı, tüm Yunan ırkını bir devlet içinde
+- [1] **2025/2026 · Soru 28**: 10 Ağustos 1920’de Osmanlı Devleti ile İngiltere, Fransa, İtalya, Japonya, Ermenistan, Belçika, Yunanistan, Polonya, Romanya, Sırp-Hırvat-Sl
+- [2] **2025/2026 · Soru 36**: Yunan emperyalizminin amacı olarak bilinen --------, Büyük Yunanistan hedefi anlamına gelmektedir. Amacı, tüm Yunan ırkını bir devlet içinde
 - [3] **2024/2025 · Soru 9**: Sivas’ta Vali Reşit Paşa’nın eşi ------- tarafından kurulan Anadolu Kadınları Müdafaa-i Vatan Cemiyeti, Türk kadınının Millî Mücadele Hareke
 - [4] **2024/2025 · Soru 27**: 9-16 Mayıs 1916'da gerçekleştirilen uzlaşmaya göre, Bağdat-Basra arasındaki Dicle-Fırat nehirleri bölgesinin İngiltere'ye, Beyrut dahil Suri
 - [5] **2024/2025 · Soru 48**: 26 Nisan 1915'te İngiltere, Fransa ve İtalya arasında yapılan, daha çok İtilaf Devletleri safında savaşa giren İtalya'yı memnun etmek için t
