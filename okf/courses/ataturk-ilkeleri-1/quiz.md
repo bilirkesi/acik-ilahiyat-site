@@ -1,18 +1,18 @@
 ---
 type: Quiz
 title: Tarih Testi
-description: Atatürk İlkeleri ve İnkılap Tarihi dersi için 12 soruluk test.
+description: Atatürk İlkeleri ve İnkılap Tarihi dersi için 23 soruluk test.
 course: ataturk-ilkeleri-1
-question_count: 12
+question_count: 23
 pass_mark: 0.7
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T18:22:38Z }
 resource: /courses/ataturk-ilkeleri-1/quiz.md
 ---
 
 # Tarih Testi
 
-Toplam 12 soru. Doğru cevaplar `*` ile işaretli seçeneklerdir; gerekçe ve çözüm seçenek altındadır.
+Toplam 23 soru. Doğru cevaplar `*` ile işaretli seçeneklerdir; gerekçe ve çözüm seçenek altındadır.
 
 ## 1. Osmanlı Devleti'nin 17. ve 18. yüzyıl tarih yazımında geleneksel olarak öne çıkan "gerileme paradigması" yerine, günümüz tarihçiliğinde benimsenen modern yaklaşım aşağıdakilerden hangisidir?
 
@@ -169,3 +169,157 @@ D) Boğazlar bölgesinin yönetiminin Birleşmiş Milletler Güvenlik Konseyi'ne
 **Cevap anahtarı:** A
 
 **Gerekçe (A):** Montrö ile Lozan'da getirilen kısıtlamalar kaldırılmış, Boğazlar Komisyonu lağvedilerek egemenlik hakları ve askeri kontrol tam anlamıyla Türkiye'ye verilmiştir.
+
+## 13. 1865-1876 yılları arasında yönetime karşı muhalefet eden, parlamenter monarşiyi savunan Osmanlı aydınları topluluğuna ne ad verilir?
+
+*İpucu:* Namık Kemal ve Ziya Paşa'nın topluluğu.
+
+A) Yeni Osmanlılar *
+B) Jön Türkler
+C) Tanzimatçılar
+D) Islahatçılar
+E) Münevverler
+
+**Cevap anahtarı:** A
+
+**Gerekçe (A):** 1865-1876 arasında idareye karşı örgütlenen, Muhbir gibi gazetelerle parlamenter monarşiyi savunan aydınlara Yeni Osmanlılar denir.
+
+## 14. Aşağıdakilerden hangisi Birinci Dünya Savaşı'nda Osmanlı ordusunun savaştığı memleket (yurt) cephelerinden biri değildir?
+
+*İpucu:* Müttefiklere yardım için gidilen cepheler hangileri?
+
+A) Galiçya Cephesi *
+B) Kafkas (Doğu) Cephesi
+C) Irak Cephesi
+D) Çanakkale Cephesi
+E) Suriye-Filistin Cephesi
+
+**Cevap anahtarı:** A
+
+**Gerekçe (A):** Galiçya, Makedonya ve Romanya cepheleri müttefiklere yardım için asker gönderilen cephelerdir; yurt cephesi değildir.
+
+## 15. İdeolojiler ve milletler çağında Osmanlı Devleti'nin benimsediği ilk siyasi ideoloji aşağıdakilerden hangisidir?
+
+*İpucu:* Tanzimat'ın eşit vatandaşlık hedefi.
+
+A) Osmanlıcılık *
+B) Türkçülük
+C) İslamcılık
+D) Batıcılık
+E) Adem-i Merkeziyetçilik
+
+**Cevap anahtarı:** A
+
+**Gerekçe (A):** Bütün unsurları eşit Osmanlı vatandaşı olarak bir arada tutmayı amaçlayan Osmanlıcılık devletin ilk siyasi ideolojisidir.
+
+## 16. Mustafa Kemal Paşa'nın 8 Nisan 1923'te Müdafaa-i Hukuk Grubu adına açıkladığı ve Halk Fırkasının temel ilkelerini oluşturan beyanname aşağıdakilerden hangisidir?
+
+*İpucu:* Seçim kararından sonra açıklanan dokuz ilke.
+
+A) Milli Umdeler Beyannamesi (Dokuz Umde) *
+B) Misak-ı İktisadi
+C) Misak-ı Milli
+D) Amasya Genelgesi
+E) Halaskâr Zabitan Beyannamesi
+
+**Cevap anahtarı:** A
+
+**Gerekçe (A):** 1 Nisan 1923 seçim kararının ardından 8 Nisan'da açıklanan dokuz ilke, Milli Umdeler (Dokuz Umde) Beyannamesidir; Halk Fırkasının programının temeli oldu.
+
+## 17. TBMM Hükûmetinin imzaladığı ilk siyasi antlaşma olan, “Türkiye” adının ilk kez geçtiği ve doğu sınırını büyük ölçüde güvenceye alan antlaşma aşağıdakilerden hangisidir?
+
+*İpucu:* 3 Aralık 1920, Ermenistan.
+
+A) Gümrü Antlaşması *
+B) Moskova Antlaşması
+C) Kars Antlaşması
+D) Ankara Antlaşması
+E) Mudanya Mütarekesi
+
+**Cevap anahtarı:** A
+
+**Gerekçe (A):** 3 Aralık 1920'de Ermenistan ile imzalanan Gümrü Antlaşması TBMM'nin ilk siyasi antlaşmasıdır; Ermeniler Türk topraklarındaki taleplerinden vazgeçti ve Sevr'e ilk darbe vuruldu.
+
+## 18. 3 Ekim 1922'de başlayan Mudanya Mütarekesi görüşmelerinde TBMM Hükûmetini kim temsil etmiştir?
+
+*İpucu:* Lozan'a da baş delege olarak giden komutan.
+
+A) Batı Cephesi Komutanı İsmet Paşa *
+B) Vekiller Heyeti Reisi Rauf Bey
+C) Ali Fuat Paşa
+D) Kâzım Karabekir Paşa
+E) Dr. Rıza Nur
+
+**Cevap anahtarı:** A
+
+**Gerekçe (A):** Mudanya'da TBMM Hükûmetini Batı Cephesi Komutanı İsmet Paşa temsil etti; İsmet Paşa daha sonra Lozan'da da baş delegeydi.
+
+## 19. 20 Ocak 1921'de kabul edilen 85 sayılı kanun ve yeni Türk devletinin ilk anayasası aşağıdakilerden hangisidir?
+
+*İpucu:* TBMM anayasasız açılmıştı.
+
+A) Teşkilat-ı Esasiye Kanunu *
+B) Kanun-ı Esasi
+C) Hıyanet-i Vataniye Kanunu
+D) Tevhid-i Tedrisat Kanunu
+E) Takrir-i Sükûn Kanunu
+
+**Cevap anahtarı:** A
+
+**Gerekçe (A):** TBMM 23 Nisan 1920'de bir anayasa temeline sahip değildi; bu boşluğu 20 Ocak 1921'de kabul edilen Teşkilat-ı Esasiye Kanunu doldurdu.
+
+## 20. Ankara Hükûmetinin Lozan Konferansının ikinci döneminde, özellikle Musul meselesinde ABD'nin desteğini almak için yaptığı girişim aşağıdakilerden hangisidir?
+
+*İpucu:* Bir Amerikan demiryolu ve maden imtiyazı.
+
+A) Chester Projesi'nin onaylanması *
+B) Truman Doktrini'ne katılma
+C) Marshall Planı'na başvuru
+D) Montrö Sözleşmesi'nin imzalanması
+E) Kapitülasyonların ABD için sürdürülmesi
+
+**Cevap anahtarı:** A
+
+**Gerekçe (A):** Musul'da ABD desteği için Amerikalı Amiral Chester'ın demiryolu ve maden imtiyazını öngören Chester Projesi TBMM'de onaylandı.
+
+## 21. 23 Aralık 1930'da Asteğmen Mustafa Fehmi Kubilay'ın şehit edildiği olay aşağıdakilerden hangisidir?
+
+*İpucu:* Serbest Cumhuriyet Fırkasının kapanışından hemen sonra, İzmir yakınında.
+
+A) Menemen Olayı *
+B) Şeyh Sait İsyanı
+C) İzmir Suikastı
+D) 31 Mart Vakası
+E) Ağrı İsyanı
+
+**Cevap anahtarı:** A
+
+**Gerekçe (A):** Kubilay 23 Aralık 1930'da Menemen'de silahlı gericilere karşı koyarken şehit edildi; Atatürk bunu Cumhuriyet'e karşı bir suikast olarak niteledi.
+
+## 22. 1930'da Fethi (Okyar) Bey'in Atatürk'ün isteğiyle kurduğu ve aynı yıl kendini fesheden muhalefet partisi aşağıdakilerden hangisidir?
+
+*İpucu:* Çok partili hayata ikinci deneme.
+
+A) Serbest Cumhuriyet Fırkası *
+B) Terakkiperver Cumhuriyet Fırkası
+C) Hürriyet ve İtilaf Fırkası
+D) Demokrat Parti
+E) Halk Fırkası
+
+**Cevap anahtarı:** A
+
+**Gerekçe (A):** Serbest Cumhuriyet Fırkası 12 Ağustos 1930'da Fethi Bey tarafından kuruldu ve Kasım 1930'da kendini feshetti.
+
+## 23. Atatürk'ün savaşı ancak milletin hayatı tehlikeye girdiğinde başvurulacak “son çare” olarak görmesi dış politika ilkelerinden hangisine işaret eder?
+
+*İpucu:* 'Yurtta sulh, cihanda sulh.'
+
+A) Barışçılık *
+B) Bağımsızlık
+C) Millilik
+D) Akılcılık
+E) Gelenekçilik
+
+**Cevap anahtarı:** A
+
+**Gerekçe (A):** Savaşın son çare sayılması Atatürk dönemi dış politikasındaki barışçılık ilkesinin ifadesidir.

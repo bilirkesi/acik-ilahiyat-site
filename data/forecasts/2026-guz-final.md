@@ -1,24 +1,28 @@
 # Güz dönem sonu sınavı (final): sınav öncesi tahmin
 
-Kaydedildi: 2026-12-08T17:41:12Z (commit 12b391c). Bu dosya sınavdan sonra değiştirilmez; `py -3 scripts/exam_forecast.py compare 2026-guz-final` gerçek sorularla bunu ölçer.
+Kaydedildi: 2026-12-08T18:22:38Z (commit fdbcdca). Bu dosya sınavdan sonra değiştirilmez; `py -3 scripts/exam_forecast.py compare 2026-guz-final` gerçek sorularla bunu ölçer.
 
 ## İslam Mezhepleri Tarihi
 
-Kapsam: Ünite 1, 2, 3, 4, 5, 6 · dayanak: 10 oturum, 5 yıl, 102 farklı soru
-En çok soru beklenen üniteler: 5, 3
+Kapsam: Ünite 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 · dayanak: 10 oturum, 5 yıl, 102 farklı soru
+En çok soru beklenen üniteler: 5, 8
 
 | Ünite | Kapsam içi tahmini pay | Geçmişte soru |
 |---|---|---|
-| 1 | %9 | 5 |
-| 2 | %9 | 5 |
-| 3 | %23 | 13 |
-| 4 | %9 | 5 |
-| 5 | %32 | 18 |
-| 6 | %19 | 11 |
+| 1 | %5 | 5 |
+| 2 | %5 | 5 |
+| 3 | %14 | 13 |
+| 4 | %5 | 5 |
+| 5 | %20 | 18 |
+| 6 | %12 | 11 |
+| 7 | %10 | 9 |
+| 8 | %17 | 16 |
+| 9 | %9 | 8 |
+| 10 | %2 | 2 |
 
 Sık çıkan cevaplar (ilk 10): Nusayrîlik (4 yıl); Dürzîlik (3 yıl); Vâsıl b. Atâ (3 yıl); Sırât-ı Müstakîm dergisinin yayın hayatına başlaması (3 yıl); Ehl-i Sünnet (2 yıl); Hint alt kıtasında teşekkül etmiş bir harekettir. (2 yıl); Fazlurrahman (2 yıl); Mehdi olarak kabul edilen imamlar ölmemiştir, belirli bir yerde gizlenmiş ve zamanı gelince mutlaka dönecektir. (2 yıl); Mehdiye inanmanın temel bir inanç esası olup olmadığı meselesi (2 yıl); Takiyye (2 yıl)
 
-Kavramlar (ilk 10): Gadir-i Hum, Kebîre, Adalet (Mu'tezile), Rec'at, Zeydiyye, İhtilaf
+Kavramlar (ilk 10): Mehdi, Nusayrîlik, Dürzîlik, Modernizm, Sırât-ı Müstakîm, Bâbîlik, Gadir-i Hum, Düşkünlük Erkânı, Fazlurrahman, Musahiplik
 
 ## Türk Dili
 

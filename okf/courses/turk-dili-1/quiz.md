@@ -1,18 +1,18 @@
 ---
 type: Quiz
 title: Türkçe Testi
-description: Türk Dili dersi için 15 soruluk test.
+description: Türk Dili dersi için 25 soruluk test.
 course: turk-dili-1
-question_count: 15
+question_count: 25
 pass_mark: 0.7
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T18:22:38Z }
 resource: /courses/turk-dili-1/quiz.md
 ---
 
 # Türkçe Testi
 
-Toplam 15 soru. Doğru cevaplar `*` ile işaretli seçeneklerdir; gerekçe ve çözüm seçenek altındadır.
+Toplam 25 soru. Doğru cevaplar `*` ile işaretli seçeneklerdir; gerekçe ve çözüm seçenek altındadır.
 
 ## 1. Metinlerde vurgulanan görüşe göre, günümüz Türkçesinde yaşanan bozulma ve yetersizliklerin temel nedeni aşağıdakilerden hangisidir?
 
@@ -208,3 +208,143 @@ D) Çince
 **Cevap anahtarı:** A
 
 **Gerekçe (A):** Metne göre Türkçeden en fazla sözcük alan dil Sırpçadır.
+
+## 16. “Sabaha kadar okudu o kitabı kardeşim.” cümlesinin özellikleri aşağıdakilerin hangisinde doğru sıralanmıştır?
+
+*İpucu:* Yüklemi bul: türü ve yeri ne?
+
+A) Basit cümle - fiil cümlesi - devrik cümle *
+B) Basit cümle - isim cümlesi - kurallı cümle
+C) Birleşik cümle - fiil cümlesi - devrik cümle
+D) Basit cümle - fiil cümlesi - kurallı cümle
+E) Sıralı cümle - isim cümlesi - devrik cümle
+
+**Cevap anahtarı:** A
+
+**Gerekçe (A):** Tek yargı bildirdiği için basit, yüklemi çekimli fiil ('okudu') olduğu için fiil, yüklemi sonda olmadığı için devrik cümledir.
+
+## 17. Aşağıdaki cümlelerin hangisinde cümle dışı öge vardır?
+
+*İpucu:* Hitaplar yükleme bağlanmaz.
+
+A) Arkadaşlar, toplantı yarın saat onda başlayacak. *
+B) Toplantı yarın saat onda başlayacak.
+C) Raporları masanın üstüne bıraktım.
+D) Kardeşim bu sabah erkenden yola çıktı.
+E) Bu kitabı sana yarın getiririm.
+
+**Cevap anahtarı:** A
+
+**Gerekçe (A):** 'Arkadaşlar' bir hitaptır; yüklemle ilgili bir görev üstlenmediği için cümle dışı öge sayılır.
+
+## 18. Aşağıdakilerden hangisi devrik ve olumlu bir ad (isim) cümlesidir?
+
+*İpucu:* Yüklem ad soylu mu, sonda mı, olumsuzluk var mı?
+
+A) Çok güzeldi o akşamki konser. *
+B) O akşamki konser çok güzeldi.
+C) Konsere gitmedik o akşam.
+D) O konser hiç de güzel değildi.
+E) Biletleri dün akşam aldık.
+
+**Cevap anahtarı:** A
+
+**Gerekçe (A):** Yüklem 'güzeldi' ad soyludur, cümlenin sonunda değildir ve olumsuzluk taşımaz: devrik, olumlu ad cümlesi.
+
+## 19. Aşağıdaki cümlelerin hangisinde “büyük” sözcüğü ad (isim) görevinde kullanılmıştır?
+
+*İpucu:* Sözcük bir adı niteliyor mu, yoksa adın yerini mi tutuyor?
+
+A) Büyükler bu konuda bize hep örnek oldu. *
+B) Büyük bir evde oturuyorlar.
+C) Bu iş için büyük emek verdi.
+D) Odanın en büyük penceresi bahçeye bakıyor.
+E) Şehrin büyük caddelerinde trafik vardı.
+
+**Cevap anahtarı:** A
+
+**Gerekçe (A):** 'Büyükler' çoğul eki alıp bir varlığı karşılıyor; niteleme yapmadığı için ad görevindedir.
+
+## 20. Aşağıdakilerden hangisi yapı bakımından bağlı cümledir?
+
+*İpucu:* İki bağımsız cümleyi birbirine ne bağlar?
+
+A) Çok çalıştı ama sınavı kazanamadı. *
+B) Kardeşim dün akşam eve geç geldi.
+C) Bu kitabı sana yarın getiririm.
+D) Öğretmen sınıfa girdi mi?
+E) Bahçedeki ağaçlar çiçek açtı.
+
+**Cevap anahtarı:** A
+
+**Gerekçe (A):** İki bağımsız yargı 'ama' bağlacıyla birbirine bağlandığı için bağlı cümledir.
+
+## 21. Bir dilin kendi ağız ve lehçelerinden ölçünlü dile aldığı sözcüklere ne ad verilir?
+
+*İpucu:* Kaynak dilin içinde mi, dışında mı?
+
+A) İç alıntı *
+B) Dış alıntı
+C) Yan alıntı
+D) Yabancı alıntı
+E) Örnekseme
+
+**Cevap anahtarı:** A
+
+**Gerekçe (A):** Ağızlar ölçünlü dile zaman zaman sözcük verir; bir dilin kendi ağız ve lehçelerinden yaptığı bu alıntılara iç alıntı denir.
+
+## 22. Türkiye Türkçesi, Azerice, Gagavuzca ve Türkmence etnik sınıflandırmada hangi grupta yer alır?
+
+*İpucu:* Güneybatı grubunun etnik adı.
+
+A) Oğuz Türkçesi *
+B) Kıpçak Türkçesi
+C) Çağatay Türkçesi
+D) Sibirya Türkçesi
+E) Bulgar Türkçesi
+
+**Cevap anahtarı:** A
+
+**Gerekçe (A):** Bu diller yönlere göre Güneybatı (Batı) grubuna, etnik sınıflandırmada Oğuz Türkçesine girer: Gagavuzca, Türkiye Türkçesi ve Azerice batı, Türkmence doğu kolundadır.
+
+## 23. “öpke > öfke” değişimi aşağıdaki ses olaylarından hangisine örnektir?
+
+*İpucu:* p ile f arasındaki fark ne?
+
+A) Süreklileşme *
+B) Süreksizleşme
+C) Ötümlüleşme
+D) Ünsüz tekleşmesi
+E) Ötümsüzleşme
+
+**Cevap anahtarı:** A
+
+**Gerekçe (A):** Süreksiz 'p' ünsüzü sürekli 'f' ünsüzüne dönüşmüştür: süreklileşme.
+
+## 24. Türk Dil Kurumunun kuruluşuyla başlayan terim çalışmalarında ilk uygulama Atatürk'ün hangi alandaki terimler üzerine yaptığı çalışmadır?
+
+*İpucu:* 'Üçgen', 'açı', 'çap' gibi terimleri düşün.
+
+A) Geometri *
+B) Kimya
+C) Fizik
+D) Coğrafya
+E) Tarih
+
+**Cevap anahtarı:** A
+
+**Gerekçe (A):** Türkçenin bilim dili olarak işlenmesinde ilk uygulama Atatürk'ün geometri terimleri üzerine yaptığı çalışmadır.
+
+## 25. Sosyal medyada Türkçe kullanımında karşılaşılan en temel sorun aşağıdakilerden hangisidir?
+
+*İpucu:* 'slm', 'nbr' gibi yazımlar.
+
+A) Ünlüleri yazmadan yalnızca ünsüzlerle yazışmak *
+B) Ses dosyaları paylaşmak
+C) Görüntü dosyaları paylaşmak
+D) Hızlı haber almak
+E) Müzik dosyaları paylaşmak
+
+**Cevap anahtarı:** A
+
+**Gerekçe (A):** 'Slm', 'nbr' gibi ünlüleri atarak yazma sosyal medyada Türkçenin en temel kullanım sorunudur.

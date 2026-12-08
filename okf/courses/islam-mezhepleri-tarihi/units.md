@@ -5,7 +5,7 @@ description: AÖF İLH207U İslâm Mezhepleri Tarihi ders kitabı, ünite özetl
 course: islam-mezhepleri-tarihi
 unit_count: 10
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T18:22:38Z }
 ---
 
 # İslam Mezhepleri Tarihi Ders Kitabı Üniteleri
@@ -242,6 +242,8 @@ Başka din ve inanışlarla İslâm'ı bağdaştıran, kapalı toplum olarak ya�
 
 *Anahtar kelimeler:* bâtınîlik, tenasüh, hulûl, Hâkim-Biemrillah, Melek Tavus, senkretizm
 
+İlgili bölüm: [7. bölüm](chapters/07-nusayrilik-durzilik-ve-yezidilik.md)
+
 ## Ünite 8: Alevîlik ve Bektaşîlik
 
 Göçebe ve yarı göçebe toplulukların önceki inançlarını İslâm'la bağdaştırdığı, tasavvufî kalıplarda yaşayan yapı.
@@ -273,6 +275,8 @@ Göçebe ve yarı göçebe toplulukların önceki inançlarını İslâm'la bağ
 
 *Anahtar kelimeler:* Hacı Bektaş Veli, Kızılbaş, Babaîler, cem, musahiplik, Hak-Muhammed-Ali
 
+İlgili bölüm: [8. bölüm](chapters/08-alevilik-ve-bektasilik.md)
+
 ## Ünite 9: Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler
 
 Bunalım dönemlerinde öne çıkan kurtarıcı fikri ve bu fikir etrafında doğan Ahmedîlik ile Bâbîlik-Bahâîlik.
@@ -303,6 +307,8 @@ Bunalım dönemlerinde öne çıkan kurtarıcı fikri ve bu fikir etrafında do�
 * Namaz günde üç kez ferdî anma, oruç 19 gün, hac Bâb ve Bahâullah'ın mekânlarını ziyaret.
 
 *Anahtar kelimeler:* mehdi, mesih, Mirza Gulam Ahmed, Bâb, Bahâullah, Şeyhîlik, el-Beyân
+
+İlgili bölüm: [9. bölüm](chapters/09-mehdilik-inanci-ve-gec-donem-mezhepler.md)
 
 ## Ünite 10: Çağdaş İslâmî Akımlar
 
@@ -336,3 +342,5 @@ Bunalım dönemlerinde öne çıkan kurtarıcı fikri ve bu fikir etrafında do�
 * Radikal kanat: sistemi baştan değiştirmeyi hedefler, yer yer tedhiş yöntemlerine başvurur.
 
 *Anahtar kelimeler:* ihya, tecdid, ıslahat, modernizm, Vehhâbîlik, Selefîlik, siyasal İslâm
+
+İlgili bölüm: [10. bölüm](chapters/10-cagdas-islami-akimlar.md)

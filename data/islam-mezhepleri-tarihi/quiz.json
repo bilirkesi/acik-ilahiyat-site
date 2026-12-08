@@ -408,6 +408,390 @@
       ],
       "hint": "Hicri 4. asırda Şiiliğin teşekkülü ile Sünni kelamcıların yazmaya başladığı temel eserleri ve 73 fırka hadisi çerçevesini hatırlayınız.",
       "type": "multiple_choice"
+    },
+    {
+      "question": "Nusayrîliğin temel akidesi olan şehadette Hz. Ali, Hz. Muhammed ve Selmân-ı Fârisî sırasıyla hangi sıfatlarla anılır?",
+      "hint": "Mânâ-isim-bâb üçlüsünü hatırla.",
+      "type": "multiple_choice",
+      "answerOptions": [
+        {
+          "text": "İlah - hicâb - bâb",
+          "isCorrect": true,
+          "rationale": "Nusayrîler 'Ali'den başka ilah, Muhammed'den başka hicâb, Selmân-ı Fârisî'den başka bâb yoktur' diye şehadet eder."
+        },
+        {
+          "text": "İmam - nebi - sefir",
+          "isCorrect": false,
+          "rationale": "Bu, Şiî imamet ve gaybet kavramlarıdır; Nusayrî akidesi değildir."
+        },
+        {
+          "text": "Emr - hudûd - dâî",
+          "isCorrect": false,
+          "rationale": "Emr ve hudûd Dürzîliğin inanç esaslarındaki kavramlardır."
+        },
+        {
+          "text": "Velî - nebi - mürşid",
+          "isCorrect": false,
+          "rationale": "Hak-Muhammed-Ali üçlüsü Alevîlik-Bektaşîlikte velayet, nübüvvet ve uluhiyet olarak geçer."
+        },
+        {
+          "text": "Mehdi - mesih - nebi",
+          "isCorrect": false,
+          "rationale": "Bunlar Mirza Gulam Ahmed'in kendisi için ileri sürdüğü sıfatlardır."
+        }
+      ]
+    },
+    {
+      "question": "Fâtımî halifesi Hâkim-Biemrillah'ın ilah olduğunu ileri süren fırka ile kurucusu aşağıdakilerin hangisinde birlikte ve doğru verilmiştir?",
+      "hint": "Hâkim'in veziri kimdi?",
+      "type": "multiple_choice",
+      "answerOptions": [
+        {
+          "text": "Nusayrîlik - Muhammed b. Nusayr",
+          "isCorrect": false,
+          "rationale": "Nusayrîlik Hz. Ali'ye uluhiyet nispet eder."
+        },
+        {
+          "text": "Dürzîlik - Hamza b. Ali",
+          "isCorrect": true,
+          "rationale": "Dürzîliği Hâkim-Biemrillah'ın veziri Hamza b. Ali kurmuştur; ad, Neştekin ed-Derezî'den gelir."
+        },
+        {
+          "text": "Yezidîlik - Şeyh Adî",
+          "isCorrect": false,
+          "rationale": "Yezidîlikte ilâhî özellik Melek Tâvus'a verilir."
+        },
+        {
+          "text": "İsmâiliyye - Ubeydullah el-Mehdî",
+          "isCorrect": false,
+          "rationale": "Ubeydullah Fâtımî devletinin kurucusudur, Hâkim'i ilah sayan fırkanın değil."
+        },
+        {
+          "text": "Bâbîlik - Mirza Ali Muhammed",
+          "isCorrect": false,
+          "rationale": "Bâbîlik 19. yüzyıl İran'ında doğmuştur."
+        }
+      ]
+    },
+    {
+      "question": "Aşağıdakilerden hangisi Yezidîliğin bayramlarından biri değildir?",
+      "hint": "Ali'nin imam tayin edildiğine inanılan gün hangi fırkada kutlanır?",
+      "type": "multiple_choice",
+      "answerOptions": [
+        {
+          "text": "Sarsaliya bayramı",
+          "isCorrect": false,
+          "rationale": "Yezidî bayramıdır."
+        },
+        {
+          "text": "Cemâî bayramı",
+          "isCorrect": false,
+          "rationale": "Yezidî bayramıdır."
+        },
+        {
+          "text": "Gadîr bayramı",
+          "isCorrect": true,
+          "rationale": "Gadîr bayramı Nusayrîlerin bayramıdır; diğerleri Yezidîlikte kutlanır."
+        },
+        {
+          "text": "Bülende bayramı",
+          "isCorrect": false,
+          "rationale": "Yezidî bayramıdır."
+        },
+        {
+          "text": "Yezid bayramı",
+          "isCorrect": false,
+          "rationale": "Yezidî bayramıdır."
+        }
+      ]
+    },
+    {
+      "question": "Alevîlik ve Bektaşîliğin bir mezhep sayılmamasının temel sebebi aşağıdakilerden hangisidir?",
+      "hint": "Mezhep nasıl doğar?",
+      "type": "multiple_choice",
+      "answerOptions": [
+        {
+          "text": "Yazılı kaynaklarının hiç bulunmaması",
+          "isCorrect": false,
+          "rationale": "Velâyetnâme, erkânnâme, buyruk ve deyişler yazılı kaynaklarıdır."
+        },
+        {
+          "text": "Cem toplantılarının erkânın esası olması",
+          "isCorrect": false,
+          "rationale": "Bu bir özelliktir, mezhep sayılmamanın sebebi değildir."
+        },
+        {
+          "text": "İtikadi ya da fıkhi ihtilaflara bağlı olarak ortaya çıkmaması",
+          "isCorrect": true,
+          "rationale": "Alevîlik ve Bektaşîlik itikadi ya da fıkhi ihtilaflara bağlı doğmadığı için mezhep değildir; teolojik ya da fıkhi metodolojisi yoktur."
+        },
+        {
+          "text": "Sözel kültüre dayanması",
+          "isCorrect": false,
+          "rationale": "Sözel kültür bir özelliktir, temel sebep değildir."
+        },
+        {
+          "text": "Dört kapı kırk makamın bilinmesinin gerekmesi",
+          "isCorrect": false,
+          "rationale": "Bu insan-ı kâmil olmanın yoludur."
+        }
+      ]
+    },
+    {
+      "question": "Alevîlikte evli iki çiftin birbiriyle yol kardeşliği kurduğu erkân aşağıdakilerden hangisidir?",
+      "hint": "Yol kardeşliği.",
+      "type": "multiple_choice",
+      "answerOptions": [
+        {
+          "text": "Görgü",
+          "isCorrect": false,
+          "rationale": "Görgü, canların yılda bir kez sorgulanıp aklanmasıdır."
+        },
+        {
+          "text": "Düşkünlük",
+          "isCorrect": false,
+          "rationale": "Düşkünlük, suç işleyenin toplum dışına itilmesidir."
+        },
+        {
+          "text": "Musahiplik",
+          "isCorrect": true,
+          "rationale": "Musahiplik, evli iki çiftin yol kardeşliği kurarak yol mensubu olmasını sağlayan erkândır."
+        },
+        {
+          "text": "Dârdan indirme",
+          "isCorrect": false,
+          "rationale": "Dârdan indirme, ölen için helallik almadır."
+        },
+        {
+          "text": "İkrar",
+          "isCorrect": false,
+          "rationale": "İkrar, yola giriş erkânıdır."
+        }
+      ]
+    },
+    {
+      "question": "Safeviyye tarikatı mensuplarına 'Kızılbaş' denmesinin sebebi aşağıdakilerden hangisidir?",
+      "hint": "Ad başlığın renginden gelir.",
+      "type": "multiple_choice",
+      "answerOptions": [
+        {
+          "text": "Osmanlı'ya karşı Safevîleri desteklemeleri",
+          "isCorrect": false,
+          "rationale": "Siyasi tavırdır, adın sebebi değildir."
+        },
+        {
+          "text": "On İki İmam'ı temsil eden on iki dilimli kırmızı börk giymeleri",
+          "isCorrect": true,
+          "rationale": "Kızılbaş adı, On İki İmam'ı temsil eden on iki dilimli kırmızı börkten gelir."
+        },
+        {
+          "text": "Anadolu ve İran'da faaliyet göstermeleri",
+          "isCorrect": false,
+          "rationale": "Coğrafya adın kaynağı değildir."
+        },
+        {
+          "text": "İmâmiyye öğretilerini benimsemeleri",
+          "isCorrect": false,
+          "rationale": "Ad, giydikleri başlıktan gelir."
+        },
+        {
+          "text": "Tarikatın siyasileşmesi",
+          "isCorrect": false,
+          "rationale": "Siyasileşme adın sebebi değildir."
+        }
+      ]
+    },
+    {
+      "question": "Şiî mehdi tasavvurlarındaki ortak nokta aşağıdakilerden hangisidir?",
+      "hint": "Gaybet fikrini düşün.",
+      "type": "multiple_choice",
+      "answerOptions": [
+        {
+          "text": "Mehdinin Şam'daki beyaz minareye ineceği",
+          "isCorrect": false,
+          "rationale": "Bu, hadis rivayetlerinde Hz. İsa için anlatılır."
+        },
+        {
+          "text": "Mehdinin adının Muhammed b. Abdullah olacağı",
+          "isCorrect": false,
+          "rationale": "Bu, bazı Sünnî rivayetlerdeki nitelemedir."
+        },
+        {
+          "text": "Mehdi kabul edilen imamların ölmediği, gizlendiği ve zamanı gelince döneceği",
+          "isCorrect": true,
+          "rationale": "Şiî çevrelerdeki ortak düşünce, mehdi sayılan imamın ölmediği, gizlendiği ve mutlaka döneceğidir."
+        },
+        {
+          "text": "Mehdinin yeryüzünde kırk yıl kalacağı",
+          "isCorrect": false,
+          "rationale": "Ortak nokta bu değildir."
+        },
+        {
+          "text": "Mehdinin her zaman on ikinci imam olduğu",
+          "isCorrect": false,
+          "rationale": "Keysâniyye, Zeydiyye ve İsmâiliyye farklı kişileri mehdi saymıştır."
+        }
+      ]
+    },
+    {
+      "question": "Bâbîlik hakkında aşağıdakilerden hangisi yanlıştır?",
+      "hint": "Hint alt kıtasında doğan hareket hangisiydi?",
+      "type": "multiple_choice",
+      "answerOptions": [
+        {
+          "text": "Kurucusu Şirazlı Mirza Ali Muhammed'dir.",
+          "isCorrect": false,
+          "rationale": "Doğrudur."
+        },
+        {
+          "text": "Arka planında Şeyhîlik vardır.",
+          "isCorrect": false,
+          "rationale": "Doğrudur."
+        },
+        {
+          "text": "Hint alt kıtasında doğmuştur.",
+          "isCorrect": true,
+          "rationale": "Bâbîlik İran'da doğmuştur; Hint alt kıtasında doğan Ahmedîliktir."
+        },
+        {
+          "text": "19. yüzyıl İran'ında gelişmiştir.",
+          "isCorrect": false,
+          "rationale": "Doğrudur."
+        },
+        {
+          "text": "Şiî İslam anlayışı merkezinde gelişmiştir.",
+          "isCorrect": false,
+          "rationale": "Doğrudur."
+        }
+      ]
+    },
+    {
+      "question": "Ahmedîlerin Lahor ve Kâdiyân kollarına ayrılmasının temel sebebi aşağıdakilerden hangisidir?",
+      "hint": "Kurucunun en tartışmalı iddiası.",
+      "type": "multiple_choice",
+      "answerOptions": [
+        {
+          "text": "Gulam Ahmed'in nebîlik iddiası hakkındaki görüşler",
+          "isCorrect": true,
+          "rationale": "Lahor ve Kâdiyân ayrılığı, Mirza Gulam Ahmed'in nebîlik iddiasının nasıl anlaşılacağı üzerinedir."
+        },
+        {
+          "text": "Silahla cihat hakkındaki görüşler",
+          "isCorrect": false,
+          "rationale": "Silahla cihadın devrinin bittiği hareketin ortak görüşüdür."
+        },
+        {
+          "text": "İman tanımındaki farklılıklar",
+          "isCorrect": false,
+          "rationale": "Ayrılığın sebebi bu değildir."
+        },
+        {
+          "text": "Müceddidlik iddiası",
+          "isCorrect": false,
+          "rationale": "Ayrılık nebîlik iddiası üzerinedir."
+        },
+        {
+          "text": "İctihada yaklaşım",
+          "isCorrect": false,
+          "rationale": "Ayrılığın sebebi bu değildir."
+        }
+      ]
+    },
+    {
+      "question": "Osmanlı'da bir fikir akımı olarak İslamcılığın başlangıcı hangi olayla başlatılır?",
+      "hint": "Bir dergi.",
+      "type": "multiple_choice",
+      "answerOptions": [
+        {
+          "text": "Tanzimat'ın ilanı",
+          "isCorrect": false,
+          "rationale": "İslamcılığın başlangıcı sayılmaz."
+        },
+        {
+          "text": "93 Harbi",
+          "isCorrect": false,
+          "rationale": "İslamcılığın başlangıcı sayılmaz."
+        },
+        {
+          "text": "Sırât-ı Müstakîm dergisinin yayın hayatına başlaması",
+          "isCorrect": true,
+          "rationale": "Osmanlı'da İslamcılık akımı Sırât-ı Müstakîm dergisinin yayına başlamasıyla başlatılır."
+        },
+        {
+          "text": "31 Mart Vak'ası",
+          "isCorrect": false,
+          "rationale": "İslamcılığın başlangıcı sayılmaz."
+        },
+        {
+          "text": "II. Abdülhamid'in tahttan indirilmesi",
+          "isCorrect": false,
+          "rationale": "İslamcılığın başlangıcı sayılmaz."
+        }
+      ]
+    },
+    {
+      "question": "Aşağıdakilerden hangisi İslam modernizmine ait düşüncelerden biri değildir?",
+      "hint": "Geleneğe bağlı olanı bul.",
+      "type": "multiple_choice",
+      "answerOptions": [
+        {
+          "text": "Ayetlerin tekil hükümleri tarihseldir.",
+          "isCorrect": false,
+          "rationale": "Modernist bir düşüncedir."
+        },
+        {
+          "text": "Sahabenin icmaı delil kabul edilmelidir.",
+          "isCorrect": true,
+          "rationale": "Sahabe icmaını delil saymak geleneksel usulün görüşüdür; diğerleri modernist fikirlerdir."
+        },
+        {
+          "text": "Çağa uygun hükümler Kur'an temelli üretilmelidir.",
+          "isCorrect": false,
+          "rationale": "Modernist bir düşüncedir."
+        },
+        {
+          "text": "Dinî rivayetler tabiata arz edilmelidir.",
+          "isCorrect": false,
+          "rationale": "Modernist bir düşüncedir."
+        },
+        {
+          "text": "Kur'an herkesin anlayabileceği kolaylıktadır.",
+          "isCorrect": false,
+          "rationale": "Modernist bir düşüncedir."
+        }
+      ]
+    },
+    {
+      "question": "İttihad-ı İslam'ın din bağı, hac ve hilafet olmak üzere üç dayanağı olduğunu söyleyen isim aşağıdakilerden hangisidir?",
+      "hint": "Panislamizmin öncüsü.",
+      "type": "multiple_choice",
+      "answerOptions": [
+        {
+          "text": "Seyyid Ahmed Han",
+          "isCorrect": false,
+          "rationale": "Batı kültürüne ısınmayı savunan Aligarh'ın kurucusudur."
+        },
+        {
+          "text": "Cemaleddin Afgani",
+          "isCorrect": true,
+          "rationale": "Afgani, İttihad-ı İslam'ın dayanaklarını din bağı, hac ve hilafet olarak görmüştür."
+        },
+        {
+          "text": "Hasan el-Bennâ",
+          "isCorrect": false,
+          "rationale": "İhvân-ı Müslimîn'in kurucusudur."
+        },
+        {
+          "text": "Fazlurrahman",
+          "isCorrect": false,
+          "rationale": "Tarihselci modernizmin öncüsüdür."
+        },
+        {
+          "text": "Muhammed İlyas Kandehlevî",
+          "isCorrect": false,
+          "rationale": "Cemaat-i Tebliğ'in kurucusudur."
+        }
+      ]
     }
   ]
 }

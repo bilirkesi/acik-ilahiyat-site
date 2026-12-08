@@ -611,6 +611,7 @@
         examId: ct.exam_id || ct.examId,
         year: ct.year,
         num: ct.num,
+        no: ct.no,
         stem: ct.stem || "",
       }));
     }
@@ -665,7 +666,7 @@
       return `<li class="cite-item"><a class="cite-link" href="${href}" title="${esc(ct.stem)}"><sup class="cite-num">[${j + 1}]</sup> <span class="cite-year">${esc(ct.year)}</span> · Soru ${ct.no || ct.num}<span class="cite-stem">${esc(short)}</span></a></li>`;
     }).join("");
     return `<section class="cite-block">
-      <h2>Çıkmış vize alıntıları</h2>
+      <h2>Çıkmış ${cites.some((ct) => /-final-/.test(ct.examId || "")) ? "sınav" : "vize"} alıntıları</h2>
       <p class="muted" style="margin-top:-.3rem">Notlar içindeki <sup>[n]</sup> işaretleri bu listeye açılır. Alıntıya tıklayın; çözüm rehberinde soru açılır ve çözümü vurgulanır.</p>
       <ol class="cite-list">${items}</ol>
     </section>`;

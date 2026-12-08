@@ -327,6 +327,358 @@
       ],
       "hint": "Lozan'da Türkiye'nin hükümranlık haklarını sınırlayan uluslararası komisyonun akıbetini değerlendiriniz.",
       "type": "multiple_choice"
+    },
+    {
+      "question": "1865-1876 yılları arasında yönetime karşı muhalefet eden, parlamenter monarşiyi savunan Osmanlı aydınları topluluğuna ne ad verilir?",
+      "hint": "Namık Kemal ve Ziya Paşa'nın topluluğu.",
+      "type": "multiple_choice",
+      "answerOptions": [
+        {
+          "text": "Yeni Osmanlılar",
+          "isCorrect": true,
+          "rationale": "1865-1876 arasında idareye karşı örgütlenen, Muhbir gibi gazetelerle parlamenter monarşiyi savunan aydınlara Yeni Osmanlılar denir."
+        },
+        {
+          "text": "Jön Türkler",
+          "isCorrect": false,
+          "rationale": "Bu ad genellikle II. Abdülhamid dönemi muhaliflerini ve İttihatçıları anlatır."
+        },
+        {
+          "text": "Tanzimatçılar",
+          "isCorrect": false,
+          "rationale": "Tanzimat'ı yürüten devlet adamlarıdır, muhalif bir topluluk değildir."
+        },
+        {
+          "text": "Islahatçılar",
+          "isCorrect": false,
+          "rationale": "Belirli bir topluluğun adı değildir."
+        },
+        {
+          "text": "Münevverler",
+          "isCorrect": false,
+          "rationale": "Genel olarak aydınlar demektir."
+        }
+      ]
+    },
+    {
+      "question": "Aşağıdakilerden hangisi Birinci Dünya Savaşı'nda Osmanlı ordusunun savaştığı memleket (yurt) cephelerinden biri değildir?",
+      "hint": "Müttefiklere yardım için gidilen cepheler hangileri?",
+      "type": "multiple_choice",
+      "answerOptions": [
+        {
+          "text": "Galiçya Cephesi",
+          "isCorrect": true,
+          "rationale": "Galiçya, Makedonya ve Romanya cepheleri müttefiklere yardım için asker gönderilen cephelerdir; yurt cephesi değildir."
+        },
+        {
+          "text": "Kafkas (Doğu) Cephesi",
+          "isCorrect": false,
+          "rationale": "Rusya'ya karşı savaşılan yurt cephesidir."
+        },
+        {
+          "text": "Irak Cephesi",
+          "isCorrect": false,
+          "rationale": "İngilizlere karşı savaşılan yurt cephesidir."
+        },
+        {
+          "text": "Çanakkale Cephesi",
+          "isCorrect": false,
+          "rationale": "İtilaf donanmasına ve çıkarmalarına karşı savaşılan yurt cephesidir."
+        },
+        {
+          "text": "Suriye-Filistin Cephesi",
+          "isCorrect": false,
+          "rationale": "İngilizlere karşı savaşılan yurt cephesidir."
+        }
+      ]
+    },
+    {
+      "question": "İdeolojiler ve milletler çağında Osmanlı Devleti'nin benimsediği ilk siyasi ideoloji aşağıdakilerden hangisidir?",
+      "hint": "Tanzimat'ın eşit vatandaşlık hedefi.",
+      "type": "multiple_choice",
+      "answerOptions": [
+        {
+          "text": "Osmanlıcılık",
+          "isCorrect": true,
+          "rationale": "Bütün unsurları eşit Osmanlı vatandaşı olarak bir arada tutmayı amaçlayan Osmanlıcılık devletin ilk siyasi ideolojisidir."
+        },
+        {
+          "text": "Türkçülük",
+          "isCorrect": false,
+          "rationale": "Balkan Savaşları sonrasında öne çıkan son akımdır."
+        },
+        {
+          "text": "İslamcılık",
+          "isCorrect": false,
+          "rationale": "Osmanlıcılığın Balkanlarda başarısızlığından sonra II. Abdülhamid döneminde öne çıkar."
+        },
+        {
+          "text": "Batıcılık",
+          "isCorrect": false,
+          "rationale": "Bir kurtuluş fikri olarak ortaya atılmış, ilk resmi ideoloji olmamıştır."
+        },
+        {
+          "text": "Adem-i Merkeziyetçilik",
+          "isCorrect": false,
+          "rationale": "Prens Sabahattin'in yönetim görüşüdür, bir devlet ideolojisi değildir."
+        }
+      ]
+    },
+    {
+      "question": "Mustafa Kemal Paşa'nın 8 Nisan 1923'te Müdafaa-i Hukuk Grubu adına açıkladığı ve Halk Fırkasının temel ilkelerini oluşturan beyanname aşağıdakilerden hangisidir?",
+      "hint": "Seçim kararından sonra açıklanan dokuz ilke.",
+      "type": "multiple_choice",
+      "answerOptions": [
+        {
+          "text": "Milli Umdeler Beyannamesi (Dokuz Umde)",
+          "isCorrect": true,
+          "rationale": "1 Nisan 1923 seçim kararının ardından 8 Nisan'da açıklanan dokuz ilke, Milli Umdeler (Dokuz Umde) Beyannamesidir; Halk Fırkasının programının temeli oldu."
+        },
+        {
+          "text": "Misak-ı İktisadi",
+          "isCorrect": false,
+          "rationale": "İzmir İktisat Kongresinde kabul edilen ekonomik ilkelerdir."
+        },
+        {
+          "text": "Misak-ı Milli",
+          "isCorrect": false,
+          "rationale": "1920'de son Osmanlı Mebusan Meclisinin kabul ettiği millî andtır."
+        },
+        {
+          "text": "Amasya Genelgesi",
+          "isCorrect": false,
+          "rationale": "1919'da yayımlanan Millî Mücadele genelgesidir."
+        },
+        {
+          "text": "Halaskâr Zabitan Beyannamesi",
+          "isCorrect": false,
+          "rationale": "1912'de İttihatçılara karşı çıkan subayların bildirisidir."
+        }
+      ]
+    },
+    {
+      "question": "TBMM Hükûmetinin imzaladığı ilk siyasi antlaşma olan, “Türkiye” adının ilk kez geçtiği ve doğu sınırını büyük ölçüde güvenceye alan antlaşma aşağıdakilerden hangisidir?",
+      "hint": "3 Aralık 1920, Ermenistan.",
+      "type": "multiple_choice",
+      "answerOptions": [
+        {
+          "text": "Gümrü Antlaşması",
+          "isCorrect": true,
+          "rationale": "3 Aralık 1920'de Ermenistan ile imzalanan Gümrü Antlaşması TBMM'nin ilk siyasi antlaşmasıdır; Ermeniler Türk topraklarındaki taleplerinden vazgeçti ve Sevr'e ilk darbe vuruldu."
+        },
+        {
+          "text": "Moskova Antlaşması",
+          "isCorrect": false,
+          "rationale": "1921'de Sovyet Rusya ile imzalanmıştır; ilk antlaşma değildir."
+        },
+        {
+          "text": "Kars Antlaşması",
+          "isCorrect": false,
+          "rationale": "1921'de Kafkas cumhuriyetleriyle imzalanmıştır."
+        },
+        {
+          "text": "Ankara Antlaşması",
+          "isCorrect": false,
+          "rationale": "1921'de Fransa ile imzalanmıştır."
+        },
+        {
+          "text": "Mudanya Mütarekesi",
+          "isCorrect": false,
+          "rationale": "1922'de imzalanan bir ateşkestir."
+        }
+      ]
+    },
+    {
+      "question": "3 Ekim 1922'de başlayan Mudanya Mütarekesi görüşmelerinde TBMM Hükûmetini kim temsil etmiştir?",
+      "hint": "Lozan'a da baş delege olarak giden komutan.",
+      "type": "multiple_choice",
+      "answerOptions": [
+        {
+          "text": "Batı Cephesi Komutanı İsmet Paşa",
+          "isCorrect": true,
+          "rationale": "Mudanya'da TBMM Hükûmetini Batı Cephesi Komutanı İsmet Paşa temsil etti; İsmet Paşa daha sonra Lozan'da da baş delegeydi."
+        },
+        {
+          "text": "Vekiller Heyeti Reisi Rauf Bey",
+          "isCorrect": false,
+          "rationale": "Mudanya'da TBMM'yi temsil eden o değildir."
+        },
+        {
+          "text": "Ali Fuat Paşa",
+          "isCorrect": false,
+          "rationale": "Mudanya'da TBMM'nin temsilcisi değildir."
+        },
+        {
+          "text": "Kâzım Karabekir Paşa",
+          "isCorrect": false,
+          "rationale": "Doğu Cephesi komutanıdır."
+        },
+        {
+          "text": "Dr. Rıza Nur",
+          "isCorrect": false,
+          "rationale": "Lozan'da ikinci delegedir."
+        }
+      ]
+    },
+    {
+      "question": "20 Ocak 1921'de kabul edilen 85 sayılı kanun ve yeni Türk devletinin ilk anayasası aşağıdakilerden hangisidir?",
+      "hint": "TBMM anayasasız açılmıştı.",
+      "type": "multiple_choice",
+      "answerOptions": [
+        {
+          "text": "Teşkilat-ı Esasiye Kanunu",
+          "isCorrect": true,
+          "rationale": "TBMM 23 Nisan 1920'de bir anayasa temeline sahip değildi; bu boşluğu 20 Ocak 1921'de kabul edilen Teşkilat-ı Esasiye Kanunu doldurdu."
+        },
+        {
+          "text": "Kanun-ı Esasi",
+          "isCorrect": false,
+          "rationale": "1876'da ilan edilen Osmanlı anayasasıdır."
+        },
+        {
+          "text": "Hıyanet-i Vataniye Kanunu",
+          "isCorrect": false,
+          "rationale": "Nisan 1920'de çıkarılan, Millî Mücadele'ye karşı olanları cezalandıran kanundur."
+        },
+        {
+          "text": "Tevhid-i Tedrisat Kanunu",
+          "isCorrect": false,
+          "rationale": "1924'te öğretimi birleştiren kanundur."
+        },
+        {
+          "text": "Takrir-i Sükûn Kanunu",
+          "isCorrect": false,
+          "rationale": "1925'te Şeyh Sait İsyanı üzerine çıkarılmıştır."
+        }
+      ]
+    },
+    {
+      "question": "Ankara Hükûmetinin Lozan Konferansının ikinci döneminde, özellikle Musul meselesinde ABD'nin desteğini almak için yaptığı girişim aşağıdakilerden hangisidir?",
+      "hint": "Bir Amerikan demiryolu ve maden imtiyazı.",
+      "type": "multiple_choice",
+      "answerOptions": [
+        {
+          "text": "Chester Projesi'nin onaylanması",
+          "isCorrect": true,
+          "rationale": "Musul'da ABD desteği için Amerikalı Amiral Chester'ın demiryolu ve maden imtiyazını öngören Chester Projesi TBMM'de onaylandı."
+        },
+        {
+          "text": "Truman Doktrini'ne katılma",
+          "isCorrect": false,
+          "rationale": "1947'de, Atatürk döneminden sonradır."
+        },
+        {
+          "text": "Marshall Planı'na başvuru",
+          "isCorrect": false,
+          "rationale": "1948'de, Atatürk döneminden sonradır."
+        },
+        {
+          "text": "Montrö Sözleşmesi'nin imzalanması",
+          "isCorrect": false,
+          "rationale": "1936'da Boğazlarla ilgili imzalanmıştır."
+        },
+        {
+          "text": "Kapitülasyonların ABD için sürdürülmesi",
+          "isCorrect": false,
+          "rationale": "Lozan'da kapitülasyonlar bütünüyle kaldırılmıştır."
+        }
+      ]
+    },
+    {
+      "question": "23 Aralık 1930'da Asteğmen Mustafa Fehmi Kubilay'ın şehit edildiği olay aşağıdakilerden hangisidir?",
+      "hint": "Serbest Cumhuriyet Fırkasının kapanışından hemen sonra, İzmir yakınında.",
+      "type": "multiple_choice",
+      "answerOptions": [
+        {
+          "text": "Menemen Olayı",
+          "isCorrect": true,
+          "rationale": "Kubilay 23 Aralık 1930'da Menemen'de silahlı gericilere karşı koyarken şehit edildi; Atatürk bunu Cumhuriyet'e karşı bir suikast olarak niteledi."
+        },
+        {
+          "text": "Şeyh Sait İsyanı",
+          "isCorrect": false,
+          "rationale": "1925'te Doğu Anadolu'da çıkan isyandır."
+        },
+        {
+          "text": "İzmir Suikastı",
+          "isCorrect": false,
+          "rationale": "1926'da Mustafa Kemal'e karşı hazırlanan suikast girişimidir."
+        },
+        {
+          "text": "31 Mart Vakası",
+          "isCorrect": false,
+          "rationale": "1909'da İstanbul'da çıkan ayaklanmadır."
+        },
+        {
+          "text": "Ağrı İsyanı",
+          "isCorrect": false,
+          "rationale": "1926-1930 arasında Ağrı Dağı çevresinde çıkan isyandır."
+        }
+      ]
+    },
+    {
+      "question": "1930'da Fethi (Okyar) Bey'in Atatürk'ün isteğiyle kurduğu ve aynı yıl kendini fesheden muhalefet partisi aşağıdakilerden hangisidir?",
+      "hint": "Çok partili hayata ikinci deneme.",
+      "type": "multiple_choice",
+      "answerOptions": [
+        {
+          "text": "Serbest Cumhuriyet Fırkası",
+          "isCorrect": true,
+          "rationale": "Serbest Cumhuriyet Fırkası 12 Ağustos 1930'da Fethi Bey tarafından kuruldu ve Kasım 1930'da kendini feshetti."
+        },
+        {
+          "text": "Terakkiperver Cumhuriyet Fırkası",
+          "isCorrect": false,
+          "rationale": "1924'te kurulmuş, 1925'te Şeyh Sait İsyanı gerekçesiyle kapatılmıştır."
+        },
+        {
+          "text": "Hürriyet ve İtilaf Fırkası",
+          "isCorrect": false,
+          "rationale": "1911'de İttihat ve Terakki'ye karşı kurulan Osmanlı dönemi partisidir."
+        },
+        {
+          "text": "Demokrat Parti",
+          "isCorrect": false,
+          "rationale": "1946'da kurulmuştur."
+        },
+        {
+          "text": "Halk Fırkası",
+          "isCorrect": false,
+          "rationale": "1923'te Mustafa Kemal'in kurduğu iktidar partisidir."
+        }
+      ]
+    },
+    {
+      "question": "Atatürk'ün savaşı ancak milletin hayatı tehlikeye girdiğinde başvurulacak “son çare” olarak görmesi dış politika ilkelerinden hangisine işaret eder?",
+      "hint": "'Yurtta sulh, cihanda sulh.'",
+      "type": "multiple_choice",
+      "answerOptions": [
+        {
+          "text": "Barışçılık",
+          "isCorrect": true,
+          "rationale": "Savaşın son çare sayılması Atatürk dönemi dış politikasındaki barışçılık ilkesinin ifadesidir."
+        },
+        {
+          "text": "Bağımsızlık",
+          "isCorrect": false,
+          "rationale": "Tam bağımsızlık, egemenlik haklarından ödün vermemektir."
+        },
+        {
+          "text": "Millilik",
+          "isCorrect": false,
+          "rationale": "Dış politikada millî çıkarların esas alınmasıdır."
+        },
+        {
+          "text": "Akılcılık",
+          "isCorrect": false,
+          "rationale": "Gerçekçi ve hesaplı hareket etmektir."
+        },
+        {
+          "text": "Gelenekçilik",
+          "isCorrect": false,
+          "rationale": "Atatürk dönemi dış politika ilkelerinden biri değildir."
+        }
+      ]
     }
   ]
 }

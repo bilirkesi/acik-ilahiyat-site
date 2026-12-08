@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T18:22:38Z }
 resource: /courses/islam-mezhepleri-tarihi/exams/past/20232024-guz-final-a.md
 ---
 
@@ -162,6 +162,8 @@ E) Ca’fer es-Sâdık *
 
 *Ünite:* Nusayrîlik, Dürzîlik, Yezidîlik
 
+*İlgili bölümler:* 7. bölüm (Nusayrîlik, Dürzîlik ve Yezidîlik)
+
 *Anahtar kelimeler:* Nusayrîlikte, Peygamber’in Hz, Ali’yi
 
 **Cevap anahtarı:** B) Ğadîr bayramı
@@ -172,7 +174,7 @@ C) Firâş bayramı
 D) Nevruz bayramı
 E) Mihricân bayramı
 
-**Çözüm:** Doğru cevap B) Ğadîr bayramı; konu ünitesi Nusayrîlik, Dürzîlik, Yezidîlik.
+**Çözüm:** Doğru cevap B) Ğadîr bayramı; konu ünitesi Nusayrîlik, Dürzîlik, Yezidîlik; ilgili ders bölümleri 7. bölüm.
 
 ## 10. Dönem Sonu Sınavı Temel karakteristiği bakımından Hz. Ali’ye bir çeşit ulûhiyet nispet eden fırka İslam’ın temel inançları ve ibadetleri konusunda batınî yorumlarla kendine has inanç ve anlayışlar geliştirmiştir. Diğer batınî yapılar gibi bağdaştırmacı özellik taşıyan fırkanın bünyesinde Şiî-İslâmî anlayışlardan başka Sabiîlik, Musevîlik ve Hıristiyanlık gibi inanışlara ait birtakım izler bulunmaktadır. Yukarıdaki paragrafta hakkında bilgi verilen fırka aşağıdakilerden hangisidir?
 
@@ -214,6 +216,8 @@ E) İsmailîlik
 
 *Ünite:* Alevîlik ve Bektaşîlik
 
+*İlgili bölümler:* 8. bölüm (Alevîlik ve Bektaşîlik)
+
 *Anahtar kelimeler:* Alevilik, Bektaşîlikin
 
 **Cevap anahtarı:** D) Alevîlik ve Bektaşîli ğin itikadî yahut fıkhî konulardaki ihtilaflara bağlı olarak ortaya çıkmaması
@@ -224,11 +228,13 @@ C) Alevî ve Bektaşîlikte cem adı verilen toplantıların erkân esası olmas
 D) Alevîlik ve Bektaşîli ğin itikadî yahut fıkhî konulardaki ihtilaflara bağlı olarak ortaya çıkmaması *
 E) Alevîlik ve Bektaşîlik’te insan-ı kâmile ulaşmak için her talibin bir mürşide bağlanarak “dört kapı-kırk makam”ı bilmesinin gerekmesi
 
-**Çözüm:** Doğru cevap D) Alevîlik ve Bektaşîli ğin itikadî yahut fıkhî konulardaki ihtilaflara bağlı olarak ortaya çıkmaması; konu ünitesi Alevîlik ve Bektaşîlik.
+**Çözüm:** Doğru cevap D) Alevîlik ve Bektaşîli ğin itikadî yahut fıkhî konulardaki ihtilaflara bağlı olarak ortaya çıkmaması; konu ünitesi Alevîlik ve Bektaşîlik; ilgili ders bölümleri 8. bölüm.
 
 ## 13. Alevilik’teki en önemli erkânlardan biri olan, evli iki çiftin birbiriyle yol kardeşliği kurması ve bu suretle yol mensubu olmalarını sağlayan erkân aşağıdakilerden hangisidir?
 
 *Ünite:* Alevîlik ve Bektaşîlik
+
+*İlgili bölümler:* 8. bölüm (Alevîlik ve Bektaşîlik)
 
 *Anahtar kelimeler:* Alevilik’teki
 
@@ -240,7 +246,7 @@ C) Musâhiplik *
 D) Dardan indirme
 E) Düşkünlük
 
-**Çözüm:** Doğru cevap C) Musâhiplik; konu ünitesi Alevîlik ve Bektaşîlik.
+**Çözüm:** Doğru cevap C) Musâhiplik; konu ünitesi Alevîlik ve Bektaşîlik; ilgili ders bölümleri 8. bölüm.
 
 ## 14. Alevilikte Hz. Hüseyin ve Kerbela şehitlerini anmak için yapılan erkâna ne ad verilir?
 

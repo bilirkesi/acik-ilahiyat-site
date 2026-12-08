@@ -18,7 +18,7 @@ school: İstanbul Üniversitesi (e-Medrese yayını)
 mode: lectures
 language: tr
 status: active
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T18:22:38Z }
 source_provider: aof
 resource: "https://www.youtube.com/playlist?list=PLNbpRT8SFQRrt0jMiJkPXprfdebuCSTJw"
 notebook: "https://notebooklm.google.com/notebook/ad4a99c9-cc96-4f29-92f5-ca8638bc42c2"
@@ -49,7 +49,7 @@ AÖF resmî kanalındaki Konu Anlatımı playlist'i NotebookLM tarafından alın
 
 # Yapı
 
-* [Bölümler](/courses/islam-mezhepleri-tarihi/chapters/index.md) (6)
+* [Bölümler](/courses/islam-mezhepleri-tarihi/chapters/index.md) (10)
 * [Ders kitabı üniteleri](/courses/islam-mezhepleri-tarihi/units.md) (10)
 * [Çizgi roman senaryoları](/courses/islam-mezhepleri-tarihi/cizgi.md) (1 ünite)
 * [Quiz](/courses/islam-mezhepleri-tarihi/quiz.md)
