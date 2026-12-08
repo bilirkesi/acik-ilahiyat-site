@@ -5,7 +5,7 @@ description: Kuvayı Milliye birliklerinin düşman ilerleyişini durdurmada yet
 course: ataturk-ilkeleri-1
 chapter: 5
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-11-27T08:28:47Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T07:46:18Z }
 notebook: "https://notebooklm.google.com/notebook/436f4e9d-25d4-4441-98f1-ed97d01b9b7f"
 ---
 
@@ -171,15 +171,15 @@ Ermeni Saldırılarının Durdurulması… ⟦4⟧ ⟦5⟧ ⟦6⟧
 
 ### İlgili çıkmış vize soruları
 Metindeki ⟦n⟧ işaretleri bu listeye açılır. Alıntıya tıklayınca çözüm rehberinde soru açılır ve çözümü vurgulanır.
-- [1] **2025/2026 · Soru 12**: Yunan işgal kuvvetlerine karşı ilk kurşun İzmir’de işgal sırasında atılmıştı. Hukuk-u Beşer Gazetesi'nin sahibi şehirde törenle ilerleyen Yu
-- [2] **2025/2026 · Soru 20**: Mustafa Kemal Paşa’nın Çanakkale Savaşı'ndaki yeri ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?
-- [3] **2025/2026 · Soru 21**: Aşağıdakilerden hangisi bazı Kuvayı Milliye liderlerinin mevcut statülerini korumak için düzenli orduya geçmeyi redderek I. TBMM'ye karşı ba
-- [4] **2025/2026 · Soru 36**: I. Şehit Hasan Tahsin (Osman Nevres) II. Şehit Miralay (Albay) Süleyman Fethi Bey III. Şehit Doktor Kaymakam (Yarbay) Ali Şükrü Bey Yukarıda
-- [5] **2025/2026 · Soru 37**: Aşağıdakilerden hangisi Mustafa Kemal Paşa'nın İstanbul'un işgali sonrası aldığı kararlardan biri değildir?
-- [6] **2025/2026 · Soru 49**: 25 Nisan 1915’te sabahın erken saatlerinde karaya çıkan İtilaf askerleri, kendilerine önlerinin boş olduğu söylenmesine rağmen sırtları tuta
-- [7] **2025/2026 · Soru 53**: Miralay (Albay) Süleyman Fethi Bey, (Gazeteci) Hasan Tahsin Bey ve Kaymakam (Yarbay) Ali Şükrü Bey aşağıdaki olaylardan hangisi esnasında şe
-- [8] **2025/2026 · Soru 58**: Aşağıdakilerden hangisi 16 Mart 1920'de İstanbul’un işgali sonucu Mustafa Kemal Paşa’nın aldığı tedbirlerden biri değildir?
-- [9] **2025/2026 · Soru 59**: Millî Mücadele’yi destekleyecek basına duyulan ihtiyaç yanında Mustafa Kemal Paşa, uluslararası arenada da Millî Mücadele’nin haklılığını sa
+- [1] **2025/2026 · Soru 13**: Yunan işgal kuvvetlerine karşı ilk kurşun İzmir’de işgal sırasında atılmıştı. Hukuk-u Beşer Gazetesi'nin sahibi şehirde törenle ilerleyen Yu
+- [2] **2025/2026 · Soru 21**: Mustafa Kemal Paşa’nın Çanakkale Savaşı'ndaki yeri ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+- [3] **2025/2026 · Soru 22**: Aşağıdakilerden hangisi bazı Kuvayı Milliye liderlerinin mevcut statülerini korumak için düzenli orduya geçmeyi redderek I. TBMM'ye karşı ba
+- [4] **2025/2026 · Soru 37**: I. Şehit Hasan Tahsin (Osman Nevres) II. Şehit Miralay (Albay) Süleyman Fethi Bey III. Şehit Doktor Kaymakam (Yarbay) Ali Şükrü Bey Yukarıda
+- [5] **2025/2026 · Soru 38**: Aşağıdakilerden hangisi Mustafa Kemal Paşa'nın İstanbul'un işgali sonrası aldığı kararlardan biri değildir?
+- [6] **2025/2026 · Soru 50**: 25 Nisan 1915’te sabahın erken saatlerinde karaya çıkan İtilaf askerleri, kendilerine önlerinin boş olduğu söylenmesine rağmen sırtları tuta
+- [7] **2025/2026 · Soru 54**: Miralay (Albay) Süleyman Fethi Bey, (Gazeteci) Hasan Tahsin Bey ve Kaymakam (Yarbay) Ali Şükrü Bey aşağıdaki olaylardan hangisi esnasında şe
+- [8] **2025/2026 · Soru 59**: Aşağıdakilerden hangisi 16 Mart 1920'de İstanbul’un işgali sonucu Mustafa Kemal Paşa’nın aldığı tedbirlerden biri değildir?
+- [9] **2025/2026 · Soru 60**: Millî Mücadele’yi destekleyecek basına duyulan ihtiyaç yanında Mustafa Kemal Paşa, uluslararası arenada da Millî Mücadele’nin haklılığını sa
 - [10] **2024/2025 · Soru 2**: Mütareke döneminde kendi imkanları ile Mustafa Kemal Paşa ve yakın arkadaşı Ali Fethi Bey tarafından çıkarılan gazete aşağıdakilerden hangis
 - [11] **2024/2025 · Soru 3**: Anadolu'daki işgalci ülkelerin kendinin de düşmanı olması ve aynı zamanda ülkesindeki Türk-Müslüman azınlığa kendini sempatik göstermek amac
 - [12] **2024/2025 · Soru 12**: Müslim-gayrimüslim eşitliği, Yunan ve Sırp isyanlarıyla birlikte milliyetçi bir tutum sergileyen gayrimüslimlerin imparatorluktan ayrılmasın

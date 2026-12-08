@@ -5,7 +5,7 @@ description: "Ankara'da 23 Nisan 1920'de Türkiye Büyük Millet Meclisi'nin aç
 course: ataturk-ilkeleri-1
 chapter: 4
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-11-27T08:28:47Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T07:46:18Z }
 notebook: "https://notebooklm.google.com/notebook/436f4e9d-25d4-4441-98f1-ed97d01b9b7f"
 ---
 
@@ -162,8 +162,8 @@ Paşa’nın gıyaben meclis başkanı seçilmesi ve bir Müdafaa-i Hukuk Grubun
 ### İlgili çıkmış vize soruları
 Metindeki ⟦n⟧ işaretleri bu listeye açılır. Alıntıya tıklayınca çözüm rehberinde soru açılır ve çözümü vurgulanır.
 - [1] **2025/2026 · Soru 10**: Meclis-i Mebusan İstanbul’un işgalinden sonra kapatıldığı için İstanbul’da antlaşmayı onaylayacak yetkili bir kurul kalmamıştır. Ankara Hükû
-- [2] **2025/2026 · Soru 51**: 1920 yılında TBMM Hükûmetinin kurulmasından sonra ayaklanmalar daha da sıklaştı. Bu durum karşısında Ankara Hükûmeti tüm enerji ve gücünü ön
-- [3] **2025/2026 · Soru 57**: Aşağıdakilerden hangisi Sivas’ta 16-29 Kasım 1919 tarihlerinde gerçekleştirilen Komutanlar Toplantısı’nda alınan kararlardan biri değildir?
+- [2] **2025/2026 · Soru 52**: 1920 yılında TBMM Hükûmetinin kurulmasından sonra ayaklanmalar daha da sıklaştı. Bu durum karşısında Ankara Hükûmeti tüm enerji ve gücünü ön
+- [3] **2025/2026 · Soru 58**: Aşağıdakilerden hangisi Sivas’ta 16-29 Kasım 1919 tarihlerinde gerçekleştirilen Komutanlar Toplantısı’nda alınan kararlardan biri değildir?
 - [4] **2024/2025 · Soru 20**: Aşağıdakilerden hangisi I. TBMM'ye karşı başlatılan isyanlardan biri değildir?
 - [5] **2024/2025 · Soru 31**: Aşağıdakilerden hangisi I. TBMM'ye yönelik ayaklanmalardan biri değildir?
 - [6] **2024/2025 · Soru 43**: Aşağıdakilerden hangisi I. TBMM’nin özelliklerinden biri değildir?

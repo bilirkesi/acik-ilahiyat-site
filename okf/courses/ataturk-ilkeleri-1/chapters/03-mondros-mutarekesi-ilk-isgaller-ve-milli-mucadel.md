@@ -5,7 +5,7 @@ description: Birinci Dünya Savaşı sonrasında imzalanan Mondros Mütarekesi, 
 course: ataturk-ilkeleri-1
 chapter: 3
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-11-27T08:28:47Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T07:46:18Z }
 notebook: "https://notebooklm.google.com/notebook/436f4e9d-25d4-4441-98f1-ed97d01b9b7f"
 ---
 
@@ -177,15 +177,15 @@ ne dair bir hüküm bulunmadığını ve 7. maddenin… ⟦4⟧ ⟦5⟧ ⟦6⟧
 Metindeki ⟦n⟧ işaretleri bu listeye açılır. Alıntıya tıklayınca çözüm rehberinde soru açılır ve çözümü vurgulanır.
 - [1] **2025/2026 · Soru 6**: Mondros Mütarekesi ile hükûmet ve buna bağlı olarak ordu, İtilaf Devletleri'nin kontrolüne girmiştir. Türk milleti uğradığı haksızlıkların ö
 - [2] **2025/2026 · Soru 9**: Aşağıdakilerden hangisi Mondros Ateşkes Antlaşması'nın maddelerinden biri değildir?
-- [3] **2025/2026 · Soru 15**: Aşağıdakilerden hangisi hem I. Dünya Savaşı'nda hem de Milli Mücadele Dönemi'nde Osmanlı Devleti'ne karşı savaşan Yunanlıların hedeflerine u
-- [4] **2025/2026 · Soru 19**: Aşağıdakilerden hangisi Anadolu'da yayımlanan Millî Mücadele yanlısı gazetelerden biri değildir?
-- [5] **2025/2026 · Soru 24**: Kuvayı Milliye ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?
-- [6] **2025/2026 · Soru 26**: Aşağıdakilerden hangisi Mondros Ateşkes Antlaşması'nın maddelerinden biri değildir?
-- [7] **2025/2026 · Soru 28**: Aşağıdakilerden hangisi Milli Mücadele'ye karşı yayım yapan gazetelerden biri değildir?
-- [8] **2025/2026 · Soru 31**: Aşağıdakilerden hangisi Misak-ı Milli'nin önemini vurgulamaz?
-- [9] **2025/2026 · Soru 38**: Aşağıdakilerden hangisi Milli Mücadeleye destek veren cemiyetlerden biri değildir?
-- [10] **2025/2026 · Soru 48**: Aşağıdakilerden hangisi Mondros Ateşkes Antlaşması'nın maddelerinden biri değildir?
-- [11] **2025/2026 · Soru 50**: Aşağıdakilerden hangisi Kuvayı Milliye'nin Milli Mücadeleye sağladığı yararlardan biri değildir?
+- [3] **2025/2026 · Soru 16**: Aşağıdakilerden hangisi hem I. Dünya Savaşı'nda hem de Milli Mücadele Dönemi'nde Osmanlı Devleti'ne karşı savaşan Yunanlıların hedeflerine u
+- [4] **2025/2026 · Soru 20**: Aşağıdakilerden hangisi Anadolu'da yayımlanan Millî Mücadele yanlısı gazetelerden biri değildir?
+- [5] **2025/2026 · Soru 25**: Kuvayı Milliye ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+- [6] **2025/2026 · Soru 27**: Aşağıdakilerden hangisi Mondros Ateşkes Antlaşması'nın maddelerinden biri değildir?
+- [7] **2025/2026 · Soru 29**: Aşağıdakilerden hangisi Milli Mücadele'ye karşı yayım yapan gazetelerden biri değildir?
+- [8] **2025/2026 · Soru 32**: Aşağıdakilerden hangisi Misak-ı Milli'nin önemini vurgulamaz?
+- [9] **2025/2026 · Soru 39**: Aşağıdakilerden hangisi Milli Mücadeleye destek veren cemiyetlerden biri değildir?
+- [10] **2025/2026 · Soru 49**: Aşağıdakilerden hangisi Mondros Ateşkes Antlaşması'nın maddelerinden biri değildir?
+- [11] **2025/2026 · Soru 51**: Aşağıdakilerden hangisi Kuvayı Milliye'nin Milli Mücadeleye sağladığı yararlardan biri değildir?
 - [12] **2024/2025 · Soru 7**: Mustafa Kemal Paşa 'nın İstanbul Hük ûmeti tarafından 9. Ordu Müfettişliğine atanmasının nedeni aşağıdakilerden hangisidir?
 
 # Kaynaklar

@@ -134,10 +134,10 @@ def course_data(proj, slug):
     d = proj.root / "data" / slug
     if not (d / "manifest.json").exists():
         return None
-    c, m = proj.courses[slug], json.loads((d / "manifest.json").read_text())
-    st = json.loads((d / "state.json").read_text())
-    plan = json.loads((d / "study_plan.json").read_text())
-    quiz = json.loads((d / "quiz.json").read_text()) if (d / "quiz.json").exists() else {"questions": []}
+    c, m = proj.courses[slug], json.loads((d / "manifest.json").read_text(encoding="utf-8-sig"))
+    st = json.loads((d / "state.json").read_text(encoding="utf-8-sig"))
+    plan = json.loads((d / "study_plan.json").read_text(encoding="utf-8-sig"))
+    quiz = json.loads((d / "quiz.json").read_text(encoding="utf-8-sig")) if (d / "quiz.json").exists() else {"questions": []}
     questions = quiz.get("questions", []) if isinstance(quiz, dict) else quiz
     by_sid = {s["id"]: {"title": s["title"], "url": lecture_url(k, s, c), "type": s.get("type", "")}
               for k, s in st["sources"].items() if s.get("status") == "ready" and s.get("id")}
@@ -618,7 +618,7 @@ if __name__ == "__main__":
                                   + "window.CHAT_SUMMARY = "
                                   + json.dumps(chat_summary(proj.root, order), ensure_ascii=False) + ";\n"
                                   + "window.OFFLINE = " + json.dumps(offline, ensure_ascii=False)
-                                  + ";\n")
+                                  + ";\n", encoding="utf-8")
     write_okuma(proj.root, site, order)
     write_cizgi(proj.root, site, order)
     v = str(int(time.time()))
@@ -670,7 +670,7 @@ if __name__ == "__main__":
     gsv = (proj.uni.get("googleSiteVerification") or "").strip()
     gsv_tag = f'<meta name="google-site-verification" content="{html.escape(gsv)}">\n' if gsv else ""
     write_sitemap(site, site_url, noindex)
-    page = (TEMPLATE_DIR / "index.html").read_text()
+    page = (TEMPLATE_DIR / "index.html").read_text(encoding="utf-8")
     for k, val in {"{{NAME}}": html.escape(uni["name"]), "{{TAGLINE}}": html.escape(uni.get("tagline", "")),
                    "{{DESCRIPTION}}": html.escape(desc), "{{ISSUER}}": issuer, "{{V}}": v,
                    "{{PRIMARY}}": primary, "{{SHORT}}": html.escape(short), "{{URL}}": html.escape(site_url),
@@ -678,15 +678,15 @@ if __name__ == "__main__":
         page = page.replace(k, val)
     if not site_url:  # adres bilinmiyorsa mutlak adres isteyen etiketleri at (görsel göreli kalır)
         page = re.sub(r'<link rel="canonical" href="">\n|<meta property="og:url" content="">\n', "", page)
-    (site / "index.html").write_text(page)
+    (site / "index.html").write_text(page, encoding="utf-8")
     # PWA: manifest + service worker (aynı {{V}} ile önbellek kırılır).
-    manifest = (TEMPLATE_DIR / "manifest.webmanifest").read_text()
+    manifest = (TEMPLATE_DIR / "manifest.webmanifest").read_text(encoding="utf-8")
     for k, val in {"{{NAME}}": uni["name"], "{{SHORT}}": short, "{{DESCRIPTION}}": desc,
                    "{{PAPER}}": paper, "{{PRIMARY}}": primary}.items():
         manifest = manifest.replace(k, val)
     (site / "manifest.webmanifest").write_text(manifest, encoding="utf-8")
     shell = shell_manifest(site)
-    sw = (TEMPLATE_DIR / "sw.js").read_text().replace("{{V}}", v).replace("/*SHELL*/[]", json.dumps(shell))
+    sw = (TEMPLATE_DIR / "sw.js").read_text(encoding="utf-8").replace("{{V}}", v).replace("/*SHELL*/[]", json.dumps(shell))
     (site / "sw.js").write_text(sw, encoding="utf-8")
     print(f"built {site}: {n} course(s):",
           ", ".join(f"{x['slug']}({len(x['chapters'])}ch/{len(x['quiz'])}q/"

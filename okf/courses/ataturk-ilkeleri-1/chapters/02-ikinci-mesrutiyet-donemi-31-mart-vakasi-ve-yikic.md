@@ -5,7 +5,7 @@ description: İkinci Meşrutiyet'in ilanı sonrasında İttihat ve Terakki Cemiy
 course: ataturk-ilkeleri-1
 chapter: 2
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-11-27T08:28:47Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T07:46:18Z }
 notebook: "https://notebooklm.google.com/notebook/436f4e9d-25d4-4441-98f1-ed97d01b9b7f"
 ---
 
@@ -179,15 +179,15 @@ Mebusan Beyannamesi ilan edilmiştir. Bir telgrafla… ⟦3⟧ ⟦4⟧ ⟦5⟧ �
 ### İlgili çıkmış vize soruları
 Metindeki ⟦n⟧ işaretleri bu listeye açılır. Alıntıya tıklayınca çözüm rehberinde soru açılır ve çözümü vurgulanır.
 - [1] **2025/2026 · Soru 5**: Ahmet Rıza Bey, 1895’te bir nizamname hazırlayarak Cemiyetin amaç, örgütlenme ve takip edeceği siyaseti belirlemiş ve etki alanını genişletm
-- [2] **2025/2026 · Soru 11**: İzmir'in Yunanistan'a katılmasını reddetmek için kurulmuş, ardından 17-19 Mart 1919 tarihleri arasında “Büyük İzmir Kongresi” toplanmıştır.
-- [3] **2025/2026 · Soru 14**: Aşağıdakilerden hangisi 31 Mart Vakası sırasında yaşananlardan biri değildir?
-- [4] **2025/2026 · Soru 17**: Aşağıdakilerden hangisi 23 Temmuz-7 Ağustos 1919 tarihleri arasında toplanan Erzurum Kongresi’nde alınan kararlardan biri değildir?
-- [5] **2025/2026 · Soru 22**: Osmanlı Devleti’nden aldıkları toprakları paylaşamayan Balkan devletlerinin kendi aralarında yaptıkları bir savaştır. Savaşın sebebi Osmanlı
-- [6] **2025/2026 · Soru 29**: Osmanlı merkez vilayetlerinde bir süvari birliğini ve askerî-idarî hiyerarşiyi desteklemek amacıyla yapılan ve miras yoluyla geçmeyen tahsis
-- [7] **2025/2026 · Soru 33**: Aşağıdakilerden hangisi 31 Mart (13 Nisan 1909) Ayaklanması'nın nedenlerinden biri değildir?
-- [8] **2025/2026 · Soru 34**: İttihat ve Terakki Cemiyeti ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?
-- [9] **2025/2026 · Soru 39**: Aşağıdakilerden hangisi 4-11 Eylül 1919 tarihleri arasında toplanan Sivas Kongresi’nde alınan kararlardan biri değildir?
-- [10] **2025/2026 · Soru 54**: aynı zamanda mirî arazi sisteminin işleyişinde, köylü-çiftçilerin statüleri ve ödeyecekleri verginin belirlenmesinde ve imparatorluğun klasi
+- [2] **2025/2026 · Soru 12**: İzmir'in Yunanistan'a katılmasını reddetmek için kurulmuş, ardından 17-19 Mart 1919 tarihleri arasında “Büyük İzmir Kongresi” toplanmıştır.
+- [3] **2025/2026 · Soru 15**: Aşağıdakilerden hangisi 31 Mart Vakası sırasında yaşananlardan biri değildir?
+- [4] **2025/2026 · Soru 18**: Aşağıdakilerden hangisi 23 Temmuz-7 Ağustos 1919 tarihleri arasında toplanan Erzurum Kongresi’nde alınan kararlardan biri değildir?
+- [5] **2025/2026 · Soru 23**: Osmanlı Devleti’nden aldıkları toprakları paylaşamayan Balkan devletlerinin kendi aralarında yaptıkları bir savaştır. Savaşın sebebi Osmanlı
+- [6] **2025/2026 · Soru 30**: Osmanlı merkez vilayetlerinde bir süvari birliğini ve askerî-idarî hiyerarşiyi desteklemek amacıyla yapılan ve miras yoluyla geçmeyen tahsis
+- [7] **2025/2026 · Soru 34**: Aşağıdakilerden hangisi 31 Mart (13 Nisan 1909) Ayaklanması'nın nedenlerinden biri değildir?
+- [8] **2025/2026 · Soru 35**: İttihat ve Terakki Cemiyeti ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+- [9] **2025/2026 · Soru 40**: Aşağıdakilerden hangisi 4-11 Eylül 1919 tarihleri arasında toplanan Sivas Kongresi’nde alınan kararlardan biri değildir?
+- [10] **2025/2026 · Soru 55**: aynı zamanda mirî arazi sisteminin işleyişinde, köylü-çiftçilerin statüleri ve ödeyecekleri verginin belirlenmesinde ve imparatorluğun klasi
 - [11] **2024/2025 · Soru 17**: Aşağıdakilerden hangisi Sivas Kongresi'nde yer alan esaslardan biri değildir?
 - [12] **2024/2025 · Soru 23**: Aşağıdakilerden hangisi Irak Cephesi'nde yaşanan muharabelerden biridir?
 

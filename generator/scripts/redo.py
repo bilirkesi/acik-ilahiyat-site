@@ -18,7 +18,7 @@ assets = proj.assets(slug)
 rejected = assets / "rejected"
 rejected.mkdir(exist_ok=True)
 state_path = proj.root / "data" / slug / "state.json"
-st = json.loads(state_path.read_text())
+st = json.loads(state_path.read_text(encoding="utf-8-sig"))
 for n in nums:
     f = assets / f"chapter-{n}.png"
     if f.exists():
@@ -27,7 +27,7 @@ for n in nums:
         jpg.unlink()  # derived copy only; the build recreates it from the new PNG
     st.setdefault("infographics", {}).pop(f"infographic-{n}", None)
     st.setdefault("tries", {}).pop(f"infographic-{n}", None)
-state_path.write_text(json.dumps(st, indent=2, ensure_ascii=False))
+state_path.write_text(json.dumps(st, indent=2, ensure_ascii=False), encoding="utf-8")
 here = Path(__file__).resolve().parent
 py = sys.executable
 rc = subprocess.call([py, str(here / "pipeline.py"), str(proj.root), slug, "infographics",

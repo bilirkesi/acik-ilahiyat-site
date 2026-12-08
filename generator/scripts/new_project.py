@@ -52,7 +52,7 @@ uni = {**DEFAULT_UNIVERSITY,
        "chapters": {"min": int(lo), "max": int(hi or lo)},
        "quiz": {"difficulty": a.difficulty, "quantity": a.quantity},
        "plannedCourses": a.planned}
-(root / "university.json").write_text(json.dumps(uni, indent=2, ensure_ascii=False))
+(root / "university.json").write_text(json.dumps(uni, indent=2, ensure_ascii=False), encoding="utf-8")
 if not (root / "courses.json").exists():
     (root / "courses.json").write_text("{}\n")
 print(f"Created {root}\n  university.json: {uni['name']}, pass mark {round(uni['passMark'] * 100)}%, "
