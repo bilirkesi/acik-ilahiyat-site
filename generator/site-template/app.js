@@ -5613,7 +5613,7 @@
     }
   }
   let sleepTimer = 0;
-  function bindCizgiPlayer(fig) {
+  function wireCizgiPlayer(fig) {
     const v = fig.querySelector("video");
     fig.querySelectorAll(".cz-rate").forEach((b) => {
       b.addEventListener("click", () => {
@@ -8545,7 +8545,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     const { u } = cizgiUnit(c, n);
     if (!u) return;
     hydrateCizgiVideos();
-    document.querySelectorAll("figure.cz-video").forEach(bindCizgiPlayer);
+    document.querySelectorAll("figure.cz-video").forEach(wireCizgiPlayer);
     // ?p=s3p2 (Hatalarım'dan gelen bağlantı): o panele kaydır ve işaretle.
     const pk = query && /^s\d+p\d+$/.test(query.p || "") && document.getElementById(query.p);
     if (pk) { pk.classList.add("cz-now"); setTimeout(() => pk.scrollIntoView({ block: "center" }), 60); }
