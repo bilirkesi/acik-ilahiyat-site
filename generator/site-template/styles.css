@@ -1637,3 +1637,20 @@ p, li, dd, blockquote, figcaption { text-wrap: pretty; }
 .talep-form .btn-row .btn { flex: 0 0 auto; min-width: 10rem; }
 .talep-status:empty { display: none; }
 .talep-hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+
+/* Çeviriyazı atölyesi: her soru bir kart, gövde ve şıklar yazılabilir alan. */
+.tl-bar { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; margin: .8rem 0 1rem; }
+.tl-bar label { display: inline-flex; align-items: center; gap: .4rem; font-size: .9rem; }
+.tl-bar select { min-height: 40px; }
+.tl-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .9rem; }
+.tl-q { border: 1px solid var(--line); border-radius: 12px; padding: .8rem .9rem; }
+.tl-head { font-size: .86rem; color: var(--muted); margin-bottom: .4rem; }
+.tl-stem { margin: .2rem 0 .5rem; }
+.tl-lab { display: block; font-size: .82rem; color: var(--muted); }
+.tl-in { width: 100%; min-height: 40px; padding: .45rem .55rem; font: inherit; color: inherit; background: var(--card, transparent); border: 1px solid var(--line); border-radius: 8px; }
+textarea.tl-in { resize: vertical; }
+.tl-opts { display: grid; gap: .35rem; margin-top: .45rem; }
+.tl-opt { display: flex; align-items: center; gap: .45rem; }
+.tl-key { flex: none; width: 1.2rem; font-weight: 700; }
+.tl-opt .tl-in { flex: 1 1 auto; }
+.tl-opt img { max-height: 34px; }

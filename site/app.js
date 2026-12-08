@@ -1168,14 +1168,139 @@
   const PAST = () => (window.PAST_EXAMS || {});
 
   function pastFor(slug) {
-    return (PAST()[slug] || []).slice().sort((a, b) => String(b.year || b.exam_id).localeCompare(String(a.year || a.exam_id))
+    const list = (PAST()[slug] || []).slice().sort((a, b) => String(b.year || b.exam_id).localeCompare(String(a.year || a.exam_id))
       || pastKind(a).localeCompare(pastKind(b)) || String(a.group || "").localeCompare(String(b.group || "")));
+    // Çeviriyazı atölyesinde yazılan metin sınav sayfasında da görünsün: gövde ve şıkkın
+    // resimden gelen metni varsa onun yerine öğrencinin yazdığı geçer (aslı _ocr alanında durur).
+    for (const exam of list) {
+      for (const q of exam.questions || []) {
+        const t = translitFor(slug, exam.exam_id, q.n);
+        if (!t) continue;
+        if (t.stem) {
+          if (q._ocrStem === undefined) q._ocrStem = q.stem;
+          q.stem = t.stem;
+        }
+        for (const o of q.options || []) {
+          const v = t[o.key];
+          if (!v) continue;
+          if (o._ocrText === undefined) o._ocrText = o.text;
+          o.text = v;
+        }
+      }
+    }
+    return list;
   }
   // Çıkmış oturumun türü: dönem sonu oturumları "exam": "final" ve "-final-" kimliği taşır, gerisi vizedir.
   function pastKind(e) {
     return e && (e.exam === "final" || /-final(-|$)/.test(e.exam_id || "")) ? "final" : "vize";
   }
   const pastKindName = (e) => (pastKind(e) === "final" ? "final" : "vize");
+
+  // ---- çeviriyazı (transliterasyon) atölyesi ---------------------------------
+  // Sınav PDF'lerinde soru gövdesi ve şıkların bir kısmı resim; Latin harfli karşılığını
+  // öğrenci bu sayfada yazar. Yazılanlar tarayıcıda (progress.translit) durur, JSON ile taşınır.
+  const TRANSLIT_MAX = 200;
+  const translitStore = () => (progress.translit = progress.translit || {});
+  const translitKey = (slug, examId, n) => `${slug}|${examId}|${n}`;
+  const translitFor = (slug, examId, n) => (progress.translit || {})[translitKey(slug, examId, n)] || null;
+  const translitClean = (v) => (typeof v === "string" ? v.replace(/\s+/g, " ").trim().slice(0, TRANSLIT_MAX) : "");
+  const translitCount = (slug, exam) => (exam.questions || []).filter((q) => (translitFor(slug, exam.exam_id, q.n) || {}).stem).length;
+
+  function viewTranslit(c, examId) {
+    const sessions = pastFor(c.slug);
+    if (!sessions.length) return viewNotFound();
+    const exam = pastExamFor(c.slug, examId) || sessions[0];
+    const qs = exam.questions || [];
+    const picker = sessions.map((s) => `<option value="${esc(s.exam_id)}"${s.exam_id === exam.exam_id ? " selected" : ""}>${esc(s.year || s.exam_id)} · ${pastKindName(s)}${s.group ? " " + esc(s.group) : ""}</option>`).join("");
+    const rows = qs.map((q, i) => {
+      const t = translitFor(c.slug, exam.exam_id, q.n) || {};
+      const stemImg = (q.stemParts || []).map((p) => (p.img ? otaImg(p.img, [p.w, p.h], "", 0.55) : txt(p.text))).join(" ");
+      const opts = (q.options || []).map((o) => `<label class="tl-opt"><span class="tl-key">${esc(o.key)}</span>${o.image ? otaImg(o.image, o.imageSize, "", 0.55) : ""}<input class="tl-in" data-n="${q.n}" data-f="${esc(o.key)}" value="${esc(t[o.key] || o.text || "")}" placeholder="${esc(o.key)} şıkkı" aria-label="Soru ${q.n} ${esc(o.key)} şıkkı çeviriyazı"></label>`).join("");
+      return `<li class="tl-q" data-q="${q.n}">
+        <div class="tl-head"><b>Soru ${pastNo(q, i)}</b>${q.unit ? ` · Ünite ${q.unit}` : ""} · doğru: <b>${esc(q.correct || "-")}</b></div>
+        ${stemImg ? `<div class="tl-stem">${stemImg}</div>` : ""}
+        <label class="tl-lab">Gövde (çeviriyazı)<textarea class="tl-in" data-n="${q.n}" data-f="stem" rows="2" placeholder="Gövdeyi Latin harfleriyle yaz">${esc(t.stem || "")}</textarea></label>
+        <div class="tl-opts">${opts}</div>
+      </li>`;
+    }).join("");
+    return `<p class="crumbs"><a href="#/">Katalog</a> / <a href="#/course/${c.slug}">${esc(c.subject)}</a> / <a href="#/course/${c.slug}/exams">Sınavlar</a> / Çeviriyazı</p>
+      <div class="quiz-head">
+        <div><p class="eyebrow">Çeviriyazı atölyesi</p><h1 style="margin:0">${esc(c.course)}</h1></div>
+        <div class="muted">${qs.length} soru · yazdıkların bu tarayıcıda saklanır</div>
+      </div>
+      <p class="muted">Soru gövdesi ve şıkların bir kısmı sınav kâğıdında resim. Latin harfli karşılığını buraya yaz; yazdığın metin sınav sayfasında da görünür. Hazır olunca JSON olarak indirip paylaşabilirsin.</p>
+      <div class="tl-bar">
+        <label>Oturum <select id="tl-exam">${picker}</select></label>
+        <span class="chip" id="tl-count">${translitCount(c.slug, exam)}/${qs.length} soru yazıldı</span>
+        <button class="btn ghost" id="tl-md" type="button">Markdown kopyala</button>
+        <button class="btn ghost" id="tl-json" type="button">JSON indir</button>
+        <label class="btn ghost">JSON yükle<input id="tl-up" type="file" accept="application/json,.json" hidden></label>
+      </div>
+      <ul class="tl-list">${rows}</ul>`;
+  }
+
+  function bindTranslit(c, examId) {
+    const exam = pastExamFor(c.slug, examId);
+    if (!exam) return;
+    const counter = document.getElementById("tl-count");
+    const refresh = () => { if (counter) counter.textContent = `${translitCount(c.slug, exam)}/${(exam.questions || []).length} soru yazıldı`; };
+    document.querySelectorAll(".tl-in").forEach((el) => {
+      el.addEventListener("input", () => {
+        const key = translitKey(c.slug, exam.exam_id, +el.dataset.n);
+        const store = translitStore();
+        store[key] = store[key] || {};
+        store[key][el.dataset.f] = translitClean(el.value);
+        save(progress);
+        refresh();
+      });
+    });
+    const picker = document.getElementById("tl-exam");
+    if (picker) picker.addEventListener("change", () => { location.hash = `#/course/${c.slug}/translit/${encodeURIComponent(picker.value)}`; });
+    const md = document.getElementById("tl-md");
+    if (md) md.addEventListener("click", () => {
+      const lines = [`# ${c.course} · ${exam.year || exam.exam_id} ${pastKindName(exam)} çeviriyazı`, ""];
+      for (const q of exam.questions || []) {
+        const t = translitFor(c.slug, exam.exam_id, q.n) || {};
+        lines.push(`**${pastNo(q, 0)}.** ${t.stem || "-"}${q.unit ? ` _(ünite ${q.unit})_` : ""}`);
+        for (const o of q.options || []) lines.push(`- ${o.key}) ${t[o.key] || o.text || "-"}${o.key === q.correct ? " ✓" : ""}`);
+        lines.push("");
+      }
+      const text = lines.join("\n");
+      if (navigator.clipboard) navigator.clipboard.writeText(text).then(() => { md.textContent = "Kopyalandı"; setTimeout(() => { md.textContent = "Markdown kopyala"; }, 1500); }, () => {});
+    });
+    const json = document.getElementById("tl-json");
+    if (json) json.addEventListener("click", () => {
+      const store = translitStore();
+      const out = {};
+      for (const [k, v] of Object.entries(store)) if (k.startsWith(c.slug + "|")) out[k] = v;
+      const blob = new Blob([JSON.stringify({ app: CONFIG.storageKey, course: c.slug, translit: out }, null, 1)], { type: "application/json" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = `${c.slug}-ceviriyazi.json`;
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+    });
+    const up = document.getElementById("tl-up");
+    if (up) up.addEventListener("change", () => {
+      const file = up.files && up.files[0];
+      if (!file || file.size > 2 * 1024 * 1024) return;
+      // Dışarıdan gelen dosya güvenilmez: zarf, ders, anahtar biçimi ve uzunluklar denetlenir.
+      file.text().then((raw) => {
+        let data;
+        try { data = JSON.parse(raw); } catch (e) { return; }
+        if (!data || data.app !== CONFIG.storageKey || data.course !== c.slug || !data.translit) return;
+        const store = translitStore();
+        for (const [k, v] of Object.entries(data.translit)) {
+          if (!/^[a-z0-9-]+\|[a-z0-9-]+\|\d+$/.test(k) || !k.startsWith(c.slug + "|") || !v || typeof v !== "object") continue;
+          const clean = { stem: translitClean(v.stem) };
+          for (const key of ["A", "B", "C", "D", "E", "F"]) if (typeof v[key] === "string") clean[key] = translitClean(v[key]);
+          store[k] = clean;
+        }
+        save(progress);
+        route();
+      });
+    });
+  }
 
   function examKindMeta(kind) {
     if (kind === "vize") return { title: "Vize", note: "Dönem içi üniteler; çıkmış vize arşivi varsa burada." };
@@ -1217,6 +1342,15 @@
           : "Bu ders için çıkmış sınav arşivi henüz yok.",
         href: sessions.length ? `#/course/${c.slug}/past/${encodeURIComponent(sessions[0].exam_id)}` : null,
         badge: totalPast ? "Puanlı" : "Yakında",
+      },
+      {
+        kind: "vize",
+        title: "Çeviriyazı atölyesi",
+        desc: sessions.length
+          ? "Resim olan soru gövdelerini ve şıkları Latin harfleriyle yaz; sınav sayfasında görünür."
+          : "Bu ders için çeviriyazı yazılacak çıkmış sınav yok.",
+        href: sessions.length ? `#/course/${c.slug}/translit/${encodeURIComponent(sessions[0].exam_id)}` : null,
+        badge: sessions.length ? "Düzenle" : "Yakında",
       },
       {
         kind: "yaz",
@@ -1420,7 +1554,7 @@
         <div class="muted" style="font-size:.9rem">${n} soru · ${hasKey ? "cevap anahtarı var (PDF son sayfa)" : "cevap anahtarı yok"}${exam.group ? " · grup " + esc(exam.group) : ""}</div>
       </div>
       <p class="muted">${hasKey ? "Doğru cevap otomatik işaretlenir. Puan, süre ve seri anlık HUD'da." : "Seçenekler PDF OCR olabilir; kendinizi işaretleyin."}</p>
-      <div class="btn-row"><a class="btn ghost" href="#/course/${c.slug}/past/${eid}?mod=rehber">Çözüm rehberi (tüm sorular)</a></div>
+      <div class="btn-row"><a class="btn ghost" href="#/course/${c.slug}/past/${eid}?mod=rehber">Çözüm rehberi (tüm sorular)</a><a class="btn ghost" href="#/course/${c.slug}/translit/${eid}">Çeviriyazıyı düzenle</a></div>
       <div id="game-root" data-course="${esc(c.slug)}" data-exam="${esc(exam.exam_id)}" data-mode="past">
         ${quizHudHtml(c, 0, n)}
         <div id="game-stage"></div>
@@ -9998,6 +10132,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       else if (parts[2] === "unit-quiz") need.add("unit_quizzes");
       else if (parts[2] === "exams") needExamData();
       else if (parts[2] === "past") need.add("past_exams");
+      else if (parts[2] === "translit") need.add("past_exams");
       else if (parts[2] === "cizgi") need.add("cizgi");
     }
     let missing = [];
@@ -10062,6 +10197,11 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
         const id = safeDecode(parts[3] || "");
         html = viewPastExam(c, id, query);
         bind = () => (String(query.mod || "") === "rehber" ? bindSolutionGuide(c, id) : bindPastExam(c, id));
+      }
+      else if (parts[2] === "translit") {
+        const id = safeDecode(parts[3] || "");
+        html = viewTranslit(c, id);
+        bind = () => bindTranslit(c, id);
       }
       else { html = viewCourse(c); }
     } else html = viewNotFound();

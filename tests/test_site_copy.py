@@ -471,5 +471,55 @@ class TestFinalRehearsal(unittest.TestCase):
         self.assertIn("elle seçildi", block)
 
 
+class TestTranslitStudio(unittest.TestCase):
+    """Çeviriyazı atölyesi: resim gövde/şık Latin harfleriyle yazılır, tarayıcıda saklanır.
+
+    Depo: progress.translit["<slug>|<exam_id>|<n>"] = {stem, A..E}. Sayfa: #/course/<slug>/translit/<exam_id>.
+    """
+
+    def test_route_and_storage_are_wired(self) -> None:
+        src = template_source()
+        self.assertIn('parts[2] === "translit"', src)
+        self.assertIn('const translitKey = (slug, examId, n) => `${slug}|${examId}|${n}`;', src)
+        self.assertIn("const TRANSLIT_MAX = 200;", src)
+        self.assertIn("progress.translit", src)
+
+    def test_a_saved_transliteration_replaces_the_image_text(self) -> None:
+        src = template_source()
+        block = src[src.index("function pastFor("):src.index("function viewTranslit(")]
+        self.assertIn("if (q._ocrStem === undefined) q._ocrStem = q.stem;", block)
+        self.assertIn("q.stem = t.stem;", block)
+        self.assertIn("o.text = v;", block)
+
+    def test_an_imported_file_is_untrusted(self) -> None:
+        src = template_source()
+        block = src[src.index('const up = document.getElementById("tl-up")'):src.index("  // Adreste sınav adı yoksa")]
+        self.assertIn("data.app !== CONFIG.storageKey", block)
+        self.assertIn("data.course !== c.slug", block)
+        self.assertIn(r"/^[a-z0-9-]+\|[a-z0-9-]+\|\d+$/", block)
+        self.assertIn("translitClean", block)
+
+    def test_editor_rows_have_styles(self) -> None:
+        css = (ROOT / "generator" / "site-template" / "styles.css").read_text(encoding="utf-8")
+        for rule in (".tl-bar", ".tl-q", ".tl-opt", ".tl-in", ".tl-key"):
+            self.assertIn(rule + " ", css)
+
+
+class TestOsmanlicaFinalUnits(unittest.TestCase):
+    """Dönem sonu soruları üniteli: ünite 6-8 sıfırda kalmasın (#/sikcikan payı)."""
+
+    def test_every_final_question_is_labelled_bar_two_history_items(self) -> None:
+        import json
+
+        data = json.loads((ROOT / "data" / "osmanlica-1" / "past_exams.json").read_text(encoding="utf-8-sig"))
+        finals = [e for e in data if e.get("exam") == "final" or "-final-" in e["exam_id"]]
+        self.assertEqual(len(finals), 10)
+        units = [q.get("unit") for e in finals for q in e["questions"]]
+        self.assertEqual(len(units), 200)
+        self.assertEqual(sum(1 for u in units if not u), 6)
+        late = [u for u in units if u and u >= 6]
+        self.assertEqual(len(late), 100)
+
+
 if __name__ == "__main__":
     unittest.main()
