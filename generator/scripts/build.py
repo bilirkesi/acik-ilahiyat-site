@@ -665,9 +665,9 @@ if __name__ == "__main__":
     short = uni.get("shortName") or (uni["name"].split()[0] if uni.get("name") else "PU")
     # Arama motorları: varsayılan dizine açık. university.json "noindex": true geri kapatır.
     # "googleSiteVerification": Search Console'un HTML etiketi yöntemindeki content değeri.
-    noindex = bool(uni.get("noindex"))
+    noindex = bool(proj.uni.get("noindex"))
     robots = "noindex" if noindex else "index, follow, max-image-preview:large"
-    gsv = (uni.get("googleSiteVerification") or "").strip()
+    gsv = (proj.uni.get("googleSiteVerification") or "").strip()
     gsv_tag = f'<meta name="google-site-verification" content="{html.escape(gsv)}">\n' if gsv else ""
     write_sitemap(site, site_url, noindex)
     page = (TEMPLATE_DIR / "index.html").read_text()
