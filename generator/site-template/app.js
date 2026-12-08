@@ -1181,6 +1181,8 @@
     const sessions = pastFor(c.slug);
     const totalPast = sessions.reduce((n, s) => n + (s.questions || []).length, 0);
     const quizN = (c.quiz || []).length;
+    const finalUnits = defaultUnits(c, "final");
+    const finalPool = [...vizePools(c.slug, finalUnits).values()].reduce((n, l) => n + l.length, 0);
     const cards = [
       {
         kind: "final",
@@ -1190,6 +1192,15 @@
           : "Bu ders için final soruları henüz yok.",
         href: quizN ? `#/course/${c.slug}/quiz` : null,
         badge: quizN ? "Puanlanır" : "Yakında",
+      },
+      {
+        kind: "finalprova",
+        title: "Final provası",
+        desc: finalPool
+          ? `${finalPool} soruluk havuzdan ${GRADING.questions} soru · ${finalUnits.length} ünitenin tamamı · AÖF puanı. Vize tarihini beklemez; sonuç vize puanınla birleşip dönem sonunu gösterir.`
+          : "Bu ders için final provası havuzu henüz yok.",
+        href: finalPool ? `#/deneme?ders=${encodeURIComponent(c.slug)}&kapsam=final` : null,
+        badge: finalPool ? "Tüm üniteler" : "Yakında",
       },
       {
         kind: "vize",
@@ -3485,12 +3496,27 @@
   // payını alır. Havuz: çıkmış vizeler (p) ve ünite quizleri (u); A/B grubu tekrarları bir kez sayılır.
   // Sonuçta her dersin puanı study.grades[slug].tahmin = { p, t } olarak #/puan'a yazılır.
   const examScopeName = (scope) => (scope === "final" ? "final" : "vize");
+  // ?kapsam=final|vize sınav planındaki kapsamı geçersiz kılar: final provası vize tarihini beklemez.
+  // Adres kapsam yazdığında sayfa bunu "elle seçildi" diye anar; plan bugün aynı kapsamda olsa bile satır kalır.
+  // ?ders=<slug> yalnız o dersi işaretli getirir (sınav merkezindeki "Final provası" kartı bunu kullanır).
   function vizeSetup() {
     const plan = activePlan();
-    const scope = plan ? plan.scope : "vize";
-    const exam = plan ? plan.exam : nextPreset();
-    const units = (slug) => (plan && plan.units[slug]) || defaultUnits(bySlug[slug], scope);
-    return { plan, scope, exam, units };
+    const q = new URLSearchParams(location.hash.split("?")[1] || "");
+    const want = q.get("kapsam");
+    const planScope = plan ? plan.scope : "vize";
+    // explicit: adres kendi kapsamını yazdı. Bugün plan aynı kapsamda olsa bile adres seçimi görünür kalır,
+    // yoksa paylaşılan bir final provası bağlantısı final tarihi yaklaşınca kapsam satırını sessizce kaybeder.
+    const explicit = want === "final" || want === "vize";
+    const scope = explicit ? want : planScope;
+    const over = scope !== planScope;
+    let exam = plan ? plan.exam : nextPreset();
+    if (over) {
+      // Elle seçilen kapsam kendi sınavını gösterir: vize geçmişse geri sayım yerine satır hiç çizilmez.
+      exam = (EXAMS || []).filter((e) => e.scope === scope && daysUntil(e.end || e.date) >= 0)
+        .sort((a, b) => daysUntil(a.date) - daysUntil(b.date))[0] || null;
+    }
+    const units = (slug) => (plan && !over && plan.units[slug]) || defaultUnits(bySlug[slug], scope);
+    return { plan, scope, exam, units, over, explicit, ders: q.get("ders") };
   }
   // Ünite başına havuz: çıkmış ve ünite quiz soruları, aynı kök + cevap bir kez.
   function vizePools(slug, units) {
@@ -3572,17 +3598,19 @@
   }
 
   function viewVize() {
-    const { scope, exam, units } = vizeSetup();
+    const { scope, exam, units, over, explicit, ders } = vizeSetup();
     const name = scope === "final" ? "Deneme finali" : "Deneme vizesi";
     const head = `<p class="crumbs"><a href="#/sinavlar">Sınavlar</a> / ${name}</p><p class="eyebrow">Sınav provası</p>`;
     const avail = COURSES.filter((c) => [...vizePools(c.slug, units(c.slug)).values()].some((l) => l.length));
     if (!avail.length) return `${head}<h1>${name}</h1><p class="muted">Soru arşivi yüklenemedi. İnternete bağlanınca sayfayı yenile; bir kez açıldıktan sonra internetsiz de çalışır.</p>`;
     const plan = activePlan();
-    const chosen = plan ? avail.filter((c) => plan.courses.includes(c.slug)) : avail;
+    const chosen = ders ? avail.filter((c) => c.slug === ders) : plan ? avail.filter((c) => plan.courses.includes(c.slug)) : avail;
     const pre = new Set((chosen.length ? chosen : avail).map((c) => c.slug));
     const d = exam ? daysUntil(exam.date) : null;
+    const lead = `Gerçek sınavın provası: ${ders ? "tek dersten" : "her dersten"} ${GRADING.questions} soru, ${ders ? "bu ders için" : "ders başına"} ${Math.round(GRADING.questions * MOCK_MIN_PER_Q)} dakika, tek kitapçıkta ortak süre. Sorular ${examScopeName(scope)} kapsamındaki ünitelere çıkmış sınavlardaki paylarına göre dağılır; ünite içinde çıkmış vizelerde birden çok yıl tekrar eden cevaplara sahip sorular daha olasıdır. ${scope === "final" ? "Bitirince puanın, not hesaplayıcıdaki (yoksa deneme vizesinden gelen) vize puanınla birleşip dönem sonucunu gösterir; vize tahminini değiştirmez." : `Bitirince her dersin tahmini ${examScopeName(scope)} puanı not hesaplayıcıya yazılır.`}`;
     return `${head}<h1>${name}</h1>
-      <p class="lead muted">Gerçek sınavın provası: her dersten ${GRADING.questions} soru, ders başına ${Math.round(GRADING.questions * MOCK_MIN_PER_Q)} dakika, tek kitapçıkta ortak süre. Sorular ${examScopeName(scope)} kapsamındaki ünitelere çıkmış sınavlardaki paylarına göre dağılır; ünite içinde çıkmış vizelerde birden çok yıl tekrar eden cevaplara sahip sorular daha olasıdır. Bitirince her dersin tahmini ${examScopeName(scope)} puanı not hesaplayıcıya yazılır.</p>
+      <p class="lead muted">${lead}</p>
+      ${explicit ? `<p class="freq-sum">Kapsam: <b>${examScopeName(scope)}</b>, adresten elle seçildi${over ? ` (sınav planındaki ${examScopeName(plan ? plan.scope : "vize")} yerine)` : ""}. Planlı provaya dönmek için <a href="#/deneme">deneme sayfasını</a> normal aç.</p>` : ""}
       ${exam ? `<p class="freq-sum"><b>${esc(exam.name)}</b> · ${fmtDate(exam.date)}${d > 0 ? ` · ${d} gün kaldı` : d === 0 ? " · bugün" : ""}</p>` : ""}
       <form class="mix-form desk-card" id="vize-form">
         <fieldset><legend>Dersler</legend><div class="chk-row">
@@ -3604,7 +3632,8 @@
 
   function bindVize() {
     const f = document.getElementById("vize-form");
-    if (!f) return;
+    if (!f || f.dataset.wired) return;
+    f.dataset.wired = "1";
     const { scope, units } = vizeSetup();
     const read = () => ({
       courses: [...f.querySelectorAll("[name=course]:checked")].map((x) => x.value),
@@ -3639,18 +3668,26 @@
       const o = read();
       const ids = o.courses.flatMap((slug) => vizePick(slug, units(slug), o.fresh, o.freq));
       if (!ids.length) return;
-      f.hidden = true;
       const hist = document.querySelector(".mock-hist");
-      if (hist) hist.hidden = true;
       const title = scope === "final" ? "Deneme finali" : "Deneme vizesi";
       const mockRoot = document.getElementById("vize-root");
-      runMock(mockRoot, ids, {
-        mode: "deneme", kind: "vize", title, courses: o.courses, freq: o.freq,
-        minutes: o.courses.length * GRADING.questions * MOCK_MIN_PER_Q,
-        conf: o.conf ? "force" : false,
-        extraResult: (ids2, answers, opts) => vizeResultHtml(ids2, answers, scope, opts),
-      });
-      mockRoot.scrollIntoView({ block: "start" });
+      f.hidden = true;
+      if (hist) hist.hidden = true;
+      try {
+        runMock(mockRoot, ids, {
+          mode: "deneme", kind: "vize", title, courses: o.courses, freq: o.freq,
+          minutes: o.courses.length * GRADING.questions * MOCK_MIN_PER_Q,
+          conf: o.conf ? "force" : false,
+          extraResult: (ids2, answers, opts) => vizeResultHtml(ids2, answers, scope, opts),
+        });
+      } catch (err) {
+        // Deneme kurulamadıysa formu geri ver: kapalı form + boş panel yerine yeniden denenecek bir ekran kalsın.
+        f.hidden = false;
+        if (hist) hist.hidden = false;
+        mockRoot.innerHTML = `<p class="freq-sum" role="alert">Deneme başlatılamadı. Sayfayı yenileyip yeniden dene.</p>`;
+        throw err;
+      }
+      if (mockRoot.firstChild) mockRoot.scrollIntoView({ block: "start" });
     });
   }
 

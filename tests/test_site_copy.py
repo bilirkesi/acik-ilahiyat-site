@@ -420,5 +420,56 @@ class TestMockExamFlow(unittest.TestCase):
         self.assertIn("ağırlık devreye girmedi", template_source())
 
 
+class TestFinalRehearsal(unittest.TestCase):
+    """Final provası tek dersten ve plan beklemeden açılabilir; kartı sınav merkezinde durur."""
+
+    def setUp(self) -> None:
+        self.src = template_source()
+
+    def setup_block(self) -> str:
+        src = self.src
+        return src[src.index("function vizeSetup("):src.index("function viewVize(")]
+
+    def test_scope_and_course_come_from_the_url(self) -> None:
+        block = self.setup_block()
+        self.assertIn('.get("kapsam")', block)
+        self.assertIn('.get("ders")', block)
+        self.assertIn('want === "final" || want === "vize"', block)
+
+    def test_a_forced_scope_shows_its_own_exam(self) -> None:
+        block = self.setup_block()
+        self.assertIn('e.scope === scope && daysUntil(e.end || e.date) >= 0', block)
+
+    def test_the_exam_hub_links_the_final_rehearsal(self) -> None:
+        block = self.src[self.src.index("function viewExamHub("):self.src.index("const pastList = sessions.map")]
+        self.assertIn('title: "Final provası"', block)
+        self.assertIn("#/deneme?ders=", block)
+        self.assertIn("kapsam=final", block)
+        self.assertIn('defaultUnits(c, "final")', block)
+
+    def test_a_failed_start_gives_the_form_back(self) -> None:
+        # Deneme kurulamazsa form kapalı kalmamalı: boş panel yerine görünür bir uyarı ve tekrar denenebilir form.
+        block = self.src[self.src.index("function bindVize("):self.src.index("function vizeResultHtml(")]
+        self.assertIn('if (!f || f.dataset.wired) return;', block)
+        self.assertIn("} catch (err) {", block)
+        self.assertIn("f.hidden = false;", block)
+        self.assertIn('role="alert"', block)
+
+    def test_a_url_scope_stays_visible_when_the_plan_matches(self) -> None:
+        # Adres kendi kapsamını yazdığında not görünür kalır; plan bugün aynı kapsamda olsa da satır sessizce kaybolmaz.
+        block = self.setup_block()
+        self.assertIn('const explicit = want === "final" || want === "vize";', block)
+        self.assertIn("const scope = explicit ? want : planScope;", block)
+        view = self.src[self.src.index("function viewVize("):self.src.index("function bindVize(")]
+        self.assertIn('explicit ? `<p class="freq-sum">Kapsam:', view)
+
+    def test_a_final_rehearsal_does_not_claim_to_write_the_calculator(self) -> None:
+        # Final provası vize tahminini ezmez; kapsam notu buna göre yazılır.
+        block = self.src[self.src.index("function viewVize("):self.src.index("function bindVize(")]
+        self.assertIn('scope === "final" ? "Bitirince puanın', block)
+        self.assertIn("vize tahminini değiştirmez", block)
+        self.assertIn("elle seçildi", block)
+
+
 if __name__ == "__main__":
     unittest.main()
