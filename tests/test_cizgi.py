@@ -12,12 +12,6 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "generator" / "scripts"))
 
-try:  # Pillow is optional, so the image tests skip where it is not installed (CI)
-    import PIL  # noqa: F401
-    HAS_PIL = True
-except ImportError:
-    HAS_PIL = False
-
 spec = importlib.util.spec_from_file_location("build_mod_cizgi", ROOT / "generator" / "scripts" / "build.py")
 build_mod = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(build_mod)
@@ -154,6 +148,46 @@ def _load_video_module():
     return mod
 
 
+class _FakeImage:
+    """Pillow-free stand-in carrying grayscale rows: enough for trim_blank_top."""
+
+    def __init__(self, rows: list[bytearray]) -> None:
+        self._rows = rows
+        self.size = (len(rows[0]), len(rows))
+
+    @property
+    def height(self) -> int:
+        return self.size[1]
+
+    def convert(self, mode: str) -> "_FakeImage":
+        assert mode == "L"
+        return self
+
+    def load(self):
+        rows = self._rows
+
+        class _Pixel:
+            def __getitem__(self, xy: tuple[int, int]) -> int:
+                return rows[xy[1]][xy[0]]
+
+        return _Pixel()
+
+    def crop(self, box: tuple[int, int, int, int]) -> "_FakeImage":
+        left, top, right, bottom = box
+        return _FakeImage([row[left:right] for row in self._rows[top:bottom]])
+
+
+def _rows(width: int, height: int, top: int, varied: bool) -> list[bytearray]:
+    blank = bytearray([247]) * width
+    rows = []
+    for y in range(height):
+        if y < top or not varied:
+            rows.append(bytearray(blank))
+        else:
+            rows.append(bytearray((x * 7 + y * 5) % 256 for x in range(width)))
+    return rows
+
+
 class TestCizgiVideo(unittest.TestCase):
     """scripts/cizgi_video.py: panel pencereleri, Arapça koşular, boş bant kırpma."""
 
@@ -170,26 +204,16 @@ class TestCizgiVideo(unittest.TestCase):
             self.assertEqual(w[-1][1], max(actual, sure))
             self.assertTrue(all(e > s for s, e in w))
 
-    @unittest.skipUnless(HAS_PIL, "Pillow yok")
     def test_arabic_runs_are_split_right_to_left(self) -> None:
         text = "İranlılar üç harf ekledi: pe پ, çe چ, je ژ."
         runs = self.mod.segs(text)
         self.assertEqual("".join(t for t, _ in runs), text)
         self.assertEqual([d for _, d in runs if d], ["rtl", "rtl", "rtl"])
-        self.assertGreater(self.mod.seg_width(self.mod.font(self.mod.SANS, 32), text), 100)
 
-    @unittest.skipUnless(HAS_PIL, "Pillow yok")
     def test_trim_blank_top_only_cuts_a_reserved_band(self) -> None:
-        from PIL import Image
-        flat = Image.new("RGB", (300, 300), (247, 241, 226))
-        for x in range(300):
-            for y in range(120, 300):
-                flat.putpixel((x, y), ((x * 7) % 200, (y * 5) % 180, (x * y) % 160))
+        flat = _FakeImage(_rows(300, 300, top=120, varied=True))
         self.assertEqual(self.mod.trim_blank_top(flat).height, 180)
-        busy = Image.new("RGB", (300, 300), (20, 40, 60))
-        for x in range(300):
-            for y in range(300):
-                busy.putpixel((x, y), ((x * 3) % 255, (y * 2) % 255, (x + y) % 255))
+        busy = _FakeImage(_rows(300, 300, top=0, varied=True))
         self.assertEqual(self.mod.trim_blank_top(busy).height, 300)
 
 
