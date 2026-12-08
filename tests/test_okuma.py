@@ -27,10 +27,16 @@ class TestOkumaData(unittest.TestCase):
     def test_every_paragraph_has_page_text_and_reading(self) -> None:
         for m in self.d["metinler"]:
             self.assertIn(m["ceviri"], ("kitap", "claude"), m["id"])
+            # Kitap dışı ek metin (telif süresi dolmuş) kendi kaynağını taşır; sayfa numarası kitap içindir.
+            if m.get("kaynak"):
+                self.assertTrue(m.get("kaynakKisa"), m["id"])
             for p in m["parcalar"]:
-                self.assertRegex(p["s"], r"^\d+(-\d+)?$", m["id"])
-                self.assertTrue(ARABIC.search(p["ota"]), (m["id"], p["s"]))
-                self.assertTrue(p["latin"].strip(), (m["id"], p["s"]))
+                if m.get("kaynak"):
+                    self.assertNotIn("s", p, m["id"])
+                else:
+                    self.assertRegex(p["s"], r"^\d+(-\d+)?$", m["id"])
+                self.assertTrue(ARABIC.search(p["ota"]), (m["id"], p.get("s")))
+                self.assertTrue(p["latin"].strip(), (m["id"], p.get("s")))
                 self.assertFalse(ARABIC.search(p["latin"]), "çeviri yazıda Arap harfi kalmasın: " + p["latin"][:40])
 
     def test_glossary_links_point_to_real_entries_and_real_words(self) -> None:
