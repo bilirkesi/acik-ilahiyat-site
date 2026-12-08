@@ -5602,17 +5602,34 @@
     document.querySelectorAll("video").forEach((v) => { if (v !== playing && !v.paused) v.pause(); });
   }, true);
   // Şerit videosu araçları: hız ve uyku sayacı.
-  const VIDEO_CACHE = "pu-cizgi-video";
-  const videoKey = (rel) => new URL(rel, location.origin + location.pathname).href;
-  function videoCaches() { return "caches" in window && /^https?:$/.test(location.protocol); }
+  const VIDEO_DB = "pu-video";
+  const VIDEO_STORE = "files";
+  function videoStoreOk() { try { return "indexedDB" in window && !!indexedDB; } catch (e) { return false; } }
+  function videoDb() {
+    return new Promise((res, rej) => {
+      const req = indexedDB.open(VIDEO_DB, 1);
+      req.onupgradeneeded = () => { if (!req.result.objectStoreNames.contains(VIDEO_STORE)) req.result.createObjectStore(VIDEO_STORE); };
+      req.onsuccess = () => res(req.result);
+      req.onerror = () => rej(req.error);
+    });
+  }
+  async function videoRun(mode, key, value) {
+    const db = await videoDb();
+    return new Promise((res, rej) => {
+      const store = db.transaction(VIDEO_STORE, mode).objectStore(VIDEO_STORE);
+      const req = mode === "readonly" ? store.get(key) : value === null ? store.delete(key) : store.put(value, key);
+      req.onsuccess = () => res(req.result || null);
+      req.onerror = () => rej(req.error);
+    });
+  }
+  async function videoStored(rel) { return videoStoreOk() ? videoRun("readonly", rel).catch(() => null) : null; }
   async function hydrateCizgiVideos() {
-    if (!videoCaches()) return;
+    if (!videoStoreOk()) return;
     for (const v of document.querySelectorAll("figure.cz-video video[data-rel]")) {
-      const cache = await caches.open(VIDEO_CACHE);
-      const hit = await cache.match(videoKey(v.dataset.rel));
+      const hit = await videoStored(v.dataset.rel);
       const btn = v.closest("figure").querySelector(".cz-off");
       if (hit) {
-        v.src = URL.createObjectURL(await hit.blob());
+        v.src = URL.createObjectURL(hit);
         if (btn) btn.textContent = "Çevrimdışından çıkar";
       }
     }
@@ -5647,20 +5664,18 @@
     });
     const off = fig.querySelector(".cz-off");
     if (off) off.addEventListener("click", async () => {
-      if (!videoCaches()) { off.textContent = "Tarayıcı desteklemiyor"; return; }
+      if (!videoStoreOk()) { off.textContent = "Tarayıcı desteklemiyor"; return; }
       const rel = off.dataset.off;
       off.textContent = "Kaydediliyor…";
       try {
-        const cache = await caches.open(VIDEO_CACHE);
-        const key = videoKey(rel);
-        if (await cache.match(key)) {
-          await cache.delete(key);
+        if (await videoStored(rel)) {
+          await videoRun("readwrite", rel, null);
           off.textContent = "Çevrimdışına al";
           return;
         }
         const res = await fetch(rel, { cache: "no-store" });
         if (!res.ok) throw new Error(String(res.status));
-        await cache.put(key, new Response(await res.blob(), { status: 200, headers: res.headers }));
+        await videoRun("readwrite", rel, await res.blob());
         off.textContent = "Çevrimdışından çıkar";
       } catch (err) {
         off.textContent = "Kaydedilemedi";
