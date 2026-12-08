@@ -209,7 +209,8 @@ def course_data(proj, slug):
     if okuma.exists():
         ok = json.loads(okuma.read_text(encoding="utf-8"))
         course["okuma"] = [{"id": t["id"], "unite": t.get("unite"), "baslik": t["baslik"], "yazar": t.get("yazar", ""),
-                            "ceviri": t.get("ceviri", "")} for t in ok.get("metinler", [])]
+                            "ceviri": t.get("ceviri", ""), **({"kaynak": t["kaynak"]} if t.get("kaynak") else {})}
+                           for t in ok.get("metinler", [])]
         if ok.get("kaynak"):
             course["okumaKaynak"] = ok["kaynak"]
     # Çizgi roman: senaryo cizgi.js'e (ayrı paket); data.js'e ünite listesi ve panel görselleri
