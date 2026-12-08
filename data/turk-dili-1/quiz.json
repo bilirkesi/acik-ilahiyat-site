@@ -406,6 +406,326 @@
       ],
       "hint": "Balkan coğrafyasında uzun yüzyıllar Osmanlı idaresinde kalmış bir Slav dilini düşününüz.",
       "type": "multiple_choice"
+    },
+    {
+      "question": "“Sabaha kadar okudu o kitabı kardeşim.” cümlesinin özellikleri aşağıdakilerin hangisinde doğru sıralanmıştır?",
+      "hint": "Yüklemi bul: türü ve yeri ne?",
+      "type": "multiple_choice",
+      "answerOptions": [
+        {
+          "text": "Basit cümle - fiil cümlesi - devrik cümle",
+          "isCorrect": true,
+          "rationale": "Tek yargı bildirdiği için basit, yüklemi çekimli fiil ('okudu') olduğu için fiil, yüklemi sonda olmadığı için devrik cümledir."
+        },
+        {
+          "text": "Basit cümle - isim cümlesi - kurallı cümle",
+          "isCorrect": false,
+          "rationale": "Yüklem 'okudu' çekimli bir fiildir; yüklem sonda da değildir."
+        },
+        {
+          "text": "Birleşik cümle - fiil cümlesi - devrik cümle",
+          "isCorrect": false,
+          "rationale": "Cümlede tek yargı vardır, fiilimsi ya da ikinci yüklem yoktur; cümle basittir."
+        },
+        {
+          "text": "Basit cümle - fiil cümlesi - kurallı cümle",
+          "isCorrect": false,
+          "rationale": "Yüklem cümlenin sonunda değil, ortasındadır; cümle devriktir."
+        },
+        {
+          "text": "Sıralı cümle - isim cümlesi - devrik cümle",
+          "isCorrect": false,
+          "rationale": "Tek yüklem vardır ve yüklem fiildir."
+        }
+      ]
+    },
+    {
+      "question": "Aşağıdaki cümlelerin hangisinde cümle dışı öge vardır?",
+      "hint": "Hitaplar yükleme bağlanmaz.",
+      "type": "multiple_choice",
+      "answerOptions": [
+        {
+          "text": "Arkadaşlar, toplantı yarın saat onda başlayacak.",
+          "isCorrect": true,
+          "rationale": "'Arkadaşlar' bir hitaptır; yüklemle ilgili bir görev üstlenmediği için cümle dışı öge sayılır."
+        },
+        {
+          "text": "Toplantı yarın saat onda başlayacak.",
+          "isCorrect": false,
+          "rationale": "Özne, zarf tümleci ve yüklemden oluşur; cümle dışı öge yoktur."
+        },
+        {
+          "text": "Raporları masanın üstüne bıraktım.",
+          "isCorrect": false,
+          "rationale": "Nesne, dolaylı tümleç ve yüklem vardır."
+        },
+        {
+          "text": "Kardeşim bu sabah erkenden yola çıktı.",
+          "isCorrect": false,
+          "rationale": "Öğelerin hepsi yüklemle ilgilidir."
+        },
+        {
+          "text": "Bu kitabı sana yarın getiririm.",
+          "isCorrect": false,
+          "rationale": "Hitap ya da cümleler arası bağlayıcı yoktur."
+        }
+      ]
+    },
+    {
+      "question": "Aşağıdakilerden hangisi devrik ve olumlu bir ad (isim) cümlesidir?",
+      "hint": "Yüklem ad soylu mu, sonda mı, olumsuzluk var mı?",
+      "type": "multiple_choice",
+      "answerOptions": [
+        {
+          "text": "Çok güzeldi o akşamki konser.",
+          "isCorrect": true,
+          "rationale": "Yüklem 'güzeldi' ad soyludur, cümlenin sonunda değildir ve olumsuzluk taşımaz: devrik, olumlu ad cümlesi."
+        },
+        {
+          "text": "O akşamki konser çok güzeldi.",
+          "isCorrect": false,
+          "rationale": "Ad cümlesidir ve olumludur, ama yüklem sonda olduğu için kurallıdır."
+        },
+        {
+          "text": "Konsere gitmedik o akşam.",
+          "isCorrect": false,
+          "rationale": "Yüklem çekimli fiildir ve cümle olumsuzdur."
+        },
+        {
+          "text": "O konser hiç de güzel değildi.",
+          "isCorrect": false,
+          "rationale": "Ad cümlesidir ama 'değil' ile olumsuzdur ve kurallıdır."
+        },
+        {
+          "text": "Biletleri dün akşam aldık.",
+          "isCorrect": false,
+          "rationale": "Yüklemi fiil olan kurallı bir cümledir."
+        }
+      ]
+    },
+    {
+      "question": "Aşağıdaki cümlelerin hangisinde “büyük” sözcüğü ad (isim) görevinde kullanılmıştır?",
+      "hint": "Sözcük bir adı niteliyor mu, yoksa adın yerini mi tutuyor?",
+      "type": "multiple_choice",
+      "answerOptions": [
+        {
+          "text": "Büyükler bu konuda bize hep örnek oldu.",
+          "isCorrect": true,
+          "rationale": "'Büyükler' çoğul eki alıp bir varlığı karşılıyor; niteleme yapmadığı için ad görevindedir."
+        },
+        {
+          "text": "Büyük bir evde oturuyorlar.",
+          "isCorrect": false,
+          "rationale": "'Ev' adını nitelediği için sıfattır."
+        },
+        {
+          "text": "Bu iş için büyük emek verdi.",
+          "isCorrect": false,
+          "rationale": "'Emek' adını niteleyen sıfattır."
+        },
+        {
+          "text": "Odanın en büyük penceresi bahçeye bakıyor.",
+          "isCorrect": false,
+          "rationale": "'Pencere' adını niteleyen sıfattır."
+        },
+        {
+          "text": "Şehrin büyük caddelerinde trafik vardı.",
+          "isCorrect": false,
+          "rationale": "'Cadde' adını niteleyen sıfattır."
+        }
+      ]
+    },
+    {
+      "question": "Aşağıdakilerden hangisi yapı bakımından bağlı cümledir?",
+      "hint": "İki bağımsız cümleyi birbirine ne bağlar?",
+      "type": "multiple_choice",
+      "answerOptions": [
+        {
+          "text": "Çok çalıştı ama sınavı kazanamadı.",
+          "isCorrect": true,
+          "rationale": "İki bağımsız yargı 'ama' bağlacıyla birbirine bağlandığı için bağlı cümledir."
+        },
+        {
+          "text": "Kardeşim dün akşam eve geç geldi.",
+          "isCorrect": false,
+          "rationale": "Tek yargılı basit cümledir."
+        },
+        {
+          "text": "Bu kitabı sana yarın getiririm.",
+          "isCorrect": false,
+          "rationale": "Tek yargılı basit cümledir."
+        },
+        {
+          "text": "Öğretmen sınıfa girdi mi?",
+          "isCorrect": false,
+          "rationale": "Tek yargılı soru cümlesidir."
+        },
+        {
+          "text": "Bahçedeki ağaçlar çiçek açtı.",
+          "isCorrect": false,
+          "rationale": "Tek yargılı basit cümledir."
+        }
+      ]
+    },
+    {
+      "question": "Bir dilin kendi ağız ve lehçelerinden ölçünlü dile aldığı sözcüklere ne ad verilir?",
+      "hint": "Kaynak dilin içinde mi, dışında mı?",
+      "type": "multiple_choice",
+      "answerOptions": [
+        {
+          "text": "İç alıntı",
+          "isCorrect": true,
+          "rationale": "Ağızlar ölçünlü dile zaman zaman sözcük verir; bir dilin kendi ağız ve lehçelerinden yaptığı bu alıntılara iç alıntı denir."
+        },
+        {
+          "text": "Dış alıntı",
+          "isCorrect": false,
+          "rationale": "Başka dillerden alınan sözcüklerdir."
+        },
+        {
+          "text": "Yan alıntı",
+          "isCorrect": false,
+          "rationale": "Kitapta bu adla bir alıntı türü tanımlanmaz."
+        },
+        {
+          "text": "Yabancı alıntı",
+          "isCorrect": false,
+          "rationale": "Başka bir dilden gelen sözcükler için kullanılır."
+        },
+        {
+          "text": "Örnekseme",
+          "isCorrect": false,
+          "rationale": "Var olan bir kalıba benzetilerek sözcük türetmedir."
+        }
+      ]
+    },
+    {
+      "question": "Türkiye Türkçesi, Azerice, Gagavuzca ve Türkmence etnik sınıflandırmada hangi grupta yer alır?",
+      "hint": "Güneybatı grubunun etnik adı.",
+      "type": "multiple_choice",
+      "answerOptions": [
+        {
+          "text": "Oğuz Türkçesi",
+          "isCorrect": true,
+          "rationale": "Bu diller yönlere göre Güneybatı (Batı) grubuna, etnik sınıflandırmada Oğuz Türkçesine girer: Gagavuzca, Türkiye Türkçesi ve Azerice batı, Türkmence doğu kolundadır."
+        },
+        {
+          "text": "Kıpçak Türkçesi",
+          "isCorrect": false,
+          "rationale": "Kazakça, Kırgızca, Tatarca gibi Kuzeybatı (Kıpçak) grubu dilleridir."
+        },
+        {
+          "text": "Çağatay Türkçesi",
+          "isCorrect": false,
+          "rationale": "Özbekçe ve Uygurcanın tarihî yazı dilidir."
+        },
+        {
+          "text": "Sibirya Türkçesi",
+          "isCorrect": false,
+          "rationale": "Yakutça, Tuvaca gibi Kuzeydoğu grubu dilleridir."
+        },
+        {
+          "text": "Bulgar Türkçesi",
+          "isCorrect": false,
+          "rationale": "Bugün yalnız Çuvaşça ile temsil edilen r/l grubudur."
+        }
+      ]
+    },
+    {
+      "question": "“öpke > öfke” değişimi aşağıdaki ses olaylarından hangisine örnektir?",
+      "hint": "p ile f arasındaki fark ne?",
+      "type": "multiple_choice",
+      "answerOptions": [
+        {
+          "text": "Süreklileşme",
+          "isCorrect": true,
+          "rationale": "Süreksiz 'p' ünsüzü sürekli 'f' ünsüzüne dönüşmüştür: süreklileşme."
+        },
+        {
+          "text": "Süreksizleşme",
+          "isCorrect": false,
+          "rationale": "Tersine, sürekli bir ünsüzün süreksizleşmesidir."
+        },
+        {
+          "text": "Ötümlüleşme",
+          "isCorrect": false,
+          "rationale": "p > f değişiminde ötümlülük değişmez; ikisi de ötümsüzdür."
+        },
+        {
+          "text": "Ünsüz tekleşmesi",
+          "isCorrect": false,
+          "rationale": "İkiz ünsüzün teke inmesidir."
+        },
+        {
+          "text": "Ötümsüzleşme",
+          "isCorrect": false,
+          "rationale": "Ötümlü bir ünsüzün ötümsüzleşmesidir."
+        }
+      ]
+    },
+    {
+      "question": "Türk Dil Kurumunun kuruluşuyla başlayan terim çalışmalarında ilk uygulama Atatürk'ün hangi alandaki terimler üzerine yaptığı çalışmadır?",
+      "hint": "'Üçgen', 'açı', 'çap' gibi terimleri düşün.",
+      "type": "multiple_choice",
+      "answerOptions": [
+        {
+          "text": "Geometri",
+          "isCorrect": true,
+          "rationale": "Türkçenin bilim dili olarak işlenmesinde ilk uygulama Atatürk'ün geometri terimleri üzerine yaptığı çalışmadır."
+        },
+        {
+          "text": "Kimya",
+          "isCorrect": false,
+          "rationale": "Atatürk'ün terim çalışması kimya alanında değildir."
+        },
+        {
+          "text": "Fizik",
+          "isCorrect": false,
+          "rationale": "Atatürk'ün terim çalışması fizik alanında değildir."
+        },
+        {
+          "text": "Coğrafya",
+          "isCorrect": false,
+          "rationale": "Atatürk'ün terim çalışması coğrafya alanında değildir."
+        },
+        {
+          "text": "Tarih",
+          "isCorrect": false,
+          "rationale": "Tarih tezi ayrı bir çalışmadır; terim kitabı geometri üzerinedir."
+        }
+      ]
+    },
+    {
+      "question": "Sosyal medyada Türkçe kullanımında karşılaşılan en temel sorun aşağıdakilerden hangisidir?",
+      "hint": "'slm', 'nbr' gibi yazımlar.",
+      "type": "multiple_choice",
+      "answerOptions": [
+        {
+          "text": "Ünlüleri yazmadan yalnızca ünsüzlerle yazışmak",
+          "isCorrect": true,
+          "rationale": "'Slm', 'nbr' gibi ünlüleri atarak yazma sosyal medyada Türkçenin en temel kullanım sorunudur."
+        },
+        {
+          "text": "Ses dosyaları paylaşmak",
+          "isCorrect": false,
+          "rationale": "Bir dil kullanım sorunu değildir."
+        },
+        {
+          "text": "Görüntü dosyaları paylaşmak",
+          "isCorrect": false,
+          "rationale": "Bir dil kullanım sorunu değildir."
+        },
+        {
+          "text": "Hızlı haber almak",
+          "isCorrect": false,
+          "rationale": "İletişim hızının kendisi sorun sayılmaz."
+        },
+        {
+          "text": "Müzik dosyaları paylaşmak",
+          "isCorrect": false,
+          "rationale": "Bir dil kullanım sorunu değildir."
+        }
+      ]
     }
   ]
 }

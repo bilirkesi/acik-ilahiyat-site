@@ -5,7 +5,7 @@ description: Bu bölümde Haricilerin tekfir söylemine tepki olarak doğan Mür
 course: islam-mezhepleri-tarihi
 chapter: 4
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T18:22:38Z }
 notebook: "https://notebooklm.google.com/notebook/ad4a99c9-cc96-4f29-92f5-ca8638bc42c2"
 ---
 
@@ -152,78 +152,6 @@ ve toplum genelinde uygulamış oldukları zulüm politikaları, Halife Hişâm 
 zamanında Zeyd b. Ali’nin liderliğinde yeni bir isyan hareketinin ortaya çıkmasına sebep
 olmuştur.
 Emevîler’in haksızlıkları ve Ehl-i Beyt’e düşmanlıkları, özellikle Ehl-i Beyt’in içinde… ⟦2⟧ ⟦3⟧ ⟦4⟧ ⟦5⟧ ⟦6⟧
-
-### Ünite 7: Nusayrîlik, Dürzîlik, Yezidîlik
-*AÖF ders kitabı, Ünite 7, PDF sayfa ~141-155.*
-
-7. Ünite - Nusayrîlik, Dürzîlik, Yezidîlik
-İsmailîler ve öteki muhalif guruplarla mücadeleye giren fırka, Sincâr dağlarından gelen
-Emîr Mekzûn es-Sincârî’nin 622/1223 yılında muhalifleri yenilgiye uğratıp bölgeyi ele ge­
-çirmesiyle birlikte belirli bir rahatlık yakalamıştır.
-Memlükler döneminde Nusayrîler’in yaşadığı Cebel-i Ensâriyye’nin güneyindeki ka­
-leleri İsmailîler’den alan Sultan Baybars, toplumun yaygın İslamî anlayışa mensup züm­
-relere katılması için teşebbüslerde bulunmuştur. Batınîlere karşı sert tutumuyla tanınan
-Sultan Kalavun (1277-1290) döneminde fırkaya intisap etme yasaklandığı gibi, fırka men­
-suplarının bulunduğu yerlere cami yapma mecburiyeti getirmiş, ancak bu çabalar sonuç
-vermemiş, kısa bir süre sonra camiler tamamen atıl kalmıştır.
-Osmanlılar’ın 1526’da Mercidabık savaşı sonrasında ilgili bölgeleri imparatorluğa kat­
-masıyla birlikte Nusayrîler Osmanlı idaresine girmiş, uzun dönem Halep eyaletine bağlı
-olarak, mahalli şeyhlerin denetiminde muhtar bir hayat yaşamışlardır. Mısır’lı İbrahim
-Paşa’nın devlete karşı giriştiği harekatta (1839) büyük kayıplar vermelerine rağmen devlete
-karşı sadık kalan Nusayrî toplumu, siyasi ve ekonomik gelişmelere bağlı olarak bazı küçük
-çaplı isyanlara girişmişse de bunlar büyümeden bastırılmıştır. II. Abdülhamid zamanında
-diğer batınî topluluklar gibi Müslüman ahali arasında kabul edilerek mecburi askerliğe
-tabi tutulmuş, ayrıca bölgedeki Hıristiyan misyonerlerinin propagandalarına karşı tedbir
-talepleri dikkate alınarak destek vaadinde bulunulmuş, belli yerleşim merkezlerine cami­
-ler inşa edilip imamlar tayin edilmiştir. Ancak bu tedbirler sınırlı oranda kabul görmüş,
-Birinci Dünya Savaşı sonunda bölgenin önce İngilizler sonra Fransızlar tarafından işgali
-sonrasında ise tamamen son bulmuştur. Birinci Dünya Savaşı’nın ardından Fransızlar’la
-Suriye’li yetkililer arasında gerçekleşen görüşmelerden sonra 1920 yılında Alevî otonom
-bölgesi kurulmuş, 1936 yılında burası Suriye devletinin bir vilayeti kabul edilmiş, 1939
-yılında Fransa Lazkiye bölgesini Suriye’den ayırarak müstakil bir statü vermiş, aynı tarihte
-İskenderun sancağı Türkiye’de kalmış, uzun görüşmelerin ardından Lazkiye idaresi 1942
-yılında resmi törenle Suriye’ye katılmıştır.
-Nusayrî toplumu günümüzde Suriye, Türkiye ve Lübnan’da yaşamaktadır. Suriye’de
-Lazkiye ve Cebel-i Ensâriyye bölgesi başta olmak üzere ülkede tahminî olarak % 8-12 ara­
-sında gösterilen bir nüfus oranına sahiptir. Türkiye’de Hatay ile kısmen Adana ve Mersin’in
-çeşitli yerleşim birimlerinde, Lübnan’da ise daha çok kuzey kesimlerde on bin dolayında
-nüfusa sahip küçük bir gurup olarak varlığını devam ettirmektedir.
-İnanç Esasları ve İbadet Anlayışları
-İslâm coğrafyasında ortaya çıkmış olmakla birlikte, doğup geliştiği mekanlardaki ön­
-ceki inanç ve geleneklerin kalıntılarını üzerinde taşıyan Nusayrîlik, inanç karakteri ba­
-kımından, başta On İki İmam Şiîliği ve İsmailî Şiîlik olmak üzere Sabiîlik, Yahudilik ve
-Hıristiyanlık’a ait kimi inanç ve anlayışların harmanlandığı bir yapı hüviyetindedir.
-Daha sonra bazı sınırlı tasarruflara maruz kalmış olmakla birlikte, fırkanın temel
-inançları, Hamdan el-Hâsibî tarafından düzenlendiği kesin olan Kitabü’l-Mecmû’ya da­… ⟦1⟧
-
-**DÜRZÎLİK**
-
-Dürzîlik Fatımî halifelerinden Hâkim-Biemrillah döneminde (996-1021), onun ilah ol­
-duğunu, bütün dinlerin geçerliliklerinin bittiğini ileri süren aşırı (ğâlî) bir fırkadır. Şiî-
-İsmailî çevreden çıkan ve tamamen batınî bir karakter taşıyan fırka, Hâkim’in veziri Ham­
-za b. Ali tarafından kurulmuştur. Fırka, bütün dinî gerçekleri en geniş anlamıyla kapsayan
-müstakil bir sistem olduğunu savunması sebebiyle nadiren Hâkimiyye diye anılmışsa da
-genellikle Dürzîlik (Dürziyye) adıyla yaygınlaşmıştır. Bu isim fırkaya, önceleri Hamza’nın
-yakını ve dâisi iken daha sonra mürted sayılan Anuş Tekin (Neştekin) ed-Derezî’nin yo­
-ğun propagandalarından dolayı verilmiştir. Dürzîler, her ne kadar zamanla bu ismi belli
-ölçüde kabullenmişlerse de, tam anlamıyla tevhidi gerçekleştirdiklerini düşünerek ken­
-dilerini “Muvahhidûn” veya “Ehlü’t-tevhîd” diye anmış, kimi zaman da “Benû Marûf”
-ismini kullanmışlardır. ⟦2⟧
-
-**Teşekkülü ve Tarihi Gelişimi**
-
-Dürzîlik siyasi olarak Fatımî Devleti, kültürel olarak ise bu devletin dayandığı Batınî-
-İsmailî bir ortamda teşekkül edip gelişmiştir. Fırkanın kökeni ile ilgili çok farklı tezler ileri
-sürülmüşse de bu yapıya mensup insanların genel olarak kendilerini Arap asıllı saydıkları,
-İsmailî-Batınî-Ğâlî fikirlerin arkaplanında ise Maniheizm, Zerdüştîlik, Yeni Eflatunculuk,
-Helenizm, Gnostisizm ve Doğu Hıristiyan mezheplerinin izlerinin bulunduğu dikkate
-alındığında, fırkanın menşeine dair bir fikre ulaşılabilir.
-Dürzîlere göre, Hâkim-Biemrillah altıncı Fatimî halifesi olarak tahta çıktıktan kısa bir
-zaman sonra yeni bir dönemin geldiğini müjdelemek üzere etrafa davetçiler göndermiş­
-tir. “Keşf Dönemi” olarak da isimlendirilen bu devrede hakikatin ortaya çıkacağı, tevhidî
-bilginin kendisini bu harekete hazırlayan kimselere kapalı kalmayacağı ifade olunmuştur.
-Bunun için ilkin Seleme b. Abdülvehhab, ardından Muhmmed b. Vehb, onun ardından da
-İsmail b. Muhammed seçilmiş, her biri yedişer yıl görev yaparak gittikleri yerlerde ön ça­… ⟦3⟧ ⟦4⟧ ⟦5⟧ ⟦6⟧
 
 ### İlgili çıkmış vize soruları
 Metindeki ⟦n⟧ işaretleri bu listeye açılır. Alıntıya tıklayınca çözüm rehberinde soru açılır ve çözümü vurgulanır.

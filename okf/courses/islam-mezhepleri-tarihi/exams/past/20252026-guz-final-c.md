@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T18:22:38Z }
 resource: /courses/islam-mezhepleri-tarihi/exams/past/20252026-guz-final-c.md
 ---
 
@@ -76,6 +76,8 @@ E) Farklı kültürle karşılaşmak
 
 *Ünite:* Çağdaş İslâmî Akımlar
 
+*İlgili bölümler:* 10. bölüm (Çağdaş İslâmî Akımlar)
+
 *Anahtar kelimeler:* Mezhepleri Tarihi
 
 **Cevap anahtarı:** E) Mezheplerin sapkın yönlerini açıklamak
@@ -86,7 +88,7 @@ C) Mezhepler hakkında yapılmış çağdaş araştırmaları ortaya koymak
 D) Mezheplerin yayıldıkları bölgeleri tespit etmek
 E) Mezheplerin sapkın yönlerini açıklamak *
 
-**Çözüm:** Doğru cevap E) Mezheplerin sapkın yönlerini açıklamak; konu ünitesi Çağdaş İslâmî Akımlar.
+**Çözüm:** Doğru cevap E) Mezheplerin sapkın yönlerini açıklamak; konu ünitesi Çağdaş İslâmî Akımlar; ilgili ders bölümleri 10. bölüm.
 
 ## 5. Şiî düşüncesinde önemli yer tutan Ahbârîlik ile Usûlîlik arasındaki temel fark aşağıdakilerden hangisidir?
 
@@ -160,6 +162,8 @@ E) Beda
 
 *Ünite:* Nusayrîlik, Dürzîlik, Yezidîlik
 
+*İlgili bölümler:* 7. bölüm (Nusayrîlik, Dürzîlik ve Yezidîlik)
+
 *Anahtar kelimeler:* Nusayrîliğin
 
 **Cevap anahtarı:** A) Muhammed b. Nusayr en-Nemirî
@@ -170,7 +174,7 @@ C) Ali Nakî en-Nusayrî
 D) Ebû Said Meymûn en-Nâsırî
 E) Hamdan el-Hâsibî
 
-**Çözüm:** Doğru cevap A) Muhammed b. Nusayr en-Nemirî; konu ünitesi Nusayrîlik, Dürzîlik, Yezidîlik.
+**Çözüm:** Doğru cevap A) Muhammed b. Nusayr en-Nemirî; konu ünitesi Nusayrîlik, Dürzîlik, Yezidîlik; ilgili ders bölümleri 7. bölüm.
 
 ## 10. Yayınlanmış eski sınav soruları htttp://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı C Nusayrî inanç sisteminde “namaz”, “oruç”, “zekât” ve “hac” gibi ibadetlerin yorumlanışıyla ilgili aşağıdaki lerden hangisi yanlıştır?
 
@@ -212,6 +216,8 @@ E) Dürzîlik *
 
 *Ünite:* Alevîlik ve Bektaşîlik
 
+*İlgili bölümler:* 8. bölüm (Alevîlik ve Bektaşîlik)
+
 *Anahtar kelimeler:* Alevi-Bektaşi, Abdalan-ı Rum
 
 **Cevap anahtarı:** D) Geyikli Baba
@@ -222,11 +228,13 @@ C) Mevlana Celaleddin-i Rumi
 D) Geyikli Baba *
 E) Sarı Saltuk
 
-**Çözüm:** Doğru cevap D) Geyikli Baba; konu ünitesi Alevîlik ve Bektaşîlik.
+**Çözüm:** Doğru cevap D) Geyikli Baba; konu ünitesi Alevîlik ve Bektaşîlik; ilgili ders bölümleri 8. bölüm.
 
 ## 13. Aşağıdakilerden hangisi günümüz Alevi-Bektaşiliğine etki eden tasavvufi hareketlerden biri değildir?
 
 *Ünite:* Alevîlik ve Bektaşîlik
+
+*İlgili bölümler:* 8. bölüm (Alevîlik ve Bektaşîlik)
 
 *Anahtar kelimeler:* Alevi-Bektaşiliğine
 
@@ -238,11 +246,13 @@ C) Ekberilik *
 D) Vefailik
 E) Haydarilik
 
-**Çözüm:** Doğru cevap C) Ekberilik; konu ünitesi Alevîlik ve Bektaşîlik.
+**Çözüm:** Doğru cevap C) Ekberilik; konu ünitesi Alevîlik ve Bektaşîlik; ilgili ders bölümleri 8. bölüm.
 
 ## 14. Alevîlik ve Bektaşîlik geleneğinde “düşkünlük erkânı” hangi amaçla uygulanır?
 
 *Ünite:* Alevîlik ve Bektaşîlik
+
+*İlgili bölümler:* 8. bölüm (Alevîlik ve Bektaşîlik)
 
 *Anahtar kelimeler:* Alevîlik, Bektaşîlik
 
@@ -254,7 +264,7 @@ C) Muharrem ayında Kerbelâ şehitleri nin anılması
 D) Suçlunun cezasını çekip pişmanlık duyması üzerine yeniden topluma döndürülmesi *
 E) İki evli çiftin arasında yol kardeşliği kurulması
 
-**Çözüm:** Doğru cevap D) Suçlunun cezasını çekip pişmanlık duyması üzerine yeniden topluma döndürülmesi; konu ünitesi Alevîlik ve Bektaşîlik.
+**Çözüm:** Doğru cevap D) Suçlunun cezasını çekip pişmanlık duyması üzerine yeniden topluma döndürülmesi; konu ünitesi Alevîlik ve Bektaşîlik; ilgili ders bölümleri 8. bölüm.
 
 ## 15. Aşağıdakilerden hangisi Ahmedîliğin doğuşuna zemin hazırlayan sosyo-kültürel koşullardan biri değildir?
 

@@ -32,10 +32,12 @@ ISLAM_UNIT_TO_CHAPTERS = {
     4: [4],
     5: [5],
     6: [6],
-    7: [],
-    8: [],
-    9: [],
-    10: [],
+    # 7-10: kitabın son dört ünitesi 2026-12-08'den beri kendi bölümlerinde (book_checks'te
+    # bu bölümlerin kart karşılaştırması yok, eşleme buradan gelir).
+    7: [7],
+    8: [8],
+    9: [9],
+    10: [10],
 }
 
 TD_UNIT_TITLES = {
@@ -528,7 +530,7 @@ def unit_to_chapters(slug: str) -> dict[int, list[int]]:
     book = book_unit_chapters(slug) if slug in COURSE_UNIT_CONFIGS else None
     if not book:
         return cfg
-    return {u: book.get(u, []) for u in sorted(set(cfg) | set(book))}
+    return {u: book.get(u) or cfg.get(u, []) for u in sorted(set(cfg) | set(book))}
 
 
 def unit_keywords(slug: str) -> dict[int, list[str]]:

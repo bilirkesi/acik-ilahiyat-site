@@ -175,7 +175,7 @@
     {
       "unit": 7,
       "title": "Nusayrîlik, Dürzîlik, Yezidîlik",
-      "chapter": null,
+      "chapter": 7,
       "lead": "Başka din ve inanışlarla İslâm'ı bağdaştıran, kapalı toplum olarak yaşayan bâtınî fırkalar.",
       "sections": [
         {"heading": "Ortak özellikler", "points": [
@@ -203,7 +203,7 @@
     {
       "unit": 8,
       "title": "Alevîlik ve Bektaşîlik",
-      "chapter": null,
+      "chapter": 8,
       "lead": "Göçebe ve yarı göçebe toplulukların önceki inançlarını İslâm'la bağdaştırdığı, tasavvufî kalıplarda yaşayan yapı.",
       "sections": [
         {"heading": "Temel karakter", "points": [
@@ -231,7 +231,7 @@
     {
       "unit": 9,
       "title": "Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler",
-      "chapter": null,
+      "chapter": 9,
       "lead": "Bunalım dönemlerinde öne çıkan kurtarıcı fikri ve bu fikir etrafında doğan Ahmedîlik ile Bâbîlik-Bahâîlik.",
       "sections": [
         {"heading": "Mehdilik", "points": [
@@ -259,7 +259,7 @@
     {
       "unit": 10,
       "title": "Çağdaş İslâmî Akımlar",
-      "chapter": null,
+      "chapter": 10,
       "lead": "19. ve 20. yüzyılda sömürgecilik ve gerileme karşısında doğan ihya hareketleri ve günümüzün ana dinî akımları.",
       "sections": [
         {"heading": "İhya hareketlerinin nedenleri", "points": [

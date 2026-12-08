@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T18:22:38Z }
 resource: /courses/islam-mezhepleri-tarihi/exams/past/20212022-guz-final-b.md
 ---
 
@@ -178,6 +178,8 @@ E) Nemîrîlik
 
 *Ünite:* Nusayrîlik, Dürzîlik, Yezidîlik
 
+*İlgili bölümler:* 7. bölüm (Nusayrîlik, Dürzîlik ve Yezidîlik)
+
 *Anahtar kelimeler:* Temel, Ali’ye, Ayrıca, Yukarıda
 
 **Cevap anahtarı:** E) Nusayrîlik
@@ -188,7 +190,7 @@ C) Dürzîlik
 D) Yezidîlik
 E) Nusayrîlik *
 
-**Çözüm:** Doğru cevap E) Nusayrîlik; konu ünitesi Nusayrîlik, Dürzîlik, Yezidîlik.
+**Çözüm:** Doğru cevap E) Nusayrîlik; konu ünitesi Nusayrîlik, Dürzîlik, Yezidîlik; ilgili ders bölümleri 7. bölüm.
 
 ## 11. Aşağıdakilerden hangisi Aleviliğe On İki İmam Şiiliğinden geçen unsurlardan değildir?
 
@@ -212,6 +214,8 @@ E) İlk üç halifenin yerilmesi
 
 *Ünite:* Nusayrîlik, Dürzîlik, Yezidîlik
 
+*İlgili bölümler:* 7. bölüm (Nusayrîlik, Dürzîlik ve Yezidîlik)
+
 *Anahtar kelimeler:* Dürziliğin
 
 **Cevap anahtarı:** D) “Mânâ-isim-bâb” üçlerini tanımak
@@ -222,7 +226,7 @@ C) Yedi esası bilip uygulamak
 D) “Mânâ-isim-bâb” üçlerini tanımak *
 E) Hudûdu tanımak
 
-**Çözüm:** Doğru cevap D) “Mânâ-isim-bâb” üçlerini tanımak; konu ünitesi Nusayrîlik, Dürzîlik, Yezidîlik.
+**Çözüm:** Doğru cevap D) “Mânâ-isim-bâb” üçlerini tanımak; konu ünitesi Nusayrîlik, Dürzîlik, Yezidîlik; ilgili ders bölümleri 7. bölüm.
 
 ## 13. Azerbaycan’ın Erdebil şehrinde tasavvufî bir zeminde ortaya çıkmıştır. Başta Sünnî karakterli bir yapıya sahipken Sadreddîn-i Erdebîlî’den sonra yerine geçen Alâeddîn-i Erdebîlî zamanından itibaren Şiî unsurları bünyesine almıştır. Tarikat aynı zamanda giderek siyasi bir hüviyete de bürünmüştür. Yukarıdaki paragrafta hakkında bilgi verilen tasavvufi ekol aşağıdakilerden hangisidir?
 
@@ -260,6 +264,8 @@ E) Baş Okutma Erkânı
 
 *Ünite:* Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler
 
+*İlgili bölümler:* 9. bölüm (Mehdilik İnancı ve Geç Dönem Mezhepler)
+
 *Anahtar kelimeler:* Mehdilik, Bâbîlik
 
 **Cevap anahtarı:** D) Hint alt kıtasında teşekkül etmiş bir harekettir.
@@ -270,11 +276,13 @@ C) Kurucusu Şirazlı Mirza Ali Muhammed’dir.
 D) Hint alt kıtasında teşekkül etmiş bir harekettir. *
 E) Arka planında tasavvufi bir yorum olan Şeyhîlik yatmaktadır.
 
-**Çözüm:** Doğru cevap D) Hint alt kıtasında teşekkül etmiş bir harekettir.; konu ünitesi Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler.
+**Çözüm:** Doğru cevap D) Hint alt kıtasında teşekkül etmiş bir harekettir.; konu ünitesi Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler; ilgili ders bölümleri 9. bölüm.
 
 ## 16. 2022 GÜZ DÖNEM SONU - B Dönem Sonu Sınavı Aşağıdakilerden hangisinde Bahâîliğin doğuşunu hazırlayan dini yapılar birlikte ve doğru olarak verilmiştir?
 
 *Ünite:* Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler
+
+*İlgili bölümler:* 9. bölüm (Mehdilik İnancı ve Geç Dönem Mezhepler)
 
 *Anahtar kelimeler:* GÜZ DÖNEM SONU, Dönem Sonu Sınavı Aşağıdakilerden, Bahâîliğin
 
@@ -286,7 +294,7 @@ C) Mirzâiyye ve Nûriyye tarikatları
 D) Reştiyye ve Mirzâiyye tarikatları
 E) Şeyhiyye tarikatı ve Bâbîlik *
 
-**Çözüm:** Doğru cevap E) Şeyhiyye tarikatı ve Bâbîlik; konu ünitesi Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler.
+**Çözüm:** Doğru cevap E) Şeyhiyye tarikatı ve Bâbîlik; konu ünitesi Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler; ilgili ders bölümleri 9. bölüm.
 
 ## 17. Yasal olarak Ahmediyye mensuplarının “İslam dışı azınlık” olarak kabul edildiği ülke aşağıdakilerden hangisidir?
 

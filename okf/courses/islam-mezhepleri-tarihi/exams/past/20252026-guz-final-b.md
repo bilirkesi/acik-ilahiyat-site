@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T18:22:38Z }
 resource: /courses/islam-mezhepleri-tarihi/exams/past/20252026-guz-final-b.md
 ---
 
@@ -56,6 +56,8 @@ E) Haricilik
 
 *Ünite:* Çağdaş İslâmî Akımlar
 
+*İlgili bölümler:* 10. bölüm (Çağdaş İslâmî Akımlar)
+
 *Anahtar kelimeler:* Mezhepleri Tarihi
 
 **Cevap anahtarı:** E) Mezheplerin sapkın yönlerini açıklamak
@@ -66,7 +68,7 @@ C) Mezheplerin edebiyatını ortaya koymak
 D) Mezheplerin teşekkül süreçlerini aydınlatmak
 E) Mezheplerin sapkın yönlerini açıklamak *
 
-**Çözüm:** Doğru cevap E) Mezheplerin sapkın yönlerini açıklamak; konu ünitesi Çağdaş İslâmî Akımlar.
+**Çözüm:** Doğru cevap E) Mezheplerin sapkın yönlerini açıklamak; konu ünitesi Çağdaş İslâmî Akımlar; ilgili ders bölümleri 10. bölüm.
 
 ## 4. Bedevilerin ç öl ortamının ürünü olan sert kişilik ve miza çlarının, yeni dini algılama biçimlerine doğrudan tesir ederek Hariciliğin doğuşuna zemin hazırlam ası mezhepleri ortaya çıkaran faktörlerden hangisine örnektir?
 
@@ -176,6 +178,8 @@ E) Nemîrîlik
 
 *Ünite:* Nusayrîlik, Dürzîlik, Yezidîlik
 
+*İlgili bölümler:* 7. bölüm (Nusayrîlik, Dürzîlik ve Yezidîlik)
+
 *Anahtar kelimeler:* Nusayrîliğin
 
 **Cevap anahtarı:** A) Muhammed b. Nusayr en-Nemirî
@@ -186,7 +190,7 @@ C) Ebû Said Meymûn en-Nâsırî
 D) Muhammed b. Ali el-Cillî
 E) Hamdan el-Hâsibî
 
-**Çözüm:** Doğru cevap A) Muhammed b. Nusayr en-Nemirî; konu ünitesi Nusayrîlik, Dürzîlik, Yezidîlik.
+**Çözüm:** Doğru cevap A) Muhammed b. Nusayr en-Nemirî; konu ünitesi Nusayrîlik, Dürzîlik, Yezidîlik; ilgili ders bölümleri 7. bölüm.
 
 ## 11. Nusayrî inanç sisteminde “namaz”, “oruç”, “zekât” ve “hac” gibi ibadetlerin yorumlanışıyla ilgili aşağıdaki lerden hangisi yanlıştır?
 
@@ -210,6 +214,8 @@ E) Hac, İslam’ın beş şartından biridir ve Kâbe’yi ziyaret etmeyi gerek
 
 *Ünite:* Alevîlik ve Bektaşîlik
 
+*İlgili bölümler:* 8. bölüm (Alevîlik ve Bektaşîlik)
+
 *Anahtar kelimeler:* Alevi-Bektaşiliğine
 
 **Cevap anahtarı:** E) Ekberilik
@@ -220,11 +226,13 @@ C) Vefailik
 D) Yesevilik
 E) Ekberilik *
 
-**Çözüm:** Doğru cevap E) Ekberilik; konu ünitesi Alevîlik ve Bektaşîlik.
+**Çözüm:** Doğru cevap E) Ekberilik; konu ünitesi Alevîlik ve Bektaşîlik; ilgili ders bölümleri 8. bölüm.
 
 ## 13. Aşağıdakilerden hangisi Alevi-Bektaşi geleneğinde Abdalan-ı Rum olarak bilinen sûfîlerden biridir?
 
 *Ünite:* Alevîlik ve Bektaşîlik
+
+*İlgili bölümler:* 8. bölüm (Alevîlik ve Bektaşîlik)
 
 *Anahtar kelimeler:* Alevi-Bektaşi, Abdalan-ı Rum
 
@@ -236,11 +244,13 @@ C) Evhadüddin Kirmani
 D) Mevlana Celaleddin-i Rumi
 E) Yunus Emre
 
-**Çözüm:** Doğru cevap B) Geyikli Baba; konu ünitesi Alevîlik ve Bektaşîlik.
+**Çözüm:** Doğru cevap B) Geyikli Baba; konu ünitesi Alevîlik ve Bektaşîlik; ilgili ders bölümleri 8. bölüm.
 
 ## 14. Alevîlik ve Bektaşîlik geleneğinde “düşkünlük erkânı” hangi amaçla uygulanır?
 
 *Ünite:* Alevîlik ve Bektaşîlik
+
+*İlgili bölümler:* 8. bölüm (Alevîlik ve Bektaşîlik)
 
 *Anahtar kelimeler:* Alevîlik, Bektaşîlik
 
@@ -252,7 +262,7 @@ C) Gençlerin cem toplantısına alıştırılması
 D) Suçlunun cezasını çekip pişmanlık duyması üzerine yeniden topluma döndürülmesi *
 E) İki evli çiftin arasında yol kardeşliği kurulması
 
-**Çözüm:** Doğru cevap D) Suçlunun cezasını çekip pişmanlık duyması üzerine yeniden topluma döndürülmesi; konu ünitesi Alevîlik ve Bektaşîlik.
+**Çözüm:** Doğru cevap D) Suçlunun cezasını çekip pişmanlık duyması üzerine yeniden topluma döndürülmesi; konu ünitesi Alevîlik ve Bektaşîlik; ilgili ders bölümleri 8. bölüm.
 
 ## 15. Yahudilikteki “mesih” inancı ile ilgili aşağıdakilerden hangisi doğrudur?
 

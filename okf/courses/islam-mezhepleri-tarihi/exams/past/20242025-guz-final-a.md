@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T18:22:38Z }
 resource: /courses/islam-mezhepleri-tarihi/exams/past/20242025-guz-final-a.md
 ---
 
@@ -160,6 +160,8 @@ E) Mead *
 
 *Ünite:* Nusayrîlik, Dürzîlik, Yezidîlik
 
+*İlgili bölümler:* 7. bölüm (Nusayrîlik, Dürzîlik ve Yezidîlik)
+
 *Anahtar kelimeler:* Nusayrîlik
 
 **Cevap anahtarı:** C) Kitabü’l-Mecmû
@@ -170,11 +172,13 @@ C) Kitabü’l-Mecmû *
 D) Kitabü'l-Cilve
 E) el-Hikmetü’ş-Şerife
 
-**Çözüm:** Doğru cevap C) Kitabü’l-Mecmû; konu ünitesi Nusayrîlik, Dürzîlik, Yezidîlik.
+**Çözüm:** Doğru cevap C) Kitabü’l-Mecmû; konu ünitesi Nusayrîlik, Dürzîlik, Yezidîlik; ilgili ders bölümleri 7. bölüm.
 
 ## 10. Aşağıdakilerden hangisi Dürziliğin inanç esaslarıdan biri değildir?
 
 *Ünite:* Nusayrîlik, Dürzîlik, Yezidîlik
+
+*İlgili bölümler:* 7. bölüm (Nusayrîlik, Dürzîlik ve Yezidîlik)
 
 *Anahtar kelimeler:* Dürziliğin
 
@@ -186,11 +190,13 @@ C) Hâkim-Biemrillah’ın ilah olduğuna inanmak
 D) Şeyh Adî b. Müsafir’in uluhiyetini tanımak *
 E) Yedi esası bilip yerine getirmek
 
-**Çözüm:** Doğru cevap D) Şeyh Adî b. Müsafir’in uluhiyetini tanımak; konu ünitesi Nusayrîlik, Dürzîlik, Yezidîlik.
+**Çözüm:** Doğru cevap D) Şeyh Adî b. Müsafir’in uluhiyetini tanımak; konu ünitesi Nusayrîlik, Dürzîlik, Yezidîlik; ilgili ders bölümleri 7. bölüm.
 
 ## 11. Ali b. Ebî Talib’ten den başka ilah, Muhammed Mahmûd’dan başka hicâb, Selmân-ı Fârisî’den başka bâb olmadığına şehadet etmek hangi fırkanın temel akidesini teşkil etmektedir?
 
 *Ünite:* Nusayrîlik, Dürzîlik, Yezidîlik
+
+*İlgili bölümler:* 7. bölüm (Nusayrîlik, Dürzîlik ve Yezidîlik)
 
 *Anahtar kelimeler:* Ali b. Ebî Talib’ten, Muhammed Mahmûd’dan, Selmân-ı Fârisî’den
 
@@ -202,11 +208,13 @@ C) Yezidîlik
 D) Şiîlik
 E) İsmâîlîlik
 
-**Çözüm:** Doğru cevap B) Nusayrîlik; konu ünitesi Nusayrîlik, Dürzîlik, Yezidîlik.
+**Çözüm:** Doğru cevap B) Nusayrîlik; konu ünitesi Nusayrîlik, Dürzîlik, Yezidîlik; ilgili ders bölümleri 7. bölüm.
 
 ## 12. Dönem Sonu Sınavı Safeviyye tarikatına aynı zamanda Kızılbaş isminin verilmesinin sebebi aşağıdakilerden hangisidir?
 
 *Ünite:* Alevîlik ve Bektaşîlik
+
+*İlgili bölümler:* 8. bölüm (Alevîlik ve Bektaşîlik)
 
 *Anahtar kelimeler:* Dönem Sonu Sınavı Safeviyye, Kızılbaş
 
@@ -218,11 +226,13 @@ C) Anadolu ve İran'da faaliyet göstermeleri
 D) İmamiyye Şiası'nın öğretilerini benimsemeleri
 E) Tarikatın siyasi bir hüviyete bürünmesi
 
-**Çözüm:** Doğru cevap B) On İki İmamı temsil etmek üzere on iki dilimli kırmızı börk giymeleri; konu ünitesi Alevîlik ve Bektaşîlik.
+**Çözüm:** Doğru cevap B) On İki İmamı temsil etmek üzere on iki dilimli kırmızı börk giymeleri; konu ünitesi Alevîlik ve Bektaşîlik; ilgili ders bölümleri 8. bölüm.
 
 ## 13. Aleviliğe göre ''insan-ı kamil'' olmak için yapılması gereken aşağıdakilerden hangisidir?
 
 *Ünite:* Alevîlik ve Bektaşîlik
+
+*İlgili bölümler:* 8. bölüm (Alevîlik ve Bektaşîlik)
 
 *Anahtar kelimeler:* Aleviliğe
 
@@ -234,11 +244,13 @@ C) On iki hizmeti yerine getirmek
 D) “Abdal Musa erkanı” yapmak
 E) Talibi düşkün kılacak suçlardan uzak durmak
 
-**Çözüm:** Doğru cevap A) “Dört kapı-kırk makam”ı bilip uygulamak; konu ünitesi Alevîlik ve Bektaşîlik.
+**Çözüm:** Doğru cevap A) “Dört kapı-kırk makam”ı bilip uygulamak; konu ünitesi Alevîlik ve Bektaşîlik; ilgili ders bölümleri 8. bölüm.
 
 ## 14. Alevîlik’te ve Bektaşîlik’te Hakk'a yürüyen bir kimse için “helallık alma” temelli yapılan erkana ne ad verilir?
 
 *Ünite:* Alevîlik ve Bektaşîlik
+
+*İlgili bölümler:* 8. bölüm (Alevîlik ve Bektaşîlik)
 
 *Anahtar kelimeler:* Alevîlik’te, Bektaşîlik’te Hakk'a
 
@@ -250,11 +262,13 @@ C) Abdal Mûsâ Erkânı
 D) Düşkünlük Erkânı
 E) Dârdân İndirme Erkanı *
 
-**Çözüm:** Doğru cevap E) Dârdân İndirme Erkanı; konu ünitesi Alevîlik ve Bektaşîlik.
+**Çözüm:** Doğru cevap E) Dârdân İndirme Erkanı; konu ünitesi Alevîlik ve Bektaşîlik; ilgili ders bölümleri 8. bölüm.
 
 ## 15. Ahmedîlerin Lahor ve Kadıyân şeklinde ikiye ayrılmasının temel sebebi aşağıdakilerden hangisidir?
 
 *Ünite:* Alevîlik ve Bektaşîlik
+
+*İlgili bölümler:* 8. bölüm (Alevîlik ve Bektaşîlik)
 
 *Anahtar kelimeler:* Ahmedîlerin Lahor, Kadıyân
 
@@ -266,11 +280,13 @@ C) Silahla cihad hakkındaki görüşleri
 D) İman tanımlarındaki farklılıkları
 E) İctihada yaklaşımlarındaki farklılıkları
 
-**Çözüm:** Doğru cevap A) Gulam Ahmed'in Nebîlik iddiası hakkındaki görüşleri; konu ünitesi Alevîlik ve Bektaşîlik.
+**Çözüm:** Doğru cevap A) Gulam Ahmed'in Nebîlik iddiası hakkındaki görüşleri; konu ünitesi Alevîlik ve Bektaşîlik; ilgili ders bölümleri 8. bölüm.
 
 ## 16. Şiilik ve Sünniliğin mehdi konusundaki temel ayrılık noktası aşağıdakilerden hangisidir?
 
 *Ünite:* Alevîlik ve Bektaşîlik
+
+*İlgili bölümler:* 8. bölüm (Alevîlik ve Bektaşîlik)
 
 *Anahtar kelimeler:* Sünniliğin
 
@@ -282,11 +298,13 @@ C) Mehdiye inanmanın temel bir inanç esası olup olmadığı meselesi *
 D) Mehdi konusunda verilen bilgilerin içeriklerin birbirine benzemesi
 E) Allah’ın inkar edilmesinin mehdinin gelişini bildiren alametler arasında yer alması
 
-**Çözüm:** Doğru cevap C) Mehdiye inanmanın temel bir inanç esası olup olmadığı meselesi; konu ünitesi Alevîlik ve Bektaşîlik.
+**Çözüm:** Doğru cevap C) Mehdiye inanmanın temel bir inanç esası olup olmadığı meselesi; konu ünitesi Alevîlik ve Bektaşîlik; ilgili ders bölümleri 8. bölüm.
 
 ## 17. Mehdi teriminin sözlük anlamı aşağıdakilerden hangisidir?
 
 *Ünite:* Alevîlik ve Bektaşîlik
+
+*İlgili bölümler:* 8. bölüm (Alevîlik ve Bektaşîlik)
 
 *Anahtar kelimeler:* Mehdi
 
@@ -298,11 +316,13 @@ C) Kutsal mabedi inşa eden kimse
 D) Hidayete erdirilmiş kimse *
 E) İdareci, hükümdar kimse
 
-**Çözüm:** Doğru cevap D) Hidayete erdirilmiş kimse; konu ünitesi Alevîlik ve Bektaşîlik.
+**Çözüm:** Doğru cevap D) Hidayete erdirilmiş kimse; konu ünitesi Alevîlik ve Bektaşîlik; ilgili ders bölümleri 8. bölüm.
 
 ## 18. Tehzîbü’l-Ahlâk adıyla aylık bir gazete çıkararak Müslümanları Batı kültürüne ve İngiliz hükümetine ısındırmak için çaba gösteren ve bu çabası karşılığında İngilizlerden “sör” ve “şovalye” ünvanları alan düşünür aşağıdakilerden hangisidir?
 
 *Ünite:* Alevîlik ve Bektaşîlik
+
+*İlgili bölümler:* 8. bölüm (Alevîlik ve Bektaşîlik)
 
 *Anahtar kelimeler:* Tehzi, Ahla, Batı
 
@@ -314,11 +334,13 @@ C) Seyit Ahmet Han *
 D) İzmirli İsmail Hakkı
 E) Şemseddin Günaltay
 
-**Çözüm:** Doğru cevap C) Seyit Ahmet Han; konu ünitesi Alevîlik ve Bektaşîlik.
+**Çözüm:** Doğru cevap C) Seyit Ahmet Han; konu ünitesi Alevîlik ve Bektaşîlik; ilgili ders bölümleri 8. bölüm.
 
 ## 19. Osmanlı ülkesinde bir fikir akımı olarak İslamcılığın çıkışı hangi olayla başlatılmaktadır?
 
 *Ünite:* Alevîlik ve Bektaşîlik
+
+*İlgili bölümler:* 8. bölüm (Alevîlik ve Bektaşîlik)
 
 *Anahtar kelimeler:* Osmanlı
 
@@ -330,11 +352,13 @@ C) 93 Osmanlı - Rus Harbi
 D) II. Abdülhamid’in tahttan indirilişi
 E) Tanzimat’ın ilanı
 
-**Çözüm:** Doğru cevap A) Sırât-ı Müstakîm dergisinin yayın hayatına başlaması; konu ünitesi Alevîlik ve Bektaşîlik.
+**Çözüm:** Doğru cevap A) Sırât-ı Müstakîm dergisinin yayın hayatına başlaması; konu ünitesi Alevîlik ve Bektaşîlik; ilgili ders bölümleri 8. bölüm.
 
 ## 20. Aşağıdakilerden hangisi İslam modernizmine ait düşüncelerden biri değildir?
 
 *Ünite:* Alevîlik ve Bektaşîlik
+
+*İlgili bölümler:* 8. bölüm (Alevîlik ve Bektaşîlik)
 
 **Cevap anahtarı:** A) Sahabenin icmaı bir delil olarak kabul edilmelidir
 
@@ -344,4 +368,4 @@ C) Çağımıza uygun hükümler Kur’an temelli olarak üretilmelidir.
 D) Dini rivayetler tabiata arz edilmelidir.
 E) Kur’an herkesin anlayabileceği kolaylıkta bir metindir.
 
-**Çözüm:** Doğru cevap A) Sahabenin icmaı bir delil olarak kabul edilmelidir; konu ünitesi Alevîlik ve Bektaşîlik.
+**Çözüm:** Doğru cevap A) Sahabenin icmaı bir delil olarak kabul edilmelidir; konu ünitesi Alevîlik ve Bektaşîlik; ilgili ders bölümleri 8. bölüm.

@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T18:22:38Z }
 resource: /courses/islam-mezhepleri-tarihi/exams/past/20212022-guz-final-a.md
 ---
 
@@ -178,6 +178,8 @@ E) Nemîrîlik
 
 *Ünite:* Nusayrîlik, Dürzîlik, Yezidîlik
 
+*İlgili bölümler:* 7. bölüm (Nusayrîlik, Dürzîlik ve Yezidîlik)
+
 *Anahtar kelimeler:* Dürziliğin
 
 **Cevap anahtarı:** B) “Mânâ-isim-bâb” üçlerini tanımak
@@ -188,11 +190,13 @@ C) Hudûdu tanımak
 D) Yedi esası bilip uygulamak
 E) Eşyanın ilk illeti olarak “emr”i yani Hamza b. Ali’yi bilmek
 
-**Çözüm:** Doğru cevap B) “Mânâ-isim-bâb” üçlerini tanımak; konu ünitesi Nusayrîlik, Dürzîlik, Yezidîlik.
+**Çözüm:** Doğru cevap B) “Mânâ-isim-bâb” üçlerini tanımak; konu ünitesi Nusayrîlik, Dürzîlik, Yezidîlik; ilgili ders bölümleri 7. bölüm.
 
 ## 11. Temel karakterestiği bakımından Hz. Ali’ye bir çeşit uluhiyet nispet eden fırka, İslam’ın temel inançları ve ibadetleri konusunda batınî yorumlarla kendine has inanç ve anlayışlar geliştirmiştir. Ayrıca “gizliliğe” özel önem vermiş; kaynakları, inançları ve amelî hayatları uzun asırlar bilim çevrelerinin meçhulü olarak kalmıştır. Yukarıda bahsedilen fırka aşağıdakilerden hangisidir?
 
 *Ünite:* Nusayrîlik, Dürzîlik, Yezidîlik
+
+*İlgili bölümler:* 7. bölüm (Nusayrîlik, Dürzîlik ve Yezidîlik)
 
 *Anahtar kelimeler:* Temel, Ali’ye, Ayrıca, Yukarıda
 
@@ -204,7 +208,7 @@ C) Nusayrîlik *
 D) Musevîlik
 E) Yezidîlik
 
-**Çözüm:** Doğru cevap C) Nusayrîlik; konu ünitesi Nusayrîlik, Dürzîlik, Yezidîlik.
+**Çözüm:** Doğru cevap C) Nusayrîlik; konu ünitesi Nusayrîlik, Dürzîlik, Yezidîlik; ilgili ders bölümleri 7. bölüm.
 
 ## 12. Aşağıdakilerden hangisi Aleviliğe On İki İmam Şiiliğinden geçen unsurlardan değildir?
 
@@ -260,6 +264,8 @@ E) Babailik
 
 *Ünite:* Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler
 
+*İlgili bölümler:* 9. bölüm (Mehdilik İnancı ve Geç Dönem Mezhepler)
+
 *Anahtar kelimeler:* Bahâîliğin
 
 **Cevap anahtarı:** A) Şeyhiyye tarikatı ve Bâbîlik
@@ -270,7 +276,7 @@ C) Ahmediyye mezhebi ve Bâbiyye
 D) Mirzâiyye ve Nûriyye tarikatları
 E) Abbâsîlik ve Bağdâdiyye tarikatı
 
-**Çözüm:** Doğru cevap A) Şeyhiyye tarikatı ve Bâbîlik; konu ünitesi Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler.
+**Çözüm:** Doğru cevap A) Şeyhiyye tarikatı ve Bâbîlik; konu ünitesi Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler; ilgili ders bölümleri 9. bölüm.
 
 ## 16. Yasal olarak Ahmediyye mensuplarının “İslam dışı azınlık” olarak kabul edildiği ülke aşağıdakilerden hangisidir?
 
@@ -292,6 +298,8 @@ E) Pakistan *
 
 *Ünite:* Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler
 
+*İlgili bölümler:* 9. bölüm (Mehdilik İnancı ve Geç Dönem Mezhepler)
+
 *Anahtar kelimeler:* GÜZ DÖNEM SONU, Dönem Sonu Sınavı Mehdilik, Bâbîlik
 
 **Cevap anahtarı:** E) Hint alt kıtasında teşekkül etmiş bir harekettir.
@@ -302,7 +310,7 @@ C) Arka planında tasavvufi bir yorum olan Şeyhîlik yatmaktadır.
 D) Kurucusu Şirazlı Mirza Ali Muhammed’dir.
 E) Hint alt kıtasında teşekkül etmiş bir harekettir. *
 
-**Çözüm:** Doğru cevap E) Hint alt kıtasında teşekkül etmiş bir harekettir.; konu ünitesi Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler.
+**Çözüm:** Doğru cevap E) Hint alt kıtasında teşekkül etmiş bir harekettir.; konu ünitesi Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler; ilgili ders bölümleri 9. bölüm.
 
 ## 18. Aşağıdalerden hangisi "metinsel modernizm" düşüncesini savunanlardan biri değildir?
 

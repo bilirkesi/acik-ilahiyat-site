@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T18:22:38Z }
 resource: /courses/islam-mezhepleri-tarihi/exams/past/20252026-guz-final-d.md
 ---
 
@@ -22,6 +22,8 @@ Ders: İslam Mezhepleri Tarihi · İÜ. 20 soru. Cevap anahtarı var (PDF son sa
 
 *Ünite:* Çağdaş İslâmî Akımlar
 
+*İlgili bölümler:* 10. bölüm (Çağdaş İslâmî Akımlar)
+
 *Anahtar kelimeler:* Yayınlanmış, Dönem Sonu Sınavı, SLÂM MEZHEPLERİ TARİHİ, Mezhepleri Tarihi
 
 **Cevap anahtarı:** A) Mezheplerin sapkın yönlerini açıklamak
@@ -32,7 +34,7 @@ C) Mezheplerin yayıldıkları bölgeleri tespit etmek
 D) Mezheplerin edebiyatını ortaya koymak
 E) Mezheplerin teşekkül süreçlerini aydınlatmak
 
-**Çözüm:** Doğru cevap A) Mezheplerin sapkın yönlerini açıklamak; konu ünitesi Çağdaş İslâmî Akımlar.
+**Çözüm:** Doğru cevap A) Mezheplerin sapkın yönlerini açıklamak; konu ünitesi Çağdaş İslâmî Akımlar; ilgili ders bölümleri 10. bölüm.
 
 ## 2. Bedevilerin ç öl ortamının ürünü olan sert kişilik ve miza çlarının, yeni dini algılama biçimlerine doğrudan tesir ederek Hariciliğin doğuşuna zemin hazırlam ası mezhepleri ortaya çıkaran faktörlerden hangisine örnektir?
 
@@ -158,6 +160,8 @@ E) Muhammire
 
 *Ünite:* Nusayrîlik, Dürzîlik, Yezidîlik
 
+*İlgili bölümler:* 7. bölüm (Nusayrîlik, Dürzîlik ve Yezidîlik)
+
 *Anahtar kelimeler:* Nusayrîliğin
 
 **Cevap anahtarı:** A) Muhammed b. Nusayr en-Nemirî
@@ -168,7 +172,7 @@ C) Muhammed b. Ali el-Cillî
 D) Hamdan el-Hâsibî
 E) Ebû Said Meymûn en-Nâsırî
 
-**Çözüm:** Doğru cevap A) Muhammed b. Nusayr en-Nemirî; konu ünitesi Nusayrîlik, Dürzîlik, Yezidîlik.
+**Çözüm:** Doğru cevap A) Muhammed b. Nusayr en-Nemirî; konu ünitesi Nusayrîlik, Dürzîlik, Yezidîlik; ilgili ders bölümleri 7. bölüm.
 
 ## 10. Yayınlanmış eski sınav soruları htttp://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı D Fatımî halifelerinden Hâkim-Biemrillah döneminde (996-1021) onun ilah olduğunu, bütün dinlerin geçerliliğini yitirdiğini ileri süren aşırı (gâlî) fırka aşağıdakilerden hangisidir?
 
@@ -210,6 +214,8 @@ E) Toplu namazlar şeyhlerin önderliğinde ve sadece erkeklerin katılımıyla 
 
 *Ünite:* Alevîlik ve Bektaşîlik
 
+*İlgili bölümler:* 8. bölüm (Alevîlik ve Bektaşîlik)
+
 *Anahtar kelimeler:* Alevîlik, Bektaşîlik
 
 **Cevap anahtarı:** C) Suçlunun cezasını çekip pişmanlık duyması üzerine yeniden topluma döndürülmesi
@@ -220,11 +226,13 @@ C) Suçlunun cezasını çekip pişmanlık duyması üzerine yeniden topluma dö
 D) Ölen bir kimse için helallık alma
 E) Muharrem ayında Kerbelâ şehitleri nin anılması
 
-**Çözüm:** Doğru cevap C) Suçlunun cezasını çekip pişmanlık duyması üzerine yeniden topluma döndürülmesi; konu ünitesi Alevîlik ve Bektaşîlik.
+**Çözüm:** Doğru cevap C) Suçlunun cezasını çekip pişmanlık duyması üzerine yeniden topluma döndürülmesi; konu ünitesi Alevîlik ve Bektaşîlik; ilgili ders bölümleri 8. bölüm.
 
 ## 13. Aşağıdakilerden hangisi Alevi-Bektaşi geleneğinde Abdalan-ı Rum olarak bilinen sûfîlerden biridir?
 
 *Ünite:* Alevîlik ve Bektaşîlik
+
+*İlgili bölümler:* 8. bölüm (Alevîlik ve Bektaşîlik)
 
 *Anahtar kelimeler:* Alevi-Bektaşi, Abdalan-ı Rum
 
@@ -236,11 +244,13 @@ C) Geyikli Baba *
 D) Evhadüddin Kirmani
 E) Yunus Emre
 
-**Çözüm:** Doğru cevap C) Geyikli Baba; konu ünitesi Alevîlik ve Bektaşîlik.
+**Çözüm:** Doğru cevap C) Geyikli Baba; konu ünitesi Alevîlik ve Bektaşîlik; ilgili ders bölümleri 8. bölüm.
 
 ## 14. Aşağıdakilerden hangisi günümüz Alevi-Bektaşiliğine etki eden tasavvufi hareketlerden biri değildir?
 
 *Ünite:* Alevîlik ve Bektaşîlik
+
+*İlgili bölümler:* 8. bölüm (Alevîlik ve Bektaşîlik)
 
 *Anahtar kelimeler:* Alevi-Bektaşiliğine
 
@@ -252,7 +262,7 @@ C) Yesevilik
 D) Haydarilik
 E) Kalenderilik
 
-**Çözüm:** Doğru cevap A) Ekberilik; konu ünitesi Alevîlik ve Bektaşîlik.
+**Çözüm:** Doğru cevap A) Ekberilik; konu ünitesi Alevîlik ve Bektaşîlik; ilgili ders bölümleri 8. bölüm.
 
 ## 15. Yahudilikteki “mesih” inancı ile ilgili aşağıdakilerden hangisi doğrudur?
 

@@ -10,7 +10,7 @@ term: guz
 question_count: 19
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T18:22:38Z }
 resource: /courses/islam-mezhepleri-tarihi/exams/past/20222023-guz-final-a.md
 ---
 
@@ -158,6 +158,8 @@ E) İmamın en önemli özelliği, onun gayb hakkında bilgisi olmasıdır. *
 
 *Ünite:* Nusayrîlik, Dürzîlik, Yezidîlik
 
+*İlgili bölümler:* 7. bölüm (Nusayrîlik, Dürzîlik ve Yezidîlik)
+
 *Anahtar kelimeler:* Yezidîlik’teki
 
 **Cevap anahtarı:** B) Gadir-i Hum bayramı
@@ -168,11 +170,13 @@ C) Sarsaliya bayramı
 D) Bülende bayramı
 E) Cemai bayramı
 
-**Çözüm:** Doğru cevap B) Gadir-i Hum bayramı; konu ünitesi Nusayrîlik, Dürzîlik, Yezidîlik.
+**Çözüm:** Doğru cevap B) Gadir-i Hum bayramı; konu ünitesi Nusayrîlik, Dürzîlik, Yezidîlik; ilgili ders bölümleri 7. bölüm.
 
 ## 10. Temel karakterestiği bakımından Hz. Ali’ye bir çeşit uluhiyet nispet eden fırka, İslam’ın temel inançları ve ibadetleri konusunda batınî yorumlarla kendine has inanç ve anlayışlar geliştirmiştir. Ayrıca “gizliliğe” özel önem vermiş; kaynakları, inançları ve amelî hayatları uzun asırlar bilim çevrelerinin meçhulü olarak kalmıştır. Yukarıda bahsedilen fırka aşağıdakilerden hangisidir?
 
 *Ünite:* Nusayrîlik, Dürzîlik, Yezidîlik
+
+*İlgili bölümler:* 7. bölüm (Nusayrîlik, Dürzîlik ve Yezidîlik)
 
 *Anahtar kelimeler:* Temel, Ali’ye, Ayrıca, Yukarıda
 
@@ -184,11 +188,13 @@ C) Sabiîlik
 D) Yezidîlik
 E) Dürzîlik
 
-**Çözüm:** Doğru cevap B) Nusayrîlik; konu ünitesi Nusayrîlik, Dürzîlik, Yezidîlik.
+**Çözüm:** Doğru cevap B) Nusayrîlik; konu ünitesi Nusayrîlik, Dürzîlik, Yezidîlik; ilgili ders bölümleri 7. bölüm.
 
 ## 11. Alevilik’teki en önemli erkânlardan biri olan, evli iki çiftin birbiriyle yol kardeşliği kurması ve bu suretle yol mensubu olmalarını sağlayan erkân aşağıdakilerden hangisidir?
 
 *Ünite:* Alevîlik ve Bektaşîlik
+
+*İlgili bölümler:* 8. bölüm (Alevîlik ve Bektaşîlik)
 
 *Anahtar kelimeler:* Alevilik’teki
 
@@ -200,11 +206,13 @@ C) Görgü
 D) Dardan indirme
 E) Düşkünlük
 
-**Çözüm:** Doğru cevap A) Musâhiplik; konu ünitesi Alevîlik ve Bektaşîlik.
+**Çözüm:** Doğru cevap A) Musâhiplik; konu ünitesi Alevîlik ve Bektaşîlik; ilgili ders bölümleri 8. bölüm.
 
 ## 12. Alevilikte yola giren canların, yılda bir kez pîrin önderliğinde toplum huzurunda sorgulamadan ge çip aklanması amacıyla yapılan erkâna ne ad verilir?
 
 *Ünite:* Alevîlik ve Bektaşîlik
+
+*İlgili bölümler:* 8. bölüm (Alevîlik ve Bektaşîlik)
 
 *Anahtar kelimeler:* Alevilikte
 
@@ -216,11 +224,13 @@ C) Baş okutma erkanı
 D) Görgü erkanı *
 E) Daldan indirme erkanı
 
-**Çözüm:** Doğru cevap D) Görgü erkanı; konu ünitesi Alevîlik ve Bektaşîlik.
+**Çözüm:** Doğru cevap D) Görgü erkanı; konu ünitesi Alevîlik ve Bektaşîlik; ilgili ders bölümleri 8. bölüm.
 
 ## 13. Aşağıdakilerden hangisi Aleviliğin yazılı kaynaklarından biri değildir?
 
 *Ünite:* Alevîlik ve Bektaşîlik
+
+*İlgili bölümler:* 8. bölüm (Alevîlik ve Bektaşîlik)
 
 *Anahtar kelimeler:* Aleviliğin
 
@@ -232,11 +242,13 @@ C) Deyişler
 D) Erkânnâmeler
 E) Velâyetnâmeler
 
-**Çözüm:** Doğru cevap A) Semahlar; konu ünitesi Alevîlik ve Bektaşîlik.
+**Çözüm:** Doğru cevap A) Semahlar; konu ünitesi Alevîlik ve Bektaşîlik; ilgili ders bölümleri 8. bölüm.
 
 ## 14. Yasal olarak Ahmediyye mensuplarının “İslam dışı azınlık” olarak kabul edildiği ülke aşağıdakilerden hangisidir?
 
 *Ünite:* Alevîlik ve Bektaşîlik
+
+*İlgili bölümler:* 8. bölüm (Alevîlik ve Bektaşîlik)
 
 *Anahtar kelimeler:* Yasal, Ahmediyye
 
@@ -248,11 +260,13 @@ C) Hindistan
 D) Pakistan *
 E) Türkiye
 
-**Çözüm:** Doğru cevap D) Pakistan; konu ünitesi Alevîlik ve Bektaşîlik.
+**Çözüm:** Doğru cevap D) Pakistan; konu ünitesi Alevîlik ve Bektaşîlik; ilgili ders bölümleri 8. bölüm.
 
 ## 15. Mehdilik inancı temelinde oluşan geç dönem mezheplerinden Bâbîlik hakkında aşağıdakilerden hangisi yanlıştır?
 
 *Ünite:* Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler
+
+*İlgili bölümler:* 9. bölüm (Mehdilik İnancı ve Geç Dönem Mezhepler)
 
 *Anahtar kelimeler:* Mehdilik, Bâbîlik
 
@@ -264,11 +278,13 @@ C) Hint alt kıtasında teşekkül etmiş bir harekettir. *
 D) Bâbîlik hareketinin geliştiği ortam, 19. yüzyıl İran’ıdır.
 E) Şiî İslâm anlayışı merkezinde gelişmiştir.
 
-**Çözüm:** Doğru cevap C) Hint alt kıtasında teşekkül etmiş bir harekettir.; konu ünitesi Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler.
+**Çözüm:** Doğru cevap C) Hint alt kıtasında teşekkül etmiş bir harekettir.; konu ünitesi Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler; ilgili ders bölümleri 9. bölüm.
 
 ## 16. 2023 GÜZ DÖNEM SONU - A Dönem Sonu Sınavı Şiî Mehdi tasavvurlarındaki ortak nokta aşağıdakilerden hangisidir?
 
 *Ünite:* Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler
+
+*İlgili bölümler:* 9. bölüm (Mehdilik İnancı ve Geç Dönem Mezhepler)
 
 *Anahtar kelimeler:* GÜZ DÖNEM SONU, Dönem Sonu Sınavı, Mehdi
 
@@ -280,11 +296,13 @@ C) Mehdi olarak kabul edilen imamlar ölmemiştir, belirli bir yerde gizlenmiş 
 D) Mehdi, yeryüzünde kırk sene kadar kalacak, sonra vefat edecektir.
 E) Mehdi’nin on ikinci imamdır.
 
-**Çözüm:** Doğru cevap C) Mehdi olarak kabul edilen imamlar ölmemiştir, belirli bir yerde gizlenmiş ve zamanı gelince mutlaka dönecektir.; konu ünitesi Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler.
+**Çözüm:** Doğru cevap C) Mehdi olarak kabul edilen imamlar ölmemiştir, belirli bir yerde gizlenmiş ve zamanı gelince mutlaka dönecektir.; konu ünitesi Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler; ilgili ders bölümleri 9. bölüm.
 
 ## 17. Osmanlı ülkesinde bir fikir akımı olarak İslamcılığın çıkışı hangi olayla başlatılmaktadır?
 
 *Ünite:* Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler
+
+*İlgili bölümler:* 9. bölüm (Mehdilik İnancı ve Geç Dönem Mezhepler)
 
 *Anahtar kelimeler:* Osmanlı
 
@@ -296,11 +314,13 @@ C) 93 Osmanlı - Rus Harbi
 D) 31 Mart Vak’ası
 E) Tanzimat’ın ilanı
 
-**Çözüm:** Doğru cevap A) Sırât-ı Müstakîm dergisinin yayın hayatına başlaması; konu ünitesi Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler.
+**Çözüm:** Doğru cevap A) Sırât-ı Müstakîm dergisinin yayın hayatına başlaması; konu ünitesi Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler; ilgili ders bölümleri 9. bölüm.
 
 ## 18. kökeni Diyobendîliğe dayanan ve bugün küresel çapta faaliyetleri olan bir cemaattir. 1926’da Delhi’nin güneybatısındaki Mevat’ta Mevlâna Muhammed İlyas Kandehlevî tarafından kurulmuştur. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
 
 *Ünite:* Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler
+
+*İlgili bölümler:* 9. bölüm (Mehdilik İnancı ve Geç Dönem Mezhepler)
 
 *Anahtar kelimeler:* Diyobendîliğe, Delhi’nin, Mevat’ta Mevlâna Muhammed, Kandehlevî, Yukarıdaki
 
@@ -312,11 +332,13 @@ C) Cemaat-i İslami
 D) Taliban
 E) Birelviyye
 
-**Çözüm:** Doğru cevap B) Cemaat-i Tebliğ; konu ünitesi Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler.
+**Çözüm:** Doğru cevap B) Cemaat-i Tebliğ; konu ünitesi Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler; ilgili ders bölümleri 9. bölüm.
 
 ## 19. Tarihselci Modernizmin öncüsü aşağıdakilerden hangisidir?
 
 *Ünite:* Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler
+
+*İlgili bölümler:* 9. bölüm (Mehdilik İnancı ve Geç Dönem Mezhepler)
 
 *Anahtar kelimeler:* Tarihselci Modernizmin
 
@@ -328,4 +350,4 @@ C) Seyyid Ahmed Han
 D) Fazlurrahman *
 E) Muhammed Abduh
 
-**Çözüm:** Doğru cevap D) Fazlurrahman; konu ünitesi Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler.
+**Çözüm:** Doğru cevap D) Fazlurrahman; konu ünitesi Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler; ilgili ders bölümleri 9. bölüm.

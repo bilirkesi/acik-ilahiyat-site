@@ -1,18 +1,18 @@
 ---
 type: Quiz
 title: Mezhepler Tarihi Testi
-description: İslam Mezhepleri Tarihi dersi için 15 soruluk test.
+description: İslam Mezhepleri Tarihi dersi için 27 soruluk test.
 course: islam-mezhepleri-tarihi
-question_count: 15
+question_count: 27
 pass_mark: 0.7
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T18:41:41Z }
 resource: /courses/islam-mezhepleri-tarihi/quiz.md
 ---
 
 # Mezhepler Tarihi Testi
 
-Toplam 15 soru. Doğru cevaplar `*` ile işaretli seçeneklerdir; gerekçe ve çözüm seçenek altındadır.
+Toplam 27 soru. Doğru cevaplar `*` ile işaretli seçeneklerdir; gerekçe ve çözüm seçenek altındadır.
 
 ## 1. Mezhepler Tarihi literatüründe kullanılan "mezhep" ve "fırka" kavramlarının kökeni ve anlamsal çerçevesi düşünüldüğünde, aşağıdakilerden hangisi doğrudur?
 
@@ -208,3 +208,171 @@ D) Mezhepler Tarihi, Cumhuriyet öncesinde hiçbir medrese müfredatında yer al
 **Cevap anahtarı:** A
 
 **Gerekçe (A):** Gelişim döneminde yazılan bu klasikler, mezhepleri tanıtırken çoğunlukla ümmetin 73 fırkaya bölüneceğini belirten hadisi çerçeve olarak kullanmışlardır.
+
+## 16. Nusayrîliğin temel akidesi olan şehadette Hz. Ali, Hz. Muhammed ve Selmân-ı Fârisî sırasıyla hangi sıfatlarla anılır?
+
+*İpucu:* Mânâ-isim-bâb üçlüsünü hatırla.
+
+A) İlah - hicâb - bâb *
+B) İmam - nebi - sefir
+C) Emr - hudûd - dâî
+D) Velî - nebi - mürşid
+E) Mehdi - mesih - nebi
+
+**Cevap anahtarı:** A
+
+**Gerekçe (A):** Nusayrîler 'Ali'den başka ilah, Muhammed'den başka hicâb, Selmân-ı Fârisî'den başka bâb yoktur' diye şehadet eder.
+
+## 17. Fâtımî halifesi Hâkim-Biemrillah'ın ilah olduğunu ileri süren fırka ile kurucusu aşağıdakilerin hangisinde birlikte ve doğru verilmiştir?
+
+*İpucu:* Hâkim'in veziri kimdi?
+
+A) Nusayrîlik - Muhammed b. Nusayr
+B) Dürzîlik - Hamza b. Ali *
+C) Yezidîlik - Şeyh Adî
+D) İsmâiliyye - Ubeydullah el-Mehdî
+E) Bâbîlik - Mirza Ali Muhammed
+
+**Cevap anahtarı:** B
+
+**Gerekçe (B):** Dürzîliği Hâkim-Biemrillah'ın veziri Hamza b. Ali kurmuştur; ad, Neştekin ed-Derezî'den gelir.
+
+## 18. Aşağıdakilerden hangisi Yezidîliğin bayramlarından biri değildir?
+
+*İpucu:* Ali'nin imam tayin edildiğine inanılan gün hangi fırkada kutlanır?
+
+A) Sarsaliya bayramı
+B) Cemâî bayramı
+C) Gadîr bayramı *
+D) Bülende bayramı
+E) Yezid bayramı
+
+**Cevap anahtarı:** C
+
+**Gerekçe (C):** Gadîr bayramı Nusayrîlerin bayramıdır; diğerleri Yezidîlikte kutlanır.
+
+## 19. Alevîlik ve Bektaşîliğin bir mezhep sayılmamasının temel sebebi aşağıdakilerden hangisidir?
+
+*İpucu:* Mezhep nasıl doğar?
+
+A) Yazılı kaynaklarının hiç bulunmaması
+B) Cem toplantılarının erkânın esası olması
+C) İtikadi ya da fıkhi ihtilaflara bağlı olarak ortaya çıkmaması *
+D) Sözel kültüre dayanması
+E) Dört kapı kırk makamın bilinmesinin gerekmesi
+
+**Cevap anahtarı:** C
+
+**Gerekçe (C):** Alevîlik ve Bektaşîlik itikadi ya da fıkhi ihtilaflara bağlı doğmadığı için mezhep değildir; teolojik ya da fıkhi metodolojisi yoktur.
+
+## 20. Alevîlikte evli iki çiftin birbiriyle yol kardeşliği kurduğu erkân aşağıdakilerden hangisidir?
+
+*İpucu:* Yol kardeşliği.
+
+A) Görgü
+B) Düşkünlük
+C) Musahiplik *
+D) Dârdan indirme
+E) İkrar
+
+**Cevap anahtarı:** C
+
+**Gerekçe (C):** Musahiplik, evli iki çiftin yol kardeşliği kurarak yol mensubu olmasını sağlayan erkândır.
+
+## 21. Safeviyye tarikatı mensuplarına 'Kızılbaş' denmesinin sebebi aşağıdakilerden hangisidir?
+
+*İpucu:* Ad başlığın renginden gelir.
+
+A) Osmanlı'ya karşı Safevîleri desteklemeleri
+B) On İki İmam'ı temsil eden on iki dilimli kırmızı börk giymeleri *
+C) Anadolu ve İran'da faaliyet göstermeleri
+D) İmâmiyye öğretilerini benimsemeleri
+E) Tarikatın siyasileşmesi
+
+**Cevap anahtarı:** B
+
+**Gerekçe (B):** Kızılbaş adı, On İki İmam'ı temsil eden on iki dilimli kırmızı börkten gelir.
+
+## 22. Şiî mehdi tasavvurlarındaki ortak nokta aşağıdakilerden hangisidir?
+
+*İpucu:* Gaybet fikrini düşün.
+
+A) Mehdinin Kâdiyân'da zuhur edeceği
+B) Mehdinin adının Muhammed b. Abdullah olacağı
+C) Mehdi kabul edilen imamların ölmediği, gizlendiği ve zamanı gelince döneceği *
+D) Mehdinin yeryüzünde kırk yıl kalacağı
+E) Mehdinin her zaman on ikinci imam olduğu
+
+**Cevap anahtarı:** C
+
+**Gerekçe (C):** Şiî çevrelerdeki ortak düşünce, mehdi sayılan imamın ölmediği, gizlendiği ve mutlaka döneceğidir.
+
+## 23. Bâbîlik hakkında aşağıdakilerden hangisi yanlıştır?
+
+*İpucu:* Hint alt kıtasında doğan hareket hangisiydi?
+
+A) Kurucusu Şirazlı Mirza Ali Muhammed'dir.
+B) Arka planında Şeyhîlik vardır.
+C) Hint alt kıtasında doğmuştur. *
+D) 19. yüzyıl İran'ında gelişmiştir.
+E) Şiî İslam anlayışı merkezinde gelişmiştir.
+
+**Cevap anahtarı:** C
+
+**Gerekçe (C):** Bâbîlik İran'da doğmuştur; Hint alt kıtasında doğan Ahmedîliktir.
+
+## 24. Ahmedîlerin Lahor ve Kâdiyân kollarına ayrılmasının temel sebebi aşağıdakilerden hangisidir?
+
+*İpucu:* Kurucunun en tartışmalı iddiası.
+
+A) Gulam Ahmed'in nebîlik iddiası hakkındaki görüşler *
+B) Silahla cihat hakkındaki görüşler
+C) İman tanımındaki farklılıklar
+D) Müceddidlik iddiası
+E) İctihada yaklaşım
+
+**Cevap anahtarı:** A
+
+**Gerekçe (A):** Lahor ve Kâdiyân ayrılığı, Mirza Gulam Ahmed'in nebîlik iddiasının nasıl anlaşılacağı üzerinedir.
+
+## 25. Osmanlı'da bir fikir akımı olarak İslamcılığın başlangıcı hangi olayla başlatılır?
+
+*İpucu:* Bir dergi.
+
+A) Tanzimat'ın ilanı
+B) 93 Harbi
+C) Sırât-ı Müstakîm dergisinin yayın hayatına başlaması *
+D) 31 Mart Vak'ası
+E) II. Abdülhamid'in tahttan indirilmesi
+
+**Cevap anahtarı:** C
+
+**Gerekçe (C):** Osmanlı'da İslamcılık akımı Sırât-ı Müstakîm dergisinin yayına başlamasıyla başlatılır.
+
+## 26. Aşağıdakilerden hangisi İslam modernizmine ait düşüncelerden biri değildir?
+
+*İpucu:* Geleneğe bağlı olanı bul.
+
+A) Ayetlerin tekil hükümleri tarihseldir.
+B) Sahabenin icmaı delil kabul edilmelidir. *
+C) Çağa uygun hükümler Kur'an temelli üretilmelidir.
+D) Dinî rivayetler tabiata arz edilmelidir.
+E) Kur'an herkesin anlayabileceği kolaylıktadır.
+
+**Cevap anahtarı:** B
+
+**Gerekçe (B):** Sahabe icmaını delil saymak geleneksel usulün görüşüdür; diğerleri modernist fikirlerdir.
+
+## 27. İttihad-ı İslam'ın din bağı, hac ve hilafet olmak üzere üç dayanağı olduğunu söyleyen isim aşağıdakilerden hangisidir?
+
+*İpucu:* Panislamizmin öncüsü.
+
+A) Seyyid Ahmed Han
+B) Cemaleddin Afgani *
+C) Hasan el-Bennâ
+D) Fazlurrahman
+E) Muhammed İlyas Kandehlevî
+
+**Cevap anahtarı:** B
+
+**Gerekçe (B):** Afgani, İttihad-ı İslam'ın dayanaklarını din bağı, hac ve hilafet olarak görmüştür.

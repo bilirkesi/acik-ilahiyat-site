@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T09:03:04Z",
+  "generated_at": "2026-12-08T18:41:39Z",
   "courses": [
     {
       "course": "ataturk-ilkeleri-1",
@@ -38,13 +38,13 @@
         {
           "id": "panel-chapters",
           "title": "islam-mezhepleri-tarihi bölüm ağacı",
-          "nodes": 56,
+          "nodes": 92,
           "source": "interactive.chapters"
         },
         {
           "id": "graph-derived",
           "title": "islam-mezhepleri-tarihi kavram ağacı (graf)",
-          "nodes": 135,
+          "nodes": 221,
           "source": "coursegraph"
         }
       ]
