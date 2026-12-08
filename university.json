@@ -5,6 +5,7 @@
   "issuer": "Açık İlahiyat Üniversitesi",
   "issuerUrl": "",
   "siteUrl": "https://bilirkesi.github.io/acik-ilahiyat-site/", "repoUrl": "https://github.com/bilirkesi/acik-ilahiyat-site",
+  "talep": {"accessKey": ""},
   "passMark": 0.7,
   "codePrefix": "AIU",
   "audience": "AÖF İlahiyat öğrencileri ve kendini geliştirmek isteyen yetişkinler",

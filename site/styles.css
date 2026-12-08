@@ -1603,3 +1603,16 @@ p, li, dd, blockquote, figcaption { text-wrap: pretty; }
 .cz-pin { position: absolute; transform: translate(-50%, -50%); width: 2.4rem; height: 2.4rem; border-radius: 50%; background: var(--gold); color: var(--ink); border: 2px solid var(--ink); display: grid; place-items: center; font-weight: 700; text-decoration: none; box-shadow: 0 2px 6px rgb(0 0 0 / .35); }
 .cz-pin:focus-visible, .cz-pin:hover { outline: 3px solid var(--ink); outline-offset: 2px; }
 .cz-map figcaption { margin-top: .5rem; }
+
+/* talep ve öneri formu (#/talep) */
+.talep-form { max-width: 560px; }
+.talep-form .field { max-width: none; }
+.talep-form .field > span { display: block; font-size: .85rem; color: var(--muted); margin-bottom: .3rem; }
+.talep-form select, .talep-form textarea { width: 100%; font: inherit; font-size: max(1rem, 1em); color: var(--ink); padding: .65rem .75rem; min-height: 48px; border: 1px solid var(--line-strong); background: var(--surface); }
+.talep-form .field input { font-size: max(1rem, 1em); min-height: 48px; color: var(--ink); }
+.talep-form textarea { line-height: 1.45; resize: vertical; field-sizing: content; min-block-size: 8lh; }
+.talep-form small { display: block; margin-top: .3rem; }
+.talep-form :user-invalid, .talep-form.tried :invalid { border-color: var(--bad); }
+.talep-form .btn-row .btn { flex: 0 0 auto; min-width: 10rem; }
+.talep-status:empty { display: none; }
+.talep-hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }

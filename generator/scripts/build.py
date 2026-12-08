@@ -353,7 +353,7 @@ def forecast_snapshots(root):
 
 def public_config(u):
     keys = ["name", "shortName", "tagline", "headline", "issuer", "issuerUrl", "passMark", "codePrefix", "colors",
-            "showNotebookLinks", "plannedCourses", "storageKey", "exams", "grading", "repoUrl", "forecast"]
+            "showNotebookLinks", "plannedCourses", "storageKey", "exams", "grading", "repoUrl", "forecast", "talep"]
     return {k: u[k] for k in keys if k in u}
 
 

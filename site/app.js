@@ -6316,6 +6316,159 @@
     return `<div class="locked"><div class="crest-lg">${crest()}</div><h1>Yalnızca üyelere</h1><p class="muted">${esc(CONFIG.issuer)} üyelerine açıktır.</p></div>`;
   }
   // ---- eklentiler: indirme ve kurulum (#/eklenti) ----
+  // ---- talep ve öneri formu (#/talep) ----------------------------------------
+  // Site statik: mesaj Web3Forms'a (api.web3forms.com) gider, o da university.json → talep.accessKey
+  // anahtarının bağlı olduğu e-posta adresine iletir. Anahtar herkese açık olabilir (adres kodda yok).
+  // Çevrimdışı ya da ağ hatasında mesaj bu cihazda kuyruğa girer (localStorage, en fazla 20) ve
+  // bağlantı gelince ya da site bir sonraki açılışta kendiliğinden gönderilir.
+  const TALEP = U.talep || {};
+  const TALEP_URL = "https://api.web3forms.com/submit";
+  const TALEP_KEY = CONFIG.storageKey + ".talep";
+  const TALEP_TYPES = ["Hata bildirimi", "İçerik talebi", "Öneri", "Soru", "Diğer"];
+  let talepFrom = "", talepBusy = false;
+  window.addEventListener("hashchange", (e) => {
+    if (location.hash.startsWith("#/talep")) {
+      const old = String(e.oldURL || "").split("#")[1] || "";
+      if (old && !old.startsWith("/talep")) talepFrom = "#" + old;
+    }
+  });
+  function talepQueue() {
+    try { const q = JSON.parse(localStorage.getItem(TALEP_KEY) || "[]"); return Array.isArray(q) ? q.filter((t) => t && t.id && t.mesaj) : []; } catch (e) { return []; }
+  }
+  function talepSave(q) {
+    try { if (q.length) localStorage.setItem(TALEP_KEY, JSON.stringify(q.slice(-20))); else localStorage.removeItem(TALEP_KEY); } catch (e) { /* özel mod */ }
+  }
+  async function talepPost(t) {
+    const site = U.shortName || CONFIG.name;
+    const body = {
+      access_key: TALEP.accessKey,
+      subject: `[${site}] ${t.tur}${t.ders ? ` · ${t.ders}` : ""}`,
+      from_name: t.ad ? `${t.ad} (${site})` : `${site} talep formu`,
+      "Tür": t.tur, "Ders": t.ders || "-", "Ad": t.ad || "-", "E-posta": t.eposta || "-",
+      "Mesaj": t.mesaj, "Sayfa": t.sayfa || "-", "Yazıldığı an": t.zaman,
+      botcheck: "",
+    };
+    if (t.eposta) body.replyto = t.eposta;
+    const r = await fetch(TALEP_URL, { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(body) });
+    let j = {};
+    try { j = await r.json(); } catch (e) { /* gövde yok */ }
+    if (!r.ok || j.success === false) throw new Error(j.message || `HTTP ${r.status}`);
+  }
+  // Kuyruktakileri sırayla gönderir; ilk hatada durur (mesaj kaybolmaz, sonra yeniden denenir).
+  async function talepFlush() {
+    if (talepBusy || !TALEP.accessKey || navigator.onLine === false || !talepQueue().length) return { sent: 0 };
+    talepBusy = true;
+    let sent = 0, error = "";
+    try {
+      for (const t of talepQueue()) {
+        try { await talepPost(t); } catch (e) { error = String(e.message || e); break; }
+        talepSave(talepQueue().filter((x) => x.id !== t.id));
+        sent++;
+      }
+    } finally { talepBusy = false; }
+    return { sent, error };
+  }
+  async function talepFlushQuiet() {
+    const { sent } = await talepFlush();
+    if (sent) showToast(sent === 1 ? "Bekleyen talebin gönderildi. Teşekkürler!" : `Bekleyen ${sent} talebin gönderildi. Teşekkürler!`);
+    if (sent && location.hash.startsWith("#/talep")) route();
+  }
+  window.addEventListener("online", talepFlushQuiet);
+  setTimeout(talepFlushQuiet, 4000);
+
+  function viewTalep(query) {
+    const q = talepQueue();
+    const on = !!TALEP.accessKey;
+    const tur = TALEP_TYPES.includes(query.tur) ? query.tur : "";
+    const fromSlug = (/^#\/course\/([^/?]+)/.exec(talepFrom) || [])[1];
+    const ders = (bySlug[query.ders] || bySlug[fromSlug] || {}).subject || "";
+    const pending = q.length ? `<div class="notice talep-wait" role="status"><span><b>${q.length} talep bu cihazda bekliyor.</b> ${navigator.onLine === false ? "İnternete bağlanınca kendiliğinden gönderilecek." : "Gönderilemedi; tekrar deneyebilirsin."}</span>
+        <button class="btn ghost" type="button" data-talep-retry>Şimdi gönder</button>
+        <button class="btn ghost" type="button" data-talep-drop>Bekleyenleri sil</button></div>` : "";
+    return `<p class="crumbs"><a href="#/">Katalog</a> / Talep ve öneri</p>
+      <p class="eyebrow">Bize yaz</p>
+      <h1>Talep ve öneri formu</h1>
+      <p class="lead">Bir hata mı gördün, bir ders, ünite ya da soru mu istiyorsun? Yaz, site yöneticisine e-postayla iletilsin.</p>
+      ${on ? "" : `<div class="notice warn" role="note"><span><b>Form henüz etkin değil.</b> Site yöneticisi e-posta bağlantısını kurunca buradan gönderebileceksin.</span></div>`}
+      ${pending}
+      <form class="talep-form" id="talep-form" novalidate>
+        <label class="field"><span>Konu türü</span>
+          <select name="tur" required>
+            <option value="">Seç…</option>
+            ${TALEP_TYPES.map((x) => `<option${x === tur ? " selected" : ""}>${esc(x)}</option>`).join("")}
+          </select></label>
+        <label class="field"><span>Ders (isteğe bağlı)</span>
+          <select name="ders">
+            <option value="">Genel</option>
+            ${COURSES.map((c) => `<option${c.subject === ders ? " selected" : ""}>${esc(c.subject)}</option>`).join("")}
+          </select></label>
+        <label class="field talep-msg"><span>Mesajın</span>
+          <textarea name="mesaj" required minlength="10" maxlength="3000" rows="6" aria-describedby="talep-msg-help" placeholder="Örn. Türk Dili 3. ünite testinde 5. sorunun cevabı kitapla uyuşmuyor."></textarea>
+          <small id="talep-msg-help" class="muted">En az 10, en çok 3000 karakter. Hata bildiriyorsan sayfayı ve soruyu yaz.</small></label>
+        <label class="field"><span>Adın (isteğe bağlı)</span>
+          <input name="ad" maxlength="60" autocomplete="name"></label>
+        <label class="field"><span>E-posta adresin (isteğe bağlı, cevap almak istersen)</span>
+          <input name="eposta" type="email" maxlength="120" autocomplete="email" autocapitalize="none" autocorrect="off" spellcheck="false"></label>
+        <input class="talep-hp" name="botcheck" type="checkbox" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <p class="muted small">Gönderdiğin bilgiler yalnızca site yöneticisine e-posta olarak iletilir; Web3Forms hizmeti aracılık eder. Sitede yayımlanmaz. İnternet yoksa mesaj bu cihazda bekler ve bağlantı gelince gönderilir.</p>
+        <div class="btn-row"><button class="btn" type="submit"${on ? "" : " disabled"}>Gönder</button></div>
+        <p class="talep-status" id="talep-status" role="status" aria-live="polite"></p>
+      </form>`;
+  }
+  function bindTalep() {
+    const form = document.getElementById("talep-form");
+    const status = document.getElementById("talep-status");
+    const retry = document.querySelector("[data-talep-retry]");
+    const drop = document.querySelector("[data-talep-drop]");
+    if (retry) retry.onclick = async () => {
+      retry.disabled = true;
+      const { sent, error } = await talepFlush();
+      if (sent) showToast("Bekleyen talepler gönderildi. Teşekkürler!");
+      else if (error || navigator.onLine === false) showToast(navigator.onLine === false ? "İnternet bağlantısı yok." : `Gönderilemedi: ${error}`);
+      route();
+    };
+    if (drop) drop.onclick = () => { talepSave([]); route(); };
+    if (!form) return;
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const f = form.elements;
+      if (f.botcheck.checked) return; // bot
+      if (!form.checkValidity()) {
+        const bad = form.querySelector(":invalid");
+        form.classList.add("tried");
+        status.textContent = bad && bad.name === "mesaj" ? "Mesaj en az 10 karakter olmalı." : bad && bad.name === "eposta" ? "E-posta adresini kontrol et ya da boş bırak." : "Konu türünü seç.";
+        if (bad) bad.focus();
+        return;
+      }
+      const t = {
+        id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6),
+        tur: f.tur.value, ders: f.ders.value, mesaj: f.mesaj.value.trim(),
+        ad: f.ad.value.trim(), eposta: f.eposta.value.trim(),
+        sayfa: talepFrom, zaman: new Date().toLocaleString("tr-TR"),
+      };
+      const btn = form.querySelector("button[type=submit]");
+      btn.disabled = true;
+      talepSave(talepQueue().concat(t));
+      if (navigator.onLine === false) {
+        form.reset();
+        status.textContent = "İnternet yok: talebin bu cihaza kaydedildi, bağlantı gelince kendiliğinden gönderilecek.";
+        btn.disabled = false;
+        return;
+      }
+      status.textContent = "Gönderiliyor…";
+      const { error } = await talepFlush();
+      const left = talepQueue().some((x) => x.id === t.id);
+      if (!left) {
+        form.reset();
+        status.textContent = "Teşekkürler, talebin iletildi.";
+        showToast("Talebin iletildi. Teşekkürler!");
+      } else {
+        status.textContent = `Şu an gönderilemedi${error ? ` (${error})` : ""}. Talebin bu cihazda bekliyor; bağlantı gelince ya da siteyi bir sonraki açışında yeniden denenecek.`;
+      }
+      btn.disabled = false;
+    });
+  }
+
   // ---- kaynaklar ve telif ------------------------------------------------------
   // Her içerik türünün nereden geldiği ve kime ait olduğu. Yalnızca data.js'e bakar.
   function viewSources() {
@@ -9647,6 +9800,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     else if (parts[0] === "meydan") { html = viewChallenge(query); bind = bindChallenge; }
     else if (parts[0] === "eklenti") html = viewExtension();
     else if (parts[0] === "kaynaklar") html = viewSources();
+    else if (parts[0] === "talep") { html = viewTalep(query); bind = bindTalep; }
     else if (parts[0] === "kavram") { html = viewKavram(query); bind = bindKavram; }
     else if (parts[0] === "notlarim") { html = viewMarks(query); bind = bindMarksPage; }
     else if (parts[0] === "harfler") { html = viewHarfler(query); bind = bindHarfler; }
