@@ -153,8 +153,9 @@ main { max-width: 1120px; margin: 0 auto; padding: clamp(24px, 5vw, 56px) clamp(
 .badge.none { background: var(--gold-soft); color: var(--navy); }
 
 /* course + chapter */
-.crumbs { font-size: .85rem; margin-bottom: 1.4rem; color: var(--muted); }
-.crumbs a { color: var(--muted); }
+.crumbs { font-size: .85rem; margin-bottom: 1.4rem; color: var(--muted); display: flow-root; }
+.crumbs a { color: var(--muted); display: inline-block; }
+@media (max-width: 520px) { .crumbs { font-size: .78rem; } .crumbs a { white-space: nowrap; } }
 .course-head { display: grid; grid-template-columns: 1fr 300px; gap: 2.5rem; margin-bottom: 2.5rem; }
 @media (max-width: 860px) { .course-head { grid-template-columns: 1fr; } }
 .panel { background: var(--paper); border: 1px solid var(--line); padding: 1.3rem; }
