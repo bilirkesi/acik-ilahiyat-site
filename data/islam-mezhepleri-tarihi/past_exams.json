@@ -13448,6 +13448,7 @@
    "7": "E",
    "8": "C",
    "9": "A",
+   "10": "E",
    "11": "D",
    "12": "C",
    "13": "A",
@@ -13747,6 +13748,38 @@
      }
     ],
     "correct": "A"
+   },
+   {
+    "stem": "Aşağıdakilerden hangisi Dürzîliğin inanç esasları ve amelî hayatla ilgili anlayış ve uygulamaları yüzyıllarca bilinememiş olmasının sebeplerinden biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Dürzîliğin inanç esaslarının batınî özellik arz etmesi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Mensuplarının kapalı toplum olarak yaşaması",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Öğretilerin başkalarına yansıtılmaması gerektiği konusundaki vurgulu tutum",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "19. Yüzyıla kadar fırkanın temel eserlerine ulaşılamaması",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Dürzîliğin inanç esasları ve amelî uygulamalarının ilgi görmemesi",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E",
+    "n": 10
    },
    {
     "n": 11,
@@ -14086,6 +14119,7 @@
    "6": "D",
    "7": "E",
    "8": "E",
+   "9": "E",
    "10": "B",
    "11": "B",
    "12": "A",
@@ -14354,6 +14388,38 @@
      }
     ],
     "correct": "E"
+   },
+   {
+    "stem": "Aşağıdakilerden hangisi Dürzîliğin inanç esasları ve amelî hayatla ilgili anlayış ve uygulamaları yüzyıllarca bilinememiş olmasının sebeplerinden biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Dürzîliğin inanç esaslarının batınî özellik arz etmesi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Mensuplarının kapalı toplum olarak yaşaması",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Öğretilerin başkalarına yansıtılmaması gerektiği konusundaki vurgulu tutum",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "19. Yüzyıla kadar fırkanın temel eserlerine ulaşılamaması",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Dürzîliğin inanç esasları ve amelî uygulamalarının ilgi görmemesi",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E",
+    "n": 9
    },
    {
     "n": 10,
