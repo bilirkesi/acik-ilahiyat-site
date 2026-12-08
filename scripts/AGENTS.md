@@ -6,7 +6,7 @@
 
 ## Ownership
 Extraction (PDF → `data/`):
-- `extract_turk_dili_exams.py`, `extract_ataturk_exams.py`, `extract_osmanlica_exams.py` — past-exam PDFs → `data/<slug>/past_exams.json`.
+- `extract_turk_dili_exams.py`, `extract_ataturk_exams.py`, `extract_osmanlica_exams.py` — past-exam PDFs → `data/<slug>/past_exams.json`. A key that the PDF parse gets wrong is fixed in the extractor, not only in the JSON: `extract_ataturk_exams.py` `KEY_FIXES` (2021-2022 key shifted by one question; Q1 from the textbook) runs after extraction and sets the session's `key_note`. `tests/test_past_exams.py` fails when a question repeated in another year (same stem and options) has a different answer.
 - `extract_aof_infographics.py` — AÖF infographic PDFs → high-DPI page PNGs.
 
 Generation (`data/` → richer content):

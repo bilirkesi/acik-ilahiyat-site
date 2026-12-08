@@ -423,6 +423,41 @@ def extract_pdf(path: Path) -> list[dict]:
     return sessions
 
 
+# Known answer-key faults, applied after extraction so a re-run keeps them fixed.
+# 2021-2022: the extracted key is shifted by one question (the letter printed
+# next to question n is the answer of question n+1; the last letter is the group
+# letter). Checked 2026-12-08: all 36 questions repeated in the 2022-2025 vizes
+# match the shifted key. Question 1's letter is missing, so it comes from the
+# textbook (Ünite 1, fikir akımları: Osmanlıcılık).
+KEY_FIXES = {
+    "ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Çıkmış Sınav Soruları.pdf": {
+        "shift": 1,
+        "first": {1: "D"},
+        "note": (
+            "Cevap anahtarı 2026-12-08'de düzeltildi: PDF'ten çıkarılan anahtar bir soru "
+            "kaymıştı (62 sorudan 49'u yanlış görünüyordu). 2022-2025 vizelerinde tekrar "
+            "eden 36 sorunun AÖF anahtarı düzeltilmiş hali doğruluyor; 1. sorunun cevabı "
+            "kitaptan (Osmanlıcılık)."
+        ),
+    },
+}
+
+
+def apply_key_fix(session: dict) -> None:
+    fix = KEY_FIXES.get(session.get("file") or "")
+    if not fix or session.get("key_note"):
+        return
+    listed = {q["n"]: q.get("correct") for q in session["questions"]}
+    for q in session["questions"]:
+        letter = fix["first"].get(q["n"]) or listed.get(q["n"] - fix["shift"])
+        if not letter:
+            continue
+        q["correct"] = letter
+        for o in q["options"]:
+            o["isCorrect"] = o["key"] == letter
+    session["key_note"] = fix["note"]
+
+
 def main() -> int:
     if not ASSETS.exists():
         print("missing", ASSETS)
@@ -432,6 +467,7 @@ def main() -> int:
         print("extract", path.name)
         sessions = extract_pdf(path)
         for s in sessions:
+            apply_key_fix(s)
             n = len(s["questions"])
             keyed = sum(1 for q in s["questions"] if q.get("correct"))
             print(f"  {s['exam_id']}: {n} soru, {keyed} anahtarlı")
