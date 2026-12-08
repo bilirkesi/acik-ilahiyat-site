@@ -43,6 +43,18 @@ _TD_BICIM = {"stem": "Oğlumu haftaya doktora götüreceğim. Yukarıdaki cümle
                      "aşağıdakilerden hangisidir?",
              "options": [{"key": k, "text": t} for k, t in zip("ABCDE", "12345")], "correct": "D"}
 MANUAL = {("turk-dili-1", f"20252026-yaz-{g}"): [dict(_TD_BICIM, n=n)] for g, n in (("a", 9), ("b", 9), ("c", 6), ("d", 9))}
+# D şıkkı "19. Yüzyıla…" diye başladığı için çıkarıcı onu 19. soru sanıp soruyu düşürüyordu.
+_IMT_DURZI = {"stem": "Aşağıdakilerden hangisi Dürzîliğin inanç esasları ve amelî hayatla ilgili anlayış ve uygulamaları "
+                      "yüzyıllarca bilinememiş olmasının sebeplerinden biri değildir?",
+              "options": [{"key": k, "text": t} for k, t in zip("ABCDE", (
+                  "Dürzîliğin inanç esaslarının batınî özellik arz etmesi",
+                  "Mensuplarının kapalı toplum olarak yaşaması",
+                  "Öğretilerin başkalarına yansıtılmaması gerektiği konusundaki vurgulu tutum",
+                  "19. Yüzyıla kadar fırkanın temel eserlerine ulaşılamaması",
+                  "Dürzîliğin inanç esasları ve amelî uygulamalarının ilgi görmemesi"))],
+              "correct": "E"}
+MANUAL[("islam-mezhepleri-tarihi", "20222023-guz-final-a")] = [dict(_IMT_DURZI, n=9)]
+MANUAL[("islam-mezhepleri-tarihi", "20222023-guz-final-b")] = [dict(_IMT_DURZI, n=10)]
 
 HEAD = re.compile(r"(20\d{2}(?:-20\d{2})?)\s+(?:GÜZ\s+)?(ARA|DÖNEM\s+SONU|YAZ\s+OKULU)\s*-\s*([A-E])")
 
