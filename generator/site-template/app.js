@@ -4522,8 +4522,13 @@
     const bySource = MIX_SOURCES.map(([k, label]) => ({ label, ...accuracyOf(cards.filter(([id]) => sourceOf(id) === k).map(([, c]) => c)) })).filter((s) => s.n);
     const mocks = (study.mocks || []).slice(-20);
     const tabs = [7, 30, 90].map((d) => chipLink(`#/analiz?gun=${d}`, d === range, `${d} gün`)).join("");
+    const week = Array.from({ length: 7 }, (_, i) => study.days[dayKey(addDays(Date.now(), i - 6))] || { n: 0, ok: 0 });
+    const wN = week.reduce((a, r) => a + r.n, 0), wOk = week.reduce((a, r) => a + r.ok, 0), wActive = week.filter((r) => r.n).length;
+    const printReport = `<section class="print-only week-report"><h2>Haftalık rapor</h2>
+      <p>${fmtDay(dayKey(addDays(Date.now(), -6)))} – ${fmtDay(dayKey(Date.now()))}: ${wN} soru, doğruluk ${wN ? pct(wOk / wN) : "-"}, ${wActive}/7 aktif gün, ${cards.length} kart (${mature} oturmuş).</p></section>`;
     return `<p class="eyebrow">Analiz</p><h1>Gelişim paneli</h1>
       <p class="lead muted">Hangi derste ve ünitede güçlü, nerede zayıf olduğunu gör; zayıf konulara tek dokunuşla karışık test başlat. Sınavda neyin çok sorulduğunu <a href="#/sikcikan">sık çıkan konular</a> sayfasında görebilirsin.</p>
+      ${printReport}
       <div class="chip-row filter-row">${tabs}</div>
       <div class="kpi-grid">
         <div class="desk-card kpi"><span class="desk-k">Çözülen soru</span><b>${rN}</b><span class="muted small">son ${range} gün · toplam ${all.n}</span></div>

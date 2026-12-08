@@ -1584,6 +1584,12 @@ p, li, dd, blockquote, figcaption { text-wrap: pretty; }
 .son72 a { display: flex; gap: .8rem; align-items: center; padding: .9rem 1rem; border: 2px solid var(--ink); border-radius: 6px; background: var(--paper); text-decoration: none; }
 .son72 a:hover, .son72 a:focus-visible { background: var(--gold-soft, #f6e9c9); }
 .son72-n { flex: 0 0 2rem; height: 2rem; display: grid; place-items: center; border-radius: 50%; background: var(--navy); color: #fff; font-weight: 700; }
+.print-only { display: none; }
+@media print {
+  .print-only { display: block; }
+  .week-report { margin: 0 0 1rem; }
+  .week-report h2 { font-size: 1rem; margin: 0 0 .2rem; }
+}
 .cz-panel { margin: 0; display: flex; flex-direction: column; background: var(--surface); border: 2px solid var(--ink); border-radius: 6px; overflow: hidden; }
 .cz-panel img { display: block; width: 100%; height: auto; aspect-ratio: 768 / 1029; object-fit: cover; background: var(--surface-3); order: 2; }
 .cz-bals { order: 1; display: flex; flex-direction: column; gap: .5rem; padding: .75rem .75rem 1rem; background: var(--surface-2); }
