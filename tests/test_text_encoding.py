@@ -28,5 +28,17 @@ class GeneratorEncodingTest(unittest.TestCase):
             self.assertTrue(re.search(r'"manifest\.json"\)\.read_text\(encoding="utf-8-sig"\)', src))
 
 
+class DataJsonEncodingTest(unittest.TestCase):
+    def test_data_json_has_no_bom(self):
+        for path in sorted((ROOT / "data").rglob("*.json")):
+            with self.subTest(path=str(path.relative_to(ROOT))):
+                self.assertNotEqual(path.read_bytes()[:3], b"\xef\xbb\xbf", f"{path.name}: leading BOM")
+
+    def test_exam_extractors_write_plain_utf8(self):
+        for name in ("extract_ataturk_exams.py", "extract_turk_dili_exams.py"):
+            src = (ROOT / "scripts" / name).read_text(encoding="utf-8")
+            self.assertNotIn('encoding="utf-8-sig"', src, f"{name}: writes past_exams.json with a BOM")
+
+
 if __name__ == "__main__":
     unittest.main()

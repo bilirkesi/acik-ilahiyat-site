@@ -12,6 +12,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "generator" / "scripts"))
 
+try:  # Pillow is optional, so the image tests skip where it is not installed (CI)
+    import PIL  # noqa: F401
+    HAS_PIL = True
+except ImportError:
+    HAS_PIL = False
+
 spec = importlib.util.spec_from_file_location("build_mod_cizgi", ROOT / "generator" / "scripts" / "build.py")
 build_mod = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(build_mod)
@@ -164,6 +170,7 @@ class TestCizgiVideo(unittest.TestCase):
             self.assertEqual(w[-1][1], max(actual, sure))
             self.assertTrue(all(e > s for s, e in w))
 
+    @unittest.skipUnless(HAS_PIL, "Pillow yok")
     def test_arabic_runs_are_split_right_to_left(self) -> None:
         text = "İranlılar üç harf ekledi: pe پ, çe چ, je ژ."
         runs = self.mod.segs(text)
@@ -171,6 +178,7 @@ class TestCizgiVideo(unittest.TestCase):
         self.assertEqual([d for _, d in runs if d], ["rtl", "rtl", "rtl"])
         self.assertGreater(self.mod.seg_width(self.mod.font(self.mod.SANS, 32), text), 100)
 
+    @unittest.skipUnless(HAS_PIL, "Pillow yok")
     def test_trim_blank_top_only_cuts_a_reserved_band(self) -> None:
         from PIL import Image
         flat = Image.new("RGB", (300, 300), (247, 241, 226))

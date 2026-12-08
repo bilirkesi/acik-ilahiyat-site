@@ -5,7 +5,7 @@ description: Türk Dili dersinin kaynaklarından üretilmiş 80 soru-cevap.
 course: turk-dili-1
 question_count: 80
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-11-30T13:25:15Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T08:27:11Z }
 resource: /courses/turk-dili-1/chat.md
 ---
 

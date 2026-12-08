@@ -3,7 +3,7 @@ type: Guide
 title: Osmanlı Türkçesi I çizgi roman senaryoları
 course: osmanlica-1
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-06T00:21:32Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T08:27:11Z }
 ---
 
 # Osmanlı Türkçesi I çizgi roman senaryoları

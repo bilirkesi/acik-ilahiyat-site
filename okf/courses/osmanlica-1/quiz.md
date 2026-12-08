@@ -6,7 +6,7 @@ course: osmanlica-1
 question_count: 25
 pass_mark: 0.7
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-10-14T17:33:22Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T08:27:11Z }
 resource: /courses/osmanlica-1/quiz.md
 ---
 

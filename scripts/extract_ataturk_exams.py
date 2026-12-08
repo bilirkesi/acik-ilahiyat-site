@@ -479,7 +479,7 @@ def main() -> int:
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(
         json.dumps(all_sessions, ensure_ascii=False, indent=1),
-        encoding="utf-8-sig",
+        encoding="utf-8",
     )
     total = sum(len(s["questions"]) for s in all_sessions)
     keyed = sum(1 for s in all_sessions for q in s["questions"] if q.get("correct"))

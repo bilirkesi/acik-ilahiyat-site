@@ -5,7 +5,7 @@ description: AÖF İLH207U İslâm Mezhepleri Tarihi ders kitabı, ünite özetl
 course: islam-mezhepleri-tarihi
 unit_count: 10
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-11-12T07:22:59Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T08:27:11Z }
 ---
 
 # İslam Mezhepleri Tarihi Ders Kitabı Üniteleri

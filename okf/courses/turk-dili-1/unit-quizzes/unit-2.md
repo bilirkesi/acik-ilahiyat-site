@@ -6,7 +6,7 @@ course: turk-dili-1
 unit: 2
 question_count: 12
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-10-14T21:29:52Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T08:27:11Z }
 resource: /courses/turk-dili-1/unit-quizzes/unit-2.md
 ---
 

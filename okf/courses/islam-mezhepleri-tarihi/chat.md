@@ -5,7 +5,7 @@ description: İslam Mezhepleri Tarihi dersinin kaynaklarından üretilmiş 60 so
 course: islam-mezhepleri-tarihi
 question_count: 60
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-11-30T13:25:15Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T08:27:11Z }
 resource: /courses/islam-mezhepleri-tarihi/chat.md
 ---
 

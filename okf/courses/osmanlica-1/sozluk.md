@@ -4,7 +4,7 @@ title: Osmanlı Türkçesi I kelime sözlüğü
 course: osmanlica-1
 entry_count: 227
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-10-16T09:22:49Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T08:27:11Z }
 ---
 
 # Osmanlı Türkçesi I Kelime Sözlüğü

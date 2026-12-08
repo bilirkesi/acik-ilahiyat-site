@@ -8,7 +8,7 @@ term_code: 20262027-1
 course_count: 4
 language: tr
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-11-12T13:40:08Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T08:27:11Z }
 ---
 
 # Dersler (4)

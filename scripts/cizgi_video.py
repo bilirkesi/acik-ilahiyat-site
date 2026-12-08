@@ -28,7 +28,10 @@ import sys
 import tempfile
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
+try:  # Pillow is optional: the module must import where it is absent (CI, data tests)
+    from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
+except ImportError:
+    Image = ImageDraw = ImageEnhance = ImageFilter = ImageFont = None
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -288,6 +291,9 @@ def build_strip(course: str, slug: str, unit: dict, strip: dict, out_dir: Path, 
 
 
 def main(argv: list[str]) -> int:
+    if Image is None:
+        print("Pillow gerekli: python3 -m pip install Pillow", file=sys.stderr)
+        return 2
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("slug")
     ap.add_argument("--unit", type=int)

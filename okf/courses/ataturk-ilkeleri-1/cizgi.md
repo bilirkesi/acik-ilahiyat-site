@@ -3,7 +3,7 @@ type: Guide
 title: Atatürk İlkeleri ve İnkılap Tarihi çizgi roman senaryoları
 course: ataturk-ilkeleri-1
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-05T09:53:34Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T08:27:11Z }
 ---
 
 # Atatürk İlkeleri ve İnkılap Tarihi çizgi roman senaryoları

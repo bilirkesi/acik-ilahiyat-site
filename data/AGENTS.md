@@ -36,7 +36,7 @@
 
 ## Work Guidance
 - Add or edit content here, then regenerate downstream artifacts (see `scripts/AGENTS.md` and `coursegraph/AGENTS.md`) rather than editing `site/` or `okf/` by hand.
-- Preserve `utf-8-sig` readability: readers use `encoding="utf-8-sig"` to tolerate a BOM.
+- Preserve `utf-8-sig` readability: readers use `encoding="utf-8-sig"` to tolerate a BOM, while writers emit plain UTF-8 so the JSON here stays strict-JSON valid.
 
 ## Verification
 - `py -3 scripts/check_quiz_answers.py` — validates all quiz JSON (one correct option, no duplicate stems/options, `site/unit_quizzes.js` matches data). Exits 0 when clean.
