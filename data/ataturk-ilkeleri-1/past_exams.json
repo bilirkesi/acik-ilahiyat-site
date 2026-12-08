@@ -8846,15 +8846,15 @@
      {
       "key": "D",
       "text": "Osmanlıcılık",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "E",
       "text": "Batıcılık",
-      "isCorrect": true
+      "isCorrect": false
      }
     ],
-    "correct": "E"
+    "correct": "D"
    },
    {
     "n": 2,
@@ -8873,7 +8873,7 @@
      {
       "key": "C",
       "text": "Vakayi-i Giridiye",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "D",
@@ -8883,10 +8883,10 @@
      {
       "key": "E",
       "text": "Takvim-i Vekâyi",
-      "isCorrect": false
+      "isCorrect": true
      }
     ],
-    "correct": "C"
+    "correct": "E"
    },
    {
     "n": 3,
@@ -8900,12 +8900,12 @@
      {
       "key": "B",
       "text": "Hiç kimseye yargılanmadan ölüm hükmünün verilmemesi",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "C",
       "text": "Vergilerin adil toplanması için nüfus sayımı yapılması",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "D",
@@ -8918,7 +8918,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "B"
+    "correct": "C"
    },
    {
     "n": 4,
@@ -8964,7 +8964,7 @@
      {
       "key": "B",
       "text": "II. Abdülhamit döneminde kadroların imtiyaz ve itibarlarını devam ettirmesi",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "C",
@@ -8974,7 +8974,7 @@
      {
       "key": "D",
       "text": "Subaylar arasında yaşanan alaylı-mektepli çatışması ve alaylıların tasfiye edilmesi",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "E",
@@ -8982,7 +8982,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "D"
+    "correct": "B"
    },
    {
     "n": 6,
@@ -9001,12 +9001,12 @@
      {
       "key": "C",
       "text": "Brest-Litowsk Barış Antlaşması",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "D",
       "text": "İstanbul Barış Antlaşması",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "E",
@@ -9014,7 +9014,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "C"
+    "correct": "D"
    },
    {
     "n": 7,
@@ -9033,12 +9033,12 @@
      {
       "key": "C",
       "text": "Wilson İlkeleri",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "D",
       "text": "Truman Dokrini",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "E",
@@ -9046,7 +9046,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "D"
+    "correct": "C"
    },
    {
     "n": 8,
@@ -9070,15 +9070,15 @@
      {
       "key": "D",
       "text": "Boğazlar hakkında karar verecek uluslararası bir komisyonun kurulması",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "E",
       "text": "İngiltere ve Fransa’nın aldığı yenilgiler yüzünden uzak bölgelerdeki sömürgeleri üzerindeki prestijlerinin sarsılması",
-      "isCorrect": true
+      "isCorrect": false
      }
     ],
-    "correct": "E"
+    "correct": "D"
    },
    {
     "n": 9,
@@ -9087,7 +9087,7 @@
      {
       "key": "A",
       "text": "Güney Doğu’da Fransızlara karşı mücadeleyi başlatmak",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "B",
@@ -9107,10 +9107,10 @@
      {
       "key": "E",
       "text": "Görev sahasında olan Türklerle Rumların arasındaki çatışmaları sona erdirmek",
-      "isCorrect": false
+      "isCorrect": true
      }
     ],
-    "correct": "A"
+    "correct": "E"
    },
    {
     "n": 10,
@@ -9119,7 +9119,7 @@
      {
       "key": "A",
       "text": "Trabzon ve Havalisi Adem-i Merkeziyet Cemiyeti",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "B",
@@ -9129,7 +9129,7 @@
      {
       "key": "C",
       "text": "Mim Mim Grubu",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "D",
@@ -9142,7 +9142,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "C"
+    "correct": "A"
    },
    {
     "n": 11,
@@ -9151,7 +9151,7 @@
      {
       "key": "A",
       "text": "Erzurum Kongresi’nde",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "B",
@@ -9161,7 +9161,7 @@
      {
       "key": "C",
       "text": "Misak-ı Milli’de",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "D",
@@ -9174,7 +9174,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "A"
+    "correct": "C"
    },
    {
     "n": 12,
@@ -9183,7 +9183,7 @@
      {
       "key": "A",
       "text": "Yunan ordusunun Aydın, Nazilli, Balıkesir ve Bursa’yı işgal ederek İzmit’e doğru ilerlemesi",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "B",
@@ -9203,10 +9203,10 @@
      {
       "key": "E",
       "text": "Liman, suyolları ve demiryollarıyla ulaşımın kesilmesi",
-      "isCorrect": true
+      "isCorrect": false
      }
     ],
-    "correct": "E"
+    "correct": "A"
    },
    {
     "n": 13,
@@ -9225,7 +9225,7 @@
      {
       "key": "C",
       "text": "Meclisin sürekliliği esasını benimsemesi",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "D",
@@ -9235,10 +9235,10 @@
      {
       "key": "E",
       "text": "İstanbul Hükümeti ile koordineli çalışması",
-      "isCorrect": false
+      "isCorrect": true
      }
     ],
-    "correct": "C"
+    "correct": "E"
    },
    {
     "n": 14,
@@ -9247,7 +9247,7 @@
      {
       "key": "A",
       "text": "Tekâlif-i Milliye gelirleri",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "B",
@@ -9257,7 +9257,7 @@
      {
       "key": "C",
       "text": "ABD’den gelen yardımlar",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "D",
@@ -9270,7 +9270,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "A"
+    "correct": "C"
    },
    {
     "n": 15,
@@ -9311,7 +9311,7 @@
      {
       "key": "A",
       "text": "Mondros Mütarekesi",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "B",
@@ -9331,10 +9331,10 @@
      {
       "key": "E",
       "text": "Locarno Antlaşması",
-      "isCorrect": true
+      "isCorrect": false
      }
     ],
-    "correct": "E"
+    "correct": "A"
    },
    {
     "n": 17,
@@ -9348,7 +9348,7 @@
      {
       "key": "B",
       "text": "Asafnâme",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "C",
@@ -9363,10 +9363,10 @@
      {
       "key": "E",
       "text": "Düstûrü'l-Amel li Islahı'l-Halel",
-      "isCorrect": false
+      "isCorrect": true
      }
     ],
-    "correct": "B"
+    "correct": "E"
    },
    {
     "n": 18,
@@ -9412,7 +9412,7 @@
      {
       "key": "B",
       "text": "Sivas Kongresi",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "C",
@@ -9422,7 +9422,7 @@
      {
       "key": "D",
       "text": "Balıkesir Kongresi",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "E",
@@ -9430,7 +9430,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "D"
+    "correct": "B"
    },
    {
     "n": 20,
@@ -9454,15 +9454,15 @@
      {
       "key": "D",
       "text": "Kuvayı Milliye",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "E",
       "text": "İrade-i Milliyeciler",
-      "isCorrect": true
+      "isCorrect": false
      }
     ],
-    "correct": "E"
+    "correct": "D"
    },
    {
     "n": 21,
@@ -9503,7 +9503,7 @@
      {
       "key": "A",
       "text": "ABD",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "B",
@@ -9523,10 +9523,10 @@
      {
       "key": "E",
       "text": "İtalya",
-      "isCorrect": false
+      "isCorrect": true
      }
     ],
-    "correct": "A"
+    "correct": "E"
    },
    {
     "n": 23,
@@ -9535,12 +9535,12 @@
      {
       "key": "A",
       "text": "Amasya Genelgesi’nde",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "B",
       "text": "Havza Genelgesi’nde",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "C",
@@ -9558,7 +9558,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "B"
+    "correct": "A"
    },
    {
     "n": 24,
@@ -9567,12 +9567,12 @@
      {
       "key": "A",
       "text": "Ayaklanmaların çıkması",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "B",
       "text": "İtilaf Devletleri'nin İstanbul’u işgal etmesi",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "C",
@@ -9590,7 +9590,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "A"
+    "correct": "B"
    },
    {
     "n": 25,
@@ -9631,12 +9631,12 @@
      {
       "key": "A",
       "text": "Evkaf Vekaletinin kurulması",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "B",
       "text": "Mühendishane-i Berr-i Hümayunun açılması",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "C",
@@ -9654,7 +9654,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "B"
+    "correct": "A"
    },
    {
     "n": 27,
@@ -9668,12 +9668,12 @@
      {
       "key": "B",
       "text": "Buhara Cumhuriyeti yardımları",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "C",
       "text": "İran yardımları",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "D",
@@ -9686,7 +9686,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "C"
+    "correct": "B"
    },
    {
     "n": 28,
@@ -9705,12 +9705,12 @@
      {
       "key": "C",
       "text": "Hınçak Cemiyeti",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "D",
       "text": "İngiliz Muhipleri Cemiyeti",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "E",
@@ -9718,7 +9718,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "D"
+    "correct": "C"
    },
    {
     "n": 29,
@@ -9732,7 +9732,7 @@
      {
       "key": "B",
       "text": "Suriye Cephesi",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "C",
@@ -9742,7 +9742,7 @@
      {
       "key": "D",
       "text": "Makedonya Cephesi",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "E",
@@ -9750,7 +9750,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "B"
+    "correct": "D"
    },
    {
     "n": 30,
@@ -9764,12 +9764,12 @@
      {
       "key": "B",
       "text": "İslamcılık",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "C",
       "text": "Çağdaşlık",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "D",
@@ -9782,7 +9782,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "C"
+    "correct": "B"
    },
    {
     "n": 31,
@@ -9801,12 +9801,12 @@
      {
       "key": "C",
       "text": "İsyana katılanların en az cezayı alması",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "D",
       "text": "İttihatçı subayların değiştirilmesi",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "E",
@@ -9814,7 +9814,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "D"
+    "correct": "C"
    },
    {
     "n": 32,
@@ -9828,7 +9828,7 @@
      {
       "key": "B",
       "text": "Albayrak",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "C",
@@ -9838,7 +9838,7 @@
      {
       "key": "D",
       "text": "Alemdar",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "E",
@@ -9846,7 +9846,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "B"
+    "correct": "D"
    },
    {
     "n": 33,
@@ -9855,12 +9855,12 @@
      {
       "key": "A",
       "text": "Keşfü'z-zünûn",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "B",
       "text": "Kavânîn-i Âl-i Osman der Mezâlim-i Defter-i Divan",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "C",
@@ -9878,7 +9878,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "A"
+    "correct": "B"
    },
    {
     "n": 34,
@@ -9951,7 +9951,7 @@
      {
       "key": "A",
       "text": "Musul",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "B",
@@ -9971,10 +9971,10 @@
      {
       "key": "E",
       "text": "Bağdat",
-      "isCorrect": true
+      "isCorrect": false
      }
     ],
-    "correct": "E"
+    "correct": "A"
    },
    {
     "n": 37,
@@ -9983,7 +9983,7 @@
      {
       "key": "A",
       "text": "Balıkesir Kongresi",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "B",
@@ -10003,10 +10003,10 @@
      {
       "key": "E",
       "text": "Sivas Kongresi",
-      "isCorrect": false
+      "isCorrect": true
      }
     ],
-    "correct": "A"
+    "correct": "E"
    },
    {
     "n": 38,
@@ -10047,7 +10047,7 @@
      {
       "key": "A",
       "text": "Askeri",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "B",
@@ -10057,7 +10057,7 @@
      {
       "key": "C",
       "text": "Mali",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "D",
@@ -10070,7 +10070,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "C"
+    "correct": "A"
    },
    {
     "n": 40,
@@ -10084,12 +10084,12 @@
      {
       "key": "B",
       "text": "Versay Barış",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "C",
       "text": "Sevr",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "D",
@@ -10102,7 +10102,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "B"
+    "correct": "C"
    },
    {
     "n": 41,
@@ -10116,7 +10116,7 @@
      {
       "key": "B",
       "text": "31 Mart Vakası",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "C",
@@ -10126,7 +10126,7 @@
      {
       "key": "D",
       "text": "Kabakçı Mustafa İsyanı",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "E",
@@ -10134,7 +10134,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "D"
+    "correct": "B"
    },
    {
     "n": 42,
@@ -10180,7 +10180,7 @@
      {
       "key": "B",
       "text": "Tercüman-ı Ahval",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "C",
@@ -10190,7 +10190,7 @@
      {
       "key": "D",
       "text": "İrade-i Milliye",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "E",
@@ -10198,7 +10198,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "B"
+    "correct": "D"
    },
    {
     "n": 44,
@@ -10212,7 +10212,7 @@
      {
       "key": "B",
       "text": "Buhara Meclisi yardımları",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "C",
@@ -10222,7 +10222,7 @@
      {
       "key": "D",
       "text": "İşbirlikçi azınlıkların malları",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "E",
@@ -10230,7 +10230,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "D"
+    "correct": "B"
    },
    {
     "n": 45,
@@ -10249,12 +10249,12 @@
      {
       "key": "C",
       "text": "Kordos Cemiyeti",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "D",
       "text": "İngiliz Muhipleri Cemiyeti",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "E",
@@ -10262,7 +10262,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "C"
+    "correct": "D"
    },
    {
     "n": 46,
@@ -10276,12 +10276,12 @@
      {
       "key": "B",
       "text": "Kuvayı Milliye birlikleri genellikle milis güçleri şeklinde hareket etmişlerdir.",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "C",
       "text": "İlk olarak İstanbul ve çevresinde teşkilatlanmışlar ve burdan ateş hattına hareket etmişlerdir.",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "D",
@@ -10294,7 +10294,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "B"
+    "correct": "C"
    },
    {
     "n": 47,
@@ -10308,7 +10308,7 @@
      {
       "key": "B",
       "text": "Galiçya Cephesi",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "C",
@@ -10323,10 +10323,10 @@
      {
       "key": "E",
       "text": "Kanal Cephesi",
-      "isCorrect": true
+      "isCorrect": false
      }
     ],
-    "correct": "E"
+    "correct": "B"
    },
    {
     "n": 48,
@@ -10335,7 +10335,7 @@
      {
       "key": "A",
       "text": "Olağanüstü kararlar",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "B",
@@ -10355,10 +10355,10 @@
      {
       "key": "E",
       "text": "Misak-ı Milli",
-      "isCorrect": false
+      "isCorrect": true
      }
     ],
-    "correct": "A"
+    "correct": "E"
    },
    {
     "n": 49,
@@ -10399,7 +10399,7 @@
      {
       "key": "A",
       "text": "Minber",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "B",
@@ -10419,10 +10419,10 @@
      {
       "key": "E",
       "text": "Öğüt",
-      "isCorrect": true
+      "isCorrect": false
      }
     ],
-    "correct": "E"
+    "correct": "A"
    },
    {
     "n": 51,
@@ -10436,7 +10436,7 @@
      {
       "key": "B",
       "text": "Sened-i İttifak",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "C",
@@ -10451,10 +10451,10 @@
      {
       "key": "E",
       "text": "Misak-ı Milli",
-      "isCorrect": false
+      "isCorrect": true
      }
     ],
-    "correct": "B"
+    "correct": "E"
    },
    {
     "n": 52,
@@ -10500,7 +10500,7 @@
      {
       "key": "B",
       "text": "Milli Mücadele'yi bütün ülke sathına yaym ası ve ortak bir hedef oluşturması",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "C",
@@ -10515,10 +10515,10 @@
      {
       "key": "E",
       "text": "Örgütlü bir birlikteliğin sağlanamayacağı fikrini ortaya çıkması",
-      "isCorrect": true
+      "isCorrect": false
      }
     ],
-    "correct": "E"
+    "correct": "B"
    },
    {
     "n": 54,
@@ -10542,15 +10542,15 @@
      {
       "key": "D",
       "text": "Lûtfî Paşa",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "E",
       "text": "Kâtip Çelebi",
-      "isCorrect": false
+      "isCorrect": true
      }
     ],
-    "correct": "D"
+    "correct": "E"
    },
    {
     "n": 55,
@@ -10606,15 +10606,15 @@
      {
       "key": "D",
       "text": "İngiltere",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "E",
       "text": "Almanya",
-      "isCorrect": true
+      "isCorrect": false
      }
     ],
-    "correct": "E"
+    "correct": "D"
    },
    {
     "n": 57,
@@ -10633,7 +10633,7 @@
      {
       "key": "C",
       "text": "Millî Mücadele aleyhine çıkan ayaklanmaların bastırılmasında etkili olması",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "D",
@@ -10643,10 +10643,10 @@
      {
       "key": "E",
       "text": "Düzenli orduya geçişin sorunsuz bir şekilde yapılmasını sağlaması",
-      "isCorrect": false
+      "isCorrect": true
      }
     ],
-    "correct": "C"
+    "correct": "E"
    },
    {
     "n": 58,
@@ -10687,7 +10687,7 @@
      {
       "key": "A",
       "text": "Kapıkulu Ocakları",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "B",
@@ -10697,7 +10697,7 @@
      {
       "key": "C",
       "text": "Nizâm-ı Cedît",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "D",
@@ -10710,7 +10710,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "A"
+    "correct": "C"
    },
    {
     "n": 60,
@@ -10719,7 +10719,7 @@
      {
       "key": "A",
       "text": "Londra Barış Antlaşması",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "B",
@@ -10729,7 +10729,7 @@
      {
       "key": "C",
       "text": "Uşi Antlaşması",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "D",
@@ -10742,7 +10742,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "C"
+    "correct": "A"
    },
    {
     "n": 61,
@@ -10761,12 +10761,12 @@
      {
       "key": "C",
       "text": "Romanya Cephesi",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "D",
       "text": "Kafkasya Cephesi",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "E",
@@ -10774,7 +10774,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "D"
+    "correct": "C"
    },
    {
     "n": 62,
@@ -10783,7 +10783,7 @@
      {
       "key": "A",
       "text": "Halkın bağışları",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "B",
@@ -10798,7 +10798,7 @@
      {
       "key": "D",
       "text": "Hint Müslümanlarının yardımları",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "E",
@@ -10806,10 +10806,11 @@
       "isCorrect": false
      }
     ],
-    "correct": "A"
+    "correct": "D"
    }
   ],
-  "corrections": null
+  "corrections": null,
+  "key_note": "Cevap anahtarı 2026-12-08'de düzeltildi: PDF'ten çıkarılan anahtar bir soru kaymıştı (62 sorudan 49'u yanlış görünüyordu). 2022-2025 vizelerinde tekrar eden 36 sorunun AÖF anahtarı düzeltilmiş hali doğruluyor; 1. sorunun cevabı kitaptan (Osmanlıcılık)."
  },
  {
   "exam_id": "20212022-guz-vize-b",
@@ -10840,15 +10841,15 @@
      {
       "key": "D",
       "text": "Osmanlıcılık",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "E",
       "text": "Batıcılık",
-      "isCorrect": true
+      "isCorrect": false
      }
     ],
-    "correct": "E"
+    "correct": "D"
    },
    {
     "n": 2,
@@ -10867,7 +10868,7 @@
      {
       "key": "C",
       "text": "Vakayi-i Giridiye",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "D",
@@ -10877,10 +10878,10 @@
      {
       "key": "E",
       "text": "Takvim-i Vekâyi",
-      "isCorrect": false
+      "isCorrect": true
      }
     ],
-    "correct": "C"
+    "correct": "E"
    },
    {
     "n": 3,
@@ -10894,12 +10895,12 @@
      {
       "key": "B",
       "text": "Hiç kimseye yargılanmadan ölüm hükmünün verilmemesi",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "C",
       "text": "Vergilerin adil toplanması için nüfus sayımı yapılması",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "D",
@@ -10912,7 +10913,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "B"
+    "correct": "C"
    },
    {
     "n": 4,
@@ -10958,7 +10959,7 @@
      {
       "key": "B",
       "text": "II. Abdülhamit döneminde kadroların imtiyaz ve itibarlarını devam ettirmesi",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "C",
@@ -10968,7 +10969,7 @@
      {
       "key": "D",
       "text": "Subaylar arasında yaşanan alaylı-mektepli çatışması ve alaylıların tasfiye edilmesi",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "E",
@@ -10976,7 +10977,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "D"
+    "correct": "B"
    },
    {
     "n": 6,
@@ -10995,12 +10996,12 @@
      {
       "key": "C",
       "text": "Brest-Litowsk Barış Antlaşması",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "D",
       "text": "İstanbul Barış Antlaşması",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "E",
@@ -11008,7 +11009,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "C"
+    "correct": "D"
    },
    {
     "n": 7,
@@ -11027,12 +11028,12 @@
      {
       "key": "C",
       "text": "Wilson İlkeleri",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "D",
       "text": "Truman Dokrini",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "E",
@@ -11040,7 +11041,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "D"
+    "correct": "C"
    },
    {
     "n": 8,
@@ -11064,15 +11065,15 @@
      {
       "key": "D",
       "text": "Boğazlar hakkında karar verecek uluslararası bir komisyonun kurulması",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "E",
       "text": "İngiltere ve Fransa’nın aldığı yenilgiler yüzünden uzak bölgelerdeki sömürgeleri üzerindeki prestijlerinin sarsılması",
-      "isCorrect": true
+      "isCorrect": false
      }
     ],
-    "correct": "E"
+    "correct": "D"
    },
    {
     "n": 9,
@@ -11081,7 +11082,7 @@
      {
       "key": "A",
       "text": "Güney Doğu’da Fransızlara karşı mücadeleyi başlatmak",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "B",
@@ -11101,10 +11102,10 @@
      {
       "key": "E",
       "text": "Görev sahasında olan Türklerle Rumların arasındaki çatışmaları sona erdirmek",
-      "isCorrect": false
+      "isCorrect": true
      }
     ],
-    "correct": "A"
+    "correct": "E"
    },
    {
     "n": 10,
@@ -11113,7 +11114,7 @@
      {
       "key": "A",
       "text": "Trabzon ve Havalisi Adem-i Merkeziyet Cemiyeti",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "B",
@@ -11123,7 +11124,7 @@
      {
       "key": "C",
       "text": "Mim Mim Grubu",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "D",
@@ -11136,7 +11137,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "C"
+    "correct": "A"
    },
    {
     "n": 11,
@@ -11145,7 +11146,7 @@
      {
       "key": "A",
       "text": "Erzurum Kongresi’nde",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "B",
@@ -11155,7 +11156,7 @@
      {
       "key": "C",
       "text": "Misak-ı Milli’de",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "D",
@@ -11168,7 +11169,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "A"
+    "correct": "C"
    },
    {
     "n": 12,
@@ -11177,7 +11178,7 @@
      {
       "key": "A",
       "text": "Yunan ordusunun Aydın, Nazilli, Balıkesir ve Bursa’yı işgal ederek İzmit’e doğru ilerlemesi",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "B",
@@ -11197,10 +11198,10 @@
      {
       "key": "E",
       "text": "Liman, suyolları ve demiryollarıyla ulaşımın kesilmesi",
-      "isCorrect": true
+      "isCorrect": false
      }
     ],
-    "correct": "E"
+    "correct": "A"
    },
    {
     "n": 13,
@@ -11219,7 +11220,7 @@
      {
       "key": "C",
       "text": "Meclisin sürekliliği esasını benimsemesi",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "D",
@@ -11229,10 +11230,10 @@
      {
       "key": "E",
       "text": "İstanbul Hükümeti ile koordineli çalışması",
-      "isCorrect": false
+      "isCorrect": true
      }
     ],
-    "correct": "C"
+    "correct": "E"
    },
    {
     "n": 14,
@@ -11241,7 +11242,7 @@
      {
       "key": "A",
       "text": "Tekâlif-i Milliye gelirleri",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "B",
@@ -11251,7 +11252,7 @@
      {
       "key": "C",
       "text": "ABD’den gelen yardımlar",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "D",
@@ -11264,7 +11265,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "A"
+    "correct": "C"
    },
    {
     "n": 15,
@@ -11305,7 +11306,7 @@
      {
       "key": "A",
       "text": "Mondros Mütarekesi",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "B",
@@ -11325,10 +11326,10 @@
      {
       "key": "E",
       "text": "Locarno Antlaşması",
-      "isCorrect": true
+      "isCorrect": false
      }
     ],
-    "correct": "E"
+    "correct": "A"
    },
    {
     "n": 17,
@@ -11342,7 +11343,7 @@
      {
       "key": "B",
       "text": "Asafnâme",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "C",
@@ -11357,10 +11358,10 @@
      {
       "key": "E",
       "text": "Düstûrü'l-Amel li Islahı'l-Halel",
-      "isCorrect": false
+      "isCorrect": true
      }
     ],
-    "correct": "B"
+    "correct": "E"
    },
    {
     "n": 18,
@@ -11406,7 +11407,7 @@
      {
       "key": "B",
       "text": "Sivas Kongresi",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "C",
@@ -11416,7 +11417,7 @@
      {
       "key": "D",
       "text": "Balıkesir Kongresi",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "E",
@@ -11424,7 +11425,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "D"
+    "correct": "B"
    },
    {
     "n": 20,
@@ -11448,15 +11449,15 @@
      {
       "key": "D",
       "text": "Kuvayı Milliye",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "E",
       "text": "İrade-i Milliyeciler",
-      "isCorrect": true
+      "isCorrect": false
      }
     ],
-    "correct": "E"
+    "correct": "D"
    },
    {
     "n": 21,
@@ -11497,7 +11498,7 @@
      {
       "key": "A",
       "text": "ABD",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "B",
@@ -11517,10 +11518,10 @@
      {
       "key": "E",
       "text": "İtalya",
-      "isCorrect": false
+      "isCorrect": true
      }
     ],
-    "correct": "A"
+    "correct": "E"
    },
    {
     "n": 23,
@@ -11529,12 +11530,12 @@
      {
       "key": "A",
       "text": "Amasya Genelgesi’nde",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "B",
       "text": "Havza Genelgesi’nde",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "C",
@@ -11552,7 +11553,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "B"
+    "correct": "A"
    },
    {
     "n": 24,
@@ -11561,12 +11562,12 @@
      {
       "key": "A",
       "text": "Ayaklanmaların çıkması",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "B",
       "text": "İtilaf Devletleri'nin İstanbul’u işgal etmesi",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "C",
@@ -11584,7 +11585,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "A"
+    "correct": "B"
    },
    {
     "n": 25,
@@ -11625,12 +11626,12 @@
      {
       "key": "A",
       "text": "Evkaf Vekaletinin kurulması",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "B",
       "text": "Mühendishane-i Berr-i Hümayunun açılması",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "C",
@@ -11648,7 +11649,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "B"
+    "correct": "A"
    },
    {
     "n": 27,
@@ -11662,12 +11663,12 @@
      {
       "key": "B",
       "text": "Buhara Cumhuriyeti yardımları",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "C",
       "text": "İran yardımları",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "D",
@@ -11680,7 +11681,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "C"
+    "correct": "B"
    },
    {
     "n": 28,
@@ -11699,12 +11700,12 @@
      {
       "key": "C",
       "text": "Hınçak Cemiyeti",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "D",
       "text": "İngiliz Muhipleri Cemiyeti",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "E",
@@ -11712,7 +11713,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "D"
+    "correct": "C"
    },
    {
     "n": 29,
@@ -11726,7 +11727,7 @@
      {
       "key": "B",
       "text": "Suriye Cephesi",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "C",
@@ -11736,7 +11737,7 @@
      {
       "key": "D",
       "text": "Makedonya Cephesi",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "E",
@@ -11744,7 +11745,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "B"
+    "correct": "D"
    },
    {
     "n": 30,
@@ -11758,12 +11759,12 @@
      {
       "key": "B",
       "text": "İslamcılık",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "C",
       "text": "Çağdaşlık",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "D",
@@ -11776,7 +11777,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "C"
+    "correct": "B"
    },
    {
     "n": 31,
@@ -11795,12 +11796,12 @@
      {
       "key": "C",
       "text": "İsyana katılanların en az cezayı alması",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "D",
       "text": "İttihatçı subayların değiştirilmesi",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "E",
@@ -11808,7 +11809,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "D"
+    "correct": "C"
    },
    {
     "n": 32,
@@ -11822,7 +11823,7 @@
      {
       "key": "B",
       "text": "Albayrak",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "C",
@@ -11832,7 +11833,7 @@
      {
       "key": "D",
       "text": "Alemdar",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "E",
@@ -11840,7 +11841,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "B"
+    "correct": "D"
    },
    {
     "n": 33,
@@ -11849,12 +11850,12 @@
      {
       "key": "A",
       "text": "Keşfü'z-zünûn",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "B",
       "text": "Kavânîn-i Âl-i Osman der Mezâlim-i Defter-i Divan",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "C",
@@ -11872,7 +11873,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "A"
+    "correct": "B"
    },
    {
     "n": 34,
@@ -11945,7 +11946,7 @@
      {
       "key": "A",
       "text": "Musul",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "B",
@@ -11965,10 +11966,10 @@
      {
       "key": "E",
       "text": "Bağdat",
-      "isCorrect": true
+      "isCorrect": false
      }
     ],
-    "correct": "E"
+    "correct": "A"
    },
    {
     "n": 37,
@@ -11977,7 +11978,7 @@
      {
       "key": "A",
       "text": "Balıkesir Kongresi",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "B",
@@ -11997,10 +11998,10 @@
      {
       "key": "E",
       "text": "Sivas Kongresi",
-      "isCorrect": false
+      "isCorrect": true
      }
     ],
-    "correct": "A"
+    "correct": "E"
    },
    {
     "n": 38,
@@ -12041,7 +12042,7 @@
      {
       "key": "A",
       "text": "Askeri",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "B",
@@ -12051,7 +12052,7 @@
      {
       "key": "C",
       "text": "Mali",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "D",
@@ -12064,7 +12065,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "C"
+    "correct": "A"
    },
    {
     "n": 40,
@@ -12078,12 +12079,12 @@
      {
       "key": "B",
       "text": "Versay Barış",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "C",
       "text": "Sevr",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "D",
@@ -12096,7 +12097,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "B"
+    "correct": "C"
    },
    {
     "n": 41,
@@ -12110,7 +12111,7 @@
      {
       "key": "B",
       "text": "31 Mart Vakası",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "C",
@@ -12120,7 +12121,7 @@
      {
       "key": "D",
       "text": "Kabakçı Mustafa İsyanı",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "E",
@@ -12128,7 +12129,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "D"
+    "correct": "B"
    },
    {
     "n": 42,
@@ -12174,7 +12175,7 @@
      {
       "key": "B",
       "text": "Tercüman-ı Ahval",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "C",
@@ -12184,7 +12185,7 @@
      {
       "key": "D",
       "text": "İrade-i Milliye",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "E",
@@ -12192,7 +12193,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "B"
+    "correct": "D"
    },
    {
     "n": 44,
@@ -12206,7 +12207,7 @@
      {
       "key": "B",
       "text": "Buhara Meclisi yardımları",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "C",
@@ -12216,7 +12217,7 @@
      {
       "key": "D",
       "text": "İşbirlikçi azınlıkların malları",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "E",
@@ -12224,7 +12225,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "D"
+    "correct": "B"
    },
    {
     "n": 45,
@@ -12243,12 +12244,12 @@
      {
       "key": "C",
       "text": "Kordos Cemiyeti",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "D",
       "text": "İngiliz Muhipleri Cemiyeti",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "E",
@@ -12256,7 +12257,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "C"
+    "correct": "D"
    },
    {
     "n": 46,
@@ -12270,12 +12271,12 @@
      {
       "key": "B",
       "text": "Kuvayı Milliye birlikleri genellikle milis güçleri şeklinde hareket etmişlerdir.",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "C",
       "text": "İlk olarak İstanbul ve çevresinde teşkilatlanmışlar ve burdan ateş hattına hareket etmişlerdir.",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "D",
@@ -12288,7 +12289,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "B"
+    "correct": "C"
    },
    {
     "n": 47,
@@ -12302,7 +12303,7 @@
      {
       "key": "B",
       "text": "Galiçya Cephesi",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "C",
@@ -12317,10 +12318,10 @@
      {
       "key": "E",
       "text": "Kanal Cephesi",
-      "isCorrect": true
+      "isCorrect": false
      }
     ],
-    "correct": "E"
+    "correct": "B"
    },
    {
     "n": 48,
@@ -12329,7 +12330,7 @@
      {
       "key": "A",
       "text": "Olağanüstü kararlar",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "B",
@@ -12349,10 +12350,10 @@
      {
       "key": "E",
       "text": "Misak-ı Milli",
-      "isCorrect": false
+      "isCorrect": true
      }
     ],
-    "correct": "A"
+    "correct": "E"
    },
    {
     "n": 49,
@@ -12393,7 +12394,7 @@
      {
       "key": "A",
       "text": "Minber",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "B",
@@ -12413,10 +12414,10 @@
      {
       "key": "E",
       "text": "Öğüt",
-      "isCorrect": true
+      "isCorrect": false
      }
     ],
-    "correct": "E"
+    "correct": "A"
    },
    {
     "n": 51,
@@ -12430,7 +12431,7 @@
      {
       "key": "B",
       "text": "Sened-i İttifak",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "C",
@@ -12445,10 +12446,10 @@
      {
       "key": "E",
       "text": "Misak-ı Milli",
-      "isCorrect": false
+      "isCorrect": true
      }
     ],
-    "correct": "B"
+    "correct": "E"
    },
    {
     "n": 52,
@@ -12494,7 +12495,7 @@
      {
       "key": "B",
       "text": "Milli Mücadele'yi bütün ülke sathına yaym ası ve ortak bir hedef oluşturması",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "C",
@@ -12509,10 +12510,10 @@
      {
       "key": "E",
       "text": "Örgütlü bir birlikteliğin sağlanamayacağı fikrini ortaya çıkması",
-      "isCorrect": true
+      "isCorrect": false
      }
     ],
-    "correct": "E"
+    "correct": "B"
    },
    {
     "n": 54,
@@ -12536,15 +12537,15 @@
      {
       "key": "D",
       "text": "Lûtfî Paşa",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "E",
       "text": "Kâtip Çelebi",
-      "isCorrect": false
+      "isCorrect": true
      }
     ],
-    "correct": "D"
+    "correct": "E"
    },
    {
     "n": 55,
@@ -12600,15 +12601,15 @@
      {
       "key": "D",
       "text": "İngiltere",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "E",
       "text": "Almanya",
-      "isCorrect": true
+      "isCorrect": false
      }
     ],
-    "correct": "E"
+    "correct": "D"
    },
    {
     "n": 57,
@@ -12627,7 +12628,7 @@
      {
       "key": "C",
       "text": "Millî Mücadele aleyhine çıkan ayaklanmaların bastırılmasında etkili olması",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "D",
@@ -12637,10 +12638,10 @@
      {
       "key": "E",
       "text": "Düzenli orduya geçişin sorunsuz bir şekilde yapılmasını sağlaması",
-      "isCorrect": false
+      "isCorrect": true
      }
     ],
-    "correct": "C"
+    "correct": "E"
    },
    {
     "n": 58,
@@ -12681,7 +12682,7 @@
      {
       "key": "A",
       "text": "Kapıkulu Ocakları",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "B",
@@ -12691,7 +12692,7 @@
      {
       "key": "C",
       "text": "Nizâm-ı Cedît",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "D",
@@ -12704,7 +12705,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "A"
+    "correct": "C"
    },
    {
     "n": 60,
@@ -12713,7 +12714,7 @@
      {
       "key": "A",
       "text": "Londra Barış Antlaşması",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "B",
@@ -12723,7 +12724,7 @@
      {
       "key": "C",
       "text": "Uşi Antlaşması",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "D",
@@ -12736,7 +12737,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "C"
+    "correct": "A"
    },
    {
     "n": 61,
@@ -12755,12 +12756,12 @@
      {
       "key": "C",
       "text": "Romanya Cephesi",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "D",
       "text": "Kafkasya Cephesi",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "E",
@@ -12768,7 +12769,7 @@
       "isCorrect": false
      }
     ],
-    "correct": "D"
+    "correct": "C"
    },
    {
     "n": 62,
@@ -12782,7 +12783,7 @@
      {
       "key": "B",
       "text": "İstanbul'dan gelen gizli yardımlar",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "C",
@@ -12792,7 +12793,7 @@
      {
       "key": "D",
       "text": "Hint Müslümanlarının yardımları",
-      "isCorrect": false
+      "isCorrect": true
      },
      {
       "key": "E",
@@ -12800,9 +12801,10 @@
       "isCorrect": false
      }
     ],
-    "correct": "B"
+    "correct": "D"
    }
   ],
-  "corrections": null
+  "corrections": null,
+  "key_note": "Cevap anahtarı 2026-12-08'de düzeltildi: PDF'ten çıkarılan anahtar bir soru kaymıştı (62 sorudan 49'u yanlış görünüyordu). 2022-2025 vizelerinde tekrar eden 36 sorunun AÖF anahtarı düzeltilmiş hali doğruluyor; 1. sorunun cevabı kitaptan (Osmanlıcılık)."
  }
 ]

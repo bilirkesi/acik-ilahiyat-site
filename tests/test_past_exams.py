@@ -96,5 +96,38 @@ class TestClassifyUnit(unittest.TestCase):
         self.assertEqual(best, 1)
 
 
+class TestAnswerKeysAgreeAcrossYears(unittest.TestCase):
+    """Aynı soru (aynı kök, aynı şıklar) başka bir yılda tekrar sorulduysa cevabı aynı olmalı.
+
+    2021 Atatürk anahtarındaki bir soruluk kayma (KEY_FIXES, scripts/extract_ataturk_exams.py)
+    46 tekrar eden soruda bu kuralı bozuyordu.
+    """
+
+    def test_repeated_questions_have_same_answer(self) -> None:
+        import json
+        import re
+
+        def norm(t: str) -> str:
+            return re.sub(r"\W+", "", t.casefold())
+
+        root = Path(__file__).resolve().parent.parent / "data"
+        bad = []
+        for f in sorted(root.glob("*/past_exams.json")):
+            seen: dict = {}
+            for e in json.loads(f.read_text(encoding="utf-8-sig")):
+                for q in e["questions"]:
+                    if not q.get("correct"):
+                        continue
+                    opts = frozenset(norm(o["text"]) for o in q["options"])
+                    if len(opts) < 4 or "" in opts:
+                        continue
+                    k = (norm(q["stem"]), opts)
+                    a = norm(next(o["text"] for o in q["options"] if o["key"] == q["correct"]))
+                    if k in seen and seen[k][0] != a:
+                        bad.append((f.parent.name, e["exam_id"], q["n"], seen[k][1]))
+                    seen.setdefault(k, (a, (e["exam_id"], q["n"])))
+        self.assertEqual(bad, [])
+
+
 if __name__ == "__main__":
     unittest.main()
