@@ -3840,6 +3840,3658 @@
   ]
  },
  {
+  "exam_id": "20252026-yaz-d",
+  "year": "2025-2026",
+  "term": "yaz",
+  "group": "D",
+  "file": "OSMANLI TÜRKÇESİ I - Çıkmış Sınav Soruları (5).pdf",
+  "exam": "yaz",
+  "answer_key": {
+   "1": "C",
+   "2": "E",
+   "3": "D",
+   "4": "C",
+   "5": "A",
+   "6": "D",
+   "7": "D",
+   "8": "B",
+   "9": "E",
+   "10": "E",
+   "11": "B",
+   "12": "C",
+   "13": "A",
+   "14": "E",
+   "15": "A",
+   "16": "B",
+   "17": "D",
+   "18": "B",
+   "19": "C",
+   "20": "A"
+  },
+  "questions": [
+   {
+    "n": 1,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "çıkarmalı",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "çıkarsınlar",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "çıkmalı",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "çekmeli",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "çekmeliler",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/8ded7bdc1efa.png",
+      "w": 527,
+      "h": 92
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 2,
+    "stem": "Osmanlı Türkçesi'ndeki zarflardan olup \"dostça\" anlamına gelen kelime aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "dâimen",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "babayâne",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "fi’l- hakîka",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "berren",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "muhibbâne",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 3,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "koruk",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "kürmek",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "kavramak",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "kurak",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "kuru",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/df9e989e4a84.png",
+      "w": 521,
+      "h": 80
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 4,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ötre",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Esre",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Med",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Şedde",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Cezm",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/20ee6d4b429d.png",
+      "w": 529,
+      "h": 221
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 5,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "vilâyet",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "vazâat",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "vâsiyet",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "dilâyet",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "evliyyet",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/aaed23631315.png",
+      "w": 519,
+      "h": 72
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 6,
+    "stem": "Aşağıdaki kelime-okuma eşleştirmelerinden hangisi yanlıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/847d0944ccbf.png",
+      "imageSize": [
+       128,
+       37
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/fad0b7394d75.png",
+      "imageSize": [
+       121,
+       34
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/4a2bc685e0b6.png",
+      "imageSize": [
+       128,
+       35
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/469df328b0d7.png",
+      "imageSize": [
+       129,
+       38
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/f974001cece7.png",
+      "imageSize": [
+       131,
+       38
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 7,
+    "stem": "60 sayısının Osmanlı Türkçesindeki doğru yazımı aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/07bae1b251b7.png",
+      "imageSize": [
+       32,
+       25
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/fecd9c76b081.png",
+      "imageSize": [
+       31,
+       25
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/2717c2a6f500.png",
+      "imageSize": [
+       34,
+       24
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/c539ba59d449.png",
+      "imageSize": [
+       33,
+       24
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/10d44167462b.png",
+      "imageSize": [
+       32,
+       25
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 8,
+    "stem": "\"elde, elde etme\" anlamına gelen kelime aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "ber-dâr",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "der-dest",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "fî‘l-hakîka",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "ber-kemâl",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "der-hâl",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 9,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "Fa’alâ",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Fu’ûl",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Fi’âl",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Ef’âl",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Fa’ale",
+      "isCorrect": true
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/ed19d757559f.png",
+      "w": 523,
+      "h": 118
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 10,
+    "stem": "Aşağıdakilerden hangisi cem‛-i mükesser bir kelime değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "tuyûr",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "umûr",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "düyûn",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "hudûd",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "şikâyât",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 11,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "sabırlılar",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "iki yıl",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "adı geçenler",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "ilim öğretenler",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "memurlar",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/caaad9c65842.png",
+      "w": 527,
+      "h": 90
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 12,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "Şevval - Zilka‘de - Zilhicce",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Kânûn-ı evvel - Kânûn-ı sânî - Şubat",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Recep - Şa‘ban - Ramazan",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Eylül - Teşrîn-i evvel - Teşrîn-i sânî",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Rebi’u’l-âhir - Cumâde’l-ûlâ - Cumâde’l-âhir",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/d5c4c1c97d85.png",
+      "w": 530,
+      "h": 210
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 13,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "Pazartesi",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Salı",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Çarşamba",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Perşembe",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Pazar",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/780b7e418146.png",
+      "w": 523,
+      "h": 118
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 14,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ayın ilk on günü",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Ayın son on günü",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ayın ikinci on günü",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Ayın ilk günü",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Ayın son günü",
+      "isCorrect": true
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/a594fbd72c54.png",
+      "w": 527,
+      "h": 81
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 15,
+    "stem": "Aşağıdakilerden hangisi aksâm-ı seb‛aya göre sâlim bir kelime değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/15bd2dd83f6b.png",
+      "imageSize": [
+       125,
+       34
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/b290762a176f.png",
+      "imageSize": [
+       145,
+       30
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/7c0998fa717a.png",
+      "imageSize": [
+       107,
+       31
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/41e93c1ec130.png",
+      "imageSize": [
+       107,
+       40
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/d8f298f453b8.png",
+      "imageSize": [
+       124,
+       43
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 16,
+    "stem": "Aşağıdaki kelimelerden hangisi “fa’lele” veznindedir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/9d8c1e34a455.png",
+      "imageSize": [
+       204,
+       30
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/f28a49943fdd.png",
+      "imageSize": [
+       184,
+       31
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/da4830aaedb6.png",
+      "imageSize": [
+       177,
+       34
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/f8df1f8b17ed.png",
+      "imageSize": [
+       179,
+       35
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/f16934dba1fc.png",
+      "imageSize": [
+       172,
+       34
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 17,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/77b03f0cdc2f.png",
+      "imageSize": [
+       55,
+       36
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/96327f4a3aa9.png",
+      "imageSize": [
+       59,
+       27
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/3d6aaff29ce5.png",
+      "imageSize": [
+       56,
+       41
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/d5e8a373d7ae.png",
+      "imageSize": [
+       66,
+       30
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/d885082553c7.png",
+      "imageSize": [
+       82,
+       41
+      ],
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/9f2ff94e23d7.png",
+      "w": 526,
+      "h": 153
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 18,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "mütehâfız",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "muhâfız",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "muhaffaz",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "mubâffız",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "muhfiz",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/ebdee6852df4.png",
+      "w": 527,
+      "h": 92
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 19,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/654f334b46e2.png",
+      "imageSize": [
+       86,
+       41
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/79fae90d98d1.png",
+      "imageSize": [
+       74,
+       43
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/659dd405147f.png",
+      "imageSize": [
+       76,
+       37
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/27101f81cf4a.png",
+      "imageSize": [
+       59,
+       36
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/7f6fe512b234.png",
+      "imageSize": [
+       81,
+       46
+      ],
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/0117e1b823a1.png",
+      "w": 526,
+      "h": 115
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 20,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "tahammül",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "hamele",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "hâmil",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "timsal",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "tamahhül",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/faf472ace151.png",
+      "w": 533,
+      "h": 109
+     }
+    ],
+    "correct": "A"
+   }
+  ]
+ },
+ {
+  "exam_id": "20252026-yaz-c",
+  "year": "2025-2026",
+  "term": "yaz",
+  "group": "C",
+  "file": "OSMANLI TÜRKÇESİ I - Çıkmış Sınav Soruları (5).pdf",
+  "exam": "yaz",
+  "answer_key": {
+   "1": "D",
+   "2": "E",
+   "3": "C",
+   "4": "D",
+   "5": "B",
+   "6": "D",
+   "7": "D",
+   "8": "E",
+   "9": "A",
+   "10": "A",
+   "11": "B",
+   "12": "E",
+   "13": "C",
+   "14": "A",
+   "15": "C",
+   "16": "B",
+   "17": "C",
+   "18": "B",
+   "19": "A",
+   "20": "E"
+  },
+  "questions": [
+   {
+    "n": 1,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "çıkarmalı",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "çekmeliler",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "çekmeli",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "çıkmalı",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "çıkarsınlar",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/8ded7bdc1efa.png",
+      "w": 527,
+      "h": 92
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 2,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "Cezm",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Esre",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ötre",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Şedde",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Med",
+      "isCorrect": true
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/20ee6d4b429d.png",
+      "w": 529,
+      "h": 221
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 3,
+    "stem": "Osmanlı Türkçesi'ndeki zarflardan olup \"dostça\" anlamına gelen kelime aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "babayâne",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "fi’l- hakîka",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "muhibbâne",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "berren",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "dâimen",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 4,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "koruk",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "kürmek",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "kavramak",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "kurak",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "kuru",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/df9e989e4a84.png",
+      "w": 521,
+      "h": 80
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 5,
+    "stem": "Aşağıdaki kelime-okuma eşleştirmelerinden hangisi yanlıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/fad0b7394d75.png",
+      "imageSize": [
+       121,
+       34
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/469df328b0d7.png",
+      "imageSize": [
+       129,
+       38
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/4a2bc685e0b6.png",
+      "imageSize": [
+       128,
+       35
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/847d0944ccbf.png",
+      "imageSize": [
+       128,
+       37
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/f974001cece7.png",
+      "imageSize": [
+       131,
+       38
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 6,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "vâsiyet",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "vazâat",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "dilâyet",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "vilâyet",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "evliyyet",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/aaed23631315.png",
+      "w": 519,
+      "h": 72
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 7,
+    "stem": "60 sayısının Osmanlı Türkçesindeki doğru yazımı aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/07bae1b251b7.png",
+      "imageSize": [
+       32,
+       25
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/fecd9c76b081.png",
+      "imageSize": [
+       31,
+       25
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/2717c2a6f500.png",
+      "imageSize": [
+       34,
+       24
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/c539ba59d449.png",
+      "imageSize": [
+       33,
+       24
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/10d44167462b.png",
+      "imageSize": [
+       32,
+       25
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 8,
+    "stem": "\"elde, elde etme\" anlamına gelen kelime aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "ber-dâr",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "der-hâl",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "fî‘l-hakîka",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "ber-kemâl",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "der-dest",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 9,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "Pazartesi",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Salı",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Çarşamba",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Perşembe",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Pazar",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/780b7e418146.png",
+      "w": 523,
+      "h": 118
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 10,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "Recep - Şa‘ban - Ramazan",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Kânûn-ı evvel - Kânûn-ı sânî - Şubat",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Şevval - Zilka‘de - Zilhicce",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Eylül - Teşrîn-i evvel - Teşrîn-i sânî",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Rebi’u’l-âhir - Cumâde’l-ûlâ - Cumâde’l-âhir",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/d5c4c1c97d85.png",
+      "w": 530,
+      "h": 210
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 11,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ayın son on günü",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Ayın son günü",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Ayın ilk on günü",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Ayın ilk günü",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Ayın ikinci on günü",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/a594fbd72c54.png",
+      "w": 527,
+      "h": 81
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 12,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "sabırlılar",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "memurlar",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "adı geçenler",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "ilim öğretenler",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "iki yıl",
+      "isCorrect": true
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/caaad9c65842.png",
+      "w": 527,
+      "h": 90
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 13,
+    "stem": "Aşağıdakilerden hangisi cem‛-i mükesser bir kelime değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "düyûn",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "tuyûr",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "şikâyât",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "hudûd",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "umûr",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 14,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "Fa’ale",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Fa’alâ",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ef’âl",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Fi’âl",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Fu’ûl",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/ed19d757559f.png",
+      "w": 523,
+      "h": 118
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 15,
+    "stem": "Aşağıdaki kelimelerden hangisi “fa’lele” veznindedir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/da4830aaedb6.png",
+      "imageSize": [
+       177,
+       34
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/9d8c1e34a455.png",
+      "imageSize": [
+       204,
+       30
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/f28a49943fdd.png",
+      "imageSize": [
+       184,
+       31
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/f16934dba1fc.png",
+      "imageSize": [
+       172,
+       34
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/f8df1f8b17ed.png",
+      "imageSize": [
+       179,
+       35
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 16,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/96327f4a3aa9.png",
+      "imageSize": [
+       59,
+       27
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/d5e8a373d7ae.png",
+      "imageSize": [
+       66,
+       30
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/3d6aaff29ce5.png",
+      "imageSize": [
+       56,
+       41
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/77b03f0cdc2f.png",
+      "imageSize": [
+       55,
+       36
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/d885082553c7.png",
+      "imageSize": [
+       82,
+       41
+      ],
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/9f2ff94e23d7.png",
+      "w": 526,
+      "h": 153
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 17,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "mubâffız",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "mütehâfız",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "muhâfız",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "muhaffaz",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "muhfiz",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/ebdee6852df4.png",
+      "w": 527,
+      "h": 92
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 18,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/79fae90d98d1.png",
+      "imageSize": [
+       74,
+       43
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/659dd405147f.png",
+      "imageSize": [
+       76,
+       37
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/654f334b46e2.png",
+      "imageSize": [
+       86,
+       41
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/27101f81cf4a.png",
+      "imageSize": [
+       59,
+       36
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/7f6fe512b234.png",
+      "imageSize": [
+       81,
+       46
+      ],
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/0117e1b823a1.png",
+      "w": 526,
+      "h": 115
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 19,
+    "stem": "Aşağıdakilerden hangisi aksâm-ı seb‛aya göre sâlim bir kelime değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/15bd2dd83f6b.png",
+      "imageSize": [
+       125,
+       34
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/d8f298f453b8.png",
+      "imageSize": [
+       124,
+       43
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/7c0998fa717a.png",
+      "imageSize": [
+       107,
+       31
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/41e93c1ec130.png",
+      "imageSize": [
+       107,
+       40
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/b290762a176f.png",
+      "imageSize": [
+       145,
+       30
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 20,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "tamahhül",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "hâmil",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "timsal",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "hamele",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "tahammül",
+      "isCorrect": true
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/faf472ace151.png",
+      "w": 533,
+      "h": 109
+     }
+    ],
+    "correct": "E"
+   }
+  ]
+ },
+ {
+  "exam_id": "20252026-yaz-b",
+  "year": "2025-2026",
+  "term": "yaz",
+  "group": "B",
+  "file": "OSMANLI TÜRKÇESİ I - Çıkmış Sınav Soruları (5).pdf",
+  "exam": "yaz",
+  "answer_key": {
+   "1": "E",
+   "2": "D",
+   "3": "A",
+   "4": "D",
+   "5": "C",
+   "6": "E",
+   "7": "A",
+   "8": "C",
+   "9": "C",
+   "10": "E",
+   "11": "A",
+   "12": "B",
+   "13": "A",
+   "14": "D",
+   "15": "B",
+   "16": "C",
+   "17": "B",
+   "18": "E",
+   "19": "B",
+   "20": "D"
+  },
+  "questions": [
+   {
+    "n": 1,
+    "stem": "\"elde, elde etme\" anlamına gelen kelime aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "der-hâl",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "ber-dâr",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "ber-kemâl",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "fî‘l-hakîka",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "der-dest",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 2,
+    "stem": "60 sayısının Osmanlı Türkçesindeki doğru yazımı aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/07bae1b251b7.png",
+      "imageSize": [
+       32,
+       25
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/fecd9c76b081.png",
+      "imageSize": [
+       31,
+       25
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/2717c2a6f500.png",
+      "imageSize": [
+       34,
+       24
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/c539ba59d449.png",
+      "imageSize": [
+       33,
+       24
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/10d44167462b.png",
+      "imageSize": [
+       32,
+       25
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 3,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "Med",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Esre",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ötre",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Şedde",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Cezm",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/20ee6d4b429d.png",
+      "w": 529,
+      "h": 221
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 4,
+    "stem": "Osmanlı Türkçesi'ndeki zarflardan olup \"dostça\" anlamına gelen kelime aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "dâimen",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "babayâne",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "fi’l- hakîka",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "muhibbâne",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "berren",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 5,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "çıkarsınlar",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "çekmeli",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "çıkmalı",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "çekmeliler",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "çıkarmalı",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/8ded7bdc1efa.png",
+      "w": 527,
+      "h": 92
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 6,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "kuru",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "kürmek",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "kavramak",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "koruk",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "kurak",
+      "isCorrect": true
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/df9e989e4a84.png",
+      "w": 521,
+      "h": 80
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 7,
+    "stem": "Aşağıdaki kelime-okuma eşleştirmelerinden hangisi yanlıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/469df328b0d7.png",
+      "imageSize": [
+       129,
+       38
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/fad0b7394d75.png",
+      "imageSize": [
+       121,
+       34
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/4a2bc685e0b6.png",
+      "imageSize": [
+       128,
+       35
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/847d0944ccbf.png",
+      "imageSize": [
+       128,
+       37
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/f974001cece7.png",
+      "imageSize": [
+       131,
+       38
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 8,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "vazâat",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "dilâyet",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "vilâyet",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "vâsiyet",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "evliyyet",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/aaed23631315.png",
+      "w": 519,
+      "h": 72
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 9,
+    "stem": "Aşağıdakilerden hangisi cem‛-i mükesser bir kelime değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "düyûn",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "tuyûr",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "şikâyât",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "umûr",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "hudûd",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 10,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "Fu’ûl",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Ef’âl",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Fa’alâ",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Fi’âl",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Fa’ale",
+      "isCorrect": true
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/ed19d757559f.png",
+      "w": 523,
+      "h": 118
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 11,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "Recep - Şa‘ban - Ramazan",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Kânûn-ı evvel - Kânûn-ı sânî - Şubat",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Şevval - Zilka‘de - Zilhicce",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Eylül - Teşrîn-i evvel - Teşrîn-i sânî",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Rebi’u’l-âhir - Cumâde’l-ûlâ - Cumâde’l-âhir",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/d5c4c1c97d85.png",
+      "w": 530,
+      "h": 210
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 12,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "ilim öğretenler",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "iki yıl",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "memurlar",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "sabırlılar",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "adı geçenler",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/caaad9c65842.png",
+      "w": 527,
+      "h": 90
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 13,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "Pazartesi",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Salı",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Çarşamba",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Perşembe",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Pazar",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/780b7e418146.png",
+      "w": 523,
+      "h": 118
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 14,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ayın ilk on günü",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Ayın ilk günü",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ayın ikinci on günü",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Ayın son günü",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Ayın son on günü",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/a594fbd72c54.png",
+      "w": 527,
+      "h": 81
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 15,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/3d6aaff29ce5.png",
+      "imageSize": [
+       56,
+       41
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/d5e8a373d7ae.png",
+      "imageSize": [
+       66,
+       30
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/77b03f0cdc2f.png",
+      "imageSize": [
+       55,
+       36
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/d885082553c7.png",
+      "imageSize": [
+       82,
+       41
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/96327f4a3aa9.png",
+      "imageSize": [
+       59,
+       27
+      ],
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/9f2ff94e23d7.png",
+      "w": 526,
+      "h": 153
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 16,
+    "stem": "Aşağıdakilerden hangisi aksâm-ı seb‛aya göre sâlim bir kelime değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/b290762a176f.png",
+      "imageSize": [
+       145,
+       30
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/41e93c1ec130.png",
+      "imageSize": [
+       107,
+       40
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/15bd2dd83f6b.png",
+      "imageSize": [
+       125,
+       34
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/7c0998fa717a.png",
+      "imageSize": [
+       107,
+       31
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/d8f298f453b8.png",
+      "imageSize": [
+       124,
+       43
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 17,
+    "stem": "Aşağıdaki kelimelerden hangisi “fa’lele” veznindedir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/9d8c1e34a455.png",
+      "imageSize": [
+       204,
+       30
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/f28a49943fdd.png",
+      "imageSize": [
+       184,
+       31
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/f16934dba1fc.png",
+      "imageSize": [
+       172,
+       34
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/f8df1f8b17ed.png",
+      "imageSize": [
+       179,
+       35
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/da4830aaedb6.png",
+      "imageSize": [
+       177,
+       34
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 18,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "tamahhül",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "timsal",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "hâmil",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "hamele",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "tahammül",
+      "isCorrect": true
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/faf472ace151.png",
+      "w": 533,
+      "h": 109
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 19,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/27101f81cf4a.png",
+      "imageSize": [
+       59,
+       36
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/659dd405147f.png",
+      "imageSize": [
+       76,
+       37
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/79fae90d98d1.png",
+      "imageSize": [
+       74,
+       43
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/7f6fe512b234.png",
+      "imageSize": [
+       81,
+       46
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/654f334b46e2.png",
+      "imageSize": [
+       86,
+       41
+      ],
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/0117e1b823a1.png",
+      "w": 526,
+      "h": 115
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 20,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "mubâffız",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "mütehâfız",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "muhaffaz",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "muhâfız",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "muhfiz",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/ebdee6852df4.png",
+      "w": 527,
+      "h": 92
+     }
+    ],
+    "correct": "D"
+   }
+  ]
+ },
+ {
+  "exam_id": "20252026-yaz-a",
+  "year": "2025-2026",
+  "term": "yaz",
+  "group": "A",
+  "file": "OSMANLI TÜRKÇESİ I - Çıkmış Sınav Soruları (5).pdf",
+  "exam": "yaz",
+  "answer_key": {
+   "1": "A",
+   "2": "D",
+   "3": "A",
+   "4": "D",
+   "5": "B",
+   "6": "B",
+   "7": "D",
+   "8": "E",
+   "9": "B",
+   "10": "A",
+   "11": "E",
+   "12": "B",
+   "13": "A",
+   "14": "D",
+   "15": "C",
+   "16": "E",
+   "17": "C",
+   "18": "C",
+   "19": "E",
+   "20": "C"
+  },
+  "questions": [
+   {
+    "n": 1,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "kurak",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "kürmek",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "kavramak",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "koruk",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "kuru",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/df9e989e4a84.png",
+      "w": 521,
+      "h": 80
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 2,
+    "stem": "60 sayısının Osmanlı Türkçesindeki doğru yazımı aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/07bae1b251b7.png",
+      "imageSize": [
+       32,
+       25
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/fecd9c76b081.png",
+      "imageSize": [
+       31,
+       25
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/2717c2a6f500.png",
+      "imageSize": [
+       34,
+       24
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/c539ba59d449.png",
+      "imageSize": [
+       33,
+       24
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/10d44167462b.png",
+      "imageSize": [
+       32,
+       25
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 3,
+    "stem": "Aşağıdaki kelime-okuma eşleştirmelerinden hangisi yanlıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/469df328b0d7.png",
+      "imageSize": [
+       129,
+       38
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/fad0b7394d75.png",
+      "imageSize": [
+       121,
+       34
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/4a2bc685e0b6.png",
+      "imageSize": [
+       128,
+       35
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/847d0944ccbf.png",
+      "imageSize": [
+       128,
+       37
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/f974001cece7.png",
+      "imageSize": [
+       131,
+       38
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 4,
+    "stem": "Osmanlı Türkçesi'ndeki zarflardan olup \"dostça\" anlamına gelen kelime aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "fi’l- hakîka",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "berren",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "babayâne",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "muhibbâne",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "dâimen",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 5,
+    "stem": "\"elde, elde etme\" anlamına gelen kelime aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "fî‘l-hakîka",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "der-dest",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "ber-dâr",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "der-hâl",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "ber-kemâl",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 6,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "dilâyet",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "vilâyet",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "vâsiyet",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "evliyyet",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "vazâat",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/aaed23631315.png",
+      "w": 519,
+      "h": 72
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 7,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "çıkarsınlar",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "çıkarmalı",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "çekmeliler",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "çıkmalı",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "çekmeli",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/8ded7bdc1efa.png",
+      "w": 527,
+      "h": 92
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 8,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "Esre",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Cezm",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ötre",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Şedde",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Med",
+      "isCorrect": true
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/20ee6d4b429d.png",
+      "w": 529,
+      "h": 221
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 9,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "ilim öğretenler",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "iki yıl",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "adı geçenler",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "sabırlılar",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "memurlar",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/caaad9c65842.png",
+      "w": 527,
+      "h": 90
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 10,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "Pazartesi",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Salı",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Çarşamba",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Perşembe",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Pazar",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/780b7e418146.png",
+      "w": 523,
+      "h": 118
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 11,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ayın son on günü",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Ayın ilk on günü",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ayın ilk günü",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Ayın ikinci on günü",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Ayın son günü",
+      "isCorrect": true
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/a594fbd72c54.png",
+      "w": 527,
+      "h": 81
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 12,
+    "stem": "Aşağıdakilerden hangisi cem‛-i mükesser bir kelime değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "hudûd",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "şikâyât",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "tuyûr",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "düyûn",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "umûr",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 13,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "Recep - Şa‘ban - Ramazan",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Kânûn-ı evvel - Kânûn-ı sânî - Şubat",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Şevval - Zilka‘de - Zilhicce",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Eylül - Teşrîn-i evvel - Teşrîn-i sânî",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Rebi’u’l-âhir - Cumâde’l-ûlâ - Cumâde’l-âhir",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/d5c4c1c97d85.png",
+      "w": 530,
+      "h": 210
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 14,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "Fa’alâ",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Fi’âl",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ef’âl",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Fa’ale",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Fu’ûl",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/ed19d757559f.png",
+      "w": 523,
+      "h": 118
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 15,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/3d6aaff29ce5.png",
+      "imageSize": [
+       56,
+       41
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/96327f4a3aa9.png",
+      "imageSize": [
+       59,
+       27
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/d5e8a373d7ae.png",
+      "imageSize": [
+       66,
+       30
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/77b03f0cdc2f.png",
+      "imageSize": [
+       55,
+       36
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/d885082553c7.png",
+      "imageSize": [
+       82,
+       41
+      ],
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/9f2ff94e23d7.png",
+      "w": 526,
+      "h": 153
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 16,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "muhaffaz",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "muhfiz",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "mütehâfız",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "mubâffız",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "muhâfız",
+      "isCorrect": true
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/ebdee6852df4.png",
+      "w": 527,
+      "h": 92
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 17,
+    "stem": "Aşağıdakilerden hangisi aksâm-ı seb‛aya göre sâlim bir kelime değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/d8f298f453b8.png",
+      "imageSize": [
+       124,
+       43
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/41e93c1ec130.png",
+      "imageSize": [
+       107,
+       40
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/15bd2dd83f6b.png",
+      "imageSize": [
+       125,
+       34
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/7c0998fa717a.png",
+      "imageSize": [
+       107,
+       31
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/b290762a176f.png",
+      "imageSize": [
+       145,
+       30
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 18,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "tamahhül",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "hâmil",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "tahammül",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "hamele",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "timsal",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/faf472ace151.png",
+      "w": 533,
+      "h": 109
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 19,
+    "stem": "Aşağıdaki kelimelerden hangisi “fa’lele” veznindedir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/f8df1f8b17ed.png",
+      "imageSize": [
+       179,
+       35
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/da4830aaedb6.png",
+      "imageSize": [
+       177,
+       34
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/f16934dba1fc.png",
+      "imageSize": [
+       172,
+       34
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/9d8c1e34a455.png",
+      "imageSize": [
+       204,
+       30
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/f28a49943fdd.png",
+      "imageSize": [
+       184,
+       31
+      ],
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 20,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/654f334b46e2.png",
+      "imageSize": [
+       86,
+       41
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/79fae90d98d1.png",
+      "imageSize": [
+       74,
+       43
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/659dd405147f.png",
+      "imageSize": [
+       76,
+       37
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/27101f81cf4a.png",
+      "imageSize": [
+       59,
+       36
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/7f6fe512b234.png",
+      "imageSize": [
+       81,
+       46
+      ],
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/0117e1b823a1.png",
+      "w": 526,
+      "h": 115
+     }
+    ],
+    "correct": "C"
+   }
+  ]
+ },
+ {
   "exam_id": "20252026-guz-final-d",
   "year": "2025-2026",
   "term": "guz",
@@ -8744,6 +12396,880 @@
   ]
  },
  {
+  "exam_id": "20242025-yaz-a",
+  "year": "2024-2025",
+  "term": "yaz",
+  "group": "A",
+  "file": "OSMANLI TÜRKÇESİ I - Çıkmış Sınav Soruları (4).pdf",
+  "exam": "yaz",
+  "answer_key": {
+   "1": "E",
+   "2": "A",
+   "3": "E",
+   "4": "D",
+   "5": "B",
+   "6": "D",
+   "7": "B",
+   "8": "D",
+   "9": "C",
+   "10": "A",
+   "11": "B",
+   "12": "A",
+   "13": "E",
+   "14": "A",
+   "15": "C",
+   "16": "E",
+   "17": "B",
+   "18": "C",
+   "19": "D",
+   "20": "C"
+  },
+  "questions": [
+   {
+    "n": 1,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "çıkarmalı",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "çekmeliler",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "çekmeli",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "çıkarsınlar",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "çıkmalı",
+      "isCorrect": true
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/8ded7bdc1efa.png",
+      "w": 527,
+      "h": 92
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 2,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "sürgü",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "sergi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "sargı",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "saygı",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "sevgi",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/084e0d10ce02.png",
+      "w": 521,
+      "h": 80
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 3,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "kalınca",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "karınca",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "kaplıca",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "karlıca",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "karaca",
+      "isCorrect": true
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/788c44bcbd66.png",
+      "w": 521,
+      "h": 78
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 4,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "Cezm",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Med",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ötre",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Şedde",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Tenvin",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/23555d7d9dbc.png",
+      "w": 533,
+      "h": 288
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 5,
+    "stem": "\"elde, elde etme\" anlamına gelen kelime aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "fî‘l-hakîka",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "der-dest",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "ber-dâr",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "ber-kemâl",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "der-hâl",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 6,
+    "stem": "60 sayısının Osmanlı Türkçesindeki doğru yazımı aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/07bae1b251b7.png",
+      "imageSize": [
+       32,
+       25
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/fecd9c76b081.png",
+      "imageSize": [
+       31,
+       25
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/2717c2a6f500.png",
+      "imageSize": [
+       34,
+       24
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/c539ba59d449.png",
+      "imageSize": [
+       33,
+       24
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/10d44167462b.png",
+      "imageSize": [
+       32,
+       25
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 7,
+    "stem": "Aşağıdaki harflerden hangisi kendisinden sonra gelen harfle bitişmez?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/c7ea3e103f62.png",
+      "imageSize": [
+       21,
+       25
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/6743efff6c91.png",
+      "imageSize": [
+       14,
+       21
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/08b5902af8a5.png",
+      "imageSize": [
+       32,
+       22
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/3dfe9d2af611.png",
+      "imageSize": [
+       20,
+       25
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/9697eb97f5fe.png",
+      "imageSize": [
+       26,
+       28
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 8,
+    "stem": "Osmanlı Türkçesi'ndeki zarflardan olup \"dostça\" anlamına gelen kelime aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "berren",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "babayâne",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "dâimen",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "muhibbâne",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "fi’l- hakîka",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 9,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "Fu’ûl",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Ef’âl",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Fa’ale",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Fi’âl",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Fa’alâ",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/ed19d757559f.png",
+      "w": 523,
+      "h": 118
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 10,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "Pazartesi",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Salı",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Çarşamba",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Perşembe",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Pazar",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/780b7e418146.png",
+      "w": 523,
+      "h": 118
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 11,
+    "stem": "Aşağıdakilerden hangisi Farsçaya özgü bir ünsüzdür?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/ebc820bea4ae.png",
+      "imageSize": [
+       29,
+       43
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/052b4f0dcb2f.png",
+      "imageSize": [
+       36,
+       31
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/1a56cd2b96f1.png",
+      "imageSize": [
+       38,
+       32
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/95c163602b3f.png",
+      "imageSize": [
+       22,
+       40
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/0e54456035fa.png",
+      "imageSize": [
+       36,
+       21
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 12,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ayın son günü",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Ayın ikinci on günü",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ayın son on günü",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Ayın ilk günü",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Ayın ilk on günü",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/a594fbd72c54.png",
+      "w": 527,
+      "h": 81
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 13,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "ilim öğretenler",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "adı geçenler",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "memurlar",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "sabırlılar",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "iki yıl",
+      "isCorrect": true
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/caaad9c65842.png",
+      "w": 527,
+      "h": 90
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 14,
+    "stem": "Aşağıdakilerden hangisi cem‛-i mükesser bir kelime değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "şikâyât",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "tuyûr",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "umûr",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "düyûn",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "hudûd",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 15,
+    "stem": "Mücerred masdarlar, kelimedeki harf sayısına göre çeşitli isimlerle adlandırılmışlardır. Bunlardan dört asli harfe sahip olanlara ------- adı verilmektedir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+    "options": [
+     {
+      "key": "A",
+      "text": "misal",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "lefif",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "rubâî",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "südâsî",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "semânî",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 16,
+    "stem": "Aşağıdakilerden hangisi aksâm-ı seb‛aya göre sâlim bir kelime değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/7c0998fa717a.png",
+      "imageSize": [
+       107,
+       31
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/b290762a176f.png",
+      "imageSize": [
+       145,
+       30
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/41e93c1ec130.png",
+      "imageSize": [
+       107,
+       40
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/d8f298f453b8.png",
+      "imageSize": [
+       124,
+       43
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/15bd2dd83f6b.png",
+      "imageSize": [
+       125,
+       34
+      ],
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 17,
+    "stem": "Aşağıdaki kelimelerden hangisi “fa’lele” veznindedir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/9d8c1e34a455.png",
+      "imageSize": [
+       204,
+       30
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/f28a49943fdd.png",
+      "imageSize": [
+       184,
+       31
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/da4830aaedb6.png",
+      "imageSize": [
+       177,
+       34
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/f8df1f8b17ed.png",
+      "imageSize": [
+       179,
+       35
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/f16934dba1fc.png",
+      "imageSize": [
+       172,
+       34
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 18,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "hâmil",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "hamele",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "tahammül",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "tamahhül",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "timsal",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/faf472ace151.png",
+      "w": 533,
+      "h": 109
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 19,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "mükerrim",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "mütekerrim",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "mekrûm",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "mükerrem",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "mütekerrem",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/fafcc3b0f0a5.png",
+      "w": 527,
+      "h": 97
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 20,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "muhaffaz",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "mütehâfız",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "muhâfız",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "mubâffız",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "muhfiz",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/ebdee6852df4.png",
+      "w": 527,
+      "h": 92
+     }
+    ],
+    "correct": "C"
+   }
+  ]
+ },
+ {
   "exam_id": "20242025-guz-final-a",
   "year": "2024-2025",
   "term": "guz",
@@ -10572,6 +15098,970 @@
     "correct": "D",
     "unit": 3,
     "explanation": "ايشچى \"işçi\" okunur: tek heceli iş kökü ve -çi yapım ekinden oluşur. Kelimede çekim eki yoktur."
+   }
+  ]
+ },
+ {
+  "exam_id": "20232024-yaz-a",
+  "year": "2023-2024",
+  "term": "yaz",
+  "group": "A",
+  "file": "OSMANLI TÜRKÇESİ I - Çıkmış Sınav Soruları (3).pdf",
+  "exam": "yaz",
+  "answer_key": {
+   "1": "D",
+   "2": "D",
+   "3": "A",
+   "4": "E",
+   "5": "D",
+   "6": "C",
+   "7": "B",
+   "8": "A",
+   "9": "B",
+   "10": "A",
+   "11": "C",
+   "12": "B",
+   "13": "B",
+   "14": "C",
+   "15": "D",
+   "16": "C",
+   "17": "E",
+   "18": "E",
+   "19": "A",
+   "20": "E"
+  },
+  "questions": [
+   {
+    "n": 1,
+    "stem": "60 sayısının Osmanlı Türkçesindeki doğru yazımı aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/07bae1b251b7.png",
+      "imageSize": [
+       32,
+       25
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/fecd9c76b081.png",
+      "imageSize": [
+       31,
+       25
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/2717c2a6f500.png",
+      "imageSize": [
+       34,
+       24
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/c539ba59d449.png",
+      "imageSize": [
+       33,
+       24
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/10d44167462b.png",
+      "imageSize": [
+       32,
+       25
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 2,
+    "stem": "Aşağıdakilerden hangisi cem‛-i mükesser bir kelime değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "kevâkib",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "esâtize",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "düvel",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "şikâyât",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "eşkıyâ",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 3,
+    "stem": "Aşağıdakilerden hangisi Farsçaya özgü bir ünsüzdür?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/7500f80788d5.png",
+      "imageSize": [
+       26,
+       23
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/a5f00bde48c4.png",
+      "imageSize": [
+       21,
+       32
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/5c8b43e068a6.png",
+      "imageSize": [
+       26,
+       16
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/180e15986c37.png",
+      "imageSize": [
+       13,
+       25
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/a9a46a182e9a.png",
+      "imageSize": [
+       21,
+       25
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 4,
+    "stem": "Aşağıdaki kelimelerden hangisinin yazılışında tenvin işareti vardır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "aşık",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "hürmet",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "kalın",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "mülk",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "hâlen",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 5,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "Salı",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Perşembe",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Çarşamba",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Pazartesi",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Pazar",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/b330a3f178c0.png",
+      "w": 523,
+      "h": 102
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 6,
+    "stem": "Aşağıdaki kelimelerden hangisi “fasl” kökünden türemiştir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/42d87b525a34.png",
+      "imageSize": [
+       159,
+       36
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/d6ddab7ece4a.png",
+      "imageSize": [
+       187,
+       30
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/342e91f4b394.png",
+      "imageSize": [
+       172,
+       35
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/e0d8465f8d6c.png",
+      "imageSize": [
+       201,
+       37
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/fd73af1c11af.png",
+      "imageSize": [
+       175,
+       37
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 7,
+    "stem": "Aşağıdaki kelimelerin hangisinde kalın ünsüz yoktur?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/5a4f458060cc.png",
+      "imageSize": [
+       64,
+       36
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/06fb97d815c7.png",
+      "imageSize": [
+       55,
+       35
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/a3a2e9d09bd2.png",
+      "imageSize": [
+       53,
+       29
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/36e667ef9d09.png",
+      "imageSize": [
+       63,
+       32
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/b9bacf892cbc.png",
+      "imageSize": [
+       57,
+       24
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 8,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "mükerrem",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "mekrûm",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "mükerrim",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "mütekerrim",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "mütekerrem",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/6ba8b269f839.png",
+      "w": 519,
+      "h": 76
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 9,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "hâmil",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "tahammül",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "tamahhül",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "tehamül",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "tahmîl",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/f3f1d4731725.png",
+      "w": 519,
+      "h": 74
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 10,
+    "stem": "Aşağıdakilerden hangisi aksâm-ı seb‛aya göre sâlim bir kelime değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/15bd2dd83f6b.png",
+      "imageSize": [
+       125,
+       34
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/41e93c1ec130.png",
+      "imageSize": [
+       107,
+       40
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/d8f298f453b8.png",
+      "imageSize": [
+       124,
+       43
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/7c0998fa717a.png",
+      "imageSize": [
+       107,
+       31
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/b290762a176f.png",
+      "imageSize": [
+       145,
+       30
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 11,
+    "stem": "Aşağıdaki kelimelerden hangisinin tesniye durumu yanlıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "taraf – tarafeyn",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "sefîne – sefîneteyn",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "leyle – leyletîn",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "sülüs – sülüsân",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "berr – berreyn",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 12,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "Gereklilik",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Şimdiki zaman",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Emir istek",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Geçmiş zaman",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Dilek-şart",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/47a0152c87dc.png",
+      "w": 521,
+      "h": 76
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 13,
+    "stem": "Aşağıdakilerden hangisi Osmanlı Türkçesinde kullanılan bir ön edattır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/ba88c5c5a510.png",
+      "imageSize": [
+       54,
+       26
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/58991a963110.png",
+      "imageSize": [
+       46,
+       30
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/547439944093.png",
+      "imageSize": [
+       49,
+       32
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/eccd6f4001ef.png",
+      "imageSize": [
+       47,
+       27
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/120d47a118f5.png",
+      "imageSize": [
+       54,
+       22
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 14,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "muhaffaz",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "muhfiz",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "muhâfız",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "mütehâfız",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "muhâffız",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/dec69aade8ab.png",
+      "w": 519,
+      "h": 73
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 15,
+    "stem": "Aşağıdaki kelimelerden hangisi “fa’lele” veznindedir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/f8df1f8b17ed.png",
+      "imageSize": [
+       179,
+       35
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/da4830aaedb6.png",
+      "imageSize": [
+       177,
+       34
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/9d8c1e34a455.png",
+      "imageSize": [
+       204,
+       30
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/f28a49943fdd.png",
+      "imageSize": [
+       184,
+       31
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/f16934dba1fc.png",
+      "imageSize": [
+       172,
+       34
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 16,
+    "stem": "Aşağıdaki kelimelerin hangisinde Arap alfabesinde bulunmayan bir harf vadır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/dddd5df26219.png",
+      "imageSize": [
+       123,
+       30
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/69889d198dfa.png",
+      "imageSize": [
+       145,
+       33
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/b5381f0a87b3.png",
+      "imageSize": [
+       84,
+       31
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/c7fcd9eed5db.png",
+      "imageSize": [
+       170,
+       35
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/ec77e7c59474.png",
+      "imageSize": [
+       146,
+       34
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 17,
+    "stem": "Aşağıdaki zamirlerin hangisinde \"ayrılma\" eki vardır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/628d9869deed.png",
+      "imageSize": [
+       54,
+       39
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/122eada1abb8.png",
+      "imageSize": [
+       71,
+       41
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/95982f75489c.png",
+      "imageSize": [
+       58,
+       34
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/53643de4a95f.png",
+      "imageSize": [
+       51,
+       37
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/b93d1d0e7634.png",
+      "imageSize": [
+       65,
+       34
+      ],
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 18,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "kalınca",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "karlıca",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "karınca",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "kaplıca",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "karaca",
+      "isCorrect": true
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/788c44bcbd66.png",
+      "w": 521,
+      "h": 78
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 19,
+    "stem": "Aşağıdaki harflerden hangisinin kalın ya da ince hali yoktur?",
+    "options": [
+     {
+      "key": "A",
+      "text": "b",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "h",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "s",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "k",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "t",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 20,
+    "stem": "Aşağıdaki kelimelerden hangisi zaid harflerden biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/ea23676b620e.png",
+      "imageSize": [
+       77,
+       29
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/9d0acca82cc1.png",
+      "imageSize": [
+       83,
+       29
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/57e5f718c2a2.png",
+      "imageSize": [
+       74,
+       26
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/8bbcccc653bf.png",
+      "imageSize": [
+       82,
+       32
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/6d45c0269cdb.png",
+      "imageSize": [
+       79,
+       29
+      ],
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
    }
   ]
  },
@@ -12680,6 +18170,941 @@
     "correct": "E",
     "unit": 5,
     "explanation": "ولايت: vav-lamelif-ye-te. fi'âlet vezninde \"vilâyet\" okunur."
+   }
+  ]
+ },
+ {
+  "exam_id": "20222023-yaz-a",
+  "year": "2022-2023",
+  "term": "yaz",
+  "group": "A",
+  "file": "OSMANLI TÜRKÇESİ I - Çıkmış Sınav Soruları (2).pdf",
+  "exam": "yaz",
+  "answer_key": {
+   "1": "C",
+   "2": "D",
+   "3": "A",
+   "4": "B",
+   "5": "B",
+   "6": "D",
+   "7": "E",
+   "8": "C",
+   "9": "B",
+   "10": "A",
+   "11": "E",
+   "12": "B",
+   "13": "E",
+   "14": "A",
+   "15": "C",
+   "16": "D",
+   "17": "C",
+   "18": "A",
+   "19": "D",
+   "20": "E"
+  },
+  "questions": [
+   {
+    "n": 1,
+    "stem": "Aşağıdaki kelimelerin hangisinde kalın ünsüz yoktur?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/36e667ef9d09.png",
+      "imageSize": [
+       63,
+       32
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/b9bacf892cbc.png",
+      "imageSize": [
+       57,
+       24
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/06fb97d815c7.png",
+      "imageSize": [
+       55,
+       35
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/5a4f458060cc.png",
+      "imageSize": [
+       64,
+       36
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/a3a2e9d09bd2.png",
+      "imageSize": [
+       53,
+       29
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 2,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "musaddak",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "masdûk",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "sâdık",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "musaddık",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "tasadduk",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/9de85e3a9f29.png",
+      "w": 533,
+      "h": 97
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 3,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "Vasıta",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Yönelme",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Eşitlik",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Yükleme",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Bulunma",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/347934f1ed5d.png",
+      "w": 519,
+      "h": 68
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 4,
+    "stem": "Aşağıdaki kelimelerin hangisinde çoğul eki doğru yazılmıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/ae498c16fd46.png",
+      "imageSize": [
+       86,
+       31
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/55ecc8136bdf.png",
+      "imageSize": [
+       71,
+       32
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/58d2389c5a98.png",
+      "imageSize": [
+       83,
+       33
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/c17b0ad39d50.png",
+      "imageSize": [
+       66,
+       31
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/0f70747da0fd.png",
+      "imageSize": [
+       70,
+       30
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 5,
+    "stem": "Aşağıdaki Arapça kelimelerden hangisi mücerred sülâsî bir masdarın ism-i mef‛ûlü değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/886832614456.png",
+      "imageSize": [
+       82,
+       28
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/1af421438f00.png",
+      "imageSize": [
+       61,
+       23
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/5c6dd1a71b9a.png",
+      "imageSize": [
+       69,
+       24
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/c709d32ed3f6.png",
+      "imageSize": [
+       58,
+       27
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/6832ceaf0a11.png",
+      "imageSize": [
+       64,
+       33
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 6,
+    "stem": "Aksâm-ı seb‛aya göre aşağıdaki Arapça kelimelerden hangisi nâkıs-ı vâvî bir kelime değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/d0ae6df861c9.png",
+      "imageSize": [
+       37,
+       32
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/4be35949824a.png",
+      "imageSize": [
+       44,
+       22
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/dc88fceca7c3.png",
+      "imageSize": [
+       32,
+       33
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/e9e3cce25fb2.png",
+      "imageSize": [
+       33,
+       38
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/5b419bda688b.png",
+      "imageSize": [
+       32,
+       34
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 7,
+    "stem": "Aşağıdaki Arapça kelimelerden hangisi müennestir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/9f82d775623f.png",
+      "imageSize": [
+       59,
+       22
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/90e258d5090d.png",
+      "imageSize": [
+       75,
+       36
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/21cf4ebb1048.png",
+      "imageSize": [
+       47,
+       19
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/efab35352d1b.png",
+      "imageSize": [
+       49,
+       30
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/0e0284ca8071.png",
+      "imageSize": [
+       59,
+       29
+      ],
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 8,
+    "stem": "Aşağıdaki kelimelerden hangisi cem‛-i müennes-i sâlimdir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "devleteyn",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "hâzırûn",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "mu‛allimât",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "evkât",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "sâbirîn",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 9,
+    "stem": "Aşağıdakilerden hangisi if‛âl bâbında bir kelimenin ism-i mef‛ûlü değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "münker",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "mürekkeb",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "mukarr",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "mülhem",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "müşâr",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 10,
+    "stem": "Aşağıdakilerden hangisi kalınlık-incelik bakımından alternatifi olan bir harftir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/3dfe9d2af611.png",
+      "imageSize": [
+       20,
+       25
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/9697eb97f5fe.png",
+      "imageSize": [
+       26,
+       28
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/6743efff6c91.png",
+      "imageSize": [
+       14,
+       21
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/488f4f5de6e6.png",
+      "imageSize": [
+       13,
+       18
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/37a7433b639b.png",
+      "imageSize": [
+       28,
+       24
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 11,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/62aa3fb40e48.png",
+      "imageSize": [
+       137,
+       30
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/4fc6bb7e06b0.png",
+      "imageSize": [
+       152,
+       33
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/5f8e6b3b24f3.png",
+      "imageSize": [
+       114,
+       28
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/284e26ea9405.png",
+      "imageSize": [
+       109,
+       28
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/3c17d2067bb1.png",
+      "imageSize": [
+       125,
+       28
+      ],
+      "isCorrect": true
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/12d20de5f293.png",
+      "w": 533,
+      "h": 96
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 12,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "Dilek ve şart ekine",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Şimdiki zaman ekine",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Gereklilik ekine",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Emir ve istek ekine",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Geçmiş zaman ekine",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/8729f074a83d.png",
+      "w": 519,
+      "h": 71
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 13,
+    "stem": "Aşağıdaki Arapça kelimelerden hangisi fa‛âl vezninde bir sülâsî mücerred masdar değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/21889dadb571.png",
+      "imageSize": [
+       62,
+       30
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/92530b471d10.png",
+      "imageSize": [
+       63,
+       33
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/ff2d697e3858.png",
+      "imageSize": [
+       49,
+       34
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/3ec61d191fbe.png",
+      "imageSize": [
+       32,
+       34
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/523870a98e37.png",
+      "imageSize": [
+       47,
+       34
+      ],
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 14,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "fu'let",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "fu'ûlet",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "fa'let",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "ef'alet",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "fi'let",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/a3e4790690d0.png",
+      "w": 519,
+      "h": 73
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 15,
+    "stem": "On iki sayısının Farsça karşılığı aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "sizdeh",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "nevâzdeh",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "devâzdeh",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "şâzdeh",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "bîst",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 16,
+    "stem": "Aşağıdaki kelimelerden hangisinin Arap harfleriyle yazımında şedde kullanılır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "haricen",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "terk",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "ağrı",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Mekke",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "âmir",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 17,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "Gereklilik kipinde çekimlenmiş bir kelimedir.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Kelime çokluk 1. şahsa göre çekimlenmiştir.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Kelime “anlamasanız” şeklinde okunmaktadır.",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Kelime “aklamasanız şeklinde okunmalıdır.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Dilek-şart çekiminin ek ünlüsü gösterilmediği için yanlış yazılmıştır.",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/64299d6aee3f.png",
+      "w": 519,
+      "h": 76
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 18,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "Üstün-cezm",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Med-tenvin",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Esre-tenvin",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Üstün-ötre",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Şedde-esre",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/abb7de72e1b8.png",
+      "w": 533,
+      "h": 112
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 19,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "yağlamak",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "yenilmek",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "yakılmak",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "yanılmak",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "yenilemek",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/4918b127b858.png",
+      "w": 519,
+      "h": 73
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 20,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "if‛ilâl",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "infi‛âl",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "müfâ‛ale",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "ifti‛âl",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "if‛âl",
+      "isCorrect": true
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/8b3fa47d240c.png",
+      "w": 519,
+      "h": 73
+     }
+    ],
+    "correct": "E"
    }
   ]
  },
@@ -16662,6 +23087,933 @@
   ]
  },
  {
+  "exam_id": "20212022-yaz-a",
+  "year": "2021-2022",
+  "term": "yaz",
+  "group": "A",
+  "file": "OSMANLI TÜRKÇESİ I - Çıkmış Sınav Soruları (1).pdf",
+  "exam": "yaz",
+  "answer_key": {
+   "1": "A",
+   "2": "E",
+   "3": "B",
+   "4": "E",
+   "5": "B",
+   "6": "E",
+   "7": "A",
+   "8": "B",
+   "9": "D",
+   "10": "D",
+   "11": "C",
+   "12": "C",
+   "13": "D",
+   "14": "C",
+   "15": "A",
+   "16": "E",
+   "17": "D",
+   "18": "C",
+   "19": "B",
+   "20": "A"
+  },
+  "questions": [
+   {
+    "n": 1,
+    "stem": "On iki sayısının Farsça karşılığı aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "devâzdeh",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "nevâzdeh",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "sizdeh",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "bîst",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "şâzdeh",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 2,
+    "stem": "Aşağıdaki kelimelerden hangisinin Arap harfleriyle yazımında kalın seslendirilmesi gereken bir harf vardır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "bekler",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "gezi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "sevgi",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "gelin",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "zafer",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 3,
+    "stem": "Aşağıdaki Arap harflerinden hangisinin Türkçede ses karşılığı bulunmaz?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/3b73a09a7f71.png",
+      "imageSize": [
+       17,
+       30
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/c468c1d538bb.png",
+      "imageSize": [
+       21,
+       30
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/36ec715dc02b.png",
+      "imageSize": [
+       13,
+       25
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/08b5902af8a5.png",
+      "imageSize": [
+       32,
+       22
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/3dfe9d2af611.png",
+      "imageSize": [
+       20,
+       25
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 4,
+    "stem": "Aşağıdaki kelimelerden hangisi mücerred masdarın ism-i mef‘ûlüdür?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/ed9d819e6c19.png",
+      "imageSize": [
+       119,
+       32
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/f09c8c8fa5d3.png",
+      "imageSize": [
+       105,
+       30
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/4c16bd21d67c.png",
+      "imageSize": [
+       107,
+       30
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/20b72211faa4.png",
+      "imageSize": [
+       121,
+       30
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/c04924f4ac55.png",
+      "imageSize": [
+       186,
+       28
+      ],
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 5,
+    "stem": "Osmanlı Türkçesinde yer alan aşağıdaki harflerden hangisi Arap alfabesine İranlılar tarafından eklenmiştir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/9b12e871d5e7.png",
+      "imageSize": [
+       17,
+       22
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/a91237a30b69.png",
+      "imageSize": [
+       14,
+       28
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/e2cd72f72ddd.png",
+      "imageSize": [
+       22,
+       24
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/08b5902af8a5.png",
+      "imageSize": [
+       32,
+       22
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/a5f00bde48c4.png",
+      "imageSize": [
+       21,
+       32
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 6,
+    "stem": "Aşağıdaki kelimelerden hangisi itibarî/manevî müennes grubuna girer?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/8e488ab43121.png",
+      "imageSize": [
+       125,
+       29
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/071065524f47.png",
+      "imageSize": [
+       205,
+       36
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/e270ef67b0f1.png",
+      "imageSize": [
+       230,
+       30
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/ecbd618ac40e.png",
+      "imageSize": [
+       108,
+       31
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/6f04007edd33.png",
+      "imageSize": [
+       169,
+       27
+      ],
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 7,
+    "stem": "Aşağıdaki harekelerden hangisi harfin altına konur?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Esre",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Üstün",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ötre",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Med",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Cezm",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 8,
+    "stem": "Osmanlı Türkçesinde ------- edatı \"amma, lâkin\" anlamında kullanılır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru olarak tamamlar?",
+    "options": [
+     {
+      "key": "A",
+      "text": "vâkı'a",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "fe'emma",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "mâ'adâ",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "berây",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "imdi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 9,
+    "stem": "Aşağıdaki kelimelerden hangisi cem‛-i müennes-i sâlimdir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "evkât",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "hâzırûn",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "sâbirîn",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "mu‛allimât",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "devleteyn",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 10,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "tedrîsât",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "medrese",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "müderres",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "müderris",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "mütederres",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/d01741e13279.png",
+      "w": 519,
+      "h": 67
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 11,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "Kelimede yapım eki vardır.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Kelime kökü tek hecelidir.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Kelimede çekim eki vardır.",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Kelime kökü \"iş\"tir.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Kelimenin okunuşu \"işçi\"dir.",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/055545e90d74.png",
+      "w": 519,
+      "h": 70
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 12,
+    "stem": "Aşağıdaki rakamlardan hangisinin okunuşu yanlıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/b720c56ce8c8.png",
+      "imageSize": [
+       53,
+       22
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/87d13f4b304e.png",
+      "imageSize": [
+       65,
+       27
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/f68dc18658d7.png",
+      "imageSize": [
+       54,
+       23
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "٨ sekiz",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/2b046e1da1c6.png",
+      "imageSize": [
+       85,
+       21
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 13,
+    "stem": "Aşağıdaki Türkçe kelimelerden hangisinin yazımında ünlüler gösterilmemiştir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/186952f46f0f.png",
+      "imageSize": [
+       57,
+       30
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/cf68c8c79823.png",
+      "imageSize": [
+       67,
+       34
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/a85b14737c64.png",
+      "imageSize": [
+       57,
+       30
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/8cf81090c190.png",
+      "imageSize": [
+       53,
+       32
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/52311ea7295b.png",
+      "imageSize": [
+       42,
+       32
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 14,
+    "stem": "Aşağıdaki kelimelerden hangisi mec‛ûl masdardır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/d709ab3c9094.png",
+      "imageSize": [
+       168,
+       29
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/5b2e9a63b93d.png",
+      "imageSize": [
+       161,
+       30
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/1730492372ff.png",
+      "imageSize": [
+       188,
+       29
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/153bca6d27d8.png",
+      "imageSize": [
+       179,
+       35
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/99621fd13def.png",
+      "imageSize": [
+       177,
+       35
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 15,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "tahammül",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "hâmil",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "tamahhül",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "tehamül",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "tahmîl",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/f3f1d4731725.png",
+      "w": 519,
+      "h": 74
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 16,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/e298f4f01a91.png",
+      "imageSize": [
+       122,
+       34
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/aa83f4d017df.png",
+      "imageSize": [
+       149,
+       34
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/c14eed67e85a.png",
+      "imageSize": [
+       148,
+       31
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/a60f8923f39d.png",
+      "imageSize": [
+       154,
+       30
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/b93775379448.png",
+      "imageSize": [
+       145,
+       34
+      ],
+      "isCorrect": true
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/839b8e9c24ae.png",
+      "w": 519,
+      "h": 76
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 17,
+    "stem": "Osmanlı Türkçesinde kullanılan “hemen, o anda” anlamına gelen zarf aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "berü",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "ne gûne",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "ba'de",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "fi'l-hal",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "pîş",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 18,
+    "stem": "Aşağıdakilerden hangisi ayın son gününü ifade etmek için kullanılır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "gurre",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "evail",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "selh",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "evasıt",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "evahir",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 19,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "ma'kûl",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "makûl",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "makâl",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "makvûl",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "mukâvele",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/7e47c7d03971.png",
+      "w": 519,
+      "h": 73
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 20,
+    "stem": "Aşağıdaki kelimelerden hangisinin kök harfleri farklıdır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/b571de551c78.png",
+      "imageSize": [
+       166,
+       32
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/617c241b8a5e.png",
+      "imageSize": [
+       188,
+       31
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/00c3c9ddb7b0.png",
+      "imageSize": [
+       149,
+       48
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/19ee0b3f9f4e.png",
+      "imageSize": [
+       130,
+       36
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/b689aa1af33f.png",
+      "imageSize": [
+       131,
+       37
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   }
+  ]
+ },
+ {
   "exam_id": "20212022-guz-final-b",
   "year": "2021-2022",
   "term": "guz",
@@ -20582,6 +27934,977 @@
     "correct": "C",
     "unit": 3,
     "explanation": "Fe-emmâ \"amma, lâkin, fakat\" anlamında bir bağlama edatıdır. Mâ-adâ \"-den başka\", kezâ \"aynı şekilde\", velev \"-se bile\", vâkı'a \"gerçi\" demektir."
+   }
+  ]
+ },
+ {
+  "exam_id": "20202021-yaz-a",
+  "year": "2020-2021",
+  "term": "yaz",
+  "group": "A",
+  "file": "OSMANLI TÜRKÇESİ I - Çıkmış Sınav Soruları.pdf",
+  "exam": "yaz",
+  "answer_key": {
+   "1": "D",
+   "2": "E",
+   "3": "E",
+   "5": "A",
+   "6": "C",
+   "7": "D",
+   "8": "A",
+   "9": "C",
+   "10": "B",
+   "11": "C",
+   "12": "B",
+   "13": "E",
+   "14": "D",
+   "15": "A",
+   "16": "B",
+   "17": "E",
+   "18": "D",
+   "19": "A",
+   "20": "C"
+  },
+  "questions": [
+   {
+    "n": 1,
+    "stem": "Osmanlı Türkçesi ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Oğuz Türklerinin Anadolu'da oluşturdukları dil, Batı Türkçesi, Batı Oğuzcası, Türkiye Türkçesi gibi adlarla anılmaktadır.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Üç döneme ayrılan Batı Türkçesinin ilk dönemine Eski Osmanlıca, Eski Türkiye Türkçesi veya Eski Anadolu Türkçesi adları verilir.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Arapça ve Farsça unsurların çok yaygın olduğu metinlerde bile Türkçe cümle yapısı ve gramer hususiyetleri hâkim olmuştur.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Osmanlı Türkçesi bozulmuş gramer yapılarıyla oluşturulmuş ifade gücü düşük yapay bir dildir.",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Klasik Osmanlı Türkçesi, 15. yüzyılın ortalarından 19. yüzyıla kadar devam eder.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 2,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/d84c3089357f.png",
+      "imageSize": [
+       81,
+       35
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/2800aab8bd1a.png",
+      "imageSize": [
+       90,
+       30
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/fb29f2a0d1c6.png",
+      "imageSize": [
+       96,
+       27
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/fb86e58d285b.png",
+      "imageSize": [
+       117,
+       27
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/35f039dcc206.png",
+      "imageSize": [
+       71,
+       26
+      ],
+      "isCorrect": true
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/bc21373ccd25.png",
+      "w": 533,
+      "h": 105
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 3,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "Türkçe kelimelerde umumiyetle kullanılmayıp harf iki kez yazılmıştır.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "İki defa okunması istenen harfin üstüne konur.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Son harfi şeddeli olan kelimeler yalın haldeyken tek, ünlüyle başlayan bir ek aldıklarında ikiz okunur.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Arap alfabesine dayalı kelimelerin okunuşuna yardımcı olan işarettir.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Matbu metinlerde çoğu zaman kullanılır.",
+      "isCorrect": true
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/fad6c44cdf01.png",
+      "w": 523,
+      "h": 62
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 4,
+    "stem": "Bu soru iptal edilmiştir.",
+    "options": [],
+    "correct": null
+   },
+   {
+    "n": 5,
+    "stem": "Aşağıdaki Türkçe kelimelerden hangisinin yazımında ünlüler gösterilmemiştir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/8cf81090c190.png",
+      "imageSize": [
+       53,
+       32
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/a85b14737c64.png",
+      "imageSize": [
+       57,
+       30
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/cf68c8c79823.png",
+      "imageSize": [
+       67,
+       34
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/52311ea7295b.png",
+      "imageSize": [
+       42,
+       32
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/186952f46f0f.png",
+      "imageSize": [
+       57,
+       30
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 6,
+    "stem": "\"Fiil + şimdiki zaman - tekil birinci şahıs\" niteliğine sahip olan kelime aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/ed601442a552.png",
+      "imageSize": [
+       131,
+       36
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/4e31349af2a4.png",
+      "imageSize": [
+       162,
+       31
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/fb508aac153d.png",
+      "imageSize": [
+       106,
+       35
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/caf6c775ccb5.png",
+      "imageSize": [
+       108,
+       30
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/d495ffb3e094.png",
+      "imageSize": [
+       156,
+       36
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 7,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "İstek kipinin çokluk 2. şahsa göre çekimlenmiş halidir.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "İstek kipinin teklik 1. şahsa göre çekimlenmiş halidir.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Dilek-şart kipinin çokluk 3. şahsa göre çekimlenmiş halidir.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "İstek ve emir kipinin çokluk 3. şahsa göre çekimlenmiş halidir.",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Gereklilik kipinin teklik 3. şahsa göre çekimlenmiş halidir.",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/38ac14460636.png",
+      "w": 519,
+      "h": 72
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 8,
+    "stem": "Aşağıdaki kelimelerden hangisinin yazımı yanlıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/d4b4c463664c.png",
+      "imageSize": [
+       77,
+       30
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/95c98fe90e4e.png",
+      "imageSize": [
+       69,
+       30
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/1f005ac42767.png",
+      "imageSize": [
+       69,
+       34
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/d656c94cfab0.png",
+      "imageSize": [
+       69,
+       28
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/9c3008af522a.png",
+      "imageSize": [
+       76,
+       35
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 9,
+    "stem": "Aşağıdaki rakamlardan hangisinin okunuşu yanlıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/b720c56ce8c8.png",
+      "imageSize": [
+       53,
+       22
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/87d13f4b304e.png",
+      "imageSize": [
+       65,
+       27
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/f68dc18658d7.png",
+      "imageSize": [
+       54,
+       23
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "٨sekiz",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/2b046e1da1c6.png",
+      "imageSize": [
+       85,
+       21
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 10,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "Yalnız I",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Yalnız II",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "I ve III",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "II ve IV",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "I, III ve IV",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/4968412dd699.png",
+      "w": 530,
+      "h": 297
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 11,
+    "stem": "Aşağıdakilerden hangisi Osmanlı döneminde kullanılan takvimde ayın ikinci on gününü ifade etmek için kullanılmıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/b4b94c09c3fa.png",
+      "imageSize": [
+       149,
+       30
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/ddfc3f2e1234.png",
+      "imageSize": [
+       121,
+       30
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/80fbf3795c0c.png",
+      "imageSize": [
+       157,
+       33
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/fdf9af48b0e4.png",
+      "imageSize": [
+       140,
+       34
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/85744d55d7ef.png",
+      "imageSize": [
+       141,
+       27
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 12,
+    "stem": "Aşağıdakilerden hangisi Farsçaya özgü bir ünsüzdür?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/a5f00bde48c4.png",
+      "imageSize": [
+       21,
+       32
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/7500f80788d5.png",
+      "imageSize": [
+       26,
+       23
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/180e15986c37.png",
+      "imageSize": [
+       13,
+       25
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/5c8b43e068a6.png",
+      "imageSize": [
+       26,
+       16
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/a9a46a182e9a.png",
+      "imageSize": [
+       21,
+       25
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 13,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/2654b9b50325.png",
+      "imageSize": [
+       58,
+       41
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/94014173f5cc.png",
+      "imageSize": [
+       59,
+       41
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/27bdb2f36776.png",
+      "imageSize": [
+       62,
+       40
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/b41b5cede5b7.png",
+      "imageSize": [
+       68,
+       25
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/ec7dbba918dc.png",
+      "imageSize": [
+       46,
+       29
+      ],
+      "isCorrect": true
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/c00e927d89b3.png",
+      "w": 519,
+      "h": 74
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 14,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/c14eed67e85a.png",
+      "imageSize": [
+       148,
+       31
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/aa83f4d017df.png",
+      "imageSize": [
+       149,
+       34
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/a60f8923f39d.png",
+      "imageSize": [
+       154,
+       30
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/b93775379448.png",
+      "imageSize": [
+       145,
+       34
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/e298f4f01a91.png",
+      "imageSize": [
+       122,
+       34
+      ],
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/839b8e9c24ae.png",
+      "w": 519,
+      "h": 76
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 15,
+    "stem": "Aşağıdaki kelimelerin hangisinde müenneslik (dişilik) alameti yoktur?",
+    "options": [
+     {
+      "key": "A",
+      "text": "ekber",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "cemîle",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "gayret",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "mezkûre",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "takvâ",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 16,
+    "stem": "Aşağıdaki kelimelerden hangisi mec‘ûl mastardır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/29bbfd9046a7.png",
+      "imageSize": [
+       135,
+       27
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/b92247235293.png",
+      "imageSize": [
+       191,
+       29
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/f658fa239014.png",
+      "imageSize": [
+       162,
+       27
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/cc44e2553d44.png",
+      "imageSize": [
+       184,
+       30
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/cf1933984165.png",
+      "imageSize": [
+       175,
+       33
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 17,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "makvûl",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "mukâvele",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "ma'kûl",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "makâl",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "makûl",
+      "isCorrect": true
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/7e47c7d03971.png",
+      "w": 519,
+      "h": 73
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 18,
+    "stem": "Aşağıdaki kelimelerin hangisinde işdeşlik anlamı yoktur?",
+    "options": [
+     {
+      "key": "A",
+      "text": "müşâreket",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "mütâreke",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "muhârebe",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "tahammül",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "mu'avenet",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 19,
+    "stem": "Aşağıdakilerden hangisi if‛âl veznindeki bir kelimenin ism-i fâ‛ilidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/c4401158431c.png",
+      "imageSize": [
+       155,
+       40
+      ],
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/571782ca8565.png",
+      "imageSize": [
+       197,
+       35
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/76c7c865d3e5.png",
+      "imageSize": [
+       180,
+       28
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/9c568fd40893.png",
+      "imageSize": [
+       153,
+       36
+      ],
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "",
+      "image": "assets/osmanlica-1/sinav/affd2847fa5f.png",
+      "imageSize": [
+       219,
+       34
+      ],
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 20,
+    "stem": "[Osmanlıca]",
+    "options": [
+     {
+      "key": "A",
+      "text": "mütecâhil",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "mütemâyil",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "mütekebbir",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "mütenâkıs",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "mütedâhil",
+      "isCorrect": false
+     }
+    ],
+    "stemParts": [
+     {
+      "img": "assets/osmanlica-1/sinav/fde44cb0a55e.png",
+      "w": 529,
+      "h": 109
+     }
+    ],
+    "correct": "C"
    }
   ]
  }

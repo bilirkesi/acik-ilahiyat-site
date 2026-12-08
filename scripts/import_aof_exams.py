@@ -2,13 +2,15 @@
 """AÖF "Çıkmış Sınav Soruları" PDF'lerini mevcut data/<slug>/past_exams.json'a ekler (vize ve final).
 
 Bir PDF birden çok oturum taşıyabilir ("2026-2027 GÜZ ARA - A", "... - B", "... - C", "... - D",
-"2025-2026 GÜZ DÖNEM SONU - A"...). Script PDF'i başlıklara göre grup grup böler, her parçayı dersin
+"2025-2026 GÜZ DÖNEM SONU - A", "2023 YAZ OKULU - A"...). Script PDF'i başlıklara göre grup grup böler, her parçayı dersin
 kendi çıkarıcısıyla okur (extract_ataturk_exams / extract_turk_dili_exams / extract_osmanlica_exams) ve
 oturumu sınav kimliğiyle yazar: "<yıl1><yıl2>-guz-vize-<grup>" ya da "<yıl1><yıl2>-guz-final-<grup>"
-(final oturumlarında ayrıca "exam": "final"). Aynı kimlikte bir oturum varsa ezilir; diğerlerine dokunulmaz,
+(final oturumlarında ayrıca "exam": "final"). Yaz okulu oturumları "<yıl1><yıl2>-yaz-<grup>",
+"term": "yaz", "exam": "yaz" olur; tüm üniteleri kapsadığı için site ve tahmin bunları final türünde sayar. Aynı kimlikte bir oturum varsa ezilir; diğerlerine dokunulmaz,
 böylece eski PDF'ler elde olmasa da arşiv büyür.
 
-Yıl kuralı mevcut veriyle aynıdır: "2022 GÜZ" başlığı 2021-2022 akademik yılıdır (filigran öyle der).
+Yıl kuralı mevcut veriyle aynıdır: "2022 GÜZ" başlığı 2021-2022 akademik yılıdır (filigran öyle der);
+"2023 YAZ OKULU" da 2022-2023 yılının yaz okuludur.
 
 Kullanım: python3 scripts/import_aof_exams.py <slug> <pdf> [<pdf> ...] [--exam 2026-guz-vize]
   --exam: bu sınavın gerçek soruları (exam_forecast.py compare ile ölçülür); yalnız o yılın vize/final
@@ -35,7 +37,14 @@ EXTRACTOR = {
     "islam-mezhepleri-tarihi": "extract_turk_dili_exams",
     "osmanlica-1": "extract_osmanlica_exams",
 }
-HEAD = re.compile(r"(20\d{2}(?:-20\d{2})?)\s+GÜZ\s+(ARA|DÖNEM\s+SONU)\s*-\s*([A-E])")
+# Çıkarıcının okuyamadığı sorular (şıkları yalnız rakam: "1", "2"… soru numarasıyla karışır). PDF'ten elle;
+# yeniden içe aktarmada da eklenir. (slug, exam_id) -> [soru]
+_TD_BICIM = {"stem": "Oğlumu haftaya doktora götüreceğim. Yukarıdaki cümlede bulunan bağımsız biçim birim sayısı "
+                     "aşağıdakilerden hangisidir?",
+             "options": [{"key": k, "text": t} for k, t in zip("ABCDE", "12345")], "correct": "D"}
+MANUAL = {("turk-dili-1", f"20252026-yaz-{g}"): [dict(_TD_BICIM, n=n)] for g, n in (("a", 9), ("b", 9), ("c", 6), ("d", 9))}
+
+HEAD = re.compile(r"(20\d{2}(?:-20\d{2})?)\s+(?:GÜZ\s+)?(ARA|DÖNEM\s+SONU|YAZ\s+OKULU)\s*-\s*([A-E])")
 
 
 def load(mod: str):
@@ -56,7 +65,7 @@ def split(pdf: Path, out: Path) -> list[tuple[str, str, str, Path]]:
             year, kind, grp = m.groups()
             if "-" not in year:
                 year = f"{int(year) - 1}-{year}"
-            cur = (year, "vize" if kind == "ARA" else "final", grp)
+            cur = (year, "vize" if kind == "ARA" else "yaz" if kind.startswith("YAZ") else "final", grp)
         if cur:
             groups.setdefault(cur, []).append(i)
     parts = []
@@ -108,11 +117,14 @@ def main() -> int:
                     for extra in got[1:]:
                         s["questions"] += extra["questions"]
                 y1, y2 = year.split("-")
-                eid = f"{y1}{y2}-guz-{kind}-{grp.lower()}"
+                term = "yaz" if kind == "yaz" else "guz"
+                eid = f"{y1}{y2}-yaz-{grp.lower()}" if kind == "yaz" else f"{y1}{y2}-guz-{kind}-{grp.lower()}"
+                have = {q["n"] for q in s["questions"]}
+                s["questions"] += [json.loads(json.dumps(q)) for q in MANUAL.get((args.slug, eid), []) if q["n"] not in have]
                 qs = sorted(s["questions"], key=lambda q: q["n"])
-                sess = {"exam_id": eid, "year": year, "term": "guz", "group": grp, "file": pdf.name}
-                if kind == "final":
-                    sess["exam"] = "final"
+                sess = {"exam_id": eid, "year": year, "term": term, "group": grp, "file": pdf.name}
+                if kind in ("final", "yaz"):
+                    sess["exam"] = kind
                 if exam_year == year and kind_of_exam == kind:
                     sess["forecast_exam"] = args.exam
                 sess["answer_key"] = {str(q["n"]): q.get("correct") for q in qs if q.get("correct")}
@@ -123,7 +135,7 @@ def main() -> int:
                 bad = [q["n"] for q in qs if len(q.get("options") or []) != 5 or not q.get("correct")]
                 added.append(eid)
                 print(f"  {eid}: {len(qs)} soru, {keyed} anahtarlı{', kontrol: ' + str(bad) if bad else ''}")
-    sessions.sort(key=lambda e: (re.sub(r"\D", "", str(e.get("year")))[:8], "final" in e.get("exam_id", ""),
+    sessions.sort(key=lambda e: (re.sub(r"\D", "", str(e.get("year")))[:8], {"vize": 0, "final": 1, "yaz": 2}.get(e.get("exam") or ("final" if "-final-" in e.get("exam_id", "") else "vize"), 0),
                                  e.get("group") or ""), reverse=True)
     out_path.write_text(json.dumps(sessions, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"{out_path.relative_to(ROOT)}: {len(added)} oturum eklendi/yenilendi, toplam {len(sessions)}")

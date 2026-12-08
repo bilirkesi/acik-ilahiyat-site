@@ -118,6 +118,8 @@ class TestAnswerKeysAgreeAcrossYears(unittest.TestCase):
                 for q in e["questions"]:
                     if not q.get("correct"):
                         continue
+                    if any("img" in p for p in q.get("stemParts") or []):
+                        continue  # gövdesi resim (Osmanlıca): "[Osmanlıca]" metni farklı soruları eşleştirir
                     opts = frozenset(norm(o["text"]) for o in q["options"])
                     if len(opts) < 4 or "" in opts:
                         continue
@@ -131,3 +133,24 @@ class TestAnswerKeysAgreeAcrossYears(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestPastExamImagesExist(unittest.TestCase):
+    """Osmanlıca soru/şık resimleri site/assets altında durmalı.
+
+    2026-12-08: extract_osmanlica_exams.py main() klasördeki tüm PNG'leri silip yalnız elindeki PDF'leri
+    yeniden çıkardığı için vize oturumlarının 215 resmi main'den kaybolmuştu (sitede kırık resim).
+    """
+
+    def test_referenced_images_exist(self) -> None:
+        import json
+        import re
+
+        root = Path(__file__).resolve().parent.parent
+        missing = []
+        for f in sorted((root / "data").glob("*/past_exams.json")):
+            text = f.read_text(encoding="utf-8-sig")
+            for rel in sorted(set(re.findall(r"assets/[\w-]+/sinav/[0-9a-f]+\.png", text))):
+                if not (root / "site" / rel).exists():
+                    missing.append(rel)
+        self.assertEqual(missing[:10], [], f"{len(missing)} resim eksik")

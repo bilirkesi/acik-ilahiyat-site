@@ -1191,10 +1191,14 @@
     return list;
   }
   // Çıkmış oturumun türü: dönem sonu oturumları "exam": "final" ve "-final-" kimliği taşır, gerisi vizedir.
+  // Yaz okulu ("exam": "yaz", "-yaz-") tüm üniteleri kapsadığı için sıklık ve deneme hesabında final sayılır.
+  const isPastYaz = (e) => !!e && (e.exam === "yaz" || /-yaz(-|$)/.test(e.exam_id || ""));
   function pastKind(e) {
-    return e && (e.exam === "final" || /-final(-|$)/.test(e.exam_id || "")) ? "final" : "vize";
+    return e && (e.exam === "final" || isPastYaz(e) || /-final(-|$)/.test(e.exam_id || "")) ? "final" : "vize";
   }
-  const pastKindName = (e) => (pastKind(e) === "final" ? "final" : "vize");
+  const pastKindName = (e) => (isPastYaz(e) ? "yaz okulu" : pastKind(e) === "final" ? "final" : "vize");
+  // "Güz vize", "Güz final", "Yaz okulu"
+  const pastSessionName = (e) => (isPastYaz(e) ? "Yaz okulu" : `${termName(e.term)} ${pastKindName(e)}`);
 
   // ---- çeviriyazı (transliterasyon) atölyesi ---------------------------------
   // Sınav PDF'lerinde soru gövdesi ve şıkların bir kısmı resim; Latin harfli karşılığını
@@ -1365,7 +1369,7 @@
       const id = encodeURIComponent(s.exam_id);
       return `<li class="past-row">
         <div>
-          <a href="#/course/${c.slug}/past/${id}"><strong>${esc(s.year || s.exam_id)}</strong>${s.group ? " · " + esc(s.group) + " grup" : ""} · ${esc(String(s.term || "guz").replace("guz", "Güz").replace("bahar", "Bahar").replace("yaz", "Yaz"))} ${pastKindName(s)}</a>
+          <a href="#/course/${c.slug}/past/${id}"><strong>${esc(s.year || s.exam_id)}</strong>${s.group ? " · " + esc(s.group) + " grup" : ""} · ${esc(pastSessionName(s))}</a>
           <div class="muted" style="font-size:.82rem">${n} soru${s.hasAnswerKey === false ? "" : " · cevap anahtarı var"}</div>
         </div>
         <div class="btn-row" style="margin:0">
@@ -2000,7 +2004,7 @@
           if (!q.answerOptions.some((o) => o.isCorrect)) return;
           bank.set(q._qid, {
             q, slug: c.slug, unit: +raw.unit || 0,
-            label: `${exam.year || exam.exam_id} ${termName(exam.term)} ${pastKindName(exam)}${exam.group && exam.group !== "A" ? " " + exam.group + " grup" : ""} · ${pastNo(raw, i)}. soru`,
+            label: `${exam.year || exam.exam_id} ${pastSessionName(exam)}${exam.group && exam.group !== "A" ? " " + exam.group + " grup" : ""} · ${pastNo(raw, i)}. soru`,
             href: `#/course/${c.slug}/past/${encodeURIComponent(exam.exam_id)}?mod=rehber&soru=${i + 1}`,
           });
         });
@@ -8395,7 +8399,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       } else if (parts[2] === "past") {
         const exam = pastExamFor(c.slug, safeDecode(parts[3] || ""));
         if (exam) out.sheet = {
-          title: `${c.subject} · ${exam.year || exam.exam_id} ${termName(exam.term)} ${pastKindName(exam)}${exam.group && exam.group !== "A" ? " " + exam.group + " grup" : ""}`,
+          title: `${c.subject} · ${exam.year || exam.exam_id} ${pastSessionName(exam)}${exam.group && exam.group !== "A" ? " " + exam.group + " grup" : ""}`,
           sub: "Çıkmış sınav", minutes: Math.round((exam.questions || []).length * MOCK_MIN_PER_Q), scoring: true,
           questions: (exam.questions || []).map((q, i) => pastToQuiz(q, c.slug, exam, i)),
         };

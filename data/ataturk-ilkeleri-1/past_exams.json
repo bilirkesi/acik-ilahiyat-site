@@ -7968,6 +7968,2562 @@
   ]
  },
  {
+  "exam_id": "20252026-yaz-d",
+  "year": "2025-2026",
+  "term": "yaz",
+  "group": "D",
+  "file": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Çıkmış Sınav Soruları (4).pdf",
+  "exam": "yaz",
+  "answer_key": {
+   "2": "A",
+   "3": "E",
+   "4": "D",
+   "5": "B",
+   "6": "D",
+   "7": "A",
+   "8": "D",
+   "9": "A",
+   "10": "A",
+   "11": "C",
+   "12": "D",
+   "13": "E",
+   "14": "C",
+   "15": "B",
+   "16": "E",
+   "17": "C",
+   "18": "E",
+   "19": "C",
+   "20": "B"
+  },
+  "questions": [
+   {
+    "n": 2,
+    "stem": "Mustafa Kemal Paşa’nın 9. Ordu Müfettişliği’ne tayin emri 5 Mayıs 1919 tarihli ve 3540 sayılı ------- gazetesinin ilk sayfasında ilk karar olarak yer almıştır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Takvim-i Vekayî",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Ceride-i Resmi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ceride-i Havadis",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Ceride-i İlmiye",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Ceride-i Zabtiye",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 3,
+    "stem": "Sivas Kongresi sonrasında alınan kararların halka duyurulması ve millî birliğin sağlanması için çıkarılan ve Milli Mücadele’nin ilk resmî yayın organı da sayılabilecek gazete aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tercüman-ı Ahval",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Vahdet",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ceride-i Havadis",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Resimli Gazete",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "İrade-i Milliye",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 4,
+    "stem": "Aşağıdakilerin hangisi Çanakkale Cephesi muharebelerinin sonuçlarından biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "İngiltere’nin, hükûmet bunalımı yaşanması ve yaptığı savaş harcamaları nedeni ile mali sıkıntı içine girmesi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Uzun süreden beri savaş alanlarından yenilgilerle ayrılan Türklerin kendilerine olan güvenlerinin yerine gelmesi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "İngiltere ve Fransa’nın yenilgilerinin uzak bölgelerdeki sömürgelerde de yüksek sesle dillendirilmeye başlanması",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Çanakkale’nin geçilememesinin Rusya’da Çarlık rejiminin güçlenmesine neden olması",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Anafartalar Kahramanı Albay Mustafa Kemal Bey'in Türklerin yeni lideri olarak ortaya çıkması",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 5,
+    "stem": "\"Ahd-ı Milli\", \"Milli And\" ve \"Peyman-ı Milli\" olarak da adlandırılan Mebusan Meclisinde alınan kararlar aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Misak-ı Maarif",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Misak-ı Milli",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Misak-ı İktisadi",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Kanun-i Esâsi",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Teşkilat-ı Esasi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 6,
+    "stem": "Rusların IV. Kolordusunu 6 Ağustos’ta 1916'da yenerek Muş’u, bir gün sonra da Bitlis’i kurtaran XVI. Kolordu birliklerinin komutanı aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ali Fuat Paşa",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Fevzi Paşa",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Cevat Paşa",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Mustafa Kemal Paşa",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Kazım Karabekir Paşa",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 7,
+    "stem": "Nizam-ı Cedit terimini ilk kez kullanan kişi aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "İbrahim Müteferrika",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Namık Kemal",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ebubekir Ratıp Efendi",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Münif Paşa",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Kâtip Çelebi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 8,
+    "stem": "2026 YAZ OKULU - D D Mustafa Kemal Paşa, Şişli’deki evinde Ali Fuat Paşa, Kâzım Karabekir Paşa ve İsmet Beyler ile görüşmelerde bulunarak memleketin geleceği konusunda sık sık görüş alışverişinde bulunmuştur. Yirminci Kolordu Komutanı olan ve izinli olarak İstanbul’da bulunan Ali Fuat Paşa ile Mustafa Kemal Paşa arasında yapılan görüşmelerden sonra bir hareket tarzı belirlenmiştir. Buna göre, aşağıdakilerden hangisi izlenecek hareket tarzlarından biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Particilik mücadelesine engel olunması ve halkın maneviyatının yükseltilmesi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Cephane ve silahların düşmana teslim edilmemesi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Terhis işlemlerinin hemen durdurulması",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Yaşlı ve deneyimli komutanların iş başına getirilmesinin sağlanması",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Millî mukavemete taraftar yöneticilerin değiştirilmemesi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 9,
+    "stem": "Lozan Barış Antlaşması’nın taraflarından biri olmayan, konferansa sadece gözlemci sıfatıyla katılan ülke aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "ABD",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Sovyet Rusya",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "İtalya",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Fransa",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Yunanistan",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 10,
+    "stem": "Türkiye’nin Boğazlar üzerindeki tam egemenliğini sağlayan antlaşma/sözleşme aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Montrö Boğazlar Sözleşmesi",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Balta Limanı Antlaşması",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Hünkâr İskelesi Antlaşması",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Lozan Barış Antlaşması",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Aynalı Kavak Sözleşmesi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 11,
+    "stem": "Maraş, Urfa, antep ve Adana savunmalarının gerçekleştiği Türk İstiklal Harbi cephesi aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Batı Cephesi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Asir Cephesi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Güney Cephesi",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Doğu Cephesi",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Elcezire Cephesi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 12,
+    "stem": "Başkomutan Mustafa Kemal Paşa’nın yönetiminde 23 Ağustos-13 Eylül 1921 tarihleri arasında gerçekleşen Türk ordusunun büyük bir destan yazdığı, dünya harp tarihine “en uzun meydan muharebesi”, Türk İstiklal Harbi tarihine ise “subay muharebesi” şeklinde geçen muharebe aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Kütahya-Eskişehir Muharebesi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Başkomutanlık Muharebesi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Büyük Taarruz",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Sakarya Meydan Muharebesi",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Aslıhanlar-Dumlupınar Muharebesi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 13,
+    "stem": "Aşağıdakilerden hangisi I. İnönü Muharebesi'nin sonuçlarından biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "TBMM otoritesini güçlendirmiştir.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Düzenli ordu-Kuvayı Milliye tartışması son bulmuştur.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Düzenli ordu ilk sınavında başarılı olmuş ve ordu kişiliğini kazanmıştır.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Çerkez Ethem olayı tamamen halledilmiştir.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Sovyet Rusya’nın TBMM Hükûmeti’ne yaklaşımı daha sert bir hâle gelmiştir.",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 14,
+    "stem": "Lozan görüşmeleri sırasında İngiltere baş delegesi Lord Curzon’un sık sık Mondros’u hatırlatması üzerine “Ben buraya Mondros’tan değil, Mudanya’dan geldim.” cevabını veren Türk delegesi aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Zekai (Apaydın) Bey",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Ruşen Eşref (Ünaydın) Bey",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "İsmet (İnönü) Paşa",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Celal (Bayar) Bey",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Rıza Nur Bey",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 15,
+    "stem": "1927 yılından itibaren, 23 Nisan’ı çocuk bayramı olarak kabul edip kutlayan cemiyet aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Gazeteciler Cemiyeti",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Himaye-i Etfal Cemiyeti",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Müdafaa-i Hukuk Cemiyeti",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Hilal-i Ahmer Cemiyeti",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Donanma Cemiyeti",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 16,
+    "stem": "2026 YAZ OKULU - D D Lozan Barış Konferansı'nda çözülemeyen Musul meselesinin çözümü için bir araya gelen Türk ve İngiliz heyetleri arasında 19 Mayıs'ta başlayıp 5 Haziran 1924'e kadar süren görüşme aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Paris Konferansı",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Londra Konferansı",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "İstanbul Konferansı",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Edirne Konferansı",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Haliç Konferansı",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 17,
+    "stem": "üç ayrı dönem görev yapmış, 1927 yılından itibaren faaliyetlerini bitirmiştir. Ancak kanun yürürlükte kalmış, nihayet 4 Mayıs 1949 yılında yürürlükten kaldırılmıştır. Yukarıdaki parçada boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Yargıtay",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Anayasa Mahkemesi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "İstiklal Mahkemeleri",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Danıştay",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Ceza Mahkemeleri",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 18,
+    "stem": "Aşağıdakilerden hangisi 1932-1938 yılları arasında Türk dış politikasında yaşanan siyasi gelişmelerden biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Milletler Cemiyetine üye olunması",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Balkan Antantı’nın imzalanması",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Sadabat Paktı’nın imzalanması",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Montrö Sözleşmesi’nin imzalanması",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "NATO’ya üye olunması",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 19,
+    "stem": "Mustafa Kemal Paşa'nın 1 Nisan 1923 tarihinde TBMM'de seçim kararı alındıktan sonra 8 Nisan'da Müdafaa-i Hukuk Grubu'na açıkladığı ilkelere ne ad verilir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Seçim Beyannamesi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Müdafaa-i Hukuk Beyannamesi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Milli Umdeler Beyannamesi",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Misak-ı Maarif",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Misak-ı İktisadi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 20,
+    "stem": "Aşağıdakilerden hangisi Atatürk dönemi (1923-1938) dış politika ilkelerinden biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Barışçılık",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Bölgeselcilik",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Akılcılık",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Bağımsızlık",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Gerçekçilik",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   }
+  ]
+ },
+ {
+  "exam_id": "20252026-yaz-c",
+  "year": "2025-2026",
+  "term": "yaz",
+  "group": "C",
+  "file": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Çıkmış Sınav Soruları (4).pdf",
+  "exam": "yaz",
+  "answer_key": {
+   "1": "E",
+   "2": "C",
+   "3": "B",
+   "4": "A",
+   "5": "A",
+   "6": "E",
+   "8": "D",
+   "9": "A",
+   "10": "D",
+   "11": "C",
+   "12": "C",
+   "13": "B",
+   "14": "B",
+   "15": "C",
+   "16": "B",
+   "17": "D",
+   "18": "E",
+   "19": "E",
+   "20": "D"
+  },
+  "questions": [
+   {
+    "n": 1,
+    "stem": "Sivas Kongresi sonrasında alınan kararların halka duyurulması ve millî birliğin sağlanması için çıkarılan ve Milli Mücadele’nin ilk resmî yayın organı da sayılabilecek gazete aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tercüman-ı Ahval",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Vahdet",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ceride-i Havadis",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Resimli Gazete",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "İrade-i Milliye",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 2,
+    "stem": "\"Ahd-ı Milli\", \"Milli And\" ve \"Peyman-ı Milli\" olarak da adlandırılan Mebusan Meclisinde alınan kararlar aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Misak-ı İktisadi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Misak-ı Maarif",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Misak-ı Milli",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Kanun-i Esâsi",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Teşkilat-ı Esasi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 3,
+    "stem": "Nizam-ı Cedit terimini ilk kez kullanan kişi aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Kâtip Çelebi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "İbrahim Müteferrika",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Münif Paşa",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Ebubekir Ratıp Efendi",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Namık Kemal",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 4,
+    "stem": "Aşağıdakilerin hangisi Çanakkale Cephesi muharebelerinin sonuçlarından biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Çanakkale’nin geçilememesinin Rusya’da Çarlık rejiminin güçlenmesine neden olması",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Uzun süreden beri savaş alanlarından yenilgilerle ayrılan Türklerin kendilerine olan güvenlerinin yerine gelmesi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Anafartalar Kahramanı Albay Mustafa Kemal Bey'in Türklerin yeni lideri olarak ortaya çıkması",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "İngiltere ve Fransa’nın yenilgilerinin uzak bölgelerdeki sömürgelerde de yüksek sesle dillendirilmeye başlanması",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "İngiltere’nin, hükûmet bunalımı yaşanması ve yaptığı savaş harcamaları nedeni ile mali sıkıntı içine girmesi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 5,
+    "stem": "Mustafa Kemal Paşa’nın 9. Ordu Müfettişliği’ne tayin emri 5 Mayıs 1919 tarihli ve 3540 sayılı ------- gazetesinin ilk sayfasında ilk karar olarak yer almıştır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Takvim-i Vekayî",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Ceride-i Resmi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ceride-i Havadis",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Ceride-i İlmiye",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Ceride-i Zabtiye",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 6,
+    "stem": "Rusların IV. Kolordusunu 6 Ağustos’ta 1916'da yenerek Muş’u, bir gün sonra da Bitlis’i kurtaran XVI. Kolordu birliklerinin komutanı aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Kazım Karabekir Paşa",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Cevat Paşa",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Fevzi Paşa",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Ali Fuat Paşa",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Mustafa Kemal Paşa",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 8,
+    "stem": "2026 YAZ OKULU - C C Mustafa Kemal Paşa, Şişli’deki evinde Ali Fuat Paşa, Kâzım Karabekir Paşa ve İsmet Beyler ile görüşmelerde bulunarak memleketin geleceği konusunda sık sık görüş alışverişinde bulunmuştur. Yirminci Kolordu Komutanı olan ve izinli olarak İstanbul’da bulunan Ali Fuat Paşa ile Mustafa Kemal Paşa arasında yapılan görüşmelerden sonra bir hareket tarzı belirlenmiştir. Buna göre, aşağıdakilerden hangisi izlenecek hareket tarzlarından biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Cephane ve silahların düşmana teslim edilmemesi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Terhis işlemlerinin hemen durdurulması",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Millî mukavemete taraftar yöneticilerin değiştirilmemesi",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Yaşlı ve deneyimli komutanların iş başına getirilmesinin sağlanması",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Particilik mücadelesine engel olunması ve halkın maneviyatının yükseltilmesi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 9,
+    "stem": "Türkiye’nin Boğazlar üzerindeki tam egemenliğini sağlayan antlaşma/sözleşme aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Montrö Boğazlar Sözleşmesi",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Balta Limanı Antlaşması",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Hünkâr İskelesi Antlaşması",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Lozan Barış Antlaşması",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Aynalı Kavak Sözleşmesi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 10,
+    "stem": "Maraş, Urfa, antep ve Adana savunmalarının gerçekleştiği Türk İstiklal Harbi cephesi aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Doğu Cephesi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Asir Cephesi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Elcezire Cephesi",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Güney Cephesi",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Batı Cephesi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 11,
+    "stem": "Başkomutan Mustafa Kemal Paşa’nın yönetiminde 23 Ağustos-13 Eylül 1921 tarihleri arasında gerçekleşen Türk ordusunun büyük bir destan yazdığı, dünya harp tarihine “en uzun meydan muharebesi”, Türk İstiklal Harbi tarihine ise “subay muharebesi” şeklinde geçen muharebe aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Büyük Taarruz",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Aslıhanlar-Dumlupınar Muharebesi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Sakarya Meydan Muharebesi",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Kütahya-Eskişehir Muharebesi",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Başkomutanlık Muharebesi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 12,
+    "stem": "Lozan görüşmeleri sırasında İngiltere baş delegesi Lord Curzon’un sık sık Mondros’u hatırlatması üzerine “Ben buraya Mondros’tan değil, Mudanya’dan geldim.” cevabını veren Türk delegesi aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Zekai (Apaydın) Bey",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Rıza Nur Bey",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "İsmet (İnönü) Paşa",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Celal (Bayar) Bey",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Ruşen Eşref (Ünaydın) Bey",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 13,
+    "stem": "Lozan Barış Antlaşması’nın taraflarından biri olmayan, konferansa sadece gözlemci sıfatıyla katılan ülke aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Fransa",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "ABD",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Sovyet Rusya",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "İtalya",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Yunanistan",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 14,
+    "stem": "Aşağıdakilerden hangisi I. İnönü Muharebesi'nin sonuçlarından biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Düzenli ordu ilk sınavında başarılı olmuş ve ordu kişiliğini kazanmıştır.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Sovyet Rusya’nın TBMM Hükûmeti’ne yaklaşımı daha sert bir hâle gelmiştir.",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "TBMM otoritesini güçlendirmiştir.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Çerkez Ethem olayı tamamen halledilmiştir.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Düzenli ordu-Kuvayı Milliye tartışması son bulmuştur.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 15,
+    "stem": "1927 yılından itibaren, 23 Nisan’ı çocuk bayramı olarak kabul edip kutlayan cemiyet aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Müdafaa-i Hukuk Cemiyeti",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Gazeteciler Cemiyeti",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Himaye-i Etfal Cemiyeti",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Hilal-i Ahmer Cemiyeti",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Donanma Cemiyeti",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 16,
+    "stem": "Mustafa Kemal Paşa'nın 1 Nisan 1923 tarihinde TBMM'de seçim kararı alındıktan sonra 8 Nisan'da Müdafaa-i Hukuk Grubu'na açıkladığı ilkelere ne ad verilir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Misak-ı Maarif",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Milli Umdeler Beyannamesi",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Misak-ı İktisadi",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Müdafaa-i Hukuk Beyannamesi",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Seçim Beyannamesi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 17,
+    "stem": "2026 YAZ OKULU - C C -------, üç ayrı dönem görev yapmış, 1927 yılından itibaren faaliyetlerini bitirmiştir. Ancak kanun yürürlükte kalmış, nihayet 4 Mayıs 1949 yılında yürürlükten kaldırılmıştır. Yukarıdaki parçada boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Anayasa Mahkemesi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Yargıtay",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ceza Mahkemeleri",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "İstiklal Mahkemeleri",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Danıştay",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 18,
+    "stem": "Aşağıdakilerden hangisi Atatürk dönemi (1923-1938) dış politika ilkelerinden biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Bağımsızlık",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Gerçekçilik",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Barışçılık",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Akılcılık",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Bölgeselcilik",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 19,
+    "stem": "Lozan Barış Konferansı'nda çözülemeyen Musul meselesinin çözümü için bir araya gelen Türk ve İngiliz heyetleri arasında 19 Mayıs'ta başlayıp 5 Haziran 1924'e kadar süren görüşme aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Londra Konferansı",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Edirne Konferansı",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "İstanbul Konferansı",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Paris Konferansı",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Haliç Konferansı",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 20,
+    "stem": "Aşağıdakilerden hangisi 1932-1938 yılları arasında Türk dış politikasında yaşanan siyasi gelişmelerden biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Montrö Sözleşmesi’nin imzalanması",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Balkan Antantı’nın imzalanması",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Sadabat Paktı’nın imzalanması",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "NATO’ya üye olunması",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Milletler Cemiyetine üye olunması",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   }
+  ]
+ },
+ {
+  "exam_id": "20252026-yaz-b",
+  "year": "2025-2026",
+  "term": "yaz",
+  "group": "B",
+  "file": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Çıkmış Sınav Soruları (4).pdf",
+  "exam": "yaz",
+  "answer_key": {
+   "1": "E",
+   "2": "B",
+   "3": "A",
+   "4": "D",
+   "6": "A",
+   "7": "B",
+   "8": "A",
+   "9": "D",
+   "10": "D",
+   "11": "C",
+   "12": "A",
+   "13": "C",
+   "14": "B",
+   "15": "E",
+   "16": "B",
+   "17": "E",
+   "18": "E",
+   "19": "C",
+   "20": "C"
+  },
+  "questions": [
+   {
+    "n": 1,
+    "stem": "Aşağıdakilerin hangisi Çanakkale Cephesi muharebelerinin sonuçlarından biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Uzun süreden beri savaş alanlarından yenilgilerle ayrılan Türklerin kendilerine olan güvenlerinin yerine gelmesi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "İngiltere ve Fransa’nın yenilgilerinin uzak bölgelerdeki sömürgelerde de yüksek sesle dillendirilmeye başlanması",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "İngiltere’nin, hükûmet bunalımı yaşanması ve yaptığı savaş harcamaları nedeni ile mali sıkıntı içine girmesi",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Anafartalar Kahramanı Albay Mustafa Kemal Bey'in Türklerin yeni lideri olarak ortaya çıkması",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Çanakkale’nin geçilememesinin Rusya’da Çarlık rejiminin güçlenmesine neden olması",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 2,
+    "stem": "\"Ahd-ı Milli\", \"Milli And\" ve \"Peyman-ı Milli\" olarak da adlandırılan Mebusan Meclisinde alınan kararlar aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Misak-ı Maarif",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Misak-ı Milli",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Misak-ı İktisadi",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Kanun-i Esâsi",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Teşkilat-ı Esasi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 3,
+    "stem": "Rusların IV. Kolordusunu 6 Ağustos’ta 1916'da yenerek Muş’u, bir gün sonra da Bitlis’i kurtaran XVI. Kolordu birliklerinin komutanı aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Mustafa Kemal Paşa",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Kazım Karabekir Paşa",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ali Fuat Paşa",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Fevzi Paşa",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Cevat Paşa",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 4,
+    "stem": "Mustafa Kemal Paşa’nın 9. Ordu Müfettişliği’ne tayin emri 5 Mayıs 1919 tarihli ve 3540 sayılı ------- gazetesinin ilk sayfasında ilk karar olarak yer almıştır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ceride-i İlmiye",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Ceride-i Resmi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ceride-i Havadis",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Takvim-i Vekayî",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Ceride-i Zabtiye",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 6,
+    "stem": "Mustafa Kemal Paşa, Şişli’deki evinde Ali Fuat Paşa, Kâzım Karabekir Paşa ve İsmet Beyler ile görüşmelerde bulunarak memleketin geleceği konusunda sık sık görüş alışverişinde bulunmuştur. Yirminci Kolordu Komutanı olan ve izinli olarak İstanbul’da bulunan Ali Fuat Paşa ile Mustafa Kemal Paşa arasında yapılan görüşmelerden sonra bir hareket tarzı belirlenmiştir. Buna göre, aşağıdakilerden hangisi izlenecek hareket tarzlarından biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Yaşlı ve deneyimli komutanların iş başına getirilmesinin sağlanması",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Cephane ve silahların düşmana teslim edilmemesi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Terhis işlemlerinin hemen durdurulması",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Particilik mücadelesine engel olunması ve halkın maneviyatının yükseltilmesi",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Millî mukavemete taraftar yöneticilerin değiştirilmemesi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 7,
+    "stem": "Nizam-ı Cedit terimini ilk kez kullanan kişi aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ebubekir Ratıp Efendi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "İbrahim Müteferrika",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Münif Paşa",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Kâtip Çelebi",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Namık Kemal",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 8,
+    "stem": "2026 YAZ OKULU - B Sivas Kongresi sonrasında alınan kararların halka duyurulması ve millî birliğin sağlanması için çıkarılan ve Milli Mücadele’nin ilk resmî yayın organı da sayılabilecek gazete aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "İrade-i Milliye",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Ceride-i Havadis",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Tercüman-ı Ahval",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Vahdet",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Resimli Gazete",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 9,
+    "stem": "Aşağıdakilerden hangisi I. İnönü Muharebesi'nin sonuçlarından biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Düzenli ordu ilk sınavında başarılı olmuş ve ordu kişiliğini kazanmıştır.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Düzenli ordu-Kuvayı Milliye tartışması son bulmuştur.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Çerkez Ethem olayı tamamen halledilmiştir.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Sovyet Rusya’nın TBMM Hükûmeti’ne yaklaşımı daha sert bir hâle gelmiştir.",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "TBMM otoritesini güçlendirmiştir.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 10,
+    "stem": "Maraş, Urfa, antep ve Adana savunmalarının gerçekleştiği Türk İstiklal Harbi cephesi aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Batı Cephesi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Elcezire Cephesi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Asir Cephesi",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Güney Cephesi",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Doğu Cephesi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 11,
+    "stem": "Başkomutan Mustafa Kemal Paşa’nın yönetiminde 23 Ağustos-13 Eylül 1921 tarihleri arasında gerçekleşen Türk ordusunun büyük bir destan yazdığı, dünya harp tarihine “en uzun meydan muharebesi”, Türk İstiklal Harbi tarihine ise “subay muharebesi” şeklinde geçen muharebe aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Aslıhanlar-Dumlupınar Muharebesi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Büyük Taarruz",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Sakarya Meydan Muharebesi",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Başkomutanlık Muharebesi",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Kütahya-Eskişehir Muharebesi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 12,
+    "stem": "Lozan Barış Antlaşması’nın taraflarından biri olmayan, konferansa sadece gözlemci sıfatıyla katılan ülke aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "ABD",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Sovyet Rusya",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "İtalya",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Fransa",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Yunanistan",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 13,
+    "stem": "Lozan görüşmeleri sırasında İngiltere baş delegesi Lord Curzon’un sık sık Mondros’u hatırlatması üzerine “Ben buraya Mondros’tan değil, Mudanya’dan geldim.” cevabını veren Türk delegesi aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Zekai (Apaydın) Bey",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Rıza Nur Bey",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "İsmet (İnönü) Paşa",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Ruşen Eşref (Ünaydın) Bey",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Celal (Bayar) Bey",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 14,
+    "stem": "Türkiye’nin Boğazlar üzerindeki tam egemenliğini sağlayan antlaşma/sözleşme aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Hünkâr İskelesi Antlaşması",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Montrö Boğazlar Sözleşmesi",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Balta Limanı Antlaşması",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Lozan Barış Antlaşması",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Aynalı Kavak Sözleşmesi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 15,
+    "stem": "Lozan Barış Konferansı'nda çözülemeyen Musul meselesinin çözümü için bir araya gelen Türk ve İngiliz heyetleri arasında 19 Mayıs'ta başlayıp 5 Haziran 1924'e kadar süren görüşme aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Paris Konferansı",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Londra Konferansı",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "İstanbul Konferansı",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Edirne Konferansı",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Haliç Konferansı",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 16,
+    "stem": "2026 YAZ OKULU - B Aşağıdakilerden hangisi 1932-1938 yılları arasında Türk dış politikasında yaşanan siyasi gelişmelerden biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Balkan Antantı’nın imzalanması",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "NATO’ya üye olunması",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Sadabat Paktı’nın imzalanması",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Montrö Sözleşmesi’nin imzalanması",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Milletler Cemiyetine üye olunması",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 17,
+    "stem": "Aşağıdakilerden hangisi Atatürk dönemi (1923-1938) dış politika ilkelerinden biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Bağımsızlık",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Gerçekçilik",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Barışçılık",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Akılcılık",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Bölgeselcilik",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 18,
+    "stem": "1927 yılından itibaren, 23 Nisan’ı çocuk bayramı olarak kabul edip kutlayan cemiyet aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Hilal-i Ahmer Cemiyeti",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Donanma Cemiyeti",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Gazeteciler Cemiyeti",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Müdafaa-i Hukuk Cemiyeti",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Himaye-i Etfal Cemiyeti",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 19,
+    "stem": "üç ayrı dönem görev yapmış, 1927 yılından itibaren faaliyetlerini bitirmiştir. Ancak kanun yürürlükte kalmış, nihayet 4 Mayıs 1949 yılında yürürlükten kaldırılmıştır. Yukarıdaki parçada boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Danıştay",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Anayasa Mahkemesi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "İstiklal Mahkemeleri",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Ceza Mahkemeleri",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Yargıtay",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 20,
+    "stem": "Mustafa Kemal Paşa'nın 1 Nisan 1923 tarihinde TBMM'de seçim kararı alındıktan sonra 8 Nisan'da Müdafaa-i Hukuk Grubu'na açıkladığı ilkelere ne ad verilir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Misak-ı İktisadi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Müdafaa-i Hukuk Beyannamesi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Milli Umdeler Beyannamesi",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Seçim Beyannamesi",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Misak-ı Maarif",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   }
+  ]
+ },
+ {
+  "exam_id": "20252026-yaz-a",
+  "year": "2025-2026",
+  "term": "yaz",
+  "group": "A",
+  "file": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Çıkmış Sınav Soruları (4).pdf",
+  "exam": "yaz",
+  "answer_key": {
+   "2": "A",
+   "3": "D",
+   "4": "D",
+   "5": "B",
+   "6": "B",
+   "7": "C",
+   "8": "E",
+   "9": "D",
+   "10": "C",
+   "11": "B",
+   "12": "A",
+   "13": "C",
+   "14": "D",
+   "15": "E",
+   "16": "A",
+   "17": "E",
+   "18": "A",
+   "19": "E",
+   "20": "C"
+  },
+  "questions": [
+   {
+    "n": 2,
+    "stem": "Rusların IV. Kolordusunu 6 Ağustos’ta 1916'da yenerek Muş’u, bir gün sonra da Bitlis’i kurtaran XVI. Kolordu birliklerinin komutanı aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Mustafa Kemal Paşa",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Kazım Karabekir Paşa",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ali Fuat Paşa",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Fevzi Paşa",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Cevat Paşa",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 3,
+    "stem": "Mustafa Kemal Paşa, Şişli’deki evinde Ali Fuat Paşa, Kâzım Karabekir Paşa ve İsmet Beyler ile görüşmelerde bulunarak memleketin geleceği konusunda sık sık görüş alışverişinde bulunmuştur. Yirminci Kolordu Komutanı olan ve izinli olarak İstanbul’da bulunan Ali Fuat Paşa ile Mustafa Kemal Paşa arasında yapılan görüşmelerden sonra bir hareket tarzı belirlenmiştir. Buna göre, aşağıdakilerden hangisi izlenecek hareket tarzlarından biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Terhis işlemlerinin hemen durdurulması",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Cephane ve silahların düşmana teslim edilmemesi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Millî mukavemete taraftar yöneticilerin değiştirilmemesi",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Yaşlı ve deneyimli komutanların iş başına getirilmesinin sağlanması",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Particilik mücadelesine engel olunması ve halkın maneviyatının yükseltilmesi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 4,
+    "stem": "\"Ahd-ı Milli\", \"Milli And\" ve \"Peyman-ı Milli\" olarak da adlandırılan Mebusan Meclisinde alınan kararlar aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Kanun-i Esâsi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Misak-ı Maarif",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Misak-ı İktisadi",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Misak-ı Milli",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Teşkilat-ı Esasi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 5,
+    "stem": "Aşağıdakilerin hangisi Çanakkale Cephesi muharebelerinin sonuçlarından biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Anafartalar Kahramanı Albay Mustafa Kemal Bey'in Türklerin yeni lideri olarak ortaya çıkması",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Çanakkale’nin geçilememesinin Rusya’da Çarlık rejiminin güçlenmesine neden olması",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "İngiltere ve Fransa’nın yenilgilerinin uzak bölgelerdeki sömürgelerde de yüksek sesle dillendirilmeye başlanması",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "İngiltere’nin, hükûmet bunalımı yaşanması ve yaptığı savaş harcamaları nedeni ile mali sıkıntı içine girmesi",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Uzun süreden beri savaş alanlarından yenilgilerle ayrılan Türklerin kendilerine olan güvenlerinin yerine gelmesi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 6,
+    "stem": "Mustafa Kemal Paşa’nın 9. Ordu Müfettişliği’ne tayin emri 5 Mayıs 1919 tarihli ve 3540 sayılı ------- gazetesinin ilk sayfasında ilk karar olarak yer almıştır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ceride-i İlmiye",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Takvim-i Vekayî",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Ceride-i Zabtiye",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Ceride-i Resmi",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Ceride-i Havadis",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 7,
+    "stem": "Sivas Kongresi sonrasında alınan kararların halka duyurulması ve millî birliğin sağlanması için çıkarılan ve Milli Mücadele’nin ilk resmî yayın organı da sayılabilecek gazete aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tercüman-ı Ahval",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Vahdet",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "İrade-i Milliye",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Resimli Gazete",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Ceride-i Havadis",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 8,
+    "stem": "Nizam-ı Cedit terimini ilk kez kullanan kişi aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Namık Kemal",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Ebubekir Ratıp Efendi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Münif Paşa",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Kâtip Çelebi",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "İbrahim Müteferrika",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 9,
+    "stem": "2026 YAZ OKULU - A Türkiye’nin Boğazlar üzerindeki tam egemenliğini sağlayan antlaşma/sözleşme aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Lozan Barış Antlaşması",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Balta Limanı Antlaşması",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Hünkâr İskelesi Antlaşması",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Montrö Boğazlar Sözleşmesi",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Aynalı Kavak Sözleşmesi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 10,
+    "stem": "Maraş, Urfa, antep ve Adana savunmalarının gerçekleştiği Türk İstiklal Harbi cephesi aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Elcezire Cephesi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Batı Cephesi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Güney Cephesi",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Doğu Cephesi",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Asir Cephesi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 11,
+    "stem": "Aşağıdakilerden hangisi I. İnönü Muharebesi'nin sonuçlarından biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Düzenli ordu ilk sınavında başarılı olmuş ve ordu kişiliğini kazanmıştır.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Sovyet Rusya’nın TBMM Hükûmeti’ne yaklaşımı daha sert bir hâle gelmiştir.",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Düzenli ordu-Kuvayı Milliye tartışması son bulmuştur.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "TBMM otoritesini güçlendirmiştir.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Çerkez Ethem olayı tamamen halledilmiştir.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 12,
+    "stem": "Lozan Barış Antlaşması’nın taraflarından biri olmayan, konferansa sadece gözlemci sıfatıyla katılan ülke aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "ABD",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Sovyet Rusya",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "İtalya",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Fransa",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Yunanistan",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 13,
+    "stem": "Başkomutan Mustafa Kemal Paşa’nın yönetiminde 23 Ağustos-13 Eylül 1921 tarihleri arasında gerçekleşen Türk ordusunun büyük bir destan yazdığı, dünya harp tarihine “en uzun meydan muharebesi”, Türk İstiklal Harbi tarihine ise “subay muharebesi” şeklinde geçen muharebe aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Başkomutanlık Muharebesi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Aslıhanlar-Dumlupınar Muharebesi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Sakarya Meydan Muharebesi",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Büyük Taarruz",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Kütahya-Eskişehir Muharebesi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 14,
+    "stem": "Lozan görüşmeleri sırasında İngiltere baş delegesi Lord Curzon’un sık sık Mondros’u hatırlatması üzerine “Ben buraya Mondros’tan değil, Mudanya’dan geldim.” cevabını veren Türk delegesi aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Rıza Nur Bey",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Zekai (Apaydın) Bey",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ruşen Eşref (Ünaydın) Bey",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "İsmet (İnönü) Paşa",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Celal (Bayar) Bey",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 15,
+    "stem": "üç ayrı dönem görev yapmış, 1927 yılından itibaren faaliyetlerini bitirmiştir. Ancak kanun yürürlükte kalmış, nihayet 4 Mayıs 1949 yılında yürürlükten kaldırılmıştır. Yukarıdaki parçada boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Anayasa Mahkemesi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Yargıtay",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Danıştay",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Ceza Mahkemeleri",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "İstiklal Mahkemeleri",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 16,
+    "stem": "1927 yılından itibaren, 23 Nisan’ı çocuk bayramı olarak kabul edip kutlayan cemiyet aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Himaye-i Etfal Cemiyeti",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Gazeteciler Cemiyeti",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Müdafaa-i Hukuk Cemiyeti",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Hilal-i Ahmer Cemiyeti",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Donanma Cemiyeti",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 17,
+    "stem": "2026 YAZ OKULU - A Lozan Barış Konferansı'nda çözülemeyen Musul meselesinin çözümü için bir araya gelen Türk ve İngiliz heyetleri arasında 19 Mayıs'ta başlayıp 5 Haziran 1924'e kadar süren görüşme aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Paris Konferansı",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Londra Konferansı",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "İstanbul Konferansı",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Edirne Konferansı",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Haliç Konferansı",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 18,
+    "stem": "Aşağıdakilerden hangisi 1932-1938 yılları arasında Türk dış politikasında yaşanan siyasi gelişmelerden biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "NATO’ya üye olunması",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Balkan Antantı’nın imzalanması",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Sadabat Paktı’nın imzalanması",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Montrö Sözleşmesi’nin imzalanması",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Milletler Cemiyetine üye olunması",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 19,
+    "stem": "Aşağıdakilerden hangisi Atatürk dönemi (1923-1938) dış politika ilkelerinden biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Barışçılık",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Akılcılık",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Bağımsızlık",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Gerçekçilik",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Bölgeselcilik",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 20,
+    "stem": "Mustafa Kemal Paşa'nın 1 Nisan 1923 tarihinde TBMM'de seçim kararı alındıktan sonra 8 Nisan'da Müdafaa-i Hukuk Grubu'na açıkladığı ilkelere ne ad verilir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Misak-ı Maarif",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Müdafaa-i Hukuk Beyannamesi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Milli Umdeler Beyannamesi",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Seçim Beyannamesi",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Misak-ı İktisadi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   }
+  ]
+ },
+ {
   "exam_id": "20252026-guz-final-d",
   "year": "2025-2026",
   "term": "guz",
@@ -17834,6 +20390,678 @@
   "corrections": null
  },
  {
+  "exam_id": "20242025-yaz-a",
+  "year": "2024-2025",
+  "term": "yaz",
+  "group": "A",
+  "file": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Çıkmış Sınav Soruları (3).pdf",
+  "exam": "yaz",
+  "answer_key": {
+   "1": "B",
+   "2": "E",
+   "3": "E",
+   "4": "B",
+   "5": "A",
+   "6": "D",
+   "7": "B",
+   "8": "B",
+   "9": "C",
+   "10": "D",
+   "11": "A",
+   "12": "C",
+   "13": "D",
+   "14": "C",
+   "15": "C",
+   "16": "A",
+   "17": "E",
+   "18": "D",
+   "19": "E",
+   "20": "A"
+  },
+  "questions": [
+   {
+    "n": 1,
+    "stem": "Avrupa tarihi içinde önemli bir yer tutan ve “Türklerin Avrupa’dan atılması” şeklinde tanımlanan terim aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Garp Meselesi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Şark Meselesi",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Ortadoğu Sorunu",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Cenup Meselesi",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Anadolu Meselesi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 2,
+    "stem": "\"Bu öyle bir belgedir ki, onunla bir millet, diğer bir millete üçüncü bir milletin toprağını büyük bir gösterişle vâdetmiştir. Üstelik kendisine vaatte bulunulan o millet, daha millet bile değil, sadece dinî bir toplulukken ve toprak da, vâdedildiği sırada dördüncü bir millete, yani Osmanlı’ya aitken...\" Yukarıdaki parçada Arthur Koester'in kısa ve net bir şekilde tanımını yaptığı gizli paylaşım planı aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Sevr Antlaşması",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "İstanbul Antlaşması",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Londra Sözleşmesi",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Sykes-Picot Antlaşması",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Balfour Deklarasyonu",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 3,
+    "stem": "Balkan Savaşları sırasında İngiltere’ye sipariş verilen gemiler 1914’te Osmanlı Devleti’ne teslim edilecekti. Halktan toplanan yardımlarla bütün parası ödenmesine rağmen I . Dünya Savaşı bahane edilerek gemilere el konulduğu bildirilmiştir. İngiltere bu gemilerden birisine “Agincourt”, diğerine de “Erin” adını vererek İngiliz donanmasına katmıştır. Yukarıdaki parçada sözü edilen gemilerin adları aşağıdakilerin hangisinde birlikte ve doğru olarak verilmiştir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Nusret ve Yalova",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Goben ve Braslue",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Samsun ve Muavenet-i Milliye",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Yavuz ve Midilli",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Sultan Osman-ı Evvel ve Reşadiye",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 4,
+    "stem": "Kırım Savaşı öncesinde Osmanlı Devleti'ni \"Hasta Adam\" olarak tanımlayan devlet aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "İngiltere",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Rusya",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Almanya",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Fransa",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Avusturya-Macaristan",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 5,
+    "stem": "Aşağıdakilerden hangisi Milli Mücadele'ye destek veren cemiyetlerden biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Trabzon ve Havalisi Adem-i Merkeziyet Cemiyeti",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Kilikyalılar Cemiyeti",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "İzmir Müdafaa-i Hukuk-ı Milliye Cemiyeti",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Gizli Karakol Cemiyeti",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Mim Mim Grubu",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 6,
+    "stem": "ABD Başkanı Wilson tarafından savunulan ilkeler içinde “ulusların kendi kaderini tayin etme” hakkı olarak tanımlanabilecek politik kavram aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Plebisit",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Referandum",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ortak cephe",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Self determinasyon",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "İnsani diplomasi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 7,
+    "stem": "I. Mondros Ateşkes Antlaşması’nın imzalandığı sırada işgale uğramış olan Türk ve Müslümanların çoğunlukta bulunduğu topraklar Türk vatanının ayrılmaz bir parçasıdır. II. Milli ve ekonomik gelişmemizi engelleyecek siyasi, mali ve adli sınırlamalar kabul edilemez. Yukarıdaki ifadeler aşağıdakilerin hangisinde dile getirilmiştir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Amasya Tamimi’nde",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Misak-ı Milli’de",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Havza Genelgesi’nde",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Sivas Kongresi’nde",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Erzurum Kongresi’nde",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 8,
+    "stem": "Aşağıdakilerden hangisi Bogos Nubar Paşa ile Aharonyan'ın 26 Şubat 1919’da Paris Barış Konferansı’na verdikleri muhtıra ile Türkiye’den toprak talep ettikleri yerle rden biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ermenistan’a liman teşkil etmesi amacıyla Trabzon’un bir kısmı",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Trakya'da Edirne ve Kırklareli",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Van, Bitlis, Diyarbakır, Elazığ, Sivas ve Erzurum’un oluşturduğu doğudaki altı Türk vilayeti",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Çukurova'da Kozan, Osmaniye ve Adana vilayeti",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Maraş ile Akdeniz'e açılacak bir liman olmak üzere İskenderun",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 9,
+    "stem": "2025 YAZ OKULU - A Kuva-yı Milliye ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Düşmana kalıcı zarar verememişler ancak ilerleyişini durdurmuşlardır.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Tam bir askeri disipline sahip değildirler.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Saltanat yanlısı taraftar toplamak için uğraşmışlardır.",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Bazı gruplar, asilere ve halka karşı keyfi tutum ve davranışlarda bulunmuşlardır.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Düzenli ordu kurulana kadar düşmana karşı mücadele vermişlerdir.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 10,
+    "stem": "İlk kez “Türkiye” adı geçen ve TBMM Hükûmeti’nin imzaladığı ilk siyasi antlaşma olan ------- ile doğu sınırı büyük ölçüde güvence altına alınmıştır. Bu antlaşmayla Ermeniler Türk topraklarındaki taleplerinden vazgeçmiştir. Bu durum Sevr’e de büyük bir darbe vurulmuştur. Yukarıdaki parçada boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ankara Antlaşması",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Moskova Antlaşması",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Kars Antlaşması",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Gümrü Antlaşması",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Lozan Antlaşması",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 11,
+    "stem": "Misak-ı Milli sınırları içinde yer alan Edirne dâhil Doğu Trakya’nın savaşılmadan kazanılmasını sağlayan antlaşma aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Mudanya Mütarekesi",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Mondros Mütarekesi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Paris Barış Konferansı",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Londra Konferansı",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Sevr Barış Antlaşması",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 12,
+    "stem": "I. Dönem Lozan Barış Konferansı 'nda Boğazlar rejimi konusu görüşülürken Boğazların tümüyle Türkiye’nin egemenliğine bırakılması gerektiğini savunan ülke aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "İngiltere",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Fransa",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Sovyet Rusya",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "ABD",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Bulgaristan",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 13,
+    "stem": "Kuva-yı Milliye birliklerinden düzenli orduya geçilmesi görüşü aşağıdaki olayların hangisinden sonra netleşmiştir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Güney Cephesi'nin kurulması",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Çanakkale Savaşları",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Sivas Kongresi",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Gediz Taarruzu",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Mondros Ateşkes Anlaşması",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 14,
+    "stem": "Lozan Barış Konferansı’nın bir hafta gecikmeli toplanmasının nedeni aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "ABD'nin de toplantıya katılma ısrarının kabul oylaması",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Türkiye’nin toplantının Lozan’da olmasına kaşı çıkması",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "İngiltere’de hükümet değişikliği yaşanması",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Yunanistan’ın, Türkiye’nin toplantıya katılmasına karşı çıkması",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "İsviçre halkının toplantıyı protesto eylemleri yapması",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 15,
+    "stem": "Mustafa Kemal Atatürk, Kubilay’ın şehit edilmesini Cumhuriyet’e karşı bir suikast olarak nitelemiş ve orduya yayımladığı başsağlığı mesajında şöyle demiştir. \"Bütün ordunun kahraman genç subayı ve Cumhuriyetin ülkücü öğretmen topluluğunun kıymetli üyesi Kubilay’ın temiz kanı ile Cumhuriyet, canlılığını tazelemiş ve kuvvetlendirmiş olacaktır.\" Buna göre, Asteğmen Kubilay'ın şehit edildiği olay aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Kuleli Vakası",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Çanakkale Olayı",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Menemen Olayı",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "İzmir Suikastı",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Şeyh Sait İsyanı",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 16,
+    "stem": "Aşağıdakilerden hangisi halifeliğin kaldırılma nedenlerinden biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Cumhuriyet’in ilanı sonrası halifeliğin daha güçlü hale gelmiş olması",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "TBMM’nin milletin tek temsilcisi olması",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "TBMM'nin, halkın ve bazı siyasetçilerin hâlen bağlılık gösterdiği halifelik makamı ile bir otorite paylaşımını reddetmesi",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Devlet başkanı olarak cumhurbaşkanı ile halifenin birlikte bulunmaması gerekliliği",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Öngörülen çağdaş reformların eski bir müessese ile bir arada yürümesinin mümkün görülmemesi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 17,
+    "stem": "2025 YAZ OKULU - A 1923-1932 Türk-Yunan ilişkilerinde Milletler Cemiyeti'nin tavsiyesi ile La H aye Daimi Adalet Divanı'na götürül en konu aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Kıta sahanlığı meselesi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Fır hattı meselesi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Trakya sınırı meselesi",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Düzensiz göçmenler meselesi",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Etabli (yerleşmiş) meselesi",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 18,
+    "stem": "Türkiye'nin \"Küçük Ağrı\" krizi olarak bilinen sorunu yaşa dığı ülke aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Azerbaycan",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Sovyet Rusya",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ermenistan",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "İran",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Gürcistan",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 19,
+    "stem": "Musul meselesi ile ilgili Milletler Cemiyeti tarafından 15 Ekim 1924'te oluşturulan ve içinde Macar eski Başbakanı Kont Teleki, Belçikalı Albay Paulis ve İsveçli Wirsen'in yer aldığı komisyon aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Irak Komisyonu",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Uzlaştırma Komisyonu",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "İkili Komisyon",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Dörtlü Komisyon",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Üçlü Komisyon",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 20,
+    "stem": "Aşağıdakilerden hangisi Mustafa Kemal Paşa tarafından açıklanan \"Dokuz Umde \"nin içeriğinde yer almaz?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Aşar vergisinin olduğu gibi korunup devletin gelirinin artırılması",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Ülkedeki güven ve asayişin ulusun istek ve gereksinimlerine uygun olarak sağlanması",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "İlköğretimde, öğretimin birleştirilmesi ve bütün okulların çağdaş temellere oturtulması",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Egemenliğin kayıtsız şartsız ulusa ait olması",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Ulusun tek ve gerçek temsilcisinin Türkiye Büyük Millet Meclisi olması",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   }
+  ]
+ },
+ {
   "exam_id": "20242025-guz-final-a",
   "year": "2024-2025",
   "term": "guz",
@@ -21756,6 +24984,678 @@
   "corrections": null
  },
  {
+  "exam_id": "20232024-yaz-a",
+  "year": "2023-2024",
+  "term": "yaz",
+  "group": "A",
+  "file": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Çıkmış Sınav Soruları (2).pdf",
+  "exam": "yaz",
+  "answer_key": {
+   "1": "A",
+   "2": "A",
+   "3": "B",
+   "4": "D",
+   "5": "E",
+   "6": "B",
+   "7": "B",
+   "8": "D",
+   "9": "E",
+   "10": "C",
+   "11": "C",
+   "12": "A",
+   "13": "C",
+   "14": "E",
+   "15": "A",
+   "16": "E",
+   "17": "C",
+   "18": "D",
+   "19": "D",
+   "20": "B"
+  },
+  "questions": [
+   {
+    "n": 1,
+    "stem": "Türk-İtalyan (Trablusgarp) Savaşı ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Rodos ve On İki Ada Osmanlı egemenliğinde kalmıştır.",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Binbaşı Enver Bey ve Kolağası Mustafa Kemal Bey gibi gönüllü subaylar yer almıştır.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Savaşın sonunda İtalyanlarla Uşi Antlaşma imzalanmıştır.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "İtalya, Libya’daki İtalyan halka kötü davranıldığı gerekçesiyle Osmanlı Devleti’ne savaş açmıştır.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Osmanlı Devleti Kuzey Afrika’daki varlığını tümüyle kaybetmiştir.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 2,
+    "stem": "Aşağıdakilerden hangisi 31 Mart Vakası'nın nedenlerinden biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ordunun siyaset dışında kalma çabaları",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Subaylar arasında yaşanan alaylı-mektepli çatışması ve alaylıların tasfiye edilmeleri",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Bürokraside geniş çaplı bir tasfiyeye gidilerek İttihatçıların kendi kadrolarını iş başına getirmeleri",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "II. Abdülhamit döneminde kadroların eski imtiyaz ve itibarını kaybetmeleri",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "İttihatçıların kozmopolit yapıları, masonluk suçlamaları ve dinî geleneğe karşı tavırlarından duyulan rahatsızlıklar",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 3,
+    "stem": "Osmanlı Devleti'nde \"dokunulmaz sultan \" imgesini yı kan olay aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Viyana bozgunu",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "II. Osman'ın katledilmesi",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Tımarlı sipahilerin kaldırılması",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Navarin yenilgisi",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Yeniçeri Ocağı'nın kaldırılması",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 4,
+    "stem": "Aşağıdakilerden hangisi Çarlık Rusya'sının Osmanlı Devleti'ne yönelik politikalarından biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "“Hasta Adam” olarak nitelendirdiği Osmanlı Devleti’nin mirasını paylaşma konusunda Avrupalı devletlere önerilerde bulunması",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Berlin Antlaşması’nda (1878), Ermeni sorununu uluslararası bir sorun olarak gündeme getirmesi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Etnik ve dinî açıdan bağı bulunan Balkanlı Slav-Ortodoks milletlerini Osmanlı Devleti’ne karşı ayaklandırması",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Osmanlı Devleti ile birlikte hareket ederek Karadeniz'in güvenliği ni sağlamaya çalışması",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Boğazları ele geçirme ve sıcak denizlere inme politika sını gerçekleştirmek için Karadeniz’de egemenlik kurmaya çalışması",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 5,
+    "stem": "Aşağıdakilerden hangisi Mustafa Kemal Paşa’nın yaveri Cevat Abbas Bey’in kaleme aldığı ve 21-22 Haziran 1919’da kamuoyu ile paylaşılan Amasya Genelgesi'n de yar alan maddelerden biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Vatanın bütünlüğü, milletin bağımsızlığı tehlikededir.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Milletin bağımsızlığını, yine milletin azim ve kararı kurtaracaktır.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "İstanbul Hükûmeti üzerine aldığı sorumluluğun gereğini yerine getirememektedir.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Anadolu’nun her bakımdan en güvenli yeri olan Sivas’ta hemen millî bir kongrenin toplanması kararlaştırılmıştır.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Milli cemiyetler tek bir çatı altında birleştirilecektir.",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 6,
+    "stem": "Mustafa Kemal Paşa, İstanbul’un işgalinden hemen sonra Ankara’da yeni meclis için harekete geçmiştir. 19 Mart 1920 tarihinde valiliklere, bağımsız sancaklara, kolordu komutanlarına bir genelge göndermiştir. Mustafa Kemal Paşa tebligata dair yazmış olduğu ilk müsveddelerde \"-------\" tabirini kullanmıştır. Yukarıdaki parçada boş bırakılan yer i aşağıdakilerden hangisi doğru şekilde tamamlar?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Meclis-i Müşerref",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Meclis-i Müessesan",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Meclis-i Ekber",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Meclis-i Muteber",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Meclis-i Millet",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 7,
+    "stem": "2024 YAZ OKULU - A Mustafa Kemal Paş a'nın, Başkomutanlık görevine başladıktan iki gün so nra yasanın kendisine verdiği yetkiyi kullanarak Milli Mücadeleye mali destek sağlamak için 7-8 Ağustos 1921'de yayımladığı emirler aşağıdakilerden hangisidir",
+    "options": [
+     {
+      "key": "A",
+      "text": "Vergi Tahsil Emirleri",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Tekalif-i Milliye Emirleri",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Özel Vergiler Emirleri",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Duyun-u Umumiye Emirleri",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Duhuliye Resmi Emirleri",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 8,
+    "stem": "15 Mayıs 1919’da İzmir’in işgali üzerine, olayı kınamak ve direnişi yaymak amacıyla Türk Ocağı ve Karakol Cemiyeti tarafından düzenlenen mitinglere ne ad verilir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Alsancak Mitingleri",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Bornova Mitingleri",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Topkapı Mitingleri",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Sultanahmet Mitingleri",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Kadıköy Mitingleri",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 9,
+    "stem": "“Bu antlaşma, Türk ulusuna karşı, yüzyıllardan beri hazırlanmış ve Sevr Antlaşmas ı'yla tamamlandığı sanılmış büyük bir suikastın çöküşünü anlatan bir belgedir.” Türkiye Cumhuriyeti'nin kurucusu Gazi Mustafa Kemal Atatürk'ün yukarıdaki sözleri ile önemini vurguladığı antlaşma aşağıdakilerin hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Montrö Sözleşmesi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Mudanya Mütarekesi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Mondros Mütarekesi",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Moskova Antlaşması",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Lozan Barış Antlaşması",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 10,
+    "stem": "Yunan ordusunun Uşak grubuyla Afyon yönünde, Bursa grubuyla da Eskişehir yönünde ileri harekâta başlamasına neden olan gelişme aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Düzenli ordunun kurulması",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Demirci Efe'nin düzenli orduya katılma yı reddetmesi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Çerkez Ethem İsyanı'nın patlak vermesi",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Bölgedeki azınlıkların Yunanlılarla işbirliği yapması",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Kuvayı İnzibatiye'nin bölgedeki faaliyetleri ni artırması",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 11,
+    "stem": "Lozan Barış Görüşmeleri'nin 4 Şubat -23 Nisan 1923 tarihleri arasında kesintiye uğramasına neden olan iki konu aşağıdakilerin hangisinde birlikte ve doğru olarak verilmiştir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ermeni yurdu-Irak Sınırı",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Suriye sınırı- Kapitülasyonlar",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Osmanlı Borçları-Kapitülasyonlar",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Kapitülasyonlar-Etabli sorunu",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Osmanlı Borçları-Yabancı kurumlar",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 12,
+    "stem": " Düzenli ordu ilk sınavında başarılı olmuş ve ordu kişiliğini kazanmıştır.  Düzenli ordu-Kuvayı Milliye tartışması son bulmuştur.  Çerkez Ethem olayı tamamen halledilmiştir.  TBMM bu zaferin kendisine kazandırdığı itibarla yeni bir anayasa yapmıştır. Yukarıda verilen sonuçlar Kurtuluş Savaşı'nın hangi muharebesine aittir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "I. İnönü Muharebesi",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "II. İnönü Muharebesi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Sakarya Muharebesi",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Dumlupınar Muharebesi",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Başkomutanlık Muharebesi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 13,
+    "stem": "2024 YAZ OKULU - A İlk kez “Türkiye” adı ge çen ve doğu sınırını büyük ölçüde güvence altına al an TBMM Hükûmeti’nin imzaladığı ilk siyasi antlaşma aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Paris Antlaşması",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Lozan Antlaşması",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Gümrü Antlaşması",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Ankara Antlaşması",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Kars Antlaşması",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 14,
+    "stem": "Türkiye’nin Boğazlar üzerindeki tam egemenliğini sağlayan antlaşma/sözleşme aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Hünkâr İskelesi Antlaşması",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Aynalı Kavak Sözleşmesi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Lozan Barış Antlaşması",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Balta Limanı Antlaşması",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Montrö Boğazlar Sözleşmesi",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 15,
+    "stem": "Aşağıdakilerden hangisi Atatürk döneminde (1923-1938) Türk dış politikasında uygulanan ilkelerden biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Himayecilik",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Gerçekçilik",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Akılcılık",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Bağımsızlık",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Barışçılık",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 16,
+    "stem": "Misak-ı Milli belgesinde de sözü edilen, Lozan Barış Konferansı’nda çözüme kavuşturulamayan ve Cumhuriyetin ilanından sonra Türk-İngiliz ilişkilerini savaşın eşiğine getirecek boyutlara ulaş an sorun aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Boğazlar meselesi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Türk-Yunan sınırı meselesi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Türkiye-Suriye sınır meselesi",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Osmanlı borçları meselesi",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Musul meselesi",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 17,
+    "stem": "Aşağıdakilerden hangisi saltanatın kaldırılmasının nedenlerinden biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Kurtuluş Savaşı’nı TBMM’nin kazanmasına rağmen Lozan Barış Konferansı’na İstanbul Hükümeti’nin de davet edilmesi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "16 Mart 1920 tarihinde İstanbul’un işgal edilmesi ile zaten Osmanlı İmparatorluğu’nun son bulmuş olması",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Saltanat sisteminin millî egemenlik sistemi içine alınması",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "İstanbul Hükümeti’nin ve Padişahın Milli Mücadeleye karşı olması",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Ülke yönetiminde iki ayrı hükûmet bulunmasının mümkün olmaması",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 18,
+    "stem": "Halk Fırkası'nın (Partisi'nin) örgütsel temeli ni oluşturan cemiyet aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Cemiyet-i İnkılâbiye",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Darüşşafaka Cemiyeti",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Türk Ocakları",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Anadolu ve Rumeli Müdafaa-ı Hukuk Cemiyeti",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Türk Maarif Cemiyeti",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 19,
+    "stem": "1927 yılından itibaren, 23 Nisan’ı çocuk bayramı olarak kabul edip kutlayan cemiyet aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Müdafaa-i Hukuk Cemiyeti",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Hilal-i Ahmer Cemiyeti",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Donanma Cemiyeti",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Himaye-i Etfal Cemiyeti",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Gazeteciler Cemiyeti",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 20,
+    "stem": "Aşağıdakilerden hangisi 1932-1938 yılları arasında Türk dış politikasında yaşanan siyasi gelişmelerden biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Milletler Cemiyetine üye olunması",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "NATO’ya üye olunması",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Balkan Antantı’nın imzalanması",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Sadabat Paktı’nın imzalanması",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Montrö Sözleşmesi’nin imzalanması",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   }
+  ]
+ },
+ {
   "exam_id": "20232024-guz-final-a",
   "year": "2023-2024",
   "term": "guz",
@@ -25611,6 +29511,678 @@
    }
   ],
   "corrections": null
+ },
+ {
+  "exam_id": "20222023-yaz-a",
+  "year": "2022-2023",
+  "term": "yaz",
+  "group": "A",
+  "file": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Çıkmış Sınav Soruları (1).pdf",
+  "exam": "yaz",
+  "answer_key": {
+   "1": "C",
+   "2": "E",
+   "3": "D",
+   "4": "C",
+   "5": "A",
+   "6": "B",
+   "7": "E",
+   "8": "D",
+   "9": "B",
+   "10": "A",
+   "11": "C",
+   "12": "A",
+   "13": "D",
+   "14": "B",
+   "15": "C",
+   "16": "D",
+   "17": "E",
+   "18": "A",
+   "19": "B",
+   "20": "E"
+  },
+  "questions": [
+   {
+    "n": 1,
+    "stem": "Lozan Barış Konferansı’na gözlemci olarak katılan ülke aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Yugoslavya",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Türkiye",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Amerika Birleşik Devletleri",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Yunanistan",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Romanya",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 2,
+    "stem": "Aşağıdakilerden hangisi Ankara'nın Türkiye Cumhuriyeti'nin başkenti olarak seçilmesindeki en önemli etkenlerden biridir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Her yere aynı mesafede olması",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Yer altı kaynaklarının zengin olması",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Tarıma elverişli arazilerin çok olması",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Sanayi açıdan gelişmiş olması",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Jeopolitik önemi",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 3,
+    "stem": "Mondros Mütarekesi hükümlerinin en ağır şekilde uygulandığı, İngilizler ve Fransızlar için sadece Osmanlı Devleti'ni kontrol altında tutacak bir yer değil aynı zamanda bütün Anadolu’yu, Güney Rusya’yı ve Kafkasya’yı idare edebilecek eşsiz bir merkez olan şehir aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Bursa",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "İzmir",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ankara",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "İstanbul",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Trabzon",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 4,
+    "stem": " Millî Mücadele’nin askerî safhası nın başarı ile sonuçlandırılması  Mondros Mütarekesi'nin yok sayılması  15 Mayıs 1919’da Yunan ordusunun İzmir’i işgali ile başlayan Türk-Yunan çatışmasına son verilmesi  Misak-ı Millî sınırları içerisinde yer alan Edirne dâhil Doğu Trakya 'nın savaş yapılmadan ve Yunan kuvvetlerince tahrip edilmeden kurtarılması Milli Mücadele'de yukarıdaki kazanımlar aşağıdakilerin hangisi ile sağlanmıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Paris Antlaşması",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Moskova Antlaşması",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Mudanya Mütarekesi",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "İstanbul Antlaşması",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Sevr Antlaşması",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 5,
+    "stem": "Aşağıdakilerden hangisi I. TBMM’nin özelliklerinden biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "İstanbul Hükümeti ile koordineli çalışması",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Olağanüstü şartlarda kurulmuş olması",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Meclis hükümeti sistemini benimsemesi",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Milletvekillerinin çoğunluğunun yükseköğrenim görmüş olması",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Meclisin sürekliliği esasını benimsemesi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 6,
+    "stem": "Türkiye'nin kendi gücüne dayanarak Boğazlarda kendi savunmasını yapabilme hakkını elde ettiği ve Boğazlar üzerinde tam bir hakimiyet sağladığı antlaşma aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Hünkar İskelesi Antlaşması",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Montrö (Montreux) Boğazlar Sözleşmesi",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Mudanya Antlşaması",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Lozan Barış Antlaşması",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Ayanalı Kavak Sözleşmesi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 7,
+    "stem": "24 Ekim 1923’te kabul edilen bir kanunla, “Hâkimiyet-i Milliye Bayramı” olarak kutlanması kanunlaştırılan olay aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Halifeliğin kaldırılması",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "İzmir’in kurtarılması",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "TBMM’nin açılması",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Cumhuriyetin ilanı",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Saltanatın kaldırılması",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 8,
+    "stem": " Meclisten cepheye bir heyet gönderilmesi  Ankara’nın savunulması için gerekli tedbirlerin hemen alınmaya başlanması  Evrak ve ağırlıkların Kayseri’ye taşınması için Meclise yetki verilmesi  Meclisin çalışmalarına ara vermeden çalışmalarına devam etmesi TBMM'nin yukarıdaki kararları alınmasına neden olan ve Türk ordusunun daha fazla kayıp vermemek için Sakarya Nehri'nin doğusuna çekilmesini zorunlu kılan muharebe aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Aslıhanlar Muharebesi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Dumlupınar Muharebesi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "I. İnönü Muharebesi",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Kütahya-Eskişehir Muharebesi",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Başkomutanlık Meydan Muharebesi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 9,
+    "stem": "2023 YAZ OKULU - A Atatürk'ün savaşı milletlerin hayatı tehlikeye girdiğinde “en son çare” olarak görmesi dış politika ilkelerinden hangisine işaret eder?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Millilik",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Barışçılık",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Akılcılık",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Gerçeklik",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Bağımsızlık",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 10,
+    "stem": "I. Dünya Savaşı'nı sona erdirerek Osmanlı Devleti'nin işgalinin zeminini hazırlayan antlaşma aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Mondros Mütarekesi",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Mudanya Mütarekesi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Locarno Antlaşması",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "İstanbul Antlaşması",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Londra Antlaşmaso",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 11,
+    "stem": "1916 yılında İngiliz-Fransız ve Ruslar arasındaki paylaşımı kabul etmesi karşılığında İtalya'ya Mersin hariç Antalya, Konya, Aydın ve İzmir'in verilmesini öngören fakat Rusya'daki yeni yönetim tarafından onalanmadığı için yürürlüğe giremeyen gizli paylaşım planı aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "İstanbul Antlaşması",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Balfour Deklerasyonu",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "St. Jean de Maurienne Antlaşması",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Londra Sözleşmesi",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Sykes-Picot Antlaşması",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 12,
+    "stem": "Aşağıdakilerden hangisi Osmanlı Devleti'ni kurtarma çareleri arayan Türk aydınları ve devlet adamları tarafından ortaya atılan fikir akımlarından biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Liberalizm",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Türkçülük",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "İslamcılık",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Batıcılık",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Osmanlıcılık",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 13,
+    "stem": "\"Dilde, fikirde, işte birlik\" sözünün s öyleyen Osmanlı aydını aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ziya Gökalp",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Mehmet Emin Yurdakul",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Yusuf Akçura",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "İsmail Gaspıralı",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Zeki Velidi Togan",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 14,
+    "stem": "Terakkiperver Cumhuriyet Fırkası’nın kapatılmasının nedeni aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Serbest Cumhuriyet Fırkası’nın kurulması",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Şeyh Sait İsyanı",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "İzmir suikastı",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Menemen Olayı",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Parti programlarına uygun hareket edilmemesi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 15,
+    "stem": "Mustafa Kemal Paşa’nın “Hattı müdafaa yoktur, sathı müdafaa vardır. O satıh bütün vatandır.” emrini verdiği muharebe aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "II. İnönü Muharebesi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Kütahya-Eskişehir Muharebesi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Sakarya Meydan Muharebesi",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "I. İnönü Muharebesi",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Dumlupınar Muharebesi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 16,
+    "stem": "1923-1932 Türkiye-Sovyet Rusya ilişkileriyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Türkiye'nin Lozan sonrası Osmanlı'dan kalan borçlar konusunda Batılı devletlerle yaptığı antlaşmalar örnek oluşturur kaygısıyla Sovyet Rusya tarafın hoş karşılanmamıştır.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "İki ülkenin de Milletler Cemiyetine üye olmaması fakat Türkiye'nin cemiyete üye olmaya çalışması Sovyet Rusya'nın tepkisine neden olmuştur.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Almanya'nın Sovyet Rusya'dan uzaklaşması, Sovyet Rusya'yı Türkiye'ye yaklaştırmıştır.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "1928'den sonra savaşı yasaklayan Kellog-Briand Paktı'nı Sovyet Rusya'nın imzalamasına karşılık Türkiye'nin imza atmaması iki ülke arasındaki ilişkileri koparmışıtr.",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "İki ülke arasında 17 Aralık 1925’te “Türk-Sovyet Tarafsızlık ve Saldırmazlık Antlaşması” imzalamıştır.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 17,
+    "stem": "2023 YAZ OKULU - A Kuva-yı Milliye’nin oluşturulması fikri hangi olay sırasında gerçekleşmiştir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Fransızların Maraş’ı işgali",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "İtilaf Devletleri'nin İstanbul’u işgali",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Erzurum Kongresi'nin toplanması",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Mondros Mütarekesi'nin imzalanması",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Yunanlıların İzmir’i işgali",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 18,
+    "stem": "Aşağıdakilerden hangisi I. Dünya Savaşı'nın nedenlerinden biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Osmanlı Devleti 'nin toprak bütünlüğünün korunması isteği ve projesi",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Ülkelerin e konomik yayılma ve sömürge edinme isteği",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Avrupa’daki Alman-Fransız anlaşmazlığı",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Hızlı bir şekilde yayılan milliyetçilik fikirleri",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Balkanlardaki Avusturya-Rusya rekabeti",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 19,
+    "stem": "Aşağıdakilerden hangisi 10 Ağustos 1920’de imzalanan Sevr Antlaşması ile Osmanlı Devleti'ne yüklenen yükümlülüklerden biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Doğu Anadolu’da bağımsız bir Ermenistan devleti kurul acak ve Osmanlı Devleti tarafından tanınacaktır.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Azınlıklar Türklerle beraber eğitim alacak kendi okullarını açamayacaklardır.",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Osmanlı Devleti, geçerli neden olmaksızın hiçbir milletin bilim adamının arkeolojik kazı yapmasına engel olmayacaktır.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Azınlıkların hakları gözetildiği sürece İstanbul Türlerde kalacak aksi durumda geri alınacaktır.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Suriye, Irak ve Türkiye arasında özerk bir Kürt devleti kurul acak ve bu devlet Milletler Cemiyetinin onayı ile bağımsızlığını elde edebilecektir.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 20,
+    "stem": "Aşağıdakilerden hangisi Lozan Konferansı'na katılacak heyete taviz verilmemesi için talimat verilen konulardan biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Azınlıklar",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Adalar",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Kapitülasyonlar",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Düyun-u Umumiye",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Osmanlı Bankası",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   }
+  ]
  },
  {
   "exam_id": "20222023-guz-final-b",
@@ -32687,6 +37259,678 @@
    }
   ],
   "corrections": null
+ },
+ {
+  "exam_id": "20212022-yaz-a",
+  "year": "2021-2022",
+  "term": "yaz",
+  "group": "A",
+  "file": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Çıkmış Sınav Soruları.pdf",
+  "exam": "yaz",
+  "answer_key": {
+   "1": "D",
+   "2": "E",
+   "3": "C",
+   "4": "B",
+   "5": "A",
+   "6": "E",
+   "7": "B",
+   "8": "D",
+   "9": "C",
+   "10": "B",
+   "11": "E",
+   "12": "D",
+   "13": "A",
+   "14": "B",
+   "15": "A",
+   "16": "C",
+   "17": "A",
+   "18": "D",
+   "19": "E",
+   "20": "C"
+  },
+  "questions": [
+   {
+    "n": 1,
+    "stem": "I. Ali Fuat (Cebesoy) Paşa'nın Moskova elçiliğine tayin edilmesi II. Batı Cephesi'nin iki bölgeye ayrılması III. Düzenli orduya geçişi hızlandırması Yukarıda verilenler aşağıdaki olayların hangisi sonucunda yaşanmıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Sakarya Muharebesi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "İkinci İnönü Muharebesi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Birinci İnönü Muharebesi",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Gediz Taarruzu",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Eskişehir-Kütahya Muharebesi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 2,
+    "stem": "Aşağıdakilerden hangisi Lozan Barış Konferansı'nda sadece ticaret sözleşmelerine katılan devletlerden biridir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Bulgaristan",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "İngiltere",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Sovyet Rusya",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Fransa",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Belçika",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 3,
+    "stem": "II. Meşrutiyet’in ilan edilmesinde en büyük role sahip cemiyet aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Yeni Osmanlılar Cemiyeti",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Fedakaran-ı Millet Cemiyeti",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "İttihat ve Terakki Cemiyeti",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Fedailer Cemiyeti",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "İttihad-ı Anasır Cemiyeti",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 4,
+    "stem": "Hacı Bayram Camii’nde Cuma namazı kılındıktan sonra toplanan kalabalık ile Mustafa Kemal Paşa ve beraberindekiler ellerinde sancaklarla binanın önüne gelmiş ve kapı önünde dualar okunup kurbanlar kesilmiştir. Yapılan merasim sonrasında İstanbul’dan çeşitli yollarla Ankara'ya gelebilen milletvekillerinin de katılımı ile en yaşlı üye olan Sinop milletvekili Mehmet Şerif Bey’in konuşması ile açılış yapılmıştır. Yukarıdaki parçada anlatılanlar aşağıdaki olayların hangisi ile ilgilidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Mudanya Mütarekesi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "TBMM'nin açılışı",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Mondros Mütarekesi",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Lozan Antlaşması",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Cumhuriyetin ilanı",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 5,
+    "stem": "Osmanlı Devleti’nin 1 Kasım 1831’de Türkçe olarak yayın hayatına başlayan ilk resmi gazetesi aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Takvim-i Vekâyi",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Tasvir-i Efkâr",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Tercüman-ı Ahvâl",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Ceride-i Havadis",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Vakayi-i Giridiye",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 6,
+    "stem": "Terakkiperver Cumhuriyet Fırkası’nın kapatılmasının nedeni aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "İzmir suikastı",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Serbest Cumhuriyet Fırkası’nın kurulması",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Menemen Olayı",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Parti programlarına uygun hareket edilmemesi",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Şeyh Sait İsyanı",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 7,
+    "stem": "Misak-ı Milli belgesinde de sözü edilen, Lozan Barış Konferansı’nda çözüme kavuşturulamayan ve Cumhuriyetin ilanından sonra Türk-İngiliz ilişkilerini savaşın eşiğine getirecek boyutlara ulaş an sorun aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Türk-Yunan sınırı meselesi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Musul meselesi",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Boğazlar meselesi",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Osmanlı borçları meseslesi",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Türkiye-Suriye sınır meselesi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 8,
+    "stem": "Atatürk'ün savaşı milletlerin hayatı tehlikeye girdiğinde “en son çare” olarak görmesi dış politika ilkelerinden hangisine işaret eder?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Millilik",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Akılcılık",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Bağımsızlık",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Barışçılık",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Gerçeklik",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 9,
+    "stem": "2022 YAZ OKULU - A I. Mondros Ateşkes Antlaşması’nın imzalandığı sırada işgale uğramış olan Türk ve Müslümanların çoğunlukta bulunduğu topraklar Türk vatanının ayrılmaz bir parçasıdır. II. Milli ve ekonomik gelişmemizi engelleyecek siyasi, mali ve adli sınırlamalar kabul edilemez. Yukarıdaki ifadeler aşağıdakilerin hangisinde dile getirilmiştir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Havza Genelgesi’nde",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Amasya Tamimi’nde",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Misak-ı Milli’de",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Sivas Kongresi’nde",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Erzurum Kongresi’nde",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 10,
+    "stem": "Kuvayı Milliye ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Bazı gruplar, asilere ve halka karşı keyfi tutum ve davranışlarda bulunmuşlardır.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Saltanat yanlısı taraftar toplamak için uğraşmışlardır.",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Tam bir askeri disipline sahip değildirler.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Düzenli ordu kurulana kadar düşmana karşı mücadele vermişlerdir.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Düşmana kalıcı zarar verememişler ancak ilerleyişini durdurmuşlardır.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 11,
+    "stem": "TBMM Hükûmeti'nin İtilaf Devletleri'nce resmen tanınmasını sağlayan -------, Türk Kurtuluş Savaşı’nın zaferle sonuçlandığını gösteren ilk diplomatik ve siyasi belge olması açısından fevkâlede önemlidir. Yukarıdaki parçada boş bırakılan yer i aşağıdakilerden hangisi doğru şekilde tamamlar?",
+    "options": [
+     {
+      "key": "A",
+      "text": "İstanbul Antlaşması",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Sevr Antlaşması",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Montrö Sözleşmesi",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Mondros Mütarekesi",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Mudanya Mütarekesi",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 12,
+    "stem": "Aşağıdakilerden hangisi Atatürk döneminde (1923-1938) Türk dış politikasında uygulanan ilkelerden biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Akılcılık",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Gerçekçilik",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Barışçılık",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Himayecilik",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Bağımsızlık",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 13,
+    "stem": "I. Dünya Savaşı sonunda ABD’nin, barışı temin edebilmek için, her iki tarafın da çıkarlarının korunduğu iddiasıyla 14 madde halinde açıkladığı belge aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Wilson İlkeleri",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Monroe Dokrini",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Marshall Planı",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Balfour Deklarasyonu",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Truman Dokrini",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 14,
+    "stem": "Aşağıdakilerden hangisi cumhuriyetin ilanı nedeniyle 1921 Anayasası'nda yapılacak değişikliklerle ilgili verilen önergede yer almaz?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Hâkimiyet kayıtsız şartsız milletindir. İdare şekli, halkın kendi kaderini kendisinin tayin edeceği temeline dayanır.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Başbakan, Cumhurbaşkanı tarafından Meclis dışından bürokratlar arasından seçilir.",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Türkiye Devleti TBMM tarafından yönetilir.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Türkiye Cumhurbaşkanı, TBMM genel kurulunca kendi üyeleri arasından seçilir. Türkiye Cumhurbaşkanı devletin de başkanıdır. Gerektiğinde Meclise ve Bakanlar Kuruluna başkanlık eder.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Devletin hükûmet şekli cumhuriyettir.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 15,
+    "stem": "Aşağıdakilerin hangisinde Mustafa Kemal Paşa ve arkadaşları tarafından ilk defa İstiklal Savaşı’nın gerekçesi, yöntemi, amacı açıklanmış ve Türk ulusu milli mücadeleye davet edilmiştir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Amasya Genelgesi’nde",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Havza Genelgesi’nde",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Sivas Kongresi’nde",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Erzurum Kongresi’nde",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Balıkesir Kongresi’nde",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 16,
+    "stem": "Mustafa Kemal Paşa'nın 1 Nisan 1923 tarihinde TBMM'de seçim kararı al ındıktan sonra 8 Nisan'da Müdafaa-i Hukuk Grubu'na açıkladığı ilkelere ne ad verilir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Misak-ı Maarif",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Seçim Beyannamesi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Milli Umdeler Beyannamesi",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Müdafaa-i Hukuk Beyannamesi",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Misak-ı İktisadi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 17,
+    "stem": "2022 YAZ OKULU - A Osmanlı Devleti'nde \"dokunulmaz sultan \" imgesini yı kan olay aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "II. Osman'ın katledilmesi",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Yeniçeri Ocağı'nın kaldırılması",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Navarin yenilgisi",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Viyana bozgunu",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Tımarlı sipahilerin kaldırılması",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 18,
+    "stem": "Lozan görüşmeleri sırasında İngiltere baş delegesi Lord Curzon’un sık sık Mondros’u hatırlatması üzerine “Ben buraya Mondros’tan değil, Mudanya’dan geldim.” cevabını veren Türk delegesi aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Zekai (Apaydın) Bey",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Celal (Bayar) Bey",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ruşen Eşref (Ünaydın) Bey",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "İsmet (İnönü) Paşa",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Rıza Nur Bey",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 19,
+    "stem": "Mustafa Kemal Paşa 'nın İstanbul Hükümeti tarafından 9. Ordu Müfettişliğine atanmasının nedeni aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Maraş, Adana ve Antep'teki mücadeleleri yönetmek",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Bölgesel direnişi hızlandırmak",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "İşgalleri mitinglerle protesto etmek",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Kuvayı Milliyeyi teşkilatlandırmak",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Görev sahasında kalan Türklerle Rumlar arasındaki çatışmaları sona erdirmek",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 20,
+    "stem": "Türk İstiklal Harbi tarihine “ Subay Muharebesi” şeklinde geçen muharebe aşağıdakilerden hangisidir ?",
+    "options": [
+     {
+      "key": "A",
+      "text": "İkinci İnönü Muharebesi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Birinci İnönü Muharebesi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Sakarya Meydan Muharebesi",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Başkomutanlık Meydan Muharebesi",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Büyük Taarruz",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   }
+  ]
  },
  {
   "exam_id": "20212022-guz-final-b",

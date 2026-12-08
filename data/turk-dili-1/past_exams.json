@@ -7968,6 +7968,2674 @@
   ]
  },
  {
+  "exam_id": "20252026-yaz-d",
+  "year": "2025-2026",
+  "term": "yaz",
+  "group": "D",
+  "file": "TÜRK DİLİ I - Çıkmış Sınav Soruları (5).pdf",
+  "exam": "yaz",
+  "answer_key": {
+   "1": "A",
+   "2": "D",
+   "3": "A",
+   "4": "C",
+   "5": "C",
+   "6": "D",
+   "7": "A",
+   "8": "E",
+   "9": "D",
+   "10": "C",
+   "11": "A",
+   "12": "B",
+   "13": "D",
+   "14": "E",
+   "15": "E",
+   "16": "B",
+   "17": "C",
+   "18": "B",
+   "19": "B",
+   "20": "E"
+  },
+  "questions": [
+   {
+    "n": 1,
+    "stem": "Aşağıdakilerden hangisi Eski Türkçe dönemine ait eserlerden biridir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Orhun Yazıtları",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Hüsrev ü Şirin",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Atabetü’l -Hakâyık",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Mukaddimetü’l-Edeb",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Dîvânü Lügâti’t-Türk",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 2,
+    "stem": "Aşağıdakilerin hangisinde izole diller birlikte ve doğru olarak verilmiştir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Norveççe - Farsça",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "İngilizce - İspanyolca",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Tatarca - Rusça",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Arnavutça - Gilyak",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "İbranice - Arapça",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 3,
+    "stem": "Tanzimat döneminde Şemsettin Sami tarafından hazırlanan ve Türkçenin son yıllara kadar ki en iyi sözlüklerinden biri kabul edilen eser a şağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Kamus-ı Türkî",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Kavaid-i Osmaniyye",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Kavaid-i Türkiyye",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Sarf-ı Türkî",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Müyessiretü’l-Ulum",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 4,
+    "stem": "Türkçenin gelişim süreci ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Türkçenin bilinmeyen zamanlarda Doğu ve Batı Türkçesi olarak iki kola ayrıldığı benimsenmiştir.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Yaşayan dünya dilleri arasında en eski yazılı belgelere sahip olan dilin Türkçe olduğu savunulmaktadır.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Türkçenin ilk yazılı izlerine Macarlardan kalan tabletlerde rastlanır.",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Türk dilinin günümüzden 5500 yıl önce müstakil ve iki kollu bir dil olduğu ispatlanmıştır.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Türkçenin ilk yazılı belgesi MS 687-692 yıllarına tarihlenen Çoyr Yazıtı'dır.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 5,
+    "stem": "Dilin ağız, şive, lehçe gibi \"değişke\"lerden oluşmasının nedeni aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Dilin üretim yetisinin sınırsız olması",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Dilde nedensizlik ilkesinin esas olması",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Dilin zamana, coğrafyaya ve toplumsal katmanlara göre değişmesi",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "İlkel dil ve gelişmiş dil ayrımının olmaması",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Dilin ait olduğu toplumun gereksinimlerine cevap verebilecek yeterlikte olması",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 6,
+    "stem": "Aşağıdaki sözcüklerden hangisi kalınlık-incelik uyumuna aykırıdır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "sarı",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "kuru",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "bora",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "tamir",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "bölüm",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 7,
+    "stem": "\"Ağzından çıkanı kulağı işitmemek\" deyiminde aşağıdaki eklerden hangisi yer almaz?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Addan ad yapma eki",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Sıfat-fiil eki",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Eylemden ad yapma eki",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Ayrılma durumu eki",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Olumsuzluk eki",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 8,
+    "stem": "Güneyde(I) deniz kenarında(II) bir yazlık(III) alıp emekliliğin keyfini(IV) çıkartacağım.(V) Yukarıdaki cümlede numaralandırılmış sözcüklerden hangisinin kökü diğerlerinden farklıdır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "I",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "II",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "III",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "IV",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "V",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "stem": "Oğlumu haftaya doktora götüreceğim. Yukarıdaki cümlede bulunan bağımsız biçim birim sayısı aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "1"
+     },
+     {
+      "key": "B",
+      "text": "2"
+     },
+     {
+      "key": "C",
+      "text": "3"
+     },
+     {
+      "key": "D",
+      "text": "4"
+     },
+     {
+      "key": "E",
+      "text": "5"
+     }
+    ],
+    "correct": "D",
+    "n": 9
+   },
+   {
+    "n": 10,
+    "stem": "Aşağıdakilerin hangisinde diş -dudak ünsüzleri birlikte ve doğru olarak verilmiştir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "d - n",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "ç - ş",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "f - v",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "b - m",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "h - ğ",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 11,
+    "stem": "Aşağıdaki cümlelerin hangisinde deyim kullanılmamıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Bakarsan bağ olur, bakmazsan dağ olur.",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Bana caka satmayı bırak da önündeki işi bitir bir an önce.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Son söylediğinle beni can evimden vurdun sen.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Meydanı boş bulan sahtek ârlar hiç vakit kaybetmemişlerdi.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Üstüne alınma hemen, laf olsun diye söylemiştir o.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 12,
+    "stem": "Aşağıdaki cümlelerden hangisi sırasıyla nesne, zarf tümleci ve yüklemden oluşmuştur?",
+    "options": [
+     {
+      "key": "A",
+      "text": "O, yalnız evimin değil; yüreğimin de vazgeçilmeziydi.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Bu ünlü yazarın kitaplarını uzun zamandır okuyamamıştım.",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Senin Ankara’dan Eskişehir’e taşınacağını hiç kimse bilmiyordu sanırım.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Karşımda oturmuş bilmiş bilmiş konuşuyordu.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Onun konuşmalarından her zaman büyük keyif almışımdır.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 13,
+    "stem": "Aşağıdaki cümlelerin hangisinde altı çizili tamlama diğerlerinden farklı türdedir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Şehrin her yerinde taş evler vardı.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Öğrencilere seramik vazolar yapmayı öğretmekten çok keyif alırdı.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Antik dönemden kalma altın heykeller göz kamaştırıyordu.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Mağazada en pahalı ayakkabılar timsah derisi ile yapılan ayakkabılardı.",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Cam dolapların içini annemin en sevdiği kahve takımları süslerdi.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 14,
+    "stem": "Aşağıdaki cümlelerin hangisinde yansıma kaynaklı ikileme kullanılmıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Senin çocukluk arkadaşın deste deste para yatırdı bu bankaya.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Dün bir banka oturup dereden tepeden konuştuk işte.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Biraz acele etsen iyi olacak, böyle salına salına gelirsen yetişemeyiz trene.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Sabah evden çıkmadan önce üst üste sakarlıklar yapıp herkesi telaşlandırdım.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Bütün gece horul horul uyuyup sabah da hiç uyuyamadığından şikâyet etti.",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 15,
+    "stem": "Aşağıdakilerden hangisi Türkçede yeni kavramlara karşılık bulmada başvurulan yollardan biridir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ezgi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Vurgu",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Şive",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Tonlama",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Ekleme",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 16,
+    "stem": "Aşağıdaki cümlelerin hangisinde söyleyiş bozukluğu vardır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "İşten çıktıktan sonra kardeşimle size gelmek istiyoruz.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Bahçede dolaşırkene dökülen yaprakları topladık.",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Elim duvara yapışınca duvarın soğukluğunu hissettim.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Konuşmak yaratılıştan, susmak akıldan gelir.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Ne kadar eski eşya varsa, tavan arasına doldurdu.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 17,
+    "stem": "2026 YAZ OKULU - D D Bir toplumun söz varlığın a bakılarak aşağıdaki bilgilerden hangisine varılamaz?",
+    "options": [
+     {
+      "key": "A",
+      "text": "İnançları",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Hayata bakış tarzı",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ekonomik gücü",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Yaşayışı ve yaşayış şekli",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Maddi ve manevi değerleri",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 18,
+    "stem": "Aşağıdaki sözcüklerden hangisinin yazımı doğrudur?",
+    "options": [
+     {
+      "key": "A",
+      "text": "eksoz",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "yalnız",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "herkez",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "meyva",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "kordela",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 19,
+    "stem": "Türkçenin yabancı dillerden etkilenmesi sonucu çeviri yoluyla ortaya çıkan ve Türkçenin yapısına aykırı olduğu kadar kültürde de yeri bulunmayan ifade türleri yaygınlaşmaktadır. Aşağıdaki cümlelerin hangisinde yukarıda verilen duruma örnek bir kullanım bulunmaktadır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Çoğu kimse, güzel düşünür ama kötü hareket eder.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Kendine iyi bak , deyip yanımızdan hızla uzaklaştı.",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Dümbüllü İsmail, orta oyununun son büyük temsilcisiydi.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Her şey aile ocağından çıkar ve yine ona döner.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Bir süre sonra başımdaki ağrı hafiflemeye başladı.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 20,
+    "stem": "Türkçede sözcüklerin cinsiyeti bulunmamasına karşın Arapçadan Osmanlı Türkçesine geçen sözcüklerde erillik ve dişilliklerin korun duğu, tamlamaların da sözcüklerin cinsiyeti gözetilerek yapıldığı görülmektedir. Aşağıdakilerden hangisi yukarıda verilen etkilenmeye bir örnektir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "memurin",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "şuara",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "devleteyn",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "mürgan",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "hikâye-i garibe",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   }
+  ]
+ },
+ {
+  "exam_id": "20252026-yaz-c",
+  "year": "2025-2026",
+  "term": "yaz",
+  "group": "C",
+  "file": "TÜRK DİLİ I - Çıkmış Sınav Soruları (5).pdf",
+  "exam": "yaz",
+  "answer_key": {
+   "1": "C",
+   "2": "D",
+   "3": "A",
+   "4": "D",
+   "5": "C",
+   "6": "D",
+   "7": "B",
+   "8": "E",
+   "9": "C",
+   "10": "C",
+   "11": "A",
+   "12": "B",
+   "13": "A",
+   "14": "B",
+   "15": "B",
+   "16": "E",
+   "17": "E",
+   "18": "A",
+   "19": "E",
+   "20": "D"
+  },
+  "questions": [
+   {
+    "n": 1,
+    "stem": "Türkçenin gelişim süreci ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Türk dilinin günümüzden 5500 yıl önce müstakil ve iki kollu bir dil olduğu ispatlanmıştır.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Türkçenin ilk yazılı belgesi MS 687-692 yıllarına tarihlenen Çoyr Yazıtı'dır.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Türkçenin ilk yazılı izlerine Macarlardan kalan tabletlerde rastlanır.",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Türkçenin bilinmeyen zamanlarda Doğu ve Batı Türkçesi olarak iki kola ayrıldığı benimsenmiştir.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Yaşayan dünya dilleri arasında en eski yazılı belgelere sahip olan dilin Türkçe olduğu savunulmaktadır.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 2,
+    "stem": "Dilin ağız, şive, lehçe gibi \"değişke\"lerden oluşmasının nedeni aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Dilin ait olduğu toplumun gereksinimlerine cevap verebilecek yeterlikte olması",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Dilde nedensizlik ilkesinin esas olması",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "İlkel dil ve gelişmiş dil ayrımının olmaması",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Dilin zamana, coğrafyaya ve toplumsal katmanlara göre değişmesi",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Dilin üretim yetisinin sınırsız olması",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 3,
+    "stem": "Aşağıdakilerden hangisi Eski Türkçe dönemine ait eserlerden biridir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Orhun Yazıtları",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Hüsrev ü Şirin",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Atabetü’l -Hakâyık",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Mukaddimetü’l-Edeb",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Dîvânü Lügâti’t-Türk",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 4,
+    "stem": "Tanzimat döneminde Şemsettin Sami tarafından hazırlanan ve Türkçenin son yıllara kadar ki en iyi sözlüklerinden biri kabul edilen eser a şağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Sarf-ı Türkî",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Kavaid-i Türkiyye",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Kavaid-i Osmaniyye",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Kamus-ı Türkî",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Müyessiretü’l-Ulum",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 5,
+    "stem": "Aşağıdakilerin hangisinde izole diller birlikte ve doğru olarak verilmiştir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Norveççe - Farsça",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "İngilizce - İspanyolca",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Arnavutça - Gilyak",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Tatarca - Rusça",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "İbranice - Arapça",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "stem": "Oğlumu haftaya doktora götüreceğim. Yukarıdaki cümlede bulunan bağımsız biçim birim sayısı aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "1"
+     },
+     {
+      "key": "B",
+      "text": "2"
+     },
+     {
+      "key": "C",
+      "text": "3"
+     },
+     {
+      "key": "D",
+      "text": "4"
+     },
+     {
+      "key": "E",
+      "text": "5"
+     }
+    ],
+    "correct": "D",
+    "n": 6
+   },
+   {
+    "n": 7,
+    "stem": "Aşağıdakilerin hangisinde diş -dudak ünsüzleri birlikte ve doğru olarak verilmiştir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "ç - ş",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "f - v",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "d - n",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "h - ğ",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "b - m",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 8,
+    "stem": "Güneyde(I) deniz kenarında(II) bir yazlık(III) alıp emekliliğin keyfini(IV) çıkartacağım.(V) Yukarıdaki cümlede numaralandırılmış sözcüklerden hangisinin kökü diğerlerinden farklıdır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "I",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "II",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "III",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "IV",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "V",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 9,
+    "stem": "2026 YAZ OKULU - C C \"Ağzından çıkanı kulağı işitmemek\" deyiminde aşağıdaki eklerden hangisi yer almaz?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Eylemden ad yapma eki",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Olumsuzluk eki",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Addan ad yapma eki",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Sıfat-fiil eki",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Ayrılma durumu eki",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 10,
+    "stem": "Aşağıdaki sözcüklerden hangisi kalınlık-incelik uyumuna aykırıdır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "sarı",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "bölüm",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "tamir",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "kuru",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "bora",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 11,
+    "stem": "Aşağıdaki cümlelerden hangisi sırasıyla nesne, zarf tümleci ve yüklemden oluşmuştur?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Bu ünlü yazarın kitaplarını uzun zamandır okuyamamıştım.",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Senin Ankara’dan Eskişehir’e taşınacağını hiç kimse bilmiyordu sanırım.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Karşımda oturmuş bilmiş bilmiş konuşuyordu.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "O, yalnız evimin değil; yüreğimin de vazgeçilmeziydi.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Onun konuşmalarından her zaman büyük keyif almışımdır.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 12,
+    "stem": "Aşağıdaki cümlelerin hangisinde yansıma kaynaklı ikileme kullanılmıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Senin çocukluk arkadaşın deste deste para yatırdı bu bankaya.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Bütün gece horul horul uyuyup sabah da hiç uyuyamadığından şikâyet etti.",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Sabah evden çıkmadan önce üst üste sakarlıklar yapıp herkesi telaşlandırdım.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Dün bir banka oturup dereden tepeden konuştuk işte.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Biraz acele etsen iyi olacak, böyle salına salına gelirsen yetişemeyiz trene.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 13,
+    "stem": "Aşağıdakilerden hangisi Türkçede yeni kavramlara karşılık bulmada başvurulan yollardan biridir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ekleme",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Tonlama",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Vurgu",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Şive",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Ezgi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 14,
+    "stem": "Aşağıdaki cümlelerin hangisinde altı çizili tamlama diğerlerinden farklı türdedir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Şehrin her yerinde taş evler vardı.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Mağazada en pahalı ayakkabılar timsah derisi ile yapılan ayakkabılardı.",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Öğrencilere seramik vazolar yapmayı öğretmekten çok keyif alırdı.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Antik dönemden kalma altın heykeller göz kamaştırıyordu.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Cam dolapların içini annemin en sevdiği kahve takımları süslerdi.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 15,
+    "stem": "Aşağıdaki cümlelerin hangisinde deyim kullanılmamıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Bana caka satmayı bırak da önündeki işi bitir bir an önce.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Bakarsan bağ olur, bakmazsan dağ olur.",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Üstüne alınma hemen, laf olsun diye söylemiştir o.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Son söylediğinle beni can evimden vurdun sen.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Meydanı boş bulan sahtek ârlar hiç vakit kaybetmemişlerdi.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 16,
+    "stem": "Aşağıdaki sözcüklerden hangisinin yazımı doğrudur?",
+    "options": [
+     {
+      "key": "A",
+      "text": "kordela",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "eksoz",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "meyva",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "herkez",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "yalnız",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 17,
+    "stem": "2026 YAZ OKULU - C C Türkçenin yabancı dillerden etkilenmesi sonucu çeviri yoluyla ortaya çıkan ve Türkçenin yapısına aykırı olduğu kadar kültürde de yeri bulunmayan ifade türleri yaygınlaşmaktadır. Aşağıdaki cümlelerin hangisinde yukarıda verilen duruma örnek bir kullanım bulunmaktadır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Her şey aile ocağından çıkar ve yine ona döner.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Çoğu kimse, güzel düşünür ama kötü hareket eder.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Bir süre sonra başımdaki ağrı hafiflemeye başladı.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Dümbüllü İsmail, orta oyununun son büyük temsilcisiydi.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Kendine iyi bak , deyip yanımızdan hızla uzaklaştı.",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 18,
+    "stem": "Türkçede sözcüklerin cinsiyeti bulunmamasına karşın Arapçadan Osmanlı Türkçesine geçen sözcüklerde erillik ve dişilliklerin korun duğu, tamlamaların da sözcüklerin cinsiyeti gözetilerek yapıldığı görülmektedir. Aşağıdakilerden hangisi yukarıda verilen etkilenmeye bir örnektir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "hikâye-i garibe",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "devleteyn",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "memurin",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "şuara",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "mürgan",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 19,
+    "stem": "Bir toplumun söz varlığın a bakılarak aşağıdaki bilgilerden hangisine varılamaz?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Hayata bakış tarzı",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "İnançları",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Maddi ve manevi değerleri",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Yaşayışı ve yaşayış şekli",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Ekonomik gücü",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 20,
+    "stem": "Aşağıdaki cümlelerin hangisinde söyleyiş bozukluğu vardır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ne kadar eski eşya varsa, tavan arasına doldurdu.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "İşten çıktıktan sonra kardeşimle size gelmek istiyoruz.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Elim duvara yapışınca duvarın soğukluğunu hissettim.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Bahçede dolaşırkene dökülen yaprakları topladık.",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Konuşmak yaratılıştan, susmak akıldan gelir.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   }
+  ]
+ },
+ {
+  "exam_id": "20252026-yaz-b",
+  "year": "2025-2026",
+  "term": "yaz",
+  "group": "B",
+  "file": "TÜRK DİLİ I - Çıkmış Sınav Soruları (5).pdf",
+  "exam": "yaz",
+  "answer_key": {
+   "1": "C",
+   "2": "D",
+   "3": "A",
+   "4": "D",
+   "5": "C",
+   "6": "E",
+   "7": "C",
+   "8": "B",
+   "9": "D",
+   "10": "E",
+   "11": "A",
+   "12": "D",
+   "13": "A",
+   "14": "B",
+   "15": "A",
+   "16": "B",
+   "17": "E",
+   "18": "B",
+   "19": "C",
+   "20": "E"
+  },
+  "questions": [
+   {
+    "n": 1,
+    "stem": "Türkçenin gelişim süreci ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Türk dilinin günümüzden 5500 yıl önce müstakil ve iki kollu bir dil olduğu ispatlanmıştır.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Türkçenin ilk yazılı belgesi MS 687-692 yıllarına tarihlenen Çoyr Yazıtı'dır.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Türkçenin ilk yazılı izlerine Macarlardan kalan tabletlerde rastlanır.",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Türkçenin bilinmeyen zamanlarda Doğu ve Batı Türkçesi olarak iki kola ayrıldığı benimsenmiştir.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Yaşayan dünya dilleri arasında en eski yazılı belgelere sahip olan dilin Türkçe olduğu savunulmaktadır.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 2,
+    "stem": "Aşağıdakilerin hangisinde izole diller birlikte ve doğru olarak verilmiştir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "İbranice - Arapça",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "İngilizce - İspanyolca",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Tatarca - Rusça",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Arnavutça - Gilyak",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Norveççe - Farsça",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 3,
+    "stem": "Tanzimat döneminde Şemsettin Sami tarafından hazırlanan ve Türkçenin son yıllara kadar ki en iyi sözlüklerinden biri kabul edilen eser a şağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Kamus-ı Türkî",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Kavaid-i Osmaniyye",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Kavaid-i Türkiyye",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Sarf-ı Türkî",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Müyessiretü’l-Ulum",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 4,
+    "stem": "Aşağıdakilerden hangisi Eski Türkçe dönemine ait eserlerden biridir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Mukaddimetü’l-Edeb",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Hüsrev ü Şirin",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Atabetü’l -Hakâyık",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Orhun Yazıtları",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Dîvânü Lügâti’t-Türk",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 5,
+    "stem": "Dilin ağız, şive, lehçe gibi \"değişke\"lerden oluşmasının nedeni aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Dilde nedensizlik ilkesinin esas olması",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Dilin üretim yetisinin sınırsız olması",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Dilin zamana, coğrafyaya ve toplumsal katmanlara göre değişmesi",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Dilin ait olduğu toplumun gereksinimlerine cevap verebilecek yeterlikte olması",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "İlkel dil ve gelişmiş dil ayrımının olmaması",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 6,
+    "stem": "Aşağıdakilerin hangisinde diş -dudak ünsüzleri birlikte ve doğru olarak verilmiştir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "d - n",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "ç - ş",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "h - ğ",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "b - m",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "f - v",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 7,
+    "stem": "Aşağıdaki sözcüklerden hangisi kalınlık-incelik uyumuna aykırıdır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "bölüm",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "bora",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "tamir",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "kuru",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "sarı",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 8,
+    "stem": "\"Ağzından çıkanı kulağı işitmemek\" deyiminde aşağıdaki eklerden hangisi yer almaz?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Sıfat-fiil eki",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Addan ad yapma eki",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Olumsuzluk eki",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Ayrılma durumu eki",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Eylemden ad yapma eki",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "stem": "Oğlumu haftaya doktora götüreceğim. Yukarıdaki cümlede bulunan bağımsız biçim birim sayısı aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "1"
+     },
+     {
+      "key": "B",
+      "text": "2"
+     },
+     {
+      "key": "C",
+      "text": "3"
+     },
+     {
+      "key": "D",
+      "text": "4"
+     },
+     {
+      "key": "E",
+      "text": "5"
+     }
+    ],
+    "correct": "D",
+    "n": 9
+   },
+   {
+    "n": 10,
+    "stem": "Güneyde(I) deniz kenarında(II) bir yazlık(III) alıp emekliliğin keyfini(IV) çıkartacağım.(V) Yukarıdaki cümlede numaralandırılmış sözcüklerden hangisinin kökü diğerlerinden farklıdır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "I",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "II",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "III",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "IV",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "V",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 11,
+    "stem": "Aşağıdaki cümlelerden hangisi sırasıyla nesne, zarf tümleci ve yüklemden oluşmuştur?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Bu ünlü yazarın kitaplarını uzun zamandır okuyamamıştım.",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Senin Ankara’dan Eskişehir’e taşınacağını hiç kimse bilmiyordu sanırım.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Karşımda oturmuş bilmiş bilmiş konuşuyordu.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "O, yalnız evimin değil; yüreğimin de vazgeçilmeziydi.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Onun konuşmalarından her zaman büyük keyif almışımdır.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 12,
+    "stem": "Aşağıdakilerden hangisi Türkçede yeni kavramlara karşılık bulmada başvurulan yollardan biridir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Şive",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Tonlama",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Vurgu",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Ekleme",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Ezgi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 13,
+    "stem": "Aşağıdaki cümlelerin hangisinde deyim kullanılmamıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Bakarsan bağ olur, bakmazsan dağ olur.",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Bana caka satmayı bırak da önündeki işi bitir bir an önce.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Son söylediğinle beni can evimden vurdun sen.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Meydanı boş bulan sahtek ârlar hiç vakit kaybetmemişlerdi.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Üstüne alınma hemen, laf olsun diye söylemiştir o.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 14,
+    "stem": "Aşağıdaki cümlelerin hangisinde yansıma kaynaklı ikileme kullanılmıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Sabah evden çıkmadan önce üst üste sakarlıklar yapıp herkesi telaşlandırdım.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Bütün gece horul horul uyuyup sabah da hiç uyuyamadığından şikâyet etti.",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Senin çocukluk arkadaşın deste deste para yatırdı bu bankaya.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Dün bir banka oturup dereden tepeden konuştuk işte.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Biraz acele etsen iyi olacak, böyle salına salına gelirsen yetişemeyiz trene.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 15,
+    "stem": "Aşağıdaki cümlelerin hangisinde altı çizili tamlama diğerlerinden farklı türdedir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Mağazada en pahalı ayakkabılar timsah derisi ile yapılan ayakkabılardı.",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Antik dönemden kalma altın heykeller göz kamaştırıyordu.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Cam dolapların içini annemin en sevdiği kahve takımları süslerdi.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Şehrin her yerinde taş evler vardı.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Öğrencilere seramik vazolar yapmayı öğretmekten çok keyif alırdı.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 16,
+    "stem": "Aşağıdaki cümlelerin hangisinde söyleyiş bozukluğu vardır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "İşten çıktıktan sonra kardeşimle size gelmek istiyoruz.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Bahçede dolaşırkene dökülen yaprakları topladık.",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Elim duvara yapışınca duvarın soğukluğunu hissettim.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Konuşmak yaratılıştan, susmak akıldan gelir.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Ne kadar eski eşya varsa, tavan arasına doldurdu.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 17,
+    "stem": "2026 YAZ OKULU - B Bir toplumun söz varlığın a bakılarak aşağıdaki bilgilerden hangisine varılamaz?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Hayata bakış tarzı",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Yaşayışı ve yaşayış şekli",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "İnançları",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Maddi ve manevi değerleri",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Ekonomik gücü",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 18,
+    "stem": "Aşağıdaki sözcüklerden hangisinin yazımı doğrudur?",
+    "options": [
+     {
+      "key": "A",
+      "text": "meyva",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "yalnız",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "herkez",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "eksoz",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "kordela",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 19,
+    "stem": "Türkçenin yabancı dillerden etkilenmesi sonucu çeviri yoluyla ortaya çıkan ve Türkçenin yapısına aykırı olduğu kadar kültürde de yeri bulunmayan ifade türleri yaygınlaşmaktadır. Aşağıdaki cümlelerin hangisinde yukarıda verilen duruma örnek bir kullanım bulunmaktadır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Bir süre sonra başımdaki ağrı hafiflemeye başladı.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Her şey aile ocağından çıkar ve yine ona döner.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Kendine iyi bak , deyip yanımızdan hızla uzaklaştı.",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Dümbüllü İsmail, orta oyununun son büyük temsilcisiydi.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Çoğu kimse, güzel düşünür ama kötü hareket eder.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 20,
+    "stem": "Türkçede sözcüklerin cinsiyeti bulunmamasına karşın Arapçadan Osmanlı Türkçesine geçen sözcüklerde erillik ve dişilliklerin korun duğu, tamlamaların da sözcüklerin cinsiyeti gözetilerek yapıldığı görülmektedir. Aşağıdakilerden hangisi yukarıda verilen etkilenmeye bir örnektir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "devleteyn",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "mürgan",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "şuara",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "memurin",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "hikâye-i garibe",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   }
+  ]
+ },
+ {
+  "exam_id": "20252026-yaz-a",
+  "year": "2025-2026",
+  "term": "yaz",
+  "group": "A",
+  "file": "TÜRK DİLİ I - Çıkmış Sınav Soruları (5).pdf",
+  "exam": "yaz",
+  "answer_key": {
+   "1": "A",
+   "2": "B",
+   "3": "E",
+   "4": "B",
+   "5": "E",
+   "6": "B",
+   "7": "D",
+   "8": "C",
+   "9": "D",
+   "10": "C",
+   "11": "B",
+   "12": "A",
+   "13": "D",
+   "14": "A",
+   "15": "C",
+   "16": "E",
+   "17": "D",
+   "18": "C",
+   "19": "A",
+   "20": "E"
+  },
+  "questions": [
+   {
+    "n": 1,
+    "stem": "Tanzimat döneminde Şemsettin Sami tarafından hazırlanan ve Türkçenin son yıllara kadar ki en iyi sözlüklerinden biri kabul edilen eser a şağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Kamus-ı Türkî",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Kavaid-i Osmaniyye",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Kavaid-i Türkiyye",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Sarf-ı Türkî",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Müyessiretü’l-Ulum",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 2,
+    "stem": "Dilin ağız, şive, lehçe gibi \"değişke\"lerden oluşmasının nedeni aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Dilde nedensizlik ilkesinin esas olması",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Dilin zamana, coğrafyaya ve toplumsal katmanlara göre değişmesi",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Dilin ait olduğu toplumun gereksinimlerine cevap verebilecek yeterlikte olması",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "İlkel dil ve gelişmiş dil ayrımının olmaması",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Dilin üretim yetisinin sınırsız olması",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 3,
+    "stem": "Aşağıdakilerin hangisinde izole diller birlikte ve doğru olarak verilmiştir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "İbranice - Arapça",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "İngilizce - İspanyolca",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Norveççe - Farsça",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Tatarca - Rusça",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Arnavutça - Gilyak",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 4,
+    "stem": "Aşağıdakilerden hangisi Eski Türkçe dönemine ait eserlerden biridir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Hüsrev ü Şirin",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Orhun Yazıtları",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Atabetü’l -Hakâyık",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Mukaddimetü’l-Edeb",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Dîvânü Lügâti’t-Türk",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 5,
+    "stem": "Güneyde(I) deniz kenarında(II) bir yazlık(III) alıp emekliliğin keyfini(IV) çıkartacağım.(V) Yukarıdaki cümlede numaralandırılmış sözcüklerden hangisinin kökü diğerlerinden farklıdır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "I",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "II",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "III",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "IV",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "V",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 6,
+    "stem": "Türkçenin gelişim süreci ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Türkçenin ilk yazılı belgesi MS 687-692 yıllarına tarihlenen Çoyr Yazıtı'dır.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Türkçenin ilk yazılı izlerine Macarlardan kalan tabletlerde rastlanır.",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Türkçenin bilinmeyen zamanlarda Doğu ve Batı Türkçesi olarak iki kola ayrıldığı benimsenmiştir.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Türk dilinin günümüzden 5500 yıl önce müstakil ve iki kollu bir dil olduğu ispatlanmıştır.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Yaşayan dünya dilleri arasında en eski yazılı belgelere sahip olan dilin Türkçe olduğu savunulmaktadır.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 7,
+    "stem": "\"Ağzından çıkanı kulağı işitmemek\" deyiminde aşağıdaki eklerden hangisi yer almaz?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ayrılma durumu eki",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Sıfat-fiil eki",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Eylemden ad yapma eki",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Addan ad yapma eki",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Olumsuzluk eki",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 8,
+    "stem": "Aşağıdaki sözcüklerden hangisi kalınlık-incelik uyumuna aykırıdır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "sarı",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "bora",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "tamir",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "bölüm",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "kuru",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "stem": "Oğlumu haftaya doktora götüreceğim. Yukarıdaki cümlede bulunan bağımsız biçim birim sayısı aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "1"
+     },
+     {
+      "key": "B",
+      "text": "2"
+     },
+     {
+      "key": "C",
+      "text": "3"
+     },
+     {
+      "key": "D",
+      "text": "4"
+     },
+     {
+      "key": "E",
+      "text": "5"
+     }
+    ],
+    "correct": "D",
+    "n": 9
+   },
+   {
+    "n": 10,
+    "stem": "Aşağıdakilerin hangisinde diş -dudak ünsüzleri birlikte ve doğru olarak verilmiştir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "b - m",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "d - n",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "f - v",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "h - ğ",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "ç - ş",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 11,
+    "stem": "Aşağıdaki cümlelerin hangisinde yansıma kaynaklı ikileme kullanılmıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Senin çocukluk arkadaşın deste deste para yatırdı bu bankaya.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Bütün gece horul horul uyuyup sabah da hiç uyuyamadığından şikâyet etti.",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Sabah evden çıkmadan önce üst üste sakarlıklar yapıp herkesi telaşlandırdım.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Dün bir banka oturup dereden tepeden konuştuk işte.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Biraz acele etsen iyi olacak, böyle salına salına gelirsen yetişemeyiz trene.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 12,
+    "stem": "Aşağıdaki cümlelerin hangisinde altı çizili tamlama diğerlerinden farklı türdedir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Mağazada en pahalı ayakkabılar timsah derisi ile yapılan ayakkabılardı.",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Öğrencilere seramik vazolar yapmayı öğretmekten çok keyif alırdı.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Cam dolapların içini annemin en sevdiği kahve takımları süslerdi.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Şehrin her yerinde taş evler vardı.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Antik dönemden kalma altın heykeller göz kamaştırıyordu.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 13,
+    "stem": "Aşağıdaki cümlelerden hangisi sırasıyla nesne, zarf tümleci ve yüklemden oluşmuştur?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Onun konuşmalarından her zaman büyük keyif almışımdır.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Senin Ankara’dan Eskişehir’e taşınacağını hiç kimse bilmiyordu sanırım.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "O, yalnız evimin değil; yüreğimin de vazgeçilmeziydi.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Bu ünlü yazarın kitaplarını uzun zamandır okuyamamıştım.",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Karşımda oturmuş bilmiş bilmiş konuşuyordu.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 14,
+    "stem": "Aşağıdakilerden hangisi Türkçede yeni kavramlara karşılık bulmada başvurulan yollardan biridir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ekleme",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Tonlama",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Vurgu",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Şive",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Ezgi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 15,
+    "stem": "Aşağıdaki cümlelerin hangisinde deyim kullanılmamıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Bana caka satmayı bırak da önündeki işi bitir bir an önce.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Üstüne alınma hemen, laf olsun diye söylemiştir o.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Bakarsan bağ olur, bakmazsan dağ olur.",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Meydanı boş bulan sahtek ârlar hiç vakit kaybetmemişlerdi.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Son söylediğinle beni can evimden vurdun sen.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 16,
+    "stem": "Aşağıdaki sözcüklerden hangisinin yazımı doğrudur?",
+    "options": [
+     {
+      "key": "A",
+      "text": "kordela",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "eksoz",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "meyva",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "herkez",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "yalnız",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 17,
+    "stem": "2026 YAZ OKULU - A Türkçenin yabancı dillerden etkilenmesi sonucu çeviri yoluyla ortaya çıkan ve Türkçenin yapısına aykırı olduğu kadar kültürde de yeri bulunmayan ifade türleri yaygınlaşmaktadır. Aşağıdaki cümlelerin hangisinde yukarıda verilen duruma örnek bir kullanım bulunmaktadır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Her şey aile ocağından çıkar ve yine ona döner.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Çoğu kimse, güzel düşünür ama kötü hareket eder.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Bir süre sonra başımdaki ağrı hafiflemeye başladı.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Kendine iyi bak , deyip yanımızdan hızla uzaklaştı.",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Dümbüllü İsmail, orta oyununun son büyük temsilcisiydi.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 18,
+    "stem": "Bir toplumun söz varlığın a bakılarak aşağıdaki bilgilerden hangisine varılamaz?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Hayata bakış tarzı",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Yaşayışı ve yaşayış şekli",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ekonomik gücü",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "İnançları",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Maddi ve manevi değerleri",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 19,
+    "stem": "Türkçede sözcüklerin cinsiyeti bulunmamasına karşın Arapçadan Osmanlı Türkçesine geçen sözcüklerde erillik ve dişilliklerin korun duğu, tamlamaların da sözcüklerin cinsiyeti gözetilerek yapıldığı görülmektedir. Aşağıdakilerden hangisi yukarıda verilen etkilenmeye bir örnektir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "hikâye-i garibe",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "devleteyn",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "memurin",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "şuara",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "mürgan",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 20,
+    "stem": "Aşağıdaki cümlelerin hangisinde söyleyiş bozukluğu vardır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Elim duvara yapışınca duvarın soğukluğunu hissettim.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Ne kadar eski eşya varsa, tavan arasına doldurdu.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Konuşmak yaratılıştan, susmak akıldan gelir.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "İşten çıktıktan sonra kardeşimle size gelmek istiyoruz.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Bahçede dolaşırkene dökülen yaprakları topladık.",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   }
+  ]
+ },
+ {
   "exam_id": "20252026-guz-final-d",
   "year": "2025-2026",
   "term": "guz",
@@ -17866,6 +20534,645 @@
   "corrections": null
  },
  {
+  "exam_id": "20242025-yaz-a",
+  "year": "2024-2025",
+  "term": "yaz",
+  "group": "A",
+  "file": "TÜRK DİLİ I - Çıkmış Sınav Soruları (4).pdf",
+  "exam": "yaz",
+  "answer_key": {
+   "1": "B",
+   "2": "D",
+   "3": "E",
+   "4": "D",
+   "6": "B",
+   "7": "A",
+   "8": "E",
+   "9": "C",
+   "10": "E",
+   "11": "C",
+   "12": "B",
+   "13": "C",
+   "14": "D",
+   "15": "A",
+   "16": "D",
+   "17": "A",
+   "18": "B",
+   "19": "E",
+   "20": "A"
+  },
+  "questions": [
+   {
+    "n": 1,
+    "stem": "TÜRK DİLİ-I A Aynı meslek veya toplumsal gruptaki insanların, temel kavramları itibarıyla ortak dilden ayrı olarak kullandıkları özel dil veya söz dağarcığına ------- adı verilmektedir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ölçünlü dil",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Jargon",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Yapay dil",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Kutsal dil",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "İzole dil",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 2,
+    "stem": "Dil bilimde ------- olarak anılan varsayıma göre, kişinin konuştuğu dil ile o kişinin dünyayı nasıl algıladığı ve nasıl davrandığı arasında sistemli bir ilişki vardır. İnsan bir bakıma, dünyayı ana dilinin belirlediği, izin verdiği biçimde ve ölçüde algılar. Örneğin, ‘yumurta’ sözcüğü Türkçede yumurtanın yumru şekliyle, Farsçada tavuğun üreme ve üretme nesnesi olmasıyla, Arapçada ise rengi itibarıyla adlandırılmıştır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Etkileşim kuramı varsayımı",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Ünlem kuramı varsayımı",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ding-dong kuramı",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Safir-Whorf Varsayımı",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Güneş dil kuramı varsayımı",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 3,
+    "stem": "Aşağıdakilerden hangisi Altay dillerinden değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Türk dilleri",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Moğol dilleri",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Mançuca",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Tunguz dilleri",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Samoyed dilleri",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 4,
+    "stem": "Bugünkü bilgilerimize göre Türkçenin metinlerle izleyebildiğimiz tarihi boyunca kullandıkları ilk düzenli, kuralları yerleşmiş yazı sistemidir. Bu yazı sistemi, Türkçenin seslerini yazıya geçirebilme özelliği bakımından bugün kullandığımız Latin kökenli alfabe bir yana tarih boyunca kullandığımız bütün alfabelerden daha yeterlidir. Bu parçada açıklanan alfabe aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Soğut alfabesi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Mani alfabesi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Kiril alfabesi",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Köktürk alfabesi",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Uygur alfabesi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 6,
+    "stem": "Aşağıdakilerden hangisi Türkçenin yazıyla izlenemeyen dönemleri için kullanılan ifadelerdendir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Eski Türkçe Dönemi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Altay Dönemi",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Uygur Dönemi",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Karatay Dönemi",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Harezm Dönemi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 7,
+    "stem": "2025 YAZ OKULU - A Türkçe kökenli sözlerde ünsüz uyumu vardır: Ötümsüz ünsüzlerle biten sözcüklere, ötümlü ünsüzlerle başlayan ek geldiğinde, ekin ünsüzü, ötümsüz karşılığı varsa, ötümsüzleşir. Aşağıdaki altı çizili sözcüklerin hangisinde bu duruma örnek vardır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Her hafta mahalledeki sütçüden süt alıp yoğurt yapardı.",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Zihnimde ne çok acı anı vardı yatılı okul yıllarımdan.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Umutsuzluk onun peşini hiç bırakmayacak mı?",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Kendisine verilen süreyi iyi kullanmalıydı .",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Bütün gün telefonun başında senden haber bekledi.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 8,
+    "stem": "Aşağıdaki sözcüklerin hangisinde bütün ünsüzler titreşimsiz ünsüzlerdendir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "yazı",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "baca",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "dağ",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "mana",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "kapı",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 9,
+    "stem": "\"bayılmak fiilinden baymak; ayılmak fiilinden aymak\" sözcüklerinin yapımı aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Kopyalama",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Derleme",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ters türetme",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Kasıtlı yaratma",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Genelleşme",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 10,
+    "stem": "Çekim ekleri hatta cümleler kimi zaman kendi işlevlerinin ve görevlerinin dışında, yeni anlamlar kazanabilir; buna kalıplaşma adı verilir. Aşağıdaki cümlelerden hangisinde altı çizili sözcük bu tanıma örnektir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Kardeşimin arkadaşı bu yıl ODTÜ'den mezun olacakmış.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Pazardan bana da iki kilo elma alıver.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Her koşulda çalışmasını sürdürebiliyordu.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Yarın ben de seninle birlikte okula geleceğim.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Sınav çıktılarını alması gerektiğini arkadaşına söyler misin?",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 11,
+    "stem": "Sezai Karakoç, yenilenmeyi bilmeyen, tazeliğin sırrını yitirenlerin sürüngenleştiğini söyler. Bu cümlenin ögeleri aşağıdakilerin hangisinde sırayla verilmiştir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Zarf tümleci - özne - nesne - yüklem",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Dolaylı tümleç - nesne - yüklem",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Özne - nesne - yüklem",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Özne - zarf tümleci - yüklem",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Nesne - dolaylı tümleç - yüklem",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 12,
+    "stem": "Aşağıdaki cümlelerin hangisi yalnızca özne ve yüklemden oluşmuştur?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Sabah tam kapıdan çıkacağım sırada ayağımı burktum.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Z Kuşağı, yani internet teknolojileri içine doğan kuşak, dikkat çekiyor.",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Son günlerde bir kez daha okudum Don Kişot’u.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Konuşurken elimizin, kolumuzun sürekli hareket ettiğine dikkat ettiniz mi?",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Umudumuzu yitirirsek yaşamda kalma, direnme gücümüzü de yitiririz.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 13,
+    "stem": "Aşağıdaki cümlelerin hangisinde zarf tümleci kullanılmamıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Üniversitedeyken Sait Faik'in öykülerini ezbere bilirdim neredeyse.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Eserlerinde toplumsal yaşamlarımızdaki durumları anlatmanı çok beğeniyorum.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Turgut Uyar'ın aşk, ayrılık, ölüm temalarını işlediği şiirlerinde Garip akımının izleri görülür.",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Alışık olmadığım insanlarla görüşmek bugünlerde beni rahatsız ediyor.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Hep günün birinde ana teması aşk olan bir roman yazmayı düşünmüştüm.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 14,
+    "stem": "2025 YAZ OKULU - A ------- toplumda belli bir sosyal sınıfa mensup olanların, daha çok toplum dışı olarak algılanan ve damgalanmış grupların, toplumun diğer kesimlerinden ayrılmak veya gizlenmek içgüdüsüyle kendilerine sözcük ve deyimlerle oluşturdukları konuşma sistemidir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Alkış",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Alıntı",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Kargış",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Argo",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Ağız",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 15,
+    "stem": "Osmanlı Türkçesi olarak adlandırdığımız Türkçenin 16. yüzyıldan 20. yüzyılın başlarına kadar olan döneminde Arapça, Farsça dil bilgisi kuralları ve ögeleri de dilin yapısına etki etmeye başlamıştır. Aşağıdakilerden hangisi bu açıklamaya örnek gösterilemez?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Yan cümlenin önce, asıl cümlenin sonra gelmesi",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Sözcüklerde erillik ve dişillik olması",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Tamlamalarda tamlananın önce, tamlayanın ise sonra gelmesi",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Ön eklerin kullanılması",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Sayı sıfatları yerine ikili çokluk kullanılması",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 16,
+    "stem": "Aşağıdaki cümlelerde geçen ikilemelerden hangisi yapı ve kuruluş yönünden isim kaynaklıdır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Mahallede salına salına yürüyüşüne dönüp bakmayan olmazdı.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Onu hastaneye yetiştiren kadına yatıp kalkıp dua ederdi.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Yorgunluğunu armak için sere serpe kumlara uzandı.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Eskiden memleketinden dönerken çuval çuval un getirirdi.",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Köyden ayrılırken dönüp dönüp köpeğine baktı.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 17,
+    "stem": "Orhon Yazıtları’nda aşağıdaki dillerin hangisinin etkisinden söz edilemez?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Arapça",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Çince",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Soğdca",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Tibetçe",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Hintçe",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 18,
+    "stem": "Aşağıdakilerden hangisi Azerbaycan Türkçesinin konuşulduğu yerlerden biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ermenistan",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Polonya",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "İran",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Özbekistan",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Ukrayna",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 19,
+    "stem": "Türkçenin sorunlarıyla ilgili aşağıdaki ifadelerden hangisi doğru değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Sözcüklerin yanlış söylenmesi ve yazılması bir dil sorunudur.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Gündelik hayatta da ticari hayatta da yabancı kökenli sözcüklere yer verilmesi bir dil sorunudur.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Cümlelerde ögeler arası uyumsuzlukların olması bir dil sorunudur.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Sözcüklerin yanlış anlamda kullanılması bir dil sorunudur.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Türkçede bilim terimlerinin olmaması bir dil sorunudur.",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 20,
+    "stem": "“Türk Dil Kurumunun kurulmasıyla birlikte terimler sorunu ele alınmış, açık ve anlaşılır terimlerle öğretim yapılması amacıyla Türkçe terimler türetilmesi yoluna gidilmiştir. Bu alandaki ilk çalışmalardan biri de Atatürk tarafından yapılmıştır.” Atatürk, hangi bilim dalında türettiği terimlerle kitap yazmıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Geometri",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Kimya",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Fizik",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Biyoloji",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Coğrafya",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   }
+  ]
+ },
+ {
   "exam_id": "20242025-guz-final-a",
   "year": "2024-2025",
   "term": "guz",
@@ -21788,6 +25095,678 @@
   "corrections": null
  },
  {
+  "exam_id": "20232024-yaz-a",
+  "year": "2023-2024",
+  "term": "yaz",
+  "group": "A",
+  "file": "TÜRK DİLİ I - Çıkmış Sınav Soruları (3).pdf",
+  "exam": "yaz",
+  "answer_key": {
+   "1": "A",
+   "2": "E",
+   "3": "A",
+   "4": "C",
+   "5": "B",
+   "6": "B",
+   "7": "E",
+   "8": "A",
+   "9": "D",
+   "10": "C",
+   "11": "D",
+   "12": "C",
+   "13": "D",
+   "14": "C",
+   "15": "B",
+   "16": "C",
+   "17": "E",
+   "18": "D",
+   "19": "E",
+   "20": "C"
+  },
+  "questions": [
+   {
+    "n": 1,
+    "stem": "Bakü Türkoloji Kongresi ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Bütün Türklerin Latin harflerine geçmesi tavsiye kararı bu kongrede alınmıştır.",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Dil Encümeni bu kongrede Türkleri temsil etmiştir.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Türkçede çift harflerin yer almasına karar verilmiştir.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "İşaretli harflere olabildiğince çok yer verilmesi kararı kabul edilmiştir.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Alfabe değişikliği için bütün Türk lehçelerinden ortak sesler alınması kararı çıkmıştır.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 2,
+    "stem": "I. Dil zamana, coğrafyaya ve toplumsal katmanlara bağlı olarak sürekli değişir ve gelişir. II. Kimi değişkeler kaybolurken kimi yeni değişkeler ortaya çıkar. III. Cinsiyete, yaş gruplarına, mesleklere ve toplumsal katmanlara bağlı olarak dil de değişir. IV. Dilin yaş gruplarının yanı sıra okullara değin farklılaştığı biliniyor. Yukarıdaki özellikler bilimsel bakımdan dilin aşağıdaki hangi özelliğini açıklamaktadır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Dilin temeli sestir.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Dilde nedensizlik ilkesi esastır.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Dilin üretim yetisi sınırsızdır.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "İlkel dil, gelişmiş dil ayrımı yoktur.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Dil, toplumsal katmanlara göre değişir.",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 3,
+    "stem": "\"Atebetü’l-Hakâyık\" Türkçenin hangi döneminde yazılmıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Karahanlı Türkçesi",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Kuzey Türkçesi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Osmanlı Türkçesi",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Oğuz Türkçesi",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Eski Türkçe",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 4,
+    "stem": "“aile, daire, şair” gibi sözcüklerin Türkçe olmaması aşağıdaki ses özelliklerinden hangisi ile açıklanabilir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Türkçede artlık-önlük uyumu vardır.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Türkçede birincil uzun ünlü yoktur.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Türkçede aynı yada farklı hecelerde iki ünlü yan yana gelmez.",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Türkçede ikiz ve üçüz ünlü yoktur.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Türkçede birinci heceden sonra o/ö ünlüleri bulunmaz.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 5,
+    "stem": "Burada tek başına kalmasına gönlü el vermemişti. Bu cümlede altı çizili sözcüklerde görülen ses olayları sırasıyla aşağıdaki seçeneklerden hangisinde verilmiştir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ünsüz Değişimi – Ünsüz Benzeşmesi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Ünlü Düşmesi – Ünsüz Benzeşmesi",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Ünsüz Türemesi – Ünlü Düşmesi",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Ünsüz Değişimi – Ünsüz Türemesi",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Ünlü Daralması – Ünsüz Benzeşmesi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 6,
+    "stem": "Aşağıdaki sözcüklerin hangisinde ünlü birleşmesine örnek sözcük vardır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "ıssız",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "nasıl",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "hevenk",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "limon",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "pabuç",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 7,
+    "stem": "Kök, daha küçük birimlere ayrılamayan ses ve yapı yönünden anlamlı en küçük ögelerdir. Aşağıdaki sözcüklerden hangisi yukarıdaki tanıma uygundur?",
+    "options": [
+     {
+      "key": "A",
+      "text": "umutsuz",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "açık",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "yaralı",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "bekçi",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "kelebek",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 8,
+    "stem": "2024 YAZ OKULU - A Aşağıdakilerden hangisinde \"güzel\" sözcüğü zarf görevinde kullanılmıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Nasıl güzel bakıyordu sokakta bulduğu kediye.",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Güzel bir çocukluk geçirdiğini söylerdi.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Okulun en güzeli olarak anılırdı hep.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Yarışmayı kazanan bu güzelleri çok sevdik.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Güzel bir gün daha bitiyordu.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 9,
+    "stem": "Bilirim yalnızlık üşütür insanı Kalp daima sevecek birini arar Yukarıdaki dizelerde aşağıdaki öğelerden hangisine yer verilmemiştir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "yüklem",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "nesne",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "zarf tümleci",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "dolaylı tümleç",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "özne",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 10,
+    "stem": "Aşağıdaki cümlelerde altı çizili sözcüklerden hangisi hem yapım, hem çekim eki almıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Hasta olmamak için biraz daha yemek yemelisin.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Burada oturup sizin anlattığınız masalları mı dinleyelim?",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Senin, hastalarını iyileştirmene hepimiz çok seviniyoruz.",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Bütün olanları iyice bir anlat bana.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Zamanı gelince sen de gideceksin bu evden.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 11,
+    "stem": "Aşağıdakilerden hangisi yapı bakımından bağlı cümledir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Alınan kararlardan herkes memnun olmalıydı.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Kendi çocuklarına para bulmak için başkasının çocuklarına bakıyordu.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Yokuşun başına gelince dayanamayıp biraz soluklandı.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Sen bu cezayı çoktan hak etmişsin ancak yine de O, seni affediyor.",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Yaşamak yeryüzünde onunla karışmaktır.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 12,
+    "stem": "Toplumda belli bir sosyal sınıfa mensup olanların, daha çok toplum dışı olarak algılanan ve damgalanmış grupların, toplumun diğer kesimlerinden ayrılmak veya gizlenmek içgüdüsüyle kendilerine sözcük ve deyimlerle oluşturdukları konuşma sistemidir. Genel dilin sözcüklerine bazı özel anlamlar vermek ve özel birtakım sözcükler katmakla oluşan bu söz varlığı, bir çeşit özel dil sayılabilir. Yukarıda temel özellikleri verilen söz varlığı aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "İkileme",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Deyim",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Argo",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Alkış",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Kargış",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 13,
+    "stem": "Aşağıdakilerden hangisi Türkçenin zenginlik alanlarından biri olarak değerlendirilemez?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tarihsel derinliğe sahip olması",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Geniş bir coğrafyada konuşulma niteliğine sahip olması",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Yapım eklerinin işlevsel ve sayıca çok olması",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Başka dillerden sözcük alması",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Ses uyumlarının güçlü oluşu",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 14,
+    "stem": "Aşağıdakilerden hangisi deyimin özelliklerinden biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Deyimler cümle içinde kullanılırlar.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Daha çok benzetme, kıyaslama yoluyla bir durumu açıklamak amacıyla kullanılırlar.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Deyimler yargı bildirirler.",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Deyimi oluşturan sözcükler arasına başka bir ek ya da sözcük girebilir.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "İki veya daha fazla sözcükten oluşurlar.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 15,
+    "stem": "2024 YAZ OKULU - A Eski Türkçe döneminde yabancı dillerin etkisi ile ilgili aşağıdaki bilgilerden hangisi yanlıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Karahanlı döneminin başında yazılan Kutadgu Bilig’de Arapça ve Farsça’dan alıntı sözcük sayısı çok azdır.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Orhun yazıtlarıyla Uygur metinleri karşılaştırıldığında Orhun Yazıtlarında alıntı sözcüklerin daha fazla olduğu görülmektedir.",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Türklerin İslam dinini benimsemeleriyle Türk yazı dillerinde Arapça ve Farsçadan sözcükler görülmeye başlamıştır.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Uygurlar döneminde farklı dillerden sözcük alımında farklı inançların benimsenmesinin etkisi olmuştur.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Atabet’ül Hakayık’ta Arapça ve Farsça sözcük sayısı Kutadgu Bilig’e göre daha fazladır.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 16,
+    "stem": "Aşağıdaki cümlelerin hangisinde yansıma sözcükten kurulmuş ikileme yoktur?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Biz çalışırken o, bütün gün horul horul uyudu.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Yemek yerken şapur şupur sesler çıkarmasına sinir oluyorum.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Çocukluğumdan beri abur cubur yemekten hiç hoşlanmam.",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Şırıl şırıl akan bir derenin kenarında kahvaltımızı yaptık.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Dışarda gürül gürül akan bir dünya vardı.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 17,
+    "stem": "Türk Dil Kurumunun kuruluşu ile terimler alanında başlatılan çalışmalar da Türkçenin bilim dili olarak işlenmesine katkıda bulunmuştur. İlk uygulama Atatürk’ün ------- terimleri üzerine yaptığı çalışma olmuştur. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Fizik",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Tarih",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Coğrafya",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Kimya",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Geometri",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 18,
+    "stem": "Türkçenin yabancı dillerden etkilenmesi sonucu dilin söz dizimi özelliklerinin yabancılaşması, dilin çeviri yoluyla yeni ifade türlerinin çoğalması yaygınlaşmaktadır. Aşağıdaki cümlelerin hangisinde bu duruma örnek bulunmaktadır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Çardakta oturup geçmiş günleri yad ettik.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Bu konuda ne düşündüğümü size söyleyeyim.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Bu konuyu muhatabıyla görüşmelisiniz.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Evin kızı misafirlere “çay alır mısınız?” diye sordu.",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Gayrimenkul fiyatları her geçen gün artıyor.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 19,
+    "stem": "Sözcüklerin yanlış söylenmesi ve yazılması, yanlış anlamda kullanılması; olur olmaz her yerde yabancı kökenli sözcüklere, terimlere yer verilmesi; cümlelerdeki anlatım bozuklukları dilin sorunu olarak algılanır. Oysa bunlar dilin sorunları değil dilin konuşurlarından kaynaklanan sorunlardır. Yukarıdaki parçada belirtilen düşünceye göre aşağıdakilerden hangisi doğrudur?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Türkçedeki ünlülerin sayıca az olması söz varlığını olumsuz etkilemektedir.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Çekim eklerindeki azlık yazarken ve konuşurken anlatım bozukluğuna yol açmaktadır.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Radyo ve televizyon programlarında rastlanılan söyleyiş bozukluklarının nedeni Türkçenin ses özellikleridir.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Bilimsel yazılarda yabancı kökenli sözcüklerin kullanılması Türkçenin söz varlığının yetersizliğinden kaynaklanmaktadır.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Yazım yanlışlarının temel nedeni yazım kurallarının yeterince önemsenmemesi ya da bilinmemesidir.",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 20,
+    "stem": "Dillerin doğuşu ile ilgili kuramları, yeryüzündeki bütün dillerin tek ana dilden geliştiğini ileri süren kuram ------- olarak adlandırılır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ünlem kuramı",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Etkileşim kuramı",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Tek köken kuramı",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Ding dong kuramı",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Güneş dil kuram",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   }
+  ]
+ },
+ {
   "exam_id": "20232024-guz-final-a",
   "year": "2023-2024",
   "term": "guz",
@@ -25644,6 +29623,678 @@
    }
   ],
   "corrections": null
+ },
+ {
+  "exam_id": "20222023-yaz-a",
+  "year": "2022-2023",
+  "term": "yaz",
+  "group": "A",
+  "file": "TÜRK DİLİ I - Çıkmış Sınav Soruları (2).pdf",
+  "exam": "yaz",
+  "answer_key": {
+   "1": "A",
+   "2": "E",
+   "3": "C",
+   "4": "A",
+   "5": "D",
+   "6": "A",
+   "7": "B",
+   "8": "C",
+   "9": "D",
+   "10": "A",
+   "11": "C",
+   "12": "D",
+   "13": "C",
+   "14": "B",
+   "15": "B",
+   "16": "E",
+   "17": "D",
+   "18": "E",
+   "19": "B",
+   "20": "E"
+  },
+  "questions": [
+   {
+    "n": 1,
+    "stem": "“------- insan dillerinin hayvan seslerinin taklidi esasına dayandığını ileri sürer.” Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Yansıma kuramı",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Ding dong kuramı",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ünlem kuramı",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Güneş dil kuramı",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Etkileşim kuramı",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 2,
+    "stem": "I. İlk yazılı belgelerin ait olduğu dil olan Sümerce, Hititçe vd. pek çok antik dilin dil bilgisi yazılmıştır. II. Tarihteki hiç bir dil modern dillerden geri değildir. III. Bazı dillerin dil bilgisi karmaşık, bazı dillerin ise daha basittir. IV. Bütün diller, bugün itibarıyla, her türlü ileri teknoloji araçlarından çok daha gelişmiştir. Yukarıdaki özellikler bilimsel bakımdan dilin aşağıdaki hangi özelliğini açıklamaktadır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Dilde nedensizlik ilkesi esastır.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Dilin üretim yetisi sınırsızdır.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Dil, bir sistemdir.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Dilin temeli sestir.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "İlkel dil, gelişmiş dil ayrımı yoktur.",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 3,
+    "stem": "Devlet yönetimi, eğitim, ekonomi vb. bütün alanlarda kullanılan, yasal, kurumsal, toplumsal desteği, edebî geleneği, ortak yazım sistemi, genel kabul gören sözlüğü, yazım kılavuzu, ortak söyleyiş sistemi vb. bulunan dil veya değişkeye ------- denir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Uluslararası dil",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Kuralcı dil",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ölçünlü dil",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "İzole dil",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Betimleyici dil",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 4,
+    "stem": "II. Meşrutiyet’in ilanından sonra dilde sadeleşme hareketinin öncüleri sayılan isimler aşağıdakilerinden hangisinde birlikte ve doğru verilmiştir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ömer Seyfettin- Ali Canip- Ziya Gökalp",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Ziya Paşa- Namık Kemal- Şinasi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ahmet Haşim- Tevfik Fikret- Ali Canip",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Yahya Kemal- Mehmet Emin –Mehmet Akif",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Ziya Gökalp- Tevfik Fikret- Necip Asım",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 5,
+    "stem": "Bakü Türkoloji Kongresi ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Dil Encümeni bu kongrede Türkleri temsil etmiştir.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Alfabe değişikliği için bütün Türk lehçelerinden ortak sesler alınması kararı çıkmıştır.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "İşaretli harflere olabildiğince çok yer verilmesi kararı kabul edilmiştir.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Bütün Türklerin Latin harflerine geçmesi tavsiye kararı bu kongrede alınmıştır.",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Türkçede çift harflerin yer almasına karar verilmiştir.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 6,
+    "stem": "Kuzey Türklüğünün hakim unsuru olan Kıpçak Türklüğünün yazı dilidir ve Altınordu Dönemi’nde oluşan edebî dilin devamıdır. Asıl Kıpçak sahasında yani Karadeniz’in kuzeyinde bu lehçeyle oluşturulan en önemli eser Avrupalılar tarafından yazılmış olan ------- adlı eserdir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Codex Cumanicus",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Dîvân-ı Hikmet",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Muhakemetü’l-Lügateyn",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Kutadgu Bilig",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Atebetü’l-Hakâyık",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 7,
+    "stem": "Aşağıdaki cümlelerin hangisinde \"ünsüz düşmesine\" uğramış sözcük kullanılmamıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ufacık çocuklar burada tütün işinde çalışıyorlardı.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Çocukluğumun geçtiği bu köyde yine daracık sokaklarda gezindim.",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "O minicik patileriyle bize sonsuz sevgisini sunuyordu.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Caddeden geçerken büyücek bir binanın önünde durduk.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Burada o küçücük akıllarıyla bizi kandırmaya çalışıyorlardı.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 8,
+    "stem": "hamir > hamur örneğinde görülen ses olayı hangi seçenekte doğru verilmiştir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ön damaksıllaşma",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Ünlü düzleşmesi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ünlü yuvarlaklaşması",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Ünlü genişlemesi",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Ünsüz benzeşmesi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 9,
+    "stem": "2023 YAZ OKULU - A Aşağıdaki cümlelerde altı çizili sözcüklerin hangisinde addan ad yapım eki vardır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Yazar, bu konuda da çengeli bize takmış gibiydi.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Komşumuz nazik jestlerle gönlümüzü alırdı hep.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Bir güzelin gözlerine vurulmuştu o da.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Senin gönlünde hâlâ o Adanalı güzel mi var?",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Şöyle kalabalık bir sofrada buluşsak yine.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 10,
+    "stem": "Aşağıdakilerden hangisi ‘örnekseme’ yoluyla üretilmiş bir kelimedir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "imge",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "uydu",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "yakacak",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "toptan",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "popüler",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 11,
+    "stem": "Yapım/türetim ekleri yeni sözcükler yapma görevi bulunan eklerdir. Buna göre aşağıdaki altı çizili sözcüklerden hangisi yapım eki almamıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Bir tek sana açık gönül sarayım şimdi.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Bu konuyu bilimsel bir bakış açısıyla açıklamak mümkün mü?",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Bahçenin en güzel süsleriydi kelebekler sanki.",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Bu muydu aşka doğru bu sonsuz uyum acaba?",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Düşleri kötürüm edecek zenginlik neye yarar şu dünyada.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 12,
+    "stem": "Aşağıdaki cümlelerin hangisinde aitlik öbeği bulunmaktadır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Zümrüt yeşili küpeler ona çok yakışmıştı.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Tavşan kanı çayları içince sabah yorgunluğumuz da geçti gitti.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Bizimle ilgilenen kızların hepsi de çok güleryüzlüydü.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Sözlerindeki acı bana çocukluğumu anımsatıyordu.",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Mutfağı geniş bir evde oturmayı hayal ederdi Ayşe hep.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 13,
+    "stem": "Aşağıdaki cümlelerin hangisinde, soru anlamı edatla oluşturulmuş bir sözcük öbeği ile sağlanmıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Bu işe niye karşı olduğunu nasıl açıklayacak ailesine?",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Buraya senin için geldiğini biliyor musun?",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Yabancıların buraya girmemesi için ne gibi önlemler aldın?",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Senin için söylenilenlerinden haberin var mı?",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Bu gibi durumlarda sence nasıl davranmalıyız ona?",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 14,
+    "stem": "Aşağıdaki cümlelerden hangisinde argo sözcük kullanılmıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Her şeye rağmen sana yalan söylemeye dilim varmadı.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Babadan kalan her şeyi bitince, buralardan tüydü gitti.",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Cahildim, dünyanın rengine kandım, diyor saz ustamız.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Bu kadar içten pazarlıklı olmasaydın seni affedebilirdim.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Kalabalığa aldırmadan ona orada ulu orta hakaret etti.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 15,
+    "stem": "İnsanlar; herhangi bir biçimde canlarını yakana, kendisine, ailesine, yakınlarına, komşularına, ülke ve milletine kötülük edenlere, kendilerini sıkıntıya düşürenlere yine din içerikli olan ve kötülük dileyen sözler söyler ve en yüce güç olarak düşündükleri Tanrı’dan bu davranışın cezasını vermesi için dilekte bulunurlar. İşte buna ------- denir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+    "options": [
+     {
+      "key": "A",
+      "text": "İlişki sözleri",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Kargış",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Alkış",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Argo",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "İkileme",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 16,
+    "stem": "2023 YAZ OKULU - A Türkçede bütün sözcük türlerinden ikileme yapmak mümkünken, özel isimlerle ikileme yapılmamaktadır. Buna göre aşağıdakilerden hangisi yukarıdaki duruma uymamaktadır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Hayatı olduğu gibi kabul etmek, yerli yersiz üzülmemek gerek.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Bütün borçlarını günü gününe ödemeye çalışırdı.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Geçmişteki hatalarının bedeli olarak evini haraç mezat satmak zorunda kaldı.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Ağır ağır çıkacaksın bu merdivenleri diyordu ya Haşim.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Babam, Onu dinlemeyen ablama gördün mü sonunda Hanya'yı Konya'yı, diye çıkıştı.",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 17,
+    "stem": "\"Çalışan çabalayan insanlar her zaman etraflarında fark edilir.\" cümlesi aşağıdakilerden hangi atasözü ile tamamlanırsa anlam pekiştirilir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Boş çuval dik durmaz.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Can çıkmadan huy çıkmaz.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Keskin sirke küpüne zarardır.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "İşleyen demir ışıldar.",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Elden gelen öğün olmaz, o da vaktinde bulunmaz.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 18,
+    "stem": "Türkçe, dile getirilmesi en güç olan, ayrıntı sayılabilecek kavramları son derece canlı imgelerle anlatan, söz fırçasıyla insan zihninde canlı resimler çizebilen güçlü bir dildir. Söz sanatı sayılan anlam olayları içinden somutlaştırma ile dilde çok anlamlılığı sağlayan eğilim, Türkçede en güzel örneklerini bulur. En ince, ayrıntı sayılabilecek soyut kavramlar, somutlardan yararlanılarak en güçlü bir biçimde anlatılır. Yukarıdaki paragrafta Türkçenin hangi özelliği vurgulanmaktadır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Coğrafi yaygınlık",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Tarihsel derinlik",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Akrabalık adlarında çeşitlilik",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Yapım eklerinin çokluğu",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Söz varlığı ve anlatım gücü",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 19,
+    "stem": "Aşağıdakilerden hangisi dilin kullanımı sırasında ortaya çıkan sorunlardan biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Sözcüklerin yanlış söylenmesi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Dilin sözcük sayısının az olması",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Sözcüklerin yanlış yazılması",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Sözcüklere yanlış anlam yüklenmesi",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Cümlenin ögeleri arasındaki uyumsuzluktan kaynaklanan anlatım bozukluğu",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 20,
+    "stem": "Aşağıdakilerden hangisi Türk Dil Kurumunun yabancı kaynaklı sözlere karşılık önerdiği sözlerden değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "selfie - özçekim",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "anchorman - ana haber sunucusu",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "viyadük - köprü yol",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "arboretum - ağaç parkı",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "mobbing - aldırma",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   }
+  ]
  },
  {
   "exam_id": "20222023-guz-final-b",
@@ -32594,6 +37245,678 @@
   "corrections": null
  },
  {
+  "exam_id": "20212022-yaz-a",
+  "year": "2021-2022",
+  "term": "yaz",
+  "group": "A",
+  "file": "TÜRK DİLİ I - Çıkmış Sınav Soruları (1).pdf",
+  "exam": "yaz",
+  "answer_key": {
+   "1": "C",
+   "2": "E",
+   "3": "D",
+   "4": "A",
+   "5": "C",
+   "6": "B",
+   "7": "D",
+   "8": "B",
+   "9": "B",
+   "10": "E",
+   "11": "C",
+   "12": "A",
+   "13": "E",
+   "14": "C",
+   "15": "A",
+   "16": "D",
+   "17": "B",
+   "18": "A",
+   "19": "D",
+   "20": "E"
+  },
+  "questions": [
+   {
+    "n": 1,
+    "stem": "Aşağıdakilerden hangisi Altay dillerinden biridir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Malayca",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Farsça",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Türkçe",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Arapça",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Hintçe",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 2,
+    "stem": "Aşağıdakilerden hangisi kutsal dil olarak kabul gören dillerdendir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "İngilizce",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "İtalyanca",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Farsça",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Latince",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "İbranice",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 3,
+    "stem": "Bütün Türklerin Latin harflerine geçmesi tavsiye kararı aşağıdakilerden hangisinde alınmıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Dil Encümeni Kuruluşu",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Türk Dil Kurumu Kuruluşu",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Yeni Lisan Hareketi",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Bakü Türkoloji Kongresi",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Yazı Devrimi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 4,
+    "stem": "Aşağıdakilerin hangisi Eski Oğuz Türkçesi döneminde eserler vermiş şairlerden biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ali Şir Nevâyî",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Devletoğlu Yusuf",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Âşık Paşa",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Yunus Emre",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Hoca Mesut",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 5,
+    "stem": "II. Meşrutiyet’in ilanından sonra Selanik'te \"Genç Kalemler\" dergisini çıkaran isimler aşağıdakilerinden hangisinde birlikte ve doğru verilmiştir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ahmet Haşim- Tevfik Fikret- Ali Canip",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Yahya Kemal- Mehmet Emin –Mehmet Akif",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ömer Seyfettin- Ali Canip- Ziya Gökalp",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Ziya Paşa- Namık Kemal- Şinasi",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Ziya Gökalp- Tevfik Fikret- Necip Asım",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 6,
+    "stem": "kör > gör örneğinde görülen ses olayı aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Göçüşme",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Ötümlüleşme",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Süreklileşme",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Ön damaksıllaşma",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Süreksizleşme",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 7,
+    "stem": "Bir süre ilerledikten sonra, toprağı kazan bir köylü gördük. Yukarıdaki cümlede altı çizili sözcüklerde görülen ses olayları aşağıdaki seçeneklerden hangisinde doğru ve birlikte verilmiştir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ötümsüzleşme- Ünsüz düşmesi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Ön damaksıllaşma- Göçüşme",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ünlü türemesi- Ünsüz düşmesi",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Ünsüz benzeşmesi- Ötümlüleşme",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Ünlü genişlemesi- Art damaksıllaşma",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 8,
+    "stem": "Aşağıdakilerden hangisi ‘örnekseme’ yoluyla üretilmiş bir kelimedir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "toptan",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "imge",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "uydu",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "popüler",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "yakacak",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 9,
+    "stem": "Aşağıdakilerin hangisi ‘genelleşme’ yoluyla üretilmiş bir sözcüktür?",
+    "options": [
+     {
+      "key": "A",
+      "text": "mokasen",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "neskafe",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "patates",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "demet",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "başkan",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 10,
+    "stem": "“Görüştürülmemek” sözcüğünün tabanı aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "gör",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "görüş",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "görüştür",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "görüştürül",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "görüştürülme",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 11,
+    "stem": "Sanki bir parçam genişliyor, farklı bir biçimde soluk alıyordu. Yukarıdaki cümle ile ilgili aşağıdakilerden hangisi yanlıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Yapılarına göre birleşik cümlelerdir.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Anlamına göre olumlu cümlelerdir.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Yüklemin türüne göre ad cümleleridir.",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Ögelerinin dizilişine göre kurallı cümle lerdir.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Yapısına göre ortak özneli sıralı cümledir.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 12,
+    "stem": "2022 YAZ OKULU - A Aşağıdaki cümlelerden hangisinin yüklemi bir kelime grubundan oluşmaktadır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Hiçbir şey olmamış gibi yemeğine devam etti.",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Yerinden çıkmasın diye elimi kalbime bastırdım.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Masanın üstüne birkaç renkli biblo yerleştirdim.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Düşmemek için bir ağaca yaslandım.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Mark Twain Kurulu’na bir Türk yazarın aday gösterilmesi istenmişti.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 13,
+    "stem": "Atasözleriyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Atasözlerinde özlülük belirgin bir kuraldır.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Atasözlerinde gereksiz görülecek bir sözcüğe rastlanmaz.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Atasözleri ağızdan ağ ıza nakledil diğinden kalıplaşırlar.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Atasözleri genellikle bir ya da iki cümledir.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Atasözlerinde bazı sözcükler değiştirilebilir.",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 14,
+    "stem": "Aşağıdaki ilişki sözlerinden hangisi iki kişi sohbet ederken üçüncü bir kişinin iyiliğinden söz edilecekse kullanılır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Uğurlar olsun.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Hızır yoldaşın olsun.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Sizden iyi olmasın.",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Yolunuz açık olsun.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Aydınlık içinde kalasın.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 15,
+    "stem": "Aşağıdakilerden hangisi argonun genel ilkelerinden biri değildir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Genel dildeki sözcükleri somut biçimde kullanma",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Hayvanları ve eşyaları konuşturma",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Yabancı kökenli sözcükler kullanma",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Eski sözlerden ve ağız unsurlarından yararlanma",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Örtülü sözler kullanma",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 16,
+    "stem": "Aşağıdaki yabancı kökenli sözcüklerden hangisinin Türkçe karşılığı yanlıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "rating - değerlendirme",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "e-mail - e-posta",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "center - merkez",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "bodyguard - açıklayıcı",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "server - sunucu",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 17,
+    "stem": "Türkçede en fazla alıntı sözcük hangi dile aittir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "İtalyanca",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Arapça",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Farsça",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "İngilizce",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Fransızca",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 18,
+    "stem": "Aşağıdaki cümlelerin hangisinde Türkçenin söyleyiş ve yazımına uygun olmayan bir sözcük vardır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Dün akşamki showu izledin mi?",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Rakipleri çok dişli çıktı.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Cesaretimi kıramazsın, oraya gideceğim.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Selden köprünün ayakları selden zarar görmüş.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Torbayı kapının koluna astım.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 19,
+    "stem": "Bir sözcüğün ses, hece, ton, vurgu bakımından söylenme biçimi olarak tanımlanan dilbilgisi terimine ne ad verilir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "tonlama",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "yazım",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "ezgi",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "söyleyiş",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "imla",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 20,
+    "stem": "Ülkemizde yazım kurallarını belirleme ve yazım kılavuzu hazırlama görevi yasa ile aşağıdakilerden hangi kuruma verilmiştir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Radyo Televizyon Üst Kurulu",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Basın İlan Kurumu",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Milli Eğitim Bakanlığı",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Kültür Bakanlığı",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Türk Dil Kurumu",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   }
+  ]
+ },
+ {
   "exam_id": "20212022-guz-final-b",
   "year": "2021-2022",
   "term": "guz",
@@ -39010,5 +44333,677 @@
    }
   ],
   "corrections": null
+ },
+ {
+  "exam_id": "20202021-yaz-a",
+  "year": "2020-2021",
+  "term": "yaz",
+  "group": "A",
+  "file": "TÜRK DİLİ I - Çıkmış Sınav Soruları.pdf",
+  "exam": "yaz",
+  "answer_key": {
+   "1": "C",
+   "2": "D",
+   "3": "B",
+   "4": "A",
+   "5": "B",
+   "6": "E",
+   "7": "B",
+   "8": "E",
+   "9": "E",
+   "10": "D",
+   "11": "C",
+   "12": "D",
+   "13": "E",
+   "14": "B",
+   "15": "C",
+   "16": "A",
+   "17": "A",
+   "18": "D",
+   "19": "A",
+   "20": "C"
+  },
+  "questions": [
+   {
+    "n": 1,
+    "stem": "Aşağıdakilerden hangisi Köktürk alfabesiyle yazılmış bir yazıttır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Kutadgu Bilig",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Dede Korkut",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Irk Bitig",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "Hüsrev ü Şirin",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Bugut yazıtı",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 2,
+    "stem": "Türk dilinin yayılması ile ilgili aşağıda verilen bilgilerden hangisi yanlıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Türkçe pek çok ülkede yabancı dil olarak öğretilmektedir.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Kuzey Kıbrıs Türk Cumhuriyeti’nin resmî dili Türkçedir.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Türkçe, Osmanlı Devleti döneminde “imparatorluk dili” niteliğini kazanmıştır.",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Osmanlı Devleti dağıldıktan sonra Türk dilinin kullanımı kaybedilen topraklarda tamamen bitmiştir.",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Türk yazı dilleri içerisinde en fazla konuşura sahip Türkiye Türkçesi, yalnızca Türkiye Cumhuriyeti sınırları içerisinde değil Balkanlar’da, Orta Doğu’da, Kafkaslar’da yazı dili olarak kullanılmaktadır.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 3,
+    "stem": "Türk Dil Kurumu tarafından birinci baskı Türkçe Sözlük aşağıdaki yıllardan hangisinde çıkarılmıştır?",
+    "options": [
+     {
+      "key": "A",
+      "text": "1954",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "1945",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "1936",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "1932",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "1901",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 4,
+    "stem": "\"Sallanmaz o kalkışta ne mendil ne de bir kol.\" Cümlesinde altı çizili bölüm cümlenin hangi ögesidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Özne",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Dolaylı tümleç",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Belirtili Nesne",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Zarf tümleci",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Cümle dışı öge",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 5,
+    "stem": "kirpik > kiprik/ tiş > diş örneklerinde görülen ses olayları sırasıyla hangi seçenekte doğru verilmiştir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ötümlüleşme- süreksizleşme",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Göçüşme- ötümlüleşme",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Ötümsüzleşme- benzeşme",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Benzeşme- göçüşme",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Süreklileşme- göçüşme",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 6,
+    "stem": "Dillerin zenginliğinin başta gelen ölçüsü aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Dilin bilim dili olarak kullanılması",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Dili konuşan insan sayısının fazlalığı",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Sözcük sayısının çokluğu",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Dilin konuşulduğu coğrafyanın genişliği",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Çeşitli duygu, düşünce ve kavramları anlatabilme gücü",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 7,
+    "stem": "“Bu kuram kaynağını ilkel insanlara dayandırmaktadır. Onlara göre dilin temeli, insanın ilkel coşkularının bilinçsiz anlatımlarıdır. Yani dil; insanların sevinme, üzülme, yorulma, rahatlama, korkma, şaşırma vb. gibi durumlarda istem dışı çıkardıkları seslerden oluşmuştur.” Dilin doğuşunu yukarıdaki gibi açıklayan kuram aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ding dong kuramı",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Ünlem kuramı",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "Yansıma kuramı",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Güneş dil kuramı",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Etkileşim kuramı",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 8,
+    "stem": "Aşağıdakilerden hangisi Türkçe üzerinde İngilizcenin etkisi nin art masına neden olan temel olaylardan biridir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Türklerin farklı coğrafyaya yayılması",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Tanzimat Fermanı ile birlikte Batı’ya yöneli ş",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Birinci Dünya Savaşı’nın başlaması",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Türklerin İslamiyet ile karşılaşması",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "İkinci Dünya Savaşı’ndan sonra Anglosakson kültürün egemenlik alanının artması",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 9,
+    "stem": "Aşağıdakilerden hangisi Kıpçak Türkçesinin günümüzdeki devamı olarak kabul edilen çağdaş lehçelerden biridir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Azerbaycan Türkçesi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Özbek Türkçesi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Gagavuz Türkçesi",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Çağatay Türkçesi",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Tatar Türkçesi",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 10,
+    "stem": "Türk lehçelerinden biri olan Halaçça'nın konuşulduğu ülke aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Gürcistan",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Azerbaycan",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Çin",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "İran",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Afganistan",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 11,
+    "stem": "2021 YAZ OKULU - A Aşağıdakilerden hangisi fiil kök ve gövdelerinden kurulu ikilemeye örnektir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "uslu uslu oturmak",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "için için yanmak",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "dönüp dönüp bakmak",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "dereden tepeden konuşmak",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "dilden dile dolaşmak",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 12,
+    "stem": "“ses” sözcüğündeki ünsüzün özellikleri aşağıdakilerin hangisinde doğru olarak verilmiştir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Titreşimli, sürekli, art damak",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Titreşimli, süreksiz, diş-dudak",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Titreşimsiz, sürekli, ön damak",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Titreşimsiz, diş, sürekli",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Titreşimsiz, süreksiz, gırtlak",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 13,
+    "stem": "“Bir dil ailesi içinde yer alan, ancak coğrafi bakımdan ailenin diğer üyelerine komşu ya da yakın olmayan veya aynı dil ailesi içinde yakın akrabası bulunmayan dil türüne ------- denir.” Yukarıdaki boşluğa aşağıdakilerden hangisi getirilmelidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "yapay dil",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "bölgesel dil",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "azınlık dili",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "uluslararası dil",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "izole dil",
+      "isCorrect": true
+     }
+    ],
+    "correct": "E"
+   },
+   {
+    "n": 14,
+    "stem": "Aşağıdakilerden hangisi ‘örnekseme’ yoluyla üretilmiş bir kelimedir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "popüler",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "okul",
+      "isCorrect": true
+     },
+     {
+      "key": "C",
+      "text": "yakacak",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "uydu",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "toptan",
+      "isCorrect": false
+     }
+    ],
+    "correct": "B"
+   },
+   {
+    "n": 15,
+    "stem": "Bakü Türkoloji Kongresi ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Türkçede çift harflerin yer almasına karar verilmiştir.",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Alfabe değişikliği için bütün Türk lehçelerinden ortak sesler alınması kararı çıkmıştır.",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Bütün Türklerin Latin harflerine geçmesi tavsiye kararı bu kongrede alınmıştır.",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "İşaretli harflere olabildiğince çok yer verilmesi kararı kabul edilmiştir.",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Dil Encümeni bu kongrede bütün Türkleri temsil etmiştir.",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   },
+   {
+    "n": 16,
+    "stem": "yokarı > yukarı örneğinde görülen ses olayı aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ünlü daralması",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Ünlü genişlemesi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Ön damaksıllaşma",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Ünlü Türemesi",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Ünsüz benzeşmesi",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 17,
+    "stem": "“Haberi duyar duymaz sağa sola telefon etmeye başladı.” Yukarıdaki cümlede yer alan altı çizili söz grubunun cümledeki görevi aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "İkileme öbeği",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Sıfat-fiil öbeği",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Edat öbeği",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Yaklaşma öbeği",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Bağlama öbeği",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 18,
+    "stem": "“Stres sizi yönetmesin, siz stresi yönetin.” cümlesi aşağıdaki cümle türlerinden hangisine örnektir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Ünlem cümlesi",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "Soru cümlesi",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Bağlı cümle",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Emir cümlesi",
+      "isCorrect": true
+     },
+     {
+      "key": "E",
+      "text": "Devrik cümle",
+      "isCorrect": false
+     }
+    ],
+    "correct": "D"
+   },
+   {
+    "n": 19,
+    "stem": "“Hava karardıktan sonra bu sokakta kimse kalmaz.” Cümlesinde altı çizili sözcüğün türü aşağıdakilerden hangisidir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Sıfat",
+      "isCorrect": true
+     },
+     {
+      "key": "B",
+      "text": "Edat",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "Zamir",
+      "isCorrect": false
+     },
+     {
+      "key": "D",
+      "text": "Bağlaç",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "Zarf",
+      "isCorrect": false
+     }
+    ],
+    "correct": "A"
+   },
+   {
+    "n": 20,
+    "stem": "Seslerden oluşan dilin belli kurallarla yazıya geçirilmesine ne ad verilir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "söyleyiş",
+      "isCorrect": false
+     },
+     {
+      "key": "B",
+      "text": "sesletim",
+      "isCorrect": false
+     },
+     {
+      "key": "C",
+      "text": "yazım",
+      "isCorrect": true
+     },
+     {
+      "key": "D",
+      "text": "söyleniş",
+      "isCorrect": false
+     },
+     {
+      "key": "E",
+      "text": "telaffuz",
+      "isCorrect": false
+     }
+    ],
+    "correct": "C"
+   }
+  ]
  }
 ]

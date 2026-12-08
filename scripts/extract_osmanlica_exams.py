@@ -37,7 +37,7 @@ TOP, BOTTOM = 92, 772  # başlık ve alt bilgi dışı
 MID = 297  # iki sütunun sınırı
 PX_PER_PT = 2.7  # PNG çözünürlüğü; CSS genişliği bunun yarısı
 
-HEAD_RE = re.compile(r"(20\d{2}(?:-20\d{2})?)\s+GÜZ\s+(ARA|DÖNEM\s+SONU)\s*-\s*([A-E])")
+HEAD_RE = re.compile(r"(20\d{2}(?:-20\d{2})?)\s+(?:GÜZ\s+)?(ARA|DÖNEM\s+SONU|YAZ\s+OKULU)\s*-\s*([A-E])")
 KEY_RE = re.compile(r"([A-E])\s+Grubu\s+Cevap\s+Anahtar")
 
 
@@ -192,8 +192,12 @@ def answer_key(page):
         if re.fullmatch(r"[A-E]", w[4]):
             rows.setdefault(round(w[1]), []).append(w)
     best = max(rows.values(), key=len)
+    # "İ" = iptal edilen soru (2021 yaz okulu 4. soru); harfi satırın birkaç pt üstünde durur.
+    # Sırayı korumak için sayılır ama anahtara yazılmaz, yoksa sonraki cevaplar bir soru kayar.
+    y = best[0][1]
+    best = best + [w for w in words if w[4] == "İ" and abs(w[1] - y) < 8]
     best.sort(key=lambda w: w[0])
-    return {str(i + 1): w[4] for i, w in enumerate(best)}
+    return {str(i + 1): w[4] for i, w in enumerate(best) if w[4] != "İ"}
 
 
 def extract_pdf(pdf: Path, notes: dict | None = None) -> list[dict]:
@@ -214,16 +218,17 @@ def extract_pdf(pdf: Path, notes: dict | None = None) -> list[dict]:
         if not head:
             continue
         year, kind, group = head.group(1), head.group(2), head.group(3)
-        kind = "vize" if kind == "ARA" else "final"
+        kind = "vize" if kind == "ARA" else "yaz" if kind.startswith("YAZ") else "final"
         if "-" not in year:
-            # "2022 GÜZ" başlıklı oturumların filigranı "2021-2022 Güz Dönemi" der.
+            # "2022 GÜZ" başlıklı oturumların filigranı "2021-2022 Güz Dönemi" der; "2023 YAZ OKULU" da 2022-2023'tür.
             year = f"{int(year) - 1}-{year}"
-        exam_id = f"{year.replace('-', '')}-guz-{kind}-{group.lower()}"
+        y = year.replace('-', '')
+        exam_id = f"{y}-yaz-{group.lower()}" if kind == "yaz" else f"{y}-guz-{kind}-{group.lower()}"
         if not current or current["exam_id"] != exam_id:
-            current = {"year": year, "term": "guz", "exam_id": exam_id, "group": group,
+            current = {"year": year, "term": "yaz" if kind == "yaz" else "guz", "exam_id": exam_id, "group": group,
                        "file": pdf.name, "answer_key": {}, "questions": []}
-            if kind == "final":
-                current["exam"] = "final"
+            if kind in ("final", "yaz"):
+                current["exam"] = kind
             exams.append(current)
         current["questions"].extend(page_questions(doc, page, cache))
     for exam in exams:
@@ -238,9 +243,9 @@ def extract_pdf(pdf: Path, notes: dict | None = None) -> list[dict]:
 
 
 def main() -> int:
+    # Eski resimleri silme: SRC'de olmayan PDF'lerin (ör. yalnız import_aof_exams.py ile eklenen oturumlar)
+    # resimleri de burada durur. Kullanılmayan bir resim zararsızdır; eksik resim sitede kırık görünür.
     IMG_DIR.mkdir(parents=True, exist_ok=True)
-    for old in IMG_DIR.glob("*.png"):
-        old.unlink()
     notes = json.loads(NOTES.read_text(encoding="utf-8")) if NOTES.exists() else {}
     exams = []
     for pdf in sorted(SRC.glob("*Sınav Soruları*.pdf")):
