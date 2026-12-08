@@ -136,6 +136,22 @@ class TestCizgiBundle(unittest.TestCase):
             js = (root / "site" / "cizgi.js").read_text(encoding="utf-8")
             self.assertEqual(js, 'window.CIZGI = {"x":{"uniteler":[]}};\n')
 
+    def test_write_cizgi_adds_the_strip_video_when_the_mp4_exists(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "data" / "x").mkdir(parents=True)
+            (root / "data" / "x" / "cizgi.json").write_text(
+                '{"uniteler": [{"unite": 2, "seritler": [{"id": 1, "paneller": []}, {"id": 2, "paneller": []}]}]}',
+                encoding="utf-8")
+            video = root / "site" / "assets" / "x" / "cizgi-video"
+            video.mkdir(parents=True)
+            (video / "u2-s1.mp4").write_bytes(b"\x00")
+            build_mod.write_cizgi(root, root / "site", ["x"])
+            js = (root / "site" / "cizgi.js").read_text(encoding="utf-8")
+            seritler = json.loads(js.split("=", 1)[1].strip().rstrip(";"))["x"]["uniteler"][0]["seritler"]
+            self.assertEqual(seritler[0]["video"], "assets/x/cizgi-video/u2-s1.mp4")
+            self.assertNotIn("video", seritler[1])
+
     def test_progress_is_reset_with_results(self) -> None:
         self.assertTrue(re.search(r'"karne", "cizgi"\]\) study\[k\]', APP))
 

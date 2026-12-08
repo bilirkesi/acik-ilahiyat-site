@@ -254,7 +254,15 @@ def write_cizgi(root, site, order):
     for slug in order:
         f = root / "data" / slug / "cizgi.json"
         if f.exists():
-            out[slug] = json.loads(f.read_text(encoding="utf-8"))
+            d = json.loads(f.read_text(encoding="utf-8"))
+            # Şerit videosu (scripts/cizgi_video.py çıktısı) varsa senaryoya yolunu ekle:
+            # site/assets/<slug>/cizgi-video/u<ünite>-s<şerit>.mp4. Dosya yoksa şeritte video olmaz.
+            for u in d.get("uniteler") or []:
+                for s in u.get("seritler") or []:
+                    rel = f"assets/{slug}/cizgi-video/u{u.get('unite')}-s{s.get('id')}.mp4"
+                    if (site / rel).exists():
+                        s["video"] = rel
+            out[slug] = d
     (site / "cizgi.js").write_text("window.CIZGI = " + json.dumps(out, ensure_ascii=False, separators=(",", ":")) + ";\n",
                                    encoding="utf-8")
 
