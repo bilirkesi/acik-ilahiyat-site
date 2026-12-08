@@ -1167,8 +1167,14 @@
   const PAST = () => (window.PAST_EXAMS || {});
 
   function pastFor(slug) {
-    return (PAST()[slug] || []).slice().sort((a, b) => String(b.year || b.exam_id).localeCompare(String(a.year || a.exam_id)));
+    return (PAST()[slug] || []).slice().sort((a, b) => String(b.year || b.exam_id).localeCompare(String(a.year || a.exam_id))
+      || pastKind(a).localeCompare(pastKind(b)) || String(a.group || "").localeCompare(String(b.group || "")));
   }
+  // Çıkmış oturumun türü: dönem sonu oturumları "exam": "final" ve "-final-" kimliği taşır, gerisi vizedir.
+  function pastKind(e) {
+    return e && (e.exam === "final" || /-final(-|$)/.test(e.exam_id || "")) ? "final" : "vize";
+  }
+  const pastKindName = (e) => (pastKind(e) === "final" ? "final" : "vize");
 
   function examKindMeta(kind) {
     if (kind === "vize") return { title: "Vize", note: "Dönem içi üniteler; çıkmış vize arşivi varsa burada." };
@@ -1204,10 +1210,10 @@
       },
       {
         kind: "vize",
-        title: "Çıkmış vize arşivi",
+        title: "Çıkmış sınav arşivi",
         desc: totalPast
-          ? `${sessions.length} oturum · ${totalPast} soru · cevap anahtarlı puanlı mod.`
-          : "Bu ders için çıkmış vize arşivi henüz yok.",
+          ? `${sessions.length} oturum (vize ve final) · ${totalPast} soru · cevap anahtarlı puanlı mod.`
+          : "Bu ders için çıkmış sınav arşivi henüz yok.",
         href: sessions.length ? `#/course/${c.slug}/past/${encodeURIComponent(sessions[0].exam_id)}` : null,
         badge: totalPast ? "Puanlı" : "Yakında",
       },
@@ -1224,7 +1230,7 @@
       const id = encodeURIComponent(s.exam_id);
       return `<li class="past-row">
         <div>
-          <a href="#/course/${c.slug}/past/${id}"><strong>${esc(s.year || s.exam_id)}</strong>${s.group ? " · " + esc(s.group) + " grup" : ""} · ${esc(String(s.term || "guz").replace("guz", "Güz").replace("bahar", "Bahar").replace("yaz", "Yaz"))} vize</a>
+          <a href="#/course/${c.slug}/past/${id}"><strong>${esc(s.year || s.exam_id)}</strong>${s.group ? " · " + esc(s.group) + " grup" : ""} · ${esc(String(s.term || "guz").replace("guz", "Güz").replace("bahar", "Bahar").replace("yaz", "Yaz"))} ${pastKindName(s)}</a>
           <div class="muted" style="font-size:.82rem">${n} soru${s.hasAnswerKey === false ? "" : " · cevap anahtarı var"}</div>
         </div>
         <div class="btn-row" style="margin:0">
@@ -1245,9 +1251,9 @@
         </a>`).join("")}
         ${unitQuizCard(c)}
         <a class="exam-card" href="#/karisik?ders=${c.slug}"><span class="exam-badge">Karışık</span><h3>Karışık test</h3><p>Bu dersten ünite seçerek alıştırma ya da süreli deneme sınavı.</p></a>
-        ${sessions.length ? `<a class="exam-card" href="#/sikcikan?ders=${c.slug}"><span class="exam-badge">Strateji</span><h3>Sık çıkan konular</h3><p>Çıkmış vizelerde ünite dağılımı ve yıllarca tekrar sorulan konular.</p></a>` : ""}
+        ${sessions.length ? `<a class="exam-card" href="#/sikcikan?ders=${c.slug}"><span class="exam-badge">Strateji</span><h3>Sık çıkan konular</h3><p>Çıkmış vize ve finallerde ünite dağılımı ve yıllarca tekrar sorulan konular.</p></a>` : ""}
       </div>
-      ${sessions.length ? `<h2>Çıkmış vize dönemleri</h2><ul class="past-list">${pastList}</ul>` : ""}`;
+      ${sessions.length ? `<h2>Çıkmış sınav dönemleri</h2><ul class="past-list">${pastList}</ul>` : ""}`;
   }
 
   // ---- ünite quiz'leri (NotebookLM çıkmış soru üretimi) --------------------
@@ -1333,7 +1339,7 @@
       const chips = [
         quizN ? `<a class="btn ghost sm-mini" href="#/course/${c.slug}/quiz">Final (${quizN})</a>` : "",
         unitKeys.length ? `<a class="btn ghost sm-mini" href="#/course/${c.slug}/unit-quiz">Ünite quiz (${unitKeys.length} · ${unitQ})</a>` : "",
-        totalPast ? `<a class="btn ghost sm-mini" href="#/course/${c.slug}/exams">Çıkmış vize (${sessions.length} · ${totalPast})</a>` : "",
+        totalPast ? `<a class="btn ghost sm-mini" href="#/course/${c.slug}/exams">Çıkmış sınav (${sessions.length} · ${totalPast})</a>` : "",
       ].filter(Boolean).join("");
       return `<li class="past-row">
         <div>
@@ -1370,7 +1376,7 @@
         <a class="exam-card" href="#/karisik?mod=deneme"><span class="exam-badge">AÖF formatı</span><h3>Deneme sınavı</h3><p>Seçtiğin derslerden 20 soru, 30 dakika. Sonunda net ve puan; 4 yanlış 1 doğruyu götürür.</p></a>
         <a class="exam-card" href="#/karisik?mod=alistirma"><span class="exam-badge">Karışık</span><h3>Karışık test</h3><p>Ders, kaynak ve ünite seçerek kendi testini oluştur; yanlışlarından ya da hiç çözmediklerinden.</p></a>
         <a class="exam-card" href="#/analiz"><span class="exam-badge">Analiz</span><h3>Gelişim paneli</h3><p>Ünite ünite doğruluk, en zayıf 10 konu ve deneme puanlarının gelişimi.</p></a>
-        <a class="exam-card" href="#/sikcikan"><span class="exam-badge">Strateji</span><h3>Sık çıkan konular</h3><p>Çıkmış vizelerde hangi üniteden kaç soru geldi, hangi konular yıllarca tekrar soruldu.</p></a>
+        <a class="exam-card" href="#/sikcikan"><span class="exam-badge">Strateji</span><h3>Sık çıkan konular</h3><p>Çıkmış vize ve finallerde hangi üniteden kaç soru geldi, hangi konular yıllarca tekrar soruldu.</p></a>
         <a class="exam-card" href="#/puan"><span class="exam-badge">Hesapla</span><h3>Not hesaplayıcı</h3><p>Finalde kaç alman gerektiği ve bugün sınava girsen tahmini puanın.</p></a>
       </div>
       <h2>Dersler</h2>
@@ -1407,9 +1413,9 @@
         </ol>
         <div id="sol-guide" data-exam="${esc(exam.exam_id)}" data-course="${esc(c.slug)}" data-n="${n}"></div>`;
     }
-    return `<p class="crumbs"><a href="#/">Katalog</a> / <a href="#/course/${c.slug}">${esc(c.subject)}</a> / <a href="#/course/${c.slug}/exams">Sınavlar</a> / Çıkmış vize</p>
+    return `<p class="crumbs"><a href="#/">Katalog</a> / <a href="#/course/${c.slug}">${esc(c.subject)}</a> / <a href="#/course/${c.slug}/exams">Sınavlar</a> / Çıkmış ${pastKindName(exam)}</p>
       <div class="quiz-head">
-        <div><p class="eyebrow">Çıkmış vize${hasKey ? " · puanlı" : " · anımsama"}</p><h1 style="margin:0">${esc(exam.year || exam.exam_id)}${esc(grp)}</h1></div>
+        <div><p class="eyebrow">Çıkmış ${pastKindName(exam)}${hasKey ? " · puanlı" : " · anımsama"}</p><h1 style="margin:0">${esc(exam.year || exam.exam_id)}${esc(grp)}</h1></div>
         <div class="muted" style="font-size:.9rem">${n} soru · ${hasKey ? "cevap anahtarı var (PDF son sayfa)" : "cevap anahtarı yok"}${exam.group ? " · grup " + esc(exam.group) : ""}</div>
       </div>
       <p class="muted">${hasKey ? "Doğru cevap otomatik işaretlenir. Puan, süre ve seri anlık HUD'da." : "Seçenekler PDF OCR olabilir; kendinizi işaretleyin."}</p>
@@ -1859,7 +1865,7 @@
           if (!q.answerOptions.some((o) => o.isCorrect)) return;
           bank.set(q._qid, {
             q, slug: c.slug, unit: +raw.unit || 0,
-            label: `${exam.year || exam.exam_id} ${termName(exam.term)} vize${exam.group && exam.group !== "A" ? " " + exam.group + " grup" : ""} · ${pastNo(raw, i)}. soru`,
+            label: `${exam.year || exam.exam_id} ${termName(exam.term)} ${pastKindName(exam)}${exam.group && exam.group !== "A" ? " " + exam.group + " grup" : ""} · ${pastNo(raw, i)}. soru`,
             href: `#/course/${c.slug}/past/${encodeURIComponent(exam.exam_id)}?mod=rehber&soru=${i + 1}`,
           });
         });
@@ -3565,7 +3571,7 @@
     return units.map((u, i) => ({ unit: u, k: k[i], avail: cap[i], share: w[i] / total, guessed: !known[i] }));
   }
   // Ders içinde üniteler sırayla gelir (gerçek kitapçık gibi). Ünite içinde seçim eşit değil ağırlıklıdır:
-  // cevabı çıkmış vizelerde birden çok yıl tekrar eden soru (pastFreq.frequentKeys, yarı ömürle) FREQ_W kat,
+  // cevabı çıkmış sınavlarda birden çok yıl tekrar eden soru (pastFreq.frequentKeys, yarı ömürle) FREQ_W kat,
   // hiç çözülmemiş soru NEW_W kat, çıkmış soru ünite quizine göre EXAM_W kat olasıdır. Ağırlıklı çekiliş
   // Efraimidis–Spirakis anahtarıyla yapılır (u^(1/w), en büyükler alınır), böylece aynı soru iki kez gelmez.
   const FREQ_W = 2.2, NEW_W = 0.3, EXAM_W = 1.2;
@@ -3609,8 +3615,12 @@
     const d = exam ? daysUntil(exam.date) : null;
     const lead = `Gerçek sınavın provası: ${ders ? "tek dersten" : "her dersten"} ${GRADING.questions} soru, ${ders ? "bu ders için" : "ders başına"} ${Math.round(GRADING.questions * MOCK_MIN_PER_Q)} dakika, tek kitapçıkta ortak süre. Sorular ${examScopeName(scope)} kapsamındaki ünitelere çıkmış sınavlardaki paylarına göre dağılır; ünite içinde çıkmış vizelerde birden çok yıl tekrar eden cevaplara sahip sorular daha olasıdır. ${scope === "final" ? "Bitirince puanın, not hesaplayıcıdaki (yoksa deneme vizesinden gelen) vize puanınla birleşip dönem sonucunu gösterir; vize tahminini değiştirmez." : `Bitirince her dersin tahmini ${examScopeName(scope)} puanı not hesaplayıcıya yazılır.`}`;
     return `${head}<h1>${name}</h1>
+<<<<<<< HEAD
+      <p class="lead muted">Gerçek sınavın provası: her dersten ${GRADING.questions} soru, ders başına ${Math.round(GRADING.questions * MOCK_MIN_PER_Q)} dakika, tek kitapçıkta ortak süre. Sorular ${examScopeName(scope)} kapsamındaki ünitelere çıkmış sınavlardaki paylarına göre dağılır; ünite içinde çıkmış sınavlarda birden çok yıl tekrar eden cevaplara sahip sorular daha olasıdır. Bitirince her dersin tahmini ${examScopeName(scope)} puanı not hesaplayıcıya yazılır.</p>
+=======
       <p class="lead muted">${lead}</p>
       ${explicit ? `<p class="freq-sum">Kapsam: <b>${examScopeName(scope)}</b>, adresten elle seçildi${over ? ` (sınav planındaki ${examScopeName(plan ? plan.scope : "vize")} yerine)` : ""}. Planlı provaya dönmek için <a href="#/deneme">deneme sayfasını</a> normal aç.</p>` : ""}
+>>>>>>> origin/main
       ${exam ? `<p class="freq-sum"><b>${esc(exam.name)}</b> · ${fmtDate(exam.date)}${d > 0 ? ` · ${d} gün kaldı` : d === 0 ? " · bugün" : ""}</p>` : ""}
       <form class="mix-form desk-card" id="vize-form">
         <fieldset><legend>Dersler</legend><div class="chk-row">
@@ -3655,7 +3665,7 @@
         const freqN = o.freq ? poolIds.filter((id) => { const x = bank.get(id); return x && isFrequentQ(x); }).length : 0;
         return `<p class="vize-row"><b>${esc(bySlug[slug].subject)}</b> <span class="muted small">${n} soru${n < GRADING.questions ? ` (havuzda yalnız ${n} uygun soru var)` : ""}</span><br>
           ${alloc.map((a) => `<span class="chip" title="Çıkmış sınav payı %${Math.round(a.share * 100)}${a.guessed ? ", çıkmış verisi yok, ortalama pay verildi" : ""}">Ünite ${a.unit}: ${a.k}</span>`).join(" ")}
-          ${o.freq ? `<span class="chip chip-soft" title="Havuzunda cevabı çıkmış vizelerde birden çok yıl tekrar eden soru sayısı; bu sorular ${FREQ_W} kat ağırlıkla çekilir">Tekrar eden: ${freqN}</span>` : ""}</p>`;
+          ${o.freq ? `<span class="chip chip-soft" title="Havuzunda cevabı çıkmış sınavlarda birden çok yıl tekrar eden soru sayısı; bu sorular ${FREQ_W} kat ağırlıkla çekilir">Tekrar eden: ${freqN}</span>` : ""}</p>`;
       }).join("");
       const info = document.getElementById("vize-info");
       info.innerHTML = o.courses.length ? `Toplam <b>${total}</b> soru, süre <b>${Math.round(o.courses.length * GRADING.questions * MOCK_MIN_PER_Q)} dakika</b>.` : "En az bir ders seç.";
@@ -3729,8 +3739,8 @@
       <div class="table-wrap"><table class="transcript unit-table"><thead><tr><th>Ders</th><th>D</th><th>Y</th><th>B</th><th>Net</th><th>Puan</th><th>${scope === "final" ? "Sonuç" : "Geçmek için final"}</th></tr></thead><tbody>${rows}</tbody></table></div>
       <p class="muted small">${scope === "final" ? `Sonuç, not hesaplayıcıdaki vize puanınla (yoksa deneme vizesiyle) %${GRADING.midterm} / %${GRADING.final} hesaplanır.` : `Bu puanlar tahmini ${sc} notu olarak <a href="#/puan">not hesaplayıcıya</a> yazıldı; gerçek vize puanını girene kadar finalde kaç alman gerektiği onlarla hesaplanır.`}</p>
       ${opts && opts.freq ? (freqN
-        ? `<p class="muted small">Soruların <b>${freqN}/${ids.length}</b> tanesi çıkmış vizelerde birden çok yıl tekrar eden konulardan seçildi.</p>`
-        : `<p class="muted small">Bu havuzda çıkmış vizelerde birden çok yıl tekrar eden soru az olduğu için bu denemede ağırlık devreye girmedi.</p>`) : ""}
+        ? `<p class="muted small">Soruların <b>${freqN}/${ids.length}</b> tanesi çıkmış sınavlarda birden çok yıl tekrar eden konulardan seçildi.</p>`
+        : `<p class="muted small">Bu havuzda çıkmış sınavlarda birden çok yıl tekrar eden soru az olduğu için bu denemede ağırlık devreye girmedi.</p>`) : ""}
       ${confHtml2}`;
   }
 
@@ -3879,8 +3889,10 @@
       ${rows ? `<table class="forecast-table"><thead><tr><th>Ünite</th><th>Tahmini pay</th><th>Geçmişte soru</th></tr></thead><tbody>${rows}</tbody></table>` : ""}
     </section>`;
   }
-  function frozenForecastHtml(slug) {
-    return Object.entries(SNAPSHOTS).filter(([, s]) => s && s.courses && s.courses[slug])
+  // Tahmin kartları sayfada seçili türle (vize/final) aynı kapsamdaki sınavlar için gösterilir.
+  const examIdKind = (id) => (/final/.test(id) ? "final" : "vize");
+  function frozenForecastHtml(slug, kind) {
+    return Object.entries(SNAPSHOTS).filter(([id, s]) => s && s.courses && s.courses[slug] && (!kind || examIdKind(id) === kind))
       .map(([id, s]) => snapshotSection(id, s, slug)).join("");
   }
   function frozenForecastRows() {
@@ -3905,11 +3917,17 @@
       <ol class="freq-list">${rows.join("")}</ol>` : "";
   }
   let freqCache = {}, freqSig = "";
-  function pastFreq(slug) {
+  // Sınav planı finaldeyse sık çıkanlar, deneme ağırlığı ve hazırlık tahmini çıkmış finallerden hesaplanır.
+  const planKind = () => { const p = activePlan(); return p && p.scope === "final" ? "final" : "vize"; };
+  const pastKindFor = (slug, kind) => (kind === "final" && !pastFor(slug).some((e) => pastKind(e) === "final") ? "vize" : kind);
+  // kind: "vize" ya da "final"; verilmezse sınav planının kapsamı (planKind). O türde oturum yoksa vizeler.
+  function pastFreq(slug, kind) {
     const sig = Object.keys(PAST()).length + ":" + Object.keys(INTERACTIVE()).length;
     if (freqSig !== sig) { freqCache = {}; freqSig = sig; }
-    if (freqCache[slug]) return freqCache[slug];
-    const exams = pastFor(slug);
+    kind = pastKindFor(slug, kind || planKind());
+    const ck = slug + ":" + kind;
+    if (freqCache[ck]) return freqCache[ck];
+    const exams = pastFor(slug).filter((e) => pastKind(e) === kind);
     const seen = new Map();
     const years = new Set();
     for (const exam of exams) {
@@ -3966,8 +3984,8 @@
       }
     }
     concepts.sort((a, b) => b.years - a.years || b.q - a.q || a.term.localeCompare(b.term, "tr"));
-    return (freqCache[slug] = {
-      total: qs.length, wTotal: wTotal || 1, sessions: exams.length, years: years.size,
+    return (freqCache[ck] = {
+      kind, total: qs.length, wTotal: wTotal || 1, sessions: exams.length, years: years.size,
       units: [...units.values()].sort((a, b) => (a.unit || 99) - (b.unit || 99)),
       frequent, frequentKeys: new Set(frequent.map((a) => a.key)), concepts,
     });
@@ -3977,8 +3995,8 @@
 
   // Tahmin karnesi: sınavdan önce dondurulan tahmin (data/forecasts/<id>.json) gerçek sorularla ölçüldüğünde
   // scripts/exam_forecast.py compare özeti university.json forecast.results'a yazar; burada gösterilir.
-  function forecastCard(slug) {
-    const res = Object.entries(FORECAST.results || {}).filter(([, r]) => r && r.courses && r.courses[slug] && r.courses[slug].n);
+  function forecastCard(slug, kind) {
+    const res = Object.entries(FORECAST.results || {}).filter(([id, r]) => r && r.courses && r.courses[slug] && r.courses[slug].n && (!kind || examIdKind(id) === kind));
     if (!res.length) return "";
     const pc = (x) => `%${Math.round(x * 100)}`;
     return res.map(([id, r]) => {
@@ -4021,11 +4039,15 @@
     const slug = bySlug[query.ders] && pastFor(query.ders).length ? query.ders
       : (plan && plan.courses.find((s) => pastFor(s).length)) || withPast[0].slug;
     const c = bySlug[slug];
-    const f = pastFreq(slug);
-    const scope = plan && plan.units[slug] ? new Set(plan.units[slug]) : null;
-    // Sık çıkan cevaplar dersin vize kapsamına göre etiketlenir (plan final olsa bile).
+    // Vize / final seçimi: ?sinav=vize|final, yoksa sınav planının kapsamı.
+    const hasFinal = pastFor(slug).some((e) => pastKind(e) === "final");
+    const f = pastFreq(slug, query.sinav === "final" || query.sinav === "vize" ? query.sinav : planKind());
+    const kind = f.kind, kw = kind === "final" ? "final" : "vize";
+    // Plan kapsamı yalnız planla aynı türde gösterilir (vize planında final sayımı tüm üniteleri kapsar).
+    const scope = plan && plan.units[slug] && (plan.scope === "final" ? "final" : "vize") === kind ? new Set(plan.units[slug]) : null;
+    // Vize sayımında sık çıkan cevaplar dersin vize kapsamına göre etiketlenir (plan final olsa bile).
     const vizeScope = new Set(defaultUnits(c, "vize"));
-    const outOfVize = (a) => !!a.unit && !vizeScope.has(a.unit);
+    const outOfVize = (a) => kind === "vize" && !!a.unit && !vizeScope.has(a.unit);
     const mine = new Map(unitStats().filter((u) => u.slug === slug).map((u) => [u.unit, u]));
     // Öncelik: sınavdaki payı yüksek ve senin doğruluğun düşük (ya da hiç çözmediğin) üniteler.
     const known = f.units.filter((u) => u.unit && (!scope || scope.has(u.unit)));
@@ -4048,19 +4070,23 @@
     }).join("");
     const ansRow = (a) => `<li${outOfVize(a) ? ` class="out"` : ""}><a href="${esc(a.href)}">${esc(a.text)}</a> <span class="muted small">${a.years.size} yıl${a.n > a.years.size ? ` · ${a.n} soru` : ""}${a.unit ? ` · Ünite ${a.unit}` : ""}</span>${outOfVize(a) ? ` <span class="badge none">Vize kapsamı dışı</span>` : ""}</li>`;
     const conRow = (k) => `<li><a href="#/course/${slug}/chapter/${k.n}">${esc(k.term)}</a> <span class="muted small">${k.years} yıl · ${k.q} soru · ${k.n}. bölüm</span> <a class="small" href="#/kavram?ders=${slug}&bolum=${k.n}&calis=1">desteyle çalış</a></li>`;
-    const chips = withPast.map((x) => chipLink(`#/sikcikan?ders=${x.slug}`, x.slug === slug, esc(x.subject))).join("");
+    const sq = query.sinav ? `&sinav=${kind}` : "";
+    const chips = withPast.map((x) => chipLink(`#/sikcikan?ders=${x.slug}${sq}`, x.slug === slug, esc(x.subject))).join("");
+    const kindChips = hasFinal ? `<div class="chip-row filter-row" aria-label="Sınav türü">${[["vize", "Vize"], ["final", "Final"]]
+      .map(([k, t]) => chipLink(`#/sikcikan?ders=${slug}&sinav=${k}`, k === kind, t)).join("")}</div>` : "";
     return `${head}<h1>Sık çıkan konular</h1>
-      <p class="lead muted">Çıkmış vizelerde hangi üniteden kaç soru geldiği ve hangi konuların yıllar içinde tekrar tekrar sorulduğu. Zamanın azsa önce buradan başla.</p>
+      <p class="lead muted">Çıkmış ${kw}lerde hangi üniteden kaç soru geldiği ve hangi konuların yıllar içinde tekrar tekrar sorulduğu. Zamanın azsa önce buradan başla.</p>
       <div class="chip-row filter-row">${chips}</div>
-      <p class="freq-sum"><b>${esc(c.subject)}</b> · ${f.sessions} oturum · ${f.years} yıl · ${f.total} farklı soru</p>
+      ${kindChips}
+      <p class="freq-sum"><b>${esc(c.subject)}</b> · çıkmış ${kw}ler · ${f.sessions} oturum · ${f.years} yıl · ${f.total} farklı soru</p>
       <h2>Ünitelere göre</h2>
       ${scope ? `<p class="muted small">Sınav planındaki kapsam (${plan.scope === "vize" ? "vize" : "final"}): Ünite ${[...scope].sort((a, b) => a - b).join(", ")}. "Önce bu", kapsamda payı büyük ve senin zayıf olduğun ünitelerdir.</p>` : `<p class="muted small">"Önce bu", sınavda payı büyük ve senin zayıf olduğun (ya da hiç çözmediğin) ünitelerdir.</p>`}
       ${+FORECAST.halfLife ? `<p class="muted small">Yüzdeler son yıllara daha çok ağırlık verir: ${FORECAST.halfLife} yıl önceki bir soru yarım sayılır (geçmiş sınavlarla yapılan testte bu yöntem daha isabetli çıktı).</p>` : ""}
       <ol class="freq-list">${unitRows}</ol>
-      ${frozenForecastHtml(slug)}
-      ${forecastCard(slug)}
+      ${frozenForecastHtml(slug, kind)}
+      ${forecastCard(slug, kind)}
       <h2>Birden çok yıl sorulan konular</h2>
-      ${f.frequent.length ? `<p class="muted">Aşağıdakiler en az iki farklı yılın vizesinde doğru cevap olarak çıktı. Dokununca sorunun çözümü açılır.${f.frequent.some(outOfVize) ? " Vize kapsamı dışındaki ünitelerden gelenler etiketlidir; vize için öncelik değildir." : ""}</p>
+      ${f.frequent.length ? `<p class="muted">Aşağıdakiler en az iki farklı yılın ${kw}inde doğru cevap olarak çıktı. Dokununca sorunun çözümü açılır.${f.frequent.some(outOfVize) ? " Vize kapsamı dışındaki ünitelerden gelenler etiketlidir; vize için öncelik değildir." : ""}</p>
         <ol class="freq-answers">${f.frequent.slice(0, 20).map(ansRow).join("")}</ol>
         ${f.frequent.length > 20 ? `<details><summary>${f.frequent.length - 20} konu daha</summary><ol class="freq-answers" start="21">${f.frequent.slice(20).map(ansRow).join("")}</ol></details>` : ""}
         <div class="btn-row"><a class="btn" href="#/karisik?ders=${slug}&havuz=sik&mod=alistirma">Bu konulardan test çöz</a></div>`
@@ -4068,7 +4094,7 @@
       <h2>Sorularda geçen kavramlar</h2>
       ${f.concepts.length ? `<p class="muted">Bölüm raporlarındaki kavramlardan çıkmış sorularda geçenler, sorulduğu yıl sayısına göre.</p><ol class="freq-answers">${f.concepts.slice(0, 15).map(conRow).join("")}</ol>`
         : `<p class="muted">Kavram listesi yüklenemedi ya da bu dersin kavramları sorularda geçmiyor.</p>`}
-      <p class="muted small">Sayımlar sitedeki çıkmış vize derlemelerinden yapılır; A/B grupları ve tekrar eden sorular bir kez sayılır. Sorular ünitelere otomatik eşlendiği için birkaçı yanlış üniteye düşmüş olabilir. Geçmiş sorular gelecek sınavı garanti etmez; konuyu bütün olarak çalışmayı unutma.</p>`;
+      <p class="muted small">Sayımlar sitedeki çıkmış ${kw} derlemelerinden yapılır; A-D grupları ve tekrar eden sorular bir kez sayılır. Sorular ünitelere otomatik eşlendiği için birkaçı yanlış üniteye düşmüş olabilir. Geçmiş sorular gelecek sınavı garanti etmez; konuyu bütün olarak çalışmayı unutma.</p>`;
   }
 
   // ---- #/puan: not hesaplayıcı ve hazırlık tahmini ----------------------------------------
@@ -8238,7 +8264,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       } else if (parts[2] === "past") {
         const exam = pastExamFor(c.slug, safeDecode(parts[3] || ""));
         if (exam) out.sheet = {
-          title: `${c.subject} · ${exam.year || exam.exam_id} ${termName(exam.term)} vize${exam.group && exam.group !== "A" ? " " + exam.group + " grup" : ""}`,
+          title: `${c.subject} · ${exam.year || exam.exam_id} ${termName(exam.term)} ${pastKindName(exam)}${exam.group && exam.group !== "A" ? " " + exam.group + " grup" : ""}`,
           sub: "Çıkmış sınav", minutes: Math.round((exam.questions || []).length * MOCK_MIN_PER_Q), scoring: true,
           questions: (exam.questions || []).map((q, i) => pastToQuiz(q, c.slug, exam, i)),
         };

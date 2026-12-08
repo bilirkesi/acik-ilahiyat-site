@@ -1,0 +1,134 @@
+#!/usr/bin/env python3
+"""AÖF "Çıkmış Sınav Soruları" PDF'lerini mevcut data/<slug>/past_exams.json'a ekler (vize ve final).
+
+Bir PDF birden çok oturum taşıyabilir ("2026-2027 GÜZ ARA - A", "... - B", "... - C", "... - D",
+"2025-2026 GÜZ DÖNEM SONU - A"...). Script PDF'i başlıklara göre grup grup böler, her parçayı dersin
+kendi çıkarıcısıyla okur (extract_ataturk_exams / extract_turk_dili_exams / extract_osmanlica_exams) ve
+oturumu sınav kimliğiyle yazar: "<yıl1><yıl2>-guz-vize-<grup>" ya da "<yıl1><yıl2>-guz-final-<grup>"
+(final oturumlarında ayrıca "exam": "final"). Aynı kimlikte bir oturum varsa ezilir; diğerlerine dokunulmaz,
+böylece eski PDF'ler elde olmasa da arşiv büyür.
+
+Yıl kuralı mevcut veriyle aynıdır: "2022 GÜZ" başlığı 2021-2022 akademik yılıdır (filigran öyle der).
+
+Kullanım: python3 scripts/import_aof_exams.py <slug> <pdf> [<pdf> ...] [--exam 2026-guz-vize]
+  --exam: bu sınavın gerçek soruları (exam_forecast.py compare ile ölçülür); yalnız o yılın vize/final
+          oturumlarına "forecast_exam" yazılır.
+Gereksinim: pip install pypdf pymupdf pillow
+"""
+from __future__ import annotations
+
+import argparse
+import importlib.util
+import json
+import re
+import sys
+import tempfile
+from pathlib import Path
+
+import pymupdf
+
+ROOT = Path(__file__).resolve().parent.parent
+EXTRACTOR = {
+    "ataturk-ilkeleri-1": "extract_ataturk_exams",
+    "turk-dili-1": "extract_turk_dili_exams",
+    # İslam Mezhepleri Tarihi PDF'leri Türk Dili'nin metin düzenini kullanır.
+    "islam-mezhepleri-tarihi": "extract_turk_dili_exams",
+    "osmanlica-1": "extract_osmanlica_exams",
+}
+HEAD = re.compile(r"(20\d{2}(?:-20\d{2})?)\s+GÜZ\s+(ARA|DÖNEM\s+SONU)\s*-\s*([A-E])")
+
+
+def load(mod: str):
+    spec = importlib.util.spec_from_file_location(mod, ROOT / "scripts" / f"{mod}.py")
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m
+
+
+def split(pdf: Path, out: Path) -> list[tuple[str, str, str, Path]]:
+    """[(akademik yıl 'YYYY-YYYY', 'vize'|'final', grup, parça.pdf)] — başlıksız sayfa önceki oturuma aittir."""
+    doc = pymupdf.open(pdf)
+    groups: dict[tuple, list[int]] = {}
+    cur = None
+    for i, page in enumerate(doc):
+        m = HEAD.search(page.get_text())
+        if m:
+            year, kind, grp = m.groups()
+            if "-" not in year:
+                year = f"{int(year) - 1}-{year}"
+            cur = (year, "vize" if kind == "ARA" else "final", grp)
+        if cur:
+            groups.setdefault(cur, []).append(i)
+    parts = []
+    for (year, kind, grp), pages in groups.items():
+        part = pymupdf.open()
+        for i in pages:
+            part.insert_pdf(doc, from_page=i, to_page=i)
+        # Çıkarıcıların grup/anahtar tespiti A/B'ye göre yazıldı; her parça tek grup taşıdığı için
+        # dosyayı "A" grubu gibi okutup grubu burada veriyoruz.
+        path = out / f"{pdf.stem} - {year} {kind} {grp}.pdf"
+        part.save(path)
+        parts.append((year, kind, grp, path))
+    return parts
+
+
+def extract(slug: str, mod, path: Path) -> list[dict]:
+    sessions = [s for s in mod.extract_pdf(path) if s.get("questions")]
+    if not sessions and slug != "osmanlica-1":
+        # Türk Dili 2022 finali seçenek etiketlerini metinden önce yazar (Atatürk düzeni).
+        other = "extract_ataturk_exams" if EXTRACTOR[slug] != "extract_ataturk_exams" else "extract_turk_dili_exams"
+        sessions = [s for s in load(other).extract_pdf(path) if s.get("questions")]
+    return sessions
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("slug", choices=sorted(EXTRACTOR))
+    ap.add_argument("pdfs", nargs="+", type=Path)
+    ap.add_argument("--exam", help="university.json exams id (ör. 2026-guz-vize)")
+    args = ap.parse_args()
+    mod = load(EXTRACTOR[args.slug])
+    out_path = ROOT / "data" / args.slug / "past_exams.json"
+    sessions = json.loads(out_path.read_text(encoding="utf-8-sig")) if out_path.exists() else []
+    exam_year = kind_of_exam = None
+    if args.exam:
+        m = re.match(r"(\d{4})-\w+-(vize|final)", args.exam)
+        if m:
+            exam_year, kind_of_exam = f"{m.group(1)}-{int(m.group(1)) + 1}", m.group(2)
+    added = []
+    with tempfile.TemporaryDirectory() as tmp:
+        for pdf in args.pdfs:
+            for year, kind, grp, part in split(pdf, Path(tmp)):
+                got = extract(args.slug, mod, part)
+                if not got:
+                    print(f"  ! {pdf.name}: {year} {kind} {grp} okunamadı")
+                    continue
+                s = got[0]
+                if len(got) > 1:  # aynı grubun parçaları: soruları birleştir
+                    for extra in got[1:]:
+                        s["questions"] += extra["questions"]
+                y1, y2 = year.split("-")
+                eid = f"{y1}{y2}-guz-{kind}-{grp.lower()}"
+                qs = sorted(s["questions"], key=lambda q: q["n"])
+                sess = {"exam_id": eid, "year": year, "term": "guz", "group": grp, "file": pdf.name}
+                if kind == "final":
+                    sess["exam"] = "final"
+                if exam_year == year and kind_of_exam == kind:
+                    sess["forecast_exam"] = args.exam
+                sess["answer_key"] = {str(q["n"]): q.get("correct") for q in qs if q.get("correct")}
+                sess["questions"] = qs
+                sessions = [e for e in sessions if e.get("exam_id") != eid]
+                sessions.append(sess)
+                keyed = len(sess["answer_key"])
+                bad = [q["n"] for q in qs if len(q.get("options") or []) != 5 or not q.get("correct")]
+                added.append(eid)
+                print(f"  {eid}: {len(qs)} soru, {keyed} anahtarlı{', kontrol: ' + str(bad) if bad else ''}")
+    sessions.sort(key=lambda e: (re.sub(r"\D", "", str(e.get("year")))[:8], "final" in e.get("exam_id", ""),
+                                 e.get("group") or ""), reverse=True)
+    out_path.write_text(json.dumps(sessions, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(f"{out_path.relative_to(ROOT)}: {len(added)} oturum eklendi/yenilendi, toplam {len(sessions)}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

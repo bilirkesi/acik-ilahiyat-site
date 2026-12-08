@@ -37,8 +37,8 @@ TOP, BOTTOM = 92, 772  # başlık ve alt bilgi dışı
 MID = 297  # iki sütunun sınırı
 PX_PER_PT = 2.7  # PNG çözünürlüğü; CSS genişliği bunun yarısı
 
-HEAD_RE = re.compile(r"(20\d{2}(?:-20\d{2})?)\s+GÜZ\s+ARA\s*-\s*([AB])")
-KEY_RE = re.compile(r"([AB])\s+Grubu\s+Cevap\s+Anahtar")
+HEAD_RE = re.compile(r"(20\d{2}(?:-20\d{2})?)\s+GÜZ\s+(ARA|DÖNEM\s+SONU)\s*-\s*([A-E])")
+KEY_RE = re.compile(r"([A-E])\s+Grubu\s+Cevap\s+Anahtar")
 
 
 def horizontal_spans(page):
@@ -196,35 +196,36 @@ def answer_key(page):
     return {str(i + 1): w[4] for i, w in enumerate(best)}
 
 
-def main() -> int:
+def extract_pdf(pdf: Path, notes: dict | None = None) -> list[dict]:
+    """Bir PDF'teki oturumlar (vize ya da final, A-E grupları); resimler IMG_DIR'e yazılır."""
+    notes = notes if notes is not None else (json.loads(NOTES.read_text(encoding="utf-8")) if NOTES.exists() else {})
     IMG_DIR.mkdir(parents=True, exist_ok=True)
-    for old in IMG_DIR.glob("*.png"):
-        old.unlink()
-    notes = json.loads(NOTES.read_text(encoding="utf-8")) if NOTES.exists() else {}
-    exams = []
-    for pdf in sorted(SRC.glob("*Sınav Soruları*.pdf")):
-        doc = pymupdf.open(pdf)
-        cache: dict[int, dict | None] = {}
-        current = None
-        for page in doc:
-            text = page.get_text()
-            key = KEY_RE.search(text)
-            head = HEAD_RE.search(text)
-            if key and current:
-                current["answer_key"] = answer_key(page)
-                continue
-            if not head:
-                continue
-            year, group = head.group(1), head.group(2)
-            if "-" not in year:
-                # "2022 GÜZ" başlıklı oturumların filigranı "2021-2022 Güz Dönemi" der.
-                year = f"{int(year) - 1}-{year}"
-            exam_id = f"{year.replace('-', '')}-guz-vize-{group.lower()}"
-            if not current or current["exam_id"] != exam_id:
-                current = {"year": year, "term": "guz", "exam_id": exam_id, "group": group,
-                           "file": pdf.name, "answer_key": {}, "questions": []}
-                exams.append(current)
-            current["questions"].extend(page_questions(doc, page, cache))
+    doc = pymupdf.open(pdf)
+    cache: dict[int, dict | None] = {}
+    exams: list[dict] = []
+    current = None
+    for page in doc:
+        text = page.get_text()
+        key = KEY_RE.search(text)
+        head = HEAD_RE.search(text)
+        if key and current:
+            current["answer_key"] = answer_key(page)
+            continue
+        if not head:
+            continue
+        year, kind, group = head.group(1), head.group(2), head.group(3)
+        kind = "vize" if kind == "ARA" else "final"
+        if "-" not in year:
+            # "2022 GÜZ" başlıklı oturumların filigranı "2021-2022 Güz Dönemi" der.
+            year = f"{int(year) - 1}-{year}"
+        exam_id = f"{year.replace('-', '')}-guz-{kind}-{group.lower()}"
+        if not current or current["exam_id"] != exam_id:
+            current = {"year": year, "term": "guz", "exam_id": exam_id, "group": group,
+                       "file": pdf.name, "answer_key": {}, "questions": []}
+            if kind == "final":
+                current["exam"] = "final"
+            exams.append(current)
+        current["questions"].extend(page_questions(doc, page, cache))
     for exam in exams:
         exam["questions"].sort(key=lambda q: q["n"])
         for q in exam["questions"]:
@@ -233,6 +234,17 @@ def main() -> int:
                 o["isCorrect"] = o["key"] == q["correct"]
             extra = notes.get(exam["exam_id"], {}).get(str(q["n"]), {})
             q.update({k: v for k, v in extra.items() if k in ("unit", "stem", "explanation")})
+    return exams
+
+
+def main() -> int:
+    IMG_DIR.mkdir(parents=True, exist_ok=True)
+    for old in IMG_DIR.glob("*.png"):
+        old.unlink()
+    notes = json.loads(NOTES.read_text(encoding="utf-8")) if NOTES.exists() else {}
+    exams = []
+    for pdf in sorted(SRC.glob("*Sınav Soruları*.pdf")):
+        exams.extend(extract_pdf(pdf, notes))
     exams.sort(key=lambda e: (e["year"], e["group"]), reverse=True)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(exams, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

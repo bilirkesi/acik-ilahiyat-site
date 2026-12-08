@@ -5,7 +5,7 @@ description: İkinci Meşrutiyet'in ilanı sonrasında İttihat ve Terakki Cemiy
 course: ataturk-ilkeleri-1
 chapter: 2
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T08:27:11Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
 notebook: "https://notebooklm.google.com/notebook/436f4e9d-25d4-4441-98f1-ed97d01b9b7f"
 ---
 

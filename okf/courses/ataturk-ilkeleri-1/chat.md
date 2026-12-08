@@ -5,7 +5,7 @@ description: Atatürk İlkeleri ve İnkılap Tarihi dersinin kaynaklarından ür
 course: ataturk-ilkeleri-1
 question_count: 80
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T08:27:11Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
 resource: /courses/ataturk-ilkeleri-1/chat.md
 ---
 

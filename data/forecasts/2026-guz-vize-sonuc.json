@@ -1,0 +1,349 @@
+{
+  "exam": {
+    "id": "2026-guz-vize",
+    "name": "Güz ara sınavı (vize)",
+    "date": "2026-12-05",
+    "end": "2026-12-06",
+    "scope": "vize"
+  },
+  "snapshot": "2026-12-02T06:47:42Z",
+  "comparedAt": "2026-12-08",
+  "courses": {
+    "islam-mezhepleri-tarihi": {
+      "questions": 28,
+      "scopeHit": 1.0,
+      "unassigned": 0,
+      "units": [
+        {
+          "unit": 1,
+          "predicted": 0.1566,
+          "actual": 0.3214,
+          "actualN": 9
+        },
+        {
+          "unit": 2,
+          "predicted": 0.1325,
+          "actual": 0.1071,
+          "actualN": 3
+        },
+        {
+          "unit": 3,
+          "predicted": 0.3253,
+          "actual": 0.2143,
+          "actualN": 6
+        },
+        {
+          "unit": 4,
+          "predicted": 0.1566,
+          "actual": 0.1429,
+          "actualN": 4
+        },
+        {
+          "unit": 5,
+          "predicted": 0.2289,
+          "actual": 0.2143,
+          "actualN": 6
+        },
+        {
+          "unit": 6,
+          "predicted": 0.0,
+          "actual": 0.0,
+          "actualN": 0
+        }
+      ],
+      "outOfScope": [],
+      "unitMAE": 0.0549,
+      "uniformMAE": 0.0833,
+      "beatUniform": true,
+      "topUnits": {
+        "predicted": [
+          3,
+          5
+        ],
+        "actual": [
+          1,
+          3
+        ],
+        "overlap": 1
+      },
+      "frequentHit": {
+        "questions": 10,
+        "rate": 0.3571,
+        "listed": 18,
+        "appeared": 6,
+        "answers": [
+          "Ebû Mansur el-Matürîdî (v. 333/944)",
+          "Hangi mezhebin hak olduğunu tespit etmek",
+          "Haricîlik",
+          "Kutsal kitap ve şer'i hükümlerin z ahir ve batını arasında ayrıma gidilmesi",
+          "Mu’tezile",
+          "İnsanın tabiatı"
+        ]
+      },
+      "answerRepeat": {
+        "questions": 15,
+        "rate": 0.5357
+      },
+      "stemRepeat": {
+        "questions": 7,
+        "rate": 0.25
+      },
+      "conceptHit": {
+        "listed": 6,
+        "appeared": 2,
+        "terms": [
+          "Zeydiyye",
+          "Tahkim"
+        ],
+        "questionRate": 0.1071
+      }
+    },
+    "turk-dili-1": {
+      "questions": 80,
+      "scopeHit": 0.8375,
+      "unassigned": 0,
+      "units": [
+        {
+          "unit": 1,
+          "predicted": 0.1221,
+          "actual": 0.194,
+          "actualN": 13
+        },
+        {
+          "unit": 2,
+          "predicted": 0.2674,
+          "actual": 0.1642,
+          "actualN": 11
+        },
+        {
+          "unit": 3,
+          "predicted": 0.2733,
+          "actual": 0.1791,
+          "actualN": 12
+        },
+        {
+          "unit": 4,
+          "predicted": 0.3372,
+          "actual": 0.4627,
+          "actualN": 31
+        }
+      ],
+      "outOfScope": [
+        5,
+        6,
+        7
+      ],
+      "unitMAE": 0.0987,
+      "uniformMAE": 0.1063,
+      "beatUniform": true,
+      "topUnits": {
+        "predicted": [
+          4,
+          3
+        ],
+        "actual": [
+          4,
+          1
+        ],
+        "overlap": 1
+      },
+      "frequentHit": {
+        "questions": 6,
+        "rate": 0.075,
+        "listed": 62,
+        "appeared": 5,
+        "answers": [
+          "Ali Şir Nevayi",
+          "Nereden bileceksin sen, bu yorgunun halini?",
+          "Oğuz Türkçesi",
+          "Ünlem kuramı",
+          "İçimde kopan fırtınadan onun hiç haberi olmadı."
+        ]
+      },
+      "answerRepeat": {
+        "questions": 23,
+        "rate": 0.2875
+      },
+      "stemRepeat": {
+        "questions": 9,
+        "rate": 0.1125
+      },
+      "conceptHit": {
+        "listed": 15,
+        "appeared": 8,
+        "terms": [
+          "Yazı Dili",
+          "Orhun Yazıtları",
+          "Yüklem",
+          "Yeni Lisan",
+          "Ünlü Düşmesi",
+          "Yapım Eki",
+          "Özne",
+          "Eklemeli Dil"
+        ],
+        "questionRate": 0.2625
+      }
+    },
+    "ataturk-ilkeleri-1": {
+      "questions": 78,
+      "scopeHit": 0.7564,
+      "unassigned": 0,
+      "units": [
+        {
+          "unit": 1,
+          "predicted": 0.4755,
+          "actual": 0.5085,
+          "actualN": 30
+        },
+        {
+          "unit": 2,
+          "predicted": 0.1471,
+          "actual": 0.1525,
+          "actualN": 9
+        },
+        {
+          "unit": 3,
+          "predicted": 0.3088,
+          "actual": 0.2373,
+          "actualN": 14
+        },
+        {
+          "unit": 4,
+          "predicted": 0.0686,
+          "actual": 0.1017,
+          "actualN": 6
+        }
+      ],
+      "outOfScope": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "unitMAE": 0.0358,
+      "uniformMAE": 0.1292,
+      "beatUniform": true,
+      "topUnits": {
+        "predicted": [
+          1,
+          3
+        ],
+        "actual": [
+          1,
+          3
+        ],
+        "overlap": 2
+      },
+      "frequentHit": {
+        "questions": 18,
+        "rate": 0.2308,
+        "listed": 37,
+        "appeared": 8,
+        "answers": [
+          "Hâkimiyet-i Milliye",
+          "Irak Cephesi",
+          "Kuvayı Milliye",
+          "Misak-ı Milli",
+          "Sason Ayaklanması",
+          "Tanzimat Fermanı",
+          "Uşi Antlaşması",
+          "Çanakkale Cephesi"
+        ]
+      },
+      "answerRepeat": {
+        "questions": 43,
+        "rate": 0.5513
+      },
+      "stemRepeat": {
+        "questions": 24,
+        "rate": 0.3077
+      },
+      "conceptHit": {
+        "listed": 15,
+        "appeared": 8,
+        "terms": [
+          "Misak-ı Milli",
+          "Mondros Mütarekesi",
+          "Sivas Kongresi",
+          "Tanzimat Fermanı",
+          "Erzurum Kongresi",
+          "Amasya Genelgesi",
+          "7. Madde",
+          "Uşi Antlaşması"
+        ],
+        "questionRate": 0.2308
+      }
+    },
+    "osmanlica-1": {
+      "questions": 20,
+      "scopeHit": 1.0,
+      "unassigned": 0,
+      "units": [
+        {
+          "unit": 1,
+          "predicted": 0.2222,
+          "actual": 0.45,
+          "actualN": 9
+        },
+        {
+          "unit": 2,
+          "predicted": 0.2593,
+          "actual": 0.05,
+          "actualN": 1
+        },
+        {
+          "unit": 3,
+          "predicted": 0.2469,
+          "actual": 0.25,
+          "actualN": 5
+        },
+        {
+          "unit": 4,
+          "predicted": 0.2716,
+          "actual": 0.25,
+          "actualN": 5
+        }
+      ],
+      "outOfScope": [],
+      "unitMAE": 0.1154,
+      "uniformMAE": 0.1,
+      "beatUniform": false,
+      "topUnits": {
+        "predicted": [
+          4,
+          2
+        ],
+        "actual": [
+          1,
+          3
+        ],
+        "overlap": 0
+      },
+      "frequentHit": {
+        "questions": 0,
+        "rate": 0.0,
+        "listed": 4,
+        "appeared": 0,
+        "answers": []
+      },
+      "answerRepeat": {
+        "questions": 3,
+        "rate": 0.15
+      },
+      "stemRepeat": {
+        "questions": 2,
+        "rate": 0.1
+      },
+      "conceptHit": {
+        "listed": 9,
+        "appeared": 3,
+        "terms": [
+          "Üstün (Fetha)",
+          "Gereklilik Kipi (-malı/-meli)",
+          "Zarflar"
+        ],
+        "questionRate": 0.15
+      }
+    }
+  }
+}

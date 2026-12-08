@@ -325,6 +325,17 @@ def git_head(root: Path) -> str:
         return ""
 
 
+def session_kind(exam: dict) -> str:
+    """app.js pastKind(): dönem sonu oturumları "exam": "final" / "-final-" kimliği taşır, gerisi vize."""
+    return "final" if exam.get("exam") == "final" or re.search(r"-final(-|$)", exam.get("exam_id") or "") else "vize"
+
+
+def kind_sessions(sessions: list[dict], kind: str) -> list[dict]:
+    """app.js pastKindFor(): istenen türde oturum yoksa vizeler kullanılır."""
+    own = [e for e in sessions if session_kind(e) == kind]
+    return own or [e for e in sessions if session_kind(e) == "vize"]
+
+
 def is_real_session(exam: dict, exam_id: str) -> bool:
     return exam.get("forecast_exam") == exam_id
 
@@ -359,7 +370,9 @@ def cmd_snapshot(args, root: Path = ROOT) -> int:
     half_life = (university(root).get("forecast") or {}).get("halfLife")
     courses = {}
     for slug in course_slugs(root):
-        sessions = [e for e in annotated_sessions(slug) if not is_real_session(e, args.exam)]
+        scope = meta.get("scope", "final")
+        sessions = kind_sessions([e for e in annotated_sessions(slug) if not is_real_session(e, args.exam)],
+                                 "final" if scope == "final" else "vize")
         if not sessions:
             continue
         courses[slug] = predict(sessions, scope_units(slug, meta.get("scope", "final"), root), concepts.get(slug), half_life)
@@ -512,7 +525,8 @@ def backtest(root: Path = ROOT, half_lives=HALF_LIVES) -> dict:
     concepts = load_concepts(root)
     out = {}
     for slug in course_slugs(root):
-        sessions = annotated_sessions(slug)  # eklenen gerçek sınavlar da yeni bir hedef yıl olur
+        # eklenen gerçek sınavlar da yeni bir hedef yıl olur; finaller vize kapsamıyla ölçülmez
+        sessions = [e for e in annotated_sessions(slug) if session_kind(e) == "vize"]
         scope = scope_units(slug, "vize", root)
         years = sorted({year_of(e) for e in sessions if year_of(e)})
         per = {}

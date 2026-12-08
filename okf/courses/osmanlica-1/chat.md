@@ -5,7 +5,7 @@ description: Osmanlı Türkçesi I dersinin kaynaklarından üretilmiş 80 soru-
 course: osmanlica-1
 question_count: 80
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T08:27:11Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
 resource: /courses/osmanlica-1/chat.md
 ---
 

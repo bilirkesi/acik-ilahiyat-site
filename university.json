@@ -65,7 +65,156 @@
     }
   ],
   "forecast": {
-    "results": {}
+    "results": {
+      "2026-guz-vize": {
+        "name": "Güz ara sınavı (vize)",
+        "courses": {
+          "islam-mezhepleri-tarihi": {
+            "n": 28,
+            "scopeHit": 1.0,
+            "unitMAE": 0.0549,
+            "uniformMAE": 0.0833,
+            "top": 1,
+            "freq": 10,
+            "ansRepeat": 15,
+            "con": 2,
+            "conListed": 6,
+            "units": [
+              [
+                1,
+                0.1566,
+                0.3214
+              ],
+              [
+                2,
+                0.1325,
+                0.1071
+              ],
+              [
+                3,
+                0.3253,
+                0.2143
+              ],
+              [
+                4,
+                0.1566,
+                0.1429
+              ],
+              [
+                5,
+                0.2289,
+                0.2143
+              ],
+              [
+                6,
+                0.0,
+                0.0
+              ]
+            ]
+          },
+          "turk-dili-1": {
+            "n": 80,
+            "scopeHit": 0.8375,
+            "unitMAE": 0.0987,
+            "uniformMAE": 0.1063,
+            "top": 1,
+            "freq": 6,
+            "ansRepeat": 23,
+            "con": 8,
+            "conListed": 15,
+            "units": [
+              [
+                1,
+                0.1221,
+                0.194
+              ],
+              [
+                2,
+                0.2674,
+                0.1642
+              ],
+              [
+                3,
+                0.2733,
+                0.1791
+              ],
+              [
+                4,
+                0.3372,
+                0.4627
+              ]
+            ]
+          },
+          "ataturk-ilkeleri-1": {
+            "n": 78,
+            "scopeHit": 0.7564,
+            "unitMAE": 0.0358,
+            "uniformMAE": 0.1292,
+            "top": 2,
+            "freq": 18,
+            "ansRepeat": 43,
+            "con": 8,
+            "conListed": 15,
+            "units": [
+              [
+                1,
+                0.4755,
+                0.5085
+              ],
+              [
+                2,
+                0.1471,
+                0.1525
+              ],
+              [
+                3,
+                0.3088,
+                0.2373
+              ],
+              [
+                4,
+                0.0686,
+                0.1017
+              ]
+            ]
+          },
+          "osmanlica-1": {
+            "n": 20,
+            "scopeHit": 1.0,
+            "unitMAE": 0.1154,
+            "uniformMAE": 0.1,
+            "top": 0,
+            "freq": 0,
+            "ansRepeat": 3,
+            "con": 3,
+            "conListed": 9,
+            "units": [
+              [
+                1,
+                0.2222,
+                0.45
+              ],
+              [
+                2,
+                0.2593,
+                0.05
+              ],
+              [
+                3,
+                0.2469,
+                0.25
+              ],
+              [
+                4,
+                0.2716,
+                0.25
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "halfLife": null
   },
   "grading": {
     "midterm": 30,

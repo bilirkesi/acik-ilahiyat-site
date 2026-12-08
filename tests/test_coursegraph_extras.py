@@ -65,7 +65,10 @@ class TestExamOrder(unittest.TestCase):
 
     def test_mezhepler_sessions_are_in_unit_order(self) -> None:
         # AÖF tek oturumluk vize kitapçığı (20 soru) soruları ünite sırasıyla dizer.
+        # Dönem sonu (final) kitapçıkları tüm üniteleri kapsar ve C/D gruplarında sıra karışıktır.
         for exam in annotate_questions("islam-mezhepleri-tarihi"):
+            if exam.get("exam") == "final":
+                continue
             units = [q["unit"] for q in exam["questions"]]
             self.assertNotIn(None, units, exam["exam_id"])
             self.assertEqual(units, sorted(units), exam["exam_id"])
