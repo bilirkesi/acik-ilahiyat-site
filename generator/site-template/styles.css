@@ -223,7 +223,7 @@ main { max-width: 1120px; margin: 0 auto; padding: clamp(24px, 5vw, 56px) clamp(
 .topic-open-row { display: flex; align-items: center; flex-wrap: wrap; gap: .3rem .6rem; margin: 0 0 .9rem; }
 .topic-open { min-height: 44px; padding: .5rem .85rem; font-size: .82rem; line-height: 1.15; text-decoration: none; }
 .topic-open-title { font: 500 .82rem/1.4 var(--sans); color: var(--muted); }
-.solution-links .topic-open-row { margin: .7rem 0 0; }
+.solution-links .topic-open-row { margin: .7rem 0 .65rem; }
 .q .qt { font: 1.12rem/1.5 var(--serif); margin: 0 0 .9rem; }
 .opt { display: flex; gap: .7rem; align-items: flex-start; padding: .65rem .75rem; border: 1px solid var(--line-strong); margin: .4rem 0; cursor: pointer; background: var(--surface); }
 .opt input { margin-top: .35rem; }
