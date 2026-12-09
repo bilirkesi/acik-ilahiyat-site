@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-09T09:02:10Z }
 resource: /courses/osmanlica-1/exams/past/20242025-guz-final-a.md
 ---
 
@@ -22,7 +22,9 @@ Ders: Osmanlı Türkçesi I · AÖF. 20 soru. Cevap anahtarı var (PDF son sayfa
 
 ![Soru 1 görseli](/assets/osmanlica-1/sinav/1a1ea465736d.png)
 
-*Ünite:* Bilinmiyor
+*Ünite:* Arapça Kelimelerin Yapısı
+
+*İlgili bölümler:* 6. bölüm (Arapça Kelimelerin Yapısı)
 
 *Anahtar kelimeler:* Osmanlıca
 
@@ -34,13 +36,15 @@ C) ![C şıkkı](/assets/osmanlica-1/sinav/654df9073523.png)
 D) ![D şıkkı](/assets/osmanlica-1/sinav/24e82c7b7567.png) *
 E) ![E şıkkı](/assets/osmanlica-1/sinav/498e70df8c1a.png)
 
-**Çözüm:** Doğru cevap D) .
+**Çözüm:** Doğru cevap D) ; konu ünitesi Arapça Kelimelerin Yapısı; ilgili ders bölümleri 6. bölüm.
 
 ## 2. [Osmanlıca]
 
 ![Soru 2 görseli](/assets/osmanlica-1/sinav/b5dcac586a7b.png)
 
-*Ünite:* Bilinmiyor
+*Ünite:* Türkçe Ek, Zamir, Zarf ve Sayıların Yazılışı
+
+*İlgili bölümler:* 4. bölüm (Türkçe Ek, Zamir, Zarf ve Sayıların Yazılışı)
 
 *Anahtar kelimeler:* Osmanlıca
 
@@ -52,11 +56,13 @@ C) bulunma hâli eki
 D) ilgi hâli eki
 E) vasıta hâli eki
 
-**Çözüm:** Doğru cevap A) yaklaşma hâli eki.
+**Çözüm:** Doğru cevap A) yaklaşma hâli eki; konu ünitesi Türkçe Ek, Zamir, Zarf ve Sayıların Yazılışı; ilgili ders bölümleri 4. bölüm.
 
 ## 3. Aksâm-ı seb‘ada aşağıdaki kelimelerden hangisi sâlim grubuna girer?
 
-*Ünite:* Bilinmiyor
+*Ünite:* Aksâm-ı Seb'a, Mücerred Masdarlar, İsm-i Fâ'il ve İsm-i Mef'ûl
+
+*İlgili bölümler:* 7. bölüm (Aksâm-ı Seb'a, Mücerred Masdarlar, İsm-i Fâil ve İsm-i Mef'ûl)
 
 *Anahtar kelimeler:* Aksâm-ı
 
@@ -68,7 +74,7 @@ C) ![C şıkkı](/assets/osmanlica-1/sinav/a68960f93e37.png)
 D) ![D şıkkı](/assets/osmanlica-1/sinav/b303e1c3ab46.png)
 E) ![E şıkkı](/assets/osmanlica-1/sinav/930c5bf2c08e.png) *
 
-**Çözüm:** Doğru cevap E) .
+**Çözüm:** Doğru cevap E) ; konu ünitesi Aksâm-ı Seb'a, Mücerred Masdarlar, İsm-i Fâ'il ve İsm-i Mef'ûl; ilgili ders bölümleri 7. bölüm.
 
 ## 4. Aşağıdaki zarflardan hangisinin anlamı yanlış verilmiştir?
 
@@ -90,7 +96,9 @@ E) ![E şıkkı](/assets/osmanlica-1/sinav/a72a615afaee.png)
 
 ![Soru 5 görseli](/assets/osmanlica-1/sinav/854d4cc474c0.png)
 
-*Ünite:* Bilinmiyor
+*Ünite:* Mezîdünfih Masdarlar (I)
+
+*İlgili bölümler:* 8. bölüm (Mezîdünfih Masdarlar (I))
 
 *Anahtar kelimeler:* Osmanlıca
 
@@ -102,11 +110,13 @@ C) ![C şıkkı](/assets/osmanlica-1/sinav/0555c1ecfb95.png)
 D) ![D şıkkı](/assets/osmanlica-1/sinav/bdeaf990844e.png)
 E) ![E şıkkı](/assets/osmanlica-1/sinav/5a8980ccf843.png)
 
-**Çözüm:** Doğru cevap A) .
+**Çözüm:** Doğru cevap A) ; konu ünitesi Mezîdünfih Masdarlar (I); ilgili ders bölümleri 8. bölüm.
 
 ## 6. Aşağıdakilerden türemiş isim gruplarından hangisi sıfat türündedir?
 
-*Ünite:* Bilinmiyor
+*Ünite:* Aksâm-ı Seb'a, Mücerred Masdarlar, İsm-i Fâ'il ve İsm-i Mef'ûl
+
+*İlgili bölümler:* 7. bölüm (Aksâm-ı Seb'a, Mücerred Masdarlar, İsm-i Fâil ve İsm-i Mef'ûl)
 
 **Cevap anahtarı:** C) İsm-i tafdîl
 
@@ -116,13 +126,15 @@ C) İsm-i tafdîl *
 D) İsm-i mekân
 E) İsm-i tasgîr
 
-**Çözüm:** Doğru cevap C) İsm-i tafdîl.
+**Çözüm:** Doğru cevap C) İsm-i tafdîl; konu ünitesi Aksâm-ı Seb'a, Mücerred Masdarlar, İsm-i Fâ'il ve İsm-i Mef'ûl; ilgili ders bölümleri 7. bölüm.
 
 ## 7. [Osmanlıca]
 
 ![Soru 7 görseli](/assets/osmanlica-1/sinav/ed19d757559f.png)
 
-*Ünite:* Bilinmiyor
+*Ünite:* Arapça Kelimelerin Yapısı
+
+*İlgili bölümler:* 6. bölüm (Arapça Kelimelerin Yapısı)
 
 *Anahtar kelimeler:* Osmanlıca
 
@@ -134,7 +146,7 @@ C) Fi’âl
 D) Ef’âl
 E) Fu’ûl
 
-**Çözüm:** Doğru cevap B) Fa’ale.
+**Çözüm:** Doğru cevap B) Fa’ale; konu ünitesi Arapça Kelimelerin Yapısı; ilgili ders bölümleri 6. bölüm.
 
 ## 8. Harekelerle ilgili aşağıdaki ifadelerden hangisi yanlıştır?
 
@@ -178,7 +190,9 @@ E) Ayın son on günü
 
 ![Soru 10 görseli](/assets/osmanlica-1/sinav/41b3fc7fdec0.png)
 
-*Ünite:* Bilinmiyor
+*Ünite:* Mezîdünfih Masdarlar (I)
+
+*İlgili bölümler:* 8. bölüm (Mezîdünfih Masdarlar (I))
 
 *Anahtar kelimeler:* Osmanlıca
 
@@ -190,11 +204,13 @@ C) mütederres
 D) medrese
 E) tedrîsât
 
-**Çözüm:** Doğru cevap B) müderris.
+**Çözüm:** Doğru cevap B) müderris; konu ünitesi Mezîdünfih Masdarlar (I); ilgili ders bölümleri 8. bölüm.
 
 ## 11. Aşağıdaki masdar-vezin eşleştirmelerinden hangisi yanlıştır?
 
-*Ünite:* Bilinmiyor
+*Ünite:* Aksâm-ı Seb'a, Mücerred Masdarlar, İsm-i Fâ'il ve İsm-i Mef'ûl
+
+*İlgili bölümler:* 7. bölüm (Aksâm-ı Seb'a, Mücerred Masdarlar, İsm-i Fâil ve İsm-i Mef'ûl)
 
 **Cevap anahtarı:** D) deverân (fu’lân)
 
@@ -204,13 +220,15 @@ C) ibâdet (fi’âlet)
 D) deverân (fu’lân) *
 E) irfân (fi’lân)
 
-**Çözüm:** Doğru cevap D) deverân (fu’lân).
+**Çözüm:** Doğru cevap D) deverân (fu’lân); konu ünitesi Aksâm-ı Seb'a, Mücerred Masdarlar, İsm-i Fâ'il ve İsm-i Mef'ûl; ilgili ders bölümleri 7. bölüm.
 
 ## 12. [Osmanlıca]
 
 ![Soru 12 görseli](/assets/osmanlica-1/sinav/084e0d10ce02.png)
 
-*Ünite:* Bilinmiyor
+*Ünite:* Türkçe Ünlü ve Ünsüzlerin Yazılışı
+
+*İlgili bölümler:* 2. bölüm (Türkçe Ünlü ve Ünsüzlerin Yazılışı)
 
 *Anahtar kelimeler:* Osmanlıca
 
@@ -222,11 +240,13 @@ C) sargı
 D) sorgu
 E) sevgi
 
-**Çözüm:** Doğru cevap B) sürgü.
+**Çözüm:** Doğru cevap B) sürgü; konu ünitesi Türkçe Ünlü ve Ünsüzlerin Yazılışı; ilgili ders bölümleri 2. bölüm.
 
 ## 13. Aşağıda kelimelerden hangisi Tefa‘‘ul bâbının ism-i mef’ûl kalıbında türetilmiştir?
 
-*Ünite:* Bilinmiyor
+*Ünite:* Mezîdünfih Masdarlar (I)
+
+*İlgili bölümler:* 8. bölüm (Mezîdünfih Masdarlar (I))
 
 *Anahtar kelimeler:* Aşağıda, Tefa
 
@@ -238,7 +258,7 @@ C) mükrim
 D) müteşebbes *
 E) müdakkık
 
-**Çözüm:** Doğru cevap D) müteşebbes.
+**Çözüm:** Doğru cevap D) müteşebbes; konu ünitesi Mezîdünfih Masdarlar (I); ilgili ders bölümleri 8. bölüm.
 
 ## 14. “------- günümüzde tek şekil halindedir. Tarihi süreç içinde bir zamanlar ayrı eklerle yazılsalar da yakın zamanda birleşmişlerdir.” Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru olarak tamamlar?
 
@@ -262,7 +282,9 @@ E) İstek ve emir kipleri *
 
 ![Soru 15 görseli](/assets/osmanlica-1/sinav/4c2a69375c16.png)
 
-*Ünite:* Bilinmiyor
+*Ünite:* Aksâm-ı Seb'a, Mücerred Masdarlar, İsm-i Fâ'il ve İsm-i Mef'ûl
+
+*İlgili bölümler:* 7. bölüm (Aksâm-ı Seb'a, Mücerred Masdarlar, İsm-i Fâil ve İsm-i Mef'ûl)
 
 *Anahtar kelimeler:* Osmanlıca
 
@@ -274,13 +296,15 @@ C) Mezîdün-fîh Masdarlar
 D) Mücerred Rubâ‘î Masdarlar *
 E) Mimli Masdarlar
 
-**Çözüm:** Doğru cevap D) Mücerred Rubâ‘î Masdarlar.
+**Çözüm:** Doğru cevap D) Mücerred Rubâ‘î Masdarlar; konu ünitesi Aksâm-ı Seb'a, Mücerred Masdarlar, İsm-i Fâ'il ve İsm-i Mef'ûl; ilgili ders bölümleri 7. bölüm.
 
 ## 16. [Osmanlıca]
 
 ![Soru 16 görseli](/assets/osmanlica-1/sinav/13aedcee36b3.png)
 
-*Ünite:* Bilinmiyor
+*Ünite:* Türkçe Ünlü ve Ünsüzlerin Yazılışı
+
+*İlgili bölümler:* 2. bölüm (Türkçe Ünlü ve Ünsüzlerin Yazılışı)
 
 *Anahtar kelimeler:* Osmanlıca
 
@@ -292,7 +316,7 @@ C) ![C şıkkı](/assets/osmanlica-1/sinav/f00a77754c20.png)
 D) ![D şıkkı](/assets/osmanlica-1/sinav/32eb321058fa.png)
 E) ![E şıkkı](/assets/osmanlica-1/sinav/3de1d538217c.png)
 
-**Çözüm:** Doğru cevap A) .
+**Çözüm:** Doğru cevap A) ; konu ünitesi Türkçe Ünlü ve Ünsüzlerin Yazılışı; ilgili ders bölümleri 2. bölüm.
 
 ## 17. Yazıldığı halde okunmayan vav'a, "vav-ı ma‘dûle" denmesinin nedeni aşağıdakilerden hangisidir?
 
@@ -314,7 +338,9 @@ E) Kalın ünlü olması
 
 ## 18. “Sülasî mezidünfih masdarlar, sülasî mücerred masdarlardan belirli yapılarla elde edilirler. Bu yapılara ------- adı verilir.” Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru olarak tamamlar?
 
-*Ünite:* Bilinmiyor
+*Ünite:* Mezîdünfih Masdarlar (I)
+
+*İlgili bölümler:* 8. bölüm (Mezîdünfih Masdarlar (I))
 
 *Anahtar kelimeler:* Sülasî, Yukarıdaki
 
@@ -326,11 +352,13 @@ C) lâzım
 D) cem’
 E) müte’addî
 
-**Çözüm:** Doğru cevap B) bâb.
+**Çözüm:** Doğru cevap B) bâb; konu ünitesi Mezîdünfih Masdarlar (I); ilgili ders bölümleri 8. bölüm.
 
 ## 19. Aşağıdaki kelimelerin hangisinde müenneslik (dişilik) alâmeti yoktur?
 
-*Ünite:* Bilinmiyor
+*Ünite:* Arapça Kelimelerin Yapısı
+
+*İlgili bölümler:* 6. bölüm (Arapça Kelimelerin Yapısı)
 
 **Cevap anahtarı:** E) 
 
@@ -340,11 +368,13 @@ C) ![C şıkkı](/assets/osmanlica-1/sinav/ee876e33f3df.png)
 D) ![D şıkkı](/assets/osmanlica-1/sinav/2e985c0b703e.png)
 E) ![E şıkkı](/assets/osmanlica-1/sinav/bb81e9adb295.png) *
 
-**Çözüm:** Doğru cevap E) .
+**Çözüm:** Doğru cevap E) ; konu ünitesi Arapça Kelimelerin Yapısı; ilgili ders bölümleri 6. bölüm.
 
 ## 20. Aşağıdaki kelimelerden hangisinin kök harfleri diğerlerinden farklıdır?
 
-*Ünite:* Bilinmiyor
+*Ünite:* Arapça Kelimelerin Yapısı
+
+*İlgili bölümler:* 6. bölüm (Arapça Kelimelerin Yapısı)
 
 **Cevap anahtarı:** E) 
 
@@ -354,4 +384,4 @@ C) ![C şıkkı](/assets/osmanlica-1/sinav/0236b798f27d.png)
 D) ![D şıkkı](/assets/osmanlica-1/sinav/b2ebb2bfdfbd.png)
 E) ![E şıkkı](/assets/osmanlica-1/sinav/4ecc3a0bb6a0.png) *
 
-**Çözüm:** Doğru cevap E) .
+**Çözüm:** Doğru cevap E) ; konu ünitesi Arapça Kelimelerin Yapısı; ilgili ders bölümleri 6. bölüm.

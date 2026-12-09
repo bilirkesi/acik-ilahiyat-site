@@ -7,16 +7,16 @@ exam_id: 20222023-guz-final-b
 exam_window: 2022-2023
 exam_type: vize
 term: guz
-question_count: 19
+question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T18:22:38Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-09T09:02:10Z }
 resource: /courses/islam-mezhepleri-tarihi/exams/past/20222023-guz-final-b.md
 ---
 
 # Çıkmış Vize 2022-2023 Güz
 
-Ders: İslam Mezhepleri Tarihi · İÜ. 19 soru. Cevap anahtarı var (PDF son sayfa).
+Ders: İslam Mezhepleri Tarihi · İÜ. 20 soru. Cevap anahtarı var (PDF son sayfa).
 
 ## 1. Dönem Sonu Sınavı İSLÂM MEZHEPLERİ TARİHİ B Hicri 2. ve 3. yüzy ıllarda bir taraftan itikadî konularda naslara sımsıkı bağlanmayı zaruri ve yeterli gören İmam Mâlik, İmam Şâfiî ve Ahmed b. Hanbel gibi Ehl-i hadîs âlimlerinin oluşturduğu kesimce; diğer taraftan da nasları esas almakla birlikte itikadî meselelerin akıl ilkeleriyle desteklemesini gerekli bulan Ebû Hanîfe ve öğrencilerince temsil edilen ekol aşağıdakilerden hangisidir?
 
@@ -172,7 +172,25 @@ E) Bülende bayramı
 
 **Çözüm:** Doğru cevap A) Gadir-i Hum bayramı; konu ünitesi Nusayrîlik, Dürzîlik, Yezidîlik; ilgili ders bölümleri 7. bölüm.
 
-## 10. Temel karakterestiği bakımından Hz. Ali’ye bir çeşit uluhiyet nispet eden fırka, İslam’ın temel inançları ve ibadetleri konusunda batınî yorumlarla kendine has inanç ve anlayışlar geliştirmiştir. Ayrıca “gizliliğe” özel önem vermiş; kaynakları, inançları ve amelî hayatları uzun asırlar bilim çevrelerinin meçhulü olarak kalmıştır. Yukarıda bahsedilen fırka aşağıdakilerden hangisidir?
+## 10. Aşağıdakilerden hangisi Dürzîliğin inanç esasları ve amelî hayatla ilgili anlayış ve uygulamaları yüzyıllarca bilinememiş olmasının sebeplerinden biri değildir?
+
+*Ünite:* Nusayrîlik, Dürzîlik, Yezidîlik
+
+*İlgili bölümler:* 7. bölüm (Nusayrîlik, Dürzîlik ve Yezidîlik)
+
+*Anahtar kelimeler:* Dürzîliğin
+
+**Cevap anahtarı:** E) Dürzîliğin inanç esasları ve amelî uygulamalarının ilgi görmemesi
+
+A) Dürzîliğin inanç esaslarının batınî özellik arz etmesi
+B) Mensuplarının kapalı toplum olarak yaşaması
+C) Öğretilerin başkalarına yansıtılmaması gerektiği konusundaki vurgulu tutum
+D) 19. Yüzyıla kadar fırkanın temel eserlerine ulaşılamaması
+E) Dürzîliğin inanç esasları ve amelî uygulamalarının ilgi görmemesi *
+
+**Çözüm:** Doğru cevap E) Dürzîliğin inanç esasları ve amelî uygulamalarının ilgi görmemesi; konu ünitesi Nusayrîlik, Dürzîlik, Yezidîlik; ilgili ders bölümleri 7. bölüm.
+
+## 11. Temel karakterestiği bakımından Hz. Ali’ye bir çeşit uluhiyet nispet eden fırka, İslam’ın temel inançları ve ibadetleri konusunda batınî yorumlarla kendine has inanç ve anlayışlar geliştirmiştir. Ayrıca “gizliliğe” özel önem vermiş; kaynakları, inançları ve amelî hayatları uzun asırlar bilim çevrelerinin meçhulü olarak kalmıştır. Yukarıda bahsedilen fırka aşağıdakilerden hangisidir?
 
 *Ünite:* Nusayrîlik, Dürzîlik, Yezidîlik
 
@@ -190,7 +208,7 @@ E) Yezidîlik
 
 **Çözüm:** Doğru cevap D) Nusayrîlik; konu ünitesi Nusayrîlik, Dürzîlik, Yezidîlik; ilgili ders bölümleri 7. bölüm.
 
-## 11. Alevilikte yola giren canların, yılda bir kez pîrin önderliğinde toplum huzurunda sorgulamadan ge çip aklanması amacıyla yapılan erkâna ne ad verilir?
+## 12. Alevilikte yola giren canların, yılda bir kez pîrin önderliğinde toplum huzurunda sorgulamadan ge çip aklanması amacıyla yapılan erkâna ne ad verilir?
 
 *Ünite:* Alevîlik ve Bektaşîlik
 
@@ -208,7 +226,7 @@ E) Düşkünlük erkanı
 
 **Çözüm:** Doğru cevap C) Görgü erkanı; konu ünitesi Alevîlik ve Bektaşîlik; ilgili ders bölümleri 8. bölüm.
 
-## 12. Alevilik’teki en önemli erkânlardan biri olan, evli iki çiftin birbiriyle yol kardeşliği kurması ve bu suretle yol mensubu olmalarını sağlayan erkân aşağıdakilerden hangisidir?
+## 13. Alevilik’teki en önemli erkânlardan biri olan, evli iki çiftin birbiriyle yol kardeşliği kurması ve bu suretle yol mensubu olmalarını sağlayan erkân aşağıdakilerden hangisidir?
 
 *Ünite:* Alevîlik ve Bektaşîlik
 
@@ -226,7 +244,7 @@ E) Düşkünlük
 
 **Çözüm:** Doğru cevap A) Musâhiplik; konu ünitesi Alevîlik ve Bektaşîlik; ilgili ders bölümleri 8. bölüm.
 
-## 13. Aşağıdakilerden hangisi Aleviliğin yazılı kaynaklarından biri değildir?
+## 14. Aşağıdakilerden hangisi Aleviliğin yazılı kaynaklarından biri değildir?
 
 *Ünite:* Alevîlik ve Bektaşîlik
 
@@ -244,7 +262,7 @@ E) Buyruklar
 
 **Çözüm:** Doğru cevap D) Semahlar; konu ünitesi Alevîlik ve Bektaşîlik; ilgili ders bölümleri 8. bölüm.
 
-## 14. Şiî Mehdi tasavvurlarındaki ortak nokta aşağıdakilerden hangisidir?
+## 15. Şiî Mehdi tasavvurlarındaki ortak nokta aşağıdakilerden hangisidir?
 
 *Ünite:* Alevîlik ve Bektaşîlik
 
@@ -262,7 +280,7 @@ E) Mehdi, Şam Emevî Camii’nin doğu tarafındaki beyaz minareye inecek ve De
 
 **Çözüm:** Doğru cevap B) Mehdi olarak kabul edilen imamlar ölmemiştir, belirli bir yerde gizlenmiş ve zamanı gelince mutlaka dönecektir.; konu ünitesi Alevîlik ve Bektaşîlik; ilgili ders bölümleri 8. bölüm.
 
-## 15. Yasal olarak Ahmediyye mensuplarının “İslam dışı azınlık” olarak kabul edildiği ülke aşağıdakilerden hangisidir?
+## 16. Yasal olarak Ahmediyye mensuplarının “İslam dışı azınlık” olarak kabul edildiği ülke aşağıdakilerden hangisidir?
 
 *Ünite:* Alevîlik ve Bektaşîlik
 
@@ -280,7 +298,7 @@ E) Rusya
 
 **Çözüm:** Doğru cevap C) Pakistan; konu ünitesi Alevîlik ve Bektaşîlik; ilgili ders bölümleri 8. bölüm.
 
-## 16. 2023 GÜZ DÖNEM SONU - B Dönem Sonu Sınavı Mehdilik inancı temelinde oluşan geç dönem mezheplerinden Bâbîlik hakkında aşağıdakilerden hangisi yanlıştır?
+## 17. 2023 GÜZ DÖNEM SONU - B Dönem Sonu Sınavı Mehdilik inancı temelinde oluşan geç dönem mezheplerinden Bâbîlik hakkında aşağıdakilerden hangisi yanlıştır?
 
 *Ünite:* Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler
 
@@ -298,7 +316,7 @@ E) Bâbîlik hareketinin geliştiği ortam, 19. yüzyıl İran’ıdır.
 
 **Çözüm:** Doğru cevap B) Hint alt kıtasında teşekkül etmiş bir harekettir.; konu ünitesi Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler; ilgili ders bölümleri 9. bölüm.
 
-## 17. Osmanlı ülkesinde bir fikir akımı olarak İslamcılığın çıkışı hangi olayla başlatılmaktadır?
+## 18. Osmanlı ülkesinde bir fikir akımı olarak İslamcılığın çıkışı hangi olayla başlatılmaktadır?
 
 *Ünite:* Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler
 
@@ -316,7 +334,7 @@ E) Tanzimat’ın ilanı
 
 **Çözüm:** Doğru cevap A) Sırât-ı Müstakîm dergisinin yayın hayatına başlaması; konu ünitesi Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler; ilgili ders bölümleri 9. bölüm.
 
-## 18. kökeni Diyobendîliğe dayanan ve bugün küresel çapta faaliyetleri olan bir cemaattir. 1926’da Delhi’nin güneybatısındaki Mevat’ta Mevlâna Muhammed İlyas Kandehlevî tarafından kurulmuştur. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+## 19. kökeni Diyobendîliğe dayanan ve bugün küresel çapta faaliyetleri olan bir cemaattir. 1926’da Delhi’nin güneybatısındaki Mevat’ta Mevlâna Muhammed İlyas Kandehlevî tarafından kurulmuştur. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
 
 *Ünite:* Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler
 
@@ -334,7 +352,7 @@ E) Taliban
 
 **Çözüm:** Doğru cevap B) Cemaat-i Tebliğ; konu ünitesi Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler; ilgili ders bölümleri 9. bölüm.
 
-## 19. Tarihselci Modernizmin öncüsü aşağıdakilerden hangisidir?
+## 20. Tarihselci Modernizmin öncüsü aşağıdakilerden hangisidir?
 
 *Ünite:* Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler
 

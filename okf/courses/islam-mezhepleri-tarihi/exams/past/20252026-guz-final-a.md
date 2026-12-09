@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T18:22:38Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-09T09:02:10Z }
 resource: /courses/islam-mezhepleri-tarihi/exams/past/20252026-guz-final-a.md
 ---
 
@@ -18,7 +18,7 @@ resource: /courses/islam-mezhepleri-tarihi/exams/past/20252026-guz-final-a.md
 
 Ders: İslam Mezhepleri Tarihi · İÜ. 20 soru. Cevap anahtarı var (PDF son sayfa).
 
-## 1. Yayınlanmış eski sınav soruları htttp://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı İSLÂM MEZHEPLERİ TARİHİ A Aşağıdakilerden hangisi İslam Mezhepleri Tarihi disiplininin ele aldığı başlıca konulardan biri değildir?
+## 1. Yayınlanmış eski sınav soruları http://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı İSLÂM MEZHEPLERİ TARİHİ A Aşağıdakilerden hangisi İslam Mezhepleri Tarihi disiplininin ele aldığı başlıca konulardan biri değildir?
 
 *Ünite:* Çağdaş İslâmî Akımlar
 
@@ -156,7 +156,7 @@ E) Nass ile tayin
 
 **Çözüm:** Doğru cevap B) Efdal-mefdul imam anlayışı; konu ünitesi Şiîlik II; ilgili ders bölümleri 5. bölüm.
 
-## 9. Yayınlanmış eski sınav soruları htttp://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı Fatımî halifelerinden Hâkim-Biemrillah döneminde (996-1021) onun ilah olduğunu, bütün dinlerin geçerliliğini yitirdiğini ileri süren aşırı (gâlî) fırka aşağıdakilerden hangisidir?
+## 9. Yayınlanmış eski sınav soruları http://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı Fatımî halifelerinden Hâkim-Biemrillah döneminde (996-1021) onun ilah olduğunu, bütün dinlerin geçerliliğini yitirdiğini ileri süren aşırı (gâlî) fırka aşağıdakilerden hangisidir?
 
 *Ünite:* Şiîlik I
 
@@ -300,7 +300,7 @@ E) Dâvûd soyundan olaca k, İsrâiloğullarını esaretten ve sürgünden kurt
 
 **Çözüm:** Doğru cevap E) Dâvûd soyundan olaca k, İsrâiloğullarını esaretten ve sürgünden kurtarıp “vaat edilmiş topraklara” kavuşturacaktır.; konu ünitesi Yönetim, İman-Küfür ve Kader Meseleleri Etrafında Oluşan İlk Mezhepler; ilgili ders bölümleri 3. bölüm, 4. bölüm.
 
-## 17. Yayınlanmış eski sınav soruları htttp://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı Şiilik ve Sünniliğin mehdi konusundaki temel ayrılık noktası aşağıdakilerden hangisidir?
+## 17. Yayınlanmış eski sınav soruları http://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı Şiilik ve Sünniliğin mehdi konusundaki temel ayrılık noktası aşağıdakilerden hangisidir?
 
 *Ünite:* Şiîlik I
 

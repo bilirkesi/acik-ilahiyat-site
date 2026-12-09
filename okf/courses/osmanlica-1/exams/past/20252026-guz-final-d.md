@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-09T09:02:10Z }
 resource: /courses/osmanlica-1/exams/past/20252026-guz-final-d.md
 ---
 
@@ -22,7 +22,9 @@ Ders: Osmanlı Türkçesi I · AÖF. 20 soru. Cevap anahtarı var (PDF son sayfa
 
 ![Soru 1 görseli](/assets/osmanlica-1/sinav/2ced406488b3.png)
 
-*Ünite:* Bilinmiyor
+*Ünite:* Türkçe Ünlü ve Ünsüzlerin Yazılışı
+
+*İlgili bölümler:* 2. bölüm (Türkçe Ünlü ve Ünsüzlerin Yazılışı)
 
 *Anahtar kelimeler:* Osmanlıca
 
@@ -34,7 +36,7 @@ C) Terlik *
 D) Tarla
 E) Terli
 
-**Çözüm:** Doğru cevap C) Terlik.
+**Çözüm:** Doğru cevap C) Terlik; konu ünitesi Türkçe Ünlü ve Ünsüzlerin Yazılışı; ilgili ders bölümleri 2. bölüm.
 
 ## 2. Aşağıdaki kelimelerden hangisinin Arap harfleri ile yazımında “şedde” kullanılır?
 
@@ -76,7 +78,9 @@ E) ![E şıkkı](/assets/osmanlica-1/sinav/7805dbe95a23.png) *
 
 ![Soru 4 görseli](/assets/osmanlica-1/sinav/f02b01eccde0.png)
 
-*Ünite:* Bilinmiyor
+*Ünite:* Türkçe Ek, Zamir, Zarf ve Sayıların Yazılışı
+
+*İlgili bölümler:* 4. bölüm (Türkçe Ek, Zamir, Zarf ve Sayıların Yazılışı)
 
 *Anahtar kelimeler:* Osmanlıca
 
@@ -88,13 +92,13 @@ C) 60
 D) 70 *
 E) 80
 
-**Çözüm:** Doğru cevap D) 70.
+**Çözüm:** Doğru cevap D) 70; konu ünitesi Türkçe Ek, Zamir, Zarf ve Sayıların Yazılışı; ilgili ders bölümleri 4. bölüm.
 
 ## 5. Arapça isimler sayı bakımından üç şekilde bulunurlar. ------- olan kelimeler tekil nesneleri ifade eder. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
 
-*Ünite:* Türkçe Ek, Zamir, Zarf ve Sayıların Yazılışı
+*Ünite:* Arapça Kelimelerin Yapısı
 
-*İlgili bölümler:* 4. bölüm (Türkçe Ek, Zamir, Zarf ve Sayıların Yazılışı)
+*İlgili bölümler:* 6. bölüm (Arapça Kelimelerin Yapısı)
 
 *Anahtar kelimeler:* Arapça, Yukarıdaki
 
@@ -106,13 +110,15 @@ C) Tesniye
 D) Cem’
 E) Müzekker
 
-**Çözüm:** Doğru cevap A) Müfred; konu ünitesi Türkçe Ek, Zamir, Zarf ve Sayıların Yazılışı; ilgili ders bölümleri 4. bölüm.
+**Çözüm:** Doğru cevap A) Müfred; konu ünitesi Arapça Kelimelerin Yapısı; ilgili ders bölümleri 6. bölüm.
 
 ## 6. [Osmanlıca]
 
 ![Soru 6 görseli](/assets/osmanlica-1/sinav/12d20de5f293.png)
 
-*Ünite:* Bilinmiyor
+*Ünite:* Türkçe Ünlü ve Ünsüzlerin Yazılışı
+
+*İlgili bölümler:* 2. bölüm (Türkçe Ünlü ve Ünsüzlerin Yazılışı)
 
 *Anahtar kelimeler:* Osmanlıca
 
@@ -124,11 +130,13 @@ C) ![C şıkkı](/assets/osmanlica-1/sinav/62aa3fb40e48.png)
 D) ![D şıkkı](/assets/osmanlica-1/sinav/5f8e6b3b24f3.png)
 E) ![E şıkkı](/assets/osmanlica-1/sinav/4fc6bb7e06b0.png)
 
-**Çözüm:** Doğru cevap B) .
+**Çözüm:** Doğru cevap B) ; konu ünitesi Türkçe Ünlü ve Ünsüzlerin Yazılışı; ilgili ders bölümleri 2. bölüm.
 
 ## 7. Aşağıda Arap harfleri ile verilen kelimelerden hangisi manevî müennes grubundan değildir?
 
-*Ünite:* Bilinmiyor
+*Ünite:* Arapça Kelimelerin Yapısı
+
+*İlgili bölümler:* 6. bölüm (Arapça Kelimelerin Yapısı)
 
 *Anahtar kelimeler:* Aşağıda Arap
 
@@ -140,7 +148,7 @@ C) ![C şıkkı](/assets/osmanlica-1/sinav/47c1f710034c.png) *
 D) ![D şıkkı](/assets/osmanlica-1/sinav/b00051475172.png)
 E) ![E şıkkı](/assets/osmanlica-1/sinav/84a0151238da.png)
 
-**Çözüm:** Doğru cevap C) .
+**Çözüm:** Doğru cevap C) ; konu ünitesi Arapça Kelimelerin Yapısı; ilgili ders bölümleri 6. bölüm.
 
 ## 8. Arap alfabesindeki kef ’in üzerine “keşide” denilen çizgi ilavesiyle oluşturulan harf aşağıdakilerden hangisidir?
 
@@ -162,7 +170,9 @@ E) gef *
 
 ## 9. Arapçada kelimenin anlamını değiştirmek için kök harflerinin dışında, kelimenin başına, ortasına, sonuna harfler ilave edilir. İlave edilen bu harflere ------- adı verilir. Yukarıdaki paragrafta boş bırakılan yeri aşağıdakilerden hangisi doğru olarak tamamlar?
 
-*Ünite:* Bilinmiyor
+*Ünite:* Arapça Kelimelerin Yapısı
+
+*İlgili bölümler:* 6. bölüm (Arapça Kelimelerin Yapısı)
 
 *Anahtar kelimeler:* Arapçada, Yukarıdaki
 
@@ -174,11 +184,13 @@ C) illetli harfler
 D) ünsüz harfler
 E) zâid harfler *
 
-**Çözüm:** Doğru cevap E) zâid harfler.
+**Çözüm:** Doğru cevap E) zâid harfler; konu ünitesi Arapça Kelimelerin Yapısı; ilgili ders bölümleri 6. bölüm.
 
 ## 10. Aşağıdaki kelime-okuma eşleştirmelerinden hangisi yanlıştır?
 
-*Ünite:* Bilinmiyor
+*Ünite:* Türkçe Ünlü ve Ünsüzlerin Yazılışı
+
+*İlgili bölümler:* 2. bölüm (Türkçe Ünlü ve Ünsüzlerin Yazılışı)
 
 **Cevap anahtarı:** D) 
 
@@ -188,11 +200,13 @@ C) ![C şıkkı](/assets/osmanlica-1/sinav/aa88b083b1f2.png)
 D) ![D şıkkı](/assets/osmanlica-1/sinav/19f08f64adc5.png) *
 E) ![E şıkkı](/assets/osmanlica-1/sinav/9a79973a3a90.png)
 
-**Çözüm:** Doğru cevap D) .
+**Çözüm:** Doğru cevap D) ; konu ünitesi Türkçe Ünlü ve Ünsüzlerin Yazılışı; ilgili ders bölümleri 2. bölüm.
 
 ## 11. Aşağıdakilerden hangisi Hicrî Takvim’in (Arapça aylar) aylarından biridir?
 
-*Ünite:* Bilinmiyor
+*Ünite:* Arapça ve Farsça Kelimelerde Ünlüler ve Yazılışları
+
+*İlgili bölümler:* 5. bölüm (Arapça ve Farsça Kelimelerde Ünlüler ve Yazılışları)
 
 *Anahtar kelimeler:* Hicrî Takvim’in, Arapça
 
@@ -204,13 +218,15 @@ C) Kânun-ı evvel
 D) Teşrîn-i evvel
 E) Teşrîn-i sânî
 
-**Çözüm:** Doğru cevap B) Cumâde’l-âhire.
+**Çözüm:** Doğru cevap B) Cumâde’l-âhire; konu ünitesi Arapça ve Farsça Kelimelerde Ünlüler ve Yazılışları; ilgili ders bölümleri 5. bölüm.
 
 ## 12. [Osmanlıca]
 
 ![Soru 12 görseli](/assets/osmanlica-1/sinav/2ef5a4a80fa5.png)
 
-*Ünite:* Bilinmiyor
+*Ünite:* Mezîdünfih Masdarlar (I)
+
+*İlgili bölümler:* 8. bölüm (Mezîdünfih Masdarlar (I))
 
 *Anahtar kelimeler:* Osmanlıca
 
@@ -222,13 +238,13 @@ C) Fi’âl *
 D) Ef’âl
 E) Ef’ilâ
 
-**Çözüm:** Doğru cevap C) Fi’âl.
+**Çözüm:** Doğru cevap C) Fi’âl; konu ünitesi Mezîdünfih Masdarlar (I); ilgili ders bölümleri 8. bölüm.
 
 ## 13. Aşağıda verilen Arapça kelimelerden hangisi “Aksâm-ı Seb’a”nın mehmûz grubundandır?
 
-*Ünite:* Arapça ve Farsça Kelimelerde Ünlüler ve Yazılışları
+*Ünite:* Aksâm-ı Seb'a, Mücerred Masdarlar, İsm-i Fâ'il ve İsm-i Mef'ûl
 
-*İlgili bölümler:* 5. bölüm (Arapça ve Farsça Kelimelerde Ünlüler ve Yazılışları)
+*İlgili bölümler:* 7. bölüm (Aksâm-ı Seb'a, Mücerred Masdarlar, İsm-i Fâil ve İsm-i Mef'ûl)
 
 *Anahtar kelimeler:* Aşağıda, Arapça, Aksâm-ı Seb’a
 
@@ -240,13 +256,15 @@ C) ![C şıkkı](/assets/osmanlica-1/sinav/d23acfd35c10.png)
 D) ![D şıkkı](/assets/osmanlica-1/sinav/86fde5d70fdd.png)
 E) ![E şıkkı](/assets/osmanlica-1/sinav/577967f3b297.png)
 
-**Çözüm:** Doğru cevap A) ; konu ünitesi Arapça ve Farsça Kelimelerde Ünlüler ve Yazılışları; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap A) ; konu ünitesi Aksâm-ı Seb'a, Mücerred Masdarlar, İsm-i Fâ'il ve İsm-i Mef'ûl; ilgili ders bölümleri 7. bölüm.
 
 ## 14. [Osmanlıca]
 
 ![Soru 14 görseli](/assets/osmanlica-1/sinav/faf472ace151.png)
 
-*Ünite:* Bilinmiyor
+*Ünite:* Arapça ve Farsça Kelimelerde Ünlüler ve Yazılışları
+
+*İlgili bölümler:* 5. bölüm (Arapça ve Farsça Kelimelerde Ünlüler ve Yazılışları)
 
 *Anahtar kelimeler:* Osmanlıca
 
@@ -258,13 +276,15 @@ C) tamahhül
 D) hamele
 E) timsal
 
-**Çözüm:** Doğru cevap B) tahammül.
+**Çözüm:** Doğru cevap B) tahammül; konu ünitesi Arapça ve Farsça Kelimelerde Ünlüler ve Yazılışları; ilgili ders bölümleri 5. bölüm.
 
 ## 15. [Osmanlıca]
 
 ![Soru 15 görseli](/assets/osmanlica-1/sinav/fafcc3b0f0a5.png)
 
-*Ünite:* Bilinmiyor
+*Ünite:* Mezîdünfih Masdarlar (I)
+
+*İlgili bölümler:* 8. bölüm (Mezîdünfih Masdarlar (I))
 
 *Anahtar kelimeler:* Osmanlıca
 
@@ -276,13 +296,15 @@ C) mükerrim
 D) mütekerrim
 E) mütekerrem
 
-**Çözüm:** Doğru cevap B) mükerrem.
+**Çözüm:** Doğru cevap B) mükerrem; konu ünitesi Mezîdünfih Masdarlar (I); ilgili ders bölümleri 8. bölüm.
 
 ## 16. [Osmanlıca]
 
 ![Soru 16 görseli](/assets/osmanlica-1/sinav/854d4cc474c0.png)
 
-*Ünite:* Bilinmiyor
+*Ünite:* Mezîdünfih Masdarlar (I)
+
+*İlgili bölümler:* 8. bölüm (Mezîdünfih Masdarlar (I))
 
 *Anahtar kelimeler:* Osmanlıca
 
@@ -294,11 +316,13 @@ C) ![C şıkkı](/assets/osmanlica-1/sinav/26cbf83d2153.png) *
 D) ![D şıkkı](/assets/osmanlica-1/sinav/bdeaf990844e.png)
 E) ![E şıkkı](/assets/osmanlica-1/sinav/5a8980ccf843.png)
 
-**Çözüm:** Doğru cevap C) .
+**Çözüm:** Doğru cevap C) ; konu ünitesi Mezîdünfih Masdarlar (I); ilgili ders bölümleri 8. bölüm.
 
 ## 17. Aşağıdaki kelimelerden hangisi mec‛ûl masdardır?
 
-*Ünite:* Bilinmiyor
+*Ünite:* Mezîdünfih Masdarlar (I)
+
+*İlgili bölümler:* 8. bölüm (Mezîdünfih Masdarlar (I))
 
 **Cevap anahtarı:** A) 
 
@@ -308,13 +332,15 @@ C) ![C şıkkı](/assets/osmanlica-1/sinav/5b2e9a63b93d.png)
 D) ![D şıkkı](/assets/osmanlica-1/sinav/99621fd13def.png)
 E) ![E şıkkı](/assets/osmanlica-1/sinav/d709ab3c9094.png)
 
-**Çözüm:** Doğru cevap A) .
+**Çözüm:** Doğru cevap A) ; konu ünitesi Mezîdünfih Masdarlar (I); ilgili ders bölümleri 8. bölüm.
 
 ## 18. [Osmanlıca]
 
 ![Soru 18 görseli](/assets/osmanlica-1/sinav/f2cb807e48b4.png)
 
-*Ünite:* Bilinmiyor
+*Ünite:* Mezîdünfih Masdarlar (I)
+
+*İlgili bölümler:* 8. bölüm (Mezîdünfih Masdarlar (I))
 
 *Anahtar kelimeler:* Osmanlıca
 
@@ -326,13 +352,15 @@ C) ![C şıkkı](/assets/osmanlica-1/sinav/14a29e9d1e02.png)
 D) ![D şıkkı](/assets/osmanlica-1/sinav/a5d4f44db08b.png)
 E) ![E şıkkı](/assets/osmanlica-1/sinav/1581f8bcb97f.png)
 
-**Çözüm:** Doğru cevap A) .
+**Çözüm:** Doğru cevap A) ; konu ünitesi Mezîdünfih Masdarlar (I); ilgili ders bölümleri 8. bölüm.
 
 ## 19. [Osmanlıca]
 
 ![Soru 19 görseli](/assets/osmanlica-1/sinav/9f2ff94e23d7.png)
 
-*Ünite:* Bilinmiyor
+*Ünite:* Aksâm-ı Seb'a, Mücerred Masdarlar, İsm-i Fâ'il ve İsm-i Mef'ûl
+
+*İlgili bölümler:* 7. bölüm (Aksâm-ı Seb'a, Mücerred Masdarlar, İsm-i Fâil ve İsm-i Mef'ûl)
 
 *Anahtar kelimeler:* Osmanlıca
 
@@ -344,13 +372,15 @@ C) ![C şıkkı](/assets/osmanlica-1/sinav/77b03f0cdc2f.png)
 D) ![D şıkkı](/assets/osmanlica-1/sinav/d5e8a373d7ae.png) *
 E) ![E şıkkı](/assets/osmanlica-1/sinav/3d6aaff29ce5.png)
 
-**Çözüm:** Doğru cevap D) .
+**Çözüm:** Doğru cevap D) ; konu ünitesi Aksâm-ı Seb'a, Mücerred Masdarlar, İsm-i Fâ'il ve İsm-i Mef'ûl; ilgili ders bölümleri 7. bölüm.
 
 ## 20. [Osmanlıca]
 
 ![Soru 20 görseli](/assets/osmanlica-1/sinav/6fe3f545259d.png)
 
-*Ünite:* Bilinmiyor
+*Ünite:* Mezîdünfih Masdarlar (I)
+
+*İlgili bölümler:* 8. bölüm (Mezîdünfih Masdarlar (I))
 
 *Anahtar kelimeler:* Osmanlıca
 
@@ -362,4 +392,4 @@ C) mesadık
 D) musaddak
 E) musaddık *
 
-**Çözüm:** Doğru cevap E) musaddık.
+**Çözüm:** Doğru cevap E) musaddık; konu ünitesi Mezîdünfih Masdarlar (I); ilgili ders bölümleri 8. bölüm.

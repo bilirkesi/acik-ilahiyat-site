@@ -2685,7 +2685,7 @@
   function courseFilterHtml(mode, active, counts) {
     const href = (slug) => `#/${mode}${slug ? "?ders=" + slug : ""}`;
     const total = Object.values(counts).reduce((a, b) => a + b, 0);
-    return `<div class="chip-row filter-row" role="tablist">
+    return `<div class="chip-row filter-row">
       ${chipLink(href(""), !active, `Tümü · ${total}`)}
       ${COURSES.filter((c) => counts[c.slug]).map((c) => chipLink(href(c.slug), active === c.slug, `${esc(c.subject)} · ${counts[c.slug]}`)).join("")}
     </div>`;
@@ -9175,7 +9175,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       + (okCourse() ? `<a class="chip" href="#/okuma">Okuma parçaları</a>` : "");
     const head = `<p class="crumbs"><a href="#/">Katalog</a> / <a href="#/course/${c.slug}">${esc(c.subject)}</a> / Harf atölyesi</p>
       <p class="eyebrow">${esc(c.subject)}</p><h1>Harf atölyesi</h1>
-      <div class="chip-row filter-row" role="tablist">${tabs}</div>`;
+      <div class="chip-row filter-row">${tabs}</div>`;
     if (tab === "tablo") {
       const acc = (h) => { const r = st.L[h.ch]; return r && r[0] >= 3 ? Math.round((r[1] / r[0]) * 100) : null; };
       const rows = HARFLER.map((h) => {

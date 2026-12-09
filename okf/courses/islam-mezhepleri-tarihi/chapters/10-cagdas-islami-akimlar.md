@@ -170,7 +170,7 @@ lar. Ayrıca gelenek içinde bazı mertebeler oluşmuştur ve bu hiyerarşiye sa
 beklenir. Yapılanmada erkek egemen bir çalışma sistemi mevcuttur. Meseleler karşısında…
 
 ### İlgili çıkmış final soruları
-- **2025-2026 final · Soru 1**: Yayınlanmış eski sınav soruları htttp://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. D
+- **2025-2026 final · Soru 1**: Yayınlanmış eski sınav soruları http://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. D
 - **2025-2026 final · Soru 3**: Aşağıdakilerden hangisi İslam Mezhepleri Tarihi disiplininin ele aldığı başlıca konulardan biri değildir?
 
 # Kaynaklar

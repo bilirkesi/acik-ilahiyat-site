@@ -10,7 +10,7 @@ term: guz
 question_count: 60
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-09T09:02:10Z }
 resource: /courses/ataturk-ilkeleri-1/exams/past/20252026-guz-final-c.md
 ---
 
@@ -18,7 +18,7 @@ resource: /courses/ataturk-ilkeleri-1/exams/past/20252026-guz-final-c.md
 
 Ders: Atatürk İlkeleri ve İnkılap Tarihi · AÖF. 60 soru. Cevap anahtarı var (PDF son sayfa).
 
-## 1. Yayınlanmış eski sınav soruları htttp://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı C Aşağıdakilerden hangisi "Yeni Osmanlıları" tanımlar?
+## 1. Yayınlanmış eski sınav soruları http://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı C Aşağıdakilerden hangisi "Yeni Osmanlıları" tanımlar?
 
 *Ünite:* Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu
 
@@ -162,7 +162,7 @@ E) Askeri gücün toplanması
 
 **Çözüm:** Doğru cevap D) İtilaf Devletleri ile irtibat kanalları bul unmaya çalışılması; konu ünitesi Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu; ilgili ders bölümleri 3. bölüm.
 
-## 9. Yayınlanmış eski sınav soruları htttp://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı C Menemen Olayı ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+## 9. Yayınlanmış eski sınav soruları http://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı C Menemen Olayı ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?
 
 *Ünite:* Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler
 
@@ -270,7 +270,7 @@ E) İngiltere *
 
 **Çözüm:** Doğru cevap E) İngiltere; konu ünitesi Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi; ilgili ders bölümleri 6. bölüm.
 
-## 15. Yayınlanmış eski sınav soruları htttp://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı C Kuvayı Milliye ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+## 15. Yayınlanmış eski sınav soruları http://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı C Kuvayı Milliye ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?
 
 *Ünite:* Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu
 
@@ -414,7 +414,7 @@ E) Yeni Osmanlılar *
 
 **Çözüm:** Doğru cevap E) Yeni Osmanlılar; konu ünitesi Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu; ilgili ders bölümleri 1. bölüm.
 
-## 23. Yayınlanmış eski sınav soruları htttp://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı C İsmet (İnönü) Paşa “Ben buraya Mondros’tan değil, Mudanya’dan geldim ." sözünü aşağıdakilerin hangisinde söylemiştir?
+## 23. Yayınlanmış eski sınav soruları http://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı C İsmet (İnönü) Paşa “Ben buraya Mondros’tan değil, Mudanya’dan geldim ." sözünü aşağıdakilerin hangisinde söylemiştir?
 
 *Ünite:* Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler
 
@@ -576,7 +576,7 @@ E) Urfa-Fransa
 
 **Çözüm:** Doğru cevap B) Konya-Fransa; konu ünitesi Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu; ilgili ders bölümleri 3. bölüm.
 
-## 32. Yayınlanmış eski sınav soruları htttp://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı C "Erkân-ı Harbiye-i Umumiye Riyaseti"nin bugünkü karşılığı aşağıdakilerden hangisidir?
+## 32. Yayınlanmış eski sınav soruları http://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı C "Erkân-ı Harbiye-i Umumiye Riyaseti"nin bugünkü karşılığı aşağıdakilerden hangisidir?
 
 *Ünite:* Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu
 
@@ -684,7 +684,7 @@ E) Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti *
 
 **Çözüm:** Doğru cevap E) Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti; konu ünitesi İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar; ilgili ders bölümleri 2. bölüm.
 
-## 38. Yayınlanmış eski sınav soruları htttp://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı C Mustafa Kemal Atatürk döneminde Lozan Barış Antlaşması ile çözüme kavuşturulamayan, daha sonra da Türkiye'nin aleyhine sonuçlanan konu aşağıdakilerden hangisidir?
+## 38. Yayınlanmış eski sınav soruları http://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı C Mustafa Kemal Atatürk döneminde Lozan Barış Antlaşması ile çözüme kavuşturulamayan, daha sonra da Türkiye'nin aleyhine sonuçlanan konu aşağıdakilerden hangisidir?
 
 *Ünite:* Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi
 
@@ -846,7 +846,7 @@ E) İşbirlikçi azınlıkların malları *
 
 **Çözüm:** Doğru cevap E) İşbirlikçi azınlıkların malları; konu ünitesi Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu; ilgili ders bölümleri 3. bölüm.
 
-## 47. Yayınlanmış eski sınav soruları htttp://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı C Aşağıdakilerden hangisi Lozan Konferansı'na gidecek heyette yer almaz?
+## 47. Yayınlanmış eski sınav soruları http://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı C Aşağıdakilerden hangisi Lozan Konferansı'na gidecek heyette yer almaz?
 
 *Ünite:* Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi
 
@@ -990,7 +990,7 @@ E) Ulusal Egemenlik Bayramı
 
 **Çözüm:** Doğru cevap C) Gençlik ve Spor Bayramı; konu ünitesi Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi; ilgili ders bölümleri 6. bölüm.
 
-## 55. Yayınlanmış eski sınav soruları htttp://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı C Aşağıdakilerden hangisi Mustafa Kemal Paşa'nın bir parti kurmasını istediği yakın arkadaşı Fethi Okyar'ın yeni kuracağı partinin CHP'nin karşında olacağını bildirdiği görüşlerinden biri değildir?
+## 55. Yayınlanmış eski sınav soruları http://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı C Aşağıdakilerden hangisi Mustafa Kemal Paşa'nın bir parti kurmasını istediği yakın arkadaşı Fethi Okyar'ın yeni kuracağı partinin CHP'nin karşında olacağını bildirdiği görüşlerinden biri değildir?
 
 *Ünite:* Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler
 

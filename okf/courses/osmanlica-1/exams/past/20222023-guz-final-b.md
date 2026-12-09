@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-09T09:02:10Z }
 resource: /courses/osmanlica-1/exams/past/20222023-guz-final-b.md
 ---
 
@@ -22,7 +22,9 @@ Ders: Osmanlı Türkçesi I · AÖF. 20 soru. Cevap anahtarı var (PDF son sayfa
 
 ![Soru 1 görseli](/assets/osmanlica-1/sinav/8dbbabc90a6f.png)
 
-*Ünite:* Bilinmiyor
+*Ünite:* Aksâm-ı Seb'a, Mücerred Masdarlar, İsm-i Fâ'il ve İsm-i Mef'ûl
+
+*İlgili bölümler:* 7. bölüm (Aksâm-ı Seb'a, Mücerred Masdarlar, İsm-i Fâil ve İsm-i Mef'ûl)
 
 *Anahtar kelimeler:* Osmanlıca
 
@@ -34,13 +36,15 @@ C) ![C şıkkı](/assets/osmanlica-1/sinav/ec6914e1903b.png)
 D) ![D şıkkı](/assets/osmanlica-1/sinav/6cd2cfc8a65b.png) *
 E) ![E şıkkı](/assets/osmanlica-1/sinav/866009deceae.png)
 
-**Çözüm:** Doğru cevap D) .
+**Çözüm:** Doğru cevap D) ; konu ünitesi Aksâm-ı Seb'a, Mücerred Masdarlar, İsm-i Fâ'il ve İsm-i Mef'ûl; ilgili ders bölümleri 7. bölüm.
 
 ## 2. [Osmanlıca]
 
 ![Soru 2 görseli](/assets/osmanlica-1/sinav/7e47c7d03971.png)
 
-*Ünite:* Bilinmiyor
+*Ünite:* Aksâm-ı Seb'a, Mücerred Masdarlar, İsm-i Fâ'il ve İsm-i Mef'ûl
+
+*İlgili bölümler:* 7. bölüm (Aksâm-ı Seb'a, Mücerred Masdarlar, İsm-i Fâil ve İsm-i Mef'ûl)
 
 *Anahtar kelimeler:* Osmanlıca
 
@@ -52,13 +56,15 @@ C) makâl
 D) makûl *
 E) mukâvele
 
-**Çözüm:** Doğru cevap D) makûl.
+**Çözüm:** Doğru cevap D) makûl; konu ünitesi Aksâm-ı Seb'a, Mücerred Masdarlar, İsm-i Fâ'il ve İsm-i Mef'ûl; ilgili ders bölümleri 7. bölüm.
 
 ## 3. [Osmanlıca]
 
 ![Soru 3 görseli](/assets/osmanlica-1/sinav/12d20de5f293.png)
 
-*Ünite:* Bilinmiyor
+*Ünite:* Türkçe Ünlü ve Ünsüzlerin Yazılışı
+
+*İlgili bölümler:* 2. bölüm (Türkçe Ünlü ve Ünsüzlerin Yazılışı)
 
 *Anahtar kelimeler:* Osmanlıca
 
@@ -70,15 +76,15 @@ C) ![C şıkkı](/assets/osmanlica-1/sinav/5f8e6b3b24f3.png)
 D) ![D şıkkı](/assets/osmanlica-1/sinav/4fc6bb7e06b0.png)
 E) ![E şıkkı](/assets/osmanlica-1/sinav/1974ae243e6f.png) *
 
-**Çözüm:** Doğru cevap E) .
+**Çözüm:** Doğru cevap E) ; konu ünitesi Türkçe Ünlü ve Ünsüzlerin Yazılışı; ilgili ders bölümleri 2. bölüm.
 
 ## 4. [Osmanlıca]
 
 ![Soru 4 görseli](/assets/osmanlica-1/sinav/cab1614a0bbc.png)
 
-*Ünite:* Türkçe Kelimelerin Yapısı, Türkçe Kiplerin ve Edatların Yazılışı
+*Ünite:* Arapça ve Farsça Kelimelerde Ünlüler ve Yazılışları
 
-*İlgili bölümler:* 3. bölüm (Türkçe Kelimelerin Yapısı, Türkçe Kiplerin ve Edatların Yazılışı)
+*İlgili bölümler:* 5. bölüm (Arapça ve Farsça Kelimelerde Ünlüler ve Yazılışları)
 
 *Anahtar kelimeler:* Osmanlıca
 
@@ -90,13 +96,15 @@ C) Farsçadır. *
 D) İbranicedir.
 E) Kıpçakcadır.
 
-**Çözüm:** Doğru cevap C) Farsçadır.; konu ünitesi Türkçe Kelimelerin Yapısı, Türkçe Kiplerin ve Edatların Yazılışı; ilgili ders bölümleri 3. bölüm.
+**Çözüm:** Doğru cevap C) Farsçadır.; konu ünitesi Arapça ve Farsça Kelimelerde Ünlüler ve Yazılışları; ilgili ders bölümleri 5. bölüm.
 
 ## 5. [Osmanlıca]
 
 ![Soru 5 görseli](/assets/osmanlica-1/sinav/d01741e13279.png)
 
-*Ünite:* Bilinmiyor
+*Ünite:* Mezîdünfih Masdarlar (I)
+
+*İlgili bölümler:* 8. bölüm (Mezîdünfih Masdarlar (I))
 
 *Anahtar kelimeler:* Osmanlıca
 
@@ -108,13 +116,15 @@ C) müderres
 D) tedrîsât
 E) mütederres
 
-**Çözüm:** Doğru cevap A) müderris.
+**Çözüm:** Doğru cevap A) müderris; konu ünitesi Mezîdünfih Masdarlar (I); ilgili ders bölümleri 8. bölüm.
 
 ## 6. [Osmanlıca]
 
 ![Soru 6 görseli](/assets/osmanlica-1/sinav/ecb3dbe929be.png)
 
-*Ünite:* Bilinmiyor
+*Ünite:* Aksâm-ı Seb'a, Mücerred Masdarlar, İsm-i Fâ'il ve İsm-i Mef'ûl
+
+*İlgili bölümler:* 7. bölüm (Aksâm-ı Seb'a, Mücerred Masdarlar, İsm-i Fâil ve İsm-i Mef'ûl)
 
 *Anahtar kelimeler:* Osmanlıca
 
@@ -126,11 +136,13 @@ C) ![C şıkkı](/assets/osmanlica-1/sinav/46d3bd74dce8.png)
 D) ![D şıkkı](/assets/osmanlica-1/sinav/c763509d014c.png)
 E) ![E şıkkı](/assets/osmanlica-1/sinav/1c92c1fb2e6b.png)
 
-**Çözüm:** Doğru cevap B) .
+**Çözüm:** Doğru cevap B) ; konu ünitesi Aksâm-ı Seb'a, Mücerred Masdarlar, İsm-i Fâ'il ve İsm-i Mef'ûl; ilgili ders bölümleri 7. bölüm.
 
 ## 7. Osmanlı Türkçesinde "su" kelimesindeki ünsüz harf aşağıdaki ünsüzlerden hangisi ile yazılır?
 
-*Ünite:* Bilinmiyor
+*Ünite:* Türkçe Ünlü ve Ünsüzlerin Yazılışı
+
+*İlgili bölümler:* 2. bölüm (Türkçe Ünlü ve Ünsüzlerin Yazılışı)
 
 *Anahtar kelimeler:* Osmanlı Türkçesinde
 
@@ -142,7 +154,7 @@ C) ![C şıkkı](/assets/osmanlica-1/sinav/35e0bcdf5673.png)
 D) ![D şıkkı](/assets/osmanlica-1/sinav/a91237a30b69.png)
 E) ![E şıkkı](/assets/osmanlica-1/sinav/08b5902af8a5.png) *
 
-**Çözüm:** Doğru cevap E) .
+**Çözüm:** Doğru cevap E) ; konu ünitesi Türkçe Ünlü ve Ünsüzlerin Yazılışı; ilgili ders bölümleri 2. bölüm.
 
 ## 8. Türkçe kelimelerde “e” ünlüsünün yazılışıyla ilgili aşağıdaki ifadelerden hangisi doğrudur?
 
@@ -180,9 +192,9 @@ E) ![E şıkkı](/assets/osmanlica-1/sinav/7476d9115473.png)
 
 ## 10. Aşağıdaki rakam ve okunuşu eşleştirmelerinden hangisi doğrudur?
 
-*Ünite:* Türkçe Ünlü ve Ünsüzlerin Yazılışı
+*Ünite:* Türkçe Ek, Zamir, Zarf ve Sayıların Yazılışı
 
-*İlgili bölümler:* 2. bölüm (Türkçe Ünlü ve Ünsüzlerin Yazılışı)
+*İlgili bölümler:* 4. bölüm (Türkçe Ek, Zamir, Zarf ve Sayıların Yazılışı)
 
 **Cevap anahtarı:** D) 
 
@@ -192,13 +204,15 @@ C) ![C şıkkı](/assets/osmanlica-1/sinav/c34a4484b7a7.png)
 D) ![D şıkkı](/assets/osmanlica-1/sinav/5a4ed061bb72.png) *
 E) ![E şıkkı](/assets/osmanlica-1/sinav/1508fcbaacc2.png)
 
-**Çözüm:** Doğru cevap D) ; konu ünitesi Türkçe Ünlü ve Ünsüzlerin Yazılışı; ilgili ders bölümleri 2. bölüm.
+**Çözüm:** Doğru cevap D) ; konu ünitesi Türkçe Ek, Zamir, Zarf ve Sayıların Yazılışı; ilgili ders bölümleri 4. bölüm.
 
 ## 11. [Osmanlıca]
 
 ![Soru 11 görseli](/assets/osmanlica-1/sinav/7dd2544bed0e.png)
 
-*Ünite:* Bilinmiyor
+*Ünite:* Arapça Kelimelerin Yapısı
+
+*İlgili bölümler:* 6. bölüm (Arapça Kelimelerin Yapısı)
 
 *Anahtar kelimeler:* Osmanlıca
 
@@ -210,13 +224,15 @@ C) Mef‘ilet
 D) Mef'ûl
 E) Mef‘alet *
 
-**Çözüm:** Doğru cevap E) Mef‘alet.
+**Çözüm:** Doğru cevap E) Mef‘alet; konu ünitesi Arapça Kelimelerin Yapısı; ilgili ders bölümleri 6. bölüm.
 
 ## 12. [Osmanlıca]
 
 ![Soru 12 görseli](/assets/osmanlica-1/sinav/48ea0dfd93ea.png)
 
-*Ünite:* Bilinmiyor
+*Ünite:* Mezîdünfih Masdarlar (I)
+
+*İlgili bölümler:* 8. bölüm (Mezîdünfih Masdarlar (I))
 
 *Anahtar kelimeler:* Osmanlıca
 
@@ -228,11 +244,13 @@ C) Tef‛îl bâbındaki nâkıs kelimelerin ism-i fâ‛il veznidir.
 D) Tef‛îl bâbındaki sâlim kelimelerin ism-i mef‛ûl veznidir.
 E) Tef‛îl bâbındaki nâkıs kelimelerin ism-i mef‛ûl veznidir.
 
-**Çözüm:** Doğru cevap A) Tef‛îl bâbındaki sâlim kelimelerin ism-i fâ‛il veznidir..
+**Çözüm:** Doğru cevap A) Tef‛îl bâbındaki sâlim kelimelerin ism-i fâ‛il veznidir.; konu ünitesi Mezîdünfih Masdarlar (I); ilgili ders bölümleri 8. bölüm.
 
 ## 13. Aşağıdaki kelimelerden hangisi müennes değildir?
 
-*Ünite:* Bilinmiyor
+*Ünite:* Arapça Kelimelerin Yapısı
+
+*İlgili bölümler:* 6. bölüm (Arapça Kelimelerin Yapısı)
 
 **Cevap anahtarı:** B) 
 
@@ -242,13 +260,15 @@ C) ![C şıkkı](/assets/osmanlica-1/sinav/0a98037dc455.png)
 D) ![D şıkkı](/assets/osmanlica-1/sinav/78268193facf.png)
 E) ![E şıkkı](/assets/osmanlica-1/sinav/02c6b0956490.png)
 
-**Çözüm:** Doğru cevap B) .
+**Çözüm:** Doğru cevap B) ; konu ünitesi Arapça Kelimelerin Yapısı; ilgili ders bölümleri 6. bölüm.
 
 ## 14. [Osmanlıca]
 
 ![Soru 14 görseli](/assets/osmanlica-1/sinav/6778a5ac785c.png)
 
-*Ünite:* Bilinmiyor
+*Ünite:* Arapça Kelimelerin Yapısı
+
+*İlgili bölümler:* 6. bölüm (Arapça Kelimelerin Yapısı)
 
 *Anahtar kelimeler:* Osmanlıca
 
@@ -260,13 +280,13 @@ C) Tesniye *
 D) Müennes
 E) Müfred
 
-**Çözüm:** Doğru cevap C) Tesniye.
+**Çözüm:** Doğru cevap C) Tesniye; konu ünitesi Arapça Kelimelerin Yapısı; ilgili ders bölümleri 6. bölüm.
 
 ## 15. Türkçeye mahsus olan nazal ñ, aşağıdaki harflerden hangisinden türetilmiştir?
 
-*Ünite:* Türkçe Ünlü ve Ünsüzlerin Yazılışı
+*Ünite:* Osmanlı Türkçesi Alfabesi
 
-*İlgili bölümler:* 2. bölüm (Türkçe Ünlü ve Ünsüzlerin Yazılışı)
+*İlgili bölümler:* 1. bölüm (Osmanlı Türkçesi Alfabesi)
 
 *Anahtar kelimeler:* Türkçeye
 
@@ -278,13 +298,15 @@ C) ![C şıkkı](/assets/osmanlica-1/sinav/3b73a09a7f71.png)
 D) ![D şıkkı](/assets/osmanlica-1/sinav/3dfe9d2af611.png)
 E) ![E şıkkı](/assets/osmanlica-1/sinav/f157bb6aa591.png) *
 
-**Çözüm:** Doğru cevap E) ; konu ünitesi Türkçe Ünlü ve Ünsüzlerin Yazılışı; ilgili ders bölümleri 2. bölüm.
+**Çözüm:** Doğru cevap E) ; konu ünitesi Osmanlı Türkçesi Alfabesi; ilgili ders bölümleri 1. bölüm.
 
 ## 16. [Osmanlıca]
 
 ![Soru 16 görseli](/assets/osmanlica-1/sinav/ebb102cd9236.png)
 
-*Ünite:* Bilinmiyor
+*Ünite:* Türkçe Kelimelerin Yapısı, Türkçe Kiplerin ve Edatların Yazılışı
+
+*İlgili bölümler:* 3. bölüm (Türkçe Kelimelerin Yapısı, Türkçe Kiplerin ve Edatların Yazılışı)
 
 *Anahtar kelimeler:* Osmanlıca
 
@@ -296,7 +318,7 @@ C) düşürmeyiniz
 D) düşmeyiniz *
 E) devşirmeyiniz
 
-**Çözüm:** Doğru cevap D) düşmeyiniz.
+**Çözüm:** Doğru cevap D) düşmeyiniz; konu ünitesi Türkçe Kelimelerin Yapısı, Türkçe Kiplerin ve Edatların Yazılışı; ilgili ders bölümleri 3. bölüm.
 
 ## 17. Osmanlı Türkçesinde kullanılan “hemen, o anda” anlamına gelen zarf aşağıdakilerden hangisidir?
 
@@ -334,9 +356,9 @@ E) ![E şıkkı](/assets/osmanlica-1/sinav/693726f861b1.png)
 
 ## 19. Aşağıdaki harflerden hangisi Arapça kelimelerde zâid harf olarak kullanılamaz?
 
-*Ünite:* Arapça ve Farsça Kelimelerde Ünlüler ve Yazılışları
+*Ünite:* Arapça Kelimelerin Yapısı
 
-*İlgili bölümler:* 5. bölüm (Arapça ve Farsça Kelimelerde Ünlüler ve Yazılışları)
+*İlgili bölümler:* 6. bölüm (Arapça Kelimelerin Yapısı)
 
 *Anahtar kelimeler:* Arapça
 
@@ -348,7 +370,7 @@ C) ![C şıkkı](/assets/osmanlica-1/sinav/9697eb97f5fe.png) *
 D) ![D şıkkı](/assets/osmanlica-1/sinav/36ec715dc02b.png)
 E) ![E şıkkı](/assets/osmanlica-1/sinav/5c8b43e068a6.png)
 
-**Çözüm:** Doğru cevap C) ; konu ünitesi Arapça ve Farsça Kelimelerde Ünlüler ve Yazılışları; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap C) ; konu ünitesi Arapça Kelimelerin Yapısı; ilgili ders bölümleri 6. bölüm.
 
 ## 20. [Osmanlıca]
 
