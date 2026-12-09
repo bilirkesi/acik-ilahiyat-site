@@ -218,6 +218,12 @@ main { max-width: 1120px; margin: 0 auto; padding: clamp(24px, 5vw, 56px) clamp(
 .quiz-head { display: flex; justify-content: space-between; align-items: end; gap: 1rem; flex-wrap: wrap; border-bottom: 1px solid var(--line); padding-bottom: 1rem; margin-bottom: 1.5rem; }
 .q { background: var(--paper); border: 1px solid var(--line); padding: 1.3rem 1.4rem; margin-bottom: 1rem; }
 .q .qn { font: 600 .72rem/1 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--gold-text); margin-bottom: .6rem; }
+
+/* Sınav sorusundan ilgili konuyu ayrı sayfada açma */
+.topic-open-row { display: flex; align-items: center; flex-wrap: wrap; gap: .3rem .6rem; margin: 0 0 .9rem; }
+.topic-open { min-height: 44px; padding: .5rem .85rem; font-size: .82rem; line-height: 1.15; text-decoration: none; }
+.topic-open-title { font: 500 .82rem/1.4 var(--sans); color: var(--muted); }
+.solution-links .topic-open-row { margin: .7rem 0 0; }
 .q .qt { font: 1.12rem/1.5 var(--serif); margin: 0 0 .9rem; }
 .opt { display: flex; gap: .7rem; align-items: flex-start; padding: .65rem .75rem; border: 1px solid var(--line-strong); margin: .4rem 0; cursor: pointer; background: var(--surface); }
 .opt input { margin-top: .35rem; }
@@ -1290,8 +1296,10 @@ main:focus, main:focus-visible { outline: none; }
 .freq-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .5rem 1rem; padding: .8rem 0; border-bottom: 1px solid var(--line); }
 .freq-row.out { opacity: .6; }
 .freq-main { flex: 1 1 260px; min-width: 0; }
-.freq-title { margin: 0 0 .35rem; }
-.freq-title .badge { font-size: .72rem; }
+.freq-title { display: flex; flex-wrap: wrap; align-items: baseline; gap: .1rem .4rem; margin: 0 0 .35rem; }
+.freq-title > b { flex: 0 0 auto; }
+.freq-title .muted { flex: 1 1 auto; min-width: 0; }
+.freq-title .badge { flex: 0 0 auto; font-size: .72rem; }
 .freq-main p.small { margin: .3rem 0 0; }
 .freq-bar { --p: 0; display: block; height: 8px; background: var(--gold-soft); border-radius: 4px; overflow: hidden; }
 .freq-bar i { display: block; height: 100%; width: calc(var(--p) * 1%); background: var(--navy-2); }

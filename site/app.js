@@ -809,8 +809,21 @@
       <label class="conf-opt"><input type="radio" name="conf${i}" value="1"><span>Eminim</span></label>
       <label class="conf-opt"><input type="radio" name="conf${i}" value="0"><span>Tahmin</span></label></div>`;
   }
+  function topicOpenHtml(q, slug, bare) {
+    if (!q) return "";
+    const s = slug || q._slug || (q._qid ? String(q._qid).split(":")[1] : "");
+    const c = bySlug[s];
+    if (!c || !(c.chapters || []).length) return "";
+    const meta = (Array.isArray(q.chapterMeta) ? q.chapterMeta : []).find((m) => m && +m.n > 0);
+    const n = +((Array.isArray(q.chapters) ? q.chapters[0] : 0) || (meta && meta.n) || q._unit || q.unit || 0);
+    if (!(n >= 1 && n <= c.chapters.length)) return "";
+    const title = (meta && +meta.n === n && meta.title) || ((c.chapters[n - 1] || {}).title || "");
+    const label = title ? `Konuyu aç · ${n}. ${title}` : "Konuyu aç";
+    return `<p class="topic-open-row" data-noprint><a class="btn ghost topic-open" href="#/course/${c.slug}/chapter/${n}" target="_blank" rel="noopener" aria-label="${esc(label + ", yeni sekmede")}" title="${esc(label + ", yeni sekmede")}">Konuyu aç <span aria-hidden="true">↗</span></a>${title && !bare ? ` <span class="topic-open-title">${esc(n + ". " + title)}</span>` : ""}</p>`;
+  }
+
   function questionHTML(q, i, opts) {
-    const head = `<div class="qn">Soru ${(opts && opts.no) || i + 1}${GRADED.has(q.type) ? "" : " · Tartışma, puanlanmaz"}</div><div class="qt">${stemHtml(q)}</div>`;
+    const head = `<div class="qn">Soru ${(opts && opts.no) || i + 1}${GRADED.has(q.type) ? "" : " · Tartışma, puanlanmaz"}</div><div class="qt">${stemHtml(q)}</div>${topicOpenHtml(q)}`;
     if ((q.type === "multiple_choice" || q.type === "multiple_select") && Array.isArray(q.answerOptions)) {
       const type = q.type === "multiple_choice" ? "radio" : "checkbox";
       const opts2 = q.answerOptions.map((o, j) => `<label class="opt" data-opt="${j}"><input type="${type}" name="q${i}" value="${j}"><span>${optHtml(o, true)}</span></label><div class="rationale" data-rat="${j}" hidden>${txt(o.rationale || "")}</div>`).join("");
@@ -1579,6 +1592,7 @@
     const kw = (q.keywords || []).map((k) => `<span class="chip">${esc(k)}</span>`).join("");
     return `<div class="qn">Soru ${pastNo(q, i)}${q.unit ? ` · Ünite ${q.unit}` : ""}</div>
       <div class="qt">${stemHtml(q)}</div>
+      ${topicOpenHtml(q)}
       ${opts ? opts : `<p class="muted">Bu soru için okunabilir seçenek metni yok. Aklınızdaki cevabı düşünüp alttaki butonla işaretleyin.</p>`}
       ${q.unitTitle ? `<p class="muted" style="font-size:.85rem;margin:.6rem 0 0">İlgili ünite: <strong>${esc(q.unitTitle)}</strong>${chLinks ? " · " + chLinks : ""}</p>` : ""}
       ${kw ? `<div class="chip-row">${kw}</div>` : ""}`;
@@ -1613,6 +1627,7 @@
       ${opts}
       ${solHtml}
       <div class="solution-links">
+        ${topicOpenHtml(q, c.slug, true)}
         <p class="solution-label">İlgili bölüm</p>
         ${chHtml}
         <a class="solution-link sol-self" href="${esc(link)}">Bu sorunun kalıcı linki<span>${esc(link)}</span></a>
@@ -1978,7 +1993,10 @@
   function tagUnitQuizzes() {
     for (const c of COURSES) {
       for (const [u, set] of Object.entries(unitQuizMap(c.slug))) {
-        (set.questions || []).forEach((q) => { if (!q._qid) { q._qid = `u:${c.slug}:${u}:${hashStr(q.question || q.stem || "")}`; q._slug = c.slug; } });
+        (set.questions || []).forEach((q) => {
+          if (!q._qid) { q._qid = `u:${c.slug}:${u}:${hashStr(q.question || q.stem || "")}`; q._slug = c.slug; }
+          if (!q._unit) q._unit = +u;
+        });
       }
     }
   }
@@ -3379,6 +3397,7 @@
       const k = x.slug + ":" + x.unit;
       if (!rows.has(k)) rows.set(k, { slug: x.slug, unit: x.unit, title: x.q.unitTitle || "", d: 0, y: 0, b: 0 });
       const r = rows.get(k);
+      if (!r.title && x.q.unitTitle) r.title = x.q.unitTitle;
       const a = answers[i];
       if (a.ok === true) r.d++; else if (a.ok === false) r.y++; else r.b++;
     });

@@ -419,6 +419,35 @@ class TestMockExamFlow(unittest.TestCase):
         self.assertIn("tekrar eden konulardan seçildi", template_source())
         self.assertIn("ağırlık devreye girmedi", template_source())
 
+    def test_a_unit_title_is_filled_from_a_later_question(self) -> None:
+        # Ünite testi soruları unitTitle taşımaz; bir ünitenin ilk sorusu onlardan
+        # gelirse satır çıplak "Ünite 8" kalmamalı, başlık sonraki sorudan tamamlanmalı.
+        src = template_source()
+        block = src[src.index("function unitBreakdownHtml("):src.index("function reviewListHtml(")]
+        js = "\n".join([
+            'const fs = require("fs");',
+            "global.window = {};",
+            'eval(fs.readFileSync("site/unit_quizzes.js", "utf8"));',
+            'eval(fs.readFileSync("site/past_exams.js", "utf8"));',
+            "const bank = new Map();",
+            "const quiz = window.UNIT_QUIZZES['turk-dili-1']['8'].questions;",
+            "const exam = window.PAST_EXAMS['turk-dili-1']",
+            "  .flatMap((e) => e.questions).filter((q) => +q.unit === 8);",
+            "quiz.forEach((q, i) => bank.set('q' + i, { slug: 'turk-dili-1', unit: 8, q }));",
+            "exam.forEach((q, i) => bank.set('e' + i, { slug: 'turk-dili-1', unit: 8, q }));",
+            "const questionBank = () => bank;",
+            "const esc = (s) => String(s == null ? '' : s);",
+            "const bySlug = { 'turk-dili-1': { subject: 'Türk Dili' } };",
+            "const pct = (p) => Math.round(p * 100) + '%';",
+            block,
+            "const ids = [...bank.keys()];",
+            "process.stdout.write(unitBreakdownHtml(ids, ids.map(() => ({}))));",
+        ])
+        run = subprocess.run(["node", "-e", js], cwd=ROOT, capture_output=True, text=True, timeout=60)
+        self.assertEqual(run.returncode, 0, run.stderr)
+        self.assertIn("Türk Dili · Ünite 8", run.stdout)
+        self.assertIn("Türkçenin Güncel Sorunları", run.stdout)
+
 
 class TestFinalRehearsal(unittest.TestCase):
     """Final provası tek dersten ve plan beklemeden açılabilir; kartı sınav merkezinde durur."""
