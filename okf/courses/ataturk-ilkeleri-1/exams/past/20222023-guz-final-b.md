@@ -10,7 +10,7 @@ term: guz
 question_count: 60
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-10T15:49:40Z }
 resource: /courses/ataturk-ilkeleri-1/exams/past/20222023-guz-final-b.md
 ---
 
@@ -630,7 +630,9 @@ E) Jeopolitik önemi *
 
 ## 35. "Dilde, fikirde, işte birlik" sözünün s öyleyen Osmanlı aydını aşağıdakilerden hangisidir?
 
-*Ünite:* Bilinmiyor
+*Ünite:* Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu
+
+*İlgili bölümler:* 1. bölüm (Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu)
 
 *Anahtar kelimeler:* Dilde, Osmanlı
 
@@ -642,7 +644,7 @@ C) Yusuf Akçura
 D) İsmail Gaspıralı *
 E) Zeki Velidi Togan
 
-**Çözüm:** Doğru cevap D) İsmail Gaspıralı.
+**Çözüm:** Doğru cevap D) İsmail Gaspıralı; konu ünitesi Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu; ilgili ders bölümleri 1. bölüm.
 
 ## 36. Aşağıdakilerden hangisi 10 Ağustos 1920’de imzalanan Sevr Antlaşması ile Osmanlı Devleti'ne yüklenen yükümlülüklerden biri değildir?
 

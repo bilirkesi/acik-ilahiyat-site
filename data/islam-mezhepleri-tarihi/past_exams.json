@@ -14199,6 +14199,7 @@
    },
    {
     "n": 3,
+    "unit": 3,
     "stem": "Mu'tezile mezhebinin kurucusu aşağıdakilerden hangisidir?",
     "options": [
      {
@@ -14231,6 +14232,7 @@
    },
    {
     "n": 4,
+    "unit": 1,
     "stem": "Dinin özündeki ve Müslüman toplumun bütünlüğündeki bozulmayı ifade eden kavram aşağıdakilerden hangisidir?",
     "options": [
      {
@@ -14419,7 +14421,8 @@
      }
     ],
     "correct": "E",
-    "n": 9
+    "n": 9,
+    "unit": 7
    },
    {
     "n": 10,
@@ -14647,6 +14650,7 @@
    },
    {
     "n": 17,
+    "unit": 9,
     "stem": "2023 GÜZ DÖNEM SONU - A Dönem Sonu Sınavı Şiî Mehdi tasavvurlarındaki ortak nokta aşağıdakilerden hangisidir?",
     "options": [
      {

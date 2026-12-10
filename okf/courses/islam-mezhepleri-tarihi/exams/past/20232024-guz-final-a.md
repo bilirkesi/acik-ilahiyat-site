@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T18:22:38Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-10T15:49:40Z }
 resource: /courses/islam-mezhepleri-tarihi/exams/past/20232024-guz-final-a.md
 ---
 
@@ -268,7 +268,9 @@ E) Koldan kopan erkânı
 
 ## 15. Aşağıdakilerden hangisi Bahâîlerin kutsal kitaplarından biridir?
 
-*Ünite:* Bilinmiyor
+*Ünite:* Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler
+
+*İlgili bölümler:* 9. bölüm (Mehdilik İnancı ve Geç Dönem Mezhepler)
 
 *Anahtar kelimeler:* Bahâîlerin
 
@@ -280,13 +282,13 @@ C) Bâb
 D) Kitâbü’l-Celve
 E) Resâilü’l-Hikme
 
-**Çözüm:** Doğru cevap A) El-Akdes.
+**Çözüm:** Doğru cevap A) El-Akdes; konu ünitesi Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler; ilgili ders bölümleri 9. bölüm.
 
 ## 16. Hindistan Pencap-Kâdiyân’da XIX. yüzyılın sonlarına doğru kurulan bir dini hareket olan; Mirzaîlik ve Kâdiyânîlik adlarıyla da anılan mezhep aşağıdakilerden hangisidir?
 
-*Ünite:* Yönetim, İman-Küfür ve Kader Meseleleri Etrafında Oluşan İlk Mezhepler
+*Ünite:* Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler
 
-*İlgili bölümler:* 3. bölüm (İlk Siyasi-İtikadi Mezhepleşme: Hariciler); 4. bölüm (Kebire Tartışması ve Temel Kelami Meseleler Etrafında Oluşan Mezhepler)
+*İlgili bölümler:* 9. bölüm (Mehdilik İnancı ve Geç Dönem Mezhepler)
 
 *Anahtar kelimeler:* Hindistan Pencap-Kâdiyân’da XIX, Mirzaîlik, Kâdiyânîlik
 
@@ -298,7 +300,7 @@ C) Bahâîlik
 D) Şeyhîlik
 E) Ahmedîlik *
 
-**Çözüm:** Doğru cevap E) Ahmedîlik; konu ünitesi Yönetim, İman-Küfür ve Kader Meseleleri Etrafında Oluşan İlk Mezhepler; ilgili ders bölümleri 3. bölüm, 4. bölüm.
+**Çözüm:** Doğru cevap E) Ahmedîlik; konu ünitesi Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler; ilgili ders bölümleri 9. bölüm.
 
 ## 17. Şiî Mehdi tasavvurlarındaki ortak nokta aşağıdakilerden hangisidir?
 
@@ -320,7 +322,9 @@ E) Mehdi olarak kabul edilen imamlar ölmemiştir, belirli bir yerde gizlenmiş 
 
 ## 18. Dönem Sonu Sınavı Aşağıdakilerden hangisi İhyacıların eğitim-öğretim alanındaki ıslah düşüncelerinden biri değildir?
 
-*Ünite:* Bilinmiyor
+*Ünite:* Çağdaş İslâmî Akımlar
+
+*İlgili bölümler:* 10. bölüm (Çağdaş İslâmî Akımlar)
 
 *Anahtar kelimeler:* Dönem Sonu Sınavı Aşağıdakilerden
 
@@ -332,11 +336,13 @@ C) Felsefe ve pozitif bilimleri ön plana çıkarmak
 D) Pratik ve güncel dersler okutmak
 E) Latin harflerine geçiş sürecini hızlandırmak *
 
-**Çözüm:** Doğru cevap E) Latin harflerine geçiş sürecini hızlandırmak.
+**Çözüm:** Doğru cevap E) Latin harflerine geçiş sürecini hızlandırmak; konu ünitesi Çağdaş İslâmî Akımlar; ilgili ders bölümleri 10. bölüm.
 
 ## 19. Osmanlı ülkesinde bir fikir akımı olarak İslamcılığın çıkışı hangi olayla başlatılmaktadır?
 
-*Ünite:* Bilinmiyor
+*Ünite:* Çağdaş İslâmî Akımlar
+
+*İlgili bölümler:* 10. bölüm (Çağdaş İslâmî Akımlar)
 
 *Anahtar kelimeler:* Osmanlı
 
@@ -348,11 +354,13 @@ C) 93 Osmanlı - Rus Harbi
 D) 31 Mart Vak’ası
 E) Tanzimat’ın ilanı
 
-**Çözüm:** Doğru cevap A) Sırât-ı Müstakîm dergisinin yayın hayatına başlaması.
+**Çözüm:** Doğru cevap A) Sırât-ı Müstakîm dergisinin yayın hayatına başlaması; konu ünitesi Çağdaş İslâmî Akımlar; ilgili ders bölümleri 10. bölüm.
 
 ## 20. Aşağıdakilerden hangisi İhyacılığın temel meseleleri arasında yer almaz?
 
-*Ünite:* Bilinmiyor
+*Ünite:* Çağdaş İslâmî Akımlar
+
+*İlgili bölümler:* 10. bölüm (Çağdaş İslâmî Akımlar)
 
 **Cevap anahtarı:** B) Hadislerin tenkidi
 
@@ -362,4 +370,4 @@ C) İttihad-ı İslam
 D) Eğitim-öğretimin ıslahı
 E) Gelişimi yakalamak ve kalkınmak
 
-**Çözüm:** Doğru cevap B) Hadislerin tenkidi.
+**Çözüm:** Doğru cevap B) Hadislerin tenkidi; konu ünitesi Çağdaş İslâmî Akımlar; ilgili ders bölümleri 10. bölüm.

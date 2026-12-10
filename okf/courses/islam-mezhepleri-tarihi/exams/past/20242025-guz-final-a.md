@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T18:22:38Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-10T15:49:40Z }
 resource: /courses/islam-mezhepleri-tarihi/exams/past/20242025-guz-final-a.md
 ---
 
@@ -266,9 +266,9 @@ E) Dârdân İndirme Erkanı *
 
 ## 15. Ahmedîlerin Lahor ve Kadıyân şeklinde ikiye ayrılmasının temel sebebi aşağıdakilerden hangisidir?
 
-*Ünite:* Alevîlik ve Bektaşîlik
+*Ünite:* Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler
 
-*İlgili bölümler:* 8. bölüm (Alevîlik ve Bektaşîlik)
+*İlgili bölümler:* 9. bölüm (Mehdilik İnancı ve Geç Dönem Mezhepler)
 
 *Anahtar kelimeler:* Ahmedîlerin Lahor, Kadıyân
 
@@ -280,13 +280,13 @@ C) Silahla cihad hakkındaki görüşleri
 D) İman tanımlarındaki farklılıkları
 E) İctihada yaklaşımlarındaki farklılıkları
 
-**Çözüm:** Doğru cevap A) Gulam Ahmed'in Nebîlik iddiası hakkındaki görüşleri; konu ünitesi Alevîlik ve Bektaşîlik; ilgili ders bölümleri 8. bölüm.
+**Çözüm:** Doğru cevap A) Gulam Ahmed'in Nebîlik iddiası hakkındaki görüşleri; konu ünitesi Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler; ilgili ders bölümleri 9. bölüm.
 
 ## 16. Şiilik ve Sünniliğin mehdi konusundaki temel ayrılık noktası aşağıdakilerden hangisidir?
 
-*Ünite:* Alevîlik ve Bektaşîlik
+*Ünite:* Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler
 
-*İlgili bölümler:* 8. bölüm (Alevîlik ve Bektaşîlik)
+*İlgili bölümler:* 9. bölüm (Mehdilik İnancı ve Geç Dönem Mezhepler)
 
 *Anahtar kelimeler:* Sünniliğin
 
@@ -298,13 +298,13 @@ C) Mehdiye inanmanın temel bir inanç esası olup olmadığı meselesi *
 D) Mehdi konusunda verilen bilgilerin içeriklerin birbirine benzemesi
 E) Allah’ın inkar edilmesinin mehdinin gelişini bildiren alametler arasında yer alması
 
-**Çözüm:** Doğru cevap C) Mehdiye inanmanın temel bir inanç esası olup olmadığı meselesi; konu ünitesi Alevîlik ve Bektaşîlik; ilgili ders bölümleri 8. bölüm.
+**Çözüm:** Doğru cevap C) Mehdiye inanmanın temel bir inanç esası olup olmadığı meselesi; konu ünitesi Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler; ilgili ders bölümleri 9. bölüm.
 
 ## 17. Mehdi teriminin sözlük anlamı aşağıdakilerden hangisidir?
 
-*Ünite:* Alevîlik ve Bektaşîlik
+*Ünite:* Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler
 
-*İlgili bölümler:* 8. bölüm (Alevîlik ve Bektaşîlik)
+*İlgili bölümler:* 9. bölüm (Mehdilik İnancı ve Geç Dönem Mezhepler)
 
 *Anahtar kelimeler:* Mehdi
 
@@ -316,13 +316,13 @@ C) Kutsal mabedi inşa eden kimse
 D) Hidayete erdirilmiş kimse *
 E) İdareci, hükümdar kimse
 
-**Çözüm:** Doğru cevap D) Hidayete erdirilmiş kimse; konu ünitesi Alevîlik ve Bektaşîlik; ilgili ders bölümleri 8. bölüm.
+**Çözüm:** Doğru cevap D) Hidayete erdirilmiş kimse; konu ünitesi Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler; ilgili ders bölümleri 9. bölüm.
 
 ## 18. Tehzîbü’l-Ahlâk adıyla aylık bir gazete çıkararak Müslümanları Batı kültürüne ve İngiliz hükümetine ısındırmak için çaba gösteren ve bu çabası karşılığında İngilizlerden “sör” ve “şovalye” ünvanları alan düşünür aşağıdakilerden hangisidir?
 
-*Ünite:* Alevîlik ve Bektaşîlik
+*Ünite:* Çağdaş İslâmî Akımlar
 
-*İlgili bölümler:* 8. bölüm (Alevîlik ve Bektaşîlik)
+*İlgili bölümler:* 10. bölüm (Çağdaş İslâmî Akımlar)
 
 *Anahtar kelimeler:* Tehzi, Ahla, Batı
 
@@ -334,13 +334,13 @@ C) Seyit Ahmet Han *
 D) İzmirli İsmail Hakkı
 E) Şemseddin Günaltay
 
-**Çözüm:** Doğru cevap C) Seyit Ahmet Han; konu ünitesi Alevîlik ve Bektaşîlik; ilgili ders bölümleri 8. bölüm.
+**Çözüm:** Doğru cevap C) Seyit Ahmet Han; konu ünitesi Çağdaş İslâmî Akımlar; ilgili ders bölümleri 10. bölüm.
 
 ## 19. Osmanlı ülkesinde bir fikir akımı olarak İslamcılığın çıkışı hangi olayla başlatılmaktadır?
 
-*Ünite:* Alevîlik ve Bektaşîlik
+*Ünite:* Çağdaş İslâmî Akımlar
 
-*İlgili bölümler:* 8. bölüm (Alevîlik ve Bektaşîlik)
+*İlgili bölümler:* 10. bölüm (Çağdaş İslâmî Akımlar)
 
 *Anahtar kelimeler:* Osmanlı
 
@@ -352,13 +352,13 @@ C) 93 Osmanlı - Rus Harbi
 D) II. Abdülhamid’in tahttan indirilişi
 E) Tanzimat’ın ilanı
 
-**Çözüm:** Doğru cevap A) Sırât-ı Müstakîm dergisinin yayın hayatına başlaması; konu ünitesi Alevîlik ve Bektaşîlik; ilgili ders bölümleri 8. bölüm.
+**Çözüm:** Doğru cevap A) Sırât-ı Müstakîm dergisinin yayın hayatına başlaması; konu ünitesi Çağdaş İslâmî Akımlar; ilgili ders bölümleri 10. bölüm.
 
 ## 20. Aşağıdakilerden hangisi İslam modernizmine ait düşüncelerden biri değildir?
 
-*Ünite:* Alevîlik ve Bektaşîlik
+*Ünite:* Çağdaş İslâmî Akımlar
 
-*İlgili bölümler:* 8. bölüm (Alevîlik ve Bektaşîlik)
+*İlgili bölümler:* 10. bölüm (Çağdaş İslâmî Akımlar)
 
 **Cevap anahtarı:** A) Sahabenin icmaı bir delil olarak kabul edilmelidir
 
@@ -368,4 +368,4 @@ C) Çağımıza uygun hükümler Kur’an temelli olarak üretilmelidir.
 D) Dini rivayetler tabiata arz edilmelidir.
 E) Kur’an herkesin anlayabileceği kolaylıkta bir metindir.
 
-**Çözüm:** Doğru cevap A) Sahabenin icmaı bir delil olarak kabul edilmelidir; konu ünitesi Alevîlik ve Bektaşîlik; ilgili ders bölümleri 8. bölüm.
+**Çözüm:** Doğru cevap A) Sahabenin icmaı bir delil olarak kabul edilmelidir; konu ünitesi Çağdaş İslâmî Akımlar; ilgili ders bölümleri 10. bölüm.

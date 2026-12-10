@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-09T09:02:10Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-10T15:49:40Z }
 resource: /courses/islam-mezhepleri-tarihi/exams/past/20222023-guz-final-a.md
 ---
 
@@ -122,7 +122,9 @@ E) Zeyd b. Ali’nin isyanı
 
 ## 7. Hz. Peygamber'in Hz. Ali'yi ailesine ve işlerine bakmak için Medine'de bıraktığı gazve aşağıdakilerden hangisidir?
 
-*Ünite:* Bilinmiyor
+*Ünite:* Şiîlik I
+
+*İlgili bölümler:* 5. bölüm (İslam Toplumunun Temel Ayrılığı: Şia ve İmamet); 6. bölüm (Günümüze Ulaşan Kollarıyla Şia: Zeydiyye ve İsmailiyye)
 
 *Anahtar kelimeler:* Peygamber'in Hz, Ali'yi, Medine'de
 
@@ -134,7 +136,7 @@ C) Uhud
 D) Hayber
 E) Tebük *
 
-**Çözüm:** Doğru cevap E) Tebük.
+**Çözüm:** Doğru cevap E) Tebük; konu ünitesi Şiîlik I; ilgili ders bölümleri 5. bölüm, 6. bölüm.
 
 ## 8. Aşağıdakilerden hangisi İmâmiyye Şîasının imamet anlayışına ters düşmektedir?
 
@@ -154,9 +156,9 @@ E) İmamın en önemli özelliği, onun gayb hakkında bilgisi olmasıdır. *
 
 ## 9. Aşağıdakilerden hangisi Dürzîliğin inanç esasları ve amelî hayatla ilgili anlayış ve uygulamaları yüzyıllarca bilinememiş olmasının sebeplerinden biri değildir?
 
-*Ünite:* Mezheplerin Ortaya Çıkış Nedenleri
+*Ünite:* Nusayrîlik, Dürzîlik, Yezidîlik
 
-*İlgili bölümler:* 2. bölüm (Hak Mezhep Söylemi ve Mezhepleşmenin Sebepleri)
+*İlgili bölümler:* 7. bölüm (Nusayrîlik, Dürzîlik ve Yezidîlik)
 
 *Anahtar kelimeler:* Dürzîliğin
 
@@ -168,7 +170,7 @@ C) Öğretilerin başkalarına yansıtılmaması gerektiği konusundaki vurgulu 
 D) 19. Yüzyıla kadar fırkanın temel eserlerine ulaşılamaması
 E) Dürzîliğin inanç esasları ve amelî uygulamalarının ilgi görmemesi *
 
-**Çözüm:** Doğru cevap E) Dürzîliğin inanç esasları ve amelî uygulamalarının ilgi görmemesi; konu ünitesi Mezheplerin Ortaya Çıkış Nedenleri; ilgili ders bölümleri 2. bölüm.
+**Çözüm:** Doğru cevap E) Dürzîliğin inanç esasları ve amelî uygulamalarının ilgi görmemesi; konu ünitesi Nusayrîlik, Dürzîlik, Yezidîlik; ilgili ders bölümleri 7. bölüm.
 
 ## 10. Aşağıdakilerden hangisi Yezidîlik’teki bayramlardan biri değildir?
 
@@ -262,7 +264,9 @@ E) Velâyetnâmeler
 
 ## 15. Yasal olarak Ahmediyye mensuplarının “İslam dışı azınlık” olarak kabul edildiği ülke aşağıdakilerden hangisidir?
 
-*Ünite:* Bilinmiyor
+*Ünite:* Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler
+
+*İlgili bölümler:* 9. bölüm (Mehdilik İnancı ve Geç Dönem Mezhepler)
 
 *Anahtar kelimeler:* Yasal, Ahmediyye
 
@@ -274,7 +278,7 @@ C) Hindistan
 D) Pakistan *
 E) Türkiye
 
-**Çözüm:** Doğru cevap D) Pakistan.
+**Çözüm:** Doğru cevap D) Pakistan; konu ünitesi Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler; ilgili ders bölümleri 9. bölüm.
 
 ## 16. Mehdilik inancı temelinde oluşan geç dönem mezheplerinden Bâbîlik hakkında aşağıdakilerden hangisi yanlıştır?
 
@@ -296,9 +300,9 @@ E) Şiî İslâm anlayışı merkezinde gelişmiştir.
 
 ## 17. 2023 GÜZ DÖNEM SONU - A Dönem Sonu Sınavı Şiî Mehdi tasavvurlarındaki ortak nokta aşağıdakilerden hangisidir?
 
-*Ünite:* Şiîlik I
+*Ünite:* Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler
 
-*İlgili bölümler:* 5. bölüm (İslam Toplumunun Temel Ayrılığı: Şia ve İmamet); 6. bölüm (Günümüze Ulaşan Kollarıyla Şia: Zeydiyye ve İsmailiyye)
+*İlgili bölümler:* 9. bölüm (Mehdilik İnancı ve Geç Dönem Mezhepler)
 
 *Anahtar kelimeler:* GÜZ DÖNEM SONU, Dönem Sonu Sınavı, Mehdi
 
@@ -310,11 +314,13 @@ C) Mehdi olarak kabul edilen imamlar ölmemiştir, belirli bir yerde gizlenmiş 
 D) Mehdi, yeryüzünde kırk sene kadar kalacak, sonra vefat edecektir.
 E) Mehdi’nin on ikinci imamdır.
 
-**Çözüm:** Doğru cevap C) Mehdi olarak kabul edilen imamlar ölmemiştir, belirli bir yerde gizlenmiş ve zamanı gelince mutlaka dönecektir.; konu ünitesi Şiîlik I; ilgili ders bölümleri 5. bölüm, 6. bölüm.
+**Çözüm:** Doğru cevap C) Mehdi olarak kabul edilen imamlar ölmemiştir, belirli bir yerde gizlenmiş ve zamanı gelince mutlaka dönecektir.; konu ünitesi Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler; ilgili ders bölümleri 9. bölüm.
 
 ## 18. Osmanlı ülkesinde bir fikir akımı olarak İslamcılığın çıkışı hangi olayla başlatılmaktadır?
 
-*Ünite:* Bilinmiyor
+*Ünite:* Çağdaş İslâmî Akımlar
+
+*İlgili bölümler:* 10. bölüm (Çağdaş İslâmî Akımlar)
 
 *Anahtar kelimeler:* Osmanlı
 
@@ -326,11 +332,13 @@ C) 93 Osmanlı - Rus Harbi
 D) 31 Mart Vak’ası
 E) Tanzimat’ın ilanı
 
-**Çözüm:** Doğru cevap A) Sırât-ı Müstakîm dergisinin yayın hayatına başlaması.
+**Çözüm:** Doğru cevap A) Sırât-ı Müstakîm dergisinin yayın hayatına başlaması; konu ünitesi Çağdaş İslâmî Akımlar; ilgili ders bölümleri 10. bölüm.
 
 ## 19. kökeni Diyobendîliğe dayanan ve bugün küresel çapta faaliyetleri olan bir cemaattir. 1926’da Delhi’nin güneybatısındaki Mevat’ta Mevlâna Muhammed İlyas Kandehlevî tarafından kurulmuştur. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
 
-*Ünite:* Bilinmiyor
+*Ünite:* Çağdaş İslâmî Akımlar
+
+*İlgili bölümler:* 10. bölüm (Çağdaş İslâmî Akımlar)
 
 *Anahtar kelimeler:* Diyobendîliğe, Delhi’nin, Mevat’ta Mevlâna Muhammed, Kandehlevî, Yukarıdaki
 
@@ -342,11 +350,13 @@ C) Cemaat-i İslami
 D) Taliban
 E) Birelviyye
 
-**Çözüm:** Doğru cevap B) Cemaat-i Tebliğ.
+**Çözüm:** Doğru cevap B) Cemaat-i Tebliğ; konu ünitesi Çağdaş İslâmî Akımlar; ilgili ders bölümleri 10. bölüm.
 
 ## 20. Tarihselci Modernizmin öncüsü aşağıdakilerden hangisidir?
 
-*Ünite:* Bilinmiyor
+*Ünite:* Çağdaş İslâmî Akımlar
+
+*İlgili bölümler:* 10. bölüm (Çağdaş İslâmî Akımlar)
 
 *Anahtar kelimeler:* Tarihselci Modernizmin
 
@@ -358,4 +368,4 @@ C) Seyyid Ahmed Han
 D) Fazlurrahman *
 E) Muhammed Abduh
 
-**Çözüm:** Doğru cevap D) Fazlurrahman.
+**Çözüm:** Doğru cevap D) Fazlurrahman; konu ünitesi Çağdaş İslâmî Akımlar; ilgili ders bölümleri 10. bölüm.

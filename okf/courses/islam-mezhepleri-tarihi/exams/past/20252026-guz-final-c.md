@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-09T09:02:10Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-10T15:49:40Z }
 resource: /courses/islam-mezhepleri-tarihi/exams/past/20252026-guz-final-c.md
 ---
 
@@ -322,9 +322,9 @@ E) Tanrı insan suretinde dünyaya gelecektir.
 
 ## 18. Yayınlanmış eski sınav soruları http://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı C Temel kaynak olarak Kur’ ân’a yapılan güçlü vurgu nedeniyle Kur’ ân İslâmcılığı, Kur’ân’a Dönüşçülük gibi isimlerle adlandırılan ve ayetleri ‘güncelleştirme’ yoluyla çözümü aranan çağdaş olaylara tatbik eden modernist ekol aşağıdakilerden hangisidir?
 
-*Ünite:* Yönetim, İman-Küfür ve Kader Meseleleri Etrafında Oluşan İlk Mezhepler
+*Ünite:* Çağdaş İslâmî Akımlar
 
-*İlgili bölümler:* 3. bölüm (İlk Siyasi-İtikadi Mezhepleşme: Hariciler); 4. bölüm (Kebire Tartışması ve Temel Kelami Meseleler Etrafında Oluşan Mezhepler)
+*İlgili bölümler:* 10. bölüm (Çağdaş İslâmî Akımlar)
 
 *Anahtar kelimeler:* Yayınlanmış, Dönem Sonu Sınavı, Temel, Kur’ân’a Dönüşçülük
 
@@ -336,11 +336,13 @@ C) Metinselci Modernistler *
 D) Tarihselci Modernistler
 E) Gelenekselciler
 
-**Çözüm:** Doğru cevap C) Metinselci Modernistler; konu ünitesi Yönetim, İman-Küfür ve Kader Meseleleri Etrafında Oluşan İlk Mezhepler; ilgili ders bölümleri 3. bölüm, 4. bölüm.
+**Çözüm:** Doğru cevap C) Metinselci Modernistler; konu ünitesi Çağdaş İslâmî Akımlar; ilgili ders bölümleri 10. bölüm.
 
 ## 19. Aşağıdakilerden hangisi İhyacılığın temel meselelerinden biri değildir?
 
-*Ünite:* Bilinmiyor
+*Ünite:* Çağdaş İslâmî Akımlar
+
+*İlgili bölümler:* 10. bölüm (Çağdaş İslâmî Akımlar)
 
 **Cevap anahtarı:** E) Hadis ayıklaması yaparak zayıf hadisleri temizlemek
 
@@ -350,11 +352,13 @@ C) Tutucu bağlardan kurtulmak ve Ortaçağ’da kapanan içtihat kapısını ye
 D) Eğitim-öğretimde ıslahat yapmak
 E) Hadis ayıklaması yaparak zayıf hadisleri temizlemek *
 
-**Çözüm:** Doğru cevap E) Hadis ayıklaması yaparak zayıf hadisleri temizlemek.
+**Çözüm:** Doğru cevap E) Hadis ayıklaması yaparak zayıf hadisleri temizlemek; konu ünitesi Çağdaş İslâmî Akımlar; ilgili ders bölümleri 10. bölüm.
 
 ## 20. İhvân-ı Müslimîn teşkilatının kurucusu aşağıdakilerden hangisidir?
 
-*Ünite:* Bilinmiyor
+*Ünite:* Çağdaş İslâmî Akımlar
+
+*İlgili bölümler:* 10. bölüm (Çağdaş İslâmî Akımlar)
 
 *Anahtar kelimeler:* Müslimîn
 
@@ -366,4 +370,4 @@ C) Üsame bin Ladin
 D) Cemaleddin Efgânî
 E) Seyyid Kutub
 
-**Çözüm:** Doğru cevap B) Hasan el-Bennâ.
+**Çözüm:** Doğru cevap B) Hasan el-Bennâ; konu ünitesi Çağdaş İslâmî Akımlar; ilgili ders bölümleri 10. bölüm.

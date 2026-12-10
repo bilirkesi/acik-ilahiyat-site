@@ -88,6 +88,7 @@ AIT_UNIT_KEYWORDS: dict[int, list[str]] = {
         "kafkasya cephesi", "galiçya", "sina", "filistin cephesi", "suriye cephesi",
         "meriç", "bulgaristan", "yunanistan sınır", "osmanlıcılık",
         "batıcılık", "türkçülük", "islamcılık", "adem-i merkeziyet",
+        "dilde, fikirde",
         "tercüman-ı ahval", "tasvir-i efkar", "ceride-i havadis", "takvim-i vekayi",
         "vaka-i vakviye", "vaka-i hayriye", "irad-i cedid", "nizam-i cedid",
         "celali", "gümüş", "enflasyon", "tımar", "iltizam", "devşirme",
@@ -206,6 +207,8 @@ TD_UNIT_KEYWORDS: dict[int, list[str]] = {
         "milliyetcilik", "dil uygulamasi", "dil politikasi",
         "orta asya", "kultur tasima", "yazi dili", "lehce",
         "agiz", "dialet", "diyalekt", "standart dil",
+        # İzole dil tanımı: dil aileleri bölümü (Dil, Kültür ve Dünya Dilleri).
+        "coğrafi bakımdan ailenin",
     ],
     2: [
         "turk dilleri", "ilk yazili belge", "orkhon", "gokturk",
@@ -238,6 +241,8 @@ TD_UNIT_KEYWORDS: dict[int, list[str]] = {
         "kalin unlu daralmasi", "yumusama", "sertlesme",
         "sessiz dusmesi", "ses bilgisinde", "unlu birlesmeleri",
         "turkce sesler", "sesli harf", "sessiz harf",
+        # Düzeltme işareti (^) uzun ünlüyü gösterir; kitap bunu ses yapısı bölümünde tanımlar.
+        "düzeltme işareti",
     ],
     4: [
         "bicim bilgisi", "ekler", "eklenme", "son eklenme",
@@ -296,6 +301,7 @@ TD_UNIT_KEYWORDS: dict[int, list[str]] = {
         "yugoslav", "giris sozcuk", "terkip", "kalip",
         "turkceye alinti", "ozgu turkce", "arapca alinti",
         "kultur etkilesimi", "ozturklesme", "karsilikli etkilesim",
+        "dünya dillerine",
     ],
     8: [
         "guncel sorunlar", "turkcenin kullanimi", "yabanci kelimeler",
@@ -325,6 +331,8 @@ UNIT_KEYWORDS: dict[int, list[str]] = {
         "hak ve batil", "hak, hangilerinin batil", "hangi mezheplerin hak",
         "batil oldugunun", "batil olduğunu", "mezhepsel ve",
         "tarihte biraktiklari", "tarihte bıraktıkları",
+        # Cumhuriyet döneminde mezhepler tarihi disiplininin gelişimi.
+        "gelisimine katkıda",
     ],
     2: [
         "ortaya cikis", "sebepleri", "sosyo-politik", "sosyopolitik",
@@ -344,6 +352,9 @@ UNIT_KEYWORDS: dict[int, list[str]] = {
         "ibâd", "yasir", "selefîlik", "selefilik", "hadis ehli",
         "tahkime gitmesi", "tahrime", "tahkim olayi", "tahkim olayı",
         "haricilerin", "hariciler", "hâricîler", "hâriciler",
+        # Hz. Ebû Bekir'in ilk işi (ridde), Hz. Osman'ın hilafetinin zayıflaması ve
+        # Sıffîn'de mushafın mızraklara takılması: ilk siyasi-itikadi mezhepleşme.
+        "yalancı peygamber", "hilafetinin zayıflaması", "mızrakların ucuna",
     ],
     4: [
         "ehl-i sunnet", "ehlisunnet", "ehl-i sünnet", "esarî", "esari",
@@ -353,6 +364,9 @@ UNIT_KEYWORDS: dict[int, list[str]] = {
         "muhasebi", "muhâsıbî", "ibnü'l-vezîr", "vezîr", "nesevi",
         "nesefi", "ebû yûsuf", "ebu yusuf", "hanife", "hânife",
         "hâris", "muhâsıbî", "selefîlik", "selefîye",
+        # Ehl-i Sünnet'in hadis kanadı, Eş'arî'nin görüşleri ve mihne: Ehl-i Sünnet bölümü.
+        "ashâb-ı hadis", "ashab-ı hadis", "metodik prensipler",
+        "eş‘arî’nin görüşlerinden", "eş’arî’nin görüşlerinden", "mihne",
     ],
     # Ünite 5 (Şiîlik I, kitap s. 79-101): Şia'nın doğuşu, imamet, Keysâniyye, Zeydiyye, İsmâiliyye.
     # Ünite 6 (Şiîlik II, kitap s. 102-127): İmâmiyye / İsnâaşeriyye (on iki imam, gaybet, takiyye, ric'at).
@@ -368,6 +382,8 @@ UNIT_KEYWORDS: dict[int, list[str]] = {
         "karmat", "karamita", "nizari", "nizâr", "mustali", "musta'li", "hafizi", "hâfızî",
         "batini", "bâtinî", "mustazhir", "mustanşir", "fatimi", "fâtımî", "ubeydullah",
         "sübustayn", "zeydiyye, kader",
+        # Hz. Ali'nin Tebük'te Medine'de bırakılması: Şia'nın imamet delillerinden.
+        "hz. ali'yi ailesine", "tebük", "tebuk",
     ],
     6: [
         "on iki imam", "oniki imam", "isnaaşeriyye", "isnâaşeriyye", "imamiyye", "imâmiyye",
@@ -382,16 +398,29 @@ UNIT_KEYWORDS: dict[int, list[str]] = {
         "alevi", "alevilik", "bektaski", "bektesi", "kizilbas",
         "kalender", "rifai", "nakibend", "nakşibend", "baba ishak",
         "saltuk", "demirbas", "yesevi", "haksal",
+        "düşkünlük",
     ],
     9: [
         "mehdilik", "babilik", "bahailik", "mukanna", "kayem",
         "subustayn", "gaib imam", "mezkur imam",
+        # Mehdilik temelli geç dönem mezhepler: Mehdi kavramı, Ahmedîlik/Kâdiyânîlik,
+        # Bâbîlik-Bahâîlik.
+        "mehdi terimi", "ahmediyye", "ahmedili", "ahmedilerin",
+        "kâdiyân", "kadiyan", "bahâî", "bahai",
     ],
     10: [
         "ihyacilik", "islamcilik", "vehhabi", "selefilik",
         "cemaluddin afgani", "reşid riza", "muvettidi", "hizb ut",
         "muslim kardesler", "diyalog", "fundamental", "cağdaş",
         "ilimlir", "ılımli", "cağdaş islami",
+        # "İhyacılık/İslâmcılık" çekimli gelir (ihyacılığın, İslâmcılığın); çağdaş akımların
+        # adları, kurucuları ve dergileri.
+        "ihyacı", "ihyaci", "islâmcı", "islamcı",
+        "ihvân-ı müslimîn", "ihvan-ı müslimin", "müslüman kardeşler",
+        "sırât-ı müstakîm", "sırat-ı müstakim", "luther",
+        "metinsel modernizm", "tarihselci modernizm", "islam modernizmi",
+        "islâmî hareket", "islami hareket", "cemaat-i tebliğ", "diyobendî", "diyobendi",
+        "ittihad-ı islâm", "ittihad-ı islam", "efgani",
     ],
 }
 

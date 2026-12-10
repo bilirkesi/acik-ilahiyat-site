@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T18:22:38Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-10T15:49:40Z }
 resource: /courses/islam-mezhepleri-tarihi/exams/past/20212022-guz-final-a.md
 ---
 
@@ -126,7 +126,9 @@ E) Ali b. Ebi talib
 
 ## 7. Hz. Peygamber'in Hz. Ali'yi ailesine ve işlerine bakmak için Medine'de bıraktığı gazve aşağıdakilerden hangisidir?
 
-*Ünite:* Bilinmiyor
+*Ünite:* Şiîlik I
+
+*İlgili bölümler:* 5. bölüm (İslam Toplumunun Temel Ayrılığı: Şia ve İmamet); 6. bölüm (Günümüze Ulaşan Kollarıyla Şia: Zeydiyye ve İsmailiyye)
 
 *Anahtar kelimeler:* Peygamber'in Hz, Ali'yi, Medine'de
 
@@ -138,7 +140,7 @@ C) Tebük *
 D) Hayber
 E) Hendek
 
-**Çözüm:** Doğru cevap C) Tebük.
+**Çözüm:** Doğru cevap C) Tebük; konu ünitesi Şiîlik I; ilgili ders bölümleri 5. bölüm, 6. bölüm.
 
 ## 8. İmamiyye Şiası ilk defa hangi devlet zamanında resmi mezhep ilan edilmiştir?
 
@@ -230,7 +232,9 @@ E) İlk üç halifenin yerilmesi
 
 ## 13. Yol mensubu bir canın ikrarına bağlı kalmayarak büyük suç işlemesi üzerine pirin talimatıyla toplum dışına itilmesi ile suçunun cezasını çekip pişmanlık duyması ve pîre teslimiyet arzusu üzerine yeniden topluma döndürülmesi için düzenlenen merasime ne ad verilir?
 
-*Ünite:* Bilinmiyor
+*Ünite:* Alevîlik ve Bektaşîlik
+
+*İlgili bölümler:* 8. bölüm (Alevîlik ve Bektaşîlik)
 
 **Cevap anahtarı:** D) Düşkünlük Erkânı
 
@@ -240,7 +244,7 @@ C) Dardan İndirme Erkânı
 D) Düşkünlük Erkânı *
 E) Koldan Kopan Erkânı
 
-**Çözüm:** Doğru cevap D) Düşkünlük Erkânı.
+**Çözüm:** Doğru cevap D) Düşkünlük Erkânı; konu ünitesi Alevîlik ve Bektaşîlik; ilgili ders bölümleri 8. bölüm.
 
 ## 14. Azerbaycan’ın Erdebil şehrinde tasavvufî bir zeminde ortaya çıkmıştır. Başta Sünnî karakterli bir yapıya sahipken Sadreddîn-i Erdebîlî’den sonra yerine geçen Alâeddîn-i Erdebîlî zamanından itibaren Şiî unsurları bünyesine almıştır. Tarikat aynı zamanda giderek siyasi bir hüviyete de bürünmüştür. Yukarıdaki paragrafta hakkında bilgi verilen tasavvufi ekol aşağıdakilerden hangisidir?
 
@@ -280,7 +284,9 @@ E) Abbâsîlik ve Bağdâdiyye tarikatı
 
 ## 16. Yasal olarak Ahmediyye mensuplarının “İslam dışı azınlık” olarak kabul edildiği ülke aşağıdakilerden hangisidir?
 
-*Ünite:* Bilinmiyor
+*Ünite:* Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler
+
+*İlgili bölümler:* 9. bölüm (Mehdilik İnancı ve Geç Dönem Mezhepler)
 
 *Anahtar kelimeler:* Yasal, Ahmediyye
 
@@ -292,7 +298,7 @@ C) Hindistan
 D) Rusya
 E) Pakistan *
 
-**Çözüm:** Doğru cevap E) Pakistan.
+**Çözüm:** Doğru cevap E) Pakistan; konu ünitesi Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler; ilgili ders bölümleri 9. bölüm.
 
 ## 17. 2022 GÜZ DÖNEM SONU - A Dönem Sonu Sınavı Mehdilik inancı temelinde oluşan geç dönem mezheplerinden Bâbîlik hakkında aşağıdakilerden hangisi yanlıştır?
 
@@ -314,7 +320,9 @@ E) Hint alt kıtasında teşekkül etmiş bir harekettir. *
 
 ## 18. Aşağıdalerden hangisi "metinsel modernizm" düşüncesini savunanlardan biri değildir?
 
-*Ünite:* Bilinmiyor
+*Ünite:* Çağdaş İslâmî Akımlar
+
+*İlgili bölümler:* 10. bölüm (Çağdaş İslâmî Akımlar)
 
 *Anahtar kelimeler:* Aşağıdalerden
 
@@ -326,11 +334,13 @@ C) Ahmed Subhi Mansur
 D) Fazlurrahman *
 E) Ahmed Perviz
 
-**Çözüm:** Doğru cevap D) Fazlurrahman.
+**Çözüm:** Doğru cevap D) Fazlurrahman; konu ünitesi Çağdaş İslâmî Akımlar; ilgili ders bölümleri 10. bölüm.
 
 ## 19. İslam’ın ve müslümanların bir Luther’e ihtiyacı olduğunu söylerek Protestan reformuna benzer bir hareketin İslam dünyasında gelişmesini arzulayan düşünür aşağıdakilerden hangisidir?
 
-*Ünite:* Bilinmiyor
+*Ünite:* Çağdaş İslâmî Akımlar
+
+*İlgili bölümler:* 10. bölüm (Çağdaş İslâmî Akımlar)
 
 *Anahtar kelimeler:* Luther’e, Protestan
 
@@ -342,11 +352,13 @@ C) Ahmed Rıza Han Birelvî
 D) Cemaleddin Efgânî
 E) Seyyid Ahmed Han *
 
-**Çözüm:** Doğru cevap E) Seyyid Ahmed Han.
+**Çözüm:** Doğru cevap E) Seyyid Ahmed Han; konu ünitesi Çağdaş İslâmî Akımlar; ilgili ders bölümleri 10. bölüm.
 
 ## 20. İttihad-ı İslâm’ın, din bağı, hac ve hilafet olmak üzere üç dayanağı olduğunu söyleyen İslamcılığın önemli ismi aşağıdakilerden hangisidir?
 
-*Ünite:* Bilinmiyor
+*Ünite:* Çağdaş İslâmî Akımlar
+
+*İlgili bölümler:* 10. bölüm (Çağdaş İslâmî Akımlar)
 
 **Cevap anahtarı:** C) Cemaleddin Afgani
 
@@ -356,4 +368,4 @@ C) Cemaleddin Afgani *
 D) Mustafa Sabri Efendi
 E) Mehmet Akif Ersoy
 
-**Çözüm:** Doğru cevap C) Cemaleddin Afgani.
+**Çözüm:** Doğru cevap C) Cemaleddin Afgani; konu ünitesi Çağdaş İslâmî Akımlar; ilgili ders bölümleri 10. bölüm.

@@ -10,7 +10,7 @@ term: guz
 question_count: 60
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-10T15:49:40Z }
 resource: /courses/turk-dili-1/exams/past/20232024-guz-final-a.md
 ---
 
@@ -20,9 +20,9 @@ Ders: Türk Dili · AÖF. 60 soru. Cevap anahtarı var (PDF son sayfa).
 
 ## 1. I. Bir dil ailesi içinde yer alabilir ama coğrafi bakımdan ailenin diğer üyelerine komşu ya da yakın olmayan II. Eldeki dil bilimsel verilere göre herhangi bir dil ailesi içinde yer almayan. III. Aynı dil ailesi içinde yakın akrabası bulunmayan dildir. Yukarıda özellikleri verilen dil türü aşağıdakilerden hangisidir?
 
-*Ünite:* Biçim Bilgisi
+*Ünite:* Dil ve Kültür
 
-*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
+*İlgili bölümler:* 1. bölüm (Dil, Kültür ve Dünya Dilleri)
 
 *Anahtar kelimeler:* Eldeki, Aynı, Yukarıda
 
@@ -34,7 +34,7 @@ C) Yapay dil
 D) İzole dil *
 E) Ölçünlü dil
 
-**Çözüm:** Doğru cevap D) İzole dil; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
+**Çözüm:** Doğru cevap D) İzole dil; konu ünitesi Dil ve Kültür; ilgili ders bölümleri 1. bölüm.
 
 ## 2. “------- kaynağını ilkel insanlara dayandırmaktadır. Onlara göre dilin temeli, insanın ilkel coşkularının bilinçsiz anlatımlarıdır. Yani dil; insanların sevinme, üzülme, yorulma, rahatlama, korkma, şaşırma vb. gibi durumlarda istem dışı çıkardıkları seslerden oluşmuştur.” Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
 
@@ -886,9 +886,9 @@ E) mabeyn
 
 ## 51. Türk dilinin dünya dillerine etkisi ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?
 
-*Ünite:* Türkçenin Söz Varlığı
+*Ünite:* Diller Arası Etkileşim ve Türkçe
 
-*İlgili bölümler:* 6. bölüm (Türkçenin Söz Varlığı, Deyimler ve Atasözleri)
+*İlgili bölümler:* 7. bölüm (Diller Arası Etkileşim ve Türkçenin Yaygınlığı)
 
 *Anahtar kelimeler:* Türk
 
@@ -900,7 +900,7 @@ C) Türkçenin en fazla sözcük aldığı dil Fransızcadır. *
 D) Türkler bilim, teknik ve uygarlıkta üretken; dünya siyasetinde egemen oldukları dönemlerde başka dillere sözcük vermişlerdir.
 E) Dünya dillerinin söz varlığına Türkçenin verdiği sözlerden en çok bilineni "yoğurt" sözcüğüdür.
 
-**Çözüm:** Doğru cevap C) Türkçenin en fazla sözcük aldığı dil Fransızcadır.; konu ünitesi Türkçenin Söz Varlığı; ilgili ders bölümleri 6. bölüm.
+**Çözüm:** Doğru cevap C) Türkçenin en fazla sözcük aldığı dil Fransızcadır.; konu ünitesi Diller Arası Etkileşim ve Türkçe; ilgili ders bölümleri 7. bölüm.
 
 ## 52. Türk Dil Kurumunun kuruluşu ile terimler alanında başlatılan çalışmalar da Türkçenin bilim dili olarak işlenmesine katkıda bulunmuştur. İlk uygulama Atatürk’ün ------- terimleri üzerine yaptığı çalışma olmuştur. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
 

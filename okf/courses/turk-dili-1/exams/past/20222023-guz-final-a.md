@@ -10,7 +10,7 @@ term: guz
 question_count: 60
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-10T15:49:40Z }
 resource: /courses/turk-dili-1/exams/past/20222023-guz-final-a.md
 ---
 
@@ -578,7 +578,9 @@ E) şöför *
 
 ## 34. Aşağıdaki sözcüklerden hangisinde /a/ sesi düzeltme işareti ile yazılmalıdır?
 
-*Ünite:* Bilinmiyor
+*Ünite:* Ses Bilgisi
+
+*İlgili bölümler:* 3. bölüm (Türk Dilinin Ses Yapısı ve Ses Özellikleri)
 
 **Cevap anahtarı:** D) hikaye
 
@@ -588,7 +590,7 @@ C) maden
 D) hikaye *
 E) roman
 
-**Çözüm:** Doğru cevap D) hikaye.
+**Çözüm:** Doğru cevap D) hikaye; konu ünitesi Ses Bilgisi; ilgili ders bölümleri 3. bölüm.
 
 ## 35. I. Bir dilin standart özellikleri ölçünlü dil olarak adlandırılır. II. Ölçünlü dil terimi hem yazı hem de konuşma dilini kapsar. III. Ölçünlü Türkçe Ankara ağzına göre biçimlenmiş olan konuşma ve yazı dilidir. IV. Resmî ortamlarda kullanılan ölçünlü dil ile gayri resmî ortamlarda kullanılan ölçün dil birbirinden tamamen farklıdır. Ölçünlü dil ile ilgili yukarıdaki ifadelerden hangileri yanlıştır?
 

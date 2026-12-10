@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-09T09:02:10Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-10T15:49:40Z }
 resource: /courses/islam-mezhepleri-tarihi/exams/past/20222023-guz-final-b.md
 ---
 
@@ -282,9 +282,9 @@ E) Mehdi, Şam Emevî Camii’nin doğu tarafındaki beyaz minareye inecek ve De
 
 ## 16. Yasal olarak Ahmediyye mensuplarının “İslam dışı azınlık” olarak kabul edildiği ülke aşağıdakilerden hangisidir?
 
-*Ünite:* Alevîlik ve Bektaşîlik
+*Ünite:* Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler
 
-*İlgili bölümler:* 8. bölüm (Alevîlik ve Bektaşîlik)
+*İlgili bölümler:* 9. bölüm (Mehdilik İnancı ve Geç Dönem Mezhepler)
 
 *Anahtar kelimeler:* Yasal, Ahmediyye
 
@@ -296,7 +296,7 @@ C) Pakistan *
 D) Türkiye
 E) Rusya
 
-**Çözüm:** Doğru cevap C) Pakistan; konu ünitesi Alevîlik ve Bektaşîlik; ilgili ders bölümleri 8. bölüm.
+**Çözüm:** Doğru cevap C) Pakistan; konu ünitesi Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler; ilgili ders bölümleri 9. bölüm.
 
 ## 17. 2023 GÜZ DÖNEM SONU - B Dönem Sonu Sınavı Mehdilik inancı temelinde oluşan geç dönem mezheplerinden Bâbîlik hakkında aşağıdakilerden hangisi yanlıştır?
 
@@ -318,9 +318,9 @@ E) Bâbîlik hareketinin geliştiği ortam, 19. yüzyıl İran’ıdır.
 
 ## 18. Osmanlı ülkesinde bir fikir akımı olarak İslamcılığın çıkışı hangi olayla başlatılmaktadır?
 
-*Ünite:* Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler
+*Ünite:* Çağdaş İslâmî Akımlar
 
-*İlgili bölümler:* 9. bölüm (Mehdilik İnancı ve Geç Dönem Mezhepler)
+*İlgili bölümler:* 10. bölüm (Çağdaş İslâmî Akımlar)
 
 *Anahtar kelimeler:* Osmanlı
 
@@ -332,13 +332,13 @@ C) 93 Osmanlı - Rus Harbi
 D) 31 Mart Vak’ası
 E) Tanzimat’ın ilanı
 
-**Çözüm:** Doğru cevap A) Sırât-ı Müstakîm dergisinin yayın hayatına başlaması; konu ünitesi Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler; ilgili ders bölümleri 9. bölüm.
+**Çözüm:** Doğru cevap A) Sırât-ı Müstakîm dergisinin yayın hayatına başlaması; konu ünitesi Çağdaş İslâmî Akımlar; ilgili ders bölümleri 10. bölüm.
 
 ## 19. kökeni Diyobendîliğe dayanan ve bugün küresel çapta faaliyetleri olan bir cemaattir. 1926’da Delhi’nin güneybatısındaki Mevat’ta Mevlâna Muhammed İlyas Kandehlevî tarafından kurulmuştur. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
 
-*Ünite:* Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler
+*Ünite:* Çağdaş İslâmî Akımlar
 
-*İlgili bölümler:* 9. bölüm (Mehdilik İnancı ve Geç Dönem Mezhepler)
+*İlgili bölümler:* 10. bölüm (Çağdaş İslâmî Akımlar)
 
 *Anahtar kelimeler:* Diyobendîliğe, Delhi’nin, Mevat’ta Mevlâna Muhammed, Kandehlevî, Yukarıdaki
 
@@ -350,13 +350,13 @@ C) Cemaat-i İslami
 D) Birelviyye
 E) Taliban
 
-**Çözüm:** Doğru cevap B) Cemaat-i Tebliğ; konu ünitesi Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler; ilgili ders bölümleri 9. bölüm.
+**Çözüm:** Doğru cevap B) Cemaat-i Tebliğ; konu ünitesi Çağdaş İslâmî Akımlar; ilgili ders bölümleri 10. bölüm.
 
 ## 20. Tarihselci Modernizmin öncüsü aşağıdakilerden hangisidir?
 
-*Ünite:* Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler
+*Ünite:* Çağdaş İslâmî Akımlar
 
-*İlgili bölümler:* 9. bölüm (Mehdilik İnancı ve Geç Dönem Mezhepler)
+*İlgili bölümler:* 10. bölüm (Çağdaş İslâmî Akımlar)
 
 *Anahtar kelimeler:* Tarihselci Modernizmin
 
@@ -368,4 +368,4 @@ C) Seyyid Ahmed Han
 D) Seyyid Hüseyin Nasr
 E) Rene Guenon
 
-**Çözüm:** Doğru cevap B) Fazlurrahman; konu ünitesi Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler; ilgili ders bölümleri 9. bölüm.
+**Çözüm:** Doğru cevap B) Fazlurrahman; konu ünitesi Çağdaş İslâmî Akımlar; ilgili ders bölümleri 10. bölüm.

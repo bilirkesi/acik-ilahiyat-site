@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T18:22:38Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-10T15:49:40Z }
 resource: /courses/islam-mezhepleri-tarihi/exams/past/20212022-guz-final-b.md
 ---
 
@@ -142,7 +142,9 @@ E) Kaçarlar
 
 ## 8. Hz. Peygamber'in Hz. Ali'yi ailesine ve işlerine bakmak için Medine'de bıraktığı gazve aşağıdakilerden hangisidir?
 
-*Ünite:* Bilinmiyor
+*Ünite:* Şiîlik I
+
+*İlgili bölümler:* 5. bölüm (İslam Toplumunun Temel Ayrılığı: Şia ve İmamet); 6. bölüm (Günümüze Ulaşan Kollarıyla Şia: Zeydiyye ve İsmailiyye)
 
 *Anahtar kelimeler:* Peygamber'in Hz, Ali'yi, Medine'de
 
@@ -154,7 +156,7 @@ C) Bedir
 D) Uhud
 E) Hendek
 
-**Çözüm:** Doğru cevap B) Tebük.
+**Çözüm:** Doğru cevap B) Tebük; konu ünitesi Şiîlik I; ilgili ders bölümleri 5. bölüm, 6. bölüm.
 
 ## 9. 2022 GÜZ DÖNEM SONU - B Dönem Sonu Sınavı Fatımî halifelerinden Hâkim-Biemrillah döneminde (996-1021) onun ilah olduğunu, bütün dinlerin geçerliliğini yitirdiğini ileri süren aşırı (gâlî) fırka aşağıdakilerden hangisidir?
 
@@ -248,7 +250,9 @@ E) Babailik
 
 ## 14. Yol mensubu bir canın ikrarına bağlı kalmayarak büyük suç işlemesi üzerine pirin talimatıyla toplum dışına itilmesi ile suçunun cezasını çekip pişmanlık duyması ve pîre teslimiyet arzusu üzerine yeniden topluma döndürülmesi için düzenlenen merasime ne ad verilir?
 
-*Ünite:* Bilinmiyor
+*Ünite:* Alevîlik ve Bektaşîlik
+
+*İlgili bölümler:* 8. bölüm (Alevîlik ve Bektaşîlik)
 
 **Cevap anahtarı:** A) Düşkünlük Erkânı
 
@@ -258,7 +262,7 @@ C) Abdal Mûsâ Erkânı
 D) Koldan Kopan Erkânı
 E) Baş Okutma Erkânı
 
-**Çözüm:** Doğru cevap A) Düşkünlük Erkânı.
+**Çözüm:** Doğru cevap A) Düşkünlük Erkânı; konu ünitesi Alevîlik ve Bektaşîlik; ilgili ders bölümleri 8. bölüm.
 
 ## 15. Mehdilik inancı temelinde oluşan geç dönem mezheplerinden Bâbîlik hakkında aşağıdakilerden hangisi yanlıştır?
 
@@ -298,7 +302,9 @@ E) Şeyhiyye tarikatı ve Bâbîlik *
 
 ## 17. Yasal olarak Ahmediyye mensuplarının “İslam dışı azınlık” olarak kabul edildiği ülke aşağıdakilerden hangisidir?
 
-*Ünite:* Bilinmiyor
+*Ünite:* Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler
+
+*İlgili bölümler:* 9. bölüm (Mehdilik İnancı ve Geç Dönem Mezhepler)
 
 *Anahtar kelimeler:* Yasal, Ahmediyye
 
@@ -310,11 +316,13 @@ C) Endonezya
 D) Türkiye
 E) Pakistan *
 
-**Çözüm:** Doğru cevap E) Pakistan.
+**Çözüm:** Doğru cevap E) Pakistan; konu ünitesi Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler; ilgili ders bölümleri 9. bölüm.
 
 ## 18. Aşağıdalerden hangisi "metinsel modernizm" düşüncesini savunanlardan biri değildir?
 
-*Ünite:* Bilinmiyor
+*Ünite:* Çağdaş İslâmî Akımlar
+
+*İlgili bölümler:* 10. bölüm (Çağdaş İslâmî Akımlar)
 
 *Anahtar kelimeler:* Aşağıdalerden
 
@@ -326,11 +334,13 @@ C) Ahmed Subhi Mansur
 D) Fazlurrahman *
 E) Ahmed Perviz
 
-**Çözüm:** Doğru cevap D) Fazlurrahman.
+**Çözüm:** Doğru cevap D) Fazlurrahman; konu ünitesi Çağdaş İslâmî Akımlar; ilgili ders bölümleri 10. bölüm.
 
 ## 19. İslam’ın ve müslümanların bir Luther’e ihtiyacı olduğunu söylerek Protestan reformuna benzer bir hareketin İslam dünyasında gelişmesini arzulayan düşünür aşağıdakilerden hangisidir?
 
-*Ünite:* Bilinmiyor
+*Ünite:* Çağdaş İslâmî Akımlar
+
+*İlgili bölümler:* 10. bölüm (Çağdaş İslâmî Akımlar)
 
 *Anahtar kelimeler:* Luther’e, Protestan
 
@@ -342,11 +352,13 @@ C) Seyyid Ahmed Han *
 D) Cemaleddin Efgânî
 E) Şeyhulislam Mustafa Sabri
 
-**Çözüm:** Doğru cevap C) Seyyid Ahmed Han.
+**Çözüm:** Doğru cevap C) Seyyid Ahmed Han; konu ünitesi Çağdaş İslâmî Akımlar; ilgili ders bölümleri 10. bölüm.
 
 ## 20. İttihad-ı İslâm’ın, din bağı, hac ve hilafet olmak üzere üç dayanağı olduğunu söyleyen İslamcılığın önemli ismi aşağıdakilerden hangisidir?
 
-*Ünite:* Bilinmiyor
+*Ünite:* Çağdaş İslâmî Akımlar
+
+*İlgili bölümler:* 10. bölüm (Çağdaş İslâmî Akımlar)
 
 **Cevap anahtarı:** B) Cemaleddin Afgani
 
@@ -356,4 +368,4 @@ C) Seyyid Ahmed Han
 D) Mustafa Sabri Efendi
 E) Mehmet Akif Ersoy
 
-**Çözüm:** Doğru cevap B) Cemaleddin Afgani.
+**Çözüm:** Doğru cevap B) Cemaleddin Afgani; konu ünitesi Çağdaş İslâmî Akımlar; ilgili ders bölümleri 10. bölüm.

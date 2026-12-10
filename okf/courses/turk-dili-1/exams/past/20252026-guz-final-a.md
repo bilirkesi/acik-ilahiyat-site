@@ -10,7 +10,7 @@ term: guz
 question_count: 60
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-09T09:02:10Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-10T15:49:40Z }
 resource: /courses/turk-dili-1/exams/past/20252026-guz-final-a.md
 ---
 
@@ -38,9 +38,9 @@ E) aktif-pasif *
 
 ## 2. Aşağıdaki sözcüklerden hangisinde düzeltme işaretinin kullanımı sözcüğün anlamını değiştirir?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Ses Bilgisi
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 3. bölüm (Türk Dilinin Ses Yapısı ve Ses Özellikleri)
 
 **Cevap anahtarı:** A) adem
 
@@ -50,7 +50,7 @@ C) darı
 D) sarı
 E) alay
 
-**Çözüm:** Doğru cevap A) adem; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap A) adem; konu ünitesi Ses Bilgisi; ilgili ders bölümleri 3. bölüm.
 
 ## 3. Aşağıdakilerden hangisi Türk Dil Kurumunun yabancı kaynaklı sözlere karşılık önerdiği sözlerden değildir?
 
@@ -370,7 +370,9 @@ E) 1 Kasım 1934
 
 ## 21. Aşağıdakilerin hangisinde Türkçenin dünya dillerine verdiği sözcükler bir arada yer alır?
 
-*Ünite:* Bilinmiyor
+*Ünite:* Diller Arası Etkileşim ve Türkçe
+
+*İlgili bölümler:* 7. bölüm (Diller Arası Etkileşim ve Türkçenin Yaygınlığı)
 
 *Anahtar kelimeler:* Türkçenin
 
@@ -382,7 +384,7 @@ C) Dolma, ocak, köşk, kazan *
 D) Yeis, seçal, sancak, tümen
 E) Mavzer, fitne, lüks, lamba
 
-**Çözüm:** Doğru cevap C) Dolma, ocak, köşk, kazan.
+**Çözüm:** Doğru cevap C) Dolma, ocak, köşk, kazan; konu ünitesi Diller Arası Etkileşim ve Türkçe; ilgili ders bölümleri 7. bölüm.
 
 ## 22. Aşağıdakilerden hangisi, cep telefonlarından mesaj gönderirken ya da sanal ortamda yazışma yapılırken Türkçenin uğradığı olumsuzluklardan biri değildir?
 
@@ -610,9 +612,9 @@ E) İsim fiil eki
 
 ## 35. I. Bir dil ailesi içinde yer alabilir ama coğrafi bakımdan ailenin diğer üyelerine komşu ya da yakın olmayan II. Eldeki dil bilimsel verilere göre herhangi bir dil ailesi içinde yer almayan. III. Aynı dil ailesi içinde yakın akrabası bulunmayan dildir. Yukarıda özellikleri verilen dil türü aşağıdakilerden hangisidir?
 
-*Ünite:* Biçim Bilgisi
+*Ünite:* Dil ve Kültür
 
-*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
+*İlgili bölümler:* 1. bölüm (Dil, Kültür ve Dünya Dilleri)
 
 *Anahtar kelimeler:* Eldeki, Aynı, Yukarıda
 
@@ -624,7 +626,7 @@ C) Kutsal dil
 D) Ölçünlü dil
 E) İzole dil *
 
-**Çözüm:** Doğru cevap E) İzole dil; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
+**Çözüm:** Doğru cevap E) İzole dil; konu ünitesi Dil ve Kültür; ilgili ders bölümleri 1. bölüm.
 
 ## 36. Yayınlanmış eski sınav soruları http://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı Söz dizimi bakımından Türkçeyle benzerlik gösteren diller aşağıdakilerin hangisinde birlikte ve doğru verilmiştir?
 
@@ -732,9 +734,9 @@ E) Sosyal medyanın yaygınlaşmasıyla
 
 ## 42. Aşağıdaki sözcüklerin hangisinde /a/ sesi ince olarak söylenmeli ve düzeltme işareti ile yazılmalıdır?
 
-*Ünite:* Biçim Bilgisi
+*Ünite:* Ses Bilgisi
 
-*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
+*İlgili bölümler:* 3. bölüm (Türk Dilinin Ses Yapısı ve Ses Özellikleri)
 
 **Cevap anahtarı:** B) Hikaye
 
@@ -744,7 +746,7 @@ C) Dekan
 D) Kalem
 E) Nasip
 
-**Çözüm:** Doğru cevap B) Hikaye; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
+**Çözüm:** Doğru cevap B) Hikaye; konu ünitesi Ses Bilgisi; ilgili ders bölümleri 3. bölüm.
 
 ## 43. Aşağıdakilerden hangisi Türkçe konuşurlarının sorunlarından biri değildir?
 
