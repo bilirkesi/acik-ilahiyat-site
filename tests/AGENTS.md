@@ -39,7 +39,9 @@
   A pre-share gate test runs `generator/scripts/qa.py` on this repository and expects exit 0, so its
   disclaimer check must accept the footer wording the template renders (`üniversiteyle bağlantılı
   değildir`); a second test rewrites that sentence to a bare `birbirine bağlantılı değildir` and expects
-  the gate to fail, so the phrase alone cannot pass for the disclaimer.
+  the gate to fail, so the phrase alone cannot pass for the disclaimer. That temp root reaches `site/`
+  and `data/` through `mirror_entry` (symlink, else hardlink, else copy): Windows without the symlink
+  privilege rejects `symlink_to` with `WinError 1314`, and the test must still run there.
   It also checks `site/app.js` is the built template. The behavioural test runs the extracted JS
   block with `node` and skips itself when `node` is not on PATH. It also locks the closed quiz path:
   a course with no questions hides `Final (oyun)`, the `Sınav` row and `Sınavı çöz`, and its quiz

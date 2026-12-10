@@ -7,6 +7,7 @@ yazılmış derslerin ("0 kaynak", "2 puanlık soru", NotebookLM'siz site) geri 
 from __future__ import annotations
 
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -30,6 +31,29 @@ EXPECTED_FORMS = {
 
 def template_source() -> str:
     return TEMPLATE.read_text(encoding="utf-8")
+
+
+def mirror_entry(src: Path, dst: Path) -> None:
+    """`src`'yi `dst`'ye bağla: önce sembolik bağ, olmazsa sabit bağ, olmazsa kopya.
+
+    Windows symlink ayrıcalığı olmadan `symlink_to` `WinError 1314` verir; sabit bağ aynı
+    diskte ayrıcalık istemez, kopya da her yerde çalışır. Sıra bu yüzden üç kademeli.
+    """
+    is_dir = src.is_dir()
+    try:
+        dst.symlink_to(src, target_is_directory=is_dir)
+        return
+    except (OSError, NotImplementedError):
+        pass
+    if is_dir:
+        dst.mkdir()
+        for item in src.iterdir():
+            mirror_entry(item, dst / item.name)
+        return
+    try:
+        os.link(src, dst)
+    except OSError:
+        shutil.copy2(src, dst)
 
 
 def noun_block(src: str) -> str:
@@ -390,9 +414,9 @@ class TestDisclaimerFooter(unittest.TestCase):
             site.mkdir()
             for entry in (ROOT / "site").iterdir():
                 if entry.name != "index.html":
-                    (site / entry.name).symlink_to(entry, target_is_directory=entry.is_dir())
+                    mirror_entry(entry, site / entry.name)
             (site / "index.html").write_text(broken, encoding="utf-8")
-            (root / "data").symlink_to(ROOT / "data", target_is_directory=True)
+            mirror_entry(ROOT / "data", root / "data")
             run = subprocess.run([sys.executable, str(ROOT / "generator" / "scripts" / "qa.py"), str(root)],
                                  capture_output=True, text=True)
         self.assertEqual(run.returncode, 1, run.stdout + run.stderr)
