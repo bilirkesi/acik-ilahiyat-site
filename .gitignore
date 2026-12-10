@@ -3,6 +3,9 @@
 /assets/
 /logs/
 
+# Yerel deneme kopyaları: data/artifacts/ altında yalnız `catalog.json` izlenir
+/data/artifacts/poc/
+
 # Yerel checkout'ta duran, bu repoya ait olmayan klasörler (silinmez, yalnız izlenmez):
 # GitHub'dan indirilmiş eski bir zip kopyası ve ayrı bir proje.
 /acik-ilahiyat-site-main/
