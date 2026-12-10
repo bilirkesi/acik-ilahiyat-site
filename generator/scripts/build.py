@@ -604,18 +604,178 @@ SHELL_DIRS = ["fonts", "icons"]
 VENDOR_DIRS = ["vendor"]
 
 
-def write_sitemap(site, site_url, noindex):
-    """Tek sayfalık uygulama: içerik #/ adreslerinde, Google karma (#) sonrasını ayrı sayfa
-    saymaz. Bu yüzden site haritasında yalnızca kök adres var. Proje alt yolunda
-    (github.io/<repo>/) robots.txt okunmaz; tarama izni meta robots ile verilir."""
+def write_sitemap(site, site_url, noindex, paths=()):
+    """Uygulama #/ adreslerinde çalışır ve Google karma (#) sonrasını ayrı sayfa saymaz; bu yüzden
+    site haritası kök adresi ve `write_static_pages` ile yazılan ders/bölüm sayfalarını (paths,
+    site köküne göre `ders/<slug>/` biçiminde) listeler. Proje alt yolunda (github.io/<repo>/)
+    robots.txt okunmaz; tarama izni meta robots ile verilir."""
     out = site / "sitemap.xml"
     if noindex or not site_url:
         out.unlink(missing_ok=True)
         return
+    day = time.strftime("%Y-%m-%d", time.gmtime())
+    rows = "".join(f'  <url><loc>{html.escape(site_url + p)}</loc><lastmod>{day}</lastmod></url>\n'
+                   for p in ["", *paths])
     out.write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
                    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-                   f'  <url><loc>{html.escape(site_url)}</loc><lastmod>{time.strftime("%Y-%m-%d", time.gmtime())}</lastmod></url>\n'
-                   '</urlset>\n', encoding="utf-8")
+                   + rows + '</urlset>\n', encoding="utf-8")
+
+
+STATIC_DIR = "ders"
+
+
+def _inline_md(text):
+    t = html.escape(text, quote=False)
+    t = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
+    return re.sub(r"(?<![*\w])\*(?!\s)(.+?)(?<!\s)\*(?!\w)", r"<em>\1</em>", t)
+
+
+def md_to_html(text):
+    """Çalışma notlarının küçük Markdown alt kümesi (başlık, paragraf, madde, kalın/eğik) için
+    dizinlenebilir HTML. Uygulamadaki `md()` ile aynı içeriği okur ama etkileşim eklemez."""
+    text = re.sub(r"⟦[^⟧]*⟧", "", text or "").replace("\u00ad", "")
+    out, para, items, kind = [], [], [], None
+    levels = [len(m) for m in re.findall(r"^\s*(#{1,6})\s", text, re.M)]
+    top = min(levels) if levels else 2
+
+    def flush():
+        nonlocal para, items, kind
+        if para:
+            out.append("<p>" + " ".join(_inline_md(x) for x in para) + "</p>")
+            para = []
+        if items:
+            out.append(f"<{kind}>" + "".join(f"<li>{_inline_md(x)}</li>" for x in items) + f"</{kind}>")
+            items, kind = [], None
+
+    for ln in text.splitlines():
+        s = ln.strip()
+        h = re.match(r"^(#{1,6})\s+(.*)$", s)
+        b = re.match(r"^[-*•]\s+(.*)$", s)
+        o = re.match(r"^\d+[.)]\s+(.*)$", s)
+        if not s:
+            flush()
+        elif h:
+            flush()
+            lvl = min(3 + len(h.group(1)) - top, 6)  # h1 bölüm başlığı, h2 "Çalışma notları"
+            out.append(f"<h{lvl}>{_inline_md(h.group(2).strip('# '))}</h{lvl}>")
+        elif b or o:
+            if para:
+                flush()
+            k = "ul" if b else "ol"
+            if kind and kind != k:
+                flush()
+            kind = k
+            items.append((b or o).group(1))
+        else:
+            if items:
+                flush()
+            para.append(s)
+    flush()
+    return "\n".join(out)
+
+
+def _desc(text, limit=155):
+    t = re.sub(r"\s+", " ", re.sub(r"[*#⟦⟧]", "", text or "")).strip()
+    return t if len(t) <= limit else t[:limit].rsplit(" ", 1)[0].rstrip(",;:") + "…"
+
+
+def _static_page(*, title, desc, canonical, depth, robots, csp, v, name, body):
+    up = "../" * depth
+    canon = f'<link rel="canonical" href="{html.escape(canonical)}">\n' if canonical else ""
+    og_url = f'<meta property="og:url" content="{html.escape(canonical)}">\n' if canonical else ""
+    return f"""<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{csp}<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>{html.escape(title)}</title>
+<meta name="description" content="{html.escape(desc)}">
+<meta name="robots" content="{robots}">
+{canon}<meta property="og:type" content="article">
+<meta property="og:site_name" content="{html.escape(name)}">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="{html.escape(title)}">
+<meta property="og:description" content="{html.escape(desc)}">
+{og_url}<link rel="icon" href="{up}favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="{up}styles.css?v={v}">
+</head>
+<body>
+<header class="masthead">
+  <a class="brand" href="{up}"><span class="brand-text"><span class="brand-name">{html.escape(name)}</span></span></a>
+</header>
+<main id="app">
+{body}
+</main>
+<footer class="footer">
+  <p>{html.escape(name)} gönüllü hazırlanan ücretsiz bir çalışma projesidir; resmî bir kurum değildir. Çalışma notları NotebookLM ile ders kaynaklarından üretilmiştir ve hata içerebilir.</p>
+</footer>
+</body>
+</html>
+"""
+
+
+def write_static_pages(site, site_url, uni, data, robots, v, csp_meta):
+    """Her ders ve bölüm için `site/ders/<slug>/[<n>/]index.html` yazar: başlık, açıklama,
+    canonical, tek h1 ve bölümün çalışma notları düz HTML olarak. Arama motorları bu gerçek
+    adresleri ayrı sayfa olarak dizinler; her sayfa uygulamadaki karşılığına (#/course/...)
+    bağlantı verir. Betik yüklemez; klasör her derlemede baştan yazılır. Döndürdüğü yollar
+    site haritasına girer."""
+    root = site / STATIC_DIR
+    if root.exists():
+        shutil.rmtree(root)
+    name = uni["name"]
+    paths = []
+    for c in data:
+        slug, subject = c["slug"], c.get("subject") or c["slug"]
+        chapters = c.get("chapters") or []
+        cdir = root / slug
+        cdir.mkdir(parents=True)
+        crel = f"{STATIC_DIR}/{slug}/"
+        cdesc = _desc(f"{subject}: {len(chapters)} bölümlük ücretsiz çalışma notları, çıkmış sorular ve "
+                      f"deneme sınavları. " + " ".join(ch["title"] for ch in chapters), 160)
+        rows = "\n".join(
+            f'<li><a href="{i}/">{i}. {html.escape(ch["title"])}</a>'
+            + (f'<br><span class="muted small">{html.escape(_desc(ch.get("summary"), 220))}</span>' if ch.get("summary") else "")
+            + "</li>" for i, ch in enumerate(chapters, 1))
+        body = (f'<p class="crumbs"><a href="../../">Katalog</a> / {html.escape(subject)}</p>\n'
+                f'<h1>{html.escape(subject)}</h1>\n'
+                + (f'<p>{html.escape(c["course"])}</p>\n' if c.get("course") and c["course"] != subject else "")
+                + f'<h2>Bölümler</h2>\n<ol class="static-chapters">\n{rows}\n</ol>\n'
+                f'<p><a class="btn" href="../../#/course/{slug}">Derse etkileşimli sürümde git</a></p>')
+        (cdir / "index.html").write_text(_static_page(
+            title=f"{subject}: ücretsiz ders notları | {name}", desc=cdesc,
+            canonical=site_url + crel if site_url else "", depth=2, robots=robots, csp=csp_meta,
+            v=v, name=name, body=body), encoding="utf-8")
+        paths.append(crel)
+        for i, ch in enumerate(chapters, 1):
+            (cdir / str(i)).mkdir()
+            rel = f"{crel}{i}/"
+            notes = ch.get("notes") or ""
+            # Notlar çoğu derste bölüm başlığı, özet ve hedeflerle açılır: başlık h1'de, özet ve hedefler
+            # notlarda zaten varsa ayrıca yazılmaz (aynı metin sayfada iki kez durmasın).
+            notes = re.sub(r"^\s*#{1,6}\s*(?:\d+\.\s*)?" + re.escape(ch["title"]) + r"\s*\n", "", notes)
+            summary = ch.get("summary") or ""
+            in_notes = bool(summary) and summary[:60] in notes
+            objs = [] if in_notes else (ch.get("objectives") or [])
+            nav = []
+            if i > 1:
+                nav.append(f'<a class="btn ghost" href="../{i - 1}/">Önceki bölüm</a>')
+            if i < len(chapters):
+                nav.append(f'<a class="btn ghost" href="../{i + 1}/">Sonraki bölüm</a>')
+            body = (f'<p class="crumbs"><a href="../../../">Katalog</a> / <a href="../">{html.escape(subject)}</a> / {i}. Bölüm</p>\n'
+                    f'<h1>{i}. {html.escape(ch["title"])}</h1>\n'
+                    + (f'<p>{html.escape(summary)}</p>\n' if summary and not in_notes else "")
+                    + (f'<h2>Öğrenme hedefleri</h2>\n<ul>{"".join(f"<li>{html.escape(o)}</li>" for o in objs)}</ul>\n' if objs else "")
+                    + f'<p><a class="btn" href="../../../#/course/{slug}/chapter/{i}">Bölümü etkileşimli sürümde aç</a></p>\n'
+                    + (f'<h2>Çalışma notları</h2>\n<div class="notes">\n{md_to_html(notes)}\n</div>\n' if notes.strip() else "")
+                    + (f'<p class="btn-row">{" ".join(nav)}</p>' if nav else ""))
+            (cdir / str(i) / "index.html").write_text(_static_page(
+                title=f"{i}. {ch['title']} | {subject}", desc=_desc(ch.get("summary") or ch.get("notes") or ch["title"]),
+                canonical=site_url + rel if site_url else "", depth=3, robots=robots, csp=csp_meta,
+                v=v, name=name, body=body), encoding="utf-8")
+            paths.append(rel)
+    return paths
 
 
 def shell_manifest(site):
@@ -717,12 +877,16 @@ if __name__ == "__main__":
     robots = "noindex" if noindex else "index, follow, max-image-preview:large"
     gsv = (proj.uni.get("googleSiteVerification") or "").strip()
     gsv_tag = f'<meta name="google-site-verification" content="{html.escape(gsv)}">\n' if gsv else ""
-    write_sitemap(site, site_url, noindex)
     page = (TEMPLATE_DIR / "index.html").read_text(encoding="utf-8")
+    csp_meta = "".join(re.findall(r'<meta http-equiv="Content-Security-Policy"[^>]*>\n', page))
+    static_paths = write_static_pages(site, site_url, uni, data, robots, v, csp_meta)
+    write_sitemap(site, site_url, noindex, static_paths)
+    static_links = " · ".join(f'<a href="{STATIC_DIR}/{x["slug"]}/">{html.escape(x.get("subject") or x["slug"])}</a>'
+                              for x in data)
     for k, val in {"{{NAME}}": html.escape(uni["name"]), "{{TAGLINE}}": html.escape(uni.get("tagline", "")),
                    "{{DESCRIPTION}}": html.escape(desc), "{{ISSUER}}": issuer, "{{V}}": v,
                    "{{PRIMARY}}": primary, "{{SHORT}}": html.escape(short), "{{URL}}": html.escape(site_url),
-                   "{{ROBOTS}}": robots, "{{GSV}}": gsv_tag}.items():
+                   "{{ROBOTS}}": robots, "{{GSV}}": gsv_tag, "{{STATIC_LINKS}}": static_links}.items():
         page = page.replace(k, val)
     if not site_url:  # adres bilinmiyorsa mutlak adres isteyen etiketleri at (görsel göreli kalır)
         page = re.sub(r'<link rel="canonical" href="">\n|<meta property="og:url" content="">\n', "", page)
