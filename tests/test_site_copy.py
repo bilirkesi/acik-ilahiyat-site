@@ -559,19 +559,28 @@ class TestTranslitStudio(unittest.TestCase):
 
 
 class TestOsmanlicaFinalUnits(unittest.TestCase):
-    """Dönem sonu soruları üniteli: ünite 6-8 sıfırda kalmasın (#/sikcikan payı)."""
+    """Final kapsamındaki bütün sorular üniteli: ünite payı (#/sikcikan) ve havuz (#/deneme) eksik kalmasın.
 
-    def test_every_final_question_is_labelled_bar_two_history_items(self) -> None:
-        import json
+    Ünitsiz tek soru 2020-2021 yaz okulundaki iptal edilmiş sorudur ("Bu soru iptal edilmiştir."),
+    içeriği olmadığı için ünite verilemez. Yeni bir ünitsiz soru çıkarsa bu test kırılır.
+    """
 
-        data = json.loads((ROOT / "data" / "osmanlica-1" / "past_exams.json").read_text(encoding="utf-8-sig"))
-        finals = [e for e in data if e.get("exam") == "final" or "-final-" in e["exam_id"]]
-        self.assertEqual(len(finals), 10)
-        units = [q.get("unit") for e in finals for q in e["questions"]]
-        self.assertEqual(len(units), 200)
-        self.assertEqual(sum(1 for u in units if not u), 6)
-        late = [u for u in units if u and u >= 6]
-        self.assertEqual(len(late), 100)
+    def test_every_final_scope_question_carries_a_unit(self) -> None:
+        import collections
+
+        from coursegraph.past_exams import annotate_questions
+
+        # site/past_exams.js de bu görünümden üretilir: elle not + anahtar kelime + sıra.
+        data = annotate_questions("osmanlica-1")
+        scope = [e for e in data if (e.get("exam") or "") in ("final", "yaz")]
+        self.assertEqual(len(scope), 19)
+        units = [q.get("unit") for e in scope for q in e["questions"]]
+        self.assertEqual(len(units), 380)
+        unlabelled = [(e["exam_id"], q["n"]) for e in scope for q in e["questions"] if not q.get("unit")]
+        self.assertEqual(unlabelled, [("20202021-yaz-a", 4)])
+        per = collections.Counter(u for u in units if u)
+        for unit in (6, 7, 8):
+            self.assertGreaterEqual(per[unit], 20, f"ünite {unit} payı boş kalmasın: {dict(per)}")
 
 
 if __name__ == "__main__":

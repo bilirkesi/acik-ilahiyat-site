@@ -661,6 +661,18 @@
   },
   "20": {
    "unit": 6
+  },
+  "12": {
+   "unit": 8,
+   "explanation": "Mezîdünfih tefa'ul vezninde masdar."
+  },
+  "18": {
+   "unit": 1,
+   "explanation": "Osmanlı Türkçesinin dönemleri."
+  },
+  "17": {
+   "unit": 1,
+   "explanation": "Harekeler: üstünlü tenvin."
   }
  },
  "20212022-guz-final-a": {
@@ -714,6 +726,18 @@
   },
   "20": {
    "unit": 7
+  },
+  "1": {
+   "unit": 8,
+   "explanation": "Mezîdünfih tefa'ul vezninde masdar."
+  },
+  "7": {
+   "unit": 1,
+   "explanation": "Osmanlı Türkçesinin dönemleri."
+  },
+  "5": {
+   "unit": 1,
+   "explanation": "Harekeler: üstünlü tenvin."
   }
  },
  "20222023-guz-final-b": {
@@ -1210,6 +1234,376 @@
   },
   "20": {
    "unit": 5
+  }
+ },
+ "20252026-yaz-d": {
+  "1": {
+   "unit": 3,
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş."
+  },
+  "3": {
+   "unit": 2,
+   "explanation": "Türkçe kelimelerin yazımı (kurak/koruk/kuru)."
+  },
+  "5": {
+   "unit": 5,
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş."
+  },
+  "6": {
+   "unit": 2,
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş."
+  },
+  "8": {
+   "unit": 3,
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş."
+  },
+  "9": {
+   "unit": 6,
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş."
+  },
+  "11": {
+   "unit": 6,
+   "explanation": "Arapça tesniye (iki yıl) ve çokluk anlamları."
+  },
+  "13": {
+   "unit": 2,
+   "explanation": "Türkçe gün adlarının yazımı."
+  },
+  "17": {
+   "unit": 7,
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş."
+  },
+  "20": {
+   "unit": 5,
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş."
+  },
+  "12": {
+   "unit": 5,
+   "explanation": "Hicri üç ay adları (reşen kısaltması): Arapça kelimeler."
+  },
+  "18": {
+   "unit": 8,
+   "explanation": "muhâfaza → ism-i fâil (muhâfız), if'âl bâbı."
+  },
+  "19": {
+   "unit": 8,
+   "explanation": "Tef'îl vezninde türetilmiş kelimenin kök harfleri."
+  }
+ },
+ "20252026-yaz-b": {
+  "1": {
+   "unit": 3,
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş."
+  },
+  "5": {
+   "unit": 3,
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş."
+  },
+  "6": {
+   "unit": 2,
+   "explanation": "Türkçe kelimelerin yazımı (kurak/koruk/kuru)."
+  },
+  "7": {
+   "unit": 2,
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş."
+  },
+  "8": {
+   "unit": 5,
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş."
+  },
+  "10": {
+   "unit": 6,
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş."
+  },
+  "12": {
+   "unit": 6,
+   "explanation": "Arapça tesniye (iki yıl) ve çokluk anlamları."
+  },
+  "13": {
+   "unit": 2,
+   "explanation": "Türkçe gün adlarının yazımı."
+  },
+  "15": {
+   "unit": 7,
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş."
+  },
+  "18": {
+   "unit": 5,
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş."
+  },
+  "11": {
+   "unit": 5,
+   "explanation": "Hicri üç ay adları (reşen kısaltması): Arapça kelimeler."
+  },
+  "19": {
+   "unit": 8,
+   "explanation": "Tef'îl vezninde türetilmiş kelimenin kök harfleri."
+  },
+  "20": {
+   "unit": 8,
+   "explanation": "muhâfaza → ism-i fâil (muhâfız), if'âl bâbı."
+  }
+ },
+ "20242025-yaz-a": {
+  "1": {
+   "unit": 3,
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş."
+  },
+  "2": {
+   "unit": 2,
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş."
+  },
+  "5": {
+   "unit": 3,
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş."
+  },
+  "9": {
+   "unit": 6,
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş."
+  },
+  "10": {
+   "unit": 2,
+   "explanation": "Türkçe gün adlarının yazımı."
+  },
+  "13": {
+   "unit": 6,
+   "explanation": "Arapça tesniye (iki yıl) ve çokluk anlamları."
+  },
+  "18": {
+   "unit": 5,
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş."
+  },
+  "19": {
+   "unit": 8,
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş."
+  },
+  "20": {
+   "unit": 8,
+   "explanation": "muhâfaza → ism-i fâil (muhâfız), if'âl bâbı."
+  }
+ },
+ "20232024-yaz-a": {
+  "5": {
+   "unit": 2,
+   "explanation": "Türkçe gün adlarının yazımı."
+  },
+  "8": {
+   "unit": 8,
+   "explanation": "Mezîdünfih tef'îl vezni."
+  },
+  "9": {
+   "unit": 8,
+   "explanation": "Mezîdünfih tefa'ul vezninde masdar."
+  },
+  "14": {
+   "unit": 8,
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş."
+  },
+  "6": {
+   "unit": 8,
+   "explanation": "Mezîdünfih masdarlar (intizâr, infisâl, mümteni')."
+  },
+  "12": {
+   "unit": 3,
+   "explanation": "Türkçe kelimede yapım/çekim eki."
+  }
+ },
+ "20222023-yaz-a": {
+  "2": {
+   "unit": 8,
+   "explanation": "Mezîdünfih bablarda ism-i fâil/mef'ûl."
+  },
+  "3": {
+   "unit": 4,
+   "explanation": "Türkçe hâl ekleri (vasıta)."
+  },
+  "14": {
+   "unit": 6,
+   "explanation": "Arapça vezinler (fu'let ve benzeri)."
+  },
+  "11": {
+   "unit": 5,
+   "explanation": "Arapça-Farsça kelimelerde vav ile uzun û."
+  },
+  "12": {
+   "unit": 3,
+   "explanation": "Türkçe kelimede yapım/çekim eki."
+  },
+  "19": {
+   "unit": 2,
+   "explanation": "Türkçe kelimenin okunuşu."
+  },
+  "20": {
+   "unit": 8,
+   "explanation": "Mezîdünfih masdarın i'lâlli şekli (ikâme)."
+  }
+ },
+ "20212022-yaz-a": {
+  "3": {
+   "unit": 5,
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş."
+  },
+  "10": {
+   "unit": 8,
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş."
+  },
+  "13": {
+   "unit": 2,
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş."
+  },
+  "14": {
+   "unit": 8,
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş."
+  },
+  "15": {
+   "unit": 8,
+   "explanation": "Mezîdünfih tefa'ul vezninde masdar."
+  },
+  "19": {
+   "unit": 7,
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş."
+  },
+  "16": {
+   "unit": 8,
+   "explanation": "tefekkür kelimesinin vezni (tef'îl)."
+  },
+  "20": {
+   "unit": 8,
+   "explanation": "Mezîdünfih masdarların kök harfleri."
+  }
+ },
+ "20202021-yaz-a": {
+  "5": {
+   "unit": 2,
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş."
+  },
+  "17": {
+   "unit": 7,
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş."
+  },
+  "18": {
+   "unit": 8,
+   "explanation": "Mezîdünfih tefâ'ul vezninde masdar."
+  },
+  "20": {
+   "unit": 8,
+   "explanation": "Mezîdünfih tefâ'ul vezninde isim."
+  },
+  "2": {
+   "unit": 1,
+   "explanation": "Harflerin bitişme şekilleri."
+  },
+  "6": {
+   "unit": 3,
+   "explanation": "Fiil + şimdiki zaman çekimi."
+  },
+  "8": {
+   "unit": 2,
+   "explanation": "Türkçe kelimelerin yazımı."
+  },
+  "10": {
+   "unit": 5,
+   "explanation": "Arapça sıra sayıları (Arapça kelimeler)."
+  },
+  "13": {
+   "unit": 6,
+   "explanation": "Arapça kelimelerde kök harfler."
+  },
+  "14": {
+   "unit": 8,
+   "explanation": "tefekkür kelimesinin vezni (tef'îl)."
+  },
+  "16": {
+   "unit": 8,
+   "explanation": "mec'ûl masdar (mezîdünfih)."
+  }
+ },
+ "20252026-yaz-c": {
+  "1": {
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş; ünite ona eşitlendi."
+  },
+  "4": {
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş; ünite ona eşitlendi."
+  },
+  "5": {
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş; ünite ona eşitlendi."
+  },
+  "6": {
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş; ünite ona eşitlendi."
+  },
+  "8": {
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş; ünite ona eşitlendi."
+  },
+  "9": {
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş; ünite ona eşitlendi."
+  },
+  "10": {
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş; ünite ona eşitlendi."
+  },
+  "12": {
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş; ünite ona eşitlendi."
+  },
+  "14": {
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş; ünite ona eşitlendi."
+  },
+  "15": {
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş; ünite ona eşitlendi."
+  },
+  "16": {
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş; ünite ona eşitlendi."
+  },
+  "17": {
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş; ünite ona eşitlendi."
+  },
+  "18": {
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş; ünite ona eşitlendi."
+  },
+  "20": {
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş; ünite ona eşitlendi."
+  }
+ },
+ "20252026-yaz-a": {
+  "1": {
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş; ünite ona eşitlendi."
+  },
+  "3": {
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş; ünite ona eşitlendi."
+  },
+  "5": {
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş; ünite ona eşitlendi."
+  },
+  "6": {
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş; ünite ona eşitlendi."
+  },
+  "7": {
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş; ünite ona eşitlendi."
+  },
+  "8": {
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş; ünite ona eşitlendi."
+  },
+  "9": {
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş; ünite ona eşitlendi."
+  },
+  "10": {
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş; ünite ona eşitlendi."
+  },
+  "13": {
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş; ünite ona eşitlendi."
+  },
+  "14": {
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş; ünite ona eşitlendi."
+  },
+  "15": {
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş; ünite ona eşitlendi."
+  },
+  "16": {
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş; ünite ona eşitlendi."
+  },
+  "18": {
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş; ünite ona eşitlendi."
+  },
+  "20": {
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş; ünite ona eşitlendi."
   }
  }
 }

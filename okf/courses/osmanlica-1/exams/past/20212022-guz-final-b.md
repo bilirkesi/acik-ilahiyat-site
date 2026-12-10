@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-09T09:02:10Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-10T14:36:50Z }
 resource: /courses/osmanlica-1/exams/past/20212022-guz-final-b.md
 ---
 
@@ -224,7 +224,9 @@ E) ![E şıkkı](/assets/osmanlica-1/sinav/36ec715dc02b.png)
 
 ![Soru 12 görseli](/assets/osmanlica-1/sinav/f3f1d4731725.png)
 
-*Ünite:* Bilinmiyor
+*Ünite:* Mezîdünfih Masdarlar (I)
+
+*İlgili bölümler:* 8. bölüm (Mezîdünfih Masdarlar (I))
 
 *Anahtar kelimeler:* Osmanlıca
 
@@ -236,7 +238,7 @@ C) tamahhül
 D) tehamül
 E) tahmîl
 
-**Çözüm:** Doğru cevap B) tahammül.
+**Çözüm:** Doğru cevap B) tahammül; konu ünitesi Mezîdünfih Masdarlar (I); ilgili ders bölümleri 8. bölüm.
 
 ## 13. Aşağıdakilerden hangisi ecvef bir kelimenin ism-i fâ‛ilidir?
 
@@ -310,7 +312,9 @@ E) ![E şıkkı](/assets/osmanlica-1/sinav/4c16bd21d67c.png)
 
 ![Soru 17 görseli](/assets/osmanlica-1/sinav/f0f6aa2a845f.png)
 
-*Ünite:* Bilinmiyor
+*Ünite:* Osmanlı Türkçesi Alfabesi
+
+*İlgili bölümler:* 1. bölüm (Osmanlı Türkçesi Alfabesi)
 
 *Anahtar kelimeler:* Osmanlıca
 
@@ -322,11 +326,13 @@ C) III ve IV
 D) I, IV ve V
 E) II, III ve V
 
-**Çözüm:** Doğru cevap A) I ve II.
+**Çözüm:** Doğru cevap A) I ve II; konu ünitesi Osmanlı Türkçesi Alfabesi; ilgili ders bölümleri 1. bölüm.
 
 ## 18. Osmanlı Türkçesinin 15. yüzyılın ortalarından 19. yüzyıla kadar devam eden faslına ------- denilmektedir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru olarak tamamlar?
 
-*Ünite:* Bilinmiyor
+*Ünite:* Osmanlı Türkçesi Alfabesi
+
+*İlgili bölümler:* 1. bölüm (Osmanlı Türkçesi Alfabesi)
 
 *Anahtar kelimeler:* Osmanlı Türkçesinin, Yukarıdaki
 
@@ -338,7 +344,7 @@ C) Batı Türkçesi
 D) Batı Oğuzcası
 E) Klâsik Osmanlı Türkçesi *
 
-**Çözüm:** Doğru cevap E) Klâsik Osmanlı Türkçesi.
+**Çözüm:** Doğru cevap E) Klâsik Osmanlı Türkçesi; konu ünitesi Osmanlı Türkçesi Alfabesi; ilgili ders bölümleri 1. bölüm.
 
 ## 19. [Osmanlıca]
 
