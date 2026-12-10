@@ -10,7 +10,7 @@ term: guz
 question_count: 19
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-10T17:48:18Z }
 resource: /courses/turk-dili-1/exams/past/20212022-guz-final-b.md
 ---
 
@@ -20,9 +20,9 @@ Ders: Türk Dili · AÖF. 19 soru. Cevap anahtarı var (PDF son sayfa).
 
 ## 1. TÜRK DİLİ-I B Aşağıdakilerin hangisinde bükünlü (çekimli) diller birlikte ve doğru verilmiştir?
 
-*Ünite:* Diller Arası Etkileşim ve Türkçe
+*Ünite:* Dil ve Kültür
 
-*İlgili bölümler:* 7. bölüm (Diller Arası Etkileşim ve Türkçenin Yaygınlığı)
+*İlgili bölümler:* 1. bölüm (Dil, Kültür ve Dünya Dilleri)
 
 *Anahtar kelimeler:* TÜRK DİLİ-I
 
@@ -34,13 +34,13 @@ C) Rusça-Fince-Lehçe
 D) Çince- Japonca-Vietnamca
 E) Tibetçe-Macarca-İngilizce
 
-**Çözüm:** Doğru cevap A) Yunanca-Latince-Arapça; konu ünitesi Diller Arası Etkileşim ve Türkçe; ilgili ders bölümleri 7. bölüm.
+**Çözüm:** Doğru cevap A) Yunanca-Latince-Arapça; konu ünitesi Dil ve Kültür; ilgili ders bölümleri 1. bölüm.
 
 ## 2. Türkiye Türkçesi, Azerice, Gagauzca ve Türkmencenin içinde yer aldığı Türk yazı dil grubu aşağıdakilerden hangisidir?
 
-*Ünite:* Diller Arası Etkileşim ve Türkçe
+*Ünite:* Türkçenin Gelişimi ve Tarihsel Dönemleri
 
-*İlgili bölümler:* 7. bölüm (Diller Arası Etkileşim ve Türkçenin Yaygınlığı)
+*İlgili bölümler:* 2. bölüm (Türk Dilinin Tarihsel Gelişimi ve Kullanılan Alfabeler)
 
 *Anahtar kelimeler:* Türkiye Türkçesi, Azerice, Gagauzca, Türkmencenin, Türk
 
@@ -52,7 +52,7 @@ C) Kıpçak Türkçesi
 D) Argu Türkçesi
 E) Oğuz Türkçesi *
 
-**Çözüm:** Doğru cevap E) Oğuz Türkçesi; konu ünitesi Diller Arası Etkileşim ve Türkçe; ilgili ders bölümleri 7. bölüm.
+**Çözüm:** Doğru cevap E) Oğuz Türkçesi; konu ünitesi Türkçenin Gelişimi ve Tarihsel Dönemleri; ilgili ders bölümleri 2. bölüm.
 
 ## 3. “Yeni Lisan” hareketinin öncüleri aşağıdakilerden hangisinde birlikte ve doğru verilmiştir?
 
@@ -74,9 +74,9 @@ E) Namık Kemal ve Şinasi
 
 ## 4. ekşi > eşki / kir > gir örneklerinde görülen ses olayları sırasıyla aşağıdakilerden hangisinde doğru verilmiştir?
 
-*Ünite:* Biçim Bilgisi
+*Ünite:* Ses Bilgisi
 
-*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
+*İlgili bölümler:* 3. bölüm (Türk Dilinin Ses Yapısı ve Ses Özellikleri)
 
 **Cevap anahtarı:** A) Göçüşme- ötümlüleşme
 
@@ -86,13 +86,13 @@ C) Süreklileşme- göçüşme
 D) Ötümlüleşme- süreksizleşme
 E) Benzeşme- göçüşme
 
-**Çözüm:** Doğru cevap A) Göçüşme- ötümlüleşme; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
+**Çözüm:** Doğru cevap A) Göçüşme- ötümlüleşme; konu ünitesi Ses Bilgisi; ilgili ders bölümleri 3. bölüm.
 
 ## 5. Türkçenin ses özellikleri dikkate alındığında, aşağıdakilerden hangisi Türkçe kökenli bir sözcüktür?
 
-*Ünite:* Biçim Bilgisi
+*Ünite:* Ses Bilgisi
 
-*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
+*İlgili bölümler:* 3. bölüm (Türk Dilinin Ses Yapısı ve Ses Özellikleri)
 
 *Anahtar kelimeler:* Türkçenin, Türkçe
 
@@ -104,7 +104,7 @@ C) Adres
 D) Ardıç *
 E) Jandarma
 
-**Çözüm:** Doğru cevap D) Ardıç; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
+**Çözüm:** Doğru cevap D) Ardıç; konu ünitesi Ses Bilgisi; ilgili ders bölümleri 3. bölüm.
 
 ## 6. Aşağıdaki cümlelerin hangisinde vurgu yer belirten sözcükte daha belirgindir?
 
@@ -124,9 +124,9 @@ E) Ailece tatil için Antalya'ya haftaya biz gideceğiz.
 
 ## 7. Aşağıdakilerin hangisi ‘birleştirme’ yoluyla üretilmiş bir sözcüktür?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Ses Bilgisi
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 3. bölüm (Türk Dilinin Ses Yapısı ve Ses Özellikleri)
 
 **Cevap anahtarı:** B) hanımeli
 
@@ -136,7 +136,7 @@ C) okul
 D) genel
 E) boyut
 
-**Çözüm:** Doğru cevap B) hanımeli; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap B) hanımeli; konu ünitesi Ses Bilgisi; ilgili ders bölümleri 3. bölüm.
 
 ## 8. Aşağıdaki cümlelerin hangisinde altı çizili eylemsi diğerlerinden farklı türdedir?
 
@@ -208,9 +208,9 @@ E) Atasözleri genellikle bir ya da iki cümledir.
 
 ## 12. Aşağıdaki cümlelerden hangisinde argo sözcük kullanılmıştır?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Türkçenin Söz Varlığı
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 6. bölüm (Türkçenin Söz Varlığı, Deyimler ve Atasözleri)
 
 **Cevap anahtarı:** E) Babadan kalan her şeyi bitince, buralardan tüydü gitti.
 
@@ -220,13 +220,13 @@ C) Bu kadar içten pazarlıklı olmasaydın seni affedebilirdim.
 D) Her şeye rağmen sana yalan söylemeye dilim varmadı.
 E) Babadan kalan her şeyi bitince, buralardan tüydü gitti. *
 
-**Çözüm:** Doğru cevap E) Babadan kalan her şeyi bitince, buralardan tüydü gitti.; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap E) Babadan kalan her şeyi bitince, buralardan tüydü gitti.; konu ünitesi Türkçenin Söz Varlığı; ilgili ders bölümleri 6. bölüm.
 
 ## 13. Dillerin zenginliğinin başta gelen ölçüsü aşağıdakilerden hangisidir?
 
-*Ünite:* Türkçenin Güncel Sorunları
+*Ünite:* Türkçenin Söz Varlığı
 
-*İlgili bölümler:* 8. bölüm (Güncel Dil Sorunları ve Türkçenin Kullanımı)
+*İlgili bölümler:* 6. bölüm (Türkçenin Söz Varlığı, Deyimler ve Atasözleri)
 
 *Anahtar kelimeler:* Dillerin
 
@@ -238,7 +238,7 @@ C) Çeşitli duygu, düşünce ve kavramları anlatabilme gücü *
 D) Dili konuşan insan sayısının çokluğu
 E) Dilin bilim dili olarak kullanılması
 
-**Çözüm:** Doğru cevap C) Çeşitli duygu, düşünce ve kavramları anlatabilme gücü; konu ünitesi Türkçenin Güncel Sorunları; ilgili ders bölümleri 8. bölüm.
+**Çözüm:** Doğru cevap C) Çeşitli duygu, düşünce ve kavramları anlatabilme gücü; konu ünitesi Türkçenin Söz Varlığı; ilgili ders bölümleri 6. bölüm.
 
 ## 14. Tanzimat Fermanı ile birlikte Batı’ya yöneliş, Türkçenin söz varlığında hangi dilin etkisini başlatmıştır?
 
@@ -278,9 +278,9 @@ E) Türklerin İslamiyet ile karşılaşması
 
 ## 16. Seslerden oluşan dilin belli kurallarla yazıya geçirilmesine ne ad verilir?
 
-*Ünite:* Türkçenin Gelişimi ve Tarihsel Dönemleri
+*Ünite:* Diller Arası Etkileşim ve Türkçe
 
-*İlgili bölümler:* 2. bölüm (Türk Dilinin Tarihsel Gelişimi ve Kullanılan Alfabeler)
+*İlgili bölümler:* 7. bölüm (Diller Arası Etkileşim ve Türkçenin Yaygınlığı)
 
 *Anahtar kelimeler:* Seslerden
 
@@ -292,13 +292,13 @@ C) söyleyiş
 D) telaffuz
 E) söyleniş
 
-**Çözüm:** Doğru cevap A) yazım; konu ünitesi Türkçenin Gelişimi ve Tarihsel Dönemleri; ilgili ders bölümleri 2. bölüm.
+**Çözüm:** Doğru cevap A) yazım; konu ünitesi Diller Arası Etkileşim ve Türkçe; ilgili ders bölümleri 7. bölüm.
 
 ## 17. Ülkemizde yazım kurallarını belirleme ve yazım kılavuzu hazırlama görevi yasa ile aşağıdakilerden hangi kuruma verilmiştir?
 
-*Ünite:* Türkçenin Gelişimi ve Tarihsel Dönemleri
+*Ünite:* Diller Arası Etkileşim ve Türkçe
 
-*İlgili bölümler:* 2. bölüm (Türk Dilinin Tarihsel Gelişimi ve Kullanılan Alfabeler)
+*İlgili bölümler:* 7. bölüm (Diller Arası Etkileşim ve Türkçenin Yaygınlığı)
 
 **Cevap anahtarı:** D) Türk Dil Kurumu
 
@@ -308,13 +308,13 @@ C) Milli Eğitim Bakanlığı
 D) Türk Dil Kurumu *
 E) Kültür Bakanlığı
 
-**Çözüm:** Doğru cevap D) Türk Dil Kurumu; konu ünitesi Türkçenin Gelişimi ve Tarihsel Dönemleri; ilgili ders bölümleri 2. bölüm.
+**Çözüm:** Doğru cevap D) Türk Dil Kurumu; konu ünitesi Diller Arası Etkileşim ve Türkçe; ilgili ders bölümleri 7. bölüm.
 
 ## 18. Türk Dil Kurumu'nun kuruluş tarihi aşağıdakilerden hangisidir?
 
-*Ünite:* Türkçenin Gelişimi ve Tarihsel Dönemleri
+*Ünite:* Diller Arası Etkileşim ve Türkçe
 
-*İlgili bölümler:* 2. bölüm (Türk Dilinin Tarihsel Gelişimi ve Kullanılan Alfabeler)
+*İlgili bölümler:* 7. bölüm (Diller Arası Etkileşim ve Türkçenin Yaygınlığı)
 
 *Anahtar kelimeler:* Türk Dil Kurumu'nun
 
@@ -326,13 +326,13 @@ C) 12 Temmuz 1932 *
 D) 7 Ocak 1935
 E) 15 Haziran 1936
 
-**Çözüm:** Doğru cevap C) 12 Temmuz 1932; konu ünitesi Türkçenin Gelişimi ve Tarihsel Dönemleri; ilgili ders bölümleri 2. bölüm.
+**Çözüm:** Doğru cevap C) 12 Temmuz 1932; konu ünitesi Diller Arası Etkileşim ve Türkçe; ilgili ders bölümleri 7. bölüm.
 
 ## 19. Aşağıdakilerden hangisi Anadolu'da yaşayan Rumlardan Türkçeye geçmiş bir sözcüktür?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Diller Arası Etkileşim ve Türkçe
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 7. bölüm (Diller Arası Etkileşim ve Türkçenin Yaygınlığı)
 
 *Anahtar kelimeler:* Anadolu'da, Rumlardan Türkçeye
 
@@ -344,4 +344,4 @@ C) bando
 D) antika
 E) efendi *
 
-**Çözüm:** Doğru cevap E) efendi; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap E) efendi; konu ünitesi Diller Arası Etkileşim ve Türkçe; ilgili ders bölümleri 7. bölüm.

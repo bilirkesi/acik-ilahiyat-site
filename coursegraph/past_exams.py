@@ -209,6 +209,11 @@ TD_UNIT_KEYWORDS: dict[int, list[str]] = {
         "agiz", "dialet", "diyalekt", "standart dil",
         # İzole dil tanımı: dil aileleri bölümü (Dil, Kültür ve Dünya Dilleri).
         "coğrafi bakımdan ailenin",
+        # Dil aileleri ve kültürün maddi/manevi ögeleri de bu ünitenin konusu.
+        "dil ailesi", "koken siniflandirmasi", "soz dizimsel siniflandirma",
+        "maddi kultur", "manevi kultur",
+        # Dillerin yapı bakımından sınıflandırılması ve dilin doğuşu kuramları.
+        "bukunklu", "cekimli diller", "bitisken diller", "ilkel insan",
     ],
     2: [
         "turk dilleri", "ilk yazili belge", "orkhon", "gokturk",
@@ -240,7 +245,7 @@ TD_UNIT_KEYWORDS: dict[int, list[str]] = {
         "hece kurallari", "vurgu", "tonlama", "bozulma",
         "kalin unlu daralmasi", "yumusama", "sertlesme",
         "sessiz dusmesi", "ses bilgisinde", "unlu birlesmeleri",
-        "turkce sesler", "sesli harf", "sessiz harf",
+        "turkce sesler", "sesli harf", "sessiz harf", "ses olaylari",
         # Düzeltme işareti (^) uzun ünlüyü gösterir; kitap bunu ses yapısı bölümünde tanımlar.
         "düzeltme işareti",
     ],
@@ -255,37 +260,53 @@ TD_UNIT_KEYWORDS: dict[int, list[str]] = {
         "edat", "baglac", "unlem", "sayi", "edat sozcu",
         "parcal isim", "birlesik isim", "tamlacli isim",
         "ekli isim", "yapim eylemi", "isim yapim eki",
-        "sozcuk yapisi", "kok", "govde", "ek", "yapim",
+        # "ek" tek başına aranmaz: "ekonomi", "ekmek", "etkileşim" gibi sözcüklerin içinde
+        # eşleşip soruları bu üniteye çekiyordu; "ekler", "yapim eki", "cekim eki" yeterli.
+        "sozcuk yapisi", "kok", "govde", "yapim",
         "cekim", "isim cekimi", "fiil cekimi", "kisim eki",
         "zaman kipi", "emir kipi", "dilek kipi", "haber kipi",
         "gecmis zaman", "simdi zaman", "gelecek zaman",
+        # Sözcük türleri (zarf/ünlem/eylemsi) ve kitabın 4. ünitesindeki sözcük yapımı
+        # yolları: örnekseme, kırpma, karma, kalıplaşma, ters türetme, genelleşme.
+        "zarf", "belirtec", "unlem", "eylemsi", "fiilimsi",
+        "ornekseme", "kirpma", "genellesme", "kopyalama", "ters turetme",
+        "derleme", "kasitli yaratma", "kaliplasma", "sozcuk yapimi",
+        "sozcuk uretme", "turetme yolu", "birlesik fiil", "birlestirme yoluyla",
+        "eylemden ad yapma", "isimden eylem yapma",
     ],
+    # Ünite 5'in anahtar kelimeleri yalnız cümle bilgisinin kendi terimleridir. "mi", "değil",
+    # "soru" ve "zarf" gibi kısa ya da her soruda geçen sözcükler buradan çıkarıldı: bunlar
+    # "mimari", "değildir", "sorunları", "zarflar" gibi sözcüklerde eşleşip soruları ünite 5'e
+    # çekiyordu. Zarf ve ünlem birer sözcük türü olarak ünite 4'te, zarf tümleci ve ünlem
+    # cümlesi burada aranır.
     5: [
-        "cumle bilgisi", "cumle ogeleri", "yuklem", "ozne", "nesne",
-        "tumleci", "zarf", "belirteci", "ad tamlamasi", "sifat tamlamasi",
+        "cumle bilgisi", "cumle ogeleri", "cumlenin ogeleri", "oge",
+        "cumle disi", "yuklem", "ozne", "nesne", "tumlec",
+        "zarf tumleci", "dolayli tumlec", "ad tamlamasi", "sifat tamlamasi",
         "isim tamlamasi", "tamlama", "belirtisiz ad tamlamasi",
         "belirtili ad tamlamasi", "takissiz ad tamlamasi",
-        "unvan obegi", "edat obegi", "baglama obegi", "karma obegi",
-        "sozcuk obegi", "cumle turleri", "olumlu", "olumsuz", "soru",
-        "emir", "unlem", "basit cumle", "birlesik cumle", "bagli cumle",
+        "aitlik obegi", "unvan obegi", "edat obegi", "baglama obegi", "karma obegi",
+        "sozcuk obegi", "kelime grubu", "eylem obegi", "cumle turleri", "cumle turu",
+        "basit cumle", "birlesik cumle", "bagli cumle",
         "sirali cumle", "devrik cumle", "kuralli cumle", "eylem cumlesi",
-        "ad cumlesi", "yuklem turu", "isim yuklem", "eylem yuklem",
-        "sozdizimi", "soru cumlesi", "olumsuzluk", "olumsuz eki",
-        "midir", "mi", "değil", "degil", "cumle kurulusu",
-        "anlamca", "yuklemin turune gore", "ogelerin dizilisi",
+        "ad cumlesi", "isim cumlesi", "yuklem turu", "isim yuklem", "eylem yuklem",
+        "sozdizimi", "soru cumlesi", "unlem cumlesi", "emir cumlesi",
+        "olumlu cumle", "olumsuz cumle", "anlamca olumsuz", "cumle kurulusu",
+        "yuklemin turune gore", "ogelerin dizilisi", "ayirmada bir yanlislik",
     ],
     6: [
         "soz varligi", "deyimler", "atasozleri", "ikilemeler",
         "alinti sozler", "agiz ogeleri", "argo", "iliski sozleri",
         "alkis", "kargis", "dua", "beddua", "deyim nedir",
         "atasozu", "deyim ile atasozu", "turkce soz varligi",
-        "mecaz", "gercek anlam", "yan anlam", "terim",
+        "mecaz", "gercek anlam", "temel anlam", "yan anlam", "terim",
         "sozcuk anlami", "anlam iliskileri", "elesme", "karsitlik",
         "baglilik", "akrilik", "deyim cesitleri", "yali deyim",
         "sozcuklu deyim", "tekerleme", "sokagi aglatan",
         "kesme sugar", "basari", "ikileme", "mukerrer",
-        "tekrarli sozcuk", "kalin agiz", "istanbul agzi",
+        "dillerin zenginligi", "tekrarli sozcuk", "kalin agiz", "istanbul agzi",
         "kibris agzi", "urfa", "mus", "galat", "sporcul sozcuk",
+        "iliski soz", "anlamca yakin", "ahkam kesmek",
     ],
     7: [
         "diller arasi etkilesim", "turkceye giren kelimeler",
@@ -294,14 +315,15 @@ TD_UNIT_KEYWORDS: dict[int, list[str]] = {
         "yunanca", "ispanyolca", "ermenice", "bulgarca", "macarca",
         "mongolca", "japonca", "ibranice", "fince", "malay",
         "portekizce", "cince", "korece", "urduca", "farca",
-        "turkcenin yayilma alanlari", "afsar turkcesi", "ahiska",
+        "turkcenin yayilma alanlari", "afsar turkcesi", "ahiska", "rumlardan",
         "altay", "azerbaycan turkcesi", "bashkir", "bashkurt",
         "kazak", "kirgiz", "nogay", "tatar", "tuva", "yakut",
         "turkmen", "uzbek", "gagavuz", "karay", "kirim",
         "yugoslav", "giris sozcuk", "terkip", "kalip",
         "turkceye alinti", "ozgu turkce", "arapca alinti",
         "kultur etkilesimi", "ozturklesme", "karsilikli etkilesim",
-        "dünya dillerine",
+        "dünya dillerine", "dilimize giris", "dilimize girdi", "yabancilasma",
+        "birbirinden etkilenmesine",
     ],
     8: [
         "guncel sorunlar", "turkcenin kullanimi", "yabanci kelimeler",
@@ -315,6 +337,8 @@ TD_UNIT_KEYWORDS: dict[int, list[str]] = {
         "yeni kelimeler", "terim", "bilim dili", "teknik terim",
         "ingilizce etkisi", "globallesme", "dil tasfiyesi",
         "sadelesme hareketi", "turkce gunu", "dil dernekleri",
+        "soyleyis bozuklugu", "anlatim bozuklugu", "yabanci sozcuk",
+        "karsi karsiya kaldigi sorun", "kullanim sirasinda",
     ],
 }
 

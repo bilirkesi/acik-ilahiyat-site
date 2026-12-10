@@ -10,7 +10,7 @@ term: guz
 question_count: 60
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-10T15:49:40Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-10T17:48:18Z }
 resource: /courses/turk-dili-1/exams/past/20222023-guz-final-a.md
 ---
 
@@ -38,9 +38,9 @@ E) Masanın üstüne birkaç renkli biblo yerleştirdim.
 
 ## 2. Aşağıdaki sözcüklerden hangisi kırpma yoluyla türetilmiştir?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Biçim Bilgisi
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
 
 **Cevap anahtarı:** E) kilo
 
@@ -50,7 +50,7 @@ C) okul
 D) imge
 E) kilo *
 
-**Çözüm:** Doğru cevap E) kilo; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap E) kilo; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
 
 ## 3. Eski yıllardaki kutlamaları hatırladıkça bazen ağlarım. Yukarıdaki cümlenin öğeleri ve öğe dizilişi aşağıdakilerden hangisinde doğru verilmiştir?
 
@@ -122,9 +122,9 @@ E) yalın *
 
 ## 7. "öpke > öfke" aşağıdaki ses olaylarından hangisine örnektir?
 
-*Ünite:* Biçim Bilgisi
+*Ünite:* Ses Bilgisi
 
-*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
+*İlgili bölümler:* 3. bölüm (Türk Dilinin Ses Yapısı ve Ses Özellikleri)
 
 **Cevap anahtarı:** E) süreklileşme
 
@@ -134,13 +134,13 @@ C) ötümlüleşme
 D) ötümsüzleşme
 E) süreklileşme *
 
-**Çözüm:** Doğru cevap E) süreklileşme; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
+**Çözüm:** Doğru cevap E) süreklileşme; konu ünitesi Ses Bilgisi; ilgili ders bölümleri 3. bölüm.
 
 ## 8. Aşağıdakilerden hangisi atasözü değildir?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Türkçenin Söz Varlığı
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 6. bölüm (Türkçenin Söz Varlığı, Deyimler ve Atasözleri)
 
 **Cevap anahtarı:** D) Dişinden tırnağından arttırmak
 
@@ -150,13 +150,13 @@ C) At ölür meydan kalır, yiğit ölür şan kalır.
 D) Dişinden tırnağından arttırmak *
 E) Çocuğun yediği helal, giydiği haram.
 
-**Çözüm:** Doğru cevap D) Dişinden tırnağından arttırmak; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap D) Dişinden tırnağından arttırmak; konu ünitesi Türkçenin Söz Varlığı; ilgili ders bölümleri 6. bölüm.
 
 ## 9. Aşağıdaki cümlelerin hangisinde ikilemeyi oluşturan sözcükler tek başlarına kullanılamaz?
 
-*Ünite:* Biçim Bilgisi
+*Ünite:* Türkçenin Söz Varlığı
 
-*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
+*İlgili bölümler:* 6. bölüm (Türkçenin Söz Varlığı, Deyimler ve Atasözleri)
 
 **Cevap anahtarı:** B) Çarpık çurpuk evlerin arasından geçerken köyümü düşündüm.
 
@@ -166,13 +166,13 @@ C) Kentin doğusunda irili ufaklı bir çok ev vardı.
 D) Onun niyetinin iyi olmadığını az çok biz de anlamıştık.
 E) Er geç bu yaptıklarını müdür bey de öğrenecek.
 
-**Çözüm:** Doğru cevap B) Çarpık çurpuk evlerin arasından geçerken köyümü düşündüm.; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
+**Çözüm:** Doğru cevap B) Çarpık çurpuk evlerin arasından geçerken köyümü düşündüm.; konu ünitesi Türkçenin Söz Varlığı; ilgili ders bölümleri 6. bölüm.
 
 ## 10. 2023 GÜZ DÖNEM SONU - A Dönem Sonu Sınavı Aşağıdaki cümlelerin hangisinde ilişki sözü kullanılmıştır?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Türkçenin Söz Varlığı
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 6. bölüm (Türkçenin Söz Varlığı, Deyimler ve Atasözleri)
 
 *Anahtar kelimeler:* GÜZ DÖNEM SONU, Dönem Sonu Sınavı Aşağıdaki
 
@@ -184,13 +184,13 @@ C) Abim iş için İstanbul'a gittiğinden beri babaannemin iki gözü iki çeş
 D) Otur şimdi, olanları bana güzel güzel anlat.
 E) Bakarsan bağ, bakmazsan dağ olur.
 
-**Çözüm:** Doğru cevap A) Anneciğime ne zaman su getirsem "su gibi aziz ol" dedi bana.; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap A) Anneciğime ne zaman su getirsem "su gibi aziz ol" dedi bana.; konu ünitesi Türkçenin Söz Varlığı; ilgili ders bölümleri 6. bölüm.
 
 ## 11. Aşağıdaki cümlelerin hangisinde atasözü kullanılmıştır?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Türkçenin Söz Varlığı
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 6. bölüm (Türkçenin Söz Varlığı, Deyimler ve Atasözleri)
 
 **Cevap anahtarı:** A) Ayağını sıcak tut başını serin; gönlünü ferah tut düşünme derin.
 
@@ -200,7 +200,7 @@ C) Onun cimriliğini mahallede herkes bilir, eli çok sıkıdır.
 D) Bu, kulağına küpe olsun, bir daha aynı hatayı yapmaz umarım.
 E) Her şeyini kendin yapmak zorundasın bundan sonra; iş başa düştü.
 
-**Çözüm:** Doğru cevap A) Ayağını sıcak tut başını serin; gönlünü ferah tut düşünme derin.; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap A) Ayağını sıcak tut başını serin; gönlünü ferah tut düşünme derin.; konu ünitesi Türkçenin Söz Varlığı; ilgili ders bölümleri 6. bölüm.
 
 ## 12. İki nokta işareti hecenin uzun okunduğunu göstermektedir. Aşağıdaki sözcüklerden hangisi söyleyiş yanlışlığı içermektedir?
 
@@ -342,9 +342,9 @@ E) 10 Mart 1933
 
 ## 20. Aşağıdakilerden hangisinde "iyi" sözcüğü isim görevinde kullanılmıştır?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Biçim Bilgisi
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
 
 **Cevap anahtarı:** A) İyiler her zaman kazansın isteriz.
 
@@ -354,7 +354,7 @@ C) İyi söylüyorsun, hoş söylüyorsun da biraz geç kalmadın mı?
 D) Söylediklerimi iyi anladın değil mi?
 E) Ona en iyi sözü Ayşe söyledi.
 
-**Çözüm:** Doğru cevap A) İyiler her zaman kazansın isteriz.; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap A) İyiler her zaman kazansın isteriz.; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
 
 ## 21. Aşağıdaki cümlelerden hangisi özne ve yüklemden oluşmuştur?
 
@@ -472,9 +472,9 @@ E) Babadan kalan mirası reddettikleri için şu an ellerinde hiç bir şey kalm
 
 ## 28. Aşağıdaki açıklamalardan hangisi, karşısında verilen deyime uygun değildir?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Dil ve Kültür
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 1. bölüm (Dil, Kültür ve Dünya Dilleri)
 
 **Cevap anahtarı:** E) kimsenin işine karışmayan, sakin ve uslu yaradılışlı, iddiasız: hâli vakti yerinde
 
@@ -484,13 +484,13 @@ C) bir işin yapılmasında öncülük etmek: ön ayak olmak
 D) bir güçlüğe karşı koymak, dayanmak: göğüs germek
 E) kimsenin işine karışmayan, sakin ve uslu yaradılışlı, iddiasız: hâli vakti yerinde *
 
-**Çözüm:** Doğru cevap E) kimsenin işine karışmayan, sakin ve uslu yaradılışlı, iddiasız: hâli vakti yerinde; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap E) kimsenin işine karışmayan, sakin ve uslu yaradılışlı, iddiasız: hâli vakti yerinde; konu ünitesi Dil ve Kültür; ilgili ders bölümleri 1. bölüm.
 
 ## 29. 2023 GÜZ DÖNEM SONU - A Dönem Sonu Sınavı Aşağıdaki cümlelerin hangisinde ikileme farklı bir yolla yapılmıştır?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Türkçenin Söz Varlığı
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 6. bölüm (Türkçenin Söz Varlığı, Deyimler ve Atasözleri)
 
 *Anahtar kelimeler:* GÜZ DÖNEM SONU, Dönem Sonu Sınavı Aşağıdaki
 
@@ -502,7 +502,7 @@ C) Her zaman olduğu gibi baş başa verip bu sorunu da çözeriz.
 D) Bitmez tükenmez isteklerine bir yenisini daha mı ekleyeceksin? *
 E) O akşam eski dostlarla oturup ordan burdan sohbet ettik.
 
-**Çözüm:** Doğru cevap D) Bitmez tükenmez isteklerine bir yenisini daha mı ekleyeceksin?; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap D) Bitmez tükenmez isteklerine bir yenisini daha mı ekleyeceksin?; konu ünitesi Türkçenin Söz Varlığı; ilgili ders bölümleri 6. bölüm.
 
 ## 30. İlk Türk yazı dili ürünü olmasına karşın Orhon Yazıtları’nda kullanılan dilin işlekliğinin nedeni aşağıdakilerden hangisidir?
 
@@ -524,9 +524,9 @@ E) Taştan yapılmış anıta yazılmış olması
 
 ## 31. Aşağıdakilerden hangisi Türkçenin diğer dillerle etkileşiminin bir sonucu değildir?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Türkçenin Söz Varlığı
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 6. bölüm (Türkçenin Söz Varlığı, Deyimler ve Atasözleri)
 
 *Anahtar kelimeler:* Türkçenin
 
@@ -538,13 +538,13 @@ C) Söz varlığının gelişmesi
 D) Başka dillere sözcükler vermesi
 E) Başka dillerden sözcükler alması
 
-**Çözüm:** Doğru cevap A) Kültür ilişkilerine kapalı kalması; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap A) Kültür ilişkilerine kapalı kalması; konu ünitesi Türkçenin Söz Varlığı; ilgili ders bölümleri 6. bölüm.
 
 ## 32. Aşağıdakilerden hangisi Türkçenin doğrudan etkileşim hâlinde olduğu dillerden değildir?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Diller Arası Etkileşim ve Türkçe
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 7. bölüm (Diller Arası Etkileşim ve Türkçenin Yaygınlığı)
 
 *Anahtar kelimeler:* Türkçenin
 
@@ -556,7 +556,7 @@ C) Latince *
 D) Sırpça
 E) Rusça
 
-**Çözüm:** Doğru cevap C) Latince; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap C) Latince; konu ünitesi Diller Arası Etkileşim ve Türkçe; ilgili ders bölümleri 7. bölüm.
 
 ## 33. Sözlü anlatımdaki ifadelerin yazıya geçirilmesi sırasında sözcüklerin, özel adların, deyimlerin, hazır söz kalıplarının, eklerin yazımında belirlenmiş kurallara uyulmazsa bir süre sonra dilin ortak iletişim aracı olma niteliği sarsılabilir. Bu durum yazılı anlatım bozukluğuna yol açacağı gibi kuralsız olarak yazılmış bu yazıların okunuşunda da sözlü anlatım bozukluklarının ortaya çıkmasına yol açacaktır. Bu bakımdan yazılan her yazının geçerli yazım kurallarına uygun olması gerekir. Aşağıdaki sözcüklerin hangisinde yukarıdaki duruma örnek yazım yanlışlığı vardır?
 
@@ -612,9 +612,9 @@ E) III ve IV *
 
 ## 36. 2023 GÜZ DÖNEM SONU - A Dönem Sonu Sınavı “-------‘na göre, dil ilkel insanın nesneleri sesle anlatmaya çalışmasından doğmuştur. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Dil ve Kültür
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 1. bölüm (Dil, Kültür ve Dünya Dilleri)
 
 *Anahtar kelimeler:* GÜZ DÖNEM SONU, Dönem Sonu Sınavı, Yukarıdaki
 
@@ -626,7 +626,7 @@ C) Yansıma kuramı
 D) Güneş dil kuramı
 E) Etkileşim kuramı
 
-**Çözüm:** Doğru cevap A) Ding dong kuramı; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap A) Ding dong kuramı; konu ünitesi Dil ve Kültür; ilgili ders bölümleri 1. bölüm.
 
 ## 37. Aşağıdakilerden hangisi izole dillerden biridir?
 
@@ -714,9 +714,9 @@ E) Haddinizi aşan sözlerinizden dolayı benden özür dilemelisiniz.
 
 ## 42. ana > anne ve elig ‘50’ > elli örneklerinde görülen ses olayı aşağıdakilerden hangisidir?
 
-*Ünite:* Biçim Bilgisi
+*Ünite:* Ses Bilgisi
 
-*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
+*İlgili bölümler:* 3. bölüm (Türk Dilinin Ses Yapısı ve Ses Özellikleri)
 
 **Cevap anahtarı:** B) Ünsüz İkizleşmesi
 
@@ -726,7 +726,7 @@ C) Ünsüz Tekleşmesi
 D) Ünsüz Türemesi
 E) Ünsüz Benzeşmesi
 
-**Çözüm:** Doğru cevap B) Ünsüz İkizleşmesi; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
+**Çözüm:** Doğru cevap B) Ünsüz İkizleşmesi; konu ünitesi Ses Bilgisi; ilgili ders bölümleri 3. bölüm.
 
 ## 43. Aşağıdaki cümlelerin hangisinde ö gelere ayırmada bir yanlışlık yapılmıştır?
 
@@ -746,9 +746,9 @@ E) Beni İstanbul’a üniversiteye göndermediği için / zaman zaman/ babama /
 
 ## 44. Aşağıdakilerden hangisi Türk Dil Kurumunun yabancı kaynaklı sözlere karşılık önerdiği sözlerden değildir?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Türkçenin Gelişimi ve Tarihsel Dönemleri
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 2. bölüm (Türk Dilinin Tarihsel Gelişimi ve Kullanılan Alfabeler)
 
 *Anahtar kelimeler:* Türk Dil Kurumunun
 
@@ -760,7 +760,7 @@ C) viyadük - köprü yol
 D) selfie - özçekim
 E) mobbing - aldırma *
 
-**Çözüm:** Doğru cevap E) mobbing - aldırma; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap E) mobbing - aldırma; konu ünitesi Türkçenin Gelişimi ve Tarihsel Dönemleri; ilgili ders bölümleri 2. bölüm.
 
 ## 45. Kök, daha küçük birimlere ayrılamayan ses ve yapı yönünden anlamlı en küçük ögelerdir. Aşağıdaki sözcüklerden hangisi yukarıdaki tanıma uygundur?
 
@@ -780,9 +780,9 @@ E) umutsuz
 
 ## 46. 2023 GÜZ DÖNEM SONU - A Dönem Sonu Sınavı Aşağıdaki cümlelerin hangisinde "şımarık" sözcüğü belirtili isim tamlamasının içinde kullanılmıştır?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Biçim Bilgisi
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
 
 *Anahtar kelimeler:* GÜZ DÖNEM SONU, Dönem Sonu Sınavı Aşağıdaki
 
@@ -794,7 +794,7 @@ C) Bu şımarık davranışları yüzünden yakında yanında kimse kalmayacak.
 D) Hep böyle şımarıklar yaparak kendini göstermeye çalışırdı.
 E) Sınıfın şımarık kızları yine dersi kaynatma peşindeydi. *
 
-**Çözüm:** Doğru cevap E) Sınıfın şımarık kızları yine dersi kaynatma peşindeydi.; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap E) Sınıfın şımarık kızları yine dersi kaynatma peşindeydi.; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
 
 ## 47. Aşağıdaki cümlelerin hangisinde öğelere ayırmada bir yanlışlık yapılmıştır?
 
@@ -814,9 +814,9 @@ E) Kıymetimi/ ben öldükten sonra /anlayacaklar/ bu hayırsız evlatlarım.
 
 ## 48. Bir insanın her konuda ahkam kesmesi , bir zaman sonra etrafında kimse nin kalmamasına neden olur. Yukarıdaki cümlede geçen “ahkâm kesmek” söz öbeğiyle anlatılmak istenen aşağıdakilerden hangisidir?
 
-*Ünite:* Biçim Bilgisi
+*Ünite:* Türkçenin Söz Varlığı
 
-*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
+*İlgili bölümler:* 6. bölüm (Türkçenin Söz Varlığı, Deyimler ve Atasözleri)
 
 *Anahtar kelimeler:* Yukarıdaki
 
@@ -828,7 +828,7 @@ C) hava atmak
 D) bilgiçlik taslamak *
 E) özgün olmamak
 
-**Çözüm:** Doğru cevap D) bilgiçlik taslamak; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
+**Çözüm:** Doğru cevap D) bilgiçlik taslamak; konu ünitesi Türkçenin Söz Varlığı; ilgili ders bölümleri 6. bölüm.
 
 ## 49. Aşağıdaki cümlelerin hangisinde ikileme yansıma sözcüklerden oluşmuştur?
 
@@ -848,9 +848,9 @@ E) Şu sandalyede akıllı uslu oturup bizi bekle.
 
 ## 50. Aşağıdakilerden hangisi dillerin işlenmişliğini gösteren özelliklerden biri değildir?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Türkçenin Söz Varlığı
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 6. bölüm (Türkçenin Söz Varlığı, Deyimler ve Atasözleri)
 
 **Cevap anahtarı:** D) Yazı dilinden yoksun olunması
 
@@ -860,13 +860,13 @@ C) Tarihsel söz varlığının toplanmış olması
 D) Yazı dilinden yoksun olunması *
 E) Yeni sözcük ve terim türetilmesi
 
-**Çözüm:** Doğru cevap D) Yazı dilinden yoksun olunması; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap D) Yazı dilinden yoksun olunması; konu ünitesi Türkçenin Söz Varlığı; ilgili ders bölümleri 6. bölüm.
 
 ## 51. Yeryüzündeki her dil kendi ölçeğinde gelişmiştir, her dil kendisine göre yeterlidir. Yukarıdaki bilgiye göre aşağıdaki saptamalardan hangisi doğrudur?
 
-*Ünite:* Biçim Bilgisi
+*Ünite:* Türkçenin Söz Varlığı
 
-*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
+*İlgili bölümler:* 6. bölüm (Türkçenin Söz Varlığı, Deyimler ve Atasözleri)
 
 *Anahtar kelimeler:* Yeryüzündeki, Yukarıdaki
 
@@ -878,7 +878,7 @@ C) Her dil, bilinen belirli sayıdaki yöntemle sonsuz sayıda sözcük, terim, 
 D) Yeryüzünde diller gelişmiş, az gelişmiş ve gelişmemiş olmak üzere üçe ayrılır.
 E) Söz varlığında sözcük, deyim, terim ve atasözü sayısı diğerlerine göre fazla olan diller, zengin dillerdir.
 
-**Çözüm:** Doğru cevap C) Her dil, bilinen belirli sayıdaki yöntemle sonsuz sayıda sözcük, terim, deyim türetebilecek yeteneğe sahiptir.; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
+**Çözüm:** Doğru cevap C) Her dil, bilinen belirli sayıdaki yöntemle sonsuz sayıda sözcük, terim, deyim türetebilecek yeteneğe sahiptir.; konu ünitesi Türkçenin Söz Varlığı; ilgili ders bölümleri 6. bölüm.
 
 ## 52. Aşağıdakilerden hangisi dilin kullanımı sırasında ortaya çıkan sorunlardan biri değildir?
 
@@ -898,9 +898,9 @@ E) Sözcüklere yanlış anlam yüklenmesi
 
 ## 53. Aşağıdakilerden hangisi Türkçenin kendi kendine yeten bir dil olduğunu gösteren unsurlarından biri değildir?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Türkçenin Söz Varlığı
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 6. bölüm (Türkçenin Söz Varlığı, Deyimler ve Atasözleri)
 
 *Anahtar kelimeler:* Türkçenin
 
@@ -912,7 +912,7 @@ C) Konuşurlarının söz varlığı *
 D) Biçim özellikleri
 E) Sözcük türetme yeteneği
 
-**Çözüm:** Doğru cevap C) Konuşurlarının söz varlığı; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap C) Konuşurlarının söz varlığı; konu ünitesi Türkçenin Söz Varlığı; ilgili ders bölümleri 6. bölüm.
 
 ## 54. 2023 GÜZ DÖNEM SONU - A Dönem Sonu Sınavı I. İnsanın genellikle bebeklik döneminden itibaren birlikte olduğu dil topluluğu ile etkileşim aracılığıyla edindiği dildir. II. Tarihi gelişim sürecinde kuramsal olarak var olduğu düşünülen en yeni şeklidir. III. Diyalekt olarak da bilinen lehçe, bir dilin çeşitli nedenlerle farklı bölgelerde önemli farklarla birbirinden ayrılan kollarından her biridir. IV. Lehçeler, uzak ve yakın lehçeler olmak üzere ikiye ayrılır. Lehçe ile ilgili yukarıdaki ifadelerden hangileri yanlıştır?
 
@@ -934,9 +934,9 @@ E) III ve IV
 
 ## 55. “------- kaynağını ilkel insanlara dayandırmaktadır. Onlara göre dilin temeli, insanın ilkel coşkularının bilinçsiz anlatımlarıdır. Yani dil; insanların sevinme, üzülme, yorulma, rahatlama, korkma, şaşırma vb. gibi durumlarda istem dışı çıkardıkları seslerden oluşmuştur.” Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
 
-*Ünite:* Biçim Bilgisi
+*Ünite:* Dil ve Kültür
 
-*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
+*İlgili bölümler:* 1. bölüm (Dil, Kültür ve Dünya Dilleri)
 
 *Anahtar kelimeler:* Onlara, Yani, Yukarıdaki
 
@@ -948,7 +948,7 @@ C) Yansıma kuramı
 D) Ding dong kuramı
 E) Güneş dil kuramı
 
-**Çözüm:** Doğru cevap B) Ünlem kuramı; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
+**Çözüm:** Doğru cevap B) Ünlem kuramı; konu ünitesi Dil ve Kültür; ilgili ders bölümleri 1. bölüm.
 
 ## 56. Aşağıdakilerden hangisi izole dillerden biridir?
 
@@ -1020,9 +1020,9 @@ E) Ünlü düşmesi *
 
 ## 60. Aşağıdakilerden hangisinde "güzel" sözcüğü zarf görevinde kullanılmıştır?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Biçim Bilgisi
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
 
 **Cevap anahtarı:** E) Nasıl güzel bakıyordu sokakta bulduğu kediye.
 
@@ -1032,4 +1032,4 @@ C) Okulun en güzeli olarak anılırdı hep.
 D) Yarışmayı kazanan bu güzelleri çok sevdik.
 E) Nasıl güzel bakıyordu sokakta bulduğu kediye. *
 
-**Çözüm:** Doğru cevap E) Nasıl güzel bakıyordu sokakta bulduğu kediye.; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap E) Nasıl güzel bakıyordu sokakta bulduğu kediye.; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.

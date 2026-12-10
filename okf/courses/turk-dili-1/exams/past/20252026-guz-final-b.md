@@ -10,7 +10,7 @@ term: guz
 question_count: 60
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-10T15:49:40Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-10T17:48:18Z }
 resource: /courses/turk-dili-1/exams/past/20252026-guz-final-b.md
 ---
 
@@ -20,9 +20,9 @@ Ders: Türk Dili · AÖF. 60 soru. Cevap anahtarı var (PDF son sayfa).
 
 ## 1. Yayınlanmış eski sınav soruları http://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı Aşağıdaki yabancı sözcük eşleştirmelerinden hangisi yanlıştır?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Türkçenin Güncel Sorunları
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 8. bölüm (Güncel Dil Sorunları ve Türkçenin Kullanımı)
 
 *Anahtar kelimeler:* Yayınlanmış, Dönem Sonu Sınavı Aşağıdaki
 
@@ -34,7 +34,7 @@ C) transformasyon- dönüşüm
 D) aksiyon-eylem
 E) aktif-pasif *
 
-**Çözüm:** Doğru cevap E) aktif-pasif; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap E) aktif-pasif; konu ünitesi Türkçenin Güncel Sorunları; ilgili ders bölümleri 8. bölüm.
 
 ## 2. Aşağıdaki sözcüklerden hangisinde düzeltme işaretinin kullanımı sözcüğün anlamını değiştirir?
 
@@ -54,9 +54,9 @@ E) alay
 
 ## 3. Aşağıdakilerden hangisi Türk Dil Kurumunun yabancı kaynaklı sözlere karşılık önerdiği sözlerden değildir?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Türkçenin Gelişimi ve Tarihsel Dönemleri
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 2. bölüm (Türk Dilinin Tarihsel Gelişimi ve Kullanılan Alfabeler)
 
 *Anahtar kelimeler:* Türk Dil Kurumunun
 
@@ -68,7 +68,7 @@ C) viyadük - köprü yol
 D) selfie - özçekim
 E) mobbing - aldırma *
 
-**Çözüm:** Doğru cevap E) mobbing - aldırma; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap E) mobbing - aldırma; konu ünitesi Türkçenin Gelişimi ve Tarihsel Dönemleri; ilgili ders bölümleri 2. bölüm.
 
 ## 4. Dillerin zenginlik alanlarıyla ilgili aşağıdaki ifadelerden hangisi yanlıştır?
 
@@ -106,9 +106,9 @@ E) Bir elin nesi var, iki elin sesi var.
 
 ## 6. Aşağıdakilerin hangisi ‘örnekseme’ yoluyla üretilmiş bir sözcük değildir?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Biçim Bilgisi
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
 
 **Cevap anahtarı:** D) Arge
 
@@ -118,7 +118,7 @@ C) Belleten
 D) Arge *
 E) Okul
 
-**Çözüm:** Doğru cevap D) Arge; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap D) Arge; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
 
 ## 7. "Artık havalar, balkonda oturulmayacak kadar serinledi." cümlesinde altı çizili sözcüğün türü aşağıdakilerden hangisidir?
 
@@ -210,9 +210,9 @@ E) Argo
 
 ## 12. Birlikte yemek yerken zaman zaman uzaklara dalardı. Altı çizili ikilemenin cümleye kattığı anlam aşağıdakilerden hangisinde vardır?
 
-*Ünite:* Biçim Bilgisi
+*Ünite:* Türkçenin Söz Varlığı
 
-*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
+*İlgili bölümler:* 6. bölüm (Türkçenin Söz Varlığı, Deyimler ve Atasözleri)
 
 *Anahtar kelimeler:* Birlikte, Altı
 
@@ -224,7 +224,7 @@ C) Senin yanında her an bir kavga olacakmış gibi hissediyorum.
 D) Bahçedeki kuşları sürekli kovalardı.
 E) İnsanlar her zaman birbirlerine karşı saygılı olmalıdırlar.
 
-**Çözüm:** Doğru cevap A) Sen de ara sıra bizimle buraya gelmelisin.; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
+**Çözüm:** Doğru cevap A) Sen de ara sıra bizimle buraya gelmelisin.; konu ünitesi Türkçenin Söz Varlığı; ilgili ders bölümleri 6. bölüm.
 
 ## 13. "Sen de artık bugünden tezi yok derslerine çalışmaya başlamalısın." cümlesinde geçen "bugünden tezi yok" deyimiyle anlatılmak istenen aşağıdakilerden hangisidir?
 
@@ -280,9 +280,9 @@ E) Etkileşim kuramı varsayımı
 
 ## 16. Dil konuşma ve dinleme işlevlerini gerçekleştirmek üzere birbirleriyle bağlantılı ses, biçim, söz dizimi, anlam vb. alt sistemlerin oluşturduğu, üzerinde inceleme yapılabilen bir bütündür. Böyle olmasaydı, insanlar tarafından edinilemez ya da öğrenilemezdi. Dilin işleyişi yalnızca kendi yasalarına bağlıdır. İnsan, dilin tek bir zaman ekini, tek bir kişi ekini değiştiremez, dilin üretim yollarının dışına çıkamaz. Yukarıdaki açıklama dilin hangi bilimsel özelliğini vurgulamaktadır?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Ses Bilgisi
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 3. bölüm (Türk Dilinin Ses Yapısı ve Ses Özellikleri)
 
 *Anahtar kelimeler:* Böyle, Dilin, Yukarıdaki
 
@@ -294,7 +294,7 @@ C) Dilin üretim yetisi sınırsızdır.
 D) Dil, bir sistemdir. *
 E) İlkel dil, gelişmiş dil ayrımı yoktur.
 
-**Çözüm:** Doğru cevap D) Dil, bir sistemdir.; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap D) Dil, bir sistemdir.; konu ünitesi Ses Bilgisi; ilgili ders bölümleri 3. bölüm.
 
 ## 17. Yayınlanmış eski sınav soruları http://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı Süreklileşme, süreksiz ünsüzlerin, akıcı ya da sızıcı sürekli ünsüzlere dönüşmesidir. Aşağıdakilerden hangisinde bu duruma örnek vardır?
 
@@ -388,9 +388,9 @@ E) Mavzer, fitne, lüks, lamba
 
 ## 22. Aşağıdakilerden hangisi, cep telefonlarından mesaj gönderirken ya da sanal ortamda yazışma yapılırken Türkçenin uğradığı olumsuzluklardan biri değildir?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Ses Bilgisi
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 3. bölüm (Türk Dilinin Ses Yapısı ve Ses Özellikleri)
 
 *Anahtar kelimeler:* Türkçenin
 
@@ -402,13 +402,13 @@ C) Yazışmanın ünsüzlerin tercih edilmesi
 D) Sınırlı sayıda harfin kullanılması
 E) Sözcük yazımında özensiz davranılması
 
-**Çözüm:** Doğru cevap B) İletişimin hızlı olması; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap B) İletişimin hızlı olması; konu ünitesi Ses Bilgisi; ilgili ders bölümleri 3. bölüm.
 
 ## 23. Türkçenin yanlış kullanımıyla ilgili aşağıdaki örneklerden hangisinin nedeni söyleyiş bozukluğudur?
 
-*Ünite:* Biçim Bilgisi
+*Ünite:* Türkçenin Güncel Sorunları
 
-*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
+*İlgili bölümler:* 8. bölüm (Güncel Dil Sorunları ve Türkçenin Kullanımı)
 
 *Anahtar kelimeler:* Türkçenin
 
@@ -420,13 +420,13 @@ C) Slm. Akşam kaçta görüşüyoruz?
 D) Sana müjdeli bir haberim var.
 E) Yeni trendleri takip ederdi.
 
-**Çözüm:** Doğru cevap A) Kardeşime söyliyim de seni arasın.; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
+**Çözüm:** Doğru cevap A) Kardeşime söyliyim de seni arasın.; konu ünitesi Türkçenin Güncel Sorunları; ilgili ders bölümleri 8. bölüm.
 
 ## 24. Aşağıdaki cümlelerin hangisinde "şımarık" sözcüğü belirtili isim tamlamasının içinde kullanılmıştır?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Biçim Bilgisi
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
 
 **Cevap anahtarı:** D) Sınıfın şımarık kızları yine dersi kaynatma peşindeydi.
 
@@ -436,7 +436,7 @@ C) Karşıma geçmiş utanmadan şımarık şımarık gülüyordu.
 D) Sınıfın şımarık kızları yine dersi kaynatma peşindeydi. *
 E) Bu şımarık davranışları yüzünden yakında yanında kimse kalmayacak.
 
-**Çözüm:** Doğru cevap D) Sınıfın şımarık kızları yine dersi kaynatma peşindeydi.; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap D) Sınıfın şımarık kızları yine dersi kaynatma peşindeydi.; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
 
 ## 25. Aşağıdaki cümlelerin hangisinde cümle dışı öge vardır?
 
@@ -474,9 +474,9 @@ E) Sıralı cümle- fiil cümlesi- devrik cümle
 
 ## 27. Yayınlanmış eski sınav soruları http://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı Aşağıdakilerden hangisi atasözü değildir?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Türkçenin Söz Varlığı
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 6. bölüm (Türkçenin Söz Varlığı, Deyimler ve Atasözleri)
 
 *Anahtar kelimeler:* Yayınlanmış, Dönem Sonu Sınavı Aşağıdakilerden
 
@@ -488,13 +488,13 @@ C) Baban varken dost tanı, atın varken yol tanı.
 D) Dişinden tırnağından arttırmak *
 E) At ölür meydan kalır, yiğit ölür şan kalır.
 
-**Çözüm:** Doğru cevap D) Dişinden tırnağından arttırmak; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap D) Dişinden tırnağından arttırmak; konu ünitesi Türkçenin Söz Varlığı; ilgili ders bölümleri 6. bölüm.
 
 ## 28. Aşağıdaki cümlelerin hangisinde ikileme farklı bir yolla yapılmıştır?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Türkçenin Söz Varlığı
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 6. bölüm (Türkçenin Söz Varlığı, Deyimler ve Atasözleri)
 
 **Cevap anahtarı:** D) Bitmez tükenmez isteklerine bir yenisini daha mı ekleyeceksin?
 
@@ -504,13 +504,13 @@ C) Her zaman olduğu gibi baş başa verip bu sorunu da çözeriz.
 D) Bitmez tükenmez isteklerine bir yenisini daha mı ekleyeceksin? *
 E) Sen düşürdün beni dilden dile, derdi bir komşumuz.
 
-**Çözüm:** Doğru cevap D) Bitmez tükenmez isteklerine bir yenisini daha mı ekleyeceksin?; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap D) Bitmez tükenmez isteklerine bir yenisini daha mı ekleyeceksin?; konu ünitesi Türkçenin Söz Varlığı; ilgili ders bölümleri 6. bölüm.
 
 ## 29. Aşağıdaki cümlelerin hangisinde ikilemeyi oluşturan sözcükler tek başlarına kullanılamaz?
 
-*Ünite:* Biçim Bilgisi
+*Ünite:* Türkçenin Söz Varlığı
 
-*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
+*İlgili bölümler:* 6. bölüm (Türkçenin Söz Varlığı, Deyimler ve Atasözleri)
 
 **Cevap anahtarı:** B) Çarpık çurpuk evlerin arasından geçerken köyümü düşündüm.
 
@@ -520,13 +520,13 @@ C) Er geç bu yaptıklarını müdür bey de öğrenecek.
 D) Kentin doğusunda irili ufaklı bir çok ev vardı.
 E) Onun niyetinin iyi olmadığını az çok biz de anlamıştık.
 
-**Çözüm:** Doğru cevap B) Çarpık çurpuk evlerin arasından geçerken köyümü düşündüm.; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
+**Çözüm:** Doğru cevap B) Çarpık çurpuk evlerin arasından geçerken köyümü düşündüm.; konu ünitesi Türkçenin Söz Varlığı; ilgili ders bölümleri 6. bölüm.
 
 ## 30. Yeryüzündeki her dil kendi ölçeğinde gelişmiştir, her dil kendisine göre yeterlidir. Yukarıdaki bilgiye göre aşağıdaki saptamalardan hangisi doğrudur?
 
-*Ünite:* Biçim Bilgisi
+*Ünite:* Türkçenin Söz Varlığı
 
-*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
+*İlgili bölümler:* 6. bölüm (Türkçenin Söz Varlığı, Deyimler ve Atasözleri)
 
 *Anahtar kelimeler:* Yeryüzündeki, Yukarıdaki
 
@@ -538,7 +538,7 @@ C) Söz varlığında sözcük, deyim, terim ve atasözü sayısı diğerlerine 
 D) Yapım ekleri sayıca çok olan diller gelişmiş dillerdir.
 E) Ünlüleri (vokalleri) sayıca az olan diller gelişmemiş dillerdir.
 
-**Çözüm:** Doğru cevap B) Her dil, bilinen belirli sayıdaki yöntemle sonsuz sayıda sözcük, terim, deyim türetebilecek yeteneğe sahiptir.; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
+**Çözüm:** Doğru cevap B) Her dil, bilinen belirli sayıdaki yöntemle sonsuz sayıda sözcük, terim, deyim türetebilecek yeteneğe sahiptir.; konu ünitesi Türkçenin Söz Varlığı; ilgili ders bölümleri 6. bölüm.
 
 ## 31. İlk Türk yazı dili ürünü olmasına karşın Orhon Yazıtları’nda kullanılan dilin işlekliğinin nedeni aşağıdakilerden hangisidir?
 
@@ -560,9 +560,9 @@ E) Kurallı bir dilbilgisine sahip olması *
 
 ## 32. Aşağıdakilerden hangisi Türkçenin diğer dillerle etkileşiminin bir sonucu değildir?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Türkçenin Söz Varlığı
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 6. bölüm (Türkçenin Söz Varlığı, Deyimler ve Atasözleri)
 
 *Anahtar kelimeler:* Türkçenin
 
@@ -574,7 +574,7 @@ C) Başka dillere sözcükler vermesi
 D) Başka dillerden sözcükler alması
 E) Kültür ilişkilerine kapalı kalması *
 
-**Çözüm:** Doğru cevap E) Kültür ilişkilerine kapalı kalması; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap E) Kültür ilişkilerine kapalı kalması; konu ünitesi Türkçenin Söz Varlığı; ilgili ders bölümleri 6. bölüm.
 
 ## 33. Aşağıdakilerden hangisinde eylemden ad yapma eki alan sözcükler birlikte ve doğru verilmiştir?
 
@@ -750,9 +750,9 @@ E) Nasip
 
 ## 43. Aşağıdakilerden hangisi Türkçe konuşurlarının sorunlarından biri değildir?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Türkçenin Güncel Sorunları
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 8. bölüm (Güncel Dil Sorunları ve Türkçenin Kullanımı)
 
 *Anahtar kelimeler:* Türkçe
 
@@ -764,13 +764,13 @@ C) Türkçenin anlatım gücü ile donanmamış olmaları
 D) Yabancı sözcükleri kullanma eğilimi göstermeleri
 E) Türkçenin yazım kurallarını kavrayamamaları
 
-**Çözüm:** Doğru cevap B) Diller arası etkileşim sonucu başka dillerden Türkçeye sözcüklerin geçmesi; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap B) Diller arası etkileşim sonucu başka dillerden Türkçeye sözcüklerin geçmesi; konu ünitesi Türkçenin Güncel Sorunları; ilgili ders bölümleri 8. bölüm.
 
 ## 44. "Güzel" sözcüğü aşağıdakilerin hangisinde isim olarak kullanılmıştır?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Biçim Bilgisi
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
 
 *Anahtar kelimeler:* Güzel
 
@@ -782,7 +782,7 @@ C) Bu güzel kız bizim eski komşumuzun kızıymış.
 D) Güzeller içinde benim gözüm senden başkasını görmezdi. *
 E) Ne güzel gözleri vardı o sanatçının.
 
-**Çözüm:** Doğru cevap D) Güzeller içinde benim gözüm senden başkasını görmezdi.; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap D) Güzeller içinde benim gözüm senden başkasını görmezdi.; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
 
 ## 45. Yayınlanmış eski sınav soruları http://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı Aşağıdakilerden hangisi yapı bakımından bağlı cümledir?
 
@@ -804,9 +804,9 @@ E) Alınan kararlardan herkes memnun olmalıydı.
 
 ## 46. Sözünü bilen kişinin Yüzünü ak ede bir söz Sözünü pişirip diyenin İşini sağ ede bir söz Bu dörtlükte altı çizili olarak belirtilen sözler aşağıdakilerin hangisine anlamca yakındır?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Türkçenin Söz Varlığı
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 6. bölüm (Türkçenin Söz Varlığı, Deyimler ve Atasözleri)
 
 *Anahtar kelimeler:* Sözünü, Yüzünü
 
@@ -818,13 +818,13 @@ C) Büyük lokma yut, büyük söz söyleme.
 D) Bin düşün, bir söyle. *
 E) Doğru söz acıdır.
 
-**Çözüm:** Doğru cevap D) Bin düşün, bir söyle.; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap D) Bin düşün, bir söyle.; konu ünitesi Türkçenin Söz Varlığı; ilgili ders bölümleri 6. bölüm.
 
 ## 47. Aşağıdaki cümlelerin hangisinde ilişki sözü kullanılmıştır?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Türkçenin Söz Varlığı
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 6. bölüm (Türkçenin Söz Varlığı, Deyimler ve Atasözleri)
 
 **Cevap anahtarı:** D) Anneciğime ne zaman su getirsem "su gibi aziz ol" derdi bana.
 
@@ -834,13 +834,13 @@ C) Abim iş için İstanbul'a gittiğinden beri babaannemin iki gözü iki çeş
 D) Anneciğime ne zaman su getirsem "su gibi aziz ol" derdi bana. *
 E) Otur şimdi, olanları bana güzel güzel anlat.
 
-**Çözüm:** Doğru cevap D) Anneciğime ne zaman su getirsem "su gibi aziz ol" derdi bana.; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap D) Anneciğime ne zaman su getirsem "su gibi aziz ol" derdi bana.; konu ünitesi Türkçenin Söz Varlığı; ilgili ders bölümleri 6. bölüm.
 
 ## 48. Aşağıdaki cümlelerin hangisinde atasözü kullanılmıştır?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Türkçenin Söz Varlığı
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 6. bölüm (Türkçenin Söz Varlığı, Deyimler ve Atasözleri)
 
 **Cevap anahtarı:** A) Ayağını sıcak tut başını serin; gönlünü ferah tut düşünme derin.
 
@@ -850,7 +850,7 @@ C) Bu, kulağına küpe olsun, bir daha aynı hatayı yapmaz umarım.
 D) Onun cimriliğini mahallede herkes bilir, eli çok sıkıdır.
 E) Her şeyini kendin yapmak zorundasın bundan sonra; iş başa düştü.
 
-**Çözüm:** Doğru cevap A) Ayağını sıcak tut başını serin; gönlünü ferah tut düşünme derin.; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap A) Ayağını sıcak tut başını serin; gönlünü ferah tut düşünme derin.; konu ünitesi Türkçenin Söz Varlığı; ilgili ders bölümleri 6. bölüm.
 
 ## 49. Eski Türkçe döneminde yabancı dillerin etkisi ile ilgili aşağıdaki bilgilerden hangisi yanlıştır?
 
@@ -956,9 +956,9 @@ E) Japonca
 
 ## 55. Türkçe kökenli sözlerde ünsüz uyumu vardır: Ötümsüz ünsüzlerle biten sözcüklere, ötümlü ünsüzlerle başlayan ek geldiğinde, ekin ünsüzü, ötümsüz karşılığı varsa, ötümsüzleşir. Aşağıdaki altı çizili sözcüklerin hangisinde bu duruma örnek vardır?
 
-*Ünite:* Biçim Bilgisi
+*Ünite:* Ses Bilgisi
 
-*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
+*İlgili bölümler:* 3. bölüm (Türk Dilinin Ses Yapısı ve Ses Özellikleri)
 
 *Anahtar kelimeler:* Türkçe
 
@@ -970,7 +970,7 @@ C) Umutsuzluk onun peşini hiç bırakmayacak mı?
 D) Zihnimde ne çok acı anı vardı yatılı okul yıllarımdan.
 E) Her hafta mahalledeki sütçüden süt alıp yoğurt yapardı. *
 
-**Çözüm:** Doğru cevap E) Her hafta mahalledeki sütçüden süt alıp yoğurt yapardı.; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
+**Çözüm:** Doğru cevap E) Her hafta mahalledeki sütçüden süt alıp yoğurt yapardı.; konu ünitesi Ses Bilgisi; ilgili ders bölümleri 3. bölüm.
 
 ## 56. İki veya daha fazla sözcükten oluşan, anlatım gücünü artırmak için az çok mantık dışına kayan, gerçek anlamından uzak, ilgi çekici bir anlam yüküne sahip, bazı sözcükleri değişmeyip bazıları değişebilen, toplum tarafından ortaklaşa benimsenen kalıplaşmış söz gruplarına deyim denir. Aşağıdakilerin hangisinde deyim kullanılmamıştır?
 
@@ -1024,9 +1024,9 @@ E) Kaşgarlı Mahmut
 
 ## 59. Batı Türkçesi'nin ilk dönemi aşağıdakilerden hangisidir?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Türkçenin Gelişimi ve Tarihsel Dönemleri
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 2. bölüm (Türk Dilinin Tarihsel Gelişimi ve Kullanılan Alfabeler)
 
 *Anahtar kelimeler:* Batı Türkçesi'nin
 
@@ -1038,7 +1038,7 @@ C) Osmanlı Türkçesi
 D) Azeri Türkçesi
 E) Eski Oğuz Türkçesi *
 
-**Çözüm:** Doğru cevap E) Eski Oğuz Türkçesi; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap E) Eski Oğuz Türkçesi; konu ünitesi Türkçenin Gelişimi ve Tarihsel Dönemleri; ilgili ders bölümleri 2. bölüm.
 
 ## 60. “i, e” ünlüleri aşağıdaki gruplardan hangisine girer?
 

@@ -10,7 +10,7 @@ term: guz
 question_count: 19
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-10T17:48:18Z }
 resource: /courses/turk-dili-1/exams/past/20212022-guz-final-a.md
 ---
 
@@ -88,9 +88,9 @@ E) Antalya'ya haftaya biz ailece tatil için gideceğiz.
 
 ## 5. ekşi > eşki / kir > gir örneklerinde görülen ses olayları sırasıyla aşağıdakilerden hangisinde doğru verilmiştir?
 
-*Ünite:* Biçim Bilgisi
+*Ünite:* Ses Bilgisi
 
-*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
+*İlgili bölümler:* 3. bölüm (Türk Dilinin Ses Yapısı ve Ses Özellikleri)
 
 **Cevap anahtarı:** A) Göçüşme- ötümlüleşme
 
@@ -100,7 +100,7 @@ C) Süreklileşme- göçüşme
 D) Ötümlüleşme- süreksizleşme
 E) Benzeşme- göçüşme
 
-**Çözüm:** Doğru cevap A) Göçüşme- ötümlüleşme; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
+**Çözüm:** Doğru cevap A) Göçüşme- ötümlüleşme; konu ünitesi Ses Bilgisi; ilgili ders bölümleri 3. bölüm.
 
 ## 6. Türkçenin ses özellikleri dikkate alındığında, aşağıdakilerden hangisi Türkçe kökenli bir sözcüktür?
 
@@ -138,9 +138,9 @@ E) Seni düşünmek güzel şey, umutlu şey.
 
 ## 8. Aşağıdakilerin hangisi ‘birleştirme’ yoluyla üretilmiş bir sözcüktür?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Biçim Bilgisi
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
 
 **Cevap anahtarı:** E) hanımeli
 
@@ -150,7 +150,7 @@ C) boyut
 D) okul
 E) hanımeli *
 
-**Çözüm:** Doğru cevap E) hanımeli; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap E) hanımeli; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
 
 ## 9. "Üniversiteye beş yıl önce Muğla'dan gelmişti." cümlesinde altı çizili öge aşağıdakilerin hangisinde doğru verilmiştir?
 
@@ -206,9 +206,9 @@ E) Beni İstanbul’a üniversiteye göndermediği için / zaman zaman/ babama /
 
 ## 12. Aşağıdaki cümlelerden hangisinde argo sözcük kullanılmıştır?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Türkçenin Söz Varlığı
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 6. bölüm (Türkçenin Söz Varlığı, Deyimler ve Atasözleri)
 
 **Cevap anahtarı:** E) Babadan kalan her şeyi bitince, buralardan tüydü gitti.
 
@@ -218,7 +218,7 @@ C) Bu kadar içten pazarlıklı olmasaydın seni affedebilirdim.
 D) Cahildim, dünyanın rengine kandım, diyor saz ustamız.
 E) Babadan kalan her şeyi bitince, buralardan tüydü gitti. *
 
-**Çözüm:** Doğru cevap E) Babadan kalan her şeyi bitince, buralardan tüydü gitti.; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap E) Babadan kalan her şeyi bitince, buralardan tüydü gitti.; konu ünitesi Türkçenin Söz Varlığı; ilgili ders bölümleri 6. bölüm.
 
 ## 13. Atasözleriyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?
 

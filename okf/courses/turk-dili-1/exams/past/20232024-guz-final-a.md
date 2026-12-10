@@ -10,7 +10,7 @@ term: guz
 question_count: 60
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-10T15:49:40Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-10T17:48:18Z }
 resource: /courses/turk-dili-1/exams/past/20232024-guz-final-a.md
 ---
 
@@ -38,9 +38,9 @@ E) Ölçünlü dil
 
 ## 2. “------- kaynağını ilkel insanlara dayandırmaktadır. Onlara göre dilin temeli, insanın ilkel coşkularının bilinçsiz anlatımlarıdır. Yani dil; insanların sevinme, üzülme, yorulma, rahatlama, korkma, şaşırma vb. gibi durumlarda istem dışı çıkardıkları seslerden oluşmuştur.” Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
 
-*Ünite:* Biçim Bilgisi
+*Ünite:* Dil ve Kültür
 
-*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
+*İlgili bölümler:* 1. bölüm (Dil, Kültür ve Dünya Dilleri)
 
 *Anahtar kelimeler:* Onlara, Yani, Yukarıdaki
 
@@ -52,7 +52,7 @@ C) Ding dong kuramı
 D) Ünlem kuramı *
 E) Yansıma kuramı
 
-**Çözüm:** Doğru cevap D) Ünlem kuramı; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
+**Çözüm:** Doğru cevap D) Ünlem kuramı; konu ünitesi Dil ve Kültür; ilgili ders bölümleri 1. bölüm.
 
 ## 3. "Bu grup kendi içinde batı (b) ve doğu (d) olmak üzere ikiye ayrılır. GBb(Güney batı) grubunda Gagauzca, Türkiye Türkçesi ve Azerice; GBd(Güney doğu) grubunda ise Türkmence yer alır." Yukarıda özellikleri belirtilen Türk yazı dili grubu aşağıdakilerden hangisidir?
 
@@ -74,9 +74,9 @@ E) Oğuz Türkçesi *
 
 ## 4. I. İlk yazılı belgelerin ait olduğu dil olan Sümerce, Hititçe vd. pek çok antik dilin dil bilgisi yazılmıştır. II. Tarihteki hiç bir dil modern dillerden geri değildir. III. Bazı dillerin dil bilgisi karmaşık, bazı dillerin ise daha basittir. IV. Bütün diller, bugün itibarıyla, her türlü ileri teknoloji araçlarından çok daha gelişmiştir. Yukarıdaki özellikler bilimsel bakımdan dilin aşağıdaki hangi özelliğini açıklamaktadır?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Türkçenin Güncel Sorunları
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 8. bölüm (Güncel Dil Sorunları ve Türkçenin Kullanımı)
 
 *Anahtar kelimeler:* Sümerce, Hititçe, Tarihteki, Bazı, Bütün, Yukarıdaki
 
@@ -88,13 +88,13 @@ C) Dilde nedensizlik ilkesi esastır.
 D) İlkel dil, gelişmiş dil ayrımı yoktur. *
 E) Dilin temeli sestir.
 
-**Çözüm:** Doğru cevap D) İlkel dil, gelişmiş dil ayrımı yoktur.; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap D) İlkel dil, gelişmiş dil ayrımı yoktur.; konu ünitesi Türkçenin Güncel Sorunları; ilgili ders bölümleri 8. bölüm.
 
 ## 5. I. Dil zamana, coğrafyaya ve toplumsal katmanlara bağlı olarak sürekli değişir ve gelişir. II. Kimi değişkeler kaybolurken kimi yeni değişkeler ortaya çıkar. III. Cinsiyete, yaş gruplarına, mesleklere ve toplumsal katmanlara bağlı olarak dil de değişir. IV. Dilin yaş gruplarının yanı sıra okullara değin farklılaştığı biliniyor. Yukarıdaki özellikler bilimsel bakımdan dilin aşağıdaki hangi özelliğini açıklamaktadır?
 
-*Ünite:* Biçim Bilgisi
+*Ünite:* Dil ve Kültür
 
-*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
+*İlgili bölümler:* 1. bölüm (Dil, Kültür ve Dünya Dilleri)
 
 *Anahtar kelimeler:* Kimi, Cinsiyete, Dilin, Yukarıdaki
 
@@ -106,7 +106,7 @@ C) Dilin temeli sestir.
 D) Dilde nedensizlik ilkesi esastır.
 E) İlkel dil, gelişmiş dil ayrımı yoktur.
 
-**Çözüm:** Doğru cevap B) Dil, toplumsal katmanlara göre değişir.; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
+**Çözüm:** Doğru cevap B) Dil, toplumsal katmanlara göre değişir.; konu ünitesi Dil ve Kültür; ilgili ders bölümleri 1. bölüm.
 
 ## 6. Söz dizimi bakımından Türkçeyle benzerlik gösteren diller aşağıdakilerin hangisinde birlikte ve doğru verilmiştir?
 
@@ -252,9 +252,9 @@ E) O, bu tür kitaplardan çok hoşlanıyordu.
 
 ## 14. yokarı > yukarı/ tiş > diş örneklerinde görülen ses olayları sırasıyla hangi seçenekte doğru verilmiştir?
 
-*Ünite:* Biçim Bilgisi
+*Ünite:* Ses Bilgisi
 
-*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
+*İlgili bölümler:* 3. bölüm (Türk Dilinin Ses Yapısı ve Ses Özellikleri)
 
 **Cevap anahtarı:** A) ünlü daralması- ötümlüleşme
 
@@ -264,13 +264,13 @@ C) Süreklileşme- göçüşme
 D) Benzeşme- göçüşme
 E) Ötümsüzleşme- benzeşme
 
-**Çözüm:** Doğru cevap A) ünlü daralması- ötümlüleşme; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
+**Çözüm:** Doğru cevap A) ünlü daralması- ötümlüleşme; konu ünitesi Ses Bilgisi; ilgili ders bölümleri 3. bölüm.
 
 ## 15. "öpke > öfke" aşağıdaki ses olaylarından hangisine örnektir?
 
-*Ünite:* Biçim Bilgisi
+*Ünite:* Ses Bilgisi
 
-*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
+*İlgili bölümler:* 3. bölüm (Türk Dilinin Ses Yapısı ve Ses Özellikleri)
 
 **Cevap anahtarı:** B) süreklileşme
 
@@ -280,7 +280,7 @@ C) ötümsüzleşme
 D) ötümlüleşme
 E) süreksizleşme
 
-**Çözüm:** Doğru cevap B) süreklileşme; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
+**Çözüm:** Doğru cevap B) süreklileşme; konu ünitesi Ses Bilgisi; ilgili ders bölümleri 3. bölüm.
 
 ## 16. Aşağıdaki sözcüklerin hangisinde ünlü birleşmesine örnek sözcük vardır?
 
@@ -336,9 +336,9 @@ E) Türkçede birincil uzun ünlü yoktur.
 
 ## 19. "Güzel" sözcüğü aşağıdakilerin hangisinde isim olarak kullanılmıştır?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Biçim Bilgisi
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
 
 *Anahtar kelimeler:* Güzel
 
@@ -350,7 +350,7 @@ C) Her görüşmemizde bize her ayrıntıyı güzel güzel anlatırdı.
 D) Güzeller içinde benim gözüm senden başkasını görmezdi. *
 E) Güzel günlere olan inancımız bizi bir arada tutuyordu.
 
-**Çözüm:** Doğru cevap D) Güzeller içinde benim gözüm senden başkasını görmezdi.; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap D) Güzeller içinde benim gözüm senden başkasını görmezdi.; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
 
 ## 20. Aşağıdaki cümlelerde altı çizili sözcüklerden hangisinde ünlü daralması vardır?
 
@@ -370,9 +370,9 @@ E) Bu konuyu hemen ele alıyormuş.
 
 ## 21. Aşağıdakilerden hangisinde “iyi” sözcüğü zarf görevinde kullanılmıştır?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Biçim Bilgisi
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
 
 **Cevap anahtarı:** C) Her zamanki gibi çok iyi konuştu bizimle.
 
@@ -382,7 +382,7 @@ C) Her zamanki gibi çok iyi konuştu bizimle. *
 D) İyi bir öğretmen, öğrencilerine davranışlarıyla da örnek olur.
 E) İyi günler için umudumu hiç yitirmedim.
 
-**Çözüm:** Doğru cevap C) Her zamanki gibi çok iyi konuştu bizimle.; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap C) Her zamanki gibi çok iyi konuştu bizimle.; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
 
 ## 22. Çekim ekleri hatta cümleler kimi zaman kendi işlevlerinin ve görevlerinin dışında, yeni anlamlar kazanabilir, buna kalıplaşma adı verilir. Aşağıdaki sözcüklerden hangisi kalıplaşma yoluyla yapılmıştır?
 
@@ -402,9 +402,9 @@ E) imambayıldı *
 
 ## 23. Aşağıdakilerden hangisinde "iyi" sözcüğü isim görevinde kullanılmıştır?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Biçim Bilgisi
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
 
 **Cevap anahtarı:** D) İyiler her zaman kazansın isteriz.
 
@@ -414,13 +414,13 @@ C) İyi söylüyorsun, hoş söylüyorsun da biraz geç kalmadın mı?
 D) İyiler her zaman kazansın isteriz. *
 E) Söylediklerimi iyi anladın değil mi?
 
-**Çözüm:** Doğru cevap D) İyiler her zaman kazansın isteriz.; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap D) İyiler her zaman kazansın isteriz.; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
 
 ## 24. Aşağıdakilerden hangisinde "güzel" sözcüğü zarf görevinde kullanılmıştır?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Biçim Bilgisi
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
 
 **Cevap anahtarı:** E) Nasıl güzel bakıyordu sokakta bulduğu kediye.
 
@@ -430,7 +430,7 @@ C) Güzel bir gün daha bitiyordu.
 D) Güzel bir çocukluk geçirdiğini söylerdi.
 E) Nasıl güzel bakıyordu sokakta bulduğu kediye. *
 
-**Çözüm:** Doğru cevap E) Nasıl güzel bakıyordu sokakta bulduğu kediye.; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap E) Nasıl güzel bakıyordu sokakta bulduğu kediye.; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
 
 ## 25. Aşağıdakilerin hangisinde isim fiil öbeği yoktur?
 
@@ -624,9 +624,9 @@ E) Argo
 
 ## 36. Birlikte yemek yerken zaman zaman uzaklara dalardı. Altı çizili ikilemenin cümleye kattığı anlam aşağıdakilerden hangisinde vardır?
 
-*Ünite:* Biçim Bilgisi
+*Ünite:* Türkçenin Söz Varlığı
 
-*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
+*İlgili bölümler:* 6. bölüm (Türkçenin Söz Varlığı, Deyimler ve Atasözleri)
 
 *Anahtar kelimeler:* Birlikte, Altı
 
@@ -638,7 +638,7 @@ C) Sen de ara sıra bizimle buraya gelmelisin. *
 D) Senin yanında her an bir kavga olacakmış gibi hissediyorum.
 E) Gün boyunca senden bahsedip durudu.
 
-**Çözüm:** Doğru cevap C) Sen de ara sıra bizimle buraya gelmelisin.; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
+**Çözüm:** Doğru cevap C) Sen de ara sıra bizimle buraya gelmelisin.; konu ünitesi Türkçenin Söz Varlığı; ilgili ders bölümleri 6. bölüm.
 
 ## 37. Toplumda belli bir sosyal sınıfa mensup olanların, daha çok toplum dışı olarak algılanan ve damgalanmış grupların, toplumun diğer kesimlerinden ayrılmak veya gizlenmek içgüdüsüyle kendilerine sözcük ve deyimlerle oluşturdukları konuşma sistemidir. Genel dilin sözcüklerine bazı özel anlamlar vermek ve özel birtakım sözcükler katmakla oluşan bu söz varlığı, bir çeşit özel dil sayılabilir. Yukarıda temel özellikleri verilen söz varlığı aşağıdakilerin hangisinde doğru verilmiştir?
 
@@ -694,9 +694,9 @@ E) Çocukluğumdan beri abur cubur yemekten hiç hoşlanmam. *
 
 ## 40. Aşağıdaki cümlelerin hangisinde deyim kullanılmamıştır?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Dil ve Kültür
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 1. bölüm (Dil, Kültür ve Dünya Dilleri)
 
 **Cevap anahtarı:** C) Bakarsan bağ; bakmazsan dağ olur.
 
@@ -706,7 +706,7 @@ C) Bakarsan bağ; bakmazsan dağ olur. *
 D) Elimizi çabuk tutmazsak bu fırsatı da kaçıracağız.
 E) Kedimiz evden kaçınca günlerce gözüme uyku girmedi.
 
-**Çözüm:** Doğru cevap C) Bakarsan bağ; bakmazsan dağ olur.; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap C) Bakarsan bağ; bakmazsan dağ olur.; konu ünitesi Dil ve Kültür; ilgili ders bölümleri 1. bölüm.
 
 ## 41. "Sen de artık bugünden tezi yok derslerine çalışmaya başlamalısın." cümlesinde geçen "bugünden tezi yok" deyimiyle anlatılmak istenen aşağıdakilerden hangisidir?
 
@@ -726,9 +726,9 @@ E) yarından itibaren
 
 ## 42. Aşağıdakilerden hangisi atasözü değildir?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Türkçenin Söz Varlığı
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 6. bölüm (Türkçenin Söz Varlığı, Deyimler ve Atasözleri)
 
 **Cevap anahtarı:** A) Gönlü zengin olmak
 
@@ -738,13 +738,13 @@ C) Baban varken dost tanı, atın varken yol tanı.
 D) Ecel geldi cihana, baş ağrısı bahane.
 E) Eken bilmez, biçen bilir.
 
-**Çözüm:** Doğru cevap A) Gönlü zengin olmak; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap A) Gönlü zengin olmak; konu ünitesi Türkçenin Söz Varlığı; ilgili ders bölümleri 6. bölüm.
 
 ## 43. Bugün Avrupa’nın batısından Asya’nın doğusuna kadar uzanan yaklaşık on iki milyon kilometrekarelik bir alanda Türk dili konuşulmaktadır. Yukarıdaki özellik Türkçenin hangi zengin yönünü gösterir?
 
-*Ünite:* Biçim Bilgisi
+*Ünite:* Türkçenin Söz Varlığı
 
-*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
+*İlgili bölümler:* 6. bölüm (Türkçenin Söz Varlığı, Deyimler ve Atasözleri)
 
 *Anahtar kelimeler:* Bugün Avrupa’nın, Asya’nın, Türk, Yukarıdaki, Türkçenin
 
@@ -756,7 +756,7 @@ C) Söz varlığı zenginliği
 D) Anlatım gücü
 E) İlişki ve nezaket sözleri
 
-**Çözüm:** Doğru cevap B) Coğrafi yaygınlık; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
+**Çözüm:** Doğru cevap B) Coğrafi yaygınlık; konu ünitesi Türkçenin Söz Varlığı; ilgili ders bölümleri 6. bölüm.
 
 ## 44. Türk yazı dilleri içerisinde en fazla konuşura sahip ------- , Balkanlar’da, Orta Doğu’da, Kafkaslar’da da yazı dili olarak kullanılmaktadır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
 
@@ -778,9 +778,9 @@ E) Azerbaycan Türkçesi
 
 ## 45. Aşağıdakilerden hangisi Ahıska Türkçesinin konuşulduğu yerlerden biri değildir?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Diller Arası Etkileşim ve Türkçe
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 7. bölüm (Diller Arası Etkileşim ve Türkçenin Yaygınlığı)
 
 *Anahtar kelimeler:* Ahıska Türkçesinin
 
@@ -792,7 +792,7 @@ C) Irak *
 D) Azerbaycan
 E) Kırgızistan
 
-**Çözüm:** Doğru cevap C) Irak; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap C) Irak; konu ünitesi Diller Arası Etkileşim ve Türkçe; ilgili ders bölümleri 7. bölüm.
 
 ## 46. Aşağıdakilerden hangisi Türkçenin zenginlik alanlarından biri olarak değerlendirilemez?
 
@@ -814,9 +814,9 @@ E) Başka dillerden sözcük alması *
 
 ## 47. Tamlamalarda tamlayanın tamlanandan önce gelmesi kuralı Türkçenin en belirgin özelliklerindendir. Ancak Farsçadan ve Arapçadan geçen tamlamalarda tamlananın önce tamlayanın ise sonra gelmesi Türkçenin yapısını bir dönem etkilemiştir. Aşağıdakilerden hangisi bu duruma örnektir?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Diller Arası Etkileşim ve Türkçe
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 7. bölüm (Diller Arası Etkileşim ve Türkçenin Yaygınlığı)
 
 *Anahtar kelimeler:* Tamlamalarda, Türkçenin, Ancak Farsçadan, Arapçadan
 
@@ -828,7 +828,7 @@ C) bî-baht
 D) şehr-i İstanbul *
 E) gayri-menkul
 
-**Çözüm:** Doğru cevap D) şehr-i İstanbul; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap D) şehr-i İstanbul; konu ünitesi Diller Arası Etkileşim ve Türkçe; ilgili ders bölümleri 7. bölüm.
 
 ## 48. Ses uyumlarının güçlü oluşu, Türkçenin bir başka özelliğidir. Türkçe sözcüklerde kalınlık incelik açısından uyum (büyük ünlü uyumu) güçlüdür. Aşağıdakilerden hangisinde kalınlık incelik uyumu vardır?
 
@@ -922,9 +922,9 @@ E) Tarih
 
 ## 53. Türkçenin kullanımına ilişkin aşağıdaki saptamalardan hangisi doğrudur?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Türkçenin Güncel Sorunları
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 8. bölüm (Güncel Dil Sorunları ve Türkçenin Kullanımı)
 
 *Anahtar kelimeler:* Türkçenin
 
@@ -936,13 +936,13 @@ C) Küresel etkilenme Türkçenin kullanımını değil toplumun alışveriş te
 D) Türkçe ses yapısı, ses uyumları ve biçim özellikleri ile sözcük türetmede yeterli olamamaktadır.
 E) Kitle iletişim araçları sayesinde yabancı sözcüklerin yerleşmesi uzun zaman almaktadır.
 
-**Çözüm:** Doğru cevap B) Türkçenin karşı karşıya bulunduğu sorunlar dilden değil konuşurlarından kaynaklanmaktadır.; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap B) Türkçenin karşı karşıya bulunduğu sorunlar dilden değil konuşurlarından kaynaklanmaktadır.; konu ünitesi Türkçenin Güncel Sorunları; ilgili ders bölümleri 8. bölüm.
 
 ## 54. Aşağıdaki cümlelerin hangisinde söyleyiş bozukluğundan kaynaklanan bir anlatım bozukluğu vardır?
 
-*Ünite:* Biçim Bilgisi
+*Ünite:* Türkçenin Güncel Sorunları
 
-*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
+*İlgili bölümler:* 8. bölüm (Güncel Dil Sorunları ve Türkçenin Kullanımı)
 
 **Cevap anahtarı:** D) Siz bizdeykene bu konuyu da görüşsek iyi olacak.
 
@@ -952,13 +952,13 @@ C) Ankara'dan gelince hemen seni görmek istedi.
 D) Siz bizdeykene bu konuyu da görüşsek iyi olacak. *
 E) Her gün bu saatte annemle telefonla görüşürüz.
 
-**Çözüm:** Doğru cevap D) Siz bizdeykene bu konuyu da görüşsek iyi olacak.; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
+**Çözüm:** Doğru cevap D) Siz bizdeykene bu konuyu da görüşsek iyi olacak.; konu ünitesi Türkçenin Güncel Sorunları; ilgili ders bölümleri 8. bölüm.
 
 ## 55. Türkçenin yabancı dillerden etkilenmesi sonucu dilin söz dizimi özelliklerinin yabancılaşması, dilin çeviri yoluyla yeni ifade türlerinin çoğalması yaygınlaşmaktadır. Aşağıdaki cümlelerin hangisinde bu duruma örnek bulunmaktadır?
 
-*Ünite:* Biçim Bilgisi
+*Ünite:* Diller Arası Etkileşim ve Türkçe
 
-*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
+*İlgili bölümler:* 7. bölüm (Diller Arası Etkileşim ve Türkçenin Yaygınlığı)
 
 *Anahtar kelimeler:* Türkçenin
 
@@ -970,13 +970,13 @@ C) Ben artık izninizle evime gideyim.
 D) Alınan kararın iptal edilebilmesi için hakem dinlenecekmiş.
 E) Size sınavı kazandığım müjdesini vereyim de siz de sevinin.
 
-**Çözüm:** Doğru cevap A) Eve gelen konuklara "kahve alır mısınız?" diye sormadı bile.; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
+**Çözüm:** Doğru cevap A) Eve gelen konuklara "kahve alır mısınız?" diye sormadı bile.; konu ünitesi Diller Arası Etkileşim ve Türkçe; ilgili ders bölümleri 7. bölüm.
 
 ## 56. Yabancı dili yabancı dil dersinde öğretmek yerine alan derslerinin, hatta yükseköğretimde meslek derslerinin İngilizce verilmesi, Türkçenin bilim ve öğretim dili olarak gelişmesinin önünde bir engel oluşturmaktadır. Yukarıda sözü edilen sorun aşağıdakilerden hangisiyle ilişkilidir?
 
-*Ünite:* Biçim Bilgisi
+*Ünite:* Diller Arası Etkileşim ve Türkçe
 
-*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
+*İlgili bölümler:* 7. bölüm (Diller Arası Etkileşim ve Türkçenin Yaygınlığı)
 
 *Anahtar kelimeler:* Yabancı, Türkçenin, Yukarıda
 
@@ -988,13 +988,13 @@ C) Yabancı dille öğretim *
 D) Yabancı sözlerin yoğunluğu
 E) Kitle iletişim araçlarında yabancı sözcük kullanımı
 
-**Çözüm:** Doğru cevap C) Yabancı dille öğretim; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
+**Çözüm:** Doğru cevap C) Yabancı dille öğretim; konu ünitesi Diller Arası Etkileşim ve Türkçe; ilgili ders bölümleri 7. bölüm.
 
 ## 57. "Türkçede çokluk eki {+lar, +ler} varken İngilizcedeki çokluk ekini bir çiçekçinin Çiçeks biçiminde; Türkçede tamlayan durumu eki {+nın, +nin, +nun, +nün} varken İngilizcedeki ’s ekini bir iş yerinin Ferhat’s biçiminde Türkçe sözcük ve adlarda kullanması üzerinde durulması gereken bir konudur." Böyle söyleyen biri aşağıdakilerden hangisinden yakınmaktadır?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Diller Arası Etkileşim ve Türkçe
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 7. bölüm (Diller Arası Etkileşim ve Türkçenin Yaygınlığı)
 
 *Anahtar kelimeler:* Türkçede, Ferhat’s, Türkçe, Böyle
 
@@ -1006,13 +1006,13 @@ C) Yabancı dililerin Türkçenin yapısını da olumsuz etkilemesinden *
 D) Bilim çevrelerinde yabancı sözcük kullanımının çokluğundan
 E) Yabancı dil eğitimi alanların kurallara uygun olmayan davranışlarda bulunmasından
 
-**Çözüm:** Doğru cevap C) Yabancı dililerin Türkçenin yapısını da olumsuz etkilemesinden; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap C) Yabancı dililerin Türkçenin yapısını da olumsuz etkilemesinden; konu ünitesi Diller Arası Etkileşim ve Türkçe; ilgili ders bölümleri 7. bölüm.
 
 ## 58. Bilimde yaşanan gelişmelerle ortaya çıkan kavramları Türkçenin söz varlığıyla karşılamak yerine yabancı kökenli sözcük ve terimleri özgün biçimleriyle kullanma alışkanlığı, karşı karşıya bulunduğumuz yeni sorunlardan biridir. Alıntı sözcüklerin özgün biçimleriyle yazılması ve söylenmesi, gelen eklerin de özgün söyleyişe uydurulması yazılışla söyleyiş arasında ayrılığa ve yazımda yeni bir karmaşaya yol açmıştır. Aşağıdakilerden hangisi bu soruna ilişkin bir örnektir?
 
-*Ünite:* Biçim Bilgisi
+*Ünite:* Türkçenin Söz Varlığı
 
-*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
+*İlgili bölümler:* 6. bölüm (Türkçenin Söz Varlığı, Deyimler ve Atasözleri)
 
 *Anahtar kelimeler:* Bilimde, Türkçenin, Alıntı
 
@@ -1024,13 +1024,13 @@ C) Televizyonda
 D) Centerda *
 E) Stadyumu
 
-**Çözüm:** Doğru cevap D) Centerda; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
+**Çözüm:** Doğru cevap D) Centerda; konu ünitesi Türkçenin Söz Varlığı; ilgili ders bölümleri 6. bölüm.
 
 ## 59. Aşağıdakilerden hangisi Türkçenin karşı karşıya kaldığı sorunlarından biri değildir?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Türkçenin Güncel Sorunları
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 8. bölüm (Güncel Dil Sorunları ve Türkçenin Kullanımı)
 
 *Anahtar kelimeler:* Türkçenin
 
@@ -1042,7 +1042,7 @@ C) Yabancı dil ile eğitim verme
 D) Yabancı sözcüklerin yoğunluğu
 E) Yabancı dillerin Türkçenin yapısını etkilemesi
 
-**Çözüm:** Doğru cevap A) Yabancı bir dil öğrenme; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap A) Yabancı bir dil öğrenme; konu ünitesi Türkçenin Güncel Sorunları; ilgili ders bölümleri 8. bölüm.
 
 ## 60. Sosyal medyada Türkçe kullanımında karşılaşılan en temel sorun aşağıdakilerden hangisidir?
 
