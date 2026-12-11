@@ -317,6 +317,64 @@ class TestManualUnitPins(unittest.TestCase):
         self.assertEqual(found, {k: (7, "manual") for k in want})
 
 
+class TestOrderLabelsFollowBook(unittest.TestCase):
+    """`order` etiketleri kitap bölümüyle karşılaştırıldı (2026-12-11).
+
+    `_apply_order()` bir oturumda ünite numaralarının hiç azalmadığını varsayar. 2021-22
+    yaz, 2021-22 güz final A/B ve 2024-25 yaz bu varsayımı tutmuyor: TDK soruları (ünite 2)
+    oturumun sonunda, yazım soruları (ünite 8) ortada geliyor. Sıra etiketleri bu yüzden
+    yanlıştı; her yanlış soru kitabın bölümüyle JSON'da elle sabitlendi. Elle verilen
+    ünite `_apply_order()`'ı durdurduğu için bu dört oturumda `order` etiketi kalmadı.
+    """
+
+    EXPECTED = {
+        ("20242025-yaz-a", 3): 1,     # Altay dilleri — bölüm 1
+        ("20242025-yaz-a", 15): 2,    # Osmanlı Türkçesi dönemi — bölüm 2
+        ("20242025-yaz-a", 20): 8,    # Atatürk'ün Geometri terimleri — bölüm 8
+        ("20212022-yaz-a", 1): 1,     # Altay dilleri — bölüm 1
+        ("20212022-yaz-a", 2): 1,     # kutsal dil — bölüm 1
+        ("20212022-yaz-a", 10): 4,    # sözcüğün tabanı — bölüm 4
+        ("20212022-yaz-a", 16): 8,    # yabancı sözcüğün Türkçe karşılığı — bölüm 8
+        ("20212022-yaz-a", 18): 8,    # söyleyiş/yazıma uygun olmayan sözcük — bölüm 8
+        ("20212022-yaz-a", 19): 8,    # "söyleyiş" tanımı — bölüm 8
+        ("20212022-yaz-a", 20): 8,    # yazım kılavuzu görevi TDK'da — bölüm 8
+        ("20212022-guz-final-a", 1): 1,   # Oğuz yazı dil grubu — bölüm 1
+        ("20212022-guz-final-a", 2): 1,   # bükünlü diller — bölüm 1
+        ("20212022-guz-final-a", 9): 4,   # birleştirme yoluyla sözcük — bölüm 4
+        ("20212022-guz-final-a", 11): 6,  # dillerin zenginliğinin ölçüsü — bölüm 6
+        ("20212022-guz-final-a", 18): 8,  # yazım tanımı — bölüm 8
+        ("20212022-guz-final-a", 19): 8,  # yazım kılavuzu görevi TDK'da — bölüm 8
+        ("20212022-guz-final-a", 20): 2,  # TDK'nın kuruluş tarihi — bölüm 2
+        ("20212022-guz-final-b", 1): 1,   # bükünlü diller — bölüm 1
+        ("20212022-guz-final-b", 3): 1,   # Oğuz yazı dil grubu — bölüm 1
+        ("20212022-guz-final-b", 8): 4,   # birleştirme yoluyla sözcük — bölüm 4
+        ("20212022-guz-final-b", 17): 8,  # yazım tanımı — bölüm 8
+        ("20212022-guz-final-b", 18): 8,  # yazım kılavuzu görevi TDK'da — bölüm 8
+    }
+
+    def test_book_units_are_pinned(self) -> None:
+        from coursegraph.past_exams import annotate_questions
+
+        found = {}
+        for exam in annotate_questions("turk-dili-1"):
+            for q in exam.get("questions") or []:
+                key = (exam.get("exam_id"), q.get("n"))
+                if key in self.EXPECTED:
+                    found[key] = (q.get("unit"), q.get("unit_source"))
+        self.assertEqual(found, {k: (u, "manual") for k, u in self.EXPECTED.items()})
+
+    def test_no_order_label_left(self) -> None:
+        from coursegraph.past_exams import annotate_questions
+
+        left = [
+            f"{exam.get('exam_id')}#{q.get('n')}"
+            for exam in annotate_questions("turk-dili-1")
+            for q in exam.get("questions") or []
+            if q.get("unit_source") == "order"
+        ]
+        self.assertEqual(left, [])
+
+
 class TestTurkDiliVizeUnits(unittest.TestCase):
     """Türk Dili'nin her vize sorusu bir ünite taşır (2026-12-11).
 

@@ -10,7 +10,7 @@ term: guz
 question_count: 19
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-11T08:29:26Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-11T11:30:26Z }
 resource: /courses/turk-dili-1/exams/past/20212022-guz-final-a.md
 ---
 
@@ -20,9 +20,9 @@ Ders: Türk Dili · AÖF. 19 soru. Cevap anahtarı var (PDF son sayfa).
 
 ## 1. TÜRK DİLİ-I A Türkiye Türkçesi, Azerice, Gagauzca ve Türkmencenin içinde yer aldığı Türk yazı dil grubu aşağıdakilerden hangisidir?
 
-*Ünite:* Türkçenin Gelişimi ve Tarihsel Dönemleri
+*Ünite:* Dil ve Kültür
 
-*İlgili bölümler:* 2. bölüm (Türk Dilinin Tarihsel Gelişimi ve Kullanılan Alfabeler)
+*İlgili bölümler:* 1. bölüm (Dil, Kültür ve Dünya Dilleri)
 
 *Anahtar kelimeler:* TÜRK DİLİ-I, Türkiye Türkçesi, Azerice, Gagauzca, Türkmencenin, Türk
 
@@ -34,13 +34,13 @@ C) Uygur Türkçesi
 D) Oğuz Türkçesi *
 E) Kıpçak Türkçesi
 
-**Çözüm:** Doğru cevap D) Oğuz Türkçesi; konu ünitesi Türkçenin Gelişimi ve Tarihsel Dönemleri; ilgili ders bölümleri 2. bölüm.
+**Çözüm:** Doğru cevap D) Oğuz Türkçesi; konu ünitesi Dil ve Kültür; ilgili ders bölümleri 1. bölüm.
 
 ## 2. Aşağıdakilerin hangisinde bükünlü (çekimli) diller birlikte ve doğru verilmiştir?
 
-*Ünite:* Türkçenin Gelişimi ve Tarihsel Dönemleri
+*Ünite:* Dil ve Kültür
 
-*İlgili bölümler:* 2. bölüm (Türk Dilinin Tarihsel Gelişimi ve Kullanılan Alfabeler)
+*İlgili bölümler:* 1. bölüm (Dil, Kültür ve Dünya Dilleri)
 
 **Cevap anahtarı:** B) Yunanca-Latince-Arapça
 
@@ -50,7 +50,7 @@ C) Rusça-Fince-Lehçe
 D) Çince- Japonca-Vietnamca
 E) Tibetçe-Macarca-İngilizce
 
-**Çözüm:** Doğru cevap B) Yunanca-Latince-Arapça; konu ünitesi Türkçenin Gelişimi ve Tarihsel Dönemleri; ilgili ders bölümleri 2. bölüm.
+**Çözüm:** Doğru cevap B) Yunanca-Latince-Arapça; konu ünitesi Dil ve Kültür; ilgili ders bölümleri 1. bölüm.
 
 ## 3. “Yeni Lisan” hareketinin öncüleri aşağıdakilerden hangisinde birlikte ve doğru verilmiştir?
 
@@ -172,9 +172,9 @@ E) Cümle dışı öge
 
 ## 10. 2022 GÜZ DÖNEM SONU - A Dillerin zenginliğinin başta gelen ölçüsü aşağıdakilerden hangisidir?
 
-*Ünite:* Cümle Bilgisi
+*Ünite:* Türkçenin Söz Varlığı
 
-*İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
+*İlgili bölümler:* 6. bölüm (Türkçenin Söz Varlığı, Deyimler ve Atasözleri)
 
 *Anahtar kelimeler:* GÜZ DÖNEM SONU, Dillerin
 
@@ -186,7 +186,7 @@ C) Dili konuşan insan sayısının çokluğu
 D) Dilin konuşulduğu coğrafyanın genişliği
 E) Dilin bilim dili olarak kullanılması
 
-**Çözüm:** Doğru cevap B) Çeşitli duygu, düşünce ve kavramları anlatabilme gücü; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap B) Çeşitli duygu, düşünce ve kavramları anlatabilme gücü; konu ünitesi Türkçenin Söz Varlığı; ilgili ders bölümleri 6. bölüm.
 
 ## 11. Aşağıdaki cümlelerin hangisinde ögelere ayırmada bir yanlışlık yapılmıştır?
 
@@ -294,9 +294,9 @@ E) bando
 
 ## 17. Seslerden oluşan dilin belli kurallarla yazıya geçirilmesine ne ad verilir?
 
-*Ünite:* Diller Arası Etkileşim ve Türkçe
+*Ünite:* Türkçenin Güncel Sorunları
 
-*İlgili bölümler:* 7. bölüm (Diller Arası Etkileşim ve Türkçenin Yaygınlığı)
+*İlgili bölümler:* 8. bölüm (Güncel Dil Sorunları ve Türkçenin Kullanımı)
 
 *Anahtar kelimeler:* Seslerden
 
@@ -308,7 +308,7 @@ C) söyleyiş
 D) telaffuz
 E) söyleniş
 
-**Çözüm:** Doğru cevap A) yazım; konu ünitesi Diller Arası Etkileşim ve Türkçe; ilgili ders bölümleri 7. bölüm.
+**Çözüm:** Doğru cevap A) yazım; konu ünitesi Türkçenin Güncel Sorunları; ilgili ders bölümleri 8. bölüm.
 
 ## 18. Ülkemizde yazım kurallarını belirleme ve yazım kılavuzu hazırlama görevi yasa ile aşağıdakilerden hangi kuruma verilmiştir?
 
@@ -328,9 +328,9 @@ E) Kültür Bakanlığı
 
 ## 19. Türk Dil Kurumu'nun kuruluş tarihi aşağıdakilerden hangisidir?
 
-*Ünite:* Türkçenin Güncel Sorunları
+*Ünite:* Türkçenin Gelişimi ve Tarihsel Dönemleri
 
-*İlgili bölümler:* 8. bölüm (Güncel Dil Sorunları ve Türkçenin Kullanımı)
+*İlgili bölümler:* 2. bölüm (Türk Dilinin Tarihsel Gelişimi ve Kullanılan Alfabeler)
 
 *Anahtar kelimeler:* Türk Dil Kurumu'nun
 
@@ -342,4 +342,4 @@ C) 12 Temmuz 1932 *
 D) 7 Ocak 1935
 E) 15 Haziran 1936
 
-**Çözüm:** Doğru cevap C) 12 Temmuz 1932; konu ünitesi Türkçenin Güncel Sorunları; ilgili ders bölümleri 8. bölüm.
+**Çözüm:** Doğru cevap C) 12 Temmuz 1932; konu ünitesi Türkçenin Gelişimi ve Tarihsel Dönemleri; ilgili ders bölümleri 2. bölüm.

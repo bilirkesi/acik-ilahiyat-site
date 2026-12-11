@@ -10,7 +10,7 @@ term: guz
 question_count: 19
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-10T17:48:18Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-11T11:30:26Z }
 resource: /courses/turk-dili-1/exams/past/20212022-guz-final-b.md
 ---
 
@@ -38,9 +38,9 @@ E) Tibetçe-Macarca-İngilizce
 
 ## 2. Türkiye Türkçesi, Azerice, Gagauzca ve Türkmencenin içinde yer aldığı Türk yazı dil grubu aşağıdakilerden hangisidir?
 
-*Ünite:* Türkçenin Gelişimi ve Tarihsel Dönemleri
+*Ünite:* Dil ve Kültür
 
-*İlgili bölümler:* 2. bölüm (Türk Dilinin Tarihsel Gelişimi ve Kullanılan Alfabeler)
+*İlgili bölümler:* 1. bölüm (Dil, Kültür ve Dünya Dilleri)
 
 *Anahtar kelimeler:* Türkiye Türkçesi, Azerice, Gagauzca, Türkmencenin, Türk
 
@@ -52,7 +52,7 @@ C) Kıpçak Türkçesi
 D) Argu Türkçesi
 E) Oğuz Türkçesi *
 
-**Çözüm:** Doğru cevap E) Oğuz Türkçesi; konu ünitesi Türkçenin Gelişimi ve Tarihsel Dönemleri; ilgili ders bölümleri 2. bölüm.
+**Çözüm:** Doğru cevap E) Oğuz Türkçesi; konu ünitesi Dil ve Kültür; ilgili ders bölümleri 1. bölüm.
 
 ## 3. “Yeni Lisan” hareketinin öncüleri aşağıdakilerden hangisinde birlikte ve doğru verilmiştir?
 
@@ -124,9 +124,9 @@ E) Ailece tatil için Antalya'ya haftaya biz gideceğiz.
 
 ## 7. Aşağıdakilerin hangisi ‘birleştirme’ yoluyla üretilmiş bir sözcüktür?
 
-*Ünite:* Ses Bilgisi
+*Ünite:* Biçim Bilgisi
 
-*İlgili bölümler:* 3. bölüm (Türk Dilinin Ses Yapısı ve Ses Özellikleri)
+*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
 
 **Cevap anahtarı:** B) hanımeli
 
@@ -136,7 +136,7 @@ C) okul
 D) genel
 E) boyut
 
-**Çözüm:** Doğru cevap B) hanımeli; konu ünitesi Ses Bilgisi; ilgili ders bölümleri 3. bölüm.
+**Çözüm:** Doğru cevap B) hanımeli; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
 
 ## 8. Aşağıdaki cümlelerin hangisinde altı çizili eylemsi diğerlerinden farklı türdedir?
 
@@ -278,9 +278,9 @@ E) Türklerin İslamiyet ile karşılaşması
 
 ## 16. Seslerden oluşan dilin belli kurallarla yazıya geçirilmesine ne ad verilir?
 
-*Ünite:* Diller Arası Etkileşim ve Türkçe
+*Ünite:* Türkçenin Güncel Sorunları
 
-*İlgili bölümler:* 7. bölüm (Diller Arası Etkileşim ve Türkçenin Yaygınlığı)
+*İlgili bölümler:* 8. bölüm (Güncel Dil Sorunları ve Türkçenin Kullanımı)
 
 *Anahtar kelimeler:* Seslerden
 
@@ -292,13 +292,13 @@ C) söyleyiş
 D) telaffuz
 E) söyleniş
 
-**Çözüm:** Doğru cevap A) yazım; konu ünitesi Diller Arası Etkileşim ve Türkçe; ilgili ders bölümleri 7. bölüm.
+**Çözüm:** Doğru cevap A) yazım; konu ünitesi Türkçenin Güncel Sorunları; ilgili ders bölümleri 8. bölüm.
 
 ## 17. Ülkemizde yazım kurallarını belirleme ve yazım kılavuzu hazırlama görevi yasa ile aşağıdakilerden hangi kuruma verilmiştir?
 
-*Ünite:* Diller Arası Etkileşim ve Türkçe
+*Ünite:* Türkçenin Güncel Sorunları
 
-*İlgili bölümler:* 7. bölüm (Diller Arası Etkileşim ve Türkçenin Yaygınlığı)
+*İlgili bölümler:* 8. bölüm (Güncel Dil Sorunları ve Türkçenin Kullanımı)
 
 **Cevap anahtarı:** D) Türk Dil Kurumu
 
@@ -308,13 +308,13 @@ C) Milli Eğitim Bakanlığı
 D) Türk Dil Kurumu *
 E) Kültür Bakanlığı
 
-**Çözüm:** Doğru cevap D) Türk Dil Kurumu; konu ünitesi Diller Arası Etkileşim ve Türkçe; ilgili ders bölümleri 7. bölüm.
+**Çözüm:** Doğru cevap D) Türk Dil Kurumu; konu ünitesi Türkçenin Güncel Sorunları; ilgili ders bölümleri 8. bölüm.
 
 ## 18. Türk Dil Kurumu'nun kuruluş tarihi aşağıdakilerden hangisidir?
 
-*Ünite:* Diller Arası Etkileşim ve Türkçe
+*Ünite:* Türkçenin Gelişimi ve Tarihsel Dönemleri
 
-*İlgili bölümler:* 7. bölüm (Diller Arası Etkileşim ve Türkçenin Yaygınlığı)
+*İlgili bölümler:* 2. bölüm (Türk Dilinin Tarihsel Gelişimi ve Kullanılan Alfabeler)
 
 *Anahtar kelimeler:* Türk Dil Kurumu'nun
 
@@ -326,7 +326,7 @@ C) 12 Temmuz 1932 *
 D) 7 Ocak 1935
 E) 15 Haziran 1936
 
-**Çözüm:** Doğru cevap C) 12 Temmuz 1932; konu ünitesi Diller Arası Etkileşim ve Türkçe; ilgili ders bölümleri 7. bölüm.
+**Çözüm:** Doğru cevap C) 12 Temmuz 1932; konu ünitesi Türkçenin Gelişimi ve Tarihsel Dönemleri; ilgili ders bölümleri 2. bölüm.
 
 ## 19. Aşağıdakilerden hangisi Anadolu'da yaşayan Rumlardan Türkçeye geçmiş bir sözcüktür?
 
