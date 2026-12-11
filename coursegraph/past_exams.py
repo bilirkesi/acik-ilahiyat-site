@@ -212,6 +212,10 @@ TD_UNIT_KEYWORDS: dict[int, list[str]] = {
         # Dil aileleri ve kültürün maddi/manevi ögeleri de bu ünitenin konusu.
         "dil ailesi", "koken siniflandirmasi", "soz dizimsel siniflandirma",
         "maddi kultur", "manevi kultur",
+        # 2021-22 vize dökümlerinde ünitesiz kalan dil ailesi ve dil türü soruları
+        # (kitabın 1. ünitesi, s. 11-15): Ural/Altay ve Avrupa dilleri, siyasal-etnik
+        # bakımdan dil türleri. Daha kısa terimler ("ural", "avrupa") başka sözcüklerde eşleşir.
+        "ural dilleri", "avrupa dilleri", "siyasal ve etnik",
         # Dillerin yapı bakımından sınıflandırılması ve dilin doğuşu kuramları.
         "bukunklu", "cekimli diller", "bitisken diller", "ilkel insan",
     ],
