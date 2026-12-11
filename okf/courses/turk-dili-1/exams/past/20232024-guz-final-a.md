@@ -10,7 +10,7 @@ term: guz
 question_count: 60
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-10T17:48:18Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-11T08:36:09Z }
 resource: /courses/turk-dili-1/exams/past/20232024-guz-final-a.md
 ---
 
@@ -796,9 +796,9 @@ E) Kırgızistan
 
 ## 46. Aşağıdakilerden hangisi Türkçenin zenginlik alanlarından biri olarak değerlendirilemez?
 
-*Ünite:* Biçim Bilgisi
+*Ünite:* Diller Arası Etkileşim ve Türkçe
 
-*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
+*İlgili bölümler:* 7. bölüm (Diller Arası Etkileşim ve Türkçenin Yaygınlığı)
 
 *Anahtar kelimeler:* Türkçenin
 
@@ -810,7 +810,7 @@ C) Geniş bir coğrafyada konuşulma niteliğine sahip olması
 D) Tarihsel derinliğe sahip olması
 E) Başka dillerden sözcük alması *
 
-**Çözüm:** Doğru cevap E) Başka dillerden sözcük alması; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
+**Çözüm:** Doğru cevap E) Başka dillerden sözcük alması; konu ünitesi Diller Arası Etkileşim ve Türkçe; ilgili ders bölümleri 7. bölüm.
 
 ## 47. Tamlamalarda tamlayanın tamlanandan önce gelmesi kuralı Türkçenin en belirgin özelliklerindendir. Ancak Farsçadan ve Arapçadan geçen tamlamalarda tamlananın önce tamlayanın ise sonra gelmesi Türkçenin yapısını bir dönem etkilemiştir. Aşağıdakilerden hangisi bu duruma örnektir?
 

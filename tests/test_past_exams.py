@@ -296,6 +296,27 @@ class TestFinalScopeUnits(unittest.TestCase):
         self.assertGreater(total, 1700, "final kapsamı beklenenden küçük")
 
 
+class TestManualUnitPins(unittest.TestCase):
+    """Elle verilen ünite anahtar kelimeden önce gelir (2026-12-11).
+
+    "Türkçenin zenginlik alanları" iki sorusu kitabın 7. ünitesinin "Türkçenin Gücü
+    ve İç Zenginliği" bölümünde; anahtar kelime eklemek 2023-24 yaz oturumunun sıra
+    etiketlerini kaydırdığı için ünite JSON'da elle verildi.
+    """
+
+    def test_zenginlik_questions_are_unit7(self) -> None:
+        from coursegraph.past_exams import annotate_questions
+
+        want = {("20232024-yaz-a", 13), ("20232024-guz-final-a", 46)}
+        found = {}
+        for exam in annotate_questions("turk-dili-1"):
+            for q in exam.get("questions") or []:
+                key = (exam.get("exam_id"), q.get("n"))
+                if key in want:
+                    found[key] = (q.get("unit"), q.get("unit_source"))
+        self.assertEqual(found, {k: (7, "manual") for k in want})
+
+
 class TestTurkDiliVizeUnits(unittest.TestCase):
     """Türk Dili'nin her vize sorusu bir ünite taşır (2026-12-11).
 
