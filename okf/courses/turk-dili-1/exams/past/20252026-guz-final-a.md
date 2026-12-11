@@ -10,7 +10,7 @@ term: guz
 question_count: 60
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-10T17:48:18Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-11T08:29:26Z }
 resource: /courses/turk-dili-1/exams/past/20252026-guz-final-a.md
 ---
 
@@ -262,9 +262,9 @@ E) Köktürk alfabesi *
 
 ## 15. Dil bilimde ------- olarak anılan varsayıma göre, kişinin konuştuğu dil ile o kişinin dünyayı nasıl algıladığı ve nasıl davrandığı arasında sistemli bir ilişki vardır. İnsan bir bakıma, dünyayı ana dilinin belirlediği, izin verdiği biçimde ve ölçüde algılar. Örneğin, ‘yumurta’ sözcüğü Türkçede yumurtanın yumru şekliyle, Farsçada tavuğun üreme ve üretme nesnesi olmasıyla, Arapçada ise rengi itibarıyla adlandırılmıştır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
 
-*Ünite:* Biçim Bilgisi
+*Ünite:* Dil ve Kültür
 
-*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
+*İlgili bölümler:* 1. bölüm (Dil, Kültür ve Dünya Dilleri)
 
 *Anahtar kelimeler:* Türkçede, Farsçada, Arapçada, Yukarıdaki
 
@@ -276,7 +276,7 @@ C) Safir-Whorf Varsayımı *
 D) Ünlem kuramı varsayımı
 E) Etkileşim kuramı varsayımı
 
-**Çözüm:** Doğru cevap C) Safir-Whorf Varsayımı; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
+**Çözüm:** Doğru cevap C) Safir-Whorf Varsayımı; konu ünitesi Dil ve Kültür; ilgili ders bölümleri 1. bölüm.
 
 ## 16. Dil konuşma ve dinleme işlevlerini gerçekleştirmek üzere birbirleriyle bağlantılı ses, biçim, söz dizimi, anlam vb. alt sistemlerin oluşturduğu, üzerinde inceleme yapılabilen bir bütündür. Böyle olmasaydı, insanlar tarafından edinilemez ya da öğrenilemezdi. Dilin işleyişi yalnızca kendi yasalarına bağlıdır. İnsan, dilin tek bir zaman ekini, tek bir kişi ekini değiştiremez, dilin üretim yollarının dışına çıkamaz. Yukarıdaki açıklama dilin hangi bilimsel özelliğini vurgulamaktadır?
 
@@ -990,9 +990,9 @@ E) Firmanın gelir gider defteri incelenince muhasebecinin foyası ortaya çıkt
 
 ## 57. “İnsan bir bakıma dünyayı ana dilinin izin verdiği ölçüde algılar” görüşü hangi varsayımın ürünüdür?
 
-*Ünite:* Biçim Bilgisi
+*Ünite:* Dil ve Kültür
 
-*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
+*İlgili bölümler:* 1. bölüm (Dil, Kültür ve Dünya Dilleri)
 
 **Cevap anahtarı:** B) Safir-Whorf Hipotezi
 
@@ -1002,7 +1002,7 @@ C) Yansıma kuramı
 D) Tek köken kuramı
 E) Güneş Dil Teorisi
 
-**Çözüm:** Doğru cevap B) Safir-Whorf Hipotezi; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
+**Çözüm:** Doğru cevap B) Safir-Whorf Hipotezi; konu ünitesi Dil ve Kültür; ilgili ders bölümleri 1. bölüm.
 
 ## 58. Doğu Türkçesi’nin en önemli temsilcilerinden biri aşağıdakilerden hangisidir?
 

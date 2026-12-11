@@ -10,7 +10,7 @@ term: guz
 question_count: 60
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-10T17:48:18Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-11T08:29:26Z }
 resource: /courses/turk-dili-1/exams/past/20242025-guz-final-a.md
 ---
 
@@ -312,9 +312,9 @@ E) Çince
 
 ## 18. Türk dilinin kaynaklarıyla bilinçli bir biçimde terim türetme yoluna giden ve çeşitli bilim dallarında yer basıg ‘taşınmaz vergisi’, berimçi ‘yükümlü, mükellef’ tebremeki ‘ deprem’, körüm ‘bakış açısı’ gibi sözcükleri türeten ilk Türk toplumu aşağıdakilerden hangisidir?
 
-*Ünite:* Biçim Bilgisi
+*Ünite:* Türkçenin Gelişimi ve Tarihsel Dönemleri
 
-*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
+*İlgili bölümler:* 2. bölüm (Türk Dilinin Tarihsel Gelişimi ve Kullanılan Alfabeler)
 
 *Anahtar kelimeler:* Türk
 
@@ -326,7 +326,7 @@ C) Kırgızlar
 D) Özbekler
 E) Kazaklar
 
-**Çözüm:** Doğru cevap B) Uygurlar; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
+**Çözüm:** Doğru cevap B) Uygurlar; konu ünitesi Türkçenin Gelişimi ve Tarihsel Dönemleri; ilgili ders bölümleri 2. bölüm.
 
 ## 19. Aşağıdakilerden hangisinde kısa ünlülerin uzun söylenmesi yanlışlığı yapılmıştır?
 

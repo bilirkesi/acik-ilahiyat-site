@@ -10,7 +10,7 @@ term: guz
 question_count: 60
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-10T17:48:18Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-11T08:29:26Z }
 resource: /courses/turk-dili-1/exams/past/20222023-guz-final-b.md
 ---
 
@@ -272,9 +272,9 @@ E) III ve IV *
 
 ## 16. “------- insan dillerinin hayvan seslerinin taklidi esasına dayandığını ileri sürer.” Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
 
-*Ünite:* Biçim Bilgisi
+*Ünite:* Dil ve Kültür
 
-*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
+*İlgili bölümler:* 1. bölüm (Dil, Kültür ve Dünya Dilleri)
 
 *Anahtar kelimeler:* Yukarıdaki
 
@@ -286,7 +286,7 @@ C) Etkileşim kuramı
 D) Ding dong kuramı
 E) Güneş dil kuramı
 
-**Çözüm:** Doğru cevap B) Yansıma kuramı; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
+**Çözüm:** Doğru cevap B) Yansıma kuramı; konu ünitesi Dil ve Kültür; ilgili ders bölümleri 1. bölüm.
 
 ## 17. Aşağıdakilerden hangisi izole dillerden biridir?
 

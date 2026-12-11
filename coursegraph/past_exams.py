@@ -222,6 +222,13 @@ TD_UNIT_KEYWORDS: dict[int, list[str]] = {
         "bir sistemdir",
         # Dillerin yapı bakımından sınıflandırılması ve dilin doğuşu kuramları.
         "bukunklu", "cekimli diller", "bitisken diller", "ilkel insan",
+        # Dilin doğuşu kuramları ve dil-düşünce (Sapir-Whorf) soruları: bu terimler yalnız
+        # şıklarda geçse de konu 1. ünitenin konusu. "unlem" ve "kok" kısa anahtar
+        # kelimeleri "ünlem kuramı" ile "tek köken kuramı"nı yakalayıp bu soruları
+        # 4. üniteye (biçim bilgisi) çekiyordu.
+        "dilin dogusu", "unlem kurami", "tek koken kurami",
+        "ding-dong kurami", "ding dong kurami", "yansima kurami",
+        "etkilesim kurami", "gunes dil kurami", "safir-whorf", "ana dilinin izin",
     ],
     2: [
         "turk dilleri", "ilk yazili belge", "orkhon", "gokturk",
@@ -238,6 +245,10 @@ TD_UNIT_KEYWORDS: dict[int, list[str]] = {
         "girift harf", "turk dil kurumu", "tdk", "dil inkilabi",
         "yazi devrimi", "sadelesme", "bilinc dili", "konusma dili",
         "yaziyi kabul", "hun", "aksak timur", "timur",
+        # Tarihsel dönem soruları: "Türkiye Türkçesinin tarihî gelişimi", Köktürk/Uygur
+        # dönemleri ve Uygurların terim türetmesi. "kok" kısa kelimesi "Köktürkçeden"
+        # içinde eşleşip bu soruları 4. üniteye çekiyordu.
+        "kokturk", "tarihi gelisimi", "terim turetme",
     ],
     3: [
         "ses bilgisi", "unlu", "unluler", "unsuz", "unsuzler",
@@ -256,10 +267,10 @@ TD_UNIT_KEYWORDS: dict[int, list[str]] = {
         "turkce sesler", "sesli harf", "sessiz harf", "ses olaylari",
         # Düzeltme işareti (^) uzun ünlüyü gösterir; kitap bunu ses yapısı bölümünde tanımlar.
         "düzeltme işareti",
-        # 2025-26 vizesinde ünitesiz kalan "Türkçenin ses özellikleri ... hangisi Türkçedir?"
-        # sorusu (kitabın 3. ünitesi, s. 77-105). "ses özellikleri" tek başına 2026-27
-        # vizesinin dört sorusunu da ünite 3'e çekiyordu; bu tam ifade yalnız o soru tipini eşler.
-        "sözcüklerden hangisi türkçedir",
+        # "Türkçenin ses özellikleri/dizimi ... kökenli sözcük" soruları (kitabın 3. ünitesi,
+        # s. 77-105). Bunlar 4. üniteye düşüyordu çünkü "kok" anahtar kelimesi "kökenli"
+        # içinde eşleşiyordu. İfadeler uzun olduğu için başka sözcüklerde eşleşmez.
+        "ses ozellikleri", "ses dizimi",
     ],
     4: [
         "bicim bilgisi", "ekler", "eklenme", "son eklenme",
@@ -274,7 +285,11 @@ TD_UNIT_KEYWORDS: dict[int, list[str]] = {
         "ekli isim", "yapim eylemi", "isim yapim eki",
         # "ek" tek başına aranmaz: "ekonomi", "ekmek", "etkileşim" gibi sözcüklerin içinde
         # eşleşip soruları bu üniteye çekiyordu; "ekler", "yapim eki", "cekim eki" yeterli.
-        "sozcuk yapisi", "kok", "govde", "yapim",
+        # "kok" de tek başına aranmaz: "kökenli" ve "Köktürkçeden" içinde eşleşip ses bilgisi
+        # ile tarih sorularını bu üniteye çekiyordu (2026-12-11). Aşağıdaki tam ifadeler
+        # yalnız gerçek kök/gövde sorularını eşler.
+        "sozcuk yapisi", "kok degismeden", "kok, daha kucuk", "koku asagidakilerden",
+        "koku digerlerinden", "fiil kok", "sozcugunun koku", "govde", "yapim",
         "cekim", "isim cekimi", "fiil cekimi", "kisim eki",
         "zaman kipi", "emir kipi", "dilek kipi", "haber kipi",
         "gecmis zaman", "simdi zaman", "gelecek zaman",
@@ -348,6 +363,9 @@ TD_UNIT_KEYWORDS: dict[int, list[str]] = {
         "iki nokta", "dilimizde", "koruma", "zenginlestirme",
         "yeni kelimeler", "terim", "bilim dili", "teknik terim",
         "ingilizce etkisi", "globallesme", "dil tasfiyesi",
+        # "Yabancı kökenli sözcüklere her yerde yer verilmesi" tanımı güncel sorunlar konusu;
+        # ses bilgisi sorularının "yabancı kökenli sözcük" ifadesiyle karışmaması için tam yazım.
+        "yabanci kokenli sozcuklere",
         "sadelesme hareketi", "turkce gunu", "dil dernekleri",
         "soyleyis bozuklugu", "anlatim bozuklugu", "yabanci sozcuk",
         "karsi karsiya kaldigi sorun", "kullanim sirasinda",

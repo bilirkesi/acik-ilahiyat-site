@@ -87,14 +87,48 @@ class TestClassifyUnit(unittest.TestCase):
         self.assertIsNone(best)
         self.assertEqual(scores, {})
 
-    def test_stem_weighted_over_options(self) -> None:
-        # Stem'de ünite 1 anahtarı, seçeneklerde ünite 2 anahtarı → stem kazanmalı
-        best, _ = classify_unit(
-            "Lale Devri ıslahatçılarından Katip Çelebi'nin eseri nedir?",
-            options_text="montrö boğazlar sözleşmesi imzalandı",
-            slug="ataturk-ilkeleri-1",
-        )
-        self.assertEqual(best, 1)
+    def test_stem_weighted_over_options(self) -> None:
+        # Stem'de ünite 1 anahtarı, seçeneklerde ünite 2 anahtarı → stem kazanmalı
+        best, _ = classify_unit(
+            "Lale Devri ıslahatçılarından Katip Çelebi'nin eseri nedir?",
+            options_text="montrö boğazlar sözleşmesi imzalandı",
+            slug="ataturk-ilkeleri-1",
+        )
+        self.assertEqual(best, 1)
+
+    def test_sound_features_question_is_unit3(self) -> None:
+        # "kökenli" sözcüğü "kok" anahtar kelimesini eşleyip soruyu 4. üniteye çekmemeli.
+        best, _ = classify_unit(
+            "Türkçenin ses özellikleri dikkate alındığında, aşağıdakilerden hangisi yabancı kökenli bir sözcüktür?",
+            options_text="burun şoför kalem çiçek demir",
+            slug="turk-dili-1",
+        )
+        self.assertEqual(best, 3)
+
+    def test_language_origin_theory_is_unit1(self) -> None:
+        # "ünlem kuramı" / "tek köken kuramı" şıkları dilin doğuşu konusudur.
+        best, _ = classify_unit(
+            "Aşağıdaki kuramlardan hangisi dilin doğuşunu insanın duygularını dile getirmesine bağlar?",
+            options_text="tek köken kuramı ünlem kuramı yansıma kuramı ding-dong kuramı etkileşim kuramı",
+            slug="turk-dili-1",
+        )
+        self.assertEqual(best, 1)
+
+    def test_kokturk_history_question_is_unit2(self) -> None:
+        best, _ = classify_unit(
+            "Türkiye Türkçesinin tarihî gelişimiyle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+            options_text="Doğrudan Köktürkçeden gelişmiştir.",
+            slug="turk-dili-1",
+        )
+        self.assertEqual(best, 2)
+
+    def test_real_root_question_stays_unit4(self) -> None:
+        best, _ = classify_unit(
+            '"Araştırmacılık" sözcüğünün kökü aşağıdakilerden hangisidir?',
+            options_text="araştırma araştır- araştırmacı araştırmacılık",
+            slug="turk-dili-1",
+        )
+        self.assertEqual(best, 4)
 
 
 class TestAnswerKeysAgreeAcrossYears(unittest.TestCase):

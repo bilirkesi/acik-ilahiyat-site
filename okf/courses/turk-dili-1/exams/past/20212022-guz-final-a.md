@@ -10,7 +10,7 @@ term: guz
 question_count: 19
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-10T17:48:18Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-11T08:29:26Z }
 resource: /courses/turk-dili-1/exams/past/20212022-guz-final-a.md
 ---
 
@@ -104,9 +104,9 @@ E) Benzeşme- göçüşme
 
 ## 6. Türkçenin ses özellikleri dikkate alındığında, aşağıdakilerden hangisi Türkçe kökenli bir sözcüktür?
 
-*Ünite:* Biçim Bilgisi
+*Ünite:* Ses Bilgisi
 
-*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
+*İlgili bölümler:* 3. bölüm (Türk Dilinin Ses Yapısı ve Ses Özellikleri)
 
 *Anahtar kelimeler:* Türkçenin, Türkçe
 
@@ -118,7 +118,7 @@ C) Adres
 D) Gazete
 E) Ardıç *
 
-**Çözüm:** Doğru cevap E) Ardıç; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
+**Çözüm:** Doğru cevap E) Ardıç; konu ünitesi Ses Bilgisi; ilgili ders bölümleri 3. bölüm.
 
 ## 7. Aşağıdaki cümlelerin hangisinde altı çizili eylemsi diğerlerinden farklı türdedir?
 
