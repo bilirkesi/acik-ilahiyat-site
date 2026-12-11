@@ -260,3 +260,27 @@ class TestFinalScopeUnits(unittest.TestCase):
                         missing.append(f"{slug}/{exam.get('exam_id')}#{q.get('n')}")
         self.assertEqual(missing[:10], [], f"{len(missing)} final sorusu ünitesiz")
         self.assertGreater(total, 1700, "final kapsamı beklenenden küçük")
+
+
+class TestTurkDiliVizeUnits(unittest.TestCase):
+    """Türk Dili'nin her vize sorusu bir ünite taşır (2026-12-11).
+
+    Vize oturumları `exam` alanını boş bırakır (yalnız final/yaz doldurur), bu yüzden
+    seçim `exam_id` içindeki "-vize" ile yapılır. 2026-12-11'de kalan 3 soru anahtar
+    kelimelerle etiketlendi; bu test yeni bir ünitesiz vize sorusu gelirse durur.
+    """
+
+    def test_every_vize_question_has_a_unit(self) -> None:
+        from coursegraph.past_exams import annotate_questions
+
+        missing = []
+        total = 0
+        for exam in annotate_questions("turk-dili-1"):
+            if "-vize" not in (exam.get("exam_id") or ""):
+                continue
+            for q in exam.get("questions") or []:
+                total += 1
+                if not q.get("unit"):
+                    missing.append(f"{exam.get('exam_id')}#{q.get('n')}")
+        self.assertEqual(missing[:10], [], f"{len(missing)} vize sorusu ünitesiz")
+        self.assertGreater(total, 600, "vize kapsamı beklenenden küçük")

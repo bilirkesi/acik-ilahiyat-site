@@ -216,6 +216,10 @@ TD_UNIT_KEYWORDS: dict[int, list[str]] = {
         # (kitabın 1. ünitesi, s. 11-15): Ural/Altay ve Avrupa dilleri, siyasal-etnik
         # bakımdan dil türleri. Daha kısa terimler ("ural", "avrupa") başka sözcüklerde eşleşir.
         "ural dilleri", "avrupa dilleri", "siyasal ve etnik",
+        # 2023-24 ve 2024-25 vizesindeki "Dil, bir sistemdir." sorusu: "dil bir sistemdir"
+        # anahtar kelimesi aradaki virgül yüzünden eşleşmiyordu. Bu tam ifade yalnız o iki
+        # sorunun doğru şıkkında geçer (kitabın 1. ünitesi).
+        "bir sistemdir",
         # Dillerin yapı bakımından sınıflandırılması ve dilin doğuşu kuramları.
         "bukunklu", "cekimli diller", "bitisken diller", "ilkel insan",
     ],
@@ -252,6 +256,10 @@ TD_UNIT_KEYWORDS: dict[int, list[str]] = {
         "turkce sesler", "sesli harf", "sessiz harf", "ses olaylari",
         # Düzeltme işareti (^) uzun ünlüyü gösterir; kitap bunu ses yapısı bölümünde tanımlar.
         "düzeltme işareti",
+        # 2025-26 vizesinde ünitesiz kalan "Türkçenin ses özellikleri ... hangisi Türkçedir?"
+        # sorusu (kitabın 3. ünitesi, s. 77-105). "ses özellikleri" tek başına 2026-27
+        # vizesinin dört sorusunu da ünite 3'e çekiyordu; bu tam ifade yalnız o soru tipini eşler.
+        "sözcüklerden hangisi türkçedir",
     ],
     4: [
         "bicim bilgisi", "ekler", "eklenme", "son eklenme",
