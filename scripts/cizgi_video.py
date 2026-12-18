@@ -9,7 +9,9 @@ panelin başlangıcı (son panelde sesin süresi) alınır. Panel görseli (yaz�
 üstünde başlık şeridi, altında HTML balonlarının video karşılığı ile 1080x1920
 kareye yerleştirilir; her panel kendi penceresi kadar sürer ve yavaş bir
 yakınlaşma (Ken Burns) alır. Ses `site/audio/<slug>/cizgi-u<ünite>-s<şerit>.mp3`
-dosyasından aynen geçer, böylece video sayfadaki okumayla saniye saniye eşleşir.
+dosyasından geçer: içerik, hız ve senkron değişmez, yalnızca 24 kHz → 48 kHz
+yeniden örneklenir (bazı oynatıcılar 24 kHz sesli MP4'ü yanlış perdede çalar),
+böylece video sayfadaki okumayla saniye saniye eşleşir.
 
 Google Flow katmanı isteğe bağlıdır ve bu betiğin dışındadır: Flow'un birinci
 taraf API'si yok, klipler tarayıcıda üretilir. Panel başına istem listesi
@@ -47,7 +49,22 @@ INK = (29, 36, 51)
 GOLD = (134, 103, 43)
 BG_TINT = (27, 31, 41)
 
-FONT_DIR = Path("/usr/share/fonts/truetype/dejavu")
+def font_dir() -> Path:
+    """CIZGI_FONT_DIR, yoksa yerel `assets/fonts/dejavu`, yoksa Linux yolu.
+
+    Betik DejaVu ile yazıldı; sahibin Windows makinesinde o dizin yok. Yerel
+    klasör git-ignored'dır (`/assets/`), yani makinede kalır, repoya girmez.
+    """
+    env = os.environ.get("CIZGI_FONT_DIR")
+    if env:
+        return Path(env)
+    local = ROOT / "assets" / "fonts" / "dejavu"
+    if (local / "DejaVuSans.ttf").exists():
+        return local
+    return Path("/usr/share/fonts/truetype/dejavu")
+
+
+FONT_DIR = font_dir()
 SANS = FONT_DIR / "DejaVuSans.ttf"
 SANS_B = FONT_DIR / "DejaVuSans-Bold.ttf"
 SERIF_B = FONT_DIR / "DejaVuSerif-Bold.ttf"
@@ -284,8 +301,12 @@ def build_strip(course: str, slug: str, unit: dict, strip: dict, out_dir: Path, 
             segs.append(seg)
         lst = tmp / "list.txt"
         lst.write_text("".join(f"file '{s}'\n" for s in segs), encoding="utf-8")
+        # Kaynak MP3 24 kHz (Gemini TTS); bazı oynatıcılar 24 kHz sesli MP4'ü
+        # yanlış hız/perdede çalar. 48 kHz'e yeniden örneklemek şeffaftır ve
+        # o sorunu ortadan kaldırır (ses içeriği, hızı ve senkronu değişmez).
         ffmpeg("-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-i", str(audio),
-               "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k",
+               "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac",
+               "-b:a", "160k", "-ar", "48000",
                "-shortest", "-movflags", "+faststart", str(out))
     return out
 
