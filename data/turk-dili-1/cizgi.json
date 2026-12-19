@@ -1160,7 +1160,19 @@
        "sayfa": "128",
        "cikmis": "2022-2023 yaz okulu"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/turk-dili-1/cizgi-u5-s1.mp3",
+      "sure": 66.5,
+      "paneller": [
+       0.0,
+       13.35,
+       25.7,
+       39.21,
+       51.24
+      ],
+      "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
+     }
     },
     {
      "id": 2,
@@ -1305,7 +1317,20 @@
        "sayfa": "138-141, 147",
        "cikmis": "2025-2026 güz finali"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/turk-dili-1/cizgi-u5-s2.mp3",
+      "sure": 78.8,
+      "paneller": [
+       0.0,
+       12.35,
+       24.62,
+       36.73,
+       49.92,
+       62.91
+      ],
+      "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
+     }
     },
     {
      "id": 3,
@@ -1450,7 +1475,20 @@
        "sayfa": "138-141, 147",
        "cikmis": "2023-2024 güz finali"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/turk-dili-1/cizgi-u5-s3.mp3",
+      "sure": 81.4,
+      "paneller": [
+       0.0,
+       13.59,
+       26.46,
+       39.77,
+       54.44,
+       67.27
+      ],
+      "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
+     }
     },
     {
      "id": 4,
@@ -1595,7 +1633,20 @@
        "sayfa": "144, 146-148",
        "cikmis": "2025-2026 güz finali"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/turk-dili-1/cizgi-u5-s4.mp3",
+      "sure": 70.0,
+      "paneller": [
+       0.0,
+       12.47,
+       21.14,
+       32.85,
+       41.96,
+       56.31
+      ],
+      "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
+     }
     },
     {
      "id": 5,
@@ -1740,7 +1791,20 @@
        "sayfa": "150",
        "cikmis": "2020-2021 yaz okulu"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/turk-dili-1/cizgi-u5-s5.mp3",
+      "sure": 75.5,
+      "paneller": [
+       0.0,
+       11.07,
+       24.7,
+       38.77,
+       51.64,
+       62.87
+      ],
+      "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
+     }
     },
     {
      "id": 6,
@@ -1869,7 +1933,19 @@
        "sayfa": "143-150",
        "cikmis": "2023-2024 güz finali"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/turk-dili-1/cizgi-u5-s6.mp3",
+      "sure": 60.9,
+      "paneller": [
+       0.0,
+       13.59,
+       23.5,
+       34.21,
+       45.36
+      ],
+      "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
+     }
     }
    ],
    "harita": {
