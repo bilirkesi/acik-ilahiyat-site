@@ -119,3 +119,58 @@ class TestForecastSnapshots(unittest.TestCase):
     def test_a_missing_folder_is_empty(self) -> None:
         self.assertEqual(build_mod.forecast_snapshots(self.tmp / "yok"), {})
 
+
+
+class TestContentVersion(unittest.TestCase):
+    """content_version(): the release stamp comes from content, not the clock, so a deploy that
+    changes nothing does not make every phone re-download the shell and reload its open tab."""
+
+    def setUp(self) -> None:
+        self.tmp = Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, self.tmp)
+        for name in ("app.js", "data.js", "coursegraph.js", "chat.js"):
+            (self.tmp / name).write_text(f"window.{name.split('.')[0]} = 1;\n", encoding="utf-8")
+        (self.tmp / "index.html").write_text("<p>{{V}}</p>", encoding="utf-8")
+
+    def version(self, page: str = "<p>{{V}}</p>") -> str:
+        return build_mod.content_version(self.tmp, page)
+
+    def test_same_content_gives_the_same_stamp(self) -> None:
+        self.assertEqual(self.version(), self.version())
+
+    def test_the_stamp_is_a_number(self) -> None:
+        """verify_site.py requires pu-version to be digits."""
+        self.assertTrue(self.version().isdigit())
+
+    def test_a_shell_file_change_moves_the_stamp(self) -> None:
+        before = self.version()
+        (self.tmp / "coursegraph.js").write_text("window.coursegraph = 2;\n", encoding="utf-8")
+        self.assertNotEqual(before, self.version())
+
+    def test_a_lazy_bundle_outside_the_shell_moves_the_stamp(self) -> None:
+        """chat.js is loaded with ?v=<stamp>; a new corpus must not hide behind the old stamp."""
+        before = self.version()
+        (self.tmp / "chat.js").write_text("window.chat = 2;\n", encoding="utf-8")
+        self.assertNotEqual(before, self.version())
+
+    def test_a_page_change_moves_the_stamp(self) -> None:
+        self.assertNotEqual(self.version(), self.version("<p>{{V}} yeni</p>"))
+
+    def test_the_written_index_html_does_not_feed_back(self) -> None:
+        """index.html carries the stamp; only the unstamped template may enter the digest."""
+        before = self.version()
+        (self.tmp / "index.html").write_text("<p>12345</p>", encoding="utf-8")
+        self.assertEqual(before, self.version())
+
+    def test_the_build_no_longer_reads_the_clock_for_the_stamp(self) -> None:
+        src = (ROOT / "generator" / "scripts" / "build.py").read_text(encoding="utf-8")
+        self.assertNotIn("int(time.time())", src)
+
+
+class TestCourseGraphBundleIsStable(unittest.TestCase):
+    """coursegraph.js is 6 MB and in the shell: a timestamp inside it would change its bytes on
+    every deploy even when the graph is the same."""
+
+    def test_the_site_export_carries_no_wall_clock(self) -> None:
+        src = (ROOT / "coursegraph" / "site_export.py").read_text(encoding="utf-8")
+        self.assertNotIn("datetime.now", src)

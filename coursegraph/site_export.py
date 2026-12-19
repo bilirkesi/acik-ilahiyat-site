@@ -7,12 +7,11 @@
 from __future__ import annotations
 
 import json
-from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import quote
 
 from .graph import CourseGraph
-from .indexer import fold, tokenize
+from .indexer import fold, inputs_sha, tokenize
 from .past_exams import COURSE_UNIT_CONFIGS, unit_to_chapters
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -184,7 +183,9 @@ def build_site_cg(g: CourseGraph | None = None) -> dict:
     # phrase keys: client araması için
     return {
         "v": 1,
-        "generated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        # Saat değil girdi özeti: içerik aynıysa coursegraph.js baytı da aynı kalır, her yayında
+        # telefonlar 6 MB'ı yeniden indirmez (sw.js dosyayı içerik özetiyle izler).
+        "inputs": inputs_sha(),
         "items": items,
         "edges": edges,
     }
