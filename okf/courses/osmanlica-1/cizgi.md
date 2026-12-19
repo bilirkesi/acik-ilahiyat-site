@@ -3,7 +3,7 @@ type: Guide
 title: Osmanlı Türkçesi I çizgi roman senaryoları
 course: osmanlica-1
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T22:36:13Z }
 ---
 
 # Osmanlı Türkçesi I çizgi roman senaryoları
@@ -67,4 +67,98 @@ Kitap s. 7, 13.
 
 1. Aşağıdakilerden hangisi med işaretinin doğru tanımıdır? Cevap: Elif harfinin üzerine konarak uzun â okutur. (s. 5)
 2. Aşağıdaki kelimelerden hangisinin Arap harfleriyle yazımında şedde kullanılır? Cevap: Mekke (s. 6)
+
+## Ünite 8: Beş Çeşmeli Su Yolu: Mezîdünfih Masdarlar (I)
+
+Kitap s. 141-153. Beş Çeşmeli Su Yolu: tepede bir maksem (su taksim binası) ve yalın kaynak havuzu (mücerred masdar). Havuzdan beş kanal, her kanalın ağzında bir kapı (bâb) ve sonunda bir çeşme var; su kapıdan geçince harf ve anlam kazanır. Sıra kitabın sırasıdır: önünde ve ortasında sütun olan çeşme (if'âl: hemze + elif, geçişli), sıbyan mektebinin uzun lüleli çeşmesi (tef'îl: te + uzun î, öğreten), ikiz lüleli ayna yalaklı çeşme (tefa''ül: şedde, dönüşlü), karşılıklı iki lüleli çeşme (tefâ'ül: te + elif, işteş ve yapmacık), çarşı meydanındaki şadırvan (müfâ'ale: mim + elif + e, karşılıklı). Her çeşmede fâ'il esreli (i), mef'ûl üstünlüdür (a).
+
+### Şerit 1: Maksem: masdar, bâb ve mezîdünfih
+
+Kitap s. 141.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Masdar 'kaynak' demektir. Bu havuz mücerred, yani yalın masdar: üç aslî harfli, katıksız su. Defne: Peki bu beş kapı? Su kapılardan geçince değişiyor mu? | Ünite 8 = Mezîdünfih Masdarlar (I). Havuz = mücerred (yalın) masdar; kanallara açılan kapılar = bâblar. Mezîdünfih 'artırılmış' demektir: kapıdan geçen suya harf katılır. | 141 |
+| 2 | Nuri: Arapçada asıl masdar, fiilin geçmiş zaman üçüncü teklik hâlidir: ketebe كتب, 'yazdı'. Yalnızca üç harf. Defne: Osmanlıcada ise çekimli hâli değil, kitâbet كتابت, 'yazmak' kullanılır. | Üç testi = üç aslî harf. Çekimli hâli üç harfse mücerred; gövdesinde zâid (ekleme) harf varsa mezîdünfih. Osmanlı Türkçesinde Arapça fiiller çekimli kullanılmaz; isim-fiil hâli masdar olur. | 141 |
+| 3 | Nuri: Mücerred masdardan belirli yapılarla mezîdünfih elde edilir. Bu yapıların adı bâbdır; bâb 'kapı' demektir. Defne: Her kapı suya ayrı bir tat veriyor: geçişlilik, dönüşlülük, işteşlik... | SINAVDA: 'Bu yapılara ------- adı verilir' boşluğu = bâb. Tuzak şıklar: fâ'il, lâzım (geçişsiz), müte'addî (geçişli), cem'. | 141 |
+| 4 | Nuri: Osmanlı Türkçesinde dokuz mezîdünfih bâbı kullanılır. Bu ünitede ilk beşi var: if'âl, tef'îl, tefa''ül, tefâ'ül, müfâ'ale. Defne: İnfi'âl, ifti'âl, if'ilâl ve istif'âl de öbür tepeye kalıyor. | Dokuz kanal, beşi burada: İf'âl - Tef'îl - Tefa''ül - Tefâ'ül - Müfâ'ale. Kalan dördü (infi'âl, ifti'âl, if'ilâl, istif'âl) sonraki üniteye. | 141 |
+| 5 | Nuri: Mücerred masdarlar semâîdir, işitilerek öğrenilir. Mezîdünfihler kıyâsîdir ama her kelime her kapıdan geçmez. Defne: Harb, müfâ'aleden geçip muhârebe olur; tehârüb diye kullanırsam yanlış olur. Hangi kapıdan geçtiğini lügat söyler. | Mücerred = semâî (işitilir), mezîdünfih = kıyâsî (bâbın anlamından tahmin edilir) ama genel değil: harb → muhârebe (müfâ'ale), tehârüb değil. | 141 |
+
+1. “Sülâsî mezîdünfih masdarlar, sülâsî mücerred masdarlardan belirli yapılarla elde edilirler. Bu yapılara ------- adı verilir.” Boşluğa hangisi gelmelidir? Cevap: bâb (s. 141)
+2. Aşağıdaki kelimelerden hangisi mezîdünfih masdar değildir? Cevap: belâgat بلاغت (s. 141-153)
+
+### Şerit 2: Birinci çeşme: İf'âl (geçişli yapan)
+
+Kitap s. 141-143.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: İf'âl افعال: ilk aslî harften önce hemze, ikinci aslî harften sonra elif eklenir. Defne: Su kovayı dışarı itti! Hurûc خروج 'çıkma' iken ihrâc اخراج 'dışarı çıkarma' oldu. | Önde sütun = başa hemze/elif; ortada sütun = ikinci harften sonra elif. İf'âl çoğunlukla geçişlilik (müte'addî) katar: geçişsiz masdar ettirgen olur (hurûc → ihrâc, kanâat → iknâ'). | 141 |
+| 2 | Nuri: Zaten geçişli olanlar bu kapıdan geçince bir kat daha geçişli olur: ilm 'bilmek' → i'lâm اعلام 'bildirmek'. Defne: Şurb 'içmek' → işrâb 'içirmek'; sem' 'işitmek' → ismâ' 'işittirmek'. | İf'âl ikinci işlevi: geçişliyi bir kat daha geçişli yapar (ilm → i'lâm, fehm → ifhâm, şurb → işrâb). Az sayıda geçişsizi de vardır: ikdâm, imkân. | 141 |
+| 3 | Nuri: Başında hemze ya da vav olan kök bu kapıda ye'ye döner: vücûd وجود → îcâd ايجاد, elem → îlâm. Defne: Ortasında vav ya da ye olan ise onu düşürür ve sonuna te alır: avdet → i'âde اعاده, kıyâm → ikāme اقامه. | İ'lâl (düzensizlik): baştaki vav/hemze → ye (îcâd, îkāz); ortadaki vav/ye düşer, vezin ifâle olur (i'âde, icâbet, ikāme). Nâkıs kökte if'â: hayy → ihyâ احيا, bakī → ibkā. | 142 |
+| 4 | Defne: İkrâm eden kişiye ne diyoruz? İsm-i fâ'il... Nuri: Müf'il مفعل: başa ötreli mim, ikinci harf esreli. İkrâm → mükrim مكرم, ihzâr → muhzır, ifrât → müfrit. | İf'âl ism-i fâ'il = müf'il (esreli 'i'): mükrim 'ağırlayan', muhzır 'hazır eden', muhric, müfrit. İ'lâlde: mûcib, mümidd, müdîr, mümzî. | 142-143 |
+| 5 | Nuri: İsm-i mef'ûl müf'al مفعل: ikinci harf üstünlü. İnkâr → münker منكر 'inkâr edilmiş', ihkâm → muhkem 'sağlamlaştırılmış'. Defne: İ'lâlde de mukarr مقر, müşâr مشار, mülgā ملغى. Hepsi bu çeşmeden. | İf'âl ism-i mef'ûl = müf'al (üstünlü 'a'): münker, muhkem, mülhak, mücber, mülhem; i'lâlde mûcer, mukarr, müşâr, mülgā. SINAVDA tuzak: mürekkeb if'âl değil, tef'îl (terkîb) mef'ûlüdür! | 143 |
+
+1. Aşağıdakilerden hangisi if'âl bâbında bir kelimenin ism-i mef'ûlü değildir? Cevap: mürekkeb (s. 143)
+2. İkāme (اقامه) kelimesi hangi mezîdünfih bâbının i'lâlli şeklidir? Cevap: if'âl (s. 142)
+
+### Şerit 3: İkinci çeşme: Tef'îl (öğreten kapı)
+
+Kitap s. 145-146.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Tef'îl تفعيل: başa te, ikinci aslî harften sonra uzun î veren ye eklenir. Bu mektep onun evi. Defne: Ta'lîm تعليم 'öğretmek', tedrîs تدريس 'ders vermek'... Hepsi bu kapıdan! | Başa te + uzun î = tef'îl (uzun lüle = uzun î). Osmanlıcada en sık kullanılan bâblardan biri. Geçişsizi geçişli yapar: bülûğ → teblîğ, kizb → tekzîb, cedîd → tecdîd. | 145 |
+| 2 | Nuri: Tef'îl'in işlevleri: geçişli yapar, geçişliyi bir kat artırır (ilm → ta'lîm), saymak anlamı verir: ayb → ta'yîb 'ayıp saymak'. Defne: Sayılara da geçer: vahdet → tevhîd 'birlemek', selâse → teslîs 'üçlemek'. Tesbîh 'Sübhânallah demek', tekbîr 'Allahu ekber demek'. | Tef'îl'in beş anlamı: 1) geçişsiz → geçişli 2) geçişliliği artırır 3) saymak/kabul etmek (ta'yîb, tasvîb, techîl) 4) sayıya geçişlilik (tevhîd, tesniye, teslîs) 5) kalıp cümle (tesbîh, tehlîl, tekbîr). | 145 |
+| 3 | Defne: Tekrâr, tezkire, tecribe de bu kapıdan mı? Nuri: Evet: tef'âl veznî tezkâr, tekrâr; tef'ile veznî tezkire, tabsıra, tekmile, tecribe. | Tef'îl'in yan vezinleri: tef'âl/tif'âl (tezkâr, tekrâr, timsâl) ve tef'ile (tezkire, tabsıra, tekmile, tecribe). İ'lâl: tahtı'e, tebri'e; tesviye, tasfiye. | 145-146 |
+| 4 | Defne: Ders veren kişi? Nuri: İsm-i fâ'il mufa''il مفعّل: başa ötreli mim, ikinci harf şeddeli ve esreli. Tedrîs → müderris مدرس, ta'lîm → mu'allim معلم, tasdîk → musaddık. | Tef'îl ism-i fâ'il = mufa''il (şedde + esre): müderris, mu'allim, müdakkık, musaddık; nâkısta mürebbî, mukavvî. SINAVDA tedrîs → müderris; tuzak şıklar müderres (mef'ûl), medrese, tedrîsât, mütederres. | 146 |
+| 5 | Nuri: İsm-i mef'ûl müfa''al مفعّل: şedde ama üstünlü. Tekrîm → mükerrem مكرم 'ikram olunmuş', terkîb → mürekkeb 'karışmış'. Defne: Teslîs → müselles 'üçgen'! Nâkısta müsemmâ, müberrâ. | Tef'îl ism-i mef'ûl = müfa''al (şedde + üstün): mükerrem, mürekkeb, müselles, müşerref; nâkısta müberrâ, müsemmâ, mutarrâ. Fâ'il 'i' (müderris), mef'ûl 'a' (müderres). | 146 |
+
+1. Tedrîs (تدريس) masdarının ism-i fâ'ili aşağıdakilerden hangisidir? Cevap: müderris (s. 146)
+2. Tekrîm (تكريم) masdarının ism-i mef'ûlü aşağıdakilerden hangisidir? Cevap: mükerrem (s. 146)
+
+### Şerit 4: Üçüncü çeşme: Tefa''ül (kendine dönen)
+
+Kitap s. 148.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Tefa''ül تفعّل: baştaki te eklemedir, ikinci aslî harf ikizleşir, şedde ile gösterilir. Defne: İkiz musluk şedde, ayna gibi yalak da dönüşlülük demek! | İkiz lüle = şeddeli ikinci harf; ayna yalak = dönüşlü. Tefa''ül geçişsiz mücerred ya da tef'îl'deki kelimeyi dönüşlü yapar. | 148 |
+| 2 | Nuri: Tahmîl تحميل 'yüklemek' tef'îl'dir. Tefa''ülde tahammül تحمّل 'yüklenmek' olur: yük kendine döner. Defne: Teksîr 'çoğaltmak' → tekessür 'çoğalmak'; temlîk → temellük 'mülk edinmek'. | Tef'îl → tefa''ül: tahmîl → tahammül, teksîr → tekessür, temlîk → temellük; şükr → teşekkür, kelâm → tekellüm. SINAVDA 'tahammül'ün tuzakları: tamahhül, hâmil, hamele, timsâl. | 148 |
+| 3 | Defne: Bu yiğitlik gerçek değil... Nuri: İşte tefa''ülde yapmacıklık: şecâ'at 'yiğitlik' → teşeccü' تشجّع 'sahte kahramanlık göstermek'. | Tefa''ülün bir anlamı da yapmacıklık: teşeccü' (sahte kahramanlık). İ'lâl: nâkıs ve mehmûzü'l-lâmda tefa''î: teşeffî 'şifa bulma', tecezzî 'parçalanma'. | 148 |
+| 4 | Nuri: İsm-i fâ'il mütefa''il متفعّل: ta'ahhüd → müte'ahhid 'taahhüd eden', tekebbür → mütekebbir 'kibirli'. Defne: Ta'addüd → müte'addid, tahassul → mütehassıl. Nâkısta müte'allî, mütevellî 'vakıf idarecisi'. | Tefa''ül ism-i fâ'il = mütefa''il (müte- + şedde + esre): müte'ahhid, mütekebbir, müte'addid, mütehassıl, müte'arrız; nâkısta müte'allî, mütevellî. Mütekebbir tefâ'ül değil, tefa''üldür! | 148 |
+| 5 | Nuri: İsm-i mef'ûl mütefa''al متفعّل: teşebbüs → müteşebbes 'teşebbüs olunan', tecessüs → mütecesses 'gizlice araştırılan'. Defne: Dönüşlü bâb olduğu için mef'ûlü az kullanılır. Teveffî → müteveffâ 'vefat etmiş'. | Tefa''ül ism-i mef'ûl = mütefa''al (üstün): müteşebbes, mütecesses, müteredded, müte'acceb, müteveffâ. SINAVDA 'tefa''ül ism-i mef'ûlü' = müteşebbes; mütehassıl fâ'il, müşerref ve müdakkık tef'îl, mükrim if'âl. | 148 |
+
+1. Haml (حمل, yüklemek) kökünden tefa''ül bâbında türeyen ve 'yüklenmek' anlamına gelen kelime hangisidir? Cevap: tahammül (s. 148)
+2. Aşağıdaki kelimelerden hangisi tefa''ül bâbının ism-i mef'ûl kalıbında türetilmiştir? Cevap: müteşebbes (s. 148)
+
+### Şerit 5: Dördüncü çeşme: Tefâ'ül (birlikte ve yapmacık)
+
+Kitap s. 150-151.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Tefâ'ül تفاعل: ilk aslî harften önce te, sonra elif eklenir; ikinci aslî harf ötrelidir. Defne: Genellikle iki ya da daha çok kişi arasında işteşlik: avn 'yardım' → te'âvün تعاون 'yardımlaşmak'. | Karşılıklı iki lüle = işteşlik. Tefâ'ül: te + ilk harften sonra elif. Te'âvün, tebâ'ud 'uzaklaşmak', tenâzur 'bakışmak'. | 150 |
+| 2 | Defne: Biliyor ama bilmezden geliyor... Nuri: Tefâ'ülde yapmacıklık: cehâlet → tecâhül تجاهل 'bilmezlikten gelme', gaflet → tegāfül 'kasten gafil görünme'. | Tefâ'ülün ikinci anlamı yapmacıklık/sahtelik: tecâhül, tegāfül, teşâ'ur 'şairlik taslamak'. Tefa''ülde de yapmacıklık vardı (teşeccü'); işteşlik ise tefâ'ülün asıl farkı. | 150 |
+| 3 | Nuri: Bazen fiilin birbiri ardınca ya da derece derece olduğunu anlatır: ziyâde → tezâyüd 'yavaş yavaş artma', kemâl → tekâmül 'derece derece olgunlaşma'. Defne: Redif → terâdüf 'birbiri ardınca gitmek'. Müzâafta tezâdd, temâss; nâkısta tedâvî, tenâhî. | Tefâ'ül: birbiri ardınca / derece derece (terâdüf, tezâyüd, tekâmül). İ'lâl: müzâafta tefâ'' (tezâdd, temâss), nâkısta tefâ'î (tedâvî, tenâhî). | 150 |
+| 4 | Nuri: İsm-i fâ'il mütefâ'il متفاعل: tekâmül → mütekâmil, tecâhül → mütecâhil, temâyül → mütemâyil, tenâkus → mütenâkıs. Defne: Mütekebbir burada yok; o bir önceki çeşmenin, tefa''ülün fâ'ili. | Tefâ'ül ism-i fâ'il = mütefâ'il (müte- + elif): mütekâmil, mütecâhil, mütemâyil, mütenâkıs; müzâafta mütezâdd, mütehâbb; nâkısta mütedâvî, mütebâkī, mütesâvî. SINAVDA 'tefâ'ül fâ'ili değildir' = mütekebbir (elifsiz, şeddeli: tefa''ül). | 150-151 |
+| 5 | Nuri: İsm-i mef'ûl mütefâ'al متفاعل, az kullanılır: te'ârüf → müte'âref 'meşhur', tedâvül → mütedâvel 'elden ele dolaşan'. Defne: Fâ'il esreli, mef'ûl üstünlü. Mütedâvil değil, mütedâvel! | Tefâ'ül ism-i mef'ûl = mütefâ'al: müte'âref, mütedâvel (elden ele dolaşan tas). Kural her bâbta aynı: fâ'ilde ikinci harf esreli (i), mef'ûlde üstünlü (a). | 151 |
+
+1. Aşağıdakilerden hangisi tefâ'ül bâbının ism-i fâ'ili değildir? Cevap: mütekebbir (s. 148, 150-151)
+2. Tecâhül (تجاهل) kelimesinde tefâ'ül bâbı kelimeye hangi anlamı katmıştır? Cevap: yapmacıklık, bilmezlikten gelme (s. 150)
+
+### Şerit 6: Beşinci çeşme: Müfâ'ale (karşılıklı pazar)
+
+Kitap s. 152-153.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Müfâ'ale مفاعله: baştaki mim, ilk aslî harften sonraki elif ve sondaki te eklemedir. Defne: Ta bazen he yazılıp -e, -a okunur, bazen açık te olur: muhârebe, mu'âvenet. | Müfâ'ale: mim + elif + sonda e/et. İşin iki ya da daha çok kişi arasında karşılıklı yapıldığını anlatır: işteşlik (müşâreket). Bir başka işlevi kelimeyi geçişsiz yapmak. | 152 |
+| 2 | Nuri: Harb → muhârebe محاربه 'savaşma', avn → mu'âvenet 'yardımlaşma', terk → mütâreke 'karşılıklı terk etme', şirket → müşâreket 'ortaklaşma'. Defne: Hepsi iki taraflı! Ama tahammül tek kişilik: o, ayna yalaklı tefa''ül çeşmesindendi. | Müfâ'ale işteşlik örnekleri: muhârebe, mu'âvenet, mütâreke, müşâreket. SINAVDA 'işteşlik anlamı yoktur' = tahammül (tefa''ül, dönüşlü). Nâkısta müfâ'ât: mücâzât, müsâvât, mükâfât. | 152 |
+| 3 | Nuri: İsm-i fâ'il müfâ'il مفاعل: ikinci harf esreli, sondaki te atılır. Muhâfaza → muhâfız محافظ, muhâbere → muhâbir. Defne: Mübâdele → mübâdil 'değiştirilen', mukābele → mukābil 'karşılık olan'. | Müfâ'ale ism-i fâ'il = müfâ'il: muhâfız (koruyan), muhâbir, mübâdil, mukābil. Nâkısta münâfî, münâdî; müzâafta müzâdd, mümâss. SINAVDA muhâfaza → muhâfız; tuzaklar mütehâfız, muhaffaz, muhfiz. | 152 |
+| 4 | Nuri: İsm-i mef'ûl müfâ'al مفاعل: ikinci harf üstünlü. Muhâtabe → muhâtab مخاطب 'kendisine hitap edilen'. Şu an muhâtab sensin. Defne: Müşâhede → müşâhed 'görülen', mübâreke → mübârek 'bereketlenmiş'. | Müfâ'ale ism-i mef'ûl = müfâ'al: muhâtab, müşâhed, mübârek. Müzâafta mef'ûl de fâ'il gibi müfâ'' olur. Yine fâ'il 'i' (muhâfız), mef'ûl 'a' (muhâtab). | 152-153 |
+| 5 | Defne: Sütun: if'âl, geçişli. Mektep: tef'îl. Ayna: tefa''ül, dönüşlü. Karşılıklı lüle: tefâ'ül. Çarşı: müfâ'ale, işteş. Nuri: Fâ'il hep esreli, mef'ûl hep üstünlü: mükrim-münker, müderris-mükerrem, mütekebbir-müteşebbes, mütekâmil-mütedâvel, muhâfız-muhâtab. | Beş çeşme özeti: if'âl (geçişli) mükrim/münker; tef'îl (geçişli) müderris/mükerrem; tefa''ül (dönüşlü, yapmacık) mütekebbir/müteşebbes; tefâ'ül (işteş, yapmacık) mütekâmil/mütedâvel; müfâ'ale (işteş) muhâfız/muhâtab. | 141-153 |
+
+1. Müfâ'ale bâbının ism-i fâ'il vezninde türetilip “değiştirilen” anlamına gelen kelime aşağıdakilerden hangisidir? Cevap: mübâdil (s. 152)
+2. Aşağıdaki kelimelerin hangisinde işteşlik anlamı yoktur? Cevap: tahammül (s. 148, 152)
 
