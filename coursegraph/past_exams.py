@@ -534,12 +534,11 @@ OSM_UNIT_KEYWORDS: dict[int, list[str]] = {
     # 6-8: Arapça kelimenin yapısı, aksam-ı seb'a ve mezidünfih bablar. Soru gövdeleri çoğu
     # zaman görsel kaldığı için bu terimler şıklarda da aranır (classify_unit şıkları 1x sayar).
     6: ["cem'-i mükesser", "cem-i mükesser", "mükesser", "tesniye", "müennes", "müzekker",
-        "sülasi", "rubai", "mehmuz", "muzaaf", "mu'tel", "mutel", "evzan"],
+        "sülasi", "rubai", "mehmuz", "muzaaf", "mu'tel", "mutel", "evzan", "zaid harf", "zâid harf"],
     7: ["aksam-ı seb", "aksâm-ı seb", "mücerred", "ism-i fa", "ism-i fâ", "ism-i mef",
         "mec'ûl", "mec'ul", "sâlim", "salim"],
     8: ["mezidünfih", "mezîdünfih", "if'âl", "if'al", "if‘âl", "tef'îl", "tef'il",
-        "müfâale", "tefâul", "infiâl", "iftiâl", "istif'âl", "fa'lele", "fa’lele",
-        "zaid harf", "zâid harf"],
+        "müfâale", "tefâul", "infiâl", "iftiâl", "istif'âl", "fa'lele", "fa’lele"],
 }
 
 # slug -> konfigürasyon
