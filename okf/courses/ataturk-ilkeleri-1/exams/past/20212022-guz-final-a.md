@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T21:52:40Z }
 resource: /courses/ataturk-ilkeleri-1/exams/past/20212022-guz-final-a.md
 ---
 
@@ -18,13 +18,13 @@ resource: /courses/ataturk-ilkeleri-1/exams/past/20212022-guz-final-a.md
 
 Ders: Atatürk İlkeleri ve İnkılap Tarihi · AÖF. 20 soru. Cevap anahtarı var (PDF son sayfa).
 
-## 1. Dönem Sonu Sınavı Aşağıdakilerden hangisi Trablusgarp ve Bingazi'de İtalyanlara karşı yürütülen mücadelenin örgütlenmesinde yer alan kişilerden biri değildir?
+## 1. Aşağıdakilerden hangisi Trablusgarp ve Bingazi'de İtalyanlara karşı yürütülen mücadelenin örgütlenmesinde yer alan kişilerden biri değildir?
 
 *Ünite:* İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar
 
 *İlgili bölümler:* 2. bölüm (İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar)
 
-*Anahtar kelimeler:* Dönem Sonu Sınavı Aşağıdakilerden, Trablusgarp, Bingazi'de
+*Anahtar kelimeler:* Trablusgarp, Bingazi'de
 
 **Cevap anahtarı:** E) Şehzade Faruk
 
@@ -126,13 +126,13 @@ E) Dumlupınar Muharebesi
 
 **Çözüm:** Doğru cevap A) Sakarya Meydan Muharebesi; konu ünitesi Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler; ilgili ders bölümleri 5. bölüm.
 
-## 7. 2022 GÜZ DÖNEM SONU - A Dönem Sonu Sınavı Mustafa Kemal Paşa “Siyasal ve askerî zaferler ne kadar büyük olurlarsa olsunlar, ekonomik zaferlerle taçlandırılmazlarsa, meydana gelen zaferler kalıcı olmaz, kısa zamanda söner.” sözünü aşağıdakilerin hangisinde dile getirmiştir?
+## 7. Mustafa Kemal Paşa “Siyasal ve askerî zaferler ne kadar büyük olurlarsa olsunlar, ekonomik zaferlerle taçlandırılmazlarsa, meydana gelen zaferler kalıcı olmaz, kısa zamanda söner.” sözünü aşağıdakilerin hangisinde dile getirmiştir?
 
 *Ünite:* Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler
 
 *İlgili bölümler:* 5. bölüm (Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler)
 
-*Anahtar kelimeler:* GÜZ DÖNEM SONU, Dönem Sonu Sınavı Mustafa Kemal Paşa, Siyasal
+*Anahtar kelimeler:* Mustafa Kemal Paşa, Siyasal
 
 **Cevap anahtarı:** B) Türkiye (İzmir) İktisat Kongresi’nde
 
@@ -252,13 +252,13 @@ E) İkili eğitim anlaşmasının yapılması
 
 **Çözüm:** Doğru cevap C) Chester Projesi’nin onaylanması; konu ünitesi Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi; ilgili ders bölümleri 6. bölüm.
 
-## 14. 2022 GÜZ DÖNEM SONU - A Dönem Sonu Sınavı Lozan Barış Konferansı'nda çözülemeyen Musul meselesinin çözümü için bir araya gelen Türk ve İngiliz heyetleri arasında yapılan görüşme aşağıdakilerden hangisidir?
+## 14. Lozan Barış Konferansı'nda çözülemeyen Musul meselesinin çözümü için bir araya gelen Türk ve İngiliz heyetleri arasında yapılan görüşme aşağıdakilerden hangisidir?
 
 *Ünite:* Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi
 
 *İlgili bölümler:* 6. bölüm (Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi)
 
-*Anahtar kelimeler:* GÜZ DÖNEM SONU, Dönem Sonu Sınavı Lozan Barış Konferansı'nda, Musul, Türk
+*Anahtar kelimeler:* Lozan Barış Konferansı'nda, Musul, Türk
 
 **Cevap anahtarı:** E) Haliç Konferansı
 

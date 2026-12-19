@@ -10,7 +10,7 @@ term: guz
 question_count: 19
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-11T11:30:26Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T21:52:40Z }
 resource: /courses/turk-dili-1/exams/past/20212022-guz-final-b.md
 ---
 
@@ -18,13 +18,11 @@ resource: /courses/turk-dili-1/exams/past/20212022-guz-final-b.md
 
 Ders: Türk Dili · AÖF. 19 soru. Cevap anahtarı var (PDF son sayfa).
 
-## 1. TÜRK DİLİ-I B Aşağıdakilerin hangisinde bükünlü (çekimli) diller birlikte ve doğru verilmiştir?
+## 1. Aşağıdakilerin hangisinde bükünlü (çekimli) diller birlikte ve doğru verilmiştir?
 
 *Ünite:* Dil ve Kültür
 
 *İlgili bölümler:* 1. bölüm (Dil, Kültür ve Dünya Dilleri)
-
-*Anahtar kelimeler:* TÜRK DİLİ-I
 
 **Cevap anahtarı:** A) Yunanca-Latince-Arapça
 
@@ -188,13 +186,13 @@ E) Cümle dışı öge
 
 **Çözüm:** Doğru cevap D) Dolaylı tümleç; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
 
-## 11. 2022 GÜZ DÖNEM SONU - B Dönem Sonu Sınavı Atasözleriyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+## 11. Atasözleriyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?
 
 *Ünite:* Türkçenin Söz Varlığı
 
 *İlgili bölümler:* 6. bölüm (Türkçenin Söz Varlığı, Deyimler ve Atasözleri)
 
-*Anahtar kelimeler:* GÜZ DÖNEM SONU, Dönem Sonu Sınavı Atasözleriyle
+*Anahtar kelimeler:* Atasözleriyle
 
 **Cevap anahtarı:** B) Atasözlerinde bazı sözcükler değiştirilebilir.
 

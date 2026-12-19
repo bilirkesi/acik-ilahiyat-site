@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-10T15:49:40Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T21:52:40Z }
 resource: /courses/islam-mezhepleri-tarihi/exams/past/20242025-guz-final-a.md
 ---
 
@@ -18,13 +18,11 @@ resource: /courses/islam-mezhepleri-tarihi/exams/past/20242025-guz-final-a.md
 
 Ders: İslam Mezhepleri Tarihi · İÜ. 20 soru. Cevap anahtarı var (PDF son sayfa).
 
-## 1. Dönem Sonu Sınavı İSLÂM MEZHEPLERİ TARİHİ A Aşağıdakilerden hangisi İslam mezhepleri tarihi biliminin amaçlarından biri değildir?
+## 1. Aşağıdakilerden hangisi İslam mezhepleri tarihi biliminin amaçlarından biri değildir?
 
 *Ünite:* Mezhepler Tarihine Giriş
 
 *İlgili bölümler:* 1. bölüm (Din, Mezhep İlişkisi ve Mezhepleşme Süreci); 2. bölüm (Hak Mezhep Söylemi ve Mezhepleşmenin Sebepleri)
-
-*Anahtar kelimeler:* Dönem Sonu Sınavı, SLÂM MEZHEPLERİ TARİHİ
 
 **Cevap anahtarı:** D) Hangi mezhebin hak olduğunu tespit etmek
 
@@ -210,13 +208,13 @@ E) İsmâîlîlik
 
 **Çözüm:** Doğru cevap B) Nusayrîlik; konu ünitesi Nusayrîlik, Dürzîlik, Yezidîlik; ilgili ders bölümleri 7. bölüm.
 
-## 12. Dönem Sonu Sınavı Safeviyye tarikatına aynı zamanda Kızılbaş isminin verilmesinin sebebi aşağıdakilerden hangisidir?
+## 12. Safeviyye tarikatına aynı zamanda Kızılbaş isminin verilmesinin sebebi aşağıdakilerden hangisidir?
 
 *Ünite:* Alevîlik ve Bektaşîlik
 
 *İlgili bölümler:* 8. bölüm (Alevîlik ve Bektaşîlik)
 
-*Anahtar kelimeler:* Dönem Sonu Sınavı Safeviyye, Kızılbaş
+*Anahtar kelimeler:* Safeviyye, Kızılbaş
 
 **Cevap anahtarı:** B) On İki İmamı temsil etmek üzere on iki dilimli kırmızı börk giymeleri
 

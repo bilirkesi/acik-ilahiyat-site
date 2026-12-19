@@ -10,7 +10,7 @@ term: guz
 question_count: 60
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-11T08:29:26Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T21:52:40Z }
 resource: /courses/turk-dili-1/exams/past/20252026-guz-final-d.md
 ---
 
@@ -18,13 +18,11 @@ resource: /courses/turk-dili-1/exams/past/20252026-guz-final-d.md
 
 Ders: Türk Dili · AÖF. 60 soru. Cevap anahtarı var (PDF son sayfa).
 
-## 1. Yayınlanmış eski sınav soruları http://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı D Aşağıdaki yabancı sözcük eşleştirmelerinden hangisi yanlıştır?
+## 1. Aşağıdaki yabancı sözcük eşleştirmelerinden hangisi yanlıştır?
 
 *Ünite:* Türkçenin Güncel Sorunları
 
 *İlgili bölümler:* 8. bölüm (Güncel Dil Sorunları ve Türkçenin Kullanımı)
-
-*Anahtar kelimeler:* Yayınlanmış, Dönem Sonu Sınavı
 
 **Cevap anahtarı:** E) aktif-pasif
 
@@ -172,13 +170,13 @@ E) Polis, suçluları yaklamak için yeni bir operasyon başlatmış.
 
 **Çözüm:** Doğru cevap B) Burada oturup onun dertlerini dinlemek çok zordu gerçekten.; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
 
-## 10. Yayınlanmış eski sınav soruları http://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı D Nietzsche, yazılarını bir şiir uyumu içinde yazar. Dil bilgisi kurallarını bir yana iter aklından geçeni yazıya dökerken. Yazdığı eserlerinin büyük kısmı imalarla, düşüncelerine dair ipuçları ile doludur. Olumlu başladığı bir cümleyi ya da paragrafı olumsuz bitirir ya da olumsuz başlar, olumlu bitirir. Sizce de alaycı, iğneleyici bir anlatımı yok mu? Bu parçada aşağıdaki cümle türlerinden hangisi yoktur?
+## 10. Nietzsche, yazılarını bir şiir uyumu içinde yazar. Dil bilgisi kurallarını bir yana iter aklından geçeni yazıya dökerken. Yazdığı eserlerinin büyük kısmı imalarla, düşüncelerine dair ipuçları ile doludur. Olumlu başladığı bir cümleyi ya da paragrafı olumsuz bitirir ya da olumsuz başlar, olumlu bitirir. Sizce de alaycı, iğneleyici bir anlatımı yok mu? Bu parçada aşağıdaki cümle türlerinden hangisi yoktur?
 
 *Ünite:* Cümle Bilgisi
 
 *İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
 
-*Anahtar kelimeler:* Yayınlanmış, Dönem Sonu Sınavı, Nietzsche, Yazdığı, Olumlu, Sizce
+*Anahtar kelimeler:* Nietzsche, Yazdığı, Olumlu, Sizce
 
 **Cevap anahtarı:** E) Emir cümlesi
 
@@ -296,13 +294,13 @@ E) İlkel dil, gelişmiş dil ayrımı yoktur.
 
 **Çözüm:** Doğru cevap D) Dil, bir sistemdir.; konu ünitesi Ses Bilgisi; ilgili ders bölümleri 3. bölüm.
 
-## 17. Yayınlanmış eski sınav soruları http://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı D Süreklileşme, süreksiz ünsüzlerin, akıcı ya da sızıcı sürekli ünsüzlere dönüşmesidir. Aşağıdakilerden hangisinde bu duruma örnek vardır?
+## 17. Süreklileşme, süreksiz ünsüzlerin, akıcı ya da sızıcı sürekli ünsüzlere dönüşmesidir. Aşağıdakilerden hangisinde bu duruma örnek vardır?
 
 *Ünite:* Ses Bilgisi
 
 *İlgili bölümler:* 3. bölüm (Türk Dilinin Ses Yapısı ve Ses Özellikleri)
 
-*Anahtar kelimeler:* Yayınlanmış, Dönem Sonu Sınavı, Süreklileşme
+*Anahtar kelimeler:* Süreklileşme
 
 **Cevap anahtarı:** B) öpke - öfke
 
@@ -472,13 +470,11 @@ E) Sıralı cümle- fiil cümlesi- devrik cümle
 
 **Çözüm:** Doğru cevap C) Basit cümle- fiil cümlesi-devrik cümle; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
 
-## 27. Yayınlanmış eski sınav soruları http://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı D Aşağıdakilerden hangisi atasözü değildir?
+## 27. Aşağıdakilerden hangisi atasözü değildir?
 
 *Ünite:* Türkçenin Söz Varlığı
 
 *İlgili bölümler:* 6. bölüm (Türkçenin Söz Varlığı, Deyimler ve Atasözleri)
-
-*Anahtar kelimeler:* Yayınlanmış, Dönem Sonu Sınavı
 
 **Cevap anahtarı:** D) Dişinden tırnağından arttırmak
 
@@ -628,13 +624,13 @@ E) İzole dil *
 
 **Çözüm:** Doğru cevap E) İzole dil; konu ünitesi Dil ve Kültür; ilgili ders bölümleri 1. bölüm.
 
-## 36. Yayınlanmış eski sınav soruları http://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı D Söz dizimi bakımından Türkçeyle benzerlik gösteren diller aşağıdakilerin hangisinde birlikte ve doğru verilmiştir?
+## 36. Söz dizimi bakımından Türkçeyle benzerlik gösteren diller aşağıdakilerin hangisinde birlikte ve doğru verilmiştir?
 
 *Ünite:* Diller Arası Etkileşim ve Türkçe
 
 *İlgili bölümler:* 7. bölüm (Diller Arası Etkileşim ve Türkçenin Yaygınlığı)
 
-*Anahtar kelimeler:* Yayınlanmış, Dönem Sonu Sınavı, Türkçeyle
+*Anahtar kelimeler:* Türkçeyle
 
 **Cevap anahtarı:** E) Japonca ve Latince
 
@@ -784,13 +780,11 @@ E) Ne güzel gözleri vardı o sanatçının.
 
 **Çözüm:** Doğru cevap D) Güzeller içinde benim gözüm senden başkasını görmezdi.; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
 
-## 45. Yayınlanmış eski sınav soruları http://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı D Aşağıdakilerden hangisi yapı bakımından bağlı cümledir?
+## 45. Aşağıdakilerden hangisi yapı bakımından bağlı cümledir?
 
 *Ünite:* Cümle Bilgisi
 
 *İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
-
-*Anahtar kelimeler:* Yayınlanmış, Dönem Sonu Sınavı
 
 **Cevap anahtarı:** C) Sen bu cezayı çoktan hak etmişsin ancak yine de O, seni affediyor.
 
@@ -918,13 +912,13 @@ E) Annesi ona erkenden kalkmasını, kahvaltısını etmesini söylerdi hep. *
 
 **Çözüm:** Doğru cevap E) Annesi ona erkenden kalkmasını, kahvaltısını etmesini söylerdi hep.; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
 
-## 53. Yayınlanmış eski sınav soruları http://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı D Toplumda belli bir sosyal sınıfa mensup olanların, daha çok toplum dışı olarak algılanan ve damgalanmış grupların, toplumun diğer kesimlerinden ayrılmak veya gizlenmek içgüdüsüyle kendilerine sözcük ve deyimlerle oluşturdukları konuşma sistemidir. Genel dilin sözcüklerine bazı özel anlamlar vermek ve özel birtakım sözcükler katmakla oluşan bu söz varlığı, bir çeşit özel dil sayılabilir. Yukarıda temel özellikleri verilen söz varlığı aşağıdakilerin hangisinde doğru verilmiştir?
+## 53. Toplumda belli bir sosyal sınıfa mensup olanların, daha çok toplum dışı olarak algılanan ve damgalanmış grupların, toplumun diğer kesimlerinden ayrılmak veya gizlenmek içgüdüsüyle kendilerine sözcük ve deyimlerle oluşturdukları konuşma sistemidir. Genel dilin sözcüklerine bazı özel anlamlar vermek ve özel birtakım sözcükler katmakla oluşan bu söz varlığı, bir çeşit özel dil sayılabilir. Yukarıda temel özellikleri verilen söz varlığı aşağıdakilerin hangisinde doğru verilmiştir?
 
 *Ünite:* Türkçenin Söz Varlığı
 
 *İlgili bölümler:* 6. bölüm (Türkçenin Söz Varlığı, Deyimler ve Atasözleri)
 
-*Anahtar kelimeler:* Yayınlanmış, Dönem Sonu Sınavı, Toplumda, Genel, Yukarıda
+*Anahtar kelimeler:* Toplumda, Genel, Yukarıda
 
 **Cevap anahtarı:** C) Argo
 

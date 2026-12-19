@@ -10,7 +10,7 @@ term: guz
 question_count: 60
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T21:52:40Z }
 resource: /courses/ataturk-ilkeleri-1/exams/past/20242025-guz-final-a.md
 ---
 
@@ -18,13 +18,13 @@ resource: /courses/ataturk-ilkeleri-1/exams/past/20242025-guz-final-a.md
 
 Ders: Atatürk İlkeleri ve İnkılap Tarihi · AÖF. 60 soru. Cevap anahtarı var (PDF son sayfa).
 
-## 1. Dönem Sonu Sınavı Aşağıdakilerden hangisi İtilaf Devletleri’nin İstanbul’u işgal etmesine neden olan olaylardan biri değildir?
+## 1. Aşağıdakilerden hangisi İtilaf Devletleri’nin İstanbul’u işgal etmesine neden olan olaylardan biri değildir?
 
 *Ünite:* Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu
 
 *İlgili bölümler:* 3. bölüm (Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu)
 
-*Anahtar kelimeler:* Dönem Sonu Sınavı Aşağıdakilerden, Devletleri’nin
+*Anahtar kelimeler:* Devletleri’nin
 
 **Cevap anahtarı:** A) İstanbul’dan Ankara’ya başlayan göç dalgası
 
@@ -126,13 +126,13 @@ E) Başkomutanlık Meydan Muharebesi
 
 **Çözüm:** Doğru cevap C) Sakarya Meydan Muharebesi; konu ünitesi Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler; ilgili ders bölümleri 5. bölüm.
 
-## 7. Dönem Sonu Sınavı “Dünya Savaşı bize bir ders verdi ve tecrübe ka - zandırdı. Saltanat ve halifelik İstanbul’da kalacaksa da gerçek hükümetin, milli hü kümetin merkezi Anadolu’da olacak; yani, İstanbul’dan daha iyi korunan yurdun orta yerinde bulunacaktır.” Mustafa Kemal Paşa'nın 1921 yılında Amerikalı bir gazeteciye verdiği yukarıdaki demeçte ifade ettiği konu aşağıdakilerden hangisidir?
+## 7. “Dünya Savaşı bize bir ders verdi ve tecrübe ka - zandırdı. Saltanat ve halifelik İstanbul’da kalacaksa da gerçek hükümetin, milli hü kümetin merkezi Anadolu’da olacak; yani, İstanbul’dan daha iyi korunan yurdun orta yerinde bulunacaktır.” Mustafa Kemal Paşa'nın 1921 yılında Amerikalı bir gazeteciye verdiği yukarıdaki demeçte ifade ettiği konu aşağıdakilerden hangisidir?
 
 *Ünite:* Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri
 
 *İlgili bölümler:* 4. bölüm (Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri)
 
-*Anahtar kelimeler:* Dönem Sonu Sınavı, Dünya Savaşı, Saltanat, Anadolu’da, Mustafa Kemal Paşa'nın, Amerikalı
+*Anahtar kelimeler:* Dünya Savaşı, Saltanat, Anadolu’da, Mustafa Kemal Paşa'nın, Amerikalı
 
 **Cevap anahtarı:** D) Ankara'nın başkent olması
 
@@ -234,13 +234,13 @@ E) Hırvatistan
 
 **Çözüm:** Doğru cevap A) Yunanistan; konu ünitesi Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler; ilgili ders bölümleri 7. bölüm.
 
-## 13. Dönem Sonu Sınavı Aşağıdakilerden hangisi Gümrü Antlaşması’nın hükümlerinden biri değildir?
+## 13. Aşağıdakilerden hangisi Gümrü Antlaşması’nın hükümlerinden biri değildir?
 
 *Ünite:* Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi
 
 *İlgili bölümler:* 6. bölüm (Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi)
 
-*Anahtar kelimeler:* Dönem Sonu Sınavı Aşağıdakilerden, Gümrü Antlaşması’nın
+*Anahtar kelimeler:* Gümrü Antlaşması’nın
 
 **Cevap anahtarı:** C) Ermenistan’da yaşayan Müslüman halkın Ermenistan dışına çıkarılması sağlanacaktır.
 
@@ -376,13 +376,13 @@ E) Teşkilat-ı Esasiye Kanunu *
 
 **Çözüm:** Doğru cevap E) Teşkilat-ı Esasiye Kanunu; konu ünitesi İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar; ilgili ders bölümleri 2. bölüm.
 
-## 21. Dönem Sonu Sınavı 30 Ekim 1918 Mondros Ateşkes Antlaşması’ndan sonra Antalya ve Konya çevresini işgal eden ülke aşağıdakilerden hangisidir?
+## 21. 30 Ekim 1918 Mondros Ateşkes Antlaşması’ndan sonra Antalya ve Konya çevresini işgal eden ülke aşağıdakilerden hangisidir?
 
 *Ünite:* Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu
 
 *İlgili bölümler:* 3. bölüm (Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu)
 
-*Anahtar kelimeler:* Dönem Sonu Sınavı, Ekim, Mondros Ateşkes Antlaşması’ndan, Antalya, Konya
+*Anahtar kelimeler:* Ekim, Mondros Ateşkes Antlaşması’ndan, Antalya, Konya
 
 **Cevap anahtarı:** A) İtalya
 
@@ -520,13 +520,13 @@ E) Mudanya Mütarekesi *
 
 **Çözüm:** Doğru cevap E) Mudanya Mütarekesi; konu ünitesi Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi; ilgili ders bölümleri 6. bölüm.
 
-## 29. Dönem Sonu Sınavı Aşağıdakilerden hangisi 20 Ocak 1921’de kabul edilen Teşkilat-ı Esasiye Kanunu’nun maddelerinden biri değildir?
+## 29. Aşağıdakilerden hangisi 20 Ocak 1921’de kabul edilen Teşkilat-ı Esasiye Kanunu’nun maddelerinden biri değildir?
 
-*Ünite:* Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu
+*Ünite:* Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler
 
-*İlgili bölümler:* 1. bölüm (Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu)
+*İlgili bölümler:* 7. bölüm (Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler)
 
-*Anahtar kelimeler:* Dönem Sonu Sınavı Aşağıdakilerden, Ocak, Teşkilat-ı Esasiye Kanunu’nun
+*Anahtar kelimeler:* Ocak, Teşkilat-ı Esasiye Kanunu’nun
 
 **Cevap anahtarı:** D) Büyük Millet Meclisi nin, illerin ileri gelenleri arasından belirlenen üyelerden oluşması
 
@@ -536,7 +536,7 @@ C) Yönetim şekli nin halkın, mukadderatını bizzat ve bilfiil idare etmesi e
 D) Büyük Millet Meclisi nin, illerin ileri gelenleri arasından belirlenen üyelerden oluşması *
 E) Yürütme gücü ve yasama yetkisi nin milletin tek ve hakiki temsilcisi olan Büyük Millet Meclisinde toplanması
 
-**Çözüm:** Doğru cevap D) Büyük Millet Meclisi nin, illerin ileri gelenleri arasından belirlenen üyelerden oluşması; konu ünitesi Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu; ilgili ders bölümleri 1. bölüm.
+**Çözüm:** Doğru cevap D) Büyük Millet Meclisi nin, illerin ileri gelenleri arasından belirlenen üyelerden oluşması; konu ünitesi Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler; ilgili ders bölümleri 7. bölüm.
 
 ## 30. Terakiperver Cumhuriyet Fırkası ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?
 
@@ -626,13 +626,13 @@ E) Bulgaristan
 
 **Çözüm:** Doğru cevap C) İngiltere; konu ünitesi Atatürk Dönemi Türk Dış Politikası (1923-1938); ilgili ders bölümleri 8. bölüm.
 
-## 35. Dönem Sonu Sınavı  İtalya tavır değiştirerek Antalya bölgesindeki birliklerini geri çekmiştir.  Fransızlar, TBMM Hükûmeti ile ilişki kurma zemini aramaya başlamıştır.  Sovyet Rusya vadettiği yardımları göndermeye başlamıştır.  Batı basınında Türk ordusunu öven yazılar çıkmaya başlamıştır. Yukarıdaki kazanımlar Milli Mücadelede hangi savaşın kazanılması sonrasında gerçekleşmiştir?
+## 35.  İtalya tavır değiştirerek Antalya bölgesindeki birliklerini geri çekmiştir.  Fransızlar, TBMM Hükûmeti ile ilişki kurma zemini aramaya başlamıştır.  Sovyet Rusya vadettiği yardımları göndermeye başlamıştır.  Batı basınında Türk ordusunu öven yazılar çıkmaya başlamıştır. Yukarıdaki kazanımlar Milli Mücadelede hangi savaşın kazanılması sonrasında gerçekleşmiştir?
 
 *Ünite:* Atatürk Dönemi Türk Dış Politikası (1923-1938)
 
 *İlgili bölümler:* 8. bölüm (Atatürk Dönemi Türk Dış Politikası (1923-1938))
 
-*Anahtar kelimeler:* Dönem Sonu Sınavı, Antalya, Fransızlar, TBMM Hükûmeti, Sovyet Rusya, Batı, Türk, Yukarıdaki
+*Anahtar kelimeler:* Antalya, Fransızlar, TBMM Hükûmeti, Sovyet Rusya, Batı, Türk, Yukarıdaki, Milli Mücadelede
 
 **Cevap anahtarı:** D) İkinci İnönü Muharebesi (23 Mart-1 Nisan 1921)
 
@@ -750,13 +750,13 @@ E) Türkçülük
 
 **Çözüm:** Doğru cevap D) Osmanlıcılık; konu ünitesi Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu; ilgili ders bölümleri 1. bölüm.
 
-## 42. Dönem Sonu Sınavı Misak-ı Millî’nin Osmanlı Mebusan Meclisinde kabul edilmesinden hemen sonra yaşanan gelişme aşağıdakilerden hangisidir?
+## 42. Misak-ı Millî’nin Osmanlı Mebusan Meclisinde kabul edilmesinden hemen sonra yaşanan gelişme aşağıdakilerden hangisidir?
 
 *Ünite:* Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi
 
 *İlgili bölümler:* 6. bölüm (Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi)
 
-*Anahtar kelimeler:* Dönem Sonu Sınavı Misak-ı Millî’nin Osmanlı Mebusan Meclisinde
+*Anahtar kelimeler:* Misak-ı Millî’nin Osmanlı Mebusan Meclisinde
 
 **Cevap anahtarı:** A) İtilaf Devletleri'nin İstanbul’u işgal etmesi
 
@@ -894,13 +894,13 @@ E) Kars Antlaşması
 
 **Çözüm:** Doğru cevap C) Mudanya Mütarekesi; konu ünitesi Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi; ilgili ders bölümleri 6. bölüm.
 
-## 50. Dönem Sonu Sınavı Aşağıdakilerden hangisi I. İnönü Muharebesi'nin sonuçlarından biri değildir?
+## 50. Aşağıdakilerden hangisi I. İnönü Muharebesi'nin sonuçlarından biri değildir?
 
 *Ünite:* Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler
 
 *İlgili bölümler:* 5. bölüm (Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler)
 
-*Anahtar kelimeler:* Dönem Sonu Sınavı Aşağıdakilerden, Muharebesi'nin
+*Anahtar kelimeler:* Muharebesi'nin
 
 **Cevap anahtarı:** E) Kazanılan savaşa rağmen düzenli ordu-Kuvayı Milliye tartışması nın son bulmaması
 
@@ -1018,13 +1018,13 @@ E) Çanakkale Cephesi
 
 **Çözüm:** Doğru cevap B) Galiçya Cephesi; konu ünitesi Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu; ilgili ders bölümleri 1. bölüm.
 
-## 57. Dönem Sonu Sınavı I. TBMM Hükûmeti’nin imzaladığı ilk siyasi antlaşmadır. II. Bu antlaşmayla Doğu Cephesi kesin şeklini almıştır. III. Erivan Hükûmeti TBMM’nin kesinlikle reddettiği Sevr Antlaşması’nı hükümsüz sayacaktır. IV. Ermenistan’da yaşayan Müslüman halkın her türlü hakkı korunacaktır. V. TBMM Hükûmeti gerekli hâllerde Ermenistan topraklarında askerî faaliyetlerde bulunabilecektir. Ermenistan ile yapılan 3 Aralık 1920 tarihli Gümrü Antlaşması ile ilgili yukarıdaki ifadelerden hangisi/hangileri yanlıştır?
+## 57. I. TBMM Hükûmeti’nin imzaladığı ilk siyasi antlaşmadır. II. Bu antlaşmayla Doğu Cephesi kesin şeklini almıştır. III. Erivan Hükûmeti TBMM’nin kesinlikle reddettiği Sevr Antlaşması’nı hükümsüz sayacaktır. IV. Ermenistan’da yaşayan Müslüman halkın her türlü hakkı korunacaktır. V. TBMM Hükûmeti gerekli hâllerde Ermenistan topraklarında askerî faaliyetlerde bulunabilecektir. Ermenistan ile yapılan 3 Aralık 1920 tarihli Gümrü Antlaşması ile ilgili yukarıdaki ifadelerden hangisi/hangileri yanlıştır?
 
 *Ünite:* Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi
 
 *İlgili bölümler:* 6. bölüm (Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi)
 
-*Anahtar kelimeler:* Dönem Sonu Sınavı, TBMM Hükûmeti’nin, Doğu Cephesi, Erivan Hükûmeti TBMM’nin, Sevr Antlaşması’nı, Ermenistan’da, TBMM Hükûmeti, Ermenistan
+*Anahtar kelimeler:* TBMM Hükûmeti’nin, Doğu Cephesi, Erivan Hükûmeti TBMM’nin, Sevr Antlaşması’nı, Ermenistan’da, TBMM Hükûmeti, Ermenistan, Aralık
 
 **Cevap anahtarı:** A) Yalnız II
 

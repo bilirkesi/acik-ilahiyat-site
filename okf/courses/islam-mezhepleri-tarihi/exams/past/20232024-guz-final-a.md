@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-10T15:49:40Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T21:52:40Z }
 resource: /courses/islam-mezhepleri-tarihi/exams/past/20232024-guz-final-a.md
 ---
 
@@ -18,13 +18,11 @@ resource: /courses/islam-mezhepleri-tarihi/exams/past/20232024-guz-final-a.md
 
 Ders: İslam Mezhepleri Tarihi · İÜ. 20 soru. Cevap anahtarı var (PDF son sayfa).
 
-## 1. Dönem Sonu Sınavı İSLÂM MEZHEPLERİ TARİHİ A Aşağıdakilerden hangisi mezheplerin doğuşu ile ilgili sosyo-politik faktörleri ifade etmektedir?
+## 1. Aşağıdakilerden hangisi mezheplerin doğuşu ile ilgili sosyo-politik faktörleri ifade etmektedir?
 
 *Ünite:* Mezheplerin Ortaya Çıkış Nedenleri
 
 *İlgili bölümler:* 2. bölüm (Hak Mezhep Söylemi ve Mezhepleşmenin Sebepleri)
-
-*Anahtar kelimeler:* Dönem Sonu Sınavı, SLÂM MEZHEPLERİ TARİHİ
 
 **Cevap anahtarı:** B) Dört halîfe döneminde ortaya çıkan anlaşmazlıklar
 
@@ -176,13 +174,13 @@ E) Mihricân bayramı
 
 **Çözüm:** Doğru cevap B) Ğadîr bayramı; konu ünitesi Nusayrîlik, Dürzîlik, Yezidîlik; ilgili ders bölümleri 7. bölüm.
 
-## 10. Dönem Sonu Sınavı Temel karakteristiği bakımından Hz. Ali’ye bir çeşit ulûhiyet nispet eden fırka İslam’ın temel inançları ve ibadetleri konusunda batınî yorumlarla kendine has inanç ve anlayışlar geliştirmiştir. Diğer batınî yapılar gibi bağdaştırmacı özellik taşıyan fırkanın bünyesinde Şiî-İslâmî anlayışlardan başka Sabiîlik, Musevîlik ve Hıristiyanlık gibi inanışlara ait birtakım izler bulunmaktadır. Yukarıdaki paragrafta hakkında bilgi verilen fırka aşağıdakilerden hangisidir?
+## 10. Temel karakteristiği bakımından Hz. Ali’ye bir çeşit ulûhiyet nispet eden fırka İslam’ın temel inançları ve ibadetleri konusunda batınî yorumlarla kendine has inanç ve anlayışlar geliştirmiştir. Diğer batınî yapılar gibi bağdaştırmacı özellik taşıyan fırkanın bünyesinde Şiî-İslâmî anlayışlardan başka Sabiîlik, Musevîlik ve Hıristiyanlık gibi inanışlara ait birtakım izler bulunmaktadır. Yukarıdaki paragrafta hakkında bilgi verilen fırka aşağıdakilerden hangisidir?
 
 *Ünite:* Şiîlik I
 
 *İlgili bölümler:* 5. bölüm (İslam Toplumunun Temel Ayrılığı: Şia ve İmamet); 6. bölüm (Günümüze Ulaşan Kollarıyla Şia: Zeydiyye ve İsmailiyye)
 
-*Anahtar kelimeler:* Dönem Sonu Sınavı Temel, Ali’ye, Diğer, Sabiîlik, Musevîlik, Hıristiyanlık, Yukarıdaki
+*Anahtar kelimeler:* Temel, Ali’ye, Diğer, Sabiîlik, Musevîlik, Hıristiyanlık, Yukarıdaki
 
 **Cevap anahtarı:** D) Nusayrîlik
 
@@ -320,13 +318,11 @@ E) Mehdi olarak kabul edilen imamlar ölmemiştir, belirli bir yerde gizlenmiş 
 
 **Çözüm:** Doğru cevap E) Mehdi olarak kabul edilen imamlar ölmemiştir, belirli bir yerde gizlenmiş ve zamanı gelince mutlaka dönecektir.; konu ünitesi Şiîlik I; ilgili ders bölümleri 5. bölüm, 6. bölüm.
 
-## 18. Dönem Sonu Sınavı Aşağıdakilerden hangisi İhyacıların eğitim-öğretim alanındaki ıslah düşüncelerinden biri değildir?
+## 18. Aşağıdakilerden hangisi İhyacıların eğitim-öğretim alanındaki ıslah düşüncelerinden biri değildir?
 
 *Ünite:* Çağdaş İslâmî Akımlar
 
 *İlgili bölümler:* 10. bölüm (Çağdaş İslâmî Akımlar)
-
-*Anahtar kelimeler:* Dönem Sonu Sınavı Aşağıdakilerden
 
 **Cevap anahtarı:** E) Latin harflerine geçiş sürecini hızlandırmak
 

@@ -10,7 +10,7 @@ term: guz
 question_count: 60
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-09T09:02:10Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T21:52:40Z }
 resource: /courses/ataturk-ilkeleri-1/exams/past/20252026-guz-final-d.md
 ---
 
@@ -18,13 +18,13 @@ resource: /courses/ataturk-ilkeleri-1/exams/past/20252026-guz-final-d.md
 
 Ders: Atatürk İlkeleri ve İnkılap Tarihi · AÖF. 60 soru. Cevap anahtarı var (PDF son sayfa).
 
-## 1. Yayınlanmış eski sınav soruları http://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı D Aşağıdakilerden hangisi "Yeni Osmanlıları" tanımlar?
+## 1. Aşağıdakilerden hangisi "Yeni Osmanlıları" tanımlar?
 
 *Ünite:* Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu
 
 *İlgili bölümler:* 1. bölüm (Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu)
 
-*Anahtar kelimeler:* Yayınlanmış, Dönem Sonu Sınavı, Yeni Osmanlıları
+*Anahtar kelimeler:* Yeni Osmanlıları
 
 **Cevap anahtarı:** E) Osmanlı aydınlarının idareye karşı oluşturduğu muhalif topluluktur.
 
@@ -162,13 +162,13 @@ E) Askeri gücün toplanması
 
 **Çözüm:** Doğru cevap D) İtilaf Devletleri ile irtibat kanalları bul unmaya çalışılması; konu ünitesi Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu; ilgili ders bölümleri 3. bölüm.
 
-## 9. Yayınlanmış eski sınav soruları http://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı D Menemen Olayı ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+## 9. Menemen Olayı ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?
 
 *Ünite:* Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler
 
 *İlgili bölümler:* 7. bölüm (Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler)
 
-*Anahtar kelimeler:* Yayınlanmış, Dönem Sonu Sınavı, Menemen Olayı
+*Anahtar kelimeler:* Menemen Olayı
 
 **Cevap anahtarı:** B) Hükûmetin uyguladığı sağlık ve kültürel politikalara tepki olarak ortaya çıkmıştır.
 
@@ -270,13 +270,13 @@ E) İngiltere *
 
 **Çözüm:** Doğru cevap E) İngiltere; konu ünitesi Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi; ilgili ders bölümleri 6. bölüm.
 
-## 15. Yayınlanmış eski sınav soruları http://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı D Kuvayı Milliye ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+## 15. Kuvayı Milliye ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?
 
 *Ünite:* Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu
 
 *İlgili bölümler:* 3. bölüm (Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu)
 
-*Anahtar kelimeler:* Yayınlanmış, Dönem Sonu Sınavı, Kuvayı Milliye
+*Anahtar kelimeler:* Kuvayı Milliye
 
 **Cevap anahtarı:** D) Kuvayı Milliye birlikleri daha sonra oluşturulan düzenli orduya katılarak ülkeyi savunmaya devam etmişlerdir.
 
@@ -414,13 +414,13 @@ E) Yeni Osmanlılar *
 
 **Çözüm:** Doğru cevap E) Yeni Osmanlılar; konu ünitesi Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu; ilgili ders bölümleri 1. bölüm.
 
-## 23. Yayınlanmış eski sınav soruları http://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı D İsmet (İnönü) Paşa “Ben buraya Mondros’tan değil, Mudanya’dan geldim ." sözünü aşağıdakilerin hangisinde söylemiştir?
+## 23. İsmet (İnönü) Paşa “Ben buraya Mondros’tan değil, Mudanya’dan geldim ." sözünü aşağıdakilerin hangisinde söylemiştir?
 
 *Ünite:* Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler
 
 *İlgili bölümler:* 5. bölüm (Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler)
 
-*Anahtar kelimeler:* Yayınlanmış, Dönem Sonu Sınavı, Paşa, Mondros’tan, Mudanya’dan
+*Anahtar kelimeler:* Paşa, Mondros’tan, Mudanya’dan
 
 **Cevap anahtarı:** A) Lozan Barış Konferansı'nda
 
@@ -576,13 +576,13 @@ E) Urfa-Fransa
 
 **Çözüm:** Doğru cevap B) Konya-Fransa; konu ünitesi Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu; ilgili ders bölümleri 3. bölüm.
 
-## 32. Yayınlanmış eski sınav soruları http://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı D "Erkân-ı Harbiye-i Umumiye Riyaseti"nin bugünkü karşılığı aşağıdakilerden hangisidir?
+## 32. "Erkân-ı Harbiye-i Umumiye Riyaseti"nin bugünkü karşılığı aşağıdakilerden hangisidir?
 
 *Ünite:* Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu
 
 *İlgili bölümler:* 1. bölüm (Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu)
 
-*Anahtar kelimeler:* Yayınlanmış, Dönem Sonu Sınavı, Erkân-ı Harbiye-i Umumiye Riyaseti
+*Anahtar kelimeler:* Erkân-ı Harbiye-i Umumiye Riyaseti
 
 **Cevap anahtarı:** B) Genelkurmay Başkanlığı
 
@@ -684,13 +684,13 @@ E) Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti *
 
 **Çözüm:** Doğru cevap E) Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti; konu ünitesi İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar; ilgili ders bölümleri 2. bölüm.
 
-## 38. Yayınlanmış eski sınav soruları http://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı D Mustafa Kemal Atatürk döneminde Lozan Barış Antlaşması ile çözüme kavuşturulamayan, daha sonra da Türkiye'nin aleyhine sonuçlanan konu aşağıdakilerden hangisidir?
+## 38. Mustafa Kemal Atatürk döneminde Lozan Barış Antlaşması ile çözüme kavuşturulamayan, daha sonra da Türkiye'nin aleyhine sonuçlanan konu aşağıdakilerden hangisidir?
 
 *Ünite:* Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi
 
 *İlgili bölümler:* 6. bölüm (Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi)
 
-*Anahtar kelimeler:* Yayınlanmış, Dönem Sonu Sınavı, Mustafa Kemal Atatürk, Lozan Barış Antlaşması, Türkiye'nin
+*Anahtar kelimeler:* Mustafa Kemal Atatürk, Lozan Barış Antlaşması, Türkiye'nin
 
 **Cevap anahtarı:** B) Musul
 
@@ -846,13 +846,13 @@ E) İşbirlikçi azınlıkların malları *
 
 **Çözüm:** Doğru cevap E) İşbirlikçi azınlıkların malları; konu ünitesi Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu; ilgili ders bölümleri 3. bölüm.
 
-## 47. Yayınlanmış eski sınav soruları http://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı D Aşağıdakilerden hangisi Lozan Konferansı'na gidecek heyette yer almaz?
+## 47. Aşağıdakilerden hangisi Lozan Konferansı'na gidecek heyette yer almaz?
 
 *Ünite:* Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi
 
 *İlgili bölümler:* 6. bölüm (Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi)
 
-*Anahtar kelimeler:* Yayınlanmış, Dönem Sonu Sınavı, Lozan Konferansı'na
+*Anahtar kelimeler:* Lozan Konferansı'na
 
 **Cevap anahtarı:** C) Rauf Orbay
 
@@ -990,13 +990,13 @@ E) Ulusal Egemenlik Bayramı
 
 **Çözüm:** Doğru cevap C) Gençlik ve Spor Bayramı; konu ünitesi Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi; ilgili ders bölümleri 6. bölüm.
 
-## 55. Yayınlanmış eski sınav soruları http://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı D Aşağıdakilerden hangisi Mustafa Kemal Paşa'nın bir parti kurmasını istediği yakın arkadaşı Fethi Okyar'ın yeni kuracağı partinin CHP'nin karşında olacağını bildirdiği görüşlerinden biri değildir?
+## 55. Aşağıdakilerden hangisi Mustafa Kemal Paşa'nın bir parti kurmasını istediği yakın arkadaşı Fethi Okyar'ın yeni kuracağı partinin CHP'nin karşında olacağını bildirdiği görüşlerinden biri değildir?
 
 *Ünite:* Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler
 
 *İlgili bölümler:* 5. bölüm (Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler)
 
-*Anahtar kelimeler:* Yayınlanmış, Dönem Sonu Sınavı, Mustafa Kemal Paşa'nın, Fethi Okyar'ın, CHP'nin
+*Anahtar kelimeler:* Mustafa Kemal Paşa'nın, Fethi Okyar'ın, CHP'nin
 
 **Cevap anahtarı:** B) Tam laiklik konusu
 

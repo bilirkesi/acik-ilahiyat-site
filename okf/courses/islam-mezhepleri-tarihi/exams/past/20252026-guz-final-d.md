@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-10T15:49:40Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T21:52:40Z }
 resource: /courses/islam-mezhepleri-tarihi/exams/past/20252026-guz-final-d.md
 ---
 
@@ -18,13 +18,13 @@ resource: /courses/islam-mezhepleri-tarihi/exams/past/20252026-guz-final-d.md
 
 Ders: İslam Mezhepleri Tarihi · İÜ. 20 soru. Cevap anahtarı var (PDF son sayfa).
 
-## 1. Yayınlanmış eski sınav soruları http://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı İSLÂM MEZHEPLERİ TARİHİ D Aşağıdakilerden hangisi İslam Mezhepleri Tarihi disiplininin ele aldığı başlıca konulardan biri değildir?
+## 1. Aşağıdakilerden hangisi İslam Mezhepleri Tarihi disiplininin ele aldığı başlıca konulardan biri değildir?
 
 *Ünite:* Çağdaş İslâmî Akımlar
 
 *İlgili bölümler:* 10. bölüm (Çağdaş İslâmî Akımlar)
 
-*Anahtar kelimeler:* Yayınlanmış, Dönem Sonu Sınavı, SLÂM MEZHEPLERİ TARİHİ, Mezhepleri Tarihi
+*Anahtar kelimeler:* Mezhepleri Tarihi
 
 **Cevap anahtarı:** A) Mezheplerin sapkın yönlerini açıklamak
 
@@ -174,13 +174,13 @@ E) Ebû Said Meymûn en-Nâsırî
 
 **Çözüm:** Doğru cevap A) Muhammed b. Nusayr en-Nemirî; konu ünitesi Nusayrîlik, Dürzîlik, Yezidîlik; ilgili ders bölümleri 7. bölüm.
 
-## 10. Yayınlanmış eski sınav soruları http://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı D Fatımî halifelerinden Hâkim-Biemrillah döneminde (996-1021) onun ilah olduğunu, bütün dinlerin geçerliliğini yitirdiğini ileri süren aşırı (gâlî) fırka aşağıdakilerden hangisidir?
+## 10. Fatımî halifelerinden Hâkim-Biemrillah döneminde (996-1021) onun ilah olduğunu, bütün dinlerin geçerliliğini yitirdiğini ileri süren aşırı (gâlî) fırka aşağıdakilerden hangisidir?
 
 *Ünite:* Şiîlik I
 
 *İlgili bölümler:* 5. bölüm (İslam Toplumunun Temel Ayrılığı: Şia ve İmamet); 6. bölüm (Günümüze Ulaşan Kollarıyla Şia: Zeydiyye ve İsmailiyye)
 
-*Anahtar kelimeler:* Yayınlanmış, Dönem Sonu Sınavı, Fatımî, Hâkim-Biemrillah
+*Anahtar kelimeler:* Fatımî, Hâkim-Biemrillah
 
 **Cevap anahtarı:** C) Dürzîlik
 
@@ -318,13 +318,13 @@ E) Müslümanların sömürge yönetimi altında siyasi ve ekonomik baskı yaşa
 
 **Çözüm:** Doğru cevap D) Osmanlı İmparatorluğu’nun İngiltere ile kurduğu güçlü siyasî ittifak; konu ünitesi Mezheplerin Ortaya Çıkış Nedenleri; ilgili ders bölümleri 2. bölüm.
 
-## 18. Yayınlanmış eski sınav soruları http://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı D İhvân-ı Müslimîn teşkilatının kurucusu aşağıdakilerden hangisidir?
+## 18. İhvân-ı Müslimîn teşkilatının kurucusu aşağıdakilerden hangisidir?
 
 *Ünite:* Çağdaş İslâmî Akımlar
 
 *İlgili bölümler:* 10. bölüm (Çağdaş İslâmî Akımlar)
 
-*Anahtar kelimeler:* Yayınlanmış, Dönem Sonu Sınavı, Müslimîn
+*Anahtar kelimeler:* Müslimîn
 
 **Cevap anahtarı:** D) Hasan el-Bennâ
 

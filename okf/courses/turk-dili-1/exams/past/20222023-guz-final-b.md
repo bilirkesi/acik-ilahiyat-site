@@ -10,7 +10,7 @@ term: guz
 question_count: 60
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-11T08:29:26Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T21:52:40Z }
 resource: /courses/turk-dili-1/exams/past/20222023-guz-final-b.md
 ---
 
@@ -18,13 +18,11 @@ resource: /courses/turk-dili-1/exams/past/20222023-guz-final-b.md
 
 Ders: Türk Dili · AÖF. 60 soru. Cevap anahtarı var (PDF son sayfa).
 
-## 1. Dönem Sonu Sınavı Aşağıdaki cümlelerden hangisinin yüklemi birleşik eylem öbeğinden oluşmaktadır?
+## 1. Aşağıdaki cümlelerden hangisinin yüklemi birleşik eylem öbeğinden oluşmaktadır?
 
 *Ünite:* Cümle Bilgisi
 
 *İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
-
-*Anahtar kelimeler:* Dönem Sonu Sınavı Aşağıdaki
 
 **Cevap anahtarı:** C) Hiçbir şey olmamış gibi yemeğine devam etti.
 
@@ -168,13 +166,11 @@ E) Er geç bu yaptıklarını müdür bey de öğrenecek.
 
 **Çözüm:** Doğru cevap B) Çarpık çurpuk evlerin arasından geçerken köyümü düşündüm.; konu ünitesi Türkçenin Söz Varlığı; ilgili ders bölümleri 6. bölüm.
 
-## 10. 2023 GÜZ DÖNEM SONU - B Dönem Sonu Sınavı Aşağıdaki cümlelerin hangisinde ilişki sözü kullanılmıştır?
+## 10. Aşağıdaki cümlelerin hangisinde ilişki sözü kullanılmıştır?
 
 *Ünite:* Türkçenin Söz Varlığı
 
 *İlgili bölümler:* 6. bölüm (Türkçenin Söz Varlığı, Deyimler ve Atasözleri)
-
-*Anahtar kelimeler:* GÜZ DÖNEM SONU, Dönem Sonu Sınavı Aşağıdaki
 
 **Cevap anahtarı:** A) Anneciğime ne zaman su getirsem "su gibi aziz ol" dedi bana.
 
@@ -322,13 +318,13 @@ E) Brahmi alfabesi
 
 **Çözüm:** Doğru cevap A) Köktürk alfabesi; konu ünitesi Türkçenin Gelişimi ve Tarihsel Dönemleri; ilgili ders bölümleri 2. bölüm.
 
-## 19. 2023 GÜZ DÖNEM SONU - B Dönem Sonu Sınavı Türk Dil Kurumu’nun kuruluş tarihi aşağıdakilerden hangisinde doğru verilmiştir?
+## 19. Türk Dil Kurumu’nun kuruluş tarihi aşağıdakilerden hangisinde doğru verilmiştir?
 
 *Ünite:* Türkçenin Gelişimi ve Tarihsel Dönemleri
 
 *İlgili bölümler:* 2. bölüm (Türk Dilinin Tarihsel Gelişimi ve Kullanılan Alfabeler)
 
-*Anahtar kelimeler:* GÜZ DÖNEM SONU, Dönem Sonu Sınavı Türk Dil Kurumu’nun
+*Anahtar kelimeler:* Türk Dil Kurumu’nun
 
 **Cevap anahtarı:** D) 12 Temmuz 1932
 
@@ -486,13 +482,11 @@ E) kimsenin işine karışmayan, sakin ve uslu yaradılışlı, iddiasız: hâli
 
 **Çözüm:** Doğru cevap E) kimsenin işine karışmayan, sakin ve uslu yaradılışlı, iddiasız: hâli vakti yerinde; konu ünitesi Dil ve Kültür; ilgili ders bölümleri 1. bölüm.
 
-## 29. 2023 GÜZ DÖNEM SONU - B Dönem Sonu Sınavı Aşağıdaki cümlelerin hangisinde ikileme farklı bir yolla yapılmıştır?
+## 29. Aşağıdaki cümlelerin hangisinde ikileme farklı bir yolla yapılmıştır?
 
 *Ünite:* Türkçenin Söz Varlığı
 
 *İlgili bölümler:* 6. bölüm (Türkçenin Söz Varlığı, Deyimler ve Atasözleri)
-
-*Anahtar kelimeler:* GÜZ DÖNEM SONU, Dönem Sonu Sınavı Aşağıdaki
 
 **Cevap anahtarı:** D) Bitmez tükenmez isteklerine bir yenisini daha mı ekleyeceksin?
 
@@ -610,13 +604,13 @@ E) III ve IV *
 
 **Çözüm:** Doğru cevap E) III ve IV; konu ünitesi Türkçenin Güncel Sorunları; ilgili ders bölümleri 8. bölüm.
 
-## 36. 2023 GÜZ DÖNEM SONU - B Dönem Sonu Sınavı “-------‘na göre, dil ilkel insanın nesneleri sesle anlatmaya çalışmasından doğmuştur. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+## 36. “-------‘na göre, dil ilkel insanın nesneleri sesle anlatmaya çalışmasından doğmuştur. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
 
 *Ünite:* Dil ve Kültür
 
 *İlgili bölümler:* 1. bölüm (Dil, Kültür ve Dünya Dilleri)
 
-*Anahtar kelimeler:* GÜZ DÖNEM SONU, Dönem Sonu Sınavı, Yukarıdaki
+*Anahtar kelimeler:* Yukarıdaki
 
 **Cevap anahtarı:** A) Ding dong kuramı
 
@@ -778,13 +772,11 @@ E) umutsuz
 
 **Çözüm:** Doğru cevap D) kelebek; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
 
-## 46. 2023 GÜZ DÖNEM SONU - B Dönem Sonu Sınavı Aşağıdaki cümlelerin hangisinde "şımarık" sözcüğü belirtili isim tamlamasının içinde kullanılmıştır?
+## 46. Aşağıdaki cümlelerin hangisinde "şımarık" sözcüğü belirtili isim tamlamasının içinde kullanılmıştır?
 
 *Ünite:* Biçim Bilgisi
 
 *İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
-
-*Anahtar kelimeler:* GÜZ DÖNEM SONU, Dönem Sonu Sınavı Aşağıdaki
 
 **Cevap anahtarı:** E) Sınıfın şımarık kızları yine dersi kaynatma peşindeydi.
 
@@ -914,13 +906,13 @@ E) Sözcük türetme yeteneği
 
 **Çözüm:** Doğru cevap C) Konuşurlarının söz varlığı; konu ünitesi Türkçenin Söz Varlığı; ilgili ders bölümleri 6. bölüm.
 
-## 54. 2023 GÜZ DÖNEM SONU - B Dönem Sonu Sınavı I. İnsanın genellikle bebeklik döneminden itibaren birlikte olduğu dil topluluğu ile etkileşim aracılığıyla edindiği dildir. II. Tarihi gelişim sürecinde kuramsal olarak var olduğu düşünülen en yeni şeklidir. III. Diyalekt olarak da bilinen lehçe, bir dilin çeşitli nedenlerle farklı bölgelerde önemli farklarla birbirinden ayrılan kollarından her biridir. IV. Lehçeler, uzak ve yakın lehçeler olmak üzere ikiye ayrılır. Lehçe ile ilgili yukarıdaki ifadelerden hangileri yanlıştır?
+## 54. I. İnsanın genellikle bebeklik döneminden itibaren birlikte olduğu dil topluluğu ile etkileşim aracılığıyla edindiği dildir. II. Tarihi gelişim sürecinde kuramsal olarak var olduğu düşünülen en yeni şeklidir. III. Diyalekt olarak da bilinen lehçe, bir dilin çeşitli nedenlerle farklı bölgelerde önemli farklarla birbirinden ayrılan kollarından her biridir. IV. Lehçeler, uzak ve yakın lehçeler olmak üzere ikiye ayrılır. Lehçe ile ilgili yukarıdaki ifadelerden hangileri yanlıştır?
 
 *Ünite:* Dil ve Kültür
 
 *İlgili bölümler:* 1. bölüm (Dil, Kültür ve Dünya Dilleri)
 
-*Anahtar kelimeler:* GÜZ DÖNEM SONU, Dönem Sonu Sınavı, Tarihi, Diyalekt, Lehçeler, Lehçe
+*Anahtar kelimeler:* Tarihi, Diyalekt, Lehçeler, Lehçe
 
 **Cevap anahtarı:** A) I ve II
 

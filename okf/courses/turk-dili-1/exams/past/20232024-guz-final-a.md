@@ -10,7 +10,7 @@ term: guz
 question_count: 60
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-11T08:36:09Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T21:52:40Z }
 resource: /courses/turk-dili-1/exams/past/20232024-guz-final-a.md
 ---
 
@@ -144,13 +144,13 @@ E) Orta Türkçe Dönemi
 
 **Çözüm:** Doğru cevap B) Eski Türkçe Dönemi; konu ünitesi Türkçenin Gelişimi ve Tarihsel Dönemleri; ilgili ders bölümleri 2. bölüm.
 
-## 8. Dönem Sonu Sınavı Türk lehçe ve yazı dillerinin sınıflandırılmasında Türkiye Türkçesi, Güneybatı ya da Batı Türkçesi olarak adlandırılan gruba girer. Bu, yönleri esas alan bir sınıflandırmadır. Etnik sınıflandırmada ise Türkiye Türkçesi, ------ bir koludur. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+## 8. Türk lehçe ve yazı dillerinin sınıflandırılmasında Türkiye Türkçesi, Güneybatı ya da Batı Türkçesi olarak adlandırılan gruba girer. Bu, yönleri esas alan bir sınıflandırmadır. Etnik sınıflandırmada ise Türkiye Türkçesi, ------ bir koludur. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
 
 *Ünite:* Dil ve Kültür
 
 *İlgili bölümler:* 1. bölüm (Dil, Kültür ve Dünya Dilleri)
 
-*Anahtar kelimeler:* Dönem Sonu Sınavı Türk, Türkiye Türkçesi, Güneybatı, Batı Türkçesi, Etnik, Yukarıdaki
+*Anahtar kelimeler:* Türk, Türkiye Türkçesi, Güneybatı, Batı Türkçesi, Etnik, Yukarıdaki
 
 **Cevap anahtarı:** B) Oğuz Türkçesinin
 
@@ -298,13 +298,11 @@ E) hevenk
 
 **Çözüm:** Doğru cevap B) nasıl; konu ünitesi Ses Bilgisi; ilgili ders bölümleri 3. bölüm.
 
-## 17. Dönem Sonu Sınavı kavuşak> kavşak örneğinde görülen ses olayı aşağıdakilerden hangisidir?
+## 17. kavuşak> kavşak örneğinde görülen ses olayı aşağıdakilerden hangisidir?
 
 *Ünite:* Ses Bilgisi
 
 *İlgili bölümler:* 3. bölüm (Türk Dilinin Ses Yapısı ve Ses Özellikleri)
-
-*Anahtar kelimeler:* Dönem Sonu Sınavı
 
 **Cevap anahtarı:** A) Ünlü düşmesi
 
@@ -466,13 +464,11 @@ E) edat *
 
 **Çözüm:** Doğru cevap E) edat; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
 
-## 27. Dönem Sonu Sınavı Aşağıdaki cümlelerin hangisinde birden çok nesne kullanılmıştır?
+## 27. Aşağıdaki cümlelerin hangisinde birden çok nesne kullanılmıştır?
 
 *Ünite:* Cümle Bilgisi
 
 *İlgili bölümler:* 5. bölüm (Cümle Bilgisi, Sözcük Öbekleri ve Cümle Türleri)
-
-*Anahtar kelimeler:* Dönem Sonu Sınavı Aşağıdaki
 
 **Cevap anahtarı:** B) Annesi ona erkenden kalkmasını, kahvaltısını etmesini söylerdi hep.
 
@@ -604,13 +600,13 @@ E) iç alıntılar *
 
 **Çözüm:** Doğru cevap E) iç alıntılar; konu ünitesi Dil ve Kültür; ilgili ders bölümleri 1. bölüm.
 
-## 35. Dönem Sonu Sınavı Birini yolcu ederken “yolun açık olsun”, “güle güle git gel”, “uğurlar olsun” gibi daha pek çok kalıp söz dilimize gelir. Çocuğu doğana “Allah analı babalı büyütsün”, sünnet yapana “Allah başka mürüvvetlerini de göstersin”, düğün yapana “Allah bir yastıkta kocatsın” gibi ufak tefek değişikliklerle binlerce yıl kuşaktan kuşağa aktarılan sözler tekrar edilir. Yukarıda örnekleri yer alan söz varlığı aşağıdakilerden hangisidir?
+## 35. Birini yolcu ederken “yolun açık olsun”, “güle güle git gel”, “uğurlar olsun” gibi daha pek çok kalıp söz dilimize gelir. Çocuğu doğana “Allah analı babalı büyütsün”, sünnet yapana “Allah başka mürüvvetlerini de göstersin”, düğün yapana “Allah bir yastıkta kocatsın” gibi ufak tefek değişikliklerle binlerce yıl kuşaktan kuşağa aktarılan sözler tekrar edilir. Yukarıda örnekleri yer alan söz varlığı aşağıdakilerden hangisidir?
 
 *Ünite:* Türkçenin Söz Varlığı
 
 *İlgili bölümler:* 6. bölüm (Türkçenin Söz Varlığı, Deyimler ve Atasözleri)
 
-*Anahtar kelimeler:* Dönem Sonu Sınavı Birini, Allah, Yukarıda
+*Anahtar kelimeler:* Birini, Allah, Yukarıda
 
 **Cevap anahtarı:** A) İlişki sözleri
 
@@ -866,13 +862,13 @@ E) Göktürk yazısı *
 
 **Çözüm:** Doğru cevap E) Göktürk yazısı; konu ünitesi Türkçenin Gelişimi ve Tarihsel Dönemleri; ilgili ders bölümleri 2. bölüm.
 
-## 50. Dönem Sonu Sınavı Eklemeli bir dil olan Türkçede bütün ekler sona gelir ve ön ek bulunmamasına karşın Farsçadan, Arapçadan ön ek ve edatların alıntılandığı örnekler vardır. Aşağıdaki sözcüklerden hangisi yukarıdaki bilgiye göre Arapça ve Farsçadan etkilenmemiştir?
+## 50. Eklemeli bir dil olan Türkçede bütün ekler sona gelir ve ön ek bulunmamasına karşın Farsçadan, Arapçadan ön ek ve edatların alıntılandığı örnekler vardır. Aşağıdaki sözcüklerden hangisi yukarıdaki bilgiye göre Arapça ve Farsçadan etkilenmemiştir?
 
 *Ünite:* Biçim Bilgisi
 
 *İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
 
-*Anahtar kelimeler:* Dönem Sonu Sınavı Eklemeli, Türkçede, Farsçadan, Arapçadan, Arapça
+*Anahtar kelimeler:* Eklemeli, Türkçede, Farsçadan, Arapçadan, Arapça
 
 **Cevap anahtarı:** D) alçak
 

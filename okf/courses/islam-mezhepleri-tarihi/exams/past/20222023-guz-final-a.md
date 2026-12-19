@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-10T15:49:40Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T21:52:40Z }
 resource: /courses/islam-mezhepleri-tarihi/exams/past/20222023-guz-final-a.md
 ---
 
@@ -18,13 +18,13 @@ resource: /courses/islam-mezhepleri-tarihi/exams/past/20222023-guz-final-a.md
 
 Ders: İslam Mezhepleri Tarihi · İÜ. 20 soru. Cevap anahtarı var (PDF son sayfa).
 
-## 1. Dönem Sonu Sınavı İSLÂM MEZHEPLERİ TARİHİ A Aşağıdakilerden hangisi Hz. Osman’ın ölümünü takip eden süreçte Müslümanlar arasında meydana gelen Cemel ve Sıffîn savaşları sonrasında ortaya çıkan problemlerden biridir?
+## 1. Aşağıdakilerden hangisi Hz. Osman’ın ölümünü takip eden süreçte Müslümanlar arasında meydana gelen Cemel ve Sıffîn savaşları sonrasında ortaya çıkan problemlerden biridir?
 
 *Ünite:* Yönetim, İman-Küfür ve Kader Meseleleri Etrafında Oluşan İlk Mezhepler
 
 *İlgili bölümler:* 3. bölüm (İlk Siyasi-İtikadi Mezhepleşme: Hariciler); 4. bölüm (Kebire Tartışması ve Temel Kelami Meseleler Etrafında Oluşan Mezhepler)
 
-*Anahtar kelimeler:* Cemel, Dönem Sonu Sınavı, SLÂM MEZHEPLERİ TARİHİ, Osman’ın, Müslümanlar, Sıffîn
+*Anahtar kelimeler:* Cemel, Osman’ın, Müslümanlar, Sıffîn
 
 **Cevap anahtarı:** A) Mürtekeb-i kebîre meselesi
 
@@ -298,13 +298,13 @@ E) Şiî İslâm anlayışı merkezinde gelişmiştir.
 
 **Çözüm:** Doğru cevap C) Hint alt kıtasında teşekkül etmiş bir harekettir.; konu ünitesi Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler; ilgili ders bölümleri 9. bölüm.
 
-## 17. 2023 GÜZ DÖNEM SONU - A Dönem Sonu Sınavı Şiî Mehdi tasavvurlarındaki ortak nokta aşağıdakilerden hangisidir?
+## 17. Şiî Mehdi tasavvurlarındaki ortak nokta aşağıdakilerden hangisidir?
 
 *Ünite:* Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler
 
 *İlgili bölümler:* 9. bölüm (Mehdilik İnancı ve Geç Dönem Mezhepler)
 
-*Anahtar kelimeler:* GÜZ DÖNEM SONU, Dönem Sonu Sınavı, Mehdi
+*Anahtar kelimeler:* Mehdi
 
 **Cevap anahtarı:** C) Mehdi olarak kabul edilen imamlar ölmemiştir, belirli bir yerde gizlenmiş ve zamanı gelince mutlaka dönecektir.
 

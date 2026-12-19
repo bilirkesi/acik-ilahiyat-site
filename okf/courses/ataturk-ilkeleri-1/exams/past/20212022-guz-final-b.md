@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T21:52:40Z }
 resource: /courses/ataturk-ilkeleri-1/exams/past/20212022-guz-final-b.md
 ---
 
@@ -18,13 +18,13 @@ resource: /courses/ataturk-ilkeleri-1/exams/past/20212022-guz-final-b.md
 
 Ders: Atatürk İlkeleri ve İnkılap Tarihi · AÖF. 20 soru. Cevap anahtarı var (PDF son sayfa).
 
-## 1. Dönem Sonu Sınavı Misak-ı Millî ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+## 1. Misak-ı Millî ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?
 
 *Ünite:* Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu
 
 *İlgili bölümler:* 3. bölüm (Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu)
 
-*Anahtar kelimeler:* Dönem Sonu Sınavı Misak-ı Millî
+*Anahtar kelimeler:* Misak-ı Millî
 
 **Cevap anahtarı:** E) Misak-ı Millî kararlarına göre , Havza ve Amasya Genelgeleri hazırlanmış ve yayımlanmıştır.
 
@@ -144,13 +144,13 @@ E) İbrahim Refet Bele
 
 **Çözüm:** Doğru cevap D) Musa Kazım Karabekir; konu ünitesi Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler; ilgili ders bölümleri 5. bölüm.
 
-## 8. 2022 GÜZ DÖNEM SONU - B Dönem Sonu Sınavı Mustafa Kemal Paşa “Siyasal ve askerî zaferler ne kadar büyük olurlarsa olsunlar, ekonomik zaferlerle taçlandırılmazlarsa, meydana gelen zaferler kalıcı olmaz, kısa zamanda söner.” sözünü aşağıdakilerin hangisinde dile getirmiştir?
+## 8. Mustafa Kemal Paşa “Siyasal ve askerî zaferler ne kadar büyük olurlarsa olsunlar, ekonomik zaferlerle taçlandırılmazlarsa, meydana gelen zaferler kalıcı olmaz, kısa zamanda söner.” sözünü aşağıdakilerin hangisinde dile getirmiştir?
 
 *Ünite:* Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler
 
 *İlgili bölümler:* 5. bölüm (Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler)
 
-*Anahtar kelimeler:* GÜZ DÖNEM SONU, Dönem Sonu Sınavı Mustafa Kemal Paşa, Siyasal
+*Anahtar kelimeler:* Mustafa Kemal Paşa, Siyasal
 
 **Cevap anahtarı:** A) Türkiye (İzmir) İktisat Kongresi’nde
 
@@ -252,13 +252,13 @@ E) Misak-ı Maarif
 
 **Çözüm:** Doğru cevap C) Milli Umdeler Beyannamesi; konu ünitesi Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri; ilgili ders bölümleri 4. bölüm.
 
-## 14. 2022 GÜZ DÖNEM SONU - B Dönem Sonu Sınavı Lozan Barış Konferansı'nda çözülemeyen Musul meselesinin çözümü için bir araya gelen Türk ve İngiliz heyetleri arasında yapılan görüşme aşağıdakilerden hangisidir?
+## 14. Lozan Barış Konferansı'nda çözülemeyen Musul meselesinin çözümü için bir araya gelen Türk ve İngiliz heyetleri arasında yapılan görüşme aşağıdakilerden hangisidir?
 
 *Ünite:* Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi
 
 *İlgili bölümler:* 6. bölüm (Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi)
 
-*Anahtar kelimeler:* GÜZ DÖNEM SONU, Dönem Sonu Sınavı Lozan Barış Konferansı'nda, Musul, Türk
+*Anahtar kelimeler:* Lozan Barış Konferansı'nda, Musul, Türk
 
 **Cevap anahtarı:** E) Haliç Konferansı
 

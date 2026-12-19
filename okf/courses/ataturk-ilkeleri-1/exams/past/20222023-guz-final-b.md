@@ -10,7 +10,7 @@ term: guz
 question_count: 60
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-10T15:49:40Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T21:52:40Z }
 resource: /courses/ataturk-ilkeleri-1/exams/past/20222023-guz-final-b.md
 ---
 
@@ -18,13 +18,13 @@ resource: /courses/ataturk-ilkeleri-1/exams/past/20222023-guz-final-b.md
 
 Ders: Atatürk İlkeleri ve İnkılap Tarihi · AÖF. 60 soru. Cevap anahtarı var (PDF son sayfa).
 
-## 1. Dönem Sonu Sınavı Mondros Mütarekesi’nin 7. Maddesine (İtilaf Devletleri güvenliklerini tehdit eden bir durumun ortaya çıkması halinde herhangi bir stratejik noktayı işgal edebilecek) dayanarak İngilizlerin ilk işgale başladığı yer aşağıdakilerden hangisidir?
+## 1. Mondros Mütarekesi’nin 7. Maddesine (İtilaf Devletleri güvenliklerini tehdit eden bir durumun ortaya çıkması halinde herhangi bir stratejik noktayı işgal edebilecek) dayanarak İngilizlerin ilk işgale başladığı yer aşağıdakilerden hangisidir?
 
 *Ünite:* Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu
 
 *İlgili bölümler:* 3. bölüm (Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu)
 
-*Anahtar kelimeler:* Dönem Sonu Sınavı Mondros Mütarekesi’nin, Maddesine, Devletleri
+*Anahtar kelimeler:* Mondros Mütarekesi’nin, Maddesine, Devletleri
 
 **Cevap anahtarı:** A) Musul
 
@@ -144,13 +144,13 @@ E) Gelenekçilik *
 
 **Çözüm:** Doğru cevap E) Gelenekçilik; konu ünitesi Atatürk Dönemi Türk Dış Politikası (1923-1938); ilgili ders bölümleri 8. bölüm.
 
-## 8. 2023 GÜZ DÖNEM SONU - B Dönem Sonu Sınavı I. Düzenli ordu kurulana kadar işgallere direnmişlerdir. II. Doğuda Kazım Karabekir Paşa önderliğinde örgütlenmişlerdir. III. Askeri disiplin ve hiyerarşi içine sokulamamışlardır. IV. Düşmana zarar vermiş ancak düşman ilerleyişini tamamen durduramamışlardır. Kuvayi Milliye birlikleri ile ilgili yukarıdaki ifadelerden hangisi/hangileri doğrudur?
+## 8. I. Düzenli ordu kurulana kadar işgallere direnmişlerdir. II. Doğuda Kazım Karabekir Paşa önderliğinde örgütlenmişlerdir. III. Askeri disiplin ve hiyerarşi içine sokulamamışlardır. IV. Düşmana zarar vermiş ancak düşman ilerleyişini tamamen durduramamışlardır. Kuvayi Milliye birlikleri ile ilgili yukarıdaki ifadelerden hangisi/hangileri doğrudur?
 
 *Ünite:* Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler
 
 *İlgili bölümler:* 5. bölüm (Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler)
 
-*Anahtar kelimeler:* GÜZ DÖNEM SONU, Dönem Sonu Sınavı, Düzenli, Doğuda Kazım Karabekir Paşa, Askeri, Düşmana, Kuvayi Milliye
+*Anahtar kelimeler:* Düzenli, Doğuda Kazım Karabekir Paşa, Askeri, Düşmana, Kuvayi Milliye
 
 **Cevap anahtarı:** E) I, II, III ve IV
 
@@ -270,13 +270,13 @@ E) Balfour Deklarasyonu *
 
 **Çözüm:** Doğru cevap E) Balfour Deklarasyonu; konu ünitesi Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler; ilgili ders bölümleri 5. bölüm.
 
-## 15. 2023 GÜZ DÖNEM SONU - B Dönem Sonu Sınavı -------, 10 Ağustos 1920’de Osmanlı Devleti ile İngiltere, Fransa, İtalya, Japonya, Ermenistan, Belçika, Yunanistan, Polonya, Romanya, Sırp-Hırvat-Slovenya ve Çekoslovakya arasında imzalanmıştır. Toplam 433 maddeden oluşan antlaşma ile Türkler için büyük güçlerin denetimi altında olan İstanbul ve küçülmüş bir Anadolu öngörülmüştür. Yukarıdaki par çada boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+## 15. -------, 10 Ağustos 1920’de Osmanlı Devleti ile İngiltere, Fransa, İtalya, Japonya, Ermenistan, Belçika, Yunanistan, Polonya, Romanya, Sırp-Hırvat-Slovenya ve Çekoslovakya arasında imzalanmıştır. Toplam 433 maddeden oluşan antlaşma ile Türkler için büyük güçlerin denetimi altında olan İstanbul ve küçülmüş bir Anadolu öngörülmüştür. Yukarıdaki par çada boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
 
 *Ünite:* Atatürk Dönemi Türk Dış Politikası (1923-1938)
 
 *İlgili bölümler:* 8. bölüm (Atatürk Dönemi Türk Dış Politikası (1923-1938))
 
-*Anahtar kelimeler:* GÜZ DÖNEM SONU, Dönem Sonu Sınavı, Ağustos, Osmanlı Devleti, Fransa, Japonya, Ermenistan, Belçika
+*Anahtar kelimeler:* Ağustos, Osmanlı Devleti, Fransa, Japonya, Ermenistan, Belçika, Yunanistan, Polonya
 
 **Cevap anahtarı:** B) Sevr Antlaşması
 
@@ -394,13 +394,13 @@ E) Dumlupınar Muharebesi
 
 **Çözüm:** Doğru cevap A) Sakarya Meydan Muharebesi; konu ünitesi Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler; ilgili ders bölümleri 5. bölüm.
 
-## 22. 2023 GÜZ DÖNEM SONU - B Dönem Sonu Sınavı 24 Ekim 1923’te kabul edilen bir kanunla, “Hâkimiyet-i Milliye Bayramı” olarak kutlanması kanunlaştırılan olay aşağıdakilerden hangisidir?
+## 22. 24 Ekim 1923’te kabul edilen bir kanunla, “Hâkimiyet-i Milliye Bayramı” olarak kutlanması kanunlaştırılan olay aşağıdakilerden hangisidir?
 
 *Ünite:* Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri
 
 *İlgili bölümler:* 4. bölüm (Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri)
 
-*Anahtar kelimeler:* GÜZ DÖNEM SONU, Dönem Sonu Sınavı, Ekim, Hâkimiyet-i Milliye Bayramı
+*Anahtar kelimeler:* Ekim, Hâkimiyet-i Milliye Bayramı
 
 **Cevap anahtarı:** B) Saltanatın kaldırılması
 
@@ -556,13 +556,13 @@ E) Midilli ve Ahikerya Adaları
 
 **Çözüm:** Doğru cevap A) Rodos, Oniki Ada ve Meis Adası; konu ünitesi Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi; ilgili ders bölümleri 6. bölüm.
 
-## 31. 2023 GÜZ DÖNEM SONU - B Dönem Sonu Sınavı 1916 yılında İngiliz-Fransız ve Ruslar arasındaki paylaşımı kabul etmesi karşılığında İtalya'ya Mersin hariç Antalya, Konya, Aydın ve İzmir'in verilmesini öngören fakat Rusya'daki yeni yönetim tarafından onalanmadığı için yürürlüğe giremeyen gizli paylaşım planı aşağıdakilerden hangisidir?
+## 31. 1916 yılında İngiliz-Fransız ve Ruslar arasındaki paylaşımı kabul etmesi karşılığında İtalya'ya Mersin hariç Antalya, Konya, Aydın ve İzmir'in verilmesini öngören fakat Rusya'daki yeni yönetim tarafından onalanmadığı için yürürlüğe giremeyen gizli paylaşım planı aşağıdakilerden hangisidir?
 
 *Ünite:* Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu
 
 *İlgili bölümler:* 3. bölüm (Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu)
 
-*Anahtar kelimeler:* GÜZ DÖNEM SONU, Dönem Sonu Sınavı, Fransız, Ruslar, Mersin, Antalya, Konya, Aydın
+*Anahtar kelimeler:* Fransız, Ruslar, Mersin, Antalya, Konya, Aydın, Rusya'daki
 
 **Cevap anahtarı:** A) St. Jean de Maurienne Antlaşması
 
@@ -664,13 +664,13 @@ E) Azınlıklar Türklerle beraber eğitim alacak kendi okullarını açamayacak
 
 **Çözüm:** Doğru cevap E) Azınlıklar Türklerle beraber eğitim alacak kendi okullarını açamayacaklardır.; konu ünitesi Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi; ilgili ders bölümleri 6. bölüm.
 
-## 37. 2023 GÜZ DÖNEM SONU - B Dönem Sonu Sınavı Aşağıdakilerden hangisi 20 Ocak 1921’de kabul edilen Teşkilat-ı Esasiye Kanunu’nun maddelerinden biri değildir?
+## 37. Aşağıdakilerden hangisi 20 Ocak 1921’de kabul edilen Teşkilat-ı Esasiye Kanunu’nun maddelerinden biri değildir?
 
-*Ünite:* Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu
+*Ünite:* Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler
 
-*İlgili bölümler:* 1. bölüm (Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu)
+*İlgili bölümler:* 7. bölüm (Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler)
 
-*Anahtar kelimeler:* GÜZ DÖNEM SONU, Dönem Sonu Sınavı Aşağıdakilerden, Ocak, Teşkilat-ı Esasiye Kanunu’nun
+*Anahtar kelimeler:* Ocak, Teşkilat-ı Esasiye Kanunu’nun
 
 **Cevap anahtarı:** D) Büyük Millet Meclisi nin, illerin ileri gelenleri arasından belirlenen üyelerden oluşması
 
@@ -680,7 +680,7 @@ C) Egemenliğin kayıtsız şartsız millet e ait olması
 D) Büyük Millet Meclisi nin, illerin ileri gelenleri arasından belirlenen üyelerden oluşması *
 E) Türkiye Devleti 'nin, Büyük Millet Meclisi tarafından yönetilmesi
 
-**Çözüm:** Doğru cevap D) Büyük Millet Meclisi nin, illerin ileri gelenleri arasından belirlenen üyelerden oluşması; konu ünitesi Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu; ilgili ders bölümleri 1. bölüm.
+**Çözüm:** Doğru cevap D) Büyük Millet Meclisi nin, illerin ileri gelenleri arasından belirlenen üyelerden oluşması; konu ünitesi Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler; ilgili ders bölümleri 7. bölüm.
 
 ## 38. Aşağıdakilerden hangisi Lozan Konferansı'na katılacak heyete taviz verilmemesi için talimat verilen konulardan biri değildir?
 
@@ -772,13 +772,13 @@ E) Başkomutanlık Meydan Muharebesi
 
 **Çözüm:** Doğru cevap A) I. İnönü Muharebesi; konu ünitesi Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler; ilgili ders bölümleri 5. bölüm.
 
-## 43. 2023 GÜZ DÖNEM SONU - B Dönem Sonu Sınavı Türkiye ile Sovyetler Birliği sınırına kesin ve son şeklini veren antlaşma aşağıdakilerden hangisidir?
+## 43. Türkiye ile Sovyetler Birliği sınırına kesin ve son şeklini veren antlaşma aşağıdakilerden hangisidir?
 
 *Ünite:* Atatürk Dönemi Türk Dış Politikası (1923-1938)
 
 *İlgili bölümler:* 8. bölüm (Atatürk Dönemi Türk Dış Politikası (1923-1938))
 
-*Anahtar kelimeler:* GÜZ DÖNEM SONU, Dönem Sonu Sınavı Türkiye, Sovyetler Birliği
+*Anahtar kelimeler:* Türkiye, Sovyetler Birliği
 
 **Cevap anahtarı:** D) Kars Antlaşması
 
@@ -896,13 +896,13 @@ E) Güven ve Dostluk Antlaşması
 
 **Çözüm:** Doğru cevap C) Sâdâbât Paktı; konu ünitesi Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi; ilgili ders bölümleri 6. bölüm.
 
-## 50. 2023 GÜZ DÖNEM SONU - B Dönem Sonu Sınavı  Üstünlük Türk ordusuna geçmiştir.  Önce Sakarya Nehri’nin doğusu, sonra da Afyonkarahisar-Eskişehir hattına kadar olan vatan toprakları Yunanlılardan temizlenmiştir.  Zaferden sonra Türk milleti Başkomutan Mustafa Kemal Paşa’ya TBMM aracılığıyla 19 Eylül 1921 tarihinde Gazi unvanı ve Mareşal rütbesini vermiştir. Yukarıda verilen sonuçlar Kurtuluş Savaşı'nın hangi muharebesine aittir?
+## 50.  Üstünlük Türk ordusuna geçmiştir.  Önce Sakarya Nehri’nin doğusu, sonra da Afyonkarahisar-Eskişehir hattına kadar olan vatan toprakları Yunanlılardan temizlenmiştir.  Zaferden sonra Türk milleti Başkomutan Mustafa Kemal Paşa’ya TBMM aracılığıyla 19 Eylül 1921 tarihinde Gazi unvanı ve Mareşal rütbesini vermiştir. Yukarıda verilen sonuçlar Kurtuluş Savaşı'nın hangi muharebesine aittir?
 
 *Ünite:* Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler
 
 *İlgili bölümler:* 5. bölüm (Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler)
 
-*Anahtar kelimeler:* GÜZ DÖNEM SONU, Dönem Sonu Sınavı, Türk, Sakarya Nehri’nin, Afyonkarahisar-Eskişehir, Yunanlılardan, Zaferden, Başkomutan Mustafa Kemal Paşa’ya TBMM
+*Anahtar kelimeler:* Türk, Sakarya Nehri’nin, Afyonkarahisar-Eskişehir, Yunanlılardan, Zaferden, Başkomutan Mustafa Kemal Paşa’ya TBMM, Eylül, Gazi
 
 **Cevap anahtarı:** C) Sakarya Muharebesi
 
@@ -1022,13 +1022,13 @@ E) Milli Umdeler Beyannamesi *
 
 **Çözüm:** Doğru cevap E) Milli Umdeler Beyannamesi; konu ünitesi Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri; ilgili ders bölümleri 4. bölüm.
 
-## 57. 2023 GÜZ DÖNEM SONU - B Dönem Sonu Sınavı 1913'te Türk Yurdu dergisinde neşredilen "Türkleşmek, İslâmlaşmak, Muâsırlaşmak" adlı çalışmanın sahibi olan Osmanlı aydını aşağıdakilerden hangisidir?
+## 57. 1913'te Türk Yurdu dergisinde neşredilen "Türkleşmek, İslâmlaşmak, Muâsırlaşmak" adlı çalışmanın sahibi olan Osmanlı aydını aşağıdakilerden hangisidir?
 
-*Ünite:* Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu
+*Ünite:* Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler
 
-*İlgili bölümler:* 1. bölüm (Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu)
+*İlgili bölümler:* 7. bölüm (Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler)
 
-*Anahtar kelimeler:* GÜZ DÖNEM SONU, Dönem Sonu Sınavı, Türk Yurdu, Türkleşmek, Muâsırlaşmak, Osmanlı
+*Anahtar kelimeler:* Türk Yurdu, Türkleşmek, Muâsırlaşmak, Osmanlı
 
 **Cevap anahtarı:** E) Ziya Gökalp
 
@@ -1038,7 +1038,7 @@ C) Ahmet Mithat Efendi
 D) Yusuf Akçura
 E) Ziya Gökalp *
 
-**Çözüm:** Doğru cevap E) Ziya Gökalp; konu ünitesi Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu; ilgili ders bölümleri 1. bölüm.
+**Çözüm:** Doğru cevap E) Ziya Gökalp; konu ünitesi Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler; ilgili ders bölümleri 7. bölüm.
 
 ## 58. Aşağıdakilerden hangisi Sevr Antlaşması 'na karşı gösterilen tepkilerden biri değildir?
 

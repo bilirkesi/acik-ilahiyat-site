@@ -10,7 +10,7 @@ term: guz
 question_count: 60
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-11T08:29:26Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T21:52:40Z }
 resource: /courses/turk-dili-1/exams/past/20242025-guz-final-a.md
 ---
 
@@ -172,13 +172,13 @@ E) I ve V
 
 **Çözüm:** Doğru cevap C) III ve IV; konu ünitesi Türkçenin Gelişimi ve Tarihsel Dönemleri; ilgili ders bölümleri 2. bölüm.
 
-## 10. Dönem Sonu Sınavı "Muhakemetü’l-Lügateyn" adlı eser, Türkçenin hangi döneminin özelliklerini yansıtır?
+## 10. "Muhakemetü’l-Lügateyn" adlı eser, Türkçenin hangi döneminin özelliklerini yansıtır?
 
 *Ünite:* Türkçenin Gelişimi ve Tarihsel Dönemleri
 
 *İlgili bölümler:* 2. bölüm (Türk Dilinin Tarihsel Gelişimi ve Kullanılan Alfabeler)
 
-*Anahtar kelimeler:* Dönem Sonu Sınavı, Muhakemetü’l-Lügateyn, Türkçenin
+*Anahtar kelimeler:* Muhakemetü’l-Lügateyn, Türkçenin
 
 **Cevap anahtarı:** A) Çağatay Türkçesi
 
@@ -584,13 +584,13 @@ E) Bütün kış sınavlara harıl harıl çalışmaktan başka ne yaptı? *
 
 **Çözüm:** Doğru cevap E) Bütün kış sınavlara harıl harıl çalışmaktan başka ne yaptı?; konu ünitesi Türkçenin Söz Varlığı; ilgili ders bölümleri 6. bölüm.
 
-## 34. Dönem Sonu Sınavı ------- toplumda belli bir sosyal sınıfa mensup olanların, daha çok toplum dışı olarak algılanan ve damgalanmış grupların, toplumun diğer kesimlerinden ayrılmak veya gizlenmek içgüdüsüyle kendilerine sözcük ve deyimlerle oluşturdukları konuşma sistemidir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+## 34. ------- toplumda belli bir sosyal sınıfa mensup olanların, daha çok toplum dışı olarak algılanan ve damgalanmış grupların, toplumun diğer kesimlerinden ayrılmak veya gizlenmek içgüdüsüyle kendilerine sözcük ve deyimlerle oluşturdukları konuşma sistemidir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
 
 *Ünite:* Türkçenin Söz Varlığı
 
 *İlgili bölümler:* 6. bölüm (Türkçenin Söz Varlığı, Deyimler ve Atasözleri)
 
-*Anahtar kelimeler:* Dönem Sonu Sınavı, Yukarıdaki
+*Anahtar kelimeler:* Yukarıdaki
 
 **Cevap anahtarı:** A) Argo
 
@@ -724,13 +724,13 @@ E) Çocukluğumun geçtiği bu köyde yine daracık sokaklarda gezindim. *
 
 **Çözüm:** Doğru cevap E) Çocukluğumun geçtiği bu köyde yine daracık sokaklarda gezindim.; konu ünitesi Ses Bilgisi; ilgili ders bölümleri 3. bölüm.
 
-## 42. Dönem Sonu Sınavı I. Soğut yazı sistemi geliştirilerek oluşturulmuş bir alfabedir. II. Hitaylar, Moğollar, Mançular gibi halkların alfabelerine kaynaklık etmiştir. III. Göç Destanı bu alfabe ile yazılmıştır. IV. Uzun bir süre büyük bir kültür birikiminin taşıyıcısı olmuştur. Yukarıda özellikleri verilen Türkçenin yazımında kullanılan alfabe aşağıdakilerden hangisidir?
+## 42. I. Soğut yazı sistemi geliştirilerek oluşturulmuş bir alfabedir. II. Hitaylar, Moğollar, Mançular gibi halkların alfabelerine kaynaklık etmiştir. III. Göç Destanı bu alfabe ile yazılmıştır. IV. Uzun bir süre büyük bir kültür birikiminin taşıyıcısı olmuştur. Yukarıda özellikleri verilen Türkçenin yazımında kullanılan alfabe aşağıdakilerden hangisidir?
 
 *Ünite:* Türkçenin Gelişimi ve Tarihsel Dönemleri
 
 *İlgili bölümler:* 2. bölüm (Türk Dilinin Tarihsel Gelişimi ve Kullanılan Alfabeler)
 
-*Anahtar kelimeler:* Dönem Sonu Sınavı, Soğut, Hitaylar, Moğollar, Mançular, Göç Destanı, Uzun, Yukarıda
+*Anahtar kelimeler:* Soğut, Hitaylar, Moğollar, Mançular, Göç Destanı, Uzun, Yukarıda, Türkçenin
 
 **Cevap anahtarı:** B) Uygur alfabesi
 
