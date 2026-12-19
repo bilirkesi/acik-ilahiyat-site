@@ -677,6 +677,762 @@
    ],
    "hint": "Masdarı تعليم ta'lîm.",
    "type": "multiple_choice"
+  },
+  {
+   "question": "Aşağıdaki seslerden hangisi Osmanlı alfabesinde kalın ve ince olmak üzere iki ayrı harfle gösterilir?",
+   "answerOptions": [
+    {
+     "text": "k",
+     "isCorrect": true,
+     "rationale": "Doğru. Kalın k kaf (ق), ince k kef (ك) ile yazılır."
+    },
+    {
+     "text": "b",
+     "isCorrect": false,
+     "rationale": "b sesi için tek harf vardır: be (ب)."
+    },
+    {
+     "text": "m",
+     "isCorrect": false,
+     "rationale": "m sesi için tek harf vardır: mim (م)."
+    },
+    {
+     "text": "v",
+     "isCorrect": false,
+     "rationale": "v sesi için tek harf vardır: vav (و)."
+    }
+   ],
+   "hint": "Kaf ile kef'i düşün.",
+   "type": "multiple_choice"
+  },
+  {
+   "question": "Yazıldığı hâlde okunmayan, ne ünlü ne ünsüz gösteren vav'a ne ad verilir?",
+   "answerOptions": [
+    {
+     "text": "Kâf-ı nûnî",
+     "isCorrect": false,
+     "rationale": "Kâf-ı nûnî genizsi ñ sesini gösteren üç noktalı keftir (ڭ)."
+    },
+    {
+     "text": "Vav-ı ma'dûle",
+     "isCorrect": true,
+     "rationale": "Doğru. Vav-ı ma'dûle yazılır ama okunmaz; bir ses göstermez (ör. خواجه hâce)."
+    },
+    {
+     "text": "Güzel he",
+     "isCorrect": false,
+     "rationale": "Güzel he kelime sonunda e/a ünlüsünü gösteren he'dir (ه)."
+    },
+    {
+     "text": "Elif-i maksûre",
+     "isCorrect": false,
+     "rationale": "Elif-i maksûre kelime sonunda a okunan ye'dir (ى)."
+    }
+   ],
+   "hint": "خواجه (hâce) kelimesindeki vav'ı düşün.",
+   "type": "multiple_choice"
+  },
+  {
+   "question": "Türkçe bir kelimede kalın ünlülerle birlikte geçen k sesi hangi harfle yazılır?",
+   "answerOptions": [
+    {
+     "text": "ك (kef)",
+     "isCorrect": false,
+     "rationale": "Kef ince ünlülü kelimelerde kullanılır (ör. كل gel)."
+    },
+    {
+     "text": "ڭ (kâf-ı nûnî)",
+     "isCorrect": false,
+     "rationale": "Kâf-ı nûnî genizsi ñ sesini gösterir."
+    },
+    {
+     "text": "ق (kaf)",
+     "isCorrect": true,
+     "rationale": "Doğru. Kalın ünlülü kelimelerde k sesi kaf ile yazılır (ör. قوش kuş)."
+    },
+    {
+     "text": "گ (kâf-ı Fârisî)",
+     "isCorrect": false,
+     "rationale": "Kâf-ı Fârisî g sesini gösterir."
+    }
+   ],
+   "hint": "Kalın ünlüler kalın ünsüzlerle yazılır.",
+   "type": "multiple_choice"
+  },
+  {
+   "question": "وقتاكي (vaktâki) bağlama edatının anlamı nedir?",
+   "answerOptions": [
+    {
+     "text": "Ne vakit ki",
+     "isCorrect": true,
+     "rationale": "Doğru. Vaktâki \"ne vakit ki, ne zaman ki\" anlamında bir bağlama edatıdır."
+    },
+    {
+     "text": "Çünkü",
+     "isCorrect": false,
+     "rationale": "\"Çünkü\" anlamı vaktâkiye ait değildir."
+    },
+    {
+     "text": "Özellikle",
+     "isCorrect": false,
+     "rationale": "\"Özellikle\" bir zarftır, vaktâkinin anlamı değildir."
+    },
+    {
+     "text": "Gerçekte",
+     "isCorrect": false,
+     "rationale": "\"Gerçekte\" fi'l-hakîka zarfının anlamıdır."
+    }
+   ],
+   "hint": "Edatın içinde \"vakit\" kelimesi var.",
+   "type": "multiple_choice"
+  },
+  {
+   "question": "Farsça -âne ekiyle yapılmış ve \"dostça\" anlamına gelen zarf hangisidir?",
+   "answerOptions": [
+    {
+     "text": "Berren",
+     "isCorrect": false,
+     "rationale": "Berren tenvinli Arapça bir zarftır: \"kara yoluyla\"."
+    },
+    {
+     "text": "Dâimen",
+     "isCorrect": false,
+     "rationale": "Dâimen \"daima, her zaman\" anlamında tenvinli bir zarftır."
+    },
+    {
+     "text": "Fi'l-hakîka",
+     "isCorrect": false,
+     "rationale": "Fi'l-hakîka \"gerçekte\" anlamındadır."
+    },
+    {
+     "text": "Muhibbâne",
+     "isCorrect": true,
+     "rationale": "Doğru. Muhib (seven, dost) + Farsça -âne eki: \"dostça\"."
+    }
+   ],
+   "hint": "Muhib: seven, dost.",
+   "type": "multiple_choice"
+  },
+  {
+   "question": "Farsçada \"on iki\" sayısının karşılığı hangisidir?",
+   "answerOptions": [
+    {
+     "text": "Sîzdeh",
+     "isCorrect": false,
+     "rationale": "Sîzdeh on üçtür."
+    },
+    {
+     "text": "Devâzdeh",
+     "isCorrect": true,
+     "rationale": "Doğru. Devâzdeh on ikidir."
+    },
+    {
+     "text": "Nûzdeh",
+     "isCorrect": false,
+     "rationale": "Nûzdeh on dokuzdur."
+    },
+    {
+     "text": "Bîst",
+     "isCorrect": false,
+     "rationale": "Bîst yirmidir."
+    }
+   ],
+   "hint": "Dü (iki) + deh (on).",
+   "type": "multiple_choice"
+  },
+  {
+   "question": "Osmanlı tarih yazımında hicrî ayın ikinci on gününü belirtmek için hangi kelime kullanılır?",
+   "answerOptions": [
+    {
+     "text": "Evâil",
+     "isCorrect": false,
+     "rationale": "Evâil ayın ilk on günüdür."
+    },
+    {
+     "text": "Evâsıt",
+     "isCorrect": true,
+     "rationale": "Doğru. Evâsıt ayın ikinci (orta) on günüdür."
+    },
+    {
+     "text": "Evâhir",
+     "isCorrect": false,
+     "rationale": "Evâhir ayın son on günüdür."
+    },
+    {
+     "text": "Selh",
+     "isCorrect": false,
+     "rationale": "Selh ayın son günüdür."
+    }
+   ],
+   "hint": "Evâil, evâsıt, evâhir: ilk, orta, son.",
+   "type": "multiple_choice"
+  },
+  {
+   "question": "Arapça kelimelerin içinde ve sonunda ünlü görevindeki vav hangi sesi verir?",
+   "answerOptions": [
+    {
+     "text": "ö",
+     "isCorrect": false,
+     "rationale": "Arapçada ö ünlüsü yoktur."
+    },
+    {
+     "text": "â",
+     "isCorrect": false,
+     "rationale": "Uzun â elif ile gösterilir."
+    },
+    {
+     "text": "û",
+     "isCorrect": true,
+     "rationale": "Doğru. Ünlü görevindeki vav Arapça kelimelerde uzun û okunur (ör. مكتوب mektûb)."
+    },
+    {
+     "text": "ı",
+     "isCorrect": false,
+     "rationale": "Arapçada ı ünlüsü yoktur; uzun î ye ile gösterilir."
+    }
+   ],
+   "hint": "Arapçada o/ö ünlüsü yoktur.",
+   "type": "multiple_choice"
+  },
+  {
+   "question": "Aşağıdakilerden hangisi hicrî takvimin (Arapça ayların) aylarından biridir?",
+   "answerOptions": [
+    {
+     "text": "Teşrîn-i evvel",
+     "isCorrect": false,
+     "rationale": "Teşrîn-i evvel Rûmî takvimde ekim ayıdır."
+    },
+    {
+     "text": "Kânûn-ı sânî",
+     "isCorrect": false,
+     "rationale": "Kânûn-ı sânî Rûmî takvimde ocak ayıdır."
+    },
+    {
+     "text": "Cemâziyelâhir",
+     "isCorrect": true,
+     "rationale": "Doğru. Cemâziyelâhir hicrî takvimin altıncı ayıdır."
+    },
+    {
+     "text": "Mart",
+     "isCorrect": false,
+     "rationale": "Mart Rûmî ve milâdî takvim ayıdır."
+    }
+   ],
+   "hint": "Rûmî aylarla karıştırma.",
+   "type": "multiple_choice"
+  },
+  {
+   "question": "Aşağıdaki harflerden hangisi Arapça kelimelerde kalın okunan ünsüzlerdendir?",
+   "answerOptions": [
+    {
+     "text": "ص (sad)",
+     "isCorrect": true,
+     "rationale": "Doğru. Sad kalın ünsüzlerdendir ve yanındaki ünlüyü kalın okutur."
+    },
+    {
+     "text": "س (sin)",
+     "isCorrect": false,
+     "rationale": "Sin ince s sesini gösterir."
+    },
+    {
+     "text": "ث (se)",
+     "isCorrect": false,
+     "rationale": "Se (peltek s) kalın ünsüzler arasında sayılmaz."
+    },
+    {
+     "text": "ك (kef)",
+     "isCorrect": false,
+     "rationale": "Kef ince k sesini gösterir; kalın k kaf'tır."
+    }
+   ],
+   "hint": "Ha, hı, sad, dad, tı, zı, ayın, gayın, kaf.",
+   "type": "multiple_choice"
+  },
+  {
+   "question": "Aşağıdaki kelimelerden hangisi cem'-i mükesser (kırık çoğul) değildir?",
+   "answerOptions": [
+    {
+     "text": "Umûr",
+     "isCorrect": false,
+     "rationale": "Umûr, emr kelimesinin fu'ûl vezninde kırık çoğuludur."
+    },
+    {
+     "text": "Hudûd",
+     "isCorrect": false,
+     "rationale": "Hudûd, hadd kelimesinin fu'ûl vezninde kırık çoğuludur."
+    },
+    {
+     "text": "Akvâl",
+     "isCorrect": false,
+     "rationale": "Akvâl, kavl kelimesinin ef'âl vezninde kırık çoğuludur."
+    },
+    {
+     "text": "Kelimât",
+     "isCorrect": true,
+     "rationale": "Doğru. Kelimât, kelime'ye -ât eklenerek yapılmış cem'-i müennes-i sâlimdir."
+    }
+   ],
+   "hint": "Sonu -ât ile biten kurallı çoğula bak.",
+   "type": "multiple_choice"
+  },
+  {
+   "question": "معلمات (muallimât) kelimesi hangi çokluk türüne örnektir?",
+   "answerOptions": [
+    {
+     "text": "Cem'-i müzekker-i sâlim",
+     "isCorrect": false,
+     "rationale": "Müzekker kurallı çoğul -în/-ûn ile yapılır (ör. memûrîn)."
+    },
+    {
+     "text": "Cem'-i müennes-i sâlim",
+     "isCorrect": true,
+     "rationale": "Doğru. Muallime'nin dişilik alâmeti kaldırılıp -ât eklenmiştir."
+    },
+    {
+     "text": "Cem'-i mükesser",
+     "isCorrect": false,
+     "rationale": "Kırık çoğulda kelimenin vezni değişir; muallimât'ta kök yapısı korunmuştur."
+    },
+    {
+     "text": "Tesniye",
+     "isCorrect": false,
+     "rationale": "Tesniye ikilik bildirir ve -eyn/-ân ile yapılır."
+    }
+   ],
+   "hint": "-ât eki hangi cinsin kurallı çoğuludur?",
+   "type": "multiple_choice"
+  },
+  {
+   "question": "Aşağıdaki kelimelerden hangisi dişilik alâmeti taşımadığı hâlde manevî (itibarî) müennes sayılır?",
+   "answerOptions": [
+    {
+     "text": "Kâtibe",
+     "isCorrect": false,
+     "rationale": "Kâtibe kapalı te (açık te/he) alâmetiyle müennestir."
+    },
+    {
+     "text": "Kübrâ",
+     "isCorrect": false,
+     "rationale": "Kübrâ elif-i maksûre alâmetiyle müennestir."
+    },
+    {
+     "text": "Meryem",
+     "isCorrect": true,
+     "rationale": "Doğru. Meryem kadın adı olduğu için alâmetsiz, manevî müennestir."
+    },
+    {
+     "text": "Sahrâ",
+     "isCorrect": false,
+     "rationale": "Sahrâ elif-i memdûde alâmetiyle müennestir."
+    }
+   ],
+   "hint": "Kadın adları, ülke adları, çift organlar.",
+   "type": "multiple_choice"
+  },
+  {
+   "question": "Arapçada yeni anlamlar türetmek için kök harflerinin başına, ortasına veya sonuna eklenen harflere ne ad verilir?",
+   "answerOptions": [
+    {
+     "text": "Aslî harfler",
+     "isCorrect": false,
+     "rationale": "Aslî harfler kelimenin kök harfleridir; sonradan eklenmez."
+    },
+    {
+     "text": "İllet harfleri",
+     "isCorrect": false,
+     "rationale": "İllet harfleri elif, vav, ye'dir; kökte de bulunabilir."
+    },
+    {
+     "text": "Zâid harfler",
+     "isCorrect": true,
+     "rationale": "Doğru. Köke eklenen harfler zâid (ilave) harflerdir."
+    },
+    {
+     "text": "Şemsî harfler",
+     "isCorrect": false,
+     "rationale": "Şemsî harfler lâm-ı ta'rîfin okunuşuyla ilgilidir."
+    }
+   ],
+   "hint": "Aslî olmayan harfler.",
+   "type": "multiple_choice"
+  },
+  {
+   "question": "Arapçada tek bir varlığı bildiren (tekil) isme ne ad verilir?",
+   "answerOptions": [
+    {
+     "text": "Müfred",
+     "isCorrect": true,
+     "rationale": "Doğru. Tekil isme müfred denir."
+    },
+    {
+     "text": "Tesniye",
+     "isCorrect": false,
+     "rationale": "Tesniye ikilik bildirir."
+    },
+    {
+     "text": "Cem'",
+     "isCorrect": false,
+     "rationale": "Cem' çoğul bildirir."
+    },
+    {
+     "text": "Müzekker",
+     "isCorrect": false,
+     "rationale": "Müzekker sayıyı değil eril cinsi bildirir."
+    }
+   ],
+   "hint": "Sayı bakımından üç durum: tekil, ikil, çoğul.",
+   "type": "multiple_choice"
+  },
+  {
+   "question": "Aksâm-ı seb'aya göre aslî harflerinden biri hemze olan kelimelere ne ad verilir?",
+   "answerOptions": [
+    {
+     "text": "Muzâaf",
+     "isCorrect": false,
+     "rationale": "Muzâafta ikinci ve üçüncü aslî harf aynıdır."
+    },
+    {
+     "text": "Mehmûz",
+     "isCorrect": true,
+     "rationale": "Doğru. Aslî harflerinden biri hemze olan kelimeler mehmûzdur (ör. emr, suâl)."
+    },
+    {
+     "text": "Misâl",
+     "isCorrect": false,
+     "rationale": "Misâlde ilk aslî harf illet harfidir."
+    },
+    {
+     "text": "Nâkıs",
+     "isCorrect": false,
+     "rationale": "Nâkıste son aslî harf illet harfidir."
+    }
+   ],
+   "hint": "Hemze: Arapça \"hemz\".",
+   "type": "multiple_choice"
+  },
+  {
+   "question": "Aksâm-ı seb'aya göre ikinci ve üçüncü aslî harfi aynı olan kelimelere (ör. hakk, redd) ne ad verilir?",
+   "answerOptions": [
+    {
+     "text": "Ecvef",
+     "isCorrect": false,
+     "rationale": "Ecvefte ikinci aslî harf illet harfidir."
+    },
+    {
+     "text": "Lefîf",
+     "isCorrect": false,
+     "rationale": "Lefîfte iki illet harfi bulunur."
+    },
+    {
+     "text": "Sâlim",
+     "isCorrect": false,
+     "rationale": "Sâlim kelimede illet harfi, hemze ya da tekrar eden harf yoktur."
+    },
+    {
+     "text": "Muzâaf",
+     "isCorrect": true,
+     "rationale": "Doğru. İkinci ve üçüncü aslî harfi aynı olan kelimeler muzâaftır."
+    }
+   ],
+   "hint": "Aynı harf iki kez: şeddeyle yazılır.",
+   "type": "multiple_choice"
+  },
+  {
+   "question": "عقل (akl) kökünden mücerred sülâsînin ism-i mef'ûl vezninde türeyen kelime hangisidir?",
+   "answerOptions": [
+    {
+     "text": "Âkıl",
+     "isCorrect": false,
+     "rationale": "Âkıl fâ'il vezninde ism-i fâildir."
+    },
+    {
+     "text": "Ma'kûl",
+     "isCorrect": true,
+     "rationale": "Doğru. Ma'kûl mef'ûl veznindedir: \"akla uygun\"."
+    },
+    {
+     "text": "Ta'akkul",
+     "isCorrect": false,
+     "rationale": "Ta'akkul tefa''ul bâbının masdarıdır."
+    },
+    {
+     "text": "Ukalâ",
+     "isCorrect": false,
+     "rationale": "Ukalâ âkıl kelimesinin kırık çoğuludur."
+    }
+   ],
+   "hint": "İsm-i mef'ûl vezni: mef'ûl.",
+   "type": "multiple_choice"
+  },
+  {
+   "question": "علم (ilm) kökünden mücerred sülâsînin ism-i fâil vezninde türeyen kelime hangisidir?",
+   "answerOptions": [
+    {
+     "text": "Âlim",
+     "isCorrect": true,
+     "rationale": "Doğru. Âlim fâ'il veznindedir: \"bilen\"."
+    },
+    {
+     "text": "Ma'lûm",
+     "isCorrect": false,
+     "rationale": "Ma'lûm mef'ûl vezninde ism-i mef'ûldür."
+    },
+    {
+     "text": "Ta'lîm",
+     "isCorrect": false,
+     "rationale": "Ta'lîm tef'îl bâbının masdarıdır."
+    },
+    {
+     "text": "Ulûm",
+     "isCorrect": false,
+     "rationale": "Ulûm ilm kelimesinin kırık çoğuludur."
+    }
+   ],
+   "hint": "İsm-i fâil vezni: fâ'il.",
+   "type": "multiple_choice"
+  },
+  {
+   "question": "Dört aslî harften oluşan ve zâid harf almamış masdarlara ne ad verilir?",
+   "answerOptions": [
+    {
+     "text": "Mücerred sülâsî",
+     "isCorrect": false,
+     "rationale": "Sülâsî üç aslî harflidir."
+    },
+    {
+     "text": "Mezîdünfih sülâsî",
+     "isCorrect": false,
+     "rationale": "Mezîdünfih masdarlar zâid harf almıştır."
+    },
+    {
+     "text": "Mücerred rubâî",
+     "isCorrect": true,
+     "rationale": "Doğru. Dört aslî harfli, zâid harfsiz masdarlar mücerred rubâîdir (ör. fa'lele: zelzele)."
+    },
+    {
+     "text": "İsm-i fâil",
+     "isCorrect": false,
+     "rationale": "İsm-i fâil bir masdar türü değil, türemiş isimdir."
+    }
+   ],
+   "hint": "Rubâ': dört.",
+   "type": "multiple_choice"
+  },
+  {
+   "question": "تحمل (tahammül) kelimesi hangi bâbın masdarıdır?",
+   "answerOptions": [
+    {
+     "text": "If'âl",
+     "isCorrect": false,
+     "rationale": "If'âl masdarı ikrâm, inkâr gibi kelimelerdir."
+    },
+    {
+     "text": "Tef'îl",
+     "isCorrect": false,
+     "rationale": "Tef'îl masdarı ta'lîm, tasdîk gibi kelimelerdir."
+    },
+    {
+     "text": "Tefa''ul",
+     "isCorrect": true,
+     "rationale": "Doğru. Tahammül tefa''ul (تفعّل) kalıbındadır."
+    },
+    {
+     "text": "Müfâ'ale",
+     "isCorrect": false,
+     "rationale": "Müfâ'ale masdarı muhâfaza, mukâbele gibi kelimelerdir."
+    }
+   ],
+   "hint": "Te + ikinci aslî harf şeddeli.",
+   "type": "multiple_choice"
+  },
+  {
+   "question": "محافظ (muhâfız) kelimesi hangi bâbın ism-i fâilidir?",
+   "answerOptions": [
+    {
+     "text": "If'âl",
+     "isCorrect": false,
+     "rationale": "If'âlin ism-i fâili muf'il veznindedir (ör. münkir)."
+    },
+    {
+     "text": "Tef'îl",
+     "isCorrect": false,
+     "rationale": "Tef'îlin ism-i fâili mufa''il veznindedir (ör. muallim)."
+    },
+    {
+     "text": "Tefâ'ul",
+     "isCorrect": false,
+     "rationale": "Tefâ'ulün ism-i fâili mütefâ'il veznindedir (ör. mütekâmil)."
+    },
+    {
+     "text": "Müfâ'ale",
+     "isCorrect": true,
+     "rationale": "Doğru. Muhâfaza masdarından mufâ'il vezninde ism-i fâil: muhâfız."
+    }
+   ],
+   "hint": "Muhâfaza masdarını düşün.",
+   "type": "multiple_choice"
+  },
+  {
+   "question": "مكرم (mükerrem) kelimesi hangi bâbın hangi türemiş ismidir?",
+   "answerOptions": [
+    {
+     "text": "Tef'îl bâbının ism-i mef'ûlü",
+     "isCorrect": true,
+     "rationale": "Doğru. Tekrîm masdarından mufa''al vezninde ism-i mef'ûl: mükerrem."
+    },
+    {
+     "text": "Tef'îl bâbının ism-i fâili",
+     "isCorrect": false,
+     "rationale": "Tef'îlin ism-i fâili mufa''il veznindedir: mükerrim."
+    },
+    {
+     "text": "If'âl bâbının ism-i fâili",
+     "isCorrect": false,
+     "rationale": "If'âlin ism-i fâili muf'il veznindedir: mükrim."
+    },
+    {
+     "text": "Mücerred sülâsînin ism-i mef'ûlü",
+     "isCorrect": false,
+     "rationale": "Mücerredin ism-i mef'ûlü mef'ûl veznindedir: mekrûm."
+    }
+   ],
+   "hint": "Şeddeli ikinci harf ve üstünlü (a/e) okunuş.",
+   "type": "multiple_choice"
+  },
+  {
+   "question": "If'âl bâbının ism-i fâil vezni hangisidir?",
+   "answerOptions": [
+    {
+     "text": "Mufa''il",
+     "isCorrect": false,
+     "rationale": "Mufa''il tef'îl bâbının ism-i fâil veznidir."
+    },
+    {
+     "text": "Muf'il",
+     "isCorrect": true,
+     "rationale": "Doğru. If'âlin ism-i fâili muf'il veznindedir (ör. münkir, müslim)."
+    },
+    {
+     "text": "Mütefa''il",
+     "isCorrect": false,
+     "rationale": "Mütefa''il tefa''ul bâbının ism-i fâil veznidir."
+    },
+    {
+     "text": "Mufâ'il",
+     "isCorrect": false,
+     "rationale": "Mufâ'il müfâ'ale bâbının ism-i fâil veznidir."
+    }
+   ],
+   "hint": "Münkir, mükrim, müslim.",
+   "type": "multiple_choice"
+  },
+  {
+   "question": "Sülâsî mezîdünfih masdarların sülâsî mücerred masdarlardan türetildiği belirli kalıplara ne ad verilir?",
+   "answerOptions": [
+    {
+     "text": "Bâb",
+     "isCorrect": true,
+     "rationale": "Doğru. Mezîdünfih masdar kalıplarının her birine bâb denir."
+    },
+    {
+     "text": "Lafz",
+     "isCorrect": false,
+     "rationale": "Lafz ağızdan çıkan sesler öbeği, yani söz demektir."
+    },
+    {
+     "text": "Hareke",
+     "isCorrect": false,
+     "rationale": "Hareke kısa ünlü işaretidir."
+    },
+    {
+     "text": "Aksâm",
+     "isCorrect": false,
+     "rationale": "Aksâm-ı seb'a kelimelerin kök harflerine göre yedi grubudur."
+    }
+   ],
+   "hint": "İf'âl, tef'îl, tefa''ul… her biri birer ...",
+   "type": "multiple_choice"
+  },
+  {
+   "question": "تكبر (tekebbür) masdarının ism-i fâili hangisidir?",
+   "answerOptions": [
+    {
+     "text": "Mütekebbir",
+     "isCorrect": true,
+     "rationale": "Doğru. Tefa''ulün ism-i fâili mütefa''il veznindedir: mütekebbir (büyüklenen)."
+    },
+    {
+     "text": "Mütekebber",
+     "isCorrect": false,
+     "rationale": "Mütekebber mütefa''al vezninde ism-i mef'ûl olurdu."
+    },
+    {
+     "text": "Mükebbir",
+     "isCorrect": false,
+     "rationale": "Mükebbir tef'îl bâbının ism-i fâilidir."
+    },
+    {
+     "text": "Kebîr",
+     "isCorrect": false,
+     "rationale": "Kebîr fa'îl vezninde bir sıfattır."
+    }
+   ],
+   "hint": "İsm-i fâil işi yapanı bildirir; ism-i mef'ûl işten etkileneni.",
+   "type": "multiple_choice"
+  },
+  {
+   "question": "Müfâ'ale bâbının masdarı, müfâ'ale dışında hangi kalıpla da gelebilir?",
+   "answerOptions": [
+    {
+     "text": "Ef'âl",
+     "isCorrect": false,
+     "rationale": "Ef'âl bir kırık çoğul veznidir (ör. akvâl)."
+    },
+    {
+     "text": "Fu'ûl",
+     "isCorrect": false,
+     "rationale": "Fu'ûl bir kırık çoğul veznidir (ör. ulûm)."
+    },
+    {
+     "text": "Fi'âl",
+     "isCorrect": true,
+     "rationale": "Doğru. Müfâ'ale masdarı fi'âl kalıbında da gelir (ör. cidâl, kıtâl)."
+    },
+    {
+     "text": "Tef'îl",
+     "isCorrect": false,
+     "rationale": "Tef'îl ayrı bir bâbın masdar kalıbıdır."
+    }
+   ],
+   "hint": "Cidâl, kıtâl.",
+   "type": "multiple_choice"
+  },
+  {
+   "question": "انكار (inkâr) masdarından türeyen ism-i mef'ûl hangisidir?",
+   "answerOptions": [
+    {
+     "text": "Münkir",
+     "isCorrect": false,
+     "rationale": "Münkir muf'il vezninde ism-i fâildir: inkâr eden."
+    },
+    {
+     "text": "Münker",
+     "isCorrect": true,
+     "rationale": "Doğru. Münker muf'al vezninde ism-i mef'ûldür: inkâr edilen, kötü görülen."
+    },
+    {
+     "text": "Nekîr",
+     "isCorrect": false,
+     "rationale": "Nekîr fa'îl vezninde bir isimdir."
+    },
+    {
+     "text": "Tenkîr",
+     "isCorrect": false,
+     "rationale": "Tenkîr tef'îl bâbının masdarıdır."
+    }
+   ],
+   "hint": "If'âlin ism-i mef'ûl vezni muf'al.",
+   "type": "multiple_choice"
   }
  ]
 }

@@ -1,18 +1,18 @@
 ---
 type: Quiz
 title: Osmanlı Türkçesi I Testi
-description: Osmanlı Türkçesi I dersi için 25 soruluk test.
+description: Osmanlı Türkçesi I dersi için 53 soruluk test.
 course: osmanlica-1
-question_count: 25
+question_count: 53
 pass_mark: 0.7
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T13:45:24Z }
 resource: /courses/osmanlica-1/quiz.md
 ---
 
 # Osmanlı Türkçesi I Testi
 
-Toplam 25 soru. Doğru cevaplar `*` ile işaretli seçeneklerdir; gerekçe ve çözüm seçenek altındadır.
+Toplam 53 soru. Doğru cevaplar `*` ile işaretli seçeneklerdir; gerekçe ve çözüm seçenek altındadır.
 
 ## 1. Osmanlı Türkçesinin 15. yüzyılın ortasından 19. yüzyıla kadar süren dönemine ne ad verilir?
 
@@ -338,3 +338,367 @@ D) Müfâ'ale
 **Cevap anahtarı:** B
 
 **Gerekçe (B):** Doğru. Tef'îl'in fâili mufa''il: muallim.
+
+## 26. Aşağıdaki seslerden hangisi Osmanlı alfabesinde kalın ve ince olmak üzere iki ayrı harfle gösterilir?
+
+*İpucu:* Kaf ile kef'i düşün.
+
+A) k *
+B) b
+C) m
+D) v
+
+**Cevap anahtarı:** A
+
+**Gerekçe (A):** Doğru. Kalın k kaf (ق), ince k kef (ك) ile yazılır.
+
+## 27. Yazıldığı hâlde okunmayan, ne ünlü ne ünsüz gösteren vav'a ne ad verilir?
+
+*İpucu:* خواجه (hâce) kelimesindeki vav'ı düşün.
+
+A) Kâf-ı nûnî
+B) Vav-ı ma'dûle *
+C) Güzel he
+D) Elif-i maksûre
+
+**Cevap anahtarı:** B
+
+**Gerekçe (B):** Doğru. Vav-ı ma'dûle yazılır ama okunmaz; bir ses göstermez (ör. خواجه hâce).
+
+## 28. Türkçe bir kelimede kalın ünlülerle birlikte geçen k sesi hangi harfle yazılır?
+
+*İpucu:* Kalın ünlüler kalın ünsüzlerle yazılır.
+
+A) ك (kef)
+B) ڭ (kâf-ı nûnî)
+C) ق (kaf) *
+D) گ (kâf-ı Fârisî)
+
+**Cevap anahtarı:** C
+
+**Gerekçe (C):** Doğru. Kalın ünlülü kelimelerde k sesi kaf ile yazılır (ör. قوش kuş).
+
+## 29. وقتاكي (vaktâki) bağlama edatının anlamı nedir?
+
+*İpucu:* Edatın içinde "vakit" kelimesi var.
+
+A) Ne vakit ki *
+B) Çünkü
+C) Özellikle
+D) Gerçekte
+
+**Cevap anahtarı:** A
+
+**Gerekçe (A):** Doğru. Vaktâki "ne vakit ki, ne zaman ki" anlamında bir bağlama edatıdır.
+
+## 30. Farsça -âne ekiyle yapılmış ve "dostça" anlamına gelen zarf hangisidir?
+
+*İpucu:* Muhib: seven, dost.
+
+A) Berren
+B) Dâimen
+C) Fi'l-hakîka
+D) Muhibbâne *
+
+**Cevap anahtarı:** D
+
+**Gerekçe (D):** Doğru. Muhib (seven, dost) + Farsça -âne eki: "dostça".
+
+## 31. Farsçada "on iki" sayısının karşılığı hangisidir?
+
+*İpucu:* Dü (iki) + deh (on).
+
+A) Sîzdeh
+B) Devâzdeh *
+C) Nûzdeh
+D) Bîst
+
+**Cevap anahtarı:** B
+
+**Gerekçe (B):** Doğru. Devâzdeh on ikidir.
+
+## 32. Osmanlı tarih yazımında hicrî ayın ikinci on gününü belirtmek için hangi kelime kullanılır?
+
+*İpucu:* Evâil, evâsıt, evâhir: ilk, orta, son.
+
+A) Evâil
+B) Evâsıt *
+C) Evâhir
+D) Selh
+
+**Cevap anahtarı:** B
+
+**Gerekçe (B):** Doğru. Evâsıt ayın ikinci (orta) on günüdür.
+
+## 33. Arapça kelimelerin içinde ve sonunda ünlü görevindeki vav hangi sesi verir?
+
+*İpucu:* Arapçada o/ö ünlüsü yoktur.
+
+A) ö
+B) â
+C) û *
+D) ı
+
+**Cevap anahtarı:** C
+
+**Gerekçe (C):** Doğru. Ünlü görevindeki vav Arapça kelimelerde uzun û okunur (ör. مكتوب mektûb).
+
+## 34. Aşağıdakilerden hangisi hicrî takvimin (Arapça ayların) aylarından biridir?
+
+*İpucu:* Rûmî aylarla karıştırma.
+
+A) Teşrîn-i evvel
+B) Kânûn-ı sânî
+C) Cemâziyelâhir *
+D) Mart
+
+**Cevap anahtarı:** C
+
+**Gerekçe (C):** Doğru. Cemâziyelâhir hicrî takvimin altıncı ayıdır.
+
+## 35. Aşağıdaki harflerden hangisi Arapça kelimelerde kalın okunan ünsüzlerdendir?
+
+*İpucu:* Ha, hı, sad, dad, tı, zı, ayın, gayın, kaf.
+
+A) ص (sad) *
+B) س (sin)
+C) ث (se)
+D) ك (kef)
+
+**Cevap anahtarı:** A
+
+**Gerekçe (A):** Doğru. Sad kalın ünsüzlerdendir ve yanındaki ünlüyü kalın okutur.
+
+## 36. Aşağıdaki kelimelerden hangisi cem'-i mükesser (kırık çoğul) değildir?
+
+*İpucu:* Sonu -ât ile biten kurallı çoğula bak.
+
+A) Umûr
+B) Hudûd
+C) Akvâl
+D) Kelimât *
+
+**Cevap anahtarı:** D
+
+**Gerekçe (D):** Doğru. Kelimât, kelime'ye -ât eklenerek yapılmış cem'-i müennes-i sâlimdir.
+
+## 37. معلمات (muallimât) kelimesi hangi çokluk türüne örnektir?
+
+*İpucu:* -ât eki hangi cinsin kurallı çoğuludur?
+
+A) Cem'-i müzekker-i sâlim
+B) Cem'-i müennes-i sâlim *
+C) Cem'-i mükesser
+D) Tesniye
+
+**Cevap anahtarı:** B
+
+**Gerekçe (B):** Doğru. Muallime'nin dişilik alâmeti kaldırılıp -ât eklenmiştir.
+
+## 38. Aşağıdaki kelimelerden hangisi dişilik alâmeti taşımadığı hâlde manevî (itibarî) müennes sayılır?
+
+*İpucu:* Kadın adları, ülke adları, çift organlar.
+
+A) Kâtibe
+B) Kübrâ
+C) Meryem *
+D) Sahrâ
+
+**Cevap anahtarı:** C
+
+**Gerekçe (C):** Doğru. Meryem kadın adı olduğu için alâmetsiz, manevî müennestir.
+
+## 39. Arapçada yeni anlamlar türetmek için kök harflerinin başına, ortasına veya sonuna eklenen harflere ne ad verilir?
+
+*İpucu:* Aslî olmayan harfler.
+
+A) Aslî harfler
+B) İllet harfleri
+C) Zâid harfler *
+D) Şemsî harfler
+
+**Cevap anahtarı:** C
+
+**Gerekçe (C):** Doğru. Köke eklenen harfler zâid (ilave) harflerdir.
+
+## 40. Arapçada tek bir varlığı bildiren (tekil) isme ne ad verilir?
+
+*İpucu:* Sayı bakımından üç durum: tekil, ikil, çoğul.
+
+A) Müfred *
+B) Tesniye
+C) Cem'
+D) Müzekker
+
+**Cevap anahtarı:** A
+
+**Gerekçe (A):** Doğru. Tekil isme müfred denir.
+
+## 41. Aksâm-ı seb'aya göre aslî harflerinden biri hemze olan kelimelere ne ad verilir?
+
+*İpucu:* Hemze: Arapça "hemz".
+
+A) Muzâaf
+B) Mehmûz *
+C) Misâl
+D) Nâkıs
+
+**Cevap anahtarı:** B
+
+**Gerekçe (B):** Doğru. Aslî harflerinden biri hemze olan kelimeler mehmûzdur (ör. emr, suâl).
+
+## 42. Aksâm-ı seb'aya göre ikinci ve üçüncü aslî harfi aynı olan kelimelere (ör. hakk, redd) ne ad verilir?
+
+*İpucu:* Aynı harf iki kez: şeddeyle yazılır.
+
+A) Ecvef
+B) Lefîf
+C) Sâlim
+D) Muzâaf *
+
+**Cevap anahtarı:** D
+
+**Gerekçe (D):** Doğru. İkinci ve üçüncü aslî harfi aynı olan kelimeler muzâaftır.
+
+## 43. عقل (akl) kökünden mücerred sülâsînin ism-i mef'ûl vezninde türeyen kelime hangisidir?
+
+*İpucu:* İsm-i mef'ûl vezni: mef'ûl.
+
+A) Âkıl
+B) Ma'kûl *
+C) Ta'akkul
+D) Ukalâ
+
+**Cevap anahtarı:** B
+
+**Gerekçe (B):** Doğru. Ma'kûl mef'ûl veznindedir: "akla uygun".
+
+## 44. علم (ilm) kökünden mücerred sülâsînin ism-i fâil vezninde türeyen kelime hangisidir?
+
+*İpucu:* İsm-i fâil vezni: fâ'il.
+
+A) Âlim *
+B) Ma'lûm
+C) Ta'lîm
+D) Ulûm
+
+**Cevap anahtarı:** A
+
+**Gerekçe (A):** Doğru. Âlim fâ'il veznindedir: "bilen".
+
+## 45. Dört aslî harften oluşan ve zâid harf almamış masdarlara ne ad verilir?
+
+*İpucu:* Rubâ': dört.
+
+A) Mücerred sülâsî
+B) Mezîdünfih sülâsî
+C) Mücerred rubâî *
+D) İsm-i fâil
+
+**Cevap anahtarı:** C
+
+**Gerekçe (C):** Doğru. Dört aslî harfli, zâid harfsiz masdarlar mücerred rubâîdir (ör. fa'lele: zelzele).
+
+## 46. تحمل (tahammül) kelimesi hangi bâbın masdarıdır?
+
+*İpucu:* Te + ikinci aslî harf şeddeli.
+
+A) If'âl
+B) Tef'îl
+C) Tefa''ul *
+D) Müfâ'ale
+
+**Cevap anahtarı:** C
+
+**Gerekçe (C):** Doğru. Tahammül tefa''ul (تفعّل) kalıbındadır.
+
+## 47. محافظ (muhâfız) kelimesi hangi bâbın ism-i fâilidir?
+
+*İpucu:* Muhâfaza masdarını düşün.
+
+A) If'âl
+B) Tef'îl
+C) Tefâ'ul
+D) Müfâ'ale *
+
+**Cevap anahtarı:** D
+
+**Gerekçe (D):** Doğru. Muhâfaza masdarından mufâ'il vezninde ism-i fâil: muhâfız.
+
+## 48. مكرم (mükerrem) kelimesi hangi bâbın hangi türemiş ismidir?
+
+*İpucu:* Şeddeli ikinci harf ve üstünlü (a/e) okunuş.
+
+A) Tef'îl bâbının ism-i mef'ûlü *
+B) Tef'îl bâbının ism-i fâili
+C) If'âl bâbının ism-i fâili
+D) Mücerred sülâsînin ism-i mef'ûlü
+
+**Cevap anahtarı:** A
+
+**Gerekçe (A):** Doğru. Tekrîm masdarından mufa''al vezninde ism-i mef'ûl: mükerrem.
+
+## 49. If'âl bâbının ism-i fâil vezni hangisidir?
+
+*İpucu:* Münkir, mükrim, müslim.
+
+A) Mufa''il
+B) Muf'il *
+C) Mütefa''il
+D) Mufâ'il
+
+**Cevap anahtarı:** B
+
+**Gerekçe (B):** Doğru. If'âlin ism-i fâili muf'il veznindedir (ör. münkir, müslim).
+
+## 50. Sülâsî mezîdünfih masdarların sülâsî mücerred masdarlardan türetildiği belirli kalıplara ne ad verilir?
+
+*İpucu:* İf'âl, tef'îl, tefa''ul… her biri birer ...
+
+A) Bâb *
+B) Lafz
+C) Hareke
+D) Aksâm
+
+**Cevap anahtarı:** A
+
+**Gerekçe (A):** Doğru. Mezîdünfih masdar kalıplarının her birine bâb denir.
+
+## 51. تكبر (tekebbür) masdarının ism-i fâili hangisidir?
+
+*İpucu:* İsm-i fâil işi yapanı bildirir; ism-i mef'ûl işten etkileneni.
+
+A) Mütekebbir *
+B) Mütekebber
+C) Mükebbir
+D) Kebîr
+
+**Cevap anahtarı:** A
+
+**Gerekçe (A):** Doğru. Tefa''ulün ism-i fâili mütefa''il veznindedir: mütekebbir (büyüklenen).
+
+## 52. Müfâ'ale bâbının masdarı, müfâ'ale dışında hangi kalıpla da gelebilir?
+
+*İpucu:* Cidâl, kıtâl.
+
+A) Ef'âl
+B) Fu'ûl
+C) Fi'âl *
+D) Tef'îl
+
+**Cevap anahtarı:** C
+
+**Gerekçe (C):** Doğru. Müfâ'ale masdarı fi'âl kalıbında da gelir (ör. cidâl, kıtâl).
+
+## 53. انكار (inkâr) masdarından türeyen ism-i mef'ûl hangisidir?
+
+*İpucu:* If'âlin ism-i mef'ûl vezni muf'al.
+
+A) Münkir
+B) Münker *
+C) Nekîr
+D) Tenkîr
+
+**Cevap anahtarı:** B
+
+**Gerekçe (B):** Doğru. Münker muf'al vezninde ism-i mef'ûldür: inkâr edilen, kötü görülen.

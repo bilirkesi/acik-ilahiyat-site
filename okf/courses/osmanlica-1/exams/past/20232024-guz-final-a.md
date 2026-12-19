@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-09T09:02:10Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T13:45:24Z }
 resource: /courses/osmanlica-1/exams/past/20232024-guz-final-a.md
 ---
 
@@ -214,9 +214,9 @@ E) ![E şıkkı](/assets/osmanlica-1/sinav/2f642d83acea.png)
 
 ![Soru 11 görseli](/assets/osmanlica-1/sinav/5cac872c4a88.png)
 
-*Ünite:* Türkçe Ek, Zamir, Zarf ve Sayıların Yazılışı
+*Ünite:* Türkçe Kelimelerin Yapısı, Türkçe Kiplerin ve Edatların Yazılışı
 
-*İlgili bölümler:* 4. bölüm (Türkçe Ek, Zamir, Zarf ve Sayıların Yazılışı)
+*İlgili bölümler:* 3. bölüm (Türkçe Kelimelerin Yapısı, Türkçe Kiplerin ve Edatların Yazılışı)
 
 *Anahtar kelimeler:* Osmanlıca
 
@@ -228,7 +228,7 @@ C) Gereklilik kipi *
 D) Geniş zaman
 E) İstek kipi
 
-**Çözüm:** Doğru cevap C) Gereklilik kipi; konu ünitesi Türkçe Ek, Zamir, Zarf ve Sayıların Yazılışı; ilgili ders bölümleri 4. bölüm.
+**Çözüm:** Doğru cevap C) Gereklilik kipi; konu ünitesi Türkçe Kelimelerin Yapısı, Türkçe Kiplerin ve Edatların Yazılışı; ilgili ders bölümleri 3. bölüm.
 
 ## 12. Aşağıdaki kelimelerden hangisi "Mücerred Sülasî Masdarlar"ın ism-i fâil veznine uygun değildir?
 

@@ -896,7 +896,7 @@
    "unit": 6
   },
   "11": {
-   "unit": 4
+   "unit": 3
   },
   "12": {
    "unit": 7
@@ -1029,7 +1029,7 @@
    "unit": 7
   },
   "14": {
-   "unit": 5
+   "unit": 8
   },
   "15": {
    "unit": 8
@@ -1097,7 +1097,7 @@
    "unit": 8
   },
   "16": {
-   "unit": 5
+   "unit": 8
   },
   "17": {
    "unit": 7
@@ -1165,7 +1165,7 @@
    "unit": 8
   },
   "18": {
-   "unit": 5
+   "unit": 8
   },
   "19": {
    "unit": 7
@@ -1233,7 +1233,7 @@
    "unit": 8
   },
   "20": {
-   "unit": 5
+   "unit": 8
   }
  },
  "20252026-yaz-d": {
@@ -1274,7 +1274,7 @@
    "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş."
   },
   "20": {
-   "unit": 5,
+   "unit": 8,
    "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş."
   },
   "12": {
@@ -1328,7 +1328,7 @@
    "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş."
   },
   "18": {
-   "unit": 5,
+   "unit": 8,
    "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş."
   },
   "11": {
@@ -1370,7 +1370,7 @@
    "explanation": "Arapça tesniye (iki yıl) ve çokluk anlamları."
   },
   "18": {
-   "unit": 5,
+   "unit": 8,
    "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş."
   },
   "19": {
@@ -1380,6 +1380,9 @@
   "20": {
    "unit": 8,
    "explanation": "muhâfaza → ism-i fâil (muhâfız), if'âl bâbı."
+  },
+  "15": {
+   "unit": 7
   }
  },
  "20232024-yaz-a": {
@@ -1406,6 +1409,9 @@
   "12": {
    "unit": 3,
    "explanation": "Türkçe kelimede yapım/çekim eki."
+  },
+  "20": {
+   "unit": 6
   }
  },
  "20222023-yaz-a": {
@@ -1436,6 +1442,18 @@
   "20": {
    "unit": 8,
    "explanation": "Mezîdünfih masdarın i'lâlli şekli (ikâme)."
+  },
+  "7": {
+   "unit": 6
+  },
+  "8": {
+   "unit": 6
+  },
+  "9": {
+   "unit": 8
+  },
+  "13": {
+   "unit": 7
   }
  },
  "20212022-yaz-a": {
@@ -1470,6 +1488,12 @@
   "20": {
    "unit": 8,
    "explanation": "Mezîdünfih masdarların kök harfleri."
+  },
+  "9": {
+   "unit": 6
+  },
+  "12": {
+   "unit": 4
   }
  },
  "20202021-yaz-a": {
@@ -1516,6 +1540,15 @@
   "16": {
    "unit": 8,
    "explanation": "mec'ûl masdar (mezîdünfih)."
+  },
+  "1": {
+   "unit": 1
+  },
+  "9": {
+   "unit": 4
+  },
+  "19": {
+   "unit": 8
   }
  },
  "20252026-yaz-c": {
@@ -1559,7 +1592,8 @@
    "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş; ünite ona eşitlendi."
   },
   "20": {
-   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş; ünite ona eşitlendi."
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş; ünite ona eşitlendi.",
+   "unit": 8
   }
  },
  "20252026-yaz-a": {
@@ -1600,7 +1634,8 @@
    "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş; ünite ona eşitlendi."
   },
   "18": {
-   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş; ünite ona eşitlendi."
+   "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş; ünite ona eşitlendi.",
+   "unit": 8
   },
   "20": {
    "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş; ünite ona eşitlendi."

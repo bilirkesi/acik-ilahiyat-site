@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-09T09:02:10Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T13:45:24Z }
 resource: /courses/osmanlica-1/exams/past/20252026-guz-final-d.md
 ---
 
@@ -262,9 +262,9 @@ E) ![E şıkkı](/assets/osmanlica-1/sinav/577967f3b297.png)
 
 ![Soru 14 görseli](/assets/osmanlica-1/sinav/faf472ace151.png)
 
-*Ünite:* Arapça ve Farsça Kelimelerde Ünlüler ve Yazılışları
+*Ünite:* Mezîdünfih Masdarlar (I)
 
-*İlgili bölümler:* 5. bölüm (Arapça ve Farsça Kelimelerde Ünlüler ve Yazılışları)
+*İlgili bölümler:* 8. bölüm (Mezîdünfih Masdarlar (I))
 
 *Anahtar kelimeler:* Osmanlıca
 
@@ -276,7 +276,7 @@ C) tamahhül
 D) hamele
 E) timsal
 
-**Çözüm:** Doğru cevap B) tahammül; konu ünitesi Arapça ve Farsça Kelimelerde Ünlüler ve Yazılışları; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap B) tahammül; konu ünitesi Mezîdünfih Masdarlar (I); ilgili ders bölümleri 8. bölüm.
 
 ## 15. [Osmanlıca]
 

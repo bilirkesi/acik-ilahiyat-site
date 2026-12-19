@@ -1,85 +1,85 @@
 # Güz dönem sonu sınavı (final): sınav öncesi tahmin
 
-Kaydedildi: 2026-12-08T18:22:38Z (commit fdbcdca). Bu dosya sınavdan sonra değiştirilmez; `py -3 scripts/exam_forecast.py compare 2026-guz-final` gerçek sorularla bunu ölçer.
+Kaydedildi: 2026-12-19T13:46:19Z (commit 62f8083). Bu dosya sınavdan sonra değiştirilmez; `py -3 scripts/exam_forecast.py compare 2026-guz-final` gerçek sorularla bunu ölçer.
 
 ## İslam Mezhepleri Tarihi
 
-Kapsam: Ünite 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 · dayanak: 10 oturum, 5 yıl, 102 farklı soru
-En çok soru beklenen üniteler: 5, 8
+Kapsam: Ünite 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 · dayanak: 19 oturum, 6 yıl, 180 farklı soru
+En çok soru beklenen üniteler: 5, 3
 
 | Ünite | Kapsam içi tahmini pay | Geçmişte soru |
 |---|---|---|
-| 1 | %5 | 5 |
-| 2 | %5 | 5 |
-| 3 | %14 | 13 |
-| 4 | %5 | 5 |
-| 5 | %20 | 18 |
-| 6 | %12 | 11 |
-| 7 | %10 | 9 |
-| 8 | %17 | 16 |
-| 9 | %9 | 8 |
-| 10 | %2 | 2 |
+| 1 | %9 | 17 |
+| 2 | %5 | 9 |
+| 3 | %13 | 23 |
+| 4 | %10 | 18 |
+| 5 | %17 | 31 |
+| 6 | %8 | 15 |
+| 7 | %7 | 13 |
+| 8 | %9 | 17 |
+| 9 | %8 | 14 |
+| 10 | %13 | 23 |
 
-Sık çıkan cevaplar (ilk 10): Nusayrîlik (4 yıl); Dürzîlik (3 yıl); Vâsıl b. Atâ (3 yıl); Sırât-ı Müstakîm dergisinin yayın hayatına başlaması (3 yıl); Ehl-i Sünnet (2 yıl); Hint alt kıtasında teşekkül etmiş bir harekettir. (2 yıl); Fazlurrahman (2 yıl); Mehdi olarak kabul edilen imamlar ölmemiştir, belirli bir yerde gizlenmiş ve zamanı gelince mutlaka dönecektir. (2 yıl); Mehdiye inanmanın temel bir inanç esası olup olmadığı meselesi (2 yıl); Takiyye (2 yıl)
+Sık çıkan cevaplar (ilk 10): Nusayrîlik (5 yıl); Mezheplerin sapkın yönlerini açıklamak (5 yıl); Vâsıl b. Atâ (5 yıl); Takiyye (4 yıl); Hulul (4 yıl); Fazlurrahman (4 yıl); İnsanın tabiatı (4 yıl); Pakistan (4 yıl); Sırât-ı Müstakîm dergisinin yayın hayatına başlaması (4 yıl); İmamet (3 yıl)
 
-Kavramlar (ilk 10): Mehdi, Nusayrîlik, Dürzîlik, Modernizm, Sırât-ı Müstakîm, Bâbîlik, Gadir-i Hum, Düşkünlük Erkânı, Fazlurrahman, Musahiplik
+Kavramlar (ilk 10): Mehdi, Nusayrîlik, Dürzîlik, Bâbîlik, Modernizm, Hulûl, Fazlurrahman, Sırât-ı Müstakîm, Musahiplik, Kitâbü'l-Mecmû
 
 ## Türk Dili
 
-Kapsam: Ünite 1, 2, 3, 4, 5, 6, 7, 8 · dayanak: 10 oturum, 5 yıl, 230 farklı soru
-En çok soru beklenen üniteler: 5, 4
+Kapsam: Ünite 1, 2, 3, 4, 5, 6, 7, 8 · dayanak: 19 oturum, 6 yıl, 321 farklı soru
+En çok soru beklenen üniteler: 6, 4
 
 | Ünite | Kapsam içi tahmini pay | Geçmişte soru |
 |---|---|---|
-| 1 | %4 | 9 |
-| 2 | %13 | 30 |
-| 3 | %11 | 24 |
-| 4 | %20 | 46 |
-| 5 | %36 | 83 |
-| 6 | %7 | 15 |
-| 7 | %6 | 13 |
-| 8 | %4 | 8 |
+| 1 | %13 | 42 |
+| 2 | %14 | 46 |
+| 3 | %14 | 46 |
+| 4 | %15 | 47 |
+| 5 | %11 | 35 |
+| 6 | %15 | 49 |
+| 7 | %10 | 32 |
+| 8 | %7 | 24 |
 
-Sık çıkan cevaplar (ilk 10): 12 Temmuz 1932 (4 yıl); Oğuz Türkçesi (3 yıl); Argo (3 yıl); Ünlü düşmesi (3 yıl); Artık yemekleri toplayıp sokaktaki kedileri besliyor. (3 yıl); Güzeller içinde benim gözüm senden başkasını görmezdi. (3 yıl); Nasıl güzel bakıyordu sokakta bulduğu kediye. (3 yıl); Sen de ara sıra bizimle buraya gelmelisin. (3 yıl); süreklileşme (3 yıl); Bitmez tükenmez isteklerine bir yenisini daha mı ekleyeceksin? (2 yıl)
+Sık çıkan cevaplar (ilk 10): 12 Temmuz 1932 (4 yıl); Argo (3 yıl); Oğuz Türkçesi (3 yıl); Emir cümlesi (3 yıl); Köktürk alfabesi (3 yıl); Nasıl güzel bakıyordu sokakta bulduğu kediye. (3 yıl); Sen bu cezayı çoktan hak etmişsin ancak yine de O, seni affediyor. (3 yıl); Ömer Seyfettin- Ali Canip- Ziya Gökalp (3 yıl); Ünlem kuramı (3 yıl); Ünlü düşmesi (3 yıl)
 
-Kavramlar (ilk 10): Söz Varlığı, Deyim, İkileme, Alıntı, Yüklem, Yazı Dili, Argo, Atasözü, Ünlü Düşmesi, Göçüşme (Metatez)
+Kavramlar (ilk 10): Söz Varlığı, İkileme, Alıntı, Yüklem, Argo, Deyim, Yazı Dili, Göçüşme (Metatez), Atasözü, Orhun Yazıtları
 
 ## Atatürk İlkeleri ve İnkılap Tarihi
 
-Kapsam: Ünite 1, 2, 3, 4, 5, 6, 7, 8 · dayanak: 10 oturum, 5 yıl, 242 farklı soru
-En çok soru beklenen üniteler: 6, 8
+Kapsam: Ünite 1, 2, 3, 4, 5, 6, 7, 8 · dayanak: 18 oturum, 5 yıl, 308 farklı soru
+En çok soru beklenen üniteler: 6, 1
 
 | Ünite | Kapsam içi tahmini pay | Geçmişte soru |
 |---|---|---|
-| 1 | %13 | 32 |
-| 2 | %4 | 10 |
-| 3 | %13 | 32 |
-| 4 | %6 | 15 |
-| 5 | %13 | 32 |
-| 6 | %24 | 58 |
-| 7 | %12 | 29 |
-| 8 | %14 | 33 |
+| 1 | %16 | 48 |
+| 2 | %5 | 16 |
+| 3 | %14 | 43 |
+| 4 | %6 | 20 |
+| 5 | %15 | 46 |
+| 6 | %22 | 68 |
+| 7 | %10 | 30 |
+| 8 | %12 | 37 |
 
-Sık çıkan cevaplar (ilk 10): Sakarya Meydan Muharebesi (4 yıl); Türkiye (İzmir) İktisat Kongresi’nde (4 yıl); Mudanya Mütarekesi (3 yıl); Saltanatın kaldırılması (3 yıl); Musul (3 yıl); Montrö Boğazlar Sözleşmesi (3 yıl); Serbest Cumhuriyet Fırkası (3 yıl); Gümrü Antlaşması (3 yıl); Osmanlı Bankası (3 yıl); Sovyet Rusya (3 yıl)
+Sık çıkan cevaplar (ilk 10): Sakarya Meydan Muharebesi (5 yıl); Mudanya Mütarekesi (4 yıl); Montrö Boğazlar Sözleşmesi (4 yıl); Türkiye (İzmir) İktisat Kongresi’nde (4 yıl); Barışçılık (4 yıl); Sovyet Rusya (4 yıl); Saltanatın kaldırılması (3 yıl); Musul (3 yıl); Gümrü Antlaşması (3 yıl); Lozan Barış Antlaşması (3 yıl)
 
-Kavramlar (ilk 10): Misak-ı Milli, Mudanya Mütarekesi, Mondros Mütarekesi, Sakarya Meydan Muharebesi, Saltanatın Kaldırılması, Gümrü Antlaşması, Montrö Boğazlar Sözleşmesi, Serbest Cumhuriyet Fırkası, Terakkiperver Cumhuriyet Fırkası, Menemen Olayı
+Kavramlar (ilk 10): Misak-ı Milli, Mudanya Mütarekesi, Sakarya Meydan Muharebesi, Saltanatın Kaldırılması, Musul Meselesi, Mondros Mütarekesi, Montrö Boğazlar Sözleşmesi, Terakkiperver Cumhuriyet Fırkası, Gümrü Antlaşması, Menemen Olayı
 
 ## Osmanlı Türkçesi I
 
-Kapsam: Ünite 1, 2, 3, 4, 5, 6, 7, 8 · dayanak: 10 oturum, 5 yıl, 75 farklı soru
-En çok soru beklenen üniteler: 5, 1
+Kapsam: Ünite 1, 2, 3, 4, 5, 6, 7, 8 · dayanak: 19 oturum, 6 yıl, 139 farklı soru
+En çok soru beklenen üniteler: 8, 1
 
 | Ünite | Kapsam içi tahmini pay | Geçmişte soru |
 |---|---|---|
-| 1 | %23 | 8 |
-| 2 | %17 | 6 |
-| 3 | %17 | 6 |
-| 4 | %17 | 6 |
-| 5 | %26 | 9 |
-| 6 | %0 | 0 |
-| 7 | %0 | 0 |
-| 8 | %0 | 0 |
+| 1 | %14 | 19 |
+| 2 | %13 | 18 |
+| 3 | %12 | 17 |
+| 4 | %9 | 13 |
+| 5 | %11 | 15 |
+| 6 | %14 | 19 |
+| 7 | %12 | 16 |
+| 8 | %15 | 21 |
 
-Sık çıkan cevaplar (ilk 10): Gereklilik kipi (2 yıl); müderris (2 yıl); tahammül (2 yıl); zâid harfler (2 yıl)
+Sık çıkan cevaplar (ilk 10): tahammül (5 yıl); muhâfız (4 yıl); Pazartesi (3 yıl); makûl (3 yıl); müderris (3 yıl); mükerrem (3 yıl); şikâyât (3 yıl); Ayın son günü (2 yıl); Fa’ale (2 yıl); Gereklilik kipi (2 yıl)
 
-Kavramlar (ilk 10): Aksâm-ı Seb'a, Ötre (Damme), İsm-i Mef'ûl, Şedde, Gereklilik Kipi (-malı/-meli), Mec'ûl Masdar, Zâid Harfler, Mezîdünfih Masdar, Müfâ'ale Bâbı, Sülâsî Mücerred Masdar
+Kavramlar (ilk 10): Aksâm-ı Seb'a, İsm-i Mef'ûl, Şedde, Cem'-i Mükesser (Kırık Çoğul), Sülâsî Mücerred Masdar, Tesniye (-eyn / -ân), Zarflar, Zâid Harfler, Ötre (Damme), Gereklilik Kipi (-malı/-meli)
