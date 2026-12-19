@@ -3,6 +3,8 @@
 # os.environ["CZ_SLUG"] = "<ders>" (varsayılan ataturk-ilkeleri-1), isteğe bağlı os.environ["CZ_UNIT"] = "<ünite>".
 # Her balon tek sesli ayrı istekle okunur: çok konuşmacılı istek Nuri'yi de kadın sesiyle okuyordu (PR #86).
 # Çıktı: Drive klasörü acik-ilahiyat-cizgi-ses (u<ünite>-s<şerit>.mp3 + ses.json) -> scripts/cizgi_ses_ekle.py
+# Kota/kesinti ile yarım kalan koşuda aynı hücre tekrar çalıştırılır: Drive'da ses.json'u olan şerit üretilmez,
+# böylece kota yeniden s1/s2'ye harcanmaz (her koşu öncesi Drive'daki ses.json ve atlanan MP3'ler inilir).
 import json, os, re, subprocess, sys, time, urllib.request, wave
 from google.colab import auth
 auth.authenticate_user()
@@ -27,6 +29,14 @@ gd = gbuild("drive", "v3")
 q = "name='acik-ilahiyat-cizgi-ses' and mimeType='application/vnd.google-apps.folder' and trashed=false"
 fl = gd.files().list(q=q, fields="files(id)").execute()["files"]
 FOLDER = fl[0]["id"] if fl else gd.files().create(body={"name": "acik-ilahiyat-cizgi-ses", "mimeType": "application/vnd.google-apps.folder"}, fields="id").execute()["id"]
+def dl(name):
+    """Drive'daki dosyayı /content/cz altına indir; yoksa False (yerden devam için)."""
+    got = gd.files().list(q=f"name='{name}' and '{FOLDER}' in parents and trashed=false", fields="files(id)").execute()["files"]
+    if not got:
+        return False
+    with open(f"{OUT}/{name}", "wb") as f:
+        f.write(gd.files().get_media(fileId=got[0]["id"]).execute())
+    return True
 def up(path, mime):
     name = os.path.basename(path)
     old = gd.files().list(q=f"name='{name}' and '{FOLDER}' in parents and trashed=false", fields="files(id)").execute()["files"]
@@ -64,17 +74,26 @@ def tts(lines):
     return small.join(tts1(k, t) for k, t in lines)
 
 meta = {"model": MODEL, "voices": VOICE, "units": {}}
+if dl("ses.json"):
+    try:
+        meta["units"] = json.load(open(f"{OUT}/ses.json", encoding="utf-8")).get("units", {})
+        print("önceki koşudan:", {u: list(v) for u, v in meta["units"].items()})
+    except Exception as e:
+        print("önceki ses.json okunamadı, yeniden başlanıyor:", e)
 for u in src["uniteler"]:
     if UNIT and str(u["unite"]) != UNIT:
         continue
     for s in u["seritler"]:
+        base = f"u{u['unite']}-s{s['id']}"
+        if str(s["id"]) in meta["units"].get(str(u["unite"]), {}) and dl(f"{base}.mp3"):
+            print(base, "zaten Drive'da, atlandı")
+            continue
         pcm, starts = b"", []
         gap = b"\0\0" * int(24000 * 0.6)
         for i, p in enumerate(s["paneller"]):
             starts.append(round(len(pcm) / 48000, 2))
             pcm += tts([(b["kim"], b["metin"]) for b in p["balon"]]) + gap
             print(f"ünite {u['unite']} şerit {s['id']} panel {i + 1}: {len(' '.join(b['metin'] for b in p['balon']))} harf, {round(len(pcm) / 48000 - starts[-1] - 0.6, 1)} sn")
-        base = f"u{u['unite']}-s{s['id']}"
         with wave.open(f"/content/cz/{base}.wav", "wb") as w:
             w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(pcm)
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"/content/cz/{base}.wav", "-af", "loudnorm=I=-16:TP=-1.5",
