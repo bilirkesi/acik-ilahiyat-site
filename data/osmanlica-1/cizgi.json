@@ -583,6 +583,41 @@
    "baslik": "Beş Çeşmeli Su Yolu: Mezîdünfih Masdarlar (I)",
    "sayfalar": "141-153",
    "hafizaEvi": "Beş Çeşmeli Su Yolu: tepede bir maksem (su taksim binası) ve yalın kaynak havuzu (mücerred masdar). Havuzdan beş kanal, her kanalın ağzında bir kapı (bâb) ve sonunda bir çeşme var; su kapıdan geçince harf ve anlam kazanır. Sıra kitabın sırasıdır: önünde ve ortasında sütun olan çeşme (if'âl: hemze + elif, geçişli), sıbyan mektebinin uzun lüleli çeşmesi (tef'îl: te + uzun î, öğreten), ikiz lüleli ayna yalaklı çeşme (tefa''ül: şedde, dönüşlü), karşılıklı iki lüleli çeşme (tefâ'ül: te + elif, işteş ve yapmacık), çarşı meydanındaki şadırvan (müfâ'ale: mim + elif + e, karşılıklı). Her çeşmede fâ'il esreli (i), mef'ûl üstünlüdür (a).",
+   "harita": {
+    "gorsel": "assets/osmanlica-1/cizgi/u8-harita.webp",
+    "duraklar": [
+     {
+      "serit": 1,
+      "x": 49,
+      "y": 86
+     },
+     {
+      "serit": 2,
+      "x": 82,
+      "y": 82
+     },
+     {
+      "serit": 3,
+      "x": 30,
+      "y": 70
+     },
+     {
+      "serit": 4,
+      "x": 71,
+      "y": 55
+     },
+     {
+      "serit": 5,
+      "x": 29,
+      "y": 41
+     },
+     {
+      "serit": 6,
+      "x": 50,
+      "y": 22
+     }
+    ]
+   },
    "seritler": [
     {
      "id": 1,
