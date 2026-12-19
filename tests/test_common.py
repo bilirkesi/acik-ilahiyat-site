@@ -20,6 +20,7 @@ sys.path.insert(0, str(ROOT / "generator" / "scripts"))
 import common  # noqa: E402
 import pipeline  # noqa: E402
 import quiz_types  # noqa: E402
+from app_template import app_source
 
 
 def _load_script(rel, name):
@@ -100,7 +101,7 @@ class TestQuizTypes(unittest.TestCase):
 
     def test_graded_set_matches_the_site(self) -> None:
         """app.js'in GRADED kümesi ile Python tarafı ayrışmamalı."""
-        app = (ROOT / "generator" / "site-template" / "app.js").read_text(encoding="utf-8")
+        app = app_source()
         m = re.search(r"const GRADED = new Set\(\[([^\]]*)\]\)", app)
         if not m:
             self.skipTest("app.js'te GRADED kümesi bulunamadı")

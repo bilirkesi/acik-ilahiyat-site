@@ -16,10 +16,11 @@ spec = importlib.util.spec_from_file_location("build_mod_cizgi", ROOT / "generat
 build_mod = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(build_mod)
 import content_check  # noqa: E402
+from app_template import app_source
 
 DATA = ROOT / "data" / "ataturk-ilkeleri-1" / "cizgi.json"
 ALL = sorted((ROOT / "data").glob("*/cizgi.json"))
-APP = (ROOT / "generator" / "site-template" / "app.js").read_text(encoding="utf-8")
+APP = app_source()
 
 
 class TestCizgiData(unittest.TestCase):

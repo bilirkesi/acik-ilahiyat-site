@@ -17,6 +17,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from app_template import app_source
 
 ROOT = Path(__file__).resolve().parent.parent
 TEMPLATE = ROOT / "generator" / "site-template"
@@ -85,7 +86,7 @@ class TestTemplateCsp(unittest.TestCase):
         self.assertEqual([s for s in page.scripts if not s.get("src")], [])
 
     def test_app_loads_katex_from_the_vendored_copy(self) -> None:
-        source = (TEMPLATE / "app.js").read_text(encoding="utf-8")
+        source = app_source()
         self.assertIn('const base = "vendor/katex/";', source)
         self.assertNotIn("cdnjs.cloudflare.com", source)
         self.assertIn('css.href = base + "katex.min.css"', source)

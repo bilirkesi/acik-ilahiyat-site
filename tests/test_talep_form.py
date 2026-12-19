@@ -6,6 +6,7 @@ import json
 import sys
 import unittest
 from pathlib import Path
+from app_template import app_source
 
 ROOT = Path(__file__).resolve().parent.parent
 TEMPLATE = ROOT / "generator" / "site-template"
@@ -19,7 +20,7 @@ class TalepFormTest(unittest.TestCase):
         self.assertIn('href="#/talep"', html)
 
     def test_route_and_offline_queue(self):
-        js = (TEMPLATE / "app.js").read_text(encoding="utf-8")
+        js = app_source()
         self.assertIn('parts[0] === "talep"', js)
         self.assertIn('"https://api.web3forms.com/submit"', js)
         self.assertIn('CONFIG.storageKey + ".talep"', js)

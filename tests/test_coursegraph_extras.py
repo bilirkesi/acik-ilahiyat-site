@@ -17,6 +17,7 @@ from coursegraph.sitekeys import concept_card_id, final_qid, hash_str, past_qid,
 
 sys.path.insert(0, str(ROOT / "scripts"))
 import exam_forecast  # noqa: E402
+from app_template import app_source
 
 
 class TestSiteKeys(unittest.TestCase):
@@ -30,7 +31,7 @@ class TestSiteKeys(unittest.TestCase):
     def test_hash_against_node(self) -> None:
         if not shutil.which("node"):
             self.skipTest("node yok")
-        app = (ROOT / "generator" / "site-template" / "app.js").read_text(encoding="utf-8")
+        app = app_source()
         start = app.index("function hashStr(s)")
         fn = app[start : app.index("\n  }\n", start) + 4]
         samples = ["Şîa’yı ayıran", "Kur’ân", "çğıöşü ÇĞİÖŞÜ", "a" * 300]

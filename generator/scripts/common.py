@@ -438,3 +438,18 @@ def text_language(text: str) -> str:
     if tr / letters >= 0.02:
         return "tr"
     return "en"
+
+
+# site/app.js kaynakta konu konu parçalara bölünmüştür (site-template/app/NN-ad.js). Parçalar tek bir
+# IIFE'nin ardışık dilimleridir; tek başlarına geçerli JS değildir. build.py bunları ad sırasıyla
+# arka arkaya ekleyip tek site/app.js yazar (paketleyici yok, çalışma zamanı aynı).
+APP_PARTS_DIR = TEMPLATE_DIR / "app"
+
+
+def app_parts() -> list:
+    return sorted(APP_PARTS_DIR.glob("[0-9][0-9]-*.js"))
+
+
+def app_source() -> str:
+    """Birleştirilmiş app.js metni: build.py'nin site/app.js'e yazdığı içeriğin aynısı."""
+    return "".join(p.read_text(encoding="utf-8") for p in app_parts())

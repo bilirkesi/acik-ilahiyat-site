@@ -15,9 +15,10 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from app_template import app_source
 
 ROOT = Path(__file__).resolve().parent.parent
-TEMPLATE = ROOT / "generator" / "site-template" / "app.js"
+STYLES = ROOT / "generator" / "site-template" / "styles.css"
 BUILT = ROOT / "site" / "app.js"
 
 # Ad çekimi tek yerde: kaynak → kaynağı/kaynakların, ders → dersi/derslerin.
@@ -30,7 +31,7 @@ EXPECTED_FORMS = {
 
 
 def template_source() -> str:
-    return TEMPLATE.read_text(encoding="utf-8")
+    return app_source()
 
 
 def mirror_entry(src: Path, dst: Path) -> None:
@@ -389,7 +390,7 @@ class TestSwipeRate(unittest.TestCase):
         self.assertIn('rate(dir === "right" ? 3 : 1)', src)
         self.assertIn('dir === "right" ? "good" : "again"', src)
         self.assertEqual(src.count('class="sw-track'), 2)
-        css = (TEMPLATE.parent / "styles.css").read_text(encoding="utf-8")
+        css = STYLES.read_text(encoding="utf-8")
         self.assertIn("scroll-snap-type: x mandatory", css)
 
 
