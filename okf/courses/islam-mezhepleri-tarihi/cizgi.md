@@ -3,12 +3,12 @@ type: Guide
 title: İslam Mezhepleri Tarihi çizgi roman senaryoları
 course: islam-mezhepleri-tarihi
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T14:41:19Z }
 ---
 
 # İslam Mezhepleri Tarihi çizgi roman senaryoları
 
-Senaryo kitapla karşılaştırıldı; her balon ve kancanın yanında kitap sayfası var. Çıkmış konular 2021-2025 güz vizelerinden seçildi ve cevapları kitapla doğrulandı. Görseller Google Flow ile üretildi (Nano Banana 2.1); panellerde yazı yoktur. Defne ve Nuri Hoca kurgusal anlatıcılardır. Hz. Ali, sahabe, imamlar ve âlimler çizilmez, yalnızca adlarıyla anılır; Kur'an sayfası da çizilmez.
+Senaryo kitapla karşılaştırıldı; her balon ve kancanın yanında kitap sayfası var. Çıkmış konular 2021-2025 güz vizelerinden seçildi ve cevapları kitapla doğrulandı. Görseller Google Flow ile üretildi (Nano Banana 2.1); panellerde yazı yoktur. Defne ve Nuri Hoca kurgusal anlatıcılardır. Hz. Ali, sahabe, imamlar ve âlimler çizilmez, yalnızca adlarıyla anılır; Kur'an sayfası da çizilmez. Ünite 5 (final için) çıkmış vize, final ve yaz okulu sorularından seçildi; panelleri Nano Banana 3 ile üretildi. Hz. Hüseyin ve Kâbe de çizilmez; Kerbela yalnız insansız bir minyatürle anılır.
 
 ## Ünite 3: İlk Mezhepler: Hariciler, Mürcie, Kaderiyye, Mu'tezile
 
@@ -87,4 +87,115 @@ Kitap s. 47-53.
 
 1. Aşağıdakilerden hangisi Mu'tezile'nin beş esasından (usûl-i hamse) biri değildir? Cevap: İmamet (s. 51)
 2. Me'mûn, Mu'tasım ve Vâsık dönemlerinde Kur'an'ın mahlûk olduğu görüşünü kabul ettirmek için kadı ve âlimlere uygulanan baskıya ne ad verilir? Cevap: Mihne (s. 49)
+
+## Ünite 5: Şiîlik I: Üç Kapılı Kervansaray (Şîa'nın doğuşu, Zeydiyye, İsmâiliyye)
+
+Kitap s. 79-101. Üç Kapılı Kervansaray: Selçuklu usulü taç kapılı bir bozkır kervansarayı. Taç kapı = Şîa'nın adı ve imâmet (tek büyük kandil, beş parmaklı tokmak); avlu = doğuş (beş taş, mühürsüz rulo, ucu bulunmayan yumak, Kerbela minyatürü, Radvâ dağındaki kandil); mahzen = ğulâtın yedi eğri aynası (HU-TE-HU-BE-RE-TE-İ) ve kökeni hakkındaki üç kutu; Yemen kapısı = Zeydiyye (kılıç, kahve, efdal-mefdûl fincanları, dört yanan kandil, ardına kadar açık kapı, boş ismet sandığı); perdeli kapı = İsmâiliyye (TA-BA-ME-SE levhaları, setr perdesi, ikiye bölünen nar, Alamut kalesi, çift dipli sandık, yedi basamak); kilitli on iki kemerli kapı = İmâmiyye (Ünite 6). Ünite 3'ün beş kandiline geri bağlanır: Zeydiyye beşinden dördünü yakar.
+
+### Şerit 1: Taç Kapı: Şîa ne demek, onu ayıran ne?
+
+Kitap s. 79-81.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Bu kervansarayın avlusundan üç kapı açılır: Zeydiyye, İsmâiliyye, İmâmiyye. Şîa'nın üç ana kolu. Defne: Bugün ilk ikisini geziyoruz; İmâmiyye kapısı bir sonraki ünitede açılacak. | Üç kapılı kervansaray = Şîa'nın üç ana kolu: Zeydiyye, İsmâiliyye, İmâmiyye. Bu ünite (Şiîlik I) doğuşu, Zeydiyye ve İsmâiliyye'yi anlatır; İmâmiyye Şiîlik II'dedir. | 79 |
+| 2 | Nuri: Şîa, ş-y-a kökünden gelir: taraftar, yardımcı, destekleyen. İlk başta mezhep anlamı yoktu. Defne: Şîatü Ali, Şîatü Osman, Şîatü Muâviye... Yani 'falancanın taraftarları' demekti. | Üç bayrak = Şîatü Ali, Şîatü Osman, Şîatü Muâviye: kelime önce sadece 'taraftar' demekti (ş-y-a kökü). Terim anlamı sonra kazandı. | 79-80 |
+| 3 | Nuri: Terim olarak Şîa: Hz. Ali'yi ve Ehl-i Beyt'i halifeliğe en lâyık gören, ondan sonraki halifelerin de onun soyundan gelmesi gerektiğine inananlardır. Defne: Sonunda Şîa adı, özellikle imâmet konusunda kendine özgü görüşleri olan fırkanın özel adı olmuş. | Terim anlamı: Ali ve Ehl-i Beyt halifeliğe en lâyıktır; halifelik onun soyundan sürer. Şîa'nın ayırt edici konusu: İMÂMET. | 80 |
+| 4 | Defne: Peki Şîa'yı diğer fırkalardan ayıran en önemli itikat esası ne? Nuri: İmâmet. Onlara göre imâmet ümmetin seçimine bırakılmış bir iş değil, dinin rüknüdür; imam nass ve tayinle belirlenir. | Tek büyük kandil = İMÂMET: Şîa'yı ayıran en önemli esas. Ehl-i Sünnet'te imâmet seçimle olur; Şîa'da Allah, Peygamber aracılığıyla imamı tayin eder (nass-tayin). SINAVDA: tevhid, adâlet, nübüvvet, meâd ayırıcı değildir. | 81 |
+| 5 | Nuri: Kaynaklara göre Şîa beş noktada toplanır: Ali taraftarlığı, Ali'nin en üstün olması, Peygamber tarafından tayini, imamların onun soyundan tayini... Defne: ...ve imamların masum, yani günahtan korunmuş, vehbî bilgiyle donatılmış olması. | Beş parmaklı tokmak = Şîa'nın beş unsuru: Ali'ye taraftarlık, Ali efdal, Ali nasla tayinli, sonraki imamlar onun soyundan nasla, imamlar masum ve vehbî ilimli. Hepsinin ortak noktası: Peygamber'in halefi Hz. Ali'dir. | 80-81 |
+
+1. Şîa'yı diğer İslamî fırkalardan ayıran en önemli itikat esası aşağıdakilerden hangisidir? Cevap: İmâmet (s. 81)
+2. Şîa kökenli bütün mezheplerin paylaştığı ortak itikat aşağıdakilerden hangisidir? Cevap: Hz. Muhammed'in dinî ve dünyevî işlerdeki halefi Hz. Ali'dir. (s. 81)
+
+### Şerit 2: Avlu: Kerbela'dan Keysâniyye'ye, Şîa nasıl doğdu?
+
+Kitap s. 82-85.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Şîa ne zaman doğdu? Şiî müellifler Peygamber dönemine götürür; Şiî olmayan araştırmacılar Sakîfe'den Muhtar'a kadar geniş bir zamana yayar. Defne: Yani tek bir doğum günü yok; siyasi taraftarlık ile dinî mezhep ayrı ayrı oluşmuş. | Beş taş = Şîa'nın doğuşu için öne sürülen dönemler: Peygamber sonrası hilafet tartışması, Hz. Osman dönemi, Hz. Ali dönemi, Kerbela sonrası Tevvâbûn, Muhtar es-Sakafî. Siyasi Şiîlik önce, dinî mezhepleşme çok sonra. | 82 |
+| 2 | Nuri: Kitap şunu vurgular: Hz. Ali'nin halife tayin edildiğine dair açık bir nass yoktur; sahabe Ğadîr-i Hum'dan da halifelik için nass anlamı çıkarmamıştır. Defne: Şiîler ise Ali'nin imâmetinin Ğadîr-i Hum'da belirlendiğini söyler. Bunu bir sonraki ünitede ayrıntılı göreceğiz. | Mühürsüz rulo = açık nass yok (kitabın görüşü). Şîa'ya göre Ali'nin imâmetinin belirlendiği olay: Ğadîr-i Hum. SINAVDA: Kırtas hadisesi ve Hayber'in fethi değil. | 82 |
+| 3 | Defne: Şiîlik İbn Sebe ile, Hz. Osman döneminde mi başladı? Nuri: Kitaba göre bu iddia önemli sorunlar taşır: İbn Sebe'nin kimliği meçhul, rivayetler birbiriyle çelişkili. Ucu bulunmayan bir yumak gibi. | Ucu bulunmayan yumak = İbn Sebe meselesi: kimliği meçhul, rivayetler çelişkili; Şiîliği doğrudan Osman dönemi fitnesine ve Sebeiyye'ye bağlamak mümkün görünmüyor. | 83 |
+| 4 | Nuri: 61/680'de Hz. Hüseyin, yanındaki az sayıda aile efradıyla Kerbela'da şehid edildi. Bu facia Şîa'nın mezhep olarak teşekkülünde son derece etkili oldu. Defne: Kûfeliler yardım sözlerini tutmamıştı. Pişmanlıkla Süleyman b. Surad önderliğinde Tevvâbûn, yani tövbekârlar hareketi başladı. | Yıkık çadırlar = Kerbela (61/680), Şiîliğin oluşmasında belirleyici olay. Tevvâbûn = 'tövbekârlar': Hüseyin'e yardım edemedikleri için tövbe edip intikamını almak (65/684-5, Aynü'l-Verde). SINAVDA: Cemel, Ridde, Ebvâ toplantısı belirleyici değil. | 84 |
+| 5 | Nuri: Muhtar es-Sakafî, Muhammed b. el-Hanefiyye'yi imam ve mehdi ilan etti. Etrafındaki harekete Keysâniyye denir. Defne: Onlara göre İbnü'l-Hanefiyye ölmedi, Radvâ dağında gizlendi; bir gün dönüp yeryüzünü adaletle dolduracak. Gaybet ve mehdi fikrinin ilk örneği! | Radvâ dağındaki kandil = Keysâniyye: İbnü'l-Hanefiyye ölmedi, gizlendi (gaybet), dönecek (mehdi). Şîa'da gaybet fikrini savunan ilk fırka Keysâniyye. SINAVDA: Hariciler'in Ezrakiyye fırkası Şiîliğin doğuşuyla ilgili değildir. | 84-85 |
+
+1. Şîa'nın erken döneminde ortaya çıkan Tevvâbûn hareketinin temel amacı aşağıdakilerden hangisidir? Cevap: Hz. Hüseyin'e yardım edemedikleri için tövbe etmek ve onun intikamını almak (s. 84)
+2. Aşağıdakilerden hangisi Şiîliğin ortaya çıkışı ve teşekkülüyle doğrudan ilişkili değildir? Cevap: Ezrakiyye fırkası (s. 84)
+3. Şîa'da gaybet fikrini savunan ilk fırka aşağıdakilerden hangisidir? Cevap: Keysâniyye (s. 85)
+
+### Şerit 3: Mahzen: Ğulât fikirleri ve Şîa'nın kökeni
+
+Kitap s. 85-87.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Burası ğulât, yani aşırılar mahzeni. İbnü'l-Hanefiyye ve oğlu Ebû Hâşim'den sonra çıkan fırkaların aşırı fikirleri bu aynalara benzer: gerçeği çarpıtır. Defne: Sebeiyye, Beyâniyye, Kerbiyye gibi ğâlî fırkalar... Çoğu aşırılığı yüzünden günümüze ulaşamamış. | Eğri aynalar = ğulât (aşırı Şiî fırkalar): Sebeiyye ile Keysâniyye çatısı altındaki Beyâniyye, Cenâhiyye, Harbiye, Hâşimiyye, Kerbiyye... SINAVDA: Beyâniyye, Kerbiyye, Muhammire günümüze kalan büyük kollar değildir. | 85 |
+| 2 | Nuri: İlk ayna hulûl: ilâhî ruhun Hz. Peygamber'e, sonra Ali'ye ve evlatlarına geçtiği düşüncesi. Defne: Bir ibrikten ötekine akan ışık gibi... Ama bu, İslâm toplumunca tasvip edilmeyen, sahih inanca ters bir fikir. | İbrikten ibriğe geçen ışık = HULÛL: ilâhî ruhun Peygamber'e, sonra Ali ve evlatlarına intikali. SINAVDA: tenâsüh (ruh göçü), rec'at, bedâ ve teşbîh başka kavramlardır. | 85 |
+| 3 | Defne: Mavi biçilmiş, kırmızı dikilmiş! Bunun adı ne? Nuri: Bedâ: Allah bir şeyin iyi ya da kötü olarak ortaya çıkacağını bildirmişken aksinin zuhur etmesi inancı. Sünnî akideye göre kabul edilemez. | Mavi biçilip kırmızı dikilen kumaş = BEDÂ: bildirilenin aksinin zuhur etmesi. Hudûsü'l-ilm: Allah'ın bir şeyi bilmezken sonra bilmesi (yanındaki ayna). | 85 |
+| 4 | Nuri: Diğer aynalar: teşbîh, Allah'ın kula benzetilmesi; rec'at, imamların gözden uzaklaşıp tekrar dönmesi; tenâsüh, ruh göçü; ibâha, haramı helal sayıp ibadeti kaldırmak. Defne: Ezber için: HU-TE-HU-BE-RE-TE-İ. Hulûl, teşbîh, hudûsü'l-ilm, bedâ, rec'at, tenâsüh, ibâha. | Yedi eğri ayna = HU-TE-HU-BE-RE-TE-İ: Hulûl, Teşbîh, Hudûsü'l-ilm, Bedâ, Rec'at, Tenâsüh, İbâha. Ğulâtın fikirleri; İmâmiyye bunların bir kısmını süzgeçten geçirip almıştır. | 85 |
+| 5 | Defne: Peki Şiîlik nereden geldi? Yahudi düşüncesinden mi, Fars kültüründen mi, eski Asya inançlarından mı? Nuri: Kitaba göre bunlar tek kökene bağlayan indirgemeci yaklaşımlardır. Başta siyasi taraftarlık vardı; etkileşim her mezhepte karşılıklıdır. | Üç kutu, tek fidan = Şîa'nın kökeni hakkındaki üç iddia (Yahudi-İbn Sebe, Fars, Asya inançları) indirgemecidir. Asıl başlangıç siyasi taraftarlık; mezhepleşme Kerbela'dan çok sonra. | 86-87 |
+
+1. Şiî itikadında 'Allah bir şeyin iyi yahut kötü olarak ortaya çıkacağını bildirmişken aksinin zuhur etmesi' inancına ne ad verilir? Cevap: Bedâ (s. 85)
+2. Aşırı Şiî fırkalarca ileri sürülen ve ilâhî ruhun Hz. Peygamber'e, sonra Ali ve evlatlarına intikal ettiği düşüncesini ifade eden kavram hangisidir? Cevap: Hulûl (s. 85)
+
+### Şerit 4: Yemen Kapısı I: Zeyd b. Ali ve kılıçlı imam
+
+Kitap s. 85-90.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Birinci kapı: Yemen kapısı, yani Zeydiyye. Şîa'nın Zeydiyye, İsmâiliyye ve İmâmiyye gibi günümüze kadar yaşayan büyük kolları var. Defne: Kılıç ve kahve: Yemen'in kahvesi, Zeyd'in kılıcı. Zeydiyye bugün hâlâ yaşıyor! | Kılıç + Yemen kahvesi = ZEYDİYYE: Şîa'nın günümüze kadar yaşayan büyük kollarından. SINAVDA: Beyâniyye, Kerbiyye, Seb'iyye, Muhammire şıkları tuzaktır. | 86 |
+| 2 | Nuri: Zeydîlik, dördüncü imam Ali Zeynelâbidîn'in oğlu Zeyd'e, ondan sonra oğlu Yahya'ya uyanların mezhebidir. Zeyd 122/740'ta öldü. Defne: İlk üç halifeyi kabul ettikleri için Makdisî ve Mesûdî onları Şîa dışında saymış. Ehl-i Sünnet'e en yakın Şiî fırka. | Çınardaki kılıç dalı = Zeyd b. Ali (Zeynelâbidîn'in oğlu, ö. 122/740), sonra oğlu Yahya. Ehl-i Sünnet'e en yakın, mutedil Şiî fırka; Yemen'de Şâfiîlerle aynı camide, aynı imamın arkasında namaz kılarlar. | 87 |
+| 3 | Nuri: Halife Hişâm, Zeyd'i hakaretle kovdu. Kûfeliler destek sözü verdi; Zeyd 122/740'ta ayaklandı. Ama vali halkı mescide kapattı, o gece sadece 218 kişi gelebildi. Defne: Zeyd başına isabet eden okla öldü; üç yıl sonra oğlu Yahya da öyle. | Kapıları kapalı mescit = Zeyd'in isyanı (1 Safer 122/740): Kûfeliler mescitte kaldı, sadece 218 kişi geldi. Emevî halifesi Hişâm b. Abdülmelik dönemi. | 88 |
+| 4 | Defne: Zeyd'e Ebû Bekir ve Ömer'i sordular; o iyilikten başka bir şey söylemedi. Terk edenlere 'râfeztumûnî', beni bıraktınız, dedi. Nuri: Onlara Râfızî denildi. Zeyd'in görüşü efdal-mefdûl: en faziletli Ali varken, daha az faziletli birinin imâmeti de caizdir. | Büyük fincan = EFDAL (Ali), küçük fincan = MEFDÛL (Ebû Bekir, Ömer): efdal varken mefdûlün imâmeti caiz, ilk iki halifenin hilafeti meşru. Devrilen sandalyeler = Zeyd'i terk edenler: 'râfeztumûnî' → Râfızîler. | 89 |
+| 5 | Nuri: Abbasîler zayıflayınca Zeydîler iki devlet kurdu: kuzeyde Taberistan, güneyde Yemen. Taberistan Zeydîliği zamanla kayboldu. Defne: Yemen Zeydîliği ise günümüze kadar sürdü; Zeydîlik bugün Yemen'in resmî mezhebi. | İki pencere = iki Zeydî devleti: kuzeyde Taberistan (sönüp gitti), güneyde YEMEN (bugün de resmî mezhep). Ezber: 'Kahve Yemen'den, Zeydî de Yemen'den.' | 90 |
+
+1. Aşağıdakilerden hangisi Şîa'nın günümüze kadar yaşamış büyük kollarından biridir? Cevap: Zeydiyye (s. 86)
+2. Günümüzde Zeydiyye mensuplarına ev sahipliği yapan ve resmî mezhebi Zeydîlik olan ülke hangisidir? Cevap: Yemen (s. 90)
+
+### Şerit 5: Yemen Kapısı II: Zeydiyye'nin dört kandili ve imamı
+
+Kitap s. 90-92.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Hatırladın mı? Mu'tezile eyvanında beş kandil vardı. Zeydiyye bunların dördünü yakar. Defne: Sönük olan el-menzile beyne'l-menzileteyn! Tevhid, adâlet, va'd-vaîd ve emr bi'l-ma'rûf yanıyor. | Dört yanan kandil = Zeydiyye itikatta Mu'tezile'nin beş esasından dördünü alır: tevhid, adâlet, va'd-vaîd, emr bi'l-ma'rûf. Boş yuva = el-menzile beyne'l-menzileteyn ALINMAZ. Zeyd, Vâsıl b. Atâ'nın öğrencisiydi. | 90-91 |
+| 2 | Nuri: Amelde Zeydiyye çoğunlukla Ebû Hanîfe'ye yakındır. Ebû Hanîfe, Zeyd'in isyanını desteklemişti. Defne: İmâmiyye'den farkları: mest üzerine mesh caiz, mut'a nikâhı neshedilmiş, takiyye yasak, bedâ mümkün değil. | Mestler = Zeydiyye fıkhı Hanefî'ye yakın: mest üzerine mesh caiz. İmâmiyye'den farkı: mut'a haram (neshedilmiş), takiyye yasak, bedâ yok, herkesin arkasında namaz caiz. | 91 |
+| 3 | Defne: Zeydiyye'de gizli, gâib imam var mı? Nuri: Hayır. İmam imametini açıkça ilan etmeli, kılıcını çekip zâlime başkaldırmalı. Evinde oturan, takiyye yapan imam sayılmaz. | Ardına kadar açık kapı + kılıç = Zeydî imam AÇIKTIR: gâib imam fikri yok; imam imametini açıkça ilan eder ve kıyam eder. SINAVDA: 'her imamı bir önceki tayin eder', 'imam masumdur' şıkları İmâmiyye'nin görüşüdür. | 92 |
+| 4 | Nuri: Zeydî imam âlim ve muttakî olmalı. Ama ilmi vehbî değil, kesbîdir: sonradan öğrenilmiş ilim. Defne: Altın sandık boş: imamda ismet, yani günahtan korunmuşluk yok. İsmet yalnız peygamberlere hastır. | Kitaplar = kesbî (öğrenilmiş) ilim; boş altın sandık = imamda İSMET YOK (ismet yalnız peygamberlere has). İmâmiyye'de ise ilim vehbî, imam masumdur. | 92 |
+| 5 | Nuri: İmam Hz. Fatıma'nın soyundan olmalı; Hasan'ın ya da Hüseyin'in soyundan olması fark etmez. Defne: İsmâiliyye ve İmâmiyye ise imâmeti yalnız Hüseyin soyuna verir. Bu yüzden Hasan neslinden birçok kişi Zeydiyye'ye katılmış. | İki kollu asma = Zeydî imam Hasan veya Hüseyin soyundan olabilir. İsmâiliyye ve İmâmiyye: yalnız Hüseyin soyu. Zeydiyye'de Peygamber isim vererek imam tayin etmedi; sadece imamın vasıfları bildirildi. | 89, 92 |
+
+1. Aşağıdakilerden hangisi Zeydiyye'nin beş esasından biri değildir? Cevap: el-Menzile beyne'l-menzileteyn (s. 90)
+2. Zeydiyye'nin imamet anlayışıyla ilgili aşağıdakilerden hangisi doğrudur? Cevap: Gâib imam fikri geçerli değildir; imam imametini açıkça ilan eder. (s. 92)
+
+### Şerit 6: Perdeli Kapı I: İsmâiliyye'nin gizli imamları ve kaleleri
+
+Kitap s. 93-96.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: İkinci kapı: İsmâiliyye. Cafer Sâdık'tan sonra imâmetin küçük oğlu Musâ Kâzım'ın değil, büyük oğlu İsmail'in ve soyunun hakkı olduğunu söyleyenler. Defne: Yani İsmail b. Cafer, İmâmiyye'nin on iki imamından biri değil; İsmâilîlerin imamı. | Perdeli kapı = İSMÂİLİYYE: imâmet Cafer Sâdık'tan sonra büyük oğlu İsmail'e (Musâ Kâzım'a değil). SINAVDA: 'on iki imamdan biri değildir' sorusunun cevabı İsmail b. Cafer es-Sâdık. | 93 |
+| 2 | Defne: İsmâiliyye'nin başka adları da var değil mi? Nuri: Ta'lîmiyye, Bâtıniyye, Melâhide ve Seb'iyye. Ezber için TA-BA-ME-SE. | Dört levha = TA-BA-ME-SE: Ta'lîmiyye (değnek: imamın öğretmesi), Bâtıniyye (çift dipli sandık), Melâhide, Seb'iyye (yedi bakır kandil: yediciler). | 93 |
+| 3 | Nuri: Muhammed b. İsmail ilk gizli, yani mestûr imamdır. Ondan sonraki imamlar Ubeydullah el-Mehdî'nin Fâtımî devletini kurduğu 296/908'e kadar gizlendi. Defne: Bu gizlenme dönemine setr denir! Sonra Fâtımîler, Mu'iz zamanında Mısır'ı alıp Kahire'yi kurdu. | Tül perde + boş minderler = SETR (gizlenme) dönemi: ilk mestûr imam Muhammed b. İsmail; setr 296/908'de Ubeydullah el-Mehdî'nin Fâtımî devletini kurmasıyla biter. Mu'iz 358/969'da Mısır'ı alır, Kahire başkent olur. SINAVDA: perde, mektûm, bâb, hicâb tuzaktır. | 94 |
+| 4 | Nuri: Altıncı Fâtımî halifesi Hâkim kendisine ilahlık atfetti; veziri Hamza b. Ali'yle Dürzîlik hareketi doğdu. Defne: Mustansır'dan sonra da büyük bölünme: Nizâr'ı savunanlar Nizâriyye, Müsta'lî'yi savunanlar Müsta'liyye oldu. | İkiye bölünmüş nar = Mustansır sonrası en büyük bölünme: NİZÂRİYYE (büyük oğul Nizâr) ve MÜSTA'LİYYE (küçük oğul Ahmed el-Müsta'lî). Ondan önce Hâkim'in ilahlık iddiası + vezir Hamza b. Ali → DÜRZÎLİK (ayrıntısı Ünite 7). | 95 |
+| 5 | Nuri: Nizârîlerin desteğini Hasan Sabbah verdi; 483/1090'da Alamut kalesini aldı. Nizârî imamlarına sonra Ağa Han unvanı verildi. Defne: Müsta'lîler ise Hindistan'da Bohralar adıyla yaşar; başları dâî mutlaktır. | Dağdaki kale = NİZÂRÎLER: Hasan Sabbah, Alamut (483/1090); imamlarının unvanı Ağa Han (kitapta 49. imam Kerim, 4. Ağa Han). Hint çarşısı = MÜSTA'LÎLER: Hindistan'da Bohralar, başları dâî mutlak; Dâvudîler ve Süleymânîler diye ikiye ayrılır. | 95-96 |
+
+1. İsmâiliyye imamları, Ubeydullah el-Mehdî'nin Fâtımî devletini kurduğu 296/908 tarihine kadar -------, yani gizlenme dönemini devam ettirdiler. Boşluğa hangisi gelir? Cevap: setr (s. 94)
+2. Aşağıdakilerden hangisi İmâmiyye Şîasına göre kabul edilen on iki imamdan biri değildir? Cevap: İsmail b. Cafer es-Sâdık (s. 93)
+3. Fâtımî halifesi Hâkim döneminde onun ilah olduğunu ileri süren aşırı fırka aşağıdakilerden hangisidir? Cevap: Dürzîlik (s. 95)
+
+### Şerit 7: Perdeli Kapı II: Zâhir, bâtın ve yedi devir
+
+Kitap s. 96-98.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: İsmâilî düşüncenin en önemli unsuru zâhir-bâtın ayrımıdır: kutsal kitabın ve şer'î hükümlerin bir dış, bir de iç anlamı vardır. Defne: 'Her zâhirin mutlaka bir bâtını vardır.' Bu yüzden onlara Bâtıniyye de denmiş! | Çift dipli sandık = ZÂHİR (üst göz, dış anlam) / BÂTIN (gizli göz, iç anlam): İsmâilî düşüncenin en önemli unsuru. SINAVDA: 'gizlilik döneminde benimsenen görüşler' ve 'imamların masumluğu' değil. | 96 |
+| 2 | Defne: Gizli göze herkes ulaşabilir mi? Nuri: Hayır. Zâhir peygambere göre değişir, bâtın hiç değişmez. Bâtın ancak imamın öğretmesiyle, ta'lîmle anlaşılır. Ta'lîmiyye adı buradan. | Hocanın anahtarı = TA'LÎM: bâtınî anlamı ancak imam öğretir (Ta'lîmiyye adı). Zâhir her peygamberle değişir, bâtın değişmez. Vahyi alan nâtık (peygamber), bâtını açıklayan vasî (imam). | 96-97 |
+| 3 | Nuri: İlk İsmâilîlere göre din tarihi yedi devirdir. İlk altı devrin nâtıkları: Âdem, Nuh, İbrahim, Musa, İsa ve Muhammed. Defne: Yedinci ve son devri, Kâim-Mehdî olarak beklenen Muhammed b. İsmail başlatacak. Seb'iyye, yediciler adı da bundan. | Yedi basamak = YEDİ DEVİR: altı nâtık (Âdem, Nuh, İbrahim, Musa, İsa, Muhammed) + perdeli yedinci basamak = Kâim-Mehdî Muhammed b. İsmail. Yedili inanç → Seb'iyye adı. | 97 |
+| 4 | Nuri: Müsta'lîler daha mutedildir: dinin esasları velâyet, namaz, zekât, oruç, hac ve cihattır. Velâyet ilk direktir. Defne: Beş vakit namazı üç vakitte birleştirerek kılıyorlar. Mut'a nikâhını da Sünnîler ve Zeydîler gibi kabul etmiyorlar. | Üç seccade = Müsta'lîler beş vakti üç vakitte cem eder; esasları velâyet (ilk direk), namaz, zekât, oruç, hac, cihat. Mut'ayı kabul etmezler. Nizârîler ise bâtınî akideyi bütünüyle sürdürür; iman = zamanın imamını bilmek. | 97 |
+| 5 | Defne: İki kapıyı gezdik: kılıçlı ve açık imamın Zeydiyye'si, perdeli ve bâtınî İsmâiliyye. Nuri: Üçüncü kapının on iki kemeri var. Onu Şiîlik II'de açacağız: İmâmiyye, on iki imam ve gaybet. | Avludan özet: Zeydiyye = kılıç, açık imam, dört kandil, Yemen. İsmâiliyye = perde (setr), çift dipli sandık (zâhir-bâtın), yedi basamak (Seb'iyye), ikiye bölünen nar (Nizârî-Müsta'lî). Kilitli on iki kemerli kapı = İmâmiyye (Ünite 6). | 86, 98 |
+
+1. İsmâilî düşüncenin en önemli unsuru aşağıdakilerden hangisidir? Cevap: Kutsal kitap ve şer'î hükümlerin zâhir ve bâtını arasında ayrıma gidilmesi (s. 96)
+2. İlk İsmâilîlere göre yedinci ve son devri başlatacak olan Kâim-Mehdî kimdir? Cevap: Muhammed b. İsmail (s. 97)
 
