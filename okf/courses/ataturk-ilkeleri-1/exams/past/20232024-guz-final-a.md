@@ -10,7 +10,7 @@ term: guz
 question_count: 59
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T21:52:40Z }
 resource: /courses/ataturk-ilkeleri-1/exams/past/20232024-guz-final-a.md
 ---
 
@@ -18,13 +18,13 @@ resource: /courses/ataturk-ilkeleri-1/exams/past/20232024-guz-final-a.md
 
 Ders: Atatürk İlkeleri ve İnkılap Tarihi · AÖF. 59 soru. Cevap anahtarı var (PDF son sayfa).
 
-## 1. Dönem Sonu Sınavı Mısır meselesi ile itibarı zedelenen Osmanlı Devleti'nin yapılacak reformlar ile itibarının yerine geleceği, yapılacak reformlarla ömrünün uzatılmasını kendi çıkarları açısından önemli gören İngiltere nezdinde iyi karşılık bulacağı düşüncesi ile yayımlanan belge aşağıdakilerden hangisidir?
+## 1. Mısır meselesi ile itibarı zedelenen Osmanlı Devleti'nin yapılacak reformlar ile itibarının yerine geleceği, yapılacak reformlarla ömrünün uzatılmasını kendi çıkarları açısından önemli gören İngiltere nezdinde iyi karşılık bulacağı düşüncesi ile yayımlanan belge aşağıdakilerden hangisidir?
 
 *Ünite:* Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu
 
 *İlgili bölümler:* 1. bölüm (Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu)
 
-*Anahtar kelimeler:* Dönem Sonu Sınavı Mısır, Osmanlı Devleti'nin
+*Anahtar kelimeler:* Mısır, Osmanlı Devleti'nin
 
 **Cevap anahtarı:** D) Tanzimat Fermanı
 
@@ -270,13 +270,13 @@ E) Nahcivan Antlaşması'nı
 
 **Çözüm:** Doğru cevap D) Moskova Antlaşması'nı; konu ünitesi Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi; ilgili ders bölümleri 6. bölüm.
 
-## 15. Dönem Sonu Sınavı Güz Dönemi Bu soru iptal edilmiştir. Aşağıdakilerden hangisi Lozan Konferansı'na katılacak heyete taviz verilmemesi için talimat verilen konulardan biri değildir?
+## 15. Güz Dönemi Bu soru iptal edilmiştir. Aşağıdakilerden hangisi Lozan Konferansı'na katılacak heyete taviz verilmemesi için talimat verilen konulardan biri değildir?
 
 *Ünite:* Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi
 
 *İlgili bölümler:* 6. bölüm (Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi)
 
-*Anahtar kelimeler:* Dönem Sonu Sınavı Güz Dönemi Bu, Lozan Konferansı'na
+*Anahtar kelimeler:* Güz Dönemi Bu, Lozan Konferansı'na
 
 **Cevap anahtarı:** D) Osmanlı Bankası
 
@@ -396,13 +396,13 @@ E) İrade-i Milliye
 
 **Çözüm:** Doğru cevap D) Alemdar; konu ünitesi Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu; ilgili ders bölümleri 3. bölüm.
 
-## 22. Dönem Sonu Sınavı TBMM Hükûmeti'nin daha Cumhuriyet ilan edilmeden ve rejim sorunu çözülmeden önce, yeni Türk Devleti'nin ekonomik politikasını belirlemek ve izlenecek ekonomik modeli belirlemek amacıyla topladığı kongre aşağıdakilerden hangisidir?
+## 22. TBMM Hükûmeti'nin daha Cumhuriyet ilan edilmeden ve rejim sorunu çözülmeden önce, yeni Türk Devleti'nin ekonomik politikasını belirlemek ve izlenecek ekonomik modeli belirlemek amacıyla topladığı kongre aşağıdakilerden hangisidir?
 
 *Ünite:* Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri
 
 *İlgili bölümler:* 4. bölüm (Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri)
 
-*Anahtar kelimeler:* Dönem Sonu Sınavı TBMM Hükûmeti'nin, Cumhuriyet, Türk Devleti'nin
+*Anahtar kelimeler:* TBMM Hükûmeti'nin, Cumhuriyet, Türk Devleti'nin
 
 **Cevap anahtarı:** D) Türkiye (İzmir) İktisat Kongresi
 
@@ -540,13 +540,13 @@ E) Aslıhanlar Muharebesi
 
 **Çözüm:** Doğru cevap B) II. İnönü Muharebesi; konu ünitesi Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler; ilgili ders bölümleri 5. bölüm.
 
-## 30. Dönem Sonu Sınavı Aşağıdakilerden hangisi Mustafa Kemal Paşa tarafından açıklanan "Dokuz Umde "nin içeriğinde yer almaz?
+## 30. Aşağıdakilerden hangisi Mustafa Kemal Paşa tarafından açıklanan "Dokuz Umde "nin içeriğinde yer almaz?
 
 *Ünite:* Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler
 
 *İlgili bölümler:* 5. bölüm (Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler)
 
-*Anahtar kelimeler:* Dönem Sonu Sınavı Aşağıdakilerden, Mustafa Kemal Paşa, Dokuz Umde
+*Anahtar kelimeler:* Mustafa Kemal Paşa, Dokuz Umde
 
 **Cevap anahtarı:** C) Aşar vergisinin olduğu gibi korunup devletin gelirinin artırılması
 
@@ -684,13 +684,13 @@ E) Lozan Antlaşması
 
 **Çözüm:** Doğru cevap C) Gümrü Antlaşması; konu ünitesi Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi; ilgili ders bölümleri 6. bölüm.
 
-## 38. Dönem Sonu Sınavı Aşağıdakilerden hangisi 20 Ocak 1921 tarihli Teşkilat-ı Esasiye Kanunu'nun maddelerinden biri değildir?
+## 38. Aşağıdakilerden hangisi 20 Ocak 1921 tarihli Teşkilat-ı Esasiye Kanunu'nun maddelerinden biri değildir?
 
 *Ünite:* Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler
 
 *İlgili bölümler:* 7. bölüm (Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler)
 
-*Anahtar kelimeler:* Dönem Sonu Sınavı Aşağıdakilerden, Ocak, Teşkilat-ı Esasiye Kanunu'nun
+*Anahtar kelimeler:* Ocak, Teşkilat-ı Esasiye Kanunu'nun
 
 **Cevap anahtarı:** E) Büyük Millet Meclisinin seçimleri 5 yılda bir yapılır.
 
@@ -828,13 +828,13 @@ E) Lozan Barış Antlaşması
 
 **Çözüm:** Doğru cevap B) Montrö Boğazlar Sözleşmesi; konu ünitesi Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi; ilgili ders bölümleri 6. bölüm.
 
-## 46. Dönem Sonu Sınavı Aşağıdakilerden hangisi Balkan Antantı'na imza atan devletlerden biri değildir?
+## 46. Aşağıdakilerden hangisi Balkan Antantı'na imza atan devletlerden biri değildir?
 
 *Ünite:* Atatürk Dönemi Türk Dış Politikası (1923-1938)
 
 *İlgili bölümler:* 8. bölüm (Atatürk Dönemi Türk Dış Politikası (1923-1938))
 
-*Anahtar kelimeler:* Dönem Sonu Sınavı Aşağıdakilerden, Balkan Antantı'na
+*Anahtar kelimeler:* Balkan Antantı'na
 
 **Cevap anahtarı:** D) Arnavutluk
 

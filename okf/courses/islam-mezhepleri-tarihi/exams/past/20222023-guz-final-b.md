@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-10T15:49:40Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T21:52:40Z }
 resource: /courses/islam-mezhepleri-tarihi/exams/past/20222023-guz-final-b.md
 ---
 
@@ -18,13 +18,13 @@ resource: /courses/islam-mezhepleri-tarihi/exams/past/20222023-guz-final-b.md
 
 Ders: İslam Mezhepleri Tarihi · İÜ. 20 soru. Cevap anahtarı var (PDF son sayfa).
 
-## 1. Dönem Sonu Sınavı İSLÂM MEZHEPLERİ TARİHİ B Hicri 2. ve 3. yüzy ıllarda bir taraftan itikadî konularda naslara sımsıkı bağlanmayı zaruri ve yeterli gören İmam Mâlik, İmam Şâfiî ve Ahmed b. Hanbel gibi Ehl-i hadîs âlimlerinin oluşturduğu kesimce; diğer taraftan da nasları esas almakla birlikte itikadî meselelerin akıl ilkeleriyle desteklemesini gerekli bulan Ebû Hanîfe ve öğrencilerince temsil edilen ekol aşağıdakilerden hangisidir?
+## 1. Hicri 2. ve 3. yüzy ıllarda bir taraftan itikadî konularda naslara sımsıkı bağlanmayı zaruri ve yeterli gören İmam Mâlik, İmam Şâfiî ve Ahmed b. Hanbel gibi Ehl-i hadîs âlimlerinin oluşturduğu kesimce; diğer taraftan da nasları esas almakla birlikte itikadî meselelerin akıl ilkeleriyle desteklemesini gerekli bulan Ebû Hanîfe ve öğrencilerince temsil edilen ekol aşağıdakilerden hangisidir?
 
 *Ünite:* Mezhepler Tarihine Giriş
 
 *İlgili bölümler:* 1. bölüm (Din, Mezhep İlişkisi ve Mezhepleşme Süreci); 2. bölüm (Hak Mezhep Söylemi ve Mezhepleşmenin Sebepleri)
 
-*Anahtar kelimeler:* Dönem Sonu Sınavı, SLÂM MEZHEPLERİ TARİHİ, Hicri, Mâlik, Ahmed b. Hanbel, Ehl-i, Ebû Hanîfe
+*Anahtar kelimeler:* Hicri, Mâlik, Ahmed b. Hanbel, Ehl-i, Ebû Hanîfe
 
 **Cevap anahtarı:** E) Ehl-i Sünnet
 
@@ -154,13 +154,13 @@ E) Uhud
 
 **Çözüm:** Doğru cevap C) Tebük; konu ünitesi Şiîlik I; ilgili ders bölümleri 5. bölüm, 6. bölüm.
 
-## 9. 2023 GÜZ DÖNEM SONU - B Dönem Sonu Sınavı Aşağıdakilerden hangisi Yezidîlik’teki bayramlardan biri değildir?
+## 9. Aşağıdakilerden hangisi Yezidîlik’teki bayramlardan biri değildir?
 
 *Ünite:* Nusayrîlik, Dürzîlik, Yezidîlik
 
 *İlgili bölümler:* 7. bölüm (Nusayrîlik, Dürzîlik ve Yezidîlik)
 
-*Anahtar kelimeler:* GÜZ DÖNEM SONU, Dönem Sonu Sınavı Aşağıdakilerden, Yezidîlik’teki
+*Anahtar kelimeler:* Yezidîlik’teki
 
 **Cevap anahtarı:** A) Gadir-i Hum bayramı
 
@@ -298,13 +298,13 @@ E) Rusya
 
 **Çözüm:** Doğru cevap C) Pakistan; konu ünitesi Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler; ilgili ders bölümleri 9. bölüm.
 
-## 17. 2023 GÜZ DÖNEM SONU - B Dönem Sonu Sınavı Mehdilik inancı temelinde oluşan geç dönem mezheplerinden Bâbîlik hakkında aşağıdakilerden hangisi yanlıştır?
+## 17. Mehdilik inancı temelinde oluşan geç dönem mezheplerinden Bâbîlik hakkında aşağıdakilerden hangisi yanlıştır?
 
 *Ünite:* Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler
 
 *İlgili bölümler:* 9. bölüm (Mehdilik İnancı ve Geç Dönem Mezhepler)
 
-*Anahtar kelimeler:* GÜZ DÖNEM SONU, Dönem Sonu Sınavı Mehdilik, Bâbîlik
+*Anahtar kelimeler:* Mehdilik, Bâbîlik
 
 **Cevap anahtarı:** B) Hint alt kıtasında teşekkül etmiş bir harekettir.
 

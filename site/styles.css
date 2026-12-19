@@ -586,6 +586,9 @@ table.transcript { width: 100%; border-collapse: collapse; background: var(--pap
 .past-list { list-style: none; margin: 0; padding: 0; }
 .past-row { display: flex; align-items: center; justify-content: space-between; gap: .8rem; padding: .75rem 0; border-bottom: 1px solid var(--line); }
 .past-row .btn { flex: none; min-height: 40px; }
+/* Dar ekranda iki düğme (Çöz + Konu anlatımı) başlığın yanına sığmaz: alt satıra iner, taşmaz. */
+.past-row > div:first-child { min-width: 0; flex: 1 1 12rem; }
+.past-row { flex-wrap: wrap; }
 .game-q.revealed { border-left-color: var(--gold); }
 .self-grade { margin-top: .9rem; padding-top: .75rem; border-top: 1px dashed var(--line); }
 

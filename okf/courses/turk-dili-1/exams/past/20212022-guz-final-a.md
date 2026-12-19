@@ -10,7 +10,7 @@ term: guz
 question_count: 19
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-11T11:30:26Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T21:52:40Z }
 resource: /courses/turk-dili-1/exams/past/20212022-guz-final-a.md
 ---
 
@@ -18,13 +18,13 @@ resource: /courses/turk-dili-1/exams/past/20212022-guz-final-a.md
 
 Ders: Türk Dili · AÖF. 19 soru. Cevap anahtarı var (PDF son sayfa).
 
-## 1. TÜRK DİLİ-I A Türkiye Türkçesi, Azerice, Gagauzca ve Türkmencenin içinde yer aldığı Türk yazı dil grubu aşağıdakilerden hangisidir?
+## 1. Türkiye Türkçesi, Azerice, Gagauzca ve Türkmencenin içinde yer aldığı Türk yazı dil grubu aşağıdakilerden hangisidir?
 
 *Ünite:* Dil ve Kültür
 
 *İlgili bölümler:* 1. bölüm (Dil, Kültür ve Dünya Dilleri)
 
-*Anahtar kelimeler:* TÜRK DİLİ-I, Türkiye Türkçesi, Azerice, Gagauzca, Türkmencenin, Türk
+*Anahtar kelimeler:* Türkiye Türkçesi, Azerice, Gagauzca, Türkmencenin, Türk
 
 **Cevap anahtarı:** D) Oğuz Türkçesi
 
@@ -170,13 +170,13 @@ E) Cümle dışı öge
 
 **Çözüm:** Doğru cevap C) Dolaylı tümleç; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
 
-## 10. 2022 GÜZ DÖNEM SONU - A Dillerin zenginliğinin başta gelen ölçüsü aşağıdakilerden hangisidir?
+## 10. Dillerin zenginliğinin başta gelen ölçüsü aşağıdakilerden hangisidir?
 
 *Ünite:* Türkçenin Söz Varlığı
 
 *İlgili bölümler:* 6. bölüm (Türkçenin Söz Varlığı, Deyimler ve Atasözleri)
 
-*Anahtar kelimeler:* GÜZ DÖNEM SONU, Dillerin
+*Anahtar kelimeler:* Dillerin
 
 **Cevap anahtarı:** B) Çeşitli duygu, düşünce ve kavramları anlatabilme gücü
 

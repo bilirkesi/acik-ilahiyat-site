@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-10T15:49:40Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T21:52:40Z }
 resource: /courses/islam-mezhepleri-tarihi/exams/past/20212022-guz-final-b.md
 ---
 
@@ -18,13 +18,13 @@ resource: /courses/islam-mezhepleri-tarihi/exams/past/20212022-guz-final-b.md
 
 Ders: İslam Mezhepleri Tarihi · İÜ. 20 soru. Cevap anahtarı var (PDF son sayfa).
 
-## 1. Dönem Sonu Sınavı İSLÂM MEZHEPLERİ TARİHİ B Tarihte ortaya çıkan tüm mezheplerin kendi görüşlerini Kur’ân’a atıfta bulunarak doğrulamaya çalışmaları, mezheplerin ortaya çıkışında etkili olan sebeplerden hangisi için örnek gösterilebilir?
+## 1. Tarihte ortaya çıkan tüm mezheplerin kendi görüşlerini Kur’ân’a atıfta bulunarak doğrulamaya çalışmaları, mezheplerin ortaya çıkışında etkili olan sebeplerden hangisi için örnek gösterilebilir?
 
 *Ünite:* Mezheplerin Ortaya Çıkış Nedenleri
 
 *İlgili bölümler:* 2. bölüm (Hak Mezhep Söylemi ve Mezhepleşmenin Sebepleri)
 
-*Anahtar kelimeler:* Dönem Sonu Sınavı, SLÂM MEZHEPLERİ TARİHİ, Tarihte, Kur’ân’a
+*Anahtar kelimeler:* Tarihte, Kur’ân’a
 
 **Cevap anahtarı:** A) Nasların tabiatı
 
@@ -158,13 +158,13 @@ E) Hendek
 
 **Çözüm:** Doğru cevap B) Tebük; konu ünitesi Şiîlik I; ilgili ders bölümleri 5. bölüm, 6. bölüm.
 
-## 9. 2022 GÜZ DÖNEM SONU - B Dönem Sonu Sınavı Fatımî halifelerinden Hâkim-Biemrillah döneminde (996-1021) onun ilah olduğunu, bütün dinlerin geçerliliğini yitirdiğini ileri süren aşırı (gâlî) fırka aşağıdakilerden hangisidir?
+## 9. Fatımî halifelerinden Hâkim-Biemrillah döneminde (996-1021) onun ilah olduğunu, bütün dinlerin geçerliliğini yitirdiğini ileri süren aşırı (gâlî) fırka aşağıdakilerden hangisidir?
 
 *Ünite:* Şiîlik I
 
 *İlgili bölümler:* 5. bölüm (İslam Toplumunun Temel Ayrılığı: Şia ve İmamet); 6. bölüm (Günümüze Ulaşan Kollarıyla Şia: Zeydiyye ve İsmailiyye)
 
-*Anahtar kelimeler:* GÜZ DÖNEM SONU, Dönem Sonu Sınavı Fatımî, Hâkim-Biemrillah
+*Anahtar kelimeler:* Fatımî, Hâkim-Biemrillah
 
 **Cevap anahtarı:** C) Dürzîlik
 
@@ -282,13 +282,13 @@ E) Arka planında tasavvufi bir yorum olan Şeyhîlik yatmaktadır.
 
 **Çözüm:** Doğru cevap D) Hint alt kıtasında teşekkül etmiş bir harekettir.; konu ünitesi Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler; ilgili ders bölümleri 9. bölüm.
 
-## 16. 2022 GÜZ DÖNEM SONU - B Dönem Sonu Sınavı Aşağıdakilerden hangisinde Bahâîliğin doğuşunu hazırlayan dini yapılar birlikte ve doğru olarak verilmiştir?
+## 16. Aşağıdakilerden hangisinde Bahâîliğin doğuşunu hazırlayan dini yapılar birlikte ve doğru olarak verilmiştir?
 
 *Ünite:* Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler
 
 *İlgili bölümler:* 9. bölüm (Mehdilik İnancı ve Geç Dönem Mezhepler)
 
-*Anahtar kelimeler:* GÜZ DÖNEM SONU, Dönem Sonu Sınavı Aşağıdakilerden, Bahâîliğin
+*Anahtar kelimeler:* Bahâîliğin
 
 **Cevap anahtarı:** E) Şeyhiyye tarikatı ve Bâbîlik
 

@@ -13,6 +13,7 @@ Yıl kuralı mevcut veriyle aynıdır: "2022 GÜZ" başlığı 2021-2022 akademi
 "2023 YAZ OKULU" da 2022-2023 yılının yaz okuludur.
 
 Kullanım: python3 scripts/import_aof_exams.py <slug> <pdf> [<pdf> ...] [--exam 2026-guz-vize]
+          python3 scripts/import_aof_exams.py <slug> --clean   (PDF'siz: kayıtlı soruların başlık artığını temizler)
   --exam: bu sınavın gerçek soruları (exam_forecast.py compare ile ölçülür); yalnız o yılın vize/final
           oturumlarına "forecast_exam" yazılır.
 Gereksinim: pip install pypdf pymupdf pillow
@@ -27,7 +28,6 @@ import sys
 import tempfile
 from pathlib import Path
 
-import pymupdf
 
 ROOT = Path(__file__).resolve().parent.parent
 EXTRACTOR = {
@@ -59,6 +59,57 @@ MANUAL[("islam-mezhepleri-tarihi", "20222023-guz-final-b")] = [dict(_IMT_DURZI, 
 HEAD = re.compile(r"(20\d{2}(?:-20\d{2})?)\s+(?:GÜZ\s+)?(ARA|DÖNEM\s+SONU|YAZ\s+OKULU)\s*-\s*([A-E])")
 
 
+# AÖF PDF'lerinde her sayfanın tepesindeki yazılar (filigran cümlesi, "2025-2026 GÜZ DÖNEM SONU - A",
+# "Dönem Sonu Sınavı", ders adı ve grup harfi) çıkarıcıların okuduğu metinde o sayfanın ilk sorusunun
+# başına yapışır. Sırayla ve yalnız soru kökünün başından atılır; ders adları büyük harfle aranır ki
+# "Osmanlı Türkçesi" gibi soru içi geçişler silinmesin.
+_PAGE_HEAD = [
+    re.compile(r"Yayınlanmış eski sınav soruları\s+\S*eogrenme\S*\s+adresinde yer alan deneme sınavı"
+               r"\s+hizmetinde öğrencilerimize sunulmaktadır\.\s*"),
+    re.compile(r"(?:20\d{2}(?:\s*-\s*20\d{2})?\s+)?(?:GÜZ\s+)?(?:ARA|DÖNEM\s+SONU|YAZ\s+OKULU)\s*-\s*[A-E]\s+"),
+    re.compile(r"(?:Dönem Sonu|Ara|Yaz Okulu) Sınavı\s+"),
+    # Eski düzen: "2024 - 2025 Güz Dönemi Ara Sınav" satırından kalan "- 2025 Güz Dönemi Ara Sınav".
+    re.compile(r"(?:-\s*)?(?:20\d{2}\s*-?\s*)*Güz Dönemi Ara Sınav[ıi]?\s+"),
+    re.compile(r"(?:İSL[ÂA]M MEZHEPLER[İI] TAR[İI]H[İI]|TÜRK D[İI]L[İI]\s*-?\s*I|ATATÜRK İLKELER[İI] VE İNKILAP TAR[İI]H[İI] I"
+               r"|OSMANLI TÜRKÇES[İI] I)\s+"),
+]
+_GROUP_LETTER = re.compile(r"[A-E]\s+(?=\S)")
+
+
+def strip_page_header(stem: str, group: str | None = None) -> str:
+    """Soru kökünün başına yapışan sayfa başlığını atar (bkz. _PAGE_HEAD). Başlık yoksa kök aynen döner.
+
+    group verilirse başlıktan sonra kalan tek harf yalnız oturumun grup harfiyse atılır."""
+    s = stem or ""
+    hit = True
+    stripped = False
+    while hit:
+        hit = False
+        for pat in _PAGE_HEAD:
+            m = pat.match(s)
+            if m:
+                s, hit, stripped = s[m.end():], True, True
+    if stripped:
+        # Başlıktan sonra tek başına kalan grup harfi ("... Sınavı D Aşağıdakilerden"); "I." gibi
+        # Roma rakamları A-E dışında olduğu için dokunulmaz.
+        m = _GROUP_LETTER.match(s)
+        if m and (group is None or s[0] == group.upper()):
+            s = s[m.end():]
+    return s.lstrip()
+
+
+def clean_sessions(sessions: list[dict]) -> int:
+    """Tüm oturumlardaki soru köklerine strip_page_header uygular; değişen soru sayısını döner."""
+    n = 0
+    for sess in sessions:
+        for q in sess.get("questions") or []:
+            new = strip_page_header(q.get("stem") or "", sess.get("group"))
+            if new != (q.get("stem") or ""):
+                q["stem"] = new
+                n += 1
+    return n
+
+
 def load(mod: str):
     spec = importlib.util.spec_from_file_location(mod, ROOT / "scripts" / f"{mod}.py")
     m = importlib.util.module_from_spec(spec)
@@ -68,6 +119,8 @@ def load(mod: str):
 
 def split(pdf: Path, out: Path) -> list[tuple[str, str, str, Path]]:
     """[(akademik yıl 'YYYY-YYYY', 'vize'|'final', grup, parça.pdf)] — başlıksız sayfa önceki oturuma aittir."""
+    import pymupdf  # yalnız PDF bölerken gerekir; --clean ve testler onsuz çalışır
+
     doc = pymupdf.open(pdf)
     groups: dict[tuple, list[int]] = {}
     cur = None
@@ -105,12 +158,15 @@ def extract(slug: str, mod, path: Path) -> list[dict]:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("slug", choices=sorted(EXTRACTOR))
-    ap.add_argument("pdfs", nargs="+", type=Path)
+    ap.add_argument("pdfs", nargs="*", type=Path)
+    ap.add_argument("--clean", action="store_true", help="PDF okumadan kayıtlı soruların başlık artığını temizle")
     ap.add_argument("--exam", help="university.json exams id (ör. 2026-guz-vize)")
     args = ap.parse_args()
     mod = load(EXTRACTOR[args.slug])
     out_path = ROOT / "data" / args.slug / "past_exams.json"
     sessions = json.loads(out_path.read_text(encoding="utf-8-sig")) if out_path.exists() else []
+    if not args.pdfs and not args.clean:
+        ap.error("en az bir PDF ya da --clean gerekir")
     exam_year = kind_of_exam = None
     if args.exam:
         m = re.match(r"(\d{4})-\w+-(vize|final)", args.exam)
@@ -147,6 +203,9 @@ def main() -> int:
                 bad = [q["n"] for q in qs if len(q.get("options") or []) != 5 or not q.get("correct")]
                 added.append(eid)
                 print(f"  {eid}: {len(qs)} soru, {keyed} anahtarlı{', kontrol: ' + str(bad) if bad else ''}")
+    cleaned = clean_sessions(sessions)
+    if cleaned:
+        print(f"  başlık artığı temizlenen soru: {cleaned}")
     sessions.sort(key=lambda e: (re.sub(r"\D", "", str(e.get("year")))[:8], {"vize": 0, "final": 1, "yaz": 2}.get(e.get("exam") or ("final" if "-final-" in e.get("exam_id", "") else "vize"), 0),
                                  e.get("group") or ""), reverse=True)
     out_path.write_text(json.dumps(sessions, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

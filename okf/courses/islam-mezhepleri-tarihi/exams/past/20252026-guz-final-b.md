@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-10T15:49:40Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T21:52:40Z }
 resource: /courses/islam-mezhepleri-tarihi/exams/past/20252026-guz-final-b.md
 ---
 
@@ -18,13 +18,13 @@ resource: /courses/islam-mezhepleri-tarihi/exams/past/20252026-guz-final-b.md
 
 Ders: İslam Mezhepleri Tarihi · İÜ. 20 soru. Cevap anahtarı var (PDF son sayfa).
 
-## 1. Yayınlanmış eski sınav soruları http://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı İSLÂM MEZHEPLERİ TARİHİ B Hicri 2. ve 3. yüzy ıllarda bir taraftan itikadî konularda naslara sımsıkı bağlanmayı zaruri ve yeterli gören İmam Mâlik, İmam Şâfiî ve Ahmed b. Hanbel gibi Ehl-i hadîs âlimlerinin oluşturduğu kesimce; diğer taraftan da nasları esas almakla birlikte itikadî meselelerin akıl ilkeleriyle desteklemesini gerekli bulan Ebû Hanîfe ve öğrencilerince temsil edilen ekol aşağıdakilerden hangisidir?
+## 1. Hicri 2. ve 3. yüzy ıllarda bir taraftan itikadî konularda naslara sımsıkı bağlanmayı zaruri ve yeterli gören İmam Mâlik, İmam Şâfiî ve Ahmed b. Hanbel gibi Ehl-i hadîs âlimlerinin oluşturduğu kesimce; diğer taraftan da nasları esas almakla birlikte itikadî meselelerin akıl ilkeleriyle desteklemesini gerekli bulan Ebû Hanîfe ve öğrencilerince temsil edilen ekol aşağıdakilerden hangisidir?
 
 *Ünite:* Ehl-i Sünnet ve’l Cemaat
 
 *İlgili bölümler:* 4. bölüm (Kebire Tartışması ve Temel Kelami Meseleler Etrafında Oluşan Mezhepler)
 
-*Anahtar kelimeler:* Yayınlanmış, Dönem Sonu Sınavı, SLÂM MEZHEPLERİ TARİHİ, Hicri, Mâlik, Ahmed b. Hanbel, Ehl-i, Ebû Hanîfe
+*Anahtar kelimeler:* Hicri, Mâlik, Ahmed b. Hanbel, Ehl-i, Ebû Hanîfe
 
 **Cevap anahtarı:** B) Ehl-i Sünnet
 
@@ -156,13 +156,13 @@ E) Mead
 
 **Çözüm:** Doğru cevap B) Takiyye; konu ünitesi Şiîlik II; ilgili ders bölümleri 5. bölüm.
 
-## 9. Yayınlanmış eski sınav soruları http://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı Fatımî halifelerinden Hâkim-Biemrillah döneminde (996-1021) onun ilah olduğunu, bütün dinlerin geçerliliğini yitirdiğini ileri süren aşırı (gâlî) fırka aşağıdakilerden hangisidir?
+## 9. Fatımî halifelerinden Hâkim-Biemrillah döneminde (996-1021) onun ilah olduğunu, bütün dinlerin geçerliliğini yitirdiğini ileri süren aşırı (gâlî) fırka aşağıdakilerden hangisidir?
 
 *Ünite:* Şiîlik I
 
 *İlgili bölümler:* 5. bölüm (İslam Toplumunun Temel Ayrılığı: Şia ve İmamet); 6. bölüm (Günümüze Ulaşan Kollarıyla Şia: Zeydiyye ve İsmailiyye)
 
-*Anahtar kelimeler:* Yayınlanmış, Dönem Sonu Sınavı Fatımî, Hâkim-Biemrillah
+*Anahtar kelimeler:* Fatımî, Hâkim-Biemrillah
 
 **Cevap anahtarı:** D) Dürzîlik
 
@@ -300,13 +300,13 @@ E) Mehdi konusunda verilen bilgilerin içeriklerin birbirine benzemesi
 
 **Çözüm:** Doğru cevap C) Mehdiye inanmanın temel bir inanç esası olup olmadığı meselesi; konu ünitesi Şiîlik I; ilgili ders bölümleri 5. bölüm, 6. bölüm.
 
-## 17. Yayınlanmış eski sınav soruları http://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı Aşağıdakilerden hangisi Ahmedîliğin doğuşuna zemin hazırlayan sosyo-kültürel koşullardan biri değildir?
+## 17. Aşağıdakilerden hangisi Ahmedîliğin doğuşuna zemin hazırlayan sosyo-kültürel koşullardan biri değildir?
 
 *Ünite:* Mezheplerin Ortaya Çıkış Nedenleri
 
 *İlgili bölümler:* 2. bölüm (Hak Mezhep Söylemi ve Mezhepleşmenin Sebepleri)
 
-*Anahtar kelimeler:* Yayınlanmış, Dönem Sonu Sınavı Aşağıdakilerden, Ahmedîliğin
+*Anahtar kelimeler:* Ahmedîliğin
 
 **Cevap anahtarı:** D) Osmanlı İmparatorluğu’nun İngiltere ile kurduğu güçlü siyasî ittifak
 

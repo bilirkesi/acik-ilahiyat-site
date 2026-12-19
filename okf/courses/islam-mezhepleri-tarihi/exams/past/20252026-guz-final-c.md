@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-10T15:49:40Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T21:52:40Z }
 resource: /courses/islam-mezhepleri-tarihi/exams/past/20252026-guz-final-c.md
 ---
 
@@ -18,13 +18,11 @@ resource: /courses/islam-mezhepleri-tarihi/exams/past/20252026-guz-final-c.md
 
 Ders: İslam Mezhepleri Tarihi · İÜ. 20 soru. Cevap anahtarı var (PDF son sayfa).
 
-## 1. Yayınlanmış eski sınav soruları http://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı İSLÂM MEZHEPLERİ TARİHİ C Aşağıdakilerden hangisi “yönetim, iman-küfür ve kader” meseleleri etrafında oluşan ilk mezheplerden biri değildir?
+## 1. Aşağıdakilerden hangisi “yönetim, iman-küfür ve kader” meseleleri etrafında oluşan ilk mezheplerden biri değildir?
 
 *Ünite:* Yönetim, İman-Küfür ve Kader Meseleleri Etrafında Oluşan İlk Mezhepler
 
 *İlgili bölümler:* 3. bölüm (İlk Siyasi-İtikadi Mezhepleşme: Hariciler); 4. bölüm (Kebire Tartışması ve Temel Kelami Meseleler Etrafında Oluşan Mezhepler)
-
-*Anahtar kelimeler:* Yayınlanmış, Dönem Sonu Sınavı, SLÂM MEZHEPLERİ TARİHİ
 
 **Cevap anahtarı:** E) Bahailik
 
@@ -176,13 +174,13 @@ E) Hamdan el-Hâsibî
 
 **Çözüm:** Doğru cevap A) Muhammed b. Nusayr en-Nemirî; konu ünitesi Nusayrîlik, Dürzîlik, Yezidîlik; ilgili ders bölümleri 7. bölüm.
 
-## 10. Yayınlanmış eski sınav soruları http://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı C Nusayrî inanç sisteminde “namaz”, “oruç”, “zekât” ve “hac” gibi ibadetlerin yorumlanışıyla ilgili aşağıdaki lerden hangisi yanlıştır?
+## 10. Nusayrî inanç sisteminde “namaz”, “oruç”, “zekât” ve “hac” gibi ibadetlerin yorumlanışıyla ilgili aşağıdaki lerden hangisi yanlıştır?
 
 *Ünite:* Yönetim, İman-Küfür ve Kader Meseleleri Etrafında Oluşan İlk Mezhepler
 
 *İlgili bölümler:* 3. bölüm (İlk Siyasi-İtikadi Mezhepleşme: Hariciler); 4. bölüm (Kebire Tartışması ve Temel Kelami Meseleler Etrafında Oluşan Mezhepler)
 
-*Anahtar kelimeler:* Yayınlanmış, Dönem Sonu Sınavı, Nusayrî
+*Anahtar kelimeler:* Nusayrî
 
 **Cevap anahtarı:** A) Hac, İslam’ın beş şartından biridir ve Kâbe’yi ziyaret etmeyi gerektirir.
 
@@ -320,13 +318,13 @@ E) Tanrı insan suretinde dünyaya gelecektir.
 
 **Çözüm:** Doğru cevap B) Dâvûd soyundan olaca k, İsrâiloğullarını esaretten ve sürgünden kurtarıp “vaat edilmiş topraklara” kavuşturacaktır.; konu ünitesi Yönetim, İman-Küfür ve Kader Meseleleri Etrafında Oluşan İlk Mezhepler; ilgili ders bölümleri 3. bölüm, 4. bölüm.
 
-## 18. Yayınlanmış eski sınav soruları http://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. Dönem Sonu Sınavı C Temel kaynak olarak Kur’ ân’a yapılan güçlü vurgu nedeniyle Kur’ ân İslâmcılığı, Kur’ân’a Dönüşçülük gibi isimlerle adlandırılan ve ayetleri ‘güncelleştirme’ yoluyla çözümü aranan çağdaş olaylara tatbik eden modernist ekol aşağıdakilerden hangisidir?
+## 18. Temel kaynak olarak Kur’ ân’a yapılan güçlü vurgu nedeniyle Kur’ ân İslâmcılığı, Kur’ân’a Dönüşçülük gibi isimlerle adlandırılan ve ayetleri ‘güncelleştirme’ yoluyla çözümü aranan çağdaş olaylara tatbik eden modernist ekol aşağıdakilerden hangisidir?
 
 *Ünite:* Çağdaş İslâmî Akımlar
 
 *İlgili bölümler:* 10. bölüm (Çağdaş İslâmî Akımlar)
 
-*Anahtar kelimeler:* Yayınlanmış, Dönem Sonu Sınavı, Temel, Kur’ân’a Dönüşçülük
+*Anahtar kelimeler:* Temel, Kur’ân’a Dönüşçülük
 
 **Cevap anahtarı:** C) Metinselci Modernistler
 
