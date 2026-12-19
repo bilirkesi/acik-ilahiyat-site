@@ -3,12 +3,12 @@ type: Guide
 title: Türk Dili çizgi roman senaryoları
 course: turk-dili-1
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T08:56:02Z }
 ---
 
 # Türk Dili çizgi roman senaryoları
 
-Senaryo kitapla karşılaştırıldı; her balon ve kancanın yanında kitap sayfası var. Çıkmış sorular 2021-2025 güz vizelerinden (7 oturum) seçildi; ses olayları vizelerde en sık sorulan konudur. Görseller Google Flow ile üretildi (Nano Banana 2.1); panellerde yazı yoktur. Defne ve Nuri Hoca kurgusal anlatıcılardır.
+Senaryo kitapla karşılaştırıldı; her balon, kanca ve sorunun yanında kitap sayfası var. Ünite 3 çıkmış soruları 2021-2025 güz vizelerinden (7 oturum), ünite 5 çıkmış soruları 2020-2026 final ve yaz okulu oturumlarından (8 oturum) seçildi; yanıtlar kitapla doğrulandı. Görseller Google Flow ile üretildi (Nano Banana 2.1); panellerde yazı yoktur. Defne ve Nuri Hoca kurgusal anlatıcılardır.
 
 ## Ünite 3: Ses Bilgisi: Ses Mahallesi
 
@@ -103,4 +103,102 @@ Kitap s. 83-85.
 
 1. 'kirpik > kiprik' örneğinde görülen ses olayı aşağıdakilerden hangisidir? Cevap: göçüşme (s. 83)
 2. Aşağıdaki sözcüklerin hangisinde 'ünsüz tekleşmesi'ne örnek vardır? Cevap: edebiyat (s. 85)
+
+## Ünite 5: Cümle Bilgisi: Cümle Kalesi
+
+Kitap s. 124-160. Cümle Kalesi: Anadolu taş kalesi. Duraklar ünitenin sırasıdır: dış sur (sözcük öbekleri: tamlayan-tamlanan öbekleri, aitlik -ki, kısaltma öbekleri), kule iskeleti (cümlenin temel ve tamamlayıcı ögeleri), avlu nişleri (cümle dışı ögeler ve öğe dizilişi), ters merdiven (devrik cümle), kırmızı kapı (ek-eylem ve kipler, bağlı cümle, emir cümlesi), terk edilmiş iç kale (cümle türleri). Her konu bir taş, her kural bir mimari detaydır: duvar öbekle örülü, iskelet özne-yükleme dayanır, kapı bağlaçla kapanır.
+
+### Şerit 1: Sözün Duvarları: sözcük öbekleri
+
+Kitap s. 124-132.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Cümle Kalesi'ne hoş geldin. Duvarı incele: cümle taşla değil, öbeklerle örülüdür. Defne: Yani her taş bir sözcük öbeği mi? | Ünite 5 = Cümle Bilgisi. Duvarın taşı sözcük öbeği: iki ya da daha çok sözcük, tek işlev, yargı yok. | 124 |
+| 2 | Nuri: Öbek yargısızdır ama anlamlıdır: yardımcı öge önce, asıl öge sonra gelir. Defne: Çekim eki de taşların sonuna mı vuruluyor? | Öbek genel özellikleri: yargı bildirmez, tek öge gibi işlev görür, çekim eki son ögeye gelir (s. 124-125). | 124-125 |
+| 3 | Nuri: İlk grup tamlayan-tamlanan: belirtisiz tamlamada araya sözcük girmez. Defne: Araba kapısı tek taş, arabanın kapısı iki taş kenetlenmiş! | Tablo 5.1: belirtili (arabanın kapısı), belirtisiz (araba kapısı), takısız (demir kapı), sıfat tamlaması (büyük okul) (s. 125-127). | 125-127 |
+| 4 | Nuri: Aitlik öbeği -ki ile kurulur: sabahki, evdeki, bizimki. Defne: Ünlem öbeği de cümle taşlarından ayrı bir parça mı? | Aitlik öbeği -ki zamir ya da sıfat görevindedir (s. 128); ünlem öbeği cümle dışı sayılır (s. 128). | 128 |
+| 5 | Nuri: Kısaltma öbekleri beşer taştır: ilgi, belirtme, yaklaşma, bulunma, ayrılma. Defne: Yani duvarın yarım taşı da tek başına bir öge mi? | Kısaltma öbeği beş tür: ilgi (bizim araba), belirtme (yüzük aşkın), yaklaşma (canına yakın), bulunma (sırada bir gün), ayrılma (içten pazarlıklı) (s. 131-132). | 131-132 |
+
+1. Aşağıdaki cümlelerin hangisinde herhangi bir sözcük öbeği yoktur? Cevap: Selma, yarın gelecek dediler bana. (s. 125)
+2. Aşağıdaki cümlelerin hangisinde aitlik öbeği bulunmaktadır? Cevap: Sözlerindeki acı bana çocukluğumu anımsatıyordu. (s. 128)
+
+### Şerit 2: Cümlenin İskeleti: temel ve tamamlayıcı ögeler
+
+Kitap s. 132-142.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: İskeletin iki taşı: özne ve yüklemin. Yargıyı taşıyan yüklemdir. Defne: Yüklem kurallı cümlede hep sonda, değil mi? | Temel ögeler yüklem ve özne; yüklem yargı bildiren çekimli ögedir ve kurallı cümlede sonda bulunur (s. 132-133). | 132-133 |
+| 2 | Nuri: Bir cümlede iki yüklem olmaz; yüklem sayısı kadar cümle vardır. Defne: Yüklem söylenmese de cümle zihinde tamamlanıyor - eksiltili cümle, değil mi? | Yüklem tek ya da öbektir, cümlede tektir, söylenmezse eksiltili cümle olur; eylem ya da ad + ek-eylem olur (s. 133-134). | 133-134 |
+| 3 | Nuri: Yükleme kim? diye sor; cevap öznedir. Özne yalın durur, iyelik eki alabilir. Defne: Cümlede görünmeyen özne nerede? | Özne yalın yapıdadır; açık görünmeyen özne yükleme kişi ekinden anlaşılır - gizli özne (s. 135-136). | 135-136 |
+| 4 | Nuri: Özne ile yüklem uyumlu olmalı: kuşlar göçtü - çoğul özne, tekil yüklem. Defne: Topluluk adları tekil yükle mi bağlanıyor? | Özne-yüklem uyumu: topluluk, belirsizlik zamiri ve organ/bitki/zaman adları tekil yüklem alır (s. 137). | 137 |
+| 5 | Nuri: Nesne geçişli eylemi tamamlar: neyi? kimi? Belirtisiz nesne hep yüklemin önündedir. Defne: Ad cümlesinde nesne yok, değil mi? | Nesne (düz tümleç) geçişlide olur, ad cümlesinde olmaz; belirtisiz nesne yerini değiştirmez (s. 138-139). | 138-139 |
+| 6 | Nuri: Yer tamlayıcısı nerede, nereden, nereye der: -DA, -DAn, -A. Defne: Zarf tümleci de ne zaman, nasıl, niçin diye soruyor. | Yer tamlayıcısı yaklaşma/bulunma/uzaklaşma eki alır (s. 139-140); zarf tümleci zaman, sebep, tarz, ölçü bildirir (s. 140-141). | 139-141 |
+
+1. Aşağıdaki cümlelerin hangisi yalnızca özne ve yüklemden oluşmuştur? Cevap: Z Kuşağı, yani internet teknolojileri içine doğan kuşak, dikkat çekiyor. (s. 133, 142)
+2. Öğe dizilişi Nesne-Dolaylı tümleç-Zarf Tümleci- Yüklem biçiminde olan cümle aşağıdakilerden hangisidir? Cevap: Kardeşini ve seni çalıştığım iş yerine bugün öğleden sonra götürebilirim. (s. 138-141, 147)
+
+### Şerit 3: Kendini Araya Sokanlar: cümle dışı ögeler ve diziliş
+
+Kitap s. 142-143.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Hitap, ünlem ve ünlem öbeği araya girer ama öge değildir. Defne: Sevgili öğrencilerim cümleye katılmıyor, sadece sesleniyor. | Cümle dışı ilk grup: ünlem, ünlem öbeği, bağlama öbeği, hitap sözcükleri - genelde cümle başında (s. 142). | 142 |
+| 2 | Nuri: Arasöz iki virgül ya da iki çizgi arasına alınır: şerit gibi cümlenin ortasında durur. Defne: Çıkarırsam cümle yine ayakta durur mu? | Arasözler ve açıklama cümleleri bağ kurar; açıklama cümlesi parantez biçiminde de olabilir (s. 142). | 142 |
+| 3 | Nuri: Türkçenin kuralı: özne + nesne ya da tümleç + yüklem. Defne: Yüklem kapıya en yakın taş, doğru. | Öge dizilişi özne-tümleç-yüklem sırasına göredir; kurallı cümlede yüklem en sondadır (s. 132, 147). | 132, 147 |
+| 4 | Nuri: Bu cümlede özne açık değil: kim yerleştirdi? Gizli özne, öge listesine girmez. Defne: Öyleyse sıra dolaylı tümleç, nesne, yüklem. | Zincirleme tamlama özne olabilir; gizli özne öge dizilişinde sayılmaz - çıkmış soruda tuzak budur (s. 135-139, 147). | 138-141, 147 |
+| 5 | Nuri: Hitap ve arasöz öge sayılmaz; öge sayarsan diziliş bozulur. Defne: Peki yani kuşağı cümleyi özne yapmıyorsa ne oluyor? | SINAVDA tuzak: arasöz ve hitap cümleye yardım eder, öge değildir; dizilişten düşerler (s. 142). | 142 |
+| 6 | Nuri: Kitabın şekli dört ölçüt: yapı, yüklemin türü, yer ve anlam. Defne: Sıradaki duraklarda bu kapıları tek tek açacağız. | Cümle türleri dört ölçüt: yapısına göre (basit, birleşik, bağlı, sıralı), yüklemin türüne göre (eylem, ad), yerine göre (kurallı, devrik), anlamına göre beş tür (s. 143). | 143 |
+
+1. Aşağıdaki cümlelerin hangisinde cümle dışı öge vardır? Cevap: Sevgili öğrencilerim, yeni dönemde de sizlerleyiz. (s. 142)
+2. Kitaplığın önünde duran çantasına okumakta olduğu dergiyi yerleştirdi. Bu cümlenin öğeleri ve öğe dizilişi aşağıdakilerden hangisidir? Cevap: Dolaylı tümleç – Nesne -Yüklem (s. 138-141, 147)
+
+### Şerit 4: Kelimeleri Sıraların Gerisine Bırakmak: devrik cümle
+
+Kitap s. 147-148.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Kurallı cümlede yüklem en alt basamaktadır: özne, tümleç, yüklem. Defne: Merdiveni ters çevirince yüklem başa mı çıkıyor? | Kurallı cümlede söz dizimi Özne + Nesne/Tümleç + Yüklem biçimindedir (s. 147). | 147 |
+| 2 | Nuri: Yüklemi sonda olmayan cümleye devrik cümle denir. Defne: Peki bu yanlış mı? | Devrik cümle günlük dilde ve edebiyatta etki için kullanılır; yanlış kullanım değildir (s. 147-148). | 147-148 |
+| 3 | Nuri: Yüklem ortaya kaçtı: kim alabilir çocukluğunu insanın elinden? Defne: Önce nesne, sonra yüklem - sıra ters dönmüş. | Devrik örnekleri atasözü ve deyimlerde de sık kullanılır; yüklemin yeri kıpırdamaz ama sonda değildir (s. 148). | 148 |
+| 4 | Nuri: Yüklem sözcük öbeklerini ayırıp aralarına girmez. Defne: Öbek taşları tek blok, o hâlde. | SINAVDA tuzak: devrik diye her ters cümle devrik değildir; yüklem öbek taşlarını ayıramaz (s. 148). | 148 |
+| 5 | Nuri: Bu taş tek yargı taşı: basit cümle, fiil cümlesi, devrik diziliş. Defne: Yıllarca gizlemişti - yüklem ortada, öyle değil mi? | Çıkmış: 'Yıllarca gizlemişti bu sırrı arkadaşlarından.' → basit cümle, fiil cümlesi, devrik (s. 144, 146-148). | 144, 146-148 |
+| 6 | Nuri: Oturan, dinlemek, zordu gerçekten - yüklem ad cümlesinde de ters durabilir. Defne: Devrik olumlu ad cümlesi, hafızama kazındı. | Çıkmış: 'Burada oturup onun dertlerini dinlemek çok zordu gerçekten.' → devrik olumlu ad cümlesi (s. 147-148). | 147-148 |
+
+1. Aşağıdakilerden hangisi devrik olumlu bir ad cümlesidir? Cevap: Burada oturup onun dertlerini dinlemek çok zordu gerçekten. (s. 147-148)
+2. Yıllarca gizlemişti bu sırrı arkadaşlarından. Yukarıdaki cümlenin özellikleri aşağıdakilerin hangisinde doğru sıralanmıştır? Cevap: Basit cümle- fiil cümlesi-devrik cümle (s. 144, 146-148)
+
+### Şerit 5: Kırmızı Kapı: ek-eylem, bağlı cümle, emir
+
+Kitap s. 146-150.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: İki ayrı cümle virgülle bağlanmaz; arada bağlaç halkası olmalı. Defne: Sıralıda halka yok, bağlıda var - ayrım bu mu? | Bağlama edatı olan bağlaç varsa cümle bağlı cümledir: ve, fakat, ama, da, lakin (s. 146). | 146 |
+| 2 | Nuri: Her blok tek başına bir cümle: her şey ölçülebilir, fakat eser ölçülemez. Defne: Yani bağlaç iki cümleyi anlamca da birleştiriyor. | Bağlı cümlelerde her cümle bağımsız yargılıdır; bağlaç anlam ilişkisini pekiştirir (s. 146). | 146 |
+| 3 | Nuri: Ek-eylem dört çekim alır: şimdiki, görülen geçmiş, öğrenilen geçmiş, şart. Defne: -dır gelen mühür: pekiştirme ya da olasılık katıyor. | Ek-eylemin dört çekimi ve -dır ekinin pekiştirme/olasılık anlamı (s. 147). | 147 |
+| 4 | Nuri: Yüklem çekimli eylemse eylem cümlesi, ad + ek-eylemse ad cümlesi. Defne: Var ya da yok da ad cümlesi kurabiliyor. | Eylem cümlesi s. 146, ad cümlesi s. 147; 'var/yok' yüklemi en sık ad cümlesidir (s. 147). | 146-147 |
+| 5 | Nuri: Emir cümlesi isteneni söyler: stresi siz yönetin. Defne: Ünlem cümlesi ise duyguyu bağırır, ayrı nişte. | Çıkmış: 'Stres sizi yönetmesin, siz stresi yönetin.' → emir cümlesi; emir kipi 2. kişidir (s. 150). | 150 |
+| 6 | Nuri: Cezayı hak etmişsin ancak affediyor: iki cümle, tek bağlaç. Defne: Bağlaç varsa yapı bakımından bağlı cümle. | Çıkmış: bağlaçla bağlanmış iki bağımsız cümle → yapı bakımından bağlı cümle (s. 146). | 146 |
+
+1. Aşağıdakilerden hangisi yapı bakımından bağlı cümledir? Cevap: Sen bu cezayı çoktan hak etmişsin ancak yine de O, seni affediyor. (s. 146)
+2. “Stres sizi yönetmesin, siz stresi yönetin.” cümlesi aşağıdaki cümle türlerinden hangisine örnektir? Cevap: Emir cümlesi (s. 150)
+
+### Şerit 6: Terk Edilmiş Şato: cümle türleri
+
+Kitap s. 143-152.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Dört oda dört yapı: basit, birleşik, bağlı, sıralı. Defne: Tek yargı tek oda, iki yargı iki oda mı? | Basit cümle tek yargı taşır; birleşik cümle temel + yan cümledir (s. 143-144). | 143-144 |
+| 2 | Nuri: Birleşik üç tür: şartlı, iç içe, ki'li. Defne: Şart taşı öne mi geliyor? | Şartlı yan cümle çoğunlukla zarf işleviyle öne gelir; ki'li cümlede temel cümle önce gelir (s. 144-145). | 144-145 |
+| 3 | Nuri: Sıralı cümlede bağlaç yok: virgül ya da noktalı virgül yeter. Defne: Ortak özne varsa bağımlı sıralı, değil mi? | Sıralı cümle ortak öğe taşırsa bağımlı, taşımazsa bağımsızdır; bağlaç yoktur (s. 145-146). | 145-146 |
+| 4 | Nuri: Ad ile yardımcı eylem birleşir: yemeğine devam etti. Defne: Yüklem birleşik eylem, cümle eylem cümlesi. | Çıkmış: 'Hiçbir şey olmamış gibi yemeğine devam etti.' → ad + et- birleşik eylem, eylem cümlesi (s. 131, 146). | 131, 146 |
+| 5 | Nuri: Paragrafta olumlu, olumsuz, soru, ünlem var; emir sırası boş. Defne: Türlerden hangisi yok sorusunun cevabı işte bu boş sıra. | Çıkmış tuzak: 'hangisi yoktur' sorusunda bir tür hiç örneklenmemişse o tür yanıttır (s. 143-150); Özet s. 151-152 dört ölçütü toplar. | 143-150 |
+
+1. Aşağıdaki cümlelerden hangisinin yüklemi birleşik eylem öbeğinden oluşmaktadır? Cevap: Hiçbir şey olmamış gibi yemeğine devam etti. (s. 131, 146)
+2. Nietzsche, yazılarını bir şiir uyumu içinde yazar. Dil bilgisi kurallarını bir yana iter aklından geçeni yazıya dökerken. Yazdığı eserlerinin büyük kısmı imalarla, düşüncelerine dair ipuçları ile doludur. Olumlu başladığı bir cümleyi ya da paragrafı olumsuz bitirir ya da olumsuz başlar, olumlu bitirir. Sizce de alaycı, iğneleyici bir anlatımı yok mu? Bu parçada aşağıdaki cümle türlerinden hangisi yoktur? Cevap: Emir cümlesi (s. 143-150)
 
