@@ -1,5 +1,5 @@
 {
- "kaynak": "OSMANLI TÜRKÇESİ I, Anadolu Üniversitesi AÖF ders kitabı, 1. Bölüm: Osmanlı Türkçesi Alfabesi (s. 2-16)",
+ "kaynak": "OSMANLI TÜRKÇESİ I, Anadolu Üniversitesi AÖF ders kitabı, 1. Bölüm: Osmanlı Türkçesi Alfabesi (s. 2-16); 8. Bölüm: Mezîdünfih Masdarlar (I) (s. 141-153)",
  "not": "Senaryo kitapla karşılaştırıldı; her balon ve kancanın yanında kitap sayfası var. Çıkmış konular 2021-2025 güz vizelerinden seçildi. Görseller Google Flow ile üretildi; panellerde yazı ve harf yoktur, Osmanlıca harfler balonlarda HTML olarak gösterilir. Defne ve Nuri Hoca kurgusal anlatıcılardır.",
  "karakterler": [
   {
@@ -575,6 +575,782 @@
       "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
      },
      "video": "assets/osmanlica-1/cizgi-video/u1-s4.mp4"
+    }
+   ]
+  },
+  {
+   "unite": 8,
+   "baslik": "Beş Çeşmeli Su Yolu: Mezîdünfih Masdarlar (I)",
+   "sayfalar": "141-153",
+   "hafizaEvi": "Beş Çeşmeli Su Yolu: tepede bir maksem (su taksim binası) ve yalın kaynak havuzu (mücerred masdar). Havuzdan beş kanal, her kanalın ağzında bir kapı (bâb) ve sonunda bir çeşme var; su kapıdan geçince harf ve anlam kazanır. Sıra kitabın sırasıdır: önünde ve ortasında sütun olan çeşme (if'âl: hemze + elif, geçişli), sıbyan mektebinin uzun lüleli çeşmesi (tef'îl: te + uzun î, öğreten), ikiz lüleli ayna yalaklı çeşme (tefa''ül: şedde, dönüşlü), karşılıklı iki lüleli çeşme (tefâ'ül: te + elif, işteş ve yapmacık), çarşı meydanındaki şadırvan (müfâ'ale: mim + elif + e, karşılıklı). Her çeşmede fâ'il esreli (i), mef'ûl üstünlüdür (a).",
+   "seritler": [
+    {
+     "id": 1,
+     "baslik": "Maksem: masdar, bâb ve mezîdünfih",
+     "sayfalar": "141",
+     "paneller": [
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u8-s1-p1.webp",
+       "sahne": "Bir Osmanlı tepesinde taştan, kubbeli küçük bir maksem (su taksim binası). Önünde berrak bir kaynak havuzu; havuzdan beş taş su kanalı beş ayrı yöne ayrılıyor, her kanalın ağzında kemerli birer küçük kapı. Nuri Hoca anahtar destesiyle kapıları gösteriyor, Defne defteriyle havuzun başında.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Masdar 'kaynak' demektir. Bu havuz mücerred, yani yalın masdar: üç aslî harfli, katıksız su."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Peki bu beş kapı? Su kapılardan geçince değişiyor mu?"
+        }
+       ],
+       "kanca": "Ünite 8 = Mezîdünfih Masdarlar (I). Havuz = mücerred (yalın) masdar; kanallara açılan kapılar = bâblar. Mezîdünfih 'artırılmış' demektir: kapıdan geçen suya harf katılır.",
+       "sayfa": "141"
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u8-s1-p2.webp",
+       "sahne": "Maksemin içinde, havuzun yanında üç taş testi yan yana: üçü de aynı boyda ve sade. Nuri Hoca birini eline almış, Defne testilerin sayısını parmaklarıyla gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Arapçada asıl masdar, fiilin geçmiş zaman üçüncü teklik hâlidir: ketebe كتب, 'yazdı'. Yalnızca üç harf."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Osmanlıcada ise çekimli hâli değil, kitâbet كتابت, 'yazmak' kullanılır."
+        }
+       ],
+       "kanca": "Üç testi = üç aslî harf. Çekimli hâli üç harfse mücerred; gövdesinde zâid (ekleme) harf varsa mezîdünfih. Osmanlı Türkçesinde Arapça fiiller çekimli kullanılmaz; isim-fiil hâli masdar olur.",
+       "sayfa": "141"
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u8-s1-p3.webp",
+       "sahne": "Kanal ağızlarındaki beş kemerli kapı yakından: her kapının kemeri ve kilidi farklı biçimde, yazısız. Nuri Hoca bir kapının kilidine anahtar sokuyor; Defne yanında merakla bakıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Mücerred masdardan belirli yapılarla mezîdünfih elde edilir. Bu yapıların adı bâbdır; bâb 'kapı' demektir."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Her kapı suya ayrı bir tat veriyor: geçişlilik, dönüşlülük, işteşlik..."
+        }
+       ],
+       "kanca": "SINAVDA: 'Bu yapılara ------- adı verilir' boşluğu = bâb. Tuzak şıklar: fâ'il, lâzım (geçişsiz), müte'addî (geçişli), cem'.",
+       "sayfa": "141",
+       "cikmis": [
+        {
+         "konu": "Mezîdünfih masdarların elde edildiği yapılara verilen ad: bâb",
+         "sinav": "2024-2025 güz finali",
+         "sayfa": "141"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u8-s1-p4.webp",
+       "sahne": "Maksemin duvarına asılı, desensiz bir su yolu haritası; ama haritada dokuz kanal var ve bunlardan sadece beşi bu tepeden çıkıyor, öbür dördü uzaktaki ikinci bir tepeye gidiyor. Defne uzaktaki tepeyi işaret ediyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Osmanlı Türkçesinde dokuz mezîdünfih bâbı kullanılır. Bu ünitede ilk beşi var: if'âl, tef'îl, tefa''ül, tefâ'ül, müfâ'ale."
+        },
+        {
+         "kim": "Defne",
+         "metin": "İnfi'âl, ifti'âl, if'ilâl ve istif'âl de öbür tepeye kalıyor."
+        }
+       ],
+       "kanca": "Dokuz kanal, beşi burada: İf'âl - Tef'îl - Tefa''ül - Tefâ'ül - Müfâ'ale. Kalan dördü (infi'âl, ifti'âl, if'ilâl, istif'âl) sonraki üniteye.",
+       "sayfa": "141"
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u8-s1-p5.webp",
+       "sahne": "Defne bir kanala sade bir ahşap kova bırakıyor; kova yalnızca bir kanaldan akabiliyor, öbür kanalın ağzı taşla kapalı. Nuri Hoca kalın, cildi sade bir lügati açmış gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Mücerred masdarlar semâîdir, işitilerek öğrenilir. Mezîdünfihler kıyâsîdir ama her kelime her kapıdan geçmez."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Harb, müfâ'aleden geçip muhârebe olur; tehârüb diye kullanırsam yanlış olur. Hangi kapıdan geçtiğini lügat söyler."
+        }
+       ],
+       "kanca": "Mücerred = semâî (işitilir), mezîdünfih = kıyâsî (bâbın anlamından tahmin edilir) ama genel değil: harb → muhârebe (müfâ'ale), tehârüb değil.",
+       "sayfa": "141"
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "“Sülâsî mezîdünfih masdarlar, sülâsî mücerred masdarlardan belirli yapılarla elde edilirler. Bu yapılara ------- adı verilir.” Boşluğa hangisi gelmelidir?",
+       "secenekler": [
+        "fâ'il",
+        "bâb",
+        "lâzım",
+        "cem'",
+        "müte'addî"
+       ],
+       "cevap": 1,
+       "sayfa": "141",
+       "cikmis": "2024-2025 güz finali"
+      },
+      {
+       "soru": "Aşağıdaki kelimelerden hangisi mezîdünfih masdar değildir?",
+       "secenekler": [
+        "belâgat بلاغت",
+        "teblîğ تبليغ",
+        "mübâlağa مبالغه",
+        "tebellüğ تبلّغ",
+        "iblâğ ابلاغ"
+       ],
+       "cevap": 0,
+       "sayfa": "141-153"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "baslik": "Birinci çeşme: İf'âl (geçişli yapan)",
+     "sayfalar": "141-143",
+     "paneller": [
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u8-s2-p1.webp",
+       "sahne": "Beyaz mermerden bir Osmanlı çeşmesi; tam önünde ince uzun bir mermer sütun, çeşmenin ortasında da ikinci bir ince sütun var. Çeşmenin lülesinden su güçlü bir hızla fışkırıp önündeki ahşap kovayı dışarı itiyor. Defne şaşkın, Nuri Hoca gülümsüyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "İf'âl افعال: ilk aslî harften önce hemze, ikinci aslî harften sonra elif eklenir."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Su kovayı dışarı itti! Hurûc خروج 'çıkma' iken ihrâc اخراج 'dışarı çıkarma' oldu."
+        }
+       ],
+       "kanca": "Önde sütun = başa hemze/elif; ortada sütun = ikinci harften sonra elif. İf'âl çoğunlukla geçişlilik (müte'addî) katar: geçişsiz masdar ettirgen olur (hurûc → ihrâc, kanâat → iknâ').",
+       "sayfa": "141"
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u8-s2-p2.webp",
+       "sahne": "Çeşmenin yanında bir mektep penceresi; içeride bir öğrenci elindeki ibrikten bir başkasına su içiriyor, bir diğeri kulağını bir ney sesine veriyor. Defne pencereden bakıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Zaten geçişli olanlar bu kapıdan geçince bir kat daha geçişli olur: ilm 'bilmek' → i'lâm اعلام 'bildirmek'."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Şurb 'içmek' → işrâb 'içirmek'; sem' 'işitmek' → ismâ' 'işittirmek'."
+        }
+       ],
+       "kanca": "İf'âl ikinci işlevi: geçişliyi bir kat daha geçişli yapar (ilm → i'lâm, fehm → ifhâm, şurb → işrâb). Az sayıda geçişsizi de vardır: ikdâm, imkân.",
+       "sayfa": "141"
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u8-s2-p3.webp",
+       "sahne": "Çeşmenin önünde bir usta bakır boruları onarıyor: girişteki kıvrık bir boru parçasını çevirip başka yöne bükmüş, ortadaki kırık parçayı tamamen söküp atmış, yerine borunun ucuna küçük bir halka takıyor. Nuri Hoca ustayı gösteriyor, Defne dikkatle izliyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Başında hemze ya da vav olan kök bu kapıda ye'ye döner: vücûd وجود → îcâd ايجاد, elem → îlâm."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Ortasında vav ya da ye olan ise onu düşürür ve sonuna te alır: avdet → i'âde اعاده, kıyâm → ikāme اقامه."
+        }
+       ],
+       "kanca": "İ'lâl (düzensizlik): baştaki vav/hemze → ye (îcâd, îkāz); ortadaki vav/ye düşer, vezin ifâle olur (i'âde, icâbet, ikāme). Nâkıs kökte if'â: hayy → ihyâ احيا, bakī → ibkā.",
+       "sayfa": "142",
+       "cikmis": [
+        {
+         "konu": "İkāme kelimesinin bâbı: if'âl (i'lâlli şekil)",
+         "sinav": "2022-2023 yaz okulu",
+         "sayfa": "142"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u8-s2-p4.webp",
+       "sahne": "Çeşmenin başında, beyaz sarıklı bir çeşmeci ustası bakır taslarla misafirlere su ikram ediyor; tasları hazırlıyor. Yüzü az görünüyor. Defne ile Nuri Hoca taslarını alıyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "İkrâm eden kişiye ne diyoruz? İsm-i fâ'il..."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Müf'il مفعل: başa ötreli mim, ikinci harf esreli. İkrâm → mükrim مكرم, ihzâr → muhzır, ifrât → müfrit."
+        }
+       ],
+       "kanca": "İf'âl ism-i fâ'il = müf'il (esreli 'i'): mükrim 'ağırlayan', muhzır 'hazır eden', muhric, müfrit. İ'lâlde: mûcib, mümidd, müdîr, mümzî.",
+       "sayfa": "142-143"
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u8-s2-p5.webp",
+       "sahne": "Aynı çeşmede bu kez ikram edilen misafir: Defne elinde bakır tasla, saygıyla ağırlanıyor. Yanda mühürlenmiş, iple bağlı sade bir sandık (sağlamlaştırılmış) ve kapağı kapalı bir sepet duruyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "İsm-i mef'ûl müf'al مفعل: ikinci harf üstünlü. İnkâr → münker منكر 'inkâr edilmiş', ihkâm → muhkem 'sağlamlaştırılmış'."
+        },
+        {
+         "kim": "Defne",
+         "metin": "İ'lâlde de mukarr مقر, müşâr مشار, mülgā ملغى. Hepsi bu çeşmeden."
+        }
+       ],
+       "kanca": "İf'âl ism-i mef'ûl = müf'al (üstünlü 'a'): münker, muhkem, mülhak, mücber, mülhem; i'lâlde mûcer, mukarr, müşâr, mülgā. SINAVDA tuzak: mürekkeb if'âl değil, tef'îl (terkîb) mef'ûlüdür!",
+       "sayfa": "143",
+       "cikmis": [
+        {
+         "konu": "If'âl ism-i mef'ûlü olmayan: mürekkeb (tef'îl)",
+         "sinav": "2022-2023 yaz okulu",
+         "sayfa": "143"
+        }
+       ]
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Aşağıdakilerden hangisi if'âl bâbında bir kelimenin ism-i mef'ûlü değildir?",
+       "secenekler": [
+        "münker",
+        "mürekkeb",
+        "mukarr",
+        "mülhem",
+        "müşâr"
+       ],
+       "cevap": 1,
+       "sayfa": "143",
+       "cikmis": "2022-2023 yaz okulu"
+      },
+      {
+       "soru": "İkāme (اقامه) kelimesi hangi mezîdünfih bâbının i'lâlli şeklidir?",
+       "secenekler": [
+        "if'ilâl",
+        "infi'âl",
+        "müfâ'ale",
+        "ifti'âl",
+        "if'âl"
+       ],
+       "cevap": 4,
+       "sayfa": "142",
+       "cikmis": "2022-2023 yaz okulu"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "baslik": "İkinci çeşme: Tef'îl (öğreten kapı)",
+     "sayfalar": "145-146",
+     "paneller": [
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u8-s3-p1.webp",
+       "sahne": "Bir sıbyan mektebinin duvarına bitişik, uzun ve kıvrımlı bir lülesi olan mermer çeşme; lüleden su uzun bir şerit gibi akıyor. Mektepte yere minder serilmiş, rahle başında çocuklar. Nuri Hoca rahlenin başında hoca kılığında, Defne kapıda.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Tef'îl تفعيل: başa te, ikinci aslî harften sonra uzun î veren ye eklenir. Bu mektep onun evi."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Ta'lîm تعليم 'öğretmek', tedrîs تدريس 'ders vermek'... Hepsi bu kapıdan!"
+        }
+       ],
+       "kanca": "Başa te + uzun î = tef'îl (uzun lüle = uzun î). Osmanlıcada en sık kullanılan bâblardan biri. Geçişsizi geçişli yapar: bülûğ → teblîğ, kizb → tekzîb, cedîd → tecdîd.",
+       "sayfa": "145"
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u8-s3-p2.webp",
+       "sahne": "Rahlenin üzerinde beş küçük nesne yan yana: bir mum, bir tespih, üç taneli bir nar dalı, bir ayna, kalın bir kitap. Defne nesnelere tek tek dokunuyor, Nuri Hoca sayıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Tef'îl'in işlevleri: geçişli yapar, geçişliyi bir kat artırır (ilm → ta'lîm), saymak anlamı verir: ayb → ta'yîb 'ayıp saymak'."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Sayılara da geçer: vahdet → tevhîd 'birlemek', selâse → teslîs 'üçlemek'. Tesbîh 'Sübhânallah demek', tekbîr 'Allahu ekber demek'."
+        }
+       ],
+       "kanca": "Tef'îl'in beş anlamı: 1) geçişsiz → geçişli 2) geçişliliği artırır 3) saymak/kabul etmek (ta'yîb, tasvîb, techîl) 4) sayıya geçişlilik (tevhîd, tesniye, teslîs) 5) kalıp cümle (tesbîh, tehlîl, tekbîr).",
+       "sayfa": "145"
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u8-s3-p3.webp",
+       "sahne": "Mektebin raflarında bir el yazması defter, bir hatırlatma pusulası olarak bağlanmış bir ip, ve bir deney için iki bakır tas. Defne rafa uzanıyor. Hiçbir yazı yok.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Tekrâr, tezkire, tecribe de bu kapıdan mı?"
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Evet: tef'âl veznî tezkâr, tekrâr; tef'ile veznî tezkire, tabsıra, tekmile, tecribe."
+        }
+       ],
+       "kanca": "Tef'îl'in yan vezinleri: tef'âl/tif'âl (tezkâr, tekrâr, timsâl) ve tef'ile (tezkire, tabsıra, tekmile, tecribe). İ'lâl: tahtı'e, tebri'e; tesviye, tasfiye.",
+       "sayfa": "145-146"
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u8-s3-p4.webp",
+       "sahne": "Nuri Hoca rahlede ders veriyor; elini kaldırmış anlatıyor, karşısında diz çökmüş öğrenciler. Defne arkada notunu alıyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Ders veren kişi?"
+        },
+        {
+         "kim": "Nuri",
+         "metin": "İsm-i fâ'il mufa''il مفعّل: başa ötreli mim, ikinci harf şeddeli ve esreli. Tedrîs → müderris مدرس, ta'lîm → mu'allim معلم, tasdîk → musaddık."
+        }
+       ],
+       "kanca": "Tef'îl ism-i fâ'il = mufa''il (şedde + esre): müderris, mu'allim, müdakkık, musaddık; nâkısta mürebbî, mukavvî. SINAVDA tedrîs → müderris; tuzak şıklar müderres (mef'ûl), medrese, tedrîsât, mütederres.",
+       "sayfa": "146",
+       "cikmis": [
+        {
+         "konu": "Tedrîs masdarının ism-i fâ'ili: müderris",
+         "sinav": "2024-2025 güz finali",
+         "sayfa": "146"
+        },
+        {
+         "konu": "Tasdîk masdarının ism-i fâ'ili: musaddık",
+         "sinav": "2025-2026 güz finali",
+         "sayfa": "146"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u8-s3-p5.webp",
+       "sahne": "Mektebin avlusunda bir öğrenci saygıyla ağırlanıyor: başına sarık sarılıyor, önüne şerbet konuyor. Yanında renkli taşlardan karışık bir mozaik kutusu ve üçgen bir ahşap levha (yazısız). Defne üçgeni tutuyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "İsm-i mef'ûl müfa''al مفعّل: şedde ama üstünlü. Tekrîm → mükerrem مكرم 'ikram olunmuş', terkîb → mürekkeb 'karışmış'."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Teslîs → müselles 'üçgen'! Nâkısta müsemmâ, müberrâ."
+        }
+       ],
+       "kanca": "Tef'îl ism-i mef'ûl = müfa''al (şedde + üstün): mükerrem, mürekkeb, müselles, müşerref; nâkısta müberrâ, müsemmâ, mutarrâ. Fâ'il 'i' (müderris), mef'ûl 'a' (müderres).",
+       "sayfa": "146",
+       "cikmis": [
+        {
+         "konu": "Tekrîm masdarının ism-i mef'ûlü: mükerrem",
+         "sinav": "2025-2026 güz finali",
+         "sayfa": "146"
+        }
+       ]
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Tedrîs (تدريس) masdarının ism-i fâ'ili aşağıdakilerden hangisidir?",
+       "secenekler": [
+        "müderres",
+        "müderris",
+        "mütederres",
+        "medrese",
+        "tedrîsât"
+       ],
+       "cevap": 1,
+       "sayfa": "146",
+       "cikmis": "2024-2025 güz finali"
+      },
+      {
+       "soru": "Tekrîm (تكريم) masdarının ism-i mef'ûlü aşağıdakilerden hangisidir?",
+       "secenekler": [
+        "mekrûm",
+        "mükerrim",
+        "mükerrem",
+        "mütekerrim",
+        "mütekerrem"
+       ],
+       "cevap": 2,
+       "sayfa": "146",
+       "cikmis": "2025-2026 güz finali"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "baslik": "Üçüncü çeşme: Tefa''ül (kendine dönen)",
+     "sayfalar": "148",
+     "paneller": [
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u8-s4-p1.webp",
+       "sahne": "İki lüleli, ikiz musluklu bir mermer çeşme; altındaki yalak durgun bir ayna gibi, içinde yansımalar görünüyor. Bir hammal sırtındaki yükü kendi omzuna alıyor. Defne yalaktaki yansımasına bakıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Tefa''ül تفعّل: baştaki te eklemedir, ikinci aslî harf ikizleşir, şedde ile gösterilir."
+        },
+        {
+         "kim": "Defne",
+         "metin": "İkiz musluk şedde, ayna gibi yalak da dönüşlülük demek!"
+        }
+       ],
+       "kanca": "İkiz lüle = şeddeli ikinci harf; ayna yalak = dönüşlü. Tefa''ül geçişsiz mücerred ya da tef'îl'deki kelimeyi dönüşlü yapar.",
+       "sayfa": "148"
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u8-s4-p2.webp",
+       "sahne": "Hammal yükü kendisi yükleniyor; yanında bir başkası ona yük vermek için uzanmış ama hammal kendi omzuna alıyor. Nuri Hoca hammalı işaret ediyor, Defne not alıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Tahmîl تحميل 'yüklemek' tef'îl'dir. Tefa''ülde tahammül تحمّل 'yüklenmek' olur: yük kendine döner."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Teksîr 'çoğaltmak' → tekessür 'çoğalmak'; temlîk → temellük 'mülk edinmek'."
+        }
+       ],
+       "kanca": "Tef'îl → tefa''ül: tahmîl → tahammül, teksîr → tekessür, temlîk → temellük; şükr → teşekkür, kelâm → tekellüm. SINAVDA 'tahammül'ün tuzakları: tamahhül, hâmil, hamele, timsâl.",
+       "sayfa": "148",
+       "cikmis": [
+        {
+         "konu": "Tefa''ül bâbında türeyen kelime: tahammül",
+         "sinav": "2025-2026 güz finali",
+         "sayfa": "148"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u8-s4-p3.webp",
+       "sahne": "Çeşmenin yanında kahraman taklidi yapan bir delikanlı: tahta kılıcı havaya kaldırmış, göğsünü şişirmiş, ama dizleri titriyor. Defne gülmemeye çalışıyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Bu yiğitlik gerçek değil..."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "İşte tefa''ülde yapmacıklık: şecâ'at 'yiğitlik' → teşeccü' تشجّع 'sahte kahramanlık göstermek'."
+        }
+       ],
+       "kanca": "Tefa''ülün bir anlamı da yapmacıklık: teşeccü' (sahte kahramanlık). İ'lâl: nâkıs ve mehmûzü'l-lâmda tefa''î: teşeffî 'şifa bulma', tecezzî 'parçalanma'.",
+       "sayfa": "148"
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u8-s4-p4.webp",
+       "sahne": "Çeşmenin karşısında bir vakıf binası; kapısında söz veren bir müteahhid gibi elini kalbine koymuş bir esnaf, yanında burnu havada kibirli bir adam. Yüzleri seçilmiyor. Defne ikisini karşılaştırıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "İsm-i fâ'il mütefa''il متفعّل: ta'ahhüd → müte'ahhid 'taahhüd eden', tekebbür → mütekebbir 'kibirli'."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Ta'addüd → müte'addid, tahassul → mütehassıl. Nâkısta müte'allî, mütevellî 'vakıf idarecisi'."
+        }
+       ],
+       "kanca": "Tefa''ül ism-i fâ'il = mütefa''il (müte- + şedde + esre): müte'ahhid, mütekebbir, müte'addid, mütehassıl, müte'arrız; nâkısta müte'allî, mütevellî. Mütekebbir tefâ'ül değil, tefa''üldür!",
+       "sayfa": "148"
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u8-s4-p5.webp",
+       "sahne": "Vakıf binasının bahçesinde girişilmiş bir iş: yarım kalmış bir duvar ve iskele, yanında incelenen bir sandık. Nuri Hoca iskeleyi gösteriyor; Defne sandığı açıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "İsm-i mef'ûl mütefa''al متفعّل: teşebbüs → müteşebbes 'teşebbüs olunan', tecessüs → mütecesses 'gizlice araştırılan'."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Dönüşlü bâb olduğu için mef'ûlü az kullanılır. Teveffî → müteveffâ 'vefat etmiş'."
+        }
+       ],
+       "kanca": "Tefa''ül ism-i mef'ûl = mütefa''al (üstün): müteşebbes, mütecesses, müteredded, müte'acceb, müteveffâ. SINAVDA 'tefa''ül ism-i mef'ûlü' = müteşebbes; mütehassıl fâ'il, müşerref ve müdakkık tef'îl, mükrim if'âl.",
+       "sayfa": "148",
+       "cikmis": [
+        {
+         "konu": "Tefa''ül ism-i mef'ûl kalıbındaki kelime: müteşebbes",
+         "sinav": "2024-2025 güz finali",
+         "sayfa": "148"
+        }
+       ]
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Haml (حمل, yüklemek) kökünden tefa''ül bâbında türeyen ve 'yüklenmek' anlamına gelen kelime hangisidir?",
+       "secenekler": [
+        "hâmil",
+        "tahammül",
+        "tamahhül",
+        "hamele",
+        "timsâl"
+       ],
+       "cevap": 1,
+       "sayfa": "148",
+       "cikmis": "2025-2026 güz finali"
+      },
+      {
+       "soru": "Aşağıdaki kelimelerden hangisi tefa''ül bâbının ism-i mef'ûl kalıbında türetilmiştir?",
+       "secenekler": [
+        "mütehassıl",
+        "müşerref",
+        "mükrim",
+        "müteşebbes",
+        "müdakkık"
+       ],
+       "cevap": 3,
+       "sayfa": "148",
+       "cikmis": "2024-2025 güz finali"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "baslik": "Dördüncü çeşme: Tefâ'ül (birlikte ve yapmacık)",
+     "sayfalar": "150-151",
+     "paneller": [
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u8-s5-p1.webp",
+       "sahne": "Karşılıklı iki lülesi olan bir mermer çeşme; iki köylü birlikte ağır bir bakır kazanı kaldırıp çeşmenin altına koyuyor, birbirlerine yardım ediyorlar. Defne ile Nuri Hoca yardıma koşuyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Tefâ'ül تفاعل: ilk aslî harften önce te, sonra elif eklenir; ikinci aslî harf ötrelidir."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Genellikle iki ya da daha çok kişi arasında işteşlik: avn 'yardım' → te'âvün تعاون 'yardımlaşmak'."
+        }
+       ],
+       "kanca": "Karşılıklı iki lüle = işteşlik. Tefâ'ül: te + ilk harften sonra elif. Te'âvün, tebâ'ud 'uzaklaşmak', tenâzur 'bakışmak'.",
+       "sayfa": "150"
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u8-s5-p2.webp",
+       "sahne": "Çeşme başında oturan bir adam, yanındaki ona bir şey sorarken gözlerini kapamış, uyuyormuş gibi yapıyor; diğeri omuz silkiyor. Defne de bilerek bilmezden gelir gibi kaşlarını kaldırmış.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Biliyor ama bilmezden geliyor..."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Tefâ'ülde yapmacıklık: cehâlet → tecâhül تجاهل 'bilmezlikten gelme', gaflet → tegāfül 'kasten gafil görünme'."
+        }
+       ],
+       "kanca": "Tefâ'ülün ikinci anlamı yapmacıklık/sahtelik: tecâhül, tegāfül, teşâ'ur 'şairlik taslamak'. Tefa''ülde de yapmacıklık vardı (teşeccü'); işteşlik ise tefâ'ülün asıl farkı.",
+       "sayfa": "150"
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u8-s5-p3.webp",
+       "sahne": "Çeşmeden aşağı doğru basamak basamak dizilmiş yalaklar; su bir yalaktan ötekine derece derece dolarak iniyor. Bir sıra kervan devesi birbiri ardınca suya yürüyor. Defne basamakları sayıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Bazen fiilin birbiri ardınca ya da derece derece olduğunu anlatır: ziyâde → tezâyüd 'yavaş yavaş artma', kemâl → tekâmül 'derece derece olgunlaşma'."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Redif → terâdüf 'birbiri ardınca gitmek'. Müzâafta tezâdd, temâss; nâkısta tedâvî, tenâhî."
+        }
+       ],
+       "kanca": "Tefâ'ül: birbiri ardınca / derece derece (terâdüf, tezâyüd, tekâmül). İ'lâl: müzâafta tefâ'' (tezâdd, temâss), nâkısta tefâ'î (tedâvî, tenâhî).",
+       "sayfa": "150"
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u8-s5-p4.webp",
+       "sahne": "Çeşme başında üç kişi: biri olgun, ak sakallı bir bilge (yüzü dönük), biri bilmezden gelen o adam, biri bir yana eğilmiş bir fidanı düzeltiyor. Nuri Hoca sırayla gösteriyor; Defne defterine işaret koyuyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "İsm-i fâ'il mütefâ'il متفاعل: tekâmül → mütekâmil, tecâhül → mütecâhil, temâyül → mütemâyil, tenâkus → mütenâkıs."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Mütekebbir burada yok; o bir önceki çeşmenin, tefa''ülün fâ'ili."
+        }
+       ],
+       "kanca": "Tefâ'ül ism-i fâ'il = mütefâ'il (müte- + elif): mütekâmil, mütecâhil, mütemâyil, mütenâkıs; müzâafta mütezâdd, mütehâbb; nâkısta mütedâvî, mütebâkī, mütesâvî. SINAVDA 'tefâ'ül fâ'ili değildir' = mütekebbir (elifsiz, şeddeli: tefa''ül).",
+       "sayfa": "150-151",
+       "cikmis": [
+        {
+         "konu": "Tefâ'ül ism-i fâ'ili olmayan: mütekebbir",
+         "sinav": "2020-2021 yaz okulu",
+         "sayfa": "150-151"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u8-s5-p5.webp",
+       "sahne": "Çeşme başında elden ele dolaşan bir bakır tas; herkes tanıdığı bir yüzü selamlıyor. Defne tası bir sonraki kişiye uzatıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "İsm-i mef'ûl mütefâ'al متفاعل, az kullanılır: te'ârüf → müte'âref 'meşhur', tedâvül → mütedâvel 'elden ele dolaşan'."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Fâ'il esreli, mef'ûl üstünlü. Mütedâvil değil, mütedâvel!"
+        }
+       ],
+       "kanca": "Tefâ'ül ism-i mef'ûl = mütefâ'al: müte'âref, mütedâvel (elden ele dolaşan tas). Kural her bâbta aynı: fâ'ilde ikinci harf esreli (i), mef'ûlde üstünlü (a).",
+       "sayfa": "151"
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Aşağıdakilerden hangisi tefâ'ül bâbının ism-i fâ'ili değildir?",
+       "secenekler": [
+        "mütecâhil",
+        "mütemâyil",
+        "mütekebbir",
+        "mütenâkıs",
+        "mütedâhil"
+       ],
+       "cevap": 2,
+       "sayfa": "148, 150-151",
+       "cikmis": "2020-2021 yaz okulu"
+      },
+      {
+       "soru": "Tecâhül (تجاهل) kelimesinde tefâ'ül bâbı kelimeye hangi anlamı katmıştır?",
+       "secenekler": [
+        "geçişlilik",
+        "sayma, kabul etme",
+        "edilgenlik",
+        "yapmacıklık, bilmezlikten gelme",
+        "bir kat daha geçişlilik"
+       ],
+       "cevap": 3,
+       "sayfa": "150"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "baslik": "Beşinci çeşme: Müfâ'ale (karşılıklı pazar)",
+     "sayfalar": "152-153",
+     "paneller": [
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u8-s6-p1.webp",
+       "sahne": "Bir çarşı meydanının ortasında büyük, sekizgen bir şadırvan. Etrafında iki tüccar mallarını karşılıklı değiş tokuş ediyor: biri halı, öteki bir çuval baharat veriyor. Defne ile Nuri Hoca şadırvanın kenarında.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Müfâ'ale مفاعله: baştaki mim, ilk aslî harften sonraki elif ve sondaki te eklemedir."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Ta bazen he yazılıp -e, -a okunur, bazen açık te olur: muhârebe, mu'âvenet."
+        }
+       ],
+       "kanca": "Müfâ'ale: mim + elif + sonda e/et. İşin iki ya da daha çok kişi arasında karşılıklı yapıldığını anlatır: işteşlik (müşâreket). Bir başka işlevi kelimeyi geçişsiz yapmak.",
+       "sayfa": "152"
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u8-s6-p2.webp",
+       "sahne": "Meydanın bir köşesinde iki yağlı güreşçi kapışıyor; öbür köşede iki tüccar el sıkışıp ortaklık kuruyor, bir başka köşede iki kişi kavgayı bırakıp karşılıklı geri çekiliyor. Defne her köşeye bakıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Harb → muhârebe محاربه 'savaşma', avn → mu'âvenet 'yardımlaşma', terk → mütâreke 'karşılıklı terk etme', şirket → müşâreket 'ortaklaşma'."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Hepsi iki taraflı! Ama tahammül tek kişilik: o, ayna yalaklı tefa''ül çeşmesindendi."
+        }
+       ],
+       "kanca": "Müfâ'ale işteşlik örnekleri: muhârebe, mu'âvenet, mütâreke, müşâreket. SINAVDA 'işteşlik anlamı yoktur' = tahammül (tefa''ül, dönüşlü). Nâkısta müfâ'ât: mücâzât, müsâvât, mükâfât.",
+       "sayfa": "152",
+       "cikmis": [
+        {
+         "konu": "İşteşlik anlamı olmayan kelime: tahammül",
+         "sinav": "2020-2021 yaz okulu",
+         "sayfa": "152"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u8-s6-p3.webp",
+       "sahne": "Çarşı kapısında kılıçlı bir kapı bekçisi (muhafız) duruyor; yanında bir haberci elinde mühürlü mektupla koşuyor; bir tüccar sarraf terazisinde iki parayı değiştiriyor. Yüzler küçük. Defne parmağıyla üçünü sayıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "İsm-i fâ'il müfâ'il مفاعل: ikinci harf esreli, sondaki te atılır. Muhâfaza → muhâfız محافظ, muhâbere → muhâbir."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Mübâdele → mübâdil 'değiştirilen', mukābele → mukābil 'karşılık olan'."
+        }
+       ],
+       "kanca": "Müfâ'ale ism-i fâ'il = müfâ'il: muhâfız (koruyan), muhâbir, mübâdil, mukābil. Nâkısta münâfî, münâdî; müzâafta müzâdd, mümâss. SINAVDA muhâfaza → muhâfız; tuzaklar mütehâfız, muhaffaz, muhfiz.",
+       "sayfa": "152",
+       "cikmis": [
+        {
+         "konu": "Müfâ'ale ism-i fâ'ili, 'değiştirilen': mübâdil",
+         "sinav": "2023-2024 güz finali",
+         "sayfa": "152"
+        },
+        {
+         "konu": "Muhâfaza masdarının ism-i fâ'ili: muhâfız",
+         "sinav": "2025-2026 yaz okulu",
+         "sayfa": "152"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u8-s6-p4.webp",
+       "sahne": "Şadırvanın başında Nuri Hoca, Defne'ye dönüp konuşuyor; Defne dinleyen taraf. Arkada çarşıdaki insanlar şadırvanı seyrediyor; yanda bereket simgesi olarak bolca nar ve buğday başakları dolu bir sepet.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "İsm-i mef'ûl müfâ'al مفاعل: ikinci harf üstünlü. Muhâtabe → muhâtab مخاطب 'kendisine hitap edilen'. Şu an muhâtab sensin."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Müşâhede → müşâhed 'görülen', mübâreke → mübârek 'bereketlenmiş'."
+        }
+       ],
+       "kanca": "Müfâ'ale ism-i mef'ûl = müfâ'al: muhâtab, müşâhed, mübârek. Müzâafta mef'ûl de fâ'il gibi müfâ'' olur. Yine fâ'il 'i' (muhâfız), mef'ûl 'a' (muhâtab).",
+       "sayfa": "152-153"
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u8-s6-p5.webp",
+       "sahne": "Tepeden bakış: maksemden çıkan beş kanal ve beş çeşme bir arada görünüyor; sütunlu çeşme, mektep çeşmesi, ikiz lüleli ayna çeşme, karşılıklı lüleli çeşme ve çarşıdaki şadırvan. Defne ile Nuri Hoca maksemin damından manzaraya bakıyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Sütun: if'âl, geçişli. Mektep: tef'îl. Ayna: tefa''ül, dönüşlü. Karşılıklı lüle: tefâ'ül. Çarşı: müfâ'ale, işteş."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Fâ'il hep esreli, mef'ûl hep üstünlü: mükrim-münker, müderris-mükerrem, mütekebbir-müteşebbes, mütekâmil-mütedâvel, muhâfız-muhâtab."
+        }
+       ],
+       "kanca": "Beş çeşme özeti: if'âl (geçişli) mükrim/münker; tef'îl (geçişli) müderris/mükerrem; tefa''ül (dönüşlü, yapmacık) mütekebbir/müteşebbes; tefâ'ül (işteş, yapmacık) mütekâmil/mütedâvel; müfâ'ale (işteş) muhâfız/muhâtab.",
+       "sayfa": "141-153"
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Müfâ'ale bâbının ism-i fâ'il vezninde türetilip “değiştirilen” anlamına gelen kelime aşağıdakilerden hangisidir?",
+       "secenekler": [
+        "mübâdil",
+        "mümâsil",
+        "muhâbir",
+        "münâdî",
+        "mukābil"
+       ],
+       "cevap": 0,
+       "sayfa": "152",
+       "cikmis": "2023-2024 güz finali"
+      },
+      {
+       "soru": "Aşağıdaki kelimelerin hangisinde işteşlik anlamı yoktur?",
+       "secenekler": [
+        "müşâreket",
+        "mütâreke",
+        "muhârebe",
+        "tahammül",
+        "mu'âvenet"
+       ],
+       "cevap": 3,
+       "sayfa": "148, 152",
+       "cikmis": "2020-2021 yaz okulu"
+      }
+     ]
     }
    ]
   }
