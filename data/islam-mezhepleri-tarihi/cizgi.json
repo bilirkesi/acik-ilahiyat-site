@@ -1,6 +1,6 @@
 {
- "kaynak": "İSLAM MEZHEPLERİ TARİHİ, Anadolu Üniversitesi AÖF ders kitabı, 3. Ünite: Yönetim, İman-Küfür ve Kader Meseleleri Etrafında Oluşan İlk Mezhepler (s. 36-55)",
- "not": "Senaryo kitapla karşılaştırıldı; her balon ve kancanın yanında kitap sayfası var. Çıkmış konular 2021-2025 güz vizelerinden seçildi ve cevapları kitapla doğrulandı. Görseller Google Flow ile üretildi (Nano Banana 2.1); panellerde yazı yoktur. Defne ve Nuri Hoca kurgusal anlatıcılardır. Hz. Ali, sahabe, imamlar ve âlimler çizilmez, yalnızca adlarıyla anılır; Kur'an sayfası da çizilmez.",
+ "kaynak": "İSLAM MEZHEPLERİ TARİHİ, Anadolu Üniversitesi AÖF ders kitabı: 3. Ünite İlk Mezhepler (s. 36-55) ve 5. Ünite Şiîlik I (s. 79-101)",
+ "not": "Senaryo kitapla karşılaştırıldı; her balon ve kancanın yanında kitap sayfası var. Çıkmış konular 2021-2025 güz vizelerinden seçildi ve cevapları kitapla doğrulandı. Görseller Google Flow ile üretildi (Nano Banana 2.1); panellerde yazı yoktur. Defne ve Nuri Hoca kurgusal anlatıcılardır. Hz. Ali, sahabe, imamlar ve âlimler çizilmez, yalnızca adlarıyla anılır; Kur'an sayfası da çizilmez. Ünite 5 (final için) çıkmış vize, final ve yaz okulu sorularından seçildi; panelleri Nano Banana 3 ile üretildi. Hz. Hüseyin ve Kâbe de çizilmez; Kerbela yalnız insansız bir minyatürle anılır.",
  "karakterler": [
   {
    "ad": "Defne",
@@ -815,6 +815,1009 @@
       "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
      },
      "video": "assets/islam-mezhepleri-tarihi/cizgi-video/u3-s5.mp4"
+    }
+   ]
+  },
+  {
+   "unite": 5,
+   "baslik": "Şiîlik I: Üç Kapılı Kervansaray (Şîa'nın doğuşu, Zeydiyye, İsmâiliyye)",
+   "sayfalar": "79-101",
+   "hafizaEvi": "Üç Kapılı Kervansaray: Selçuklu usulü taç kapılı bir bozkır kervansarayı. Taç kapı = Şîa'nın adı ve imâmet (tek büyük kandil, beş parmaklı tokmak); avlu = doğuş (beş taş, mühürsüz rulo, ucu bulunmayan yumak, Kerbela minyatürü, Radvâ dağındaki kandil); mahzen = ğulâtın yedi eğri aynası (HU-TE-HU-BE-RE-TE-İ) ve kökeni hakkındaki üç kutu; Yemen kapısı = Zeydiyye (kılıç, kahve, efdal-mefdûl fincanları, dört yanan kandil, ardına kadar açık kapı, boş ismet sandığı); perdeli kapı = İsmâiliyye (TA-BA-ME-SE levhaları, setr perdesi, ikiye bölünen nar, Alamut kalesi, çift dipli sandık, yedi basamak); kilitli on iki kemerli kapı = İmâmiyye (Ünite 6). Ünite 3'ün beş kandiline geri bağlanır: Zeydiyye beşinden dördünü yakar.",
+   "harita": {
+    "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u5-harita.webp",
+    "duraklar": [
+     {
+      "serit": 1,
+      "x": 26,
+      "y": 73
+     },
+     {
+      "serit": 2,
+      "x": 51,
+      "y": 52
+     },
+     {
+      "serit": 3,
+      "x": 70,
+      "y": 64
+     },
+     {
+      "serit": 4,
+      "x": 22,
+      "y": 57
+     },
+     {
+      "serit": 5,
+      "x": 15,
+      "y": 62
+     },
+     {
+      "serit": 6,
+      "x": 30,
+      "y": 49
+     },
+     {
+      "serit": 7,
+      "x": 71,
+      "y": 50
+     }
+    ]
+   },
+   "seritler": [
+    {
+     "id": 1,
+     "baslik": "Taç Kapı: Şîa ne demek, onu ayıran ne?",
+     "sayfalar": "79-81",
+     "paneller": [
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u5-s1-p1.webp",
+       "sahne": "Bozkırda Selçuklu usulü taş bir kervansarayın yüksek, mukarnaslı taç kapısı; kapının üstünde üç küçük kemer yan yana. Nuri Hoca pirinç anahtar destesiyle kapıyı açıyor, Defne not defteriyle yanında; uzakta develer ve bir kervan.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Bu kervansarayın avlusundan üç kapı açılır: Zeydiyye, İsmâiliyye, İmâmiyye. Şîa'nın üç ana kolu."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Bugün ilk ikisini geziyoruz; İmâmiyye kapısı bir sonraki ünitede açılacak."
+        }
+       ],
+       "kanca": "Üç kapılı kervansaray = Şîa'nın üç ana kolu: Zeydiyye, İsmâiliyye, İmâmiyye. Bu ünite (Şiîlik I) doğuşu, Zeydiyye ve İsmâiliyye'yi anlatır; İmâmiyye Şiîlik II'dedir.",
+       "sayfa": "79"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u5-s1-p2.webp",
+       "sahne": "Taç kapının iç yüzünde, kervancıların taşıdığı üç küçük bayrak direği; direklerde rüzgârda dalgalanan düz renkli, yazısız üç bayrak (yeşil, mavi, kırmızı). Defne bayraklara bakıp not alıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Şîa, ş-y-a kökünden gelir: taraftar, yardımcı, destekleyen. İlk başta mezhep anlamı yoktu."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Şîatü Ali, Şîatü Osman, Şîatü Muâviye... Yani 'falancanın taraftarları' demekti."
+        }
+       ],
+       "kanca": "Üç bayrak = Şîatü Ali, Şîatü Osman, Şîatü Muâviye: kelime önce sadece 'taraftar' demekti (ş-y-a kökü). Terim anlamı sonra kazandı.",
+       "sayfa": "79-80"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u5-s1-p3.webp",
+       "sahne": "Kapının yanındaki taş sekide açık duran, sayfaları boş üç eski deri cilt ve yanında bir divit. Nuri Hoca ciltlerden birine elini koymuş anlatıyor; Defne dinliyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Terim olarak Şîa: Hz. Ali'yi ve Ehl-i Beyt'i halifeliğe en lâyık gören, ondan sonraki halifelerin de onun soyundan gelmesi gerektiğine inananlardır."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Sonunda Şîa adı, özellikle imâmet konusunda kendine özgü görüşleri olan fırkanın özel adı olmuş."
+        }
+       ],
+       "kanca": "Terim anlamı: Ali ve Ehl-i Beyt halifeliğe en lâyıktır; halifelik onun soyundan sürer. Şîa'nın ayırt edici konusu: İMÂMET.",
+       "sayfa": "80"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u5-s1-p4.webp",
+       "sahne": "Kervansarayın giriş eyvanında taşa oyulmuş tek büyük kemerli niş; nişin içinde tek bir yanan kandil ve altında beş küçük, sönük kandil. Defne parmağıyla en büyük kandili gösteriyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Peki Şîa'yı diğer fırkalardan ayıran en önemli itikat esası ne?"
+        },
+        {
+         "kim": "Nuri",
+         "metin": "İmâmet. Onlara göre imâmet ümmetin seçimine bırakılmış bir iş değil, dinin rüknüdür; imam nass ve tayinle belirlenir."
+        }
+       ],
+       "kanca": "Tek büyük kandil = İMÂMET: Şîa'yı ayıran en önemli esas. Ehl-i Sünnet'te imâmet seçimle olur; Şîa'da Allah, Peygamber aracılığıyla imamı tayin eder (nass-tayin). SINAVDA: tevhid, adâlet, nübüvvet, meâd ayırıcı değildir.",
+       "sayfa": "81",
+       "cikmis": [
+        {
+         "konu": "Şîa'yı diğer fırkalardan ayıran en önemli itikat esası: İmâmet",
+         "sinav": "2021-2022, 2022-2023, 2023-2024, 2024-2025, 2025-2026 güz vizeleri",
+         "sayfa": "81"
+        },
+        {
+         "konu": "Şîa'yı diğer mezheplerden ayıran en temel görüş: İmamet",
+         "sinav": "2021-2022 ve 2023-2024 güz finali, 2025-2026 yaz okulu",
+         "sayfa": "81"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u5-s1-p5.webp",
+       "sahne": "Giriş eyvanının duvarında beş parmaklı açık bir el biçiminde pirinç kapı tokmağı; Nuri Hoca tokmağın beş parmağını tek tek sayıyor, Defne deftere beş madde yazıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Kaynaklara göre Şîa beş noktada toplanır: Ali taraftarlığı, Ali'nin en üstün olması, Peygamber tarafından tayini, imamların onun soyundan tayini..."
+        },
+        {
+         "kim": "Defne",
+         "metin": "...ve imamların masum, yani günahtan korunmuş, vehbî bilgiyle donatılmış olması."
+        }
+       ],
+       "kanca": "Beş parmaklı tokmak = Şîa'nın beş unsuru: Ali'ye taraftarlık, Ali efdal, Ali nasla tayinli, sonraki imamlar onun soyundan nasla, imamlar masum ve vehbî ilimli. Hepsinin ortak noktası: Peygamber'in halefi Hz. Ali'dir.",
+       "sayfa": "80-81",
+       "cikmis": [
+        {
+         "konu": "Şîa kökenli bütün mezheplerin ortak itikadı: Hz. Muhammed'in halefi Hz. Ali'dir",
+         "sinav": "2023-2024 ve 2024-2025 yaz okulu",
+         "sayfa": "81"
+        }
+       ]
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Şîa'yı diğer İslamî fırkalardan ayıran en önemli itikat esası aşağıdakilerden hangisidir?",
+       "secenekler": [
+        "Tevhid",
+        "Adâlet",
+        "Nübüvvet",
+        "İmâmet",
+        "Meâd"
+       ],
+       "cevap": 3,
+       "sayfa": "81",
+       "cikmis": "2021-2022, 2022-2023, 2025-2026 güz vizeleri"
+      },
+      {
+       "soru": "Şîa kökenli bütün mezheplerin paylaştığı ortak itikat aşağıdakilerden hangisidir?",
+       "secenekler": [
+        "Her zâhirin mutlaka bir bâtını vardır.",
+        "Hz. Muhammed'in dinî ve dünyevî işlerdeki halefi Hz. Ali'dir.",
+        "İmamet yalnız Hz. Hüseyin soyundan sürecektir.",
+        "Şiîler dışındaki Müslümanlar ebedî cehennemdedir.",
+        "Muhammed adlı bir mehdi kıyamete yakın çıkacaktır."
+       ],
+       "cevap": 1,
+       "sayfa": "81",
+       "cikmis": "2023-2024 yaz okulu"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "baslik": "Avlu: Kerbela'dan Keysâniyye'ye, Şîa nasıl doğdu?",
+     "sayfalar": "82-85",
+     "paneller": [
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u5-s2-p1.webp",
+       "sahne": "Kervansarayın geniş taş avlusu; ortada küçük köşk mescit. Avlunun bir köşesinde yan yana dizilmiş, tarihleri gösteren yazısız beş taş kilometre taşı. Defne ve Nuri Hoca taşların başında duruyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Şîa ne zaman doğdu? Şiî müellifler Peygamber dönemine götürür; Şiî olmayan araştırmacılar Sakîfe'den Muhtar'a kadar geniş bir zamana yayar."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Yani tek bir doğum günü yok; siyasi taraftarlık ile dinî mezhep ayrı ayrı oluşmuş."
+        }
+       ],
+       "kanca": "Beş taş = Şîa'nın doğuşu için öne sürülen dönemler: Peygamber sonrası hilafet tartışması, Hz. Osman dönemi, Hz. Ali dönemi, Kerbela sonrası Tevvâbûn, Muhtar es-Sakafî. Siyasi Şiîlik önce, dinî mezhepleşme çok sonra.",
+       "sayfa": "82"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u5-s2-p2.webp",
+       "sahne": "Avlunun kenarında, yazısız ve boş bir mühür kalıbı ile mühürsüz bir mektup rulosu duran taş bir rahle; yanında söndürülmüş bir mum. Nuri Hoca mühürsüz ruloyu gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Kitap şunu vurgular: Hz. Ali'nin halife tayin edildiğine dair açık bir nass yoktur; sahabe Ğadîr-i Hum'dan da halifelik için nass anlamı çıkarmamıştır."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Şiîler ise Ali'nin imâmetinin Ğadîr-i Hum'da belirlendiğini söyler. Bunu bir sonraki ünitede ayrıntılı göreceğiz."
+        }
+       ],
+       "kanca": "Mühürsüz rulo = açık nass yok (kitabın görüşü). Şîa'ya göre Ali'nin imâmetinin belirlendiği olay: Ğadîr-i Hum. SINAVDA: Kırtas hadisesi ve Hayber'in fethi değil.",
+       "sayfa": "82",
+       "cikmis": [
+        {
+         "konu": "Şiîliğe göre Hz. Ali'nin imametinin belirlendiği olay: Ğadîr-i Hum",
+         "sinav": "2022-2023 ve 2023-2024 güz vizesi, 2024-2025 güz finali",
+         "sayfa": "82"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u5-s2-p3.webp",
+       "sahne": "Avlunun gölgeli bir köşesinde, birbirine dolanmış, ucu bulunmayan bir yumak kalın ip; yanında boş bir hasır minder. Defne ipin ucunu arıyor, bulamıyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Şiîlik İbn Sebe ile, Hz. Osman döneminde mi başladı?"
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Kitaba göre bu iddia önemli sorunlar taşır: İbn Sebe'nin kimliği meçhul, rivayetler birbiriyle çelişkili. Ucu bulunmayan bir yumak gibi."
+        }
+       ],
+       "kanca": "Ucu bulunmayan yumak = İbn Sebe meselesi: kimliği meçhul, rivayetler çelişkili; Şiîliği doğrudan Osman dönemi fitnesine ve Sebeiyye'ye bağlamak mümkün görünmüyor.",
+       "sayfa": "83"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u5-s2-p4.webp",
+       "sahne": "Gün batımında avlunun bir duvarına asılı büyük bir minyatür tablo: çölde, Fırat kıyısında boş, yıkık çadırlar ve kırık bir su testisi; insan figürü yok. Defne ve Nuri Hoca tablonun önünde sessizce duruyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "61/680'de Hz. Hüseyin, yanındaki az sayıda aile efradıyla Kerbela'da şehid edildi. Bu facia Şîa'nın mezhep olarak teşekkülünde son derece etkili oldu."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Kûfeliler yardım sözlerini tutmamıştı. Pişmanlıkla Süleyman b. Surad önderliğinde Tevvâbûn, yani tövbekârlar hareketi başladı."
+        }
+       ],
+       "kanca": "Yıkık çadırlar = Kerbela (61/680), Şiîliğin oluşmasında belirleyici olay. Tevvâbûn = 'tövbekârlar': Hüseyin'e yardım edemedikleri için tövbe edip intikamını almak (65/684-5, Aynü'l-Verde). SINAVDA: Cemel, Ridde, Ebvâ toplantısı belirleyici değil.",
+       "sayfa": "84",
+       "cikmis": [
+        {
+         "konu": "Şiîliğin oluşmasında belirleyici olay: Kerbela",
+         "sinav": "2022-2023 güz finali, 2023-2024 güz vizesi",
+         "sayfa": "84"
+        },
+        {
+         "konu": "Tevvâbûn hareketinin amacı: Hüseyin'e yardım edemedikleri için tövbe ve intikam",
+         "sinav": "2026-2027 güz vizesi",
+         "sayfa": "84"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u5-s2-p5.webp",
+       "sahne": "Avlunun arka tarafında karlı tepeleri olan uzak bir dağın (Radvâ) resmedildiği çini pano; dağın eteğinde bir mağara ağzı ve önünde yanmaya devam eden tek bir kandil. Nuri Hoca kandili gösteriyor, Defne şaşkın.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Muhtar es-Sakafî, Muhammed b. el-Hanefiyye'yi imam ve mehdi ilan etti. Etrafındaki harekete Keysâniyye denir."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Onlara göre İbnü'l-Hanefiyye ölmedi, Radvâ dağında gizlendi; bir gün dönüp yeryüzünü adaletle dolduracak. Gaybet ve mehdi fikrinin ilk örneği!"
+        }
+       ],
+       "kanca": "Radvâ dağındaki kandil = Keysâniyye: İbnü'l-Hanefiyye ölmedi, gizlendi (gaybet), dönecek (mehdi). Şîa'da gaybet fikrini savunan ilk fırka Keysâniyye. SINAVDA: Hariciler'in Ezrakiyye fırkası Şiîliğin doğuşuyla ilgili değildir.",
+       "sayfa": "84-85",
+       "cikmis": [
+        {
+         "konu": "Şîa'da gaybet fikrini savunan ilk fırka: Keysâniyye",
+         "sinav": "2020-2021 yaz okulu",
+         "sayfa": "85"
+        },
+        {
+         "konu": "Şiîliğin doğuşuyla ilgili değildir: Ezrakiyye fırkası",
+         "sinav": "2021-2022 güz vizesi, 2020-2021 yaz okulu",
+         "sayfa": "84"
+        }
+       ]
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Şîa'nın erken döneminde ortaya çıkan Tevvâbûn hareketinin temel amacı aşağıdakilerden hangisidir?",
+       "secenekler": [
+        "Hz. Osman'ın intikamını almak",
+        "Kûfe'de siyasi otorite kurmak",
+        "Hz. Hüseyin'e yardım edemedikleri için tövbe etmek ve onun intikamını almak",
+        "Hz. Ali'yi yeniden hilafete getirmek",
+        "Emevîlerle uzlaşmak"
+       ],
+       "cevap": 2,
+       "sayfa": "84",
+       "cikmis": "2026-2027 güz vizesi"
+      },
+      {
+       "soru": "Aşağıdakilerden hangisi Şiîliğin ortaya çıkışı ve teşekkülüyle doğrudan ilişkili değildir?",
+       "secenekler": [
+        "Kerbela hadisesi",
+        "Tevvâbûn hareketi",
+        "Ezrakiyye fırkası",
+        "Muhtar es-Sakafî hareketi",
+        "Hucr b. Adiy isyanı"
+       ],
+       "cevap": 2,
+       "sayfa": "84",
+       "cikmis": "2021-2022 güz vizesi"
+      },
+      {
+       "soru": "Şîa'da gaybet fikrini savunan ilk fırka aşağıdakilerden hangisidir?",
+       "secenekler": [
+        "Keysâniyye",
+        "Bâtıniyye",
+        "Zeydiyye",
+        "İmâmiyye",
+        "İsmâiliyye"
+       ],
+       "cevap": 0,
+       "sayfa": "85",
+       "cikmis": "2020-2021 yaz okulu"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "baslik": "Mahzen: Ğulât fikirleri ve Şîa'nın kökeni",
+     "sayfalar": "85-87",
+     "paneller": [
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u5-s3-p1.webp",
+       "sahne": "Kervansarayın taş merdivenle inilen kubbeli mahzeni; duvarlarda yan yana yedi eğri, bükük çerçeveli ayna, her biri yansımayı çarpıtıyor. Defne'nin yansıması aynalarda uzamış, kısalmış; Nuri Hoca fenerle aynaları aydınlatıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Burası ğulât, yani aşırılar mahzeni. İbnü'l-Hanefiyye ve oğlu Ebû Hâşim'den sonra çıkan fırkaların aşırı fikirleri bu aynalara benzer: gerçeği çarpıtır."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Sebeiyye, Beyâniyye, Kerbiyye gibi ğâlî fırkalar... Çoğu aşırılığı yüzünden günümüze ulaşamamış."
+        }
+       ],
+       "kanca": "Eğri aynalar = ğulât (aşırı Şiî fırkalar): Sebeiyye ile Keysâniyye çatısı altındaki Beyâniyye, Cenâhiyye, Harbiye, Hâşimiyye, Kerbiyye... SINAVDA: Beyâniyye, Kerbiyye, Muhammire günümüze kalan büyük kollar değildir.",
+       "sayfa": "85"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u5-s3-p2.webp",
+       "sahne": "Mahzenin ortasında bakır bir ibrikten başka bir ibriğe akan parlak, ışıltılı bir su; ışık ibrikten ibriğe geçiyor. Nuri Hoca ibriği tutuyor, Defne ışığı izliyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "İlk ayna hulûl: ilâhî ruhun Hz. Peygamber'e, sonra Ali'ye ve evlatlarına geçtiği düşüncesi."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Bir ibrikten ötekine akan ışık gibi... Ama bu, İslâm toplumunca tasvip edilmeyen, sahih inanca ters bir fikir."
+        }
+       ],
+       "kanca": "İbrikten ibriğe geçen ışık = HULÛL: ilâhî ruhun Peygamber'e, sonra Ali ve evlatlarına intikali. SINAVDA: tenâsüh (ruh göçü), rec'at, bedâ ve teşbîh başka kavramlardır.",
+       "sayfa": "85",
+       "cikmis": [
+        {
+         "konu": "İlâhî ruhun Peygamber'e, sonra Ali ve evlatlarına intikali: Hulûl",
+         "sinav": "2025-2026 güz vizesi",
+         "sayfa": "85"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u5-s3-p3.webp",
+       "sahne": "Mahzende bir terzi tezgâhı: önceden biçilmiş mavi bir kumaş, ama tezgâhta onun yerine kırmızı bir kaftan dikilmiş duruyor. Defne iki kumaşı karşılaştırıyor, kaşları kalkık.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Mavi biçilmiş, kırmızı dikilmiş! Bunun adı ne?"
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Bedâ: Allah bir şeyin iyi ya da kötü olarak ortaya çıkacağını bildirmişken aksinin zuhur etmesi inancı. Sünnî akideye göre kabul edilemez."
+        }
+       ],
+       "kanca": "Mavi biçilip kırmızı dikilen kumaş = BEDÂ: bildirilenin aksinin zuhur etmesi. Hudûsü'l-ilm: Allah'ın bir şeyi bilmezken sonra bilmesi (yanındaki ayna).",
+       "sayfa": "85",
+       "cikmis": [
+        {
+         "konu": "'Bildirilmişken aksinin zuhur etmesi' inancı: Bedâ",
+         "sinav": "2026-2027 güz vizesi",
+         "sayfa": "85"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u5-s3-p4.webp",
+       "sahne": "Mahzenin dibinde kalan dört ayna: birinde Defne'nin yansıması ikiye bölünmüş, birinde boş bir tabut biçimli sandığın kapağı aralanıyor, birinde bir kelebeğin kozadan çıkışı, sonuncusunda devrilmiş bir seccade ve dökülmüş bir şerbet sürahisi. Nuri Hoca sırayla gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Diğer aynalar: teşbîh, Allah'ın kula benzetilmesi; rec'at, imamların gözden uzaklaşıp tekrar dönmesi; tenâsüh, ruh göçü; ibâha, haramı helal sayıp ibadeti kaldırmak."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Ezber için: HU-TE-HU-BE-RE-TE-İ. Hulûl, teşbîh, hudûsü'l-ilm, bedâ, rec'at, tenâsüh, ibâha."
+        }
+       ],
+       "kanca": "Yedi eğri ayna = HU-TE-HU-BE-RE-TE-İ: Hulûl, Teşbîh, Hudûsü'l-ilm, Bedâ, Rec'at, Tenâsüh, İbâha. Ğulâtın fikirleri; İmâmiyye bunların bir kısmını süzgeçten geçirip almıştır.",
+       "sayfa": "85"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u5-s3-p5.webp",
+       "sahne": "Mahzenden çıkan merdivenin başında üç tane farklı ülke tarzında (Arap, Fars, Hint) ama hepsi aynı ağaçtan oyulmuş, yazısız ahşap kutu; yanlarında tek bir çınar fidanı. Defne kutuları, Nuri Hoca fidanı gösteriyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Peki Şiîlik nereden geldi? Yahudi düşüncesinden mi, Fars kültüründen mi, eski Asya inançlarından mı?"
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Kitaba göre bunlar tek kökene bağlayan indirgemeci yaklaşımlardır. Başta siyasi taraftarlık vardı; etkileşim her mezhepte karşılıklıdır."
+        }
+       ],
+       "kanca": "Üç kutu, tek fidan = Şîa'nın kökeni hakkındaki üç iddia (Yahudi-İbn Sebe, Fars, Asya inançları) indirgemecidir. Asıl başlangıç siyasi taraftarlık; mezhepleşme Kerbela'dan çok sonra.",
+       "sayfa": "86-87"
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Şiî itikadında 'Allah bir şeyin iyi yahut kötü olarak ortaya çıkacağını bildirmişken aksinin zuhur etmesi' inancına ne ad verilir?",
+       "secenekler": [
+        "Bedâ",
+        "Hudûsü'l-ilm",
+        "Rec'at",
+        "Tenâsüh",
+        "İbâha"
+       ],
+       "cevap": 0,
+       "sayfa": "85",
+       "cikmis": "2026-2027 güz vizesi"
+      },
+      {
+       "soru": "Aşırı Şiî fırkalarca ileri sürülen ve ilâhî ruhun Hz. Peygamber'e, sonra Ali ve evlatlarına intikal ettiği düşüncesini ifade eden kavram hangisidir?",
+       "secenekler": [
+        "Tenâsüh",
+        "Hulûl",
+        "Rec'at",
+        "Bedâ",
+        "Teşbîh"
+       ],
+       "cevap": 1,
+       "sayfa": "85",
+       "cikmis": "2025-2026 güz vizesi"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "baslik": "Yemen Kapısı I: Zeyd b. Ali ve kılıçlı imam",
+     "sayfalar": "85-90",
+     "paneller": [
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u5-s4-p1.webp",
+       "sahne": "Avlunun güney kanadında, üstünde duvara asılı bir kılıç ve yanında bir bakır cezve kabartması bulunan ahşap kapı; kapının önünde bir mangalda kahve kavruluyor. Defne kahve kokusunu içine çekiyor, Nuri Hoca kapıyı açıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Birinci kapı: Yemen kapısı, yani Zeydiyye. Şîa'nın Zeydiyye, İsmâiliyye ve İmâmiyye gibi günümüze kadar yaşayan büyük kolları var."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Kılıç ve kahve: Yemen'in kahvesi, Zeyd'in kılıcı. Zeydiyye bugün hâlâ yaşıyor!"
+        }
+       ],
+       "kanca": "Kılıç + Yemen kahvesi = ZEYDİYYE: Şîa'nın günümüze kadar yaşayan büyük kollarından. SINAVDA: Beyâniyye, Kerbiyye, Seb'iyye, Muhammire şıkları tuzaktır.",
+       "sayfa": "86",
+       "cikmis": [
+        {
+         "konu": "Şîa'nın günümüze kadar yaşamış büyük kollarından biri: Zeydiyye",
+         "sinav": "2022-2023, 2023-2024, 2024-2025 güz vizeleri, 2025-2026 güz finali",
+         "sayfa": "86"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u5-s4-p2.webp",
+       "sahne": "Kapının ardında, alçak tavanlı serin bir oda; duvarda soy ağacını andıran yazısız, dalları boş bir çınar resmi; dalların birinde küçük bir kılıç işareti. Nuri Hoca dalı gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Zeydîlik, dördüncü imam Ali Zeynelâbidîn'in oğlu Zeyd'e, ondan sonra oğlu Yahya'ya uyanların mezhebidir. Zeyd 122/740'ta öldü."
+        },
+        {
+         "kim": "Defne",
+         "metin": "İlk üç halifeyi kabul ettikleri için Makdisî ve Mesûdî onları Şîa dışında saymış. Ehl-i Sünnet'e en yakın Şiî fırka."
+        }
+       ],
+       "kanca": "Çınardaki kılıç dalı = Zeyd b. Ali (Zeynelâbidîn'in oğlu, ö. 122/740), sonra oğlu Yahya. Ehl-i Sünnet'e en yakın, mutedil Şiî fırka; Yemen'de Şâfiîlerle aynı camide, aynı imamın arkasında namaz kılarlar.",
+       "sayfa": "87"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u5-s4-p3.webp",
+       "sahne": "Gece, Kûfe'yi andıran düz damlı evlerin arasında büyük bir mescit; mescidin kapıları kapalı, avluda sadece birkaç fener ve dağınık hasırlar. Defne ve Nuri Hoca uzaktan bakıyor; insan kalabalığı yok.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Halife Hişâm, Zeyd'i hakaretle kovdu. Kûfeliler destek sözü verdi; Zeyd 122/740'ta ayaklandı. Ama vali halkı mescide kapattı, o gece sadece 218 kişi gelebildi."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Zeyd başına isabet eden okla öldü; üç yıl sonra oğlu Yahya da öyle."
+        }
+       ],
+       "kanca": "Kapıları kapalı mescit = Zeyd'in isyanı (1 Safer 122/740): Kûfeliler mescitte kaldı, sadece 218 kişi geldi. Emevî halifesi Hişâm b. Abdülmelik dönemi.",
+       "sayfa": "88"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u5-s4-p4.webp",
+       "sahne": "Oda içinde iki farklı boy kahve fincanı: büyük, süslü bir fincan ile küçük, sade bir fincan; ikisinde de kahve var. Bir kenarda hasır sandalyelerden bazıları boşalmış, devrilmiş. Defne iki fincanı tartar gibi elinde tutuyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Zeyd'e Ebû Bekir ve Ömer'i sordular; o iyilikten başka bir şey söylemedi. Terk edenlere 'râfeztumûnî', beni bıraktınız, dedi."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Onlara Râfızî denildi. Zeyd'in görüşü efdal-mefdûl: en faziletli Ali varken, daha az faziletli birinin imâmeti de caizdir."
+        }
+       ],
+       "kanca": "Büyük fincan = EFDAL (Ali), küçük fincan = MEFDÛL (Ebû Bekir, Ömer): efdal varken mefdûlün imâmeti caiz, ilk iki halifenin hilafeti meşru. Devrilen sandalyeler = Zeyd'i terk edenler: 'râfeztumûnî' → Râfızîler.",
+       "sayfa": "89"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u5-s4-p5.webp",
+       "sahne": "Odanın penceresinden iki ayrı manzara görünüyor: kuzeyde ormanlı, yağmurlu yeşil dağlar; güneyde kahve teraslı, taş kuleli yüksek evleriyle bir dağ kenti. Nuri Hoca kuzeyi, Defne güneyi gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Abbasîler zayıflayınca Zeydîler iki devlet kurdu: kuzeyde Taberistan, güneyde Yemen. Taberistan Zeydîliği zamanla kayboldu."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Yemen Zeydîliği ise günümüze kadar sürdü; Zeydîlik bugün Yemen'in resmî mezhebi."
+        }
+       ],
+       "kanca": "İki pencere = iki Zeydî devleti: kuzeyde Taberistan (sönüp gitti), güneyde YEMEN (bugün de resmî mezhep). Ezber: 'Kahve Yemen'den, Zeydî de Yemen'den.'",
+       "sayfa": "90",
+       "cikmis": [
+        {
+         "konu": "Resmî mezhebi Zeydîlik olan ülke: Yemen",
+         "sinav": "2021-2022 güz vizesi",
+         "sayfa": "90"
+        }
+       ]
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Aşağıdakilerden hangisi Şîa'nın günümüze kadar yaşamış büyük kollarından biridir?",
+       "secenekler": [
+        "Beyâniyye",
+        "Zeydiyye",
+        "Kerbiyye",
+        "Seb'iyye",
+        "Muhammire"
+       ],
+       "cevap": 1,
+       "sayfa": "86",
+       "cikmis": "2025-2026 güz finali"
+      },
+      {
+       "soru": "Günümüzde Zeydiyye mensuplarına ev sahipliği yapan ve resmî mezhebi Zeydîlik olan ülke hangisidir?",
+       "secenekler": [
+        "Türkiye",
+        "Yemen",
+        "Azerbaycan",
+        "Mısır",
+        "Hindistan"
+       ],
+       "cevap": 1,
+       "sayfa": "90",
+       "cikmis": "2021-2022 güz vizesi"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "baslik": "Yemen Kapısı II: Zeydiyye'nin dört kandili ve imamı",
+     "sayfalar": "90-92",
+     "paneller": [
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u5-s5-p1.webp",
+       "sahne": "Zeydiyye odasının duvarındaki taş nişte yan yana beş kandil yeri: dördü yanıyor, ortadaki beşinci yuva boş ve karanlık. Defne boş yuvayı işaret ediyor; Nuri Hoca gülümsüyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Hatırladın mı? Mu'tezile eyvanında beş kandil vardı. Zeydiyye bunların dördünü yakar."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Sönük olan el-menzile beyne'l-menzileteyn! Tevhid, adâlet, va'd-vaîd ve emr bi'l-ma'rûf yanıyor."
+        }
+       ],
+       "kanca": "Dört yanan kandil = Zeydiyye itikatta Mu'tezile'nin beş esasından dördünü alır: tevhid, adâlet, va'd-vaîd, emr bi'l-ma'rûf. Boş yuva = el-menzile beyne'l-menzileteyn ALINMAZ. Zeyd, Vâsıl b. Atâ'nın öğrencisiydi.",
+       "sayfa": "90-91",
+       "cikmis": [
+        {
+         "konu": "Zeydiyye'nin beş esasından biri değildir: el-Menzile beyne'l-menzileteyn",
+         "sinav": "2026-2027 güz vizesi",
+         "sayfa": "90"
+        },
+        {
+         "konu": "Zeydiyye itikatta Mu'tezile'ye yakın görüşleri savunur",
+         "sinav": "2025-2026 güz vizesi",
+         "sayfa": "90"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u5-s5-p2.webp",
+       "sahne": "Odadaki rahlede açık, sayfaları boş bir fıkıh kitabı ve yanında bir çift deri mest, bir ibrik, bir leğen. Defne mestleri eline almış; Nuri Hoca kitabı gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Amelde Zeydiyye çoğunlukla Ebû Hanîfe'ye yakındır. Ebû Hanîfe, Zeyd'in isyanını desteklemişti."
+        },
+        {
+         "kim": "Defne",
+         "metin": "İmâmiyye'den farkları: mest üzerine mesh caiz, mut'a nikâhı neshedilmiş, takiyye yasak, bedâ mümkün değil."
+        }
+       ],
+       "kanca": "Mestler = Zeydiyye fıkhı Hanefî'ye yakın: mest üzerine mesh caiz. İmâmiyye'den farkı: mut'a haram (neshedilmiş), takiyye yasak, bedâ yok, herkesin arkasında namaz caiz.",
+       "sayfa": "91"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u5-s5-p3.webp",
+       "sahne": "Kervansarayın Yemen kanadında, kapıları ardına kadar açık bir divanhane; ortada boş bir minder ve yanına dayanmış kılıç; içeriden dışarı açık güneş ışığı vuruyor. Perde, örtü, gizli köşe yok. Defne kapıda duruyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Zeydiyye'de gizli, gâib imam var mı?"
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Hayır. İmam imametini açıkça ilan etmeli, kılıcını çekip zâlime başkaldırmalı. Evinde oturan, takiyye yapan imam sayılmaz."
+        }
+       ],
+       "kanca": "Ardına kadar açık kapı + kılıç = Zeydî imam AÇIKTIR: gâib imam fikri yok; imam imametini açıkça ilan eder ve kıyam eder. SINAVDA: 'her imamı bir önceki tayin eder', 'imam masumdur' şıkları İmâmiyye'nin görüşüdür.",
+       "sayfa": "92",
+       "cikmis": [
+        {
+         "konu": "Zeydiyye'nin imamet anlayışı: Gâib imam fikri geçerli değil, imam imametini açıkça ilan eder",
+         "sinav": "2024-2025 güz vizesi",
+         "sayfa": "92"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u5-s5-p4.webp",
+       "sahne": "Divanhanenin raflarında yan yana duran, sırtları yazısız kalın kitaplar ve bir talebe rahlesi; ama rafın bir köşesindeki altın kaplı küçük sandık boş ve kapağı açık. Nuri Hoca kitapları, Defne boş sandığı gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Zeydî imam âlim ve muttakî olmalı. Ama ilmi vehbî değil, kesbîdir: sonradan öğrenilmiş ilim."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Altın sandık boş: imamda ismet, yani günahtan korunmuşluk yok. İsmet yalnız peygamberlere hastır."
+        }
+       ],
+       "kanca": "Kitaplar = kesbî (öğrenilmiş) ilim; boş altın sandık = imamda İSMET YOK (ismet yalnız peygamberlere has). İmâmiyye'de ise ilim vehbî, imam masumdur.",
+       "sayfa": "92"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u5-s5-p5.webp",
+       "sahne": "Divanhanenin duvarında iki kolu da çiçekli tek bir asma dalı; dalın iki kolundan da üzüm salkımları sarkıyor. Defne iki kolu da gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "İmam Hz. Fatıma'nın soyundan olmalı; Hasan'ın ya da Hüseyin'in soyundan olması fark etmez."
+        },
+        {
+         "kim": "Defne",
+         "metin": "İsmâiliyye ve İmâmiyye ise imâmeti yalnız Hüseyin soyuna verir. Bu yüzden Hasan neslinden birçok kişi Zeydiyye'ye katılmış."
+        }
+       ],
+       "kanca": "İki kollu asma = Zeydî imam Hasan veya Hüseyin soyundan olabilir. İsmâiliyye ve İmâmiyye: yalnız Hüseyin soyu. Zeydiyye'de Peygamber isim vererek imam tayin etmedi; sadece imamın vasıfları bildirildi.",
+       "sayfa": "89, 92"
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Aşağıdakilerden hangisi Zeydiyye'nin beş esasından biri değildir?",
+       "secenekler": [
+        "Tevhid",
+        "Emr bi'l-ma'rûf ve nehy ani'l-münker",
+        "İmamet",
+        "el-Menzile beyne'l-menzileteyn",
+        "Adâlet"
+       ],
+       "cevap": 3,
+       "sayfa": "90",
+       "cikmis": "2026-2027 güz vizesi"
+      },
+      {
+       "soru": "Zeydiyye'nin imamet anlayışıyla ilgili aşağıdakilerden hangisi doğrudur?",
+       "secenekler": [
+        "İmam vehbî ilme sahip olmalıdır.",
+        "İmam ismet sıfatına sahiptir.",
+        "Her imam bir önceki imam tarafından tayin edilir.",
+        "Ebû Bekir ve Ömer tekfir edilir.",
+        "Gâib imam fikri geçerli değildir; imam imametini açıkça ilan eder."
+       ],
+       "cevap": 4,
+       "sayfa": "92",
+       "cikmis": "2024-2025 güz vizesi"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "baslik": "Perdeli Kapı I: İsmâiliyye'nin gizli imamları ve kaleleri",
+     "sayfalar": "93-96",
+     "paneller": [
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u5-s6-p1.webp",
+       "sahne": "Avlunun ikinci kapısı: önüne ağır, koyu yeşil, yazısız bir kadife perde çekilmiş kemerli bir kapı; perdenin altından ışık sızıyor. Nuri Hoca perdeyi aralıyor, Defne merakla bakıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "İkinci kapı: İsmâiliyye. Cafer Sâdık'tan sonra imâmetin küçük oğlu Musâ Kâzım'ın değil, büyük oğlu İsmail'in ve soyunun hakkı olduğunu söyleyenler."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Yani İsmail b. Cafer, İmâmiyye'nin on iki imamından biri değil; İsmâilîlerin imamı."
+        }
+       ],
+       "kanca": "Perdeli kapı = İSMÂİLİYYE: imâmet Cafer Sâdık'tan sonra büyük oğlu İsmail'e (Musâ Kâzım'a değil). SINAVDA: 'on iki imamdan biri değildir' sorusunun cevabı İsmail b. Cafer es-Sâdık.",
+       "sayfa": "93",
+       "cikmis": [
+        {
+         "konu": "İmâmiyye'nin on iki imamından biri değildir: İsmail b. Cafer es-Sâdık",
+         "sinav": "2021-2022, 2023-2024, 2024-2025 yaz okulları",
+         "sayfa": "93"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u5-s6-p2.webp",
+       "sahne": "Perdenin ardındaki odada dört farklı renkte, yazısız ve boş dört pirinç levha duvarda asılı; her birinin altında farklı bir nesne: bir öğretmen değneği, bir çift dipli sandık, kapalı bir kapı tokmağı ve yan yana dizili yedi küçük bakır kandil. Defne levhaları sayıyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "İsmâiliyye'nin başka adları da var değil mi?"
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Ta'lîmiyye, Bâtıniyye, Melâhide ve Seb'iyye. Ezber için TA-BA-ME-SE."
+        }
+       ],
+       "kanca": "Dört levha = TA-BA-ME-SE: Ta'lîmiyye (değnek: imamın öğretmesi), Bâtıniyye (çift dipli sandık), Melâhide, Seb'iyye (yedi bakır kandil: yediciler).",
+       "sayfa": "93"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u5-s6-p3.webp",
+       "sahne": "Odada ikinci bir ince tül perde ve ardında üç-dört loş, boş minder; minderlerin önünde yanmayan kandiller. En uçta sabah ışığında bir kapı açılmış, ardında Kuzey Afrika usulü beyaz kubbeli, minareli bir şehir siluetini gösteren bir pencere.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Muhammed b. İsmail ilk gizli, yani mestûr imamdır. Ondan sonraki imamlar Ubeydullah el-Mehdî'nin Fâtımî devletini kurduğu 296/908'e kadar gizlendi."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Bu gizlenme dönemine setr denir! Sonra Fâtımîler, Mu'iz zamanında Mısır'ı alıp Kahire'yi kurdu."
+        }
+       ],
+       "kanca": "Tül perde + boş minderler = SETR (gizlenme) dönemi: ilk mestûr imam Muhammed b. İsmail; setr 296/908'de Ubeydullah el-Mehdî'nin Fâtımî devletini kurmasıyla biter. Mu'iz 358/969'da Mısır'ı alır, Kahire başkent olur. SINAVDA: perde, mektûm, bâb, hicâb tuzaktır.",
+       "sayfa": "94",
+       "cikmis": [
+        {
+         "konu": "İsmâiliyye imamlarının 296/908'e kadar süren gizlenme dönemi: setr",
+         "sinav": "2021-2022 güz vizesi, 2022-2023 yaz okulu",
+         "sayfa": "94"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u5-s6-p4.webp",
+       "sahne": "Odadaki bir köşede büyük bir taht değil, boş bir sedir ve üzerinde ikiye bölünmüş kırmızı bir nar; narın bir yarısından taneler bir dağ yoluna, diğerinden denize doğru dökülüyor. Nuri Hoca narın iki yarısını gösteriyor; Defne şaşkın.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Altıncı Fâtımî halifesi Hâkim kendisine ilahlık atfetti; veziri Hamza b. Ali'yle Dürzîlik hareketi doğdu."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Mustansır'dan sonra da büyük bölünme: Nizâr'ı savunanlar Nizâriyye, Müsta'lî'yi savunanlar Müsta'liyye oldu."
+        }
+       ],
+       "kanca": "İkiye bölünmüş nar = Mustansır sonrası en büyük bölünme: NİZÂRİYYE (büyük oğul Nizâr) ve MÜSTA'LİYYE (küçük oğul Ahmed el-Müsta'lî). Ondan önce Hâkim'in ilahlık iddiası + vezir Hamza b. Ali → DÜRZÎLİK (ayrıntısı Ünite 7).",
+       "sayfa": "95",
+       "cikmis": [
+        {
+         "konu": "Fâtımî halifesi Hâkim döneminde onun ilah olduğunu ileri süren fırka: Dürzîlik",
+         "sinav": "2021-2022, 2023-2024, 2025-2026 güz finalleri",
+         "sayfa": "95"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u5-s6-p5.webp",
+       "sahne": "Duvarda bir minyatür: sarp, karlı Elburz dağlarının tepesinde taş bir kale (Alamut), kalenin yolunda sadece taş merdivenler ve bayraksız burçlar; insan yok. Yanında Hint usulü kemerli bir çarşının çinisi. Defne kaleyi, Nuri Hoca çarşıyı gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Nizârîlerin desteğini Hasan Sabbah verdi; 483/1090'da Alamut kalesini aldı. Nizârî imamlarına sonra Ağa Han unvanı verildi."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Müsta'lîler ise Hindistan'da Bohralar adıyla yaşar; başları dâî mutlaktır."
+        }
+       ],
+       "kanca": "Dağdaki kale = NİZÂRÎLER: Hasan Sabbah, Alamut (483/1090); imamlarının unvanı Ağa Han (kitapta 49. imam Kerim, 4. Ağa Han). Hint çarşısı = MÜSTA'LÎLER: Hindistan'da Bohralar, başları dâî mutlak; Dâvudîler ve Süleymânîler diye ikiye ayrılır.",
+       "sayfa": "95-96"
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "İsmâiliyye imamları, Ubeydullah el-Mehdî'nin Fâtımî devletini kurduğu 296/908 tarihine kadar -------, yani gizlenme dönemini devam ettirdiler. Boşluğa hangisi gelir?",
+       "secenekler": [
+        "perde",
+        "mektûm",
+        "bâb",
+        "setr",
+        "hicâb"
+       ],
+       "cevap": 3,
+       "sayfa": "94",
+       "cikmis": "2021-2022 güz vizesi"
+      },
+      {
+       "soru": "Aşağıdakilerden hangisi İmâmiyye Şîasına göre kabul edilen on iki imamdan biri değildir?",
+       "secenekler": [
+        "Ali el-Hâdî en-Nakî",
+        "Hasan el-Askerî",
+        "Mûsâ el-Kâzım",
+        "İsmail b. Cafer es-Sâdık",
+        "Muhammed Cevâd et-Takî"
+       ],
+       "cevap": 3,
+       "sayfa": "93",
+       "cikmis": "2023-2024 yaz okulu"
+      },
+      {
+       "soru": "Fâtımî halifesi Hâkim döneminde onun ilah olduğunu ileri süren aşırı fırka aşağıdakilerden hangisidir?",
+       "secenekler": [
+        "Nemîrîlik",
+        "Hurufîlik",
+        "Dürzîlik",
+        "Kâdıyânîlik",
+        "İsmâilîlik"
+       ],
+       "cevap": 2,
+       "sayfa": "95",
+       "cikmis": "2025-2026 güz finali"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "baslik": "Perdeli Kapı II: Zâhir, bâtın ve yedi devir",
+     "sayfalar": "96-98",
+     "paneller": [
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u5-s7-p1.webp",
+       "sahne": "İsmâiliyye odasında oymalı ceviz bir çift dipli sandık: üst gözünde sıradan pamuklu kumaşlar, Nuri Hoca'nın kaldırdığı gizli alt gözünde ışıl ışıl ipek ve sedef. Defne alt gözü hayretle görüyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "İsmâilî düşüncenin en önemli unsuru zâhir-bâtın ayrımıdır: kutsal kitabın ve şer'î hükümlerin bir dış, bir de iç anlamı vardır."
+        },
+        {
+         "kim": "Defne",
+         "metin": "'Her zâhirin mutlaka bir bâtını vardır.' Bu yüzden onlara Bâtıniyye de denmiş!"
+        }
+       ],
+       "kanca": "Çift dipli sandık = ZÂHİR (üst göz, dış anlam) / BÂTIN (gizli göz, iç anlam): İsmâilî düşüncenin en önemli unsuru. SINAVDA: 'gizlilik döneminde benimsenen görüşler' ve 'imamların masumluğu' değil.",
+       "sayfa": "96",
+       "cikmis": [
+        {
+         "konu": "İsmâilî düşüncenin en önemli unsuru: kutsal kitap ve şer'î hükümlerde zâhir-bâtın ayrımı",
+         "sinav": "2024-2025, 2025-2026, 2026-2027 güz vizeleri",
+         "sayfa": "96"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u5-s7-p2.webp",
+       "sahne": "Sandığın gizli gözünün küçük bir anahtarla açılabildiği görülüyor; anahtar bir hocanın rahlesinin üzerinde duruyor ve rahlenin önünde boş bir talebe minderi var. Defne minderde oturmuş anahtara uzanıyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Gizli göze herkes ulaşabilir mi?"
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Hayır. Zâhir peygambere göre değişir, bâtın hiç değişmez. Bâtın ancak imamın öğretmesiyle, ta'lîmle anlaşılır. Ta'lîmiyye adı buradan."
+        }
+       ],
+       "kanca": "Hocanın anahtarı = TA'LÎM: bâtınî anlamı ancak imam öğretir (Ta'lîmiyye adı). Zâhir her peygamberle değişir, bâtın değişmez. Vahyi alan nâtık (peygamber), bâtını açıklayan vasî (imam).",
+       "sayfa": "96-97"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u5-s7-p3.webp",
+       "sahne": "Odadan yukarı çıkan yedi basamaklı ahşap bir merdiven; ilk altı basamakta altı farklı renkte yanan kandil, yedinci basamak boş ve bir perdeyle örtülü. Nuri Hoca basamakları sayıyor, Defne yedinci basamağa bakıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "İlk İsmâilîlere göre din tarihi yedi devirdir. İlk altı devrin nâtıkları: Âdem, Nuh, İbrahim, Musa, İsa ve Muhammed."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Yedinci ve son devri, Kâim-Mehdî olarak beklenen Muhammed b. İsmail başlatacak. Seb'iyye, yediciler adı da bundan."
+        }
+       ],
+       "kanca": "Yedi basamak = YEDİ DEVİR: altı nâtık (Âdem, Nuh, İbrahim, Musa, İsa, Muhammed) + perdeli yedinci basamak = Kâim-Mehdî Muhammed b. İsmail. Yedili inanç → Seb'iyye adı.",
+       "sayfa": "97"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u5-s7-p4.webp",
+       "sahne": "Odada üç pencereli bir duvar; günün üç ayrı vaktini gösteren üç pencere (öğle, ikindi, akşam) ama yalnızca üç seccade serilmiş. Yanında bir kemerin üstünde boş bir hat levhası çerçevesi. Defne seccadeleri sayıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Müsta'lîler daha mutedildir: dinin esasları velâyet, namaz, zekât, oruç, hac ve cihattır. Velâyet ilk direktir."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Beş vakit namazı üç vakitte birleştirerek kılıyorlar. Mut'a nikâhını da Sünnîler ve Zeydîler gibi kabul etmiyorlar."
+        }
+       ],
+       "kanca": "Üç seccade = Müsta'lîler beş vakti üç vakitte cem eder; esasları velâyet (ilk direk), namaz, zekât, oruç, hac, cihat. Mut'ayı kabul etmezler. Nizârîler ise bâtınî akideyi bütünüyle sürdürür; iman = zamanın imamını bilmek.",
+       "sayfa": "97"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u5-s7-p5.webp",
+       "sahne": "Kervansarayın avlusuna geri dönülmüş; üç kapıdan Yemen kapısı ve perdeli kapı açık, üçüncü kapı (İmâmiyye) ağır bir demir kilitle kapalı, üstünde on iki küçük boş kemer kabartması. Gün batımında Nuri Hoca anahtar destesini cebine koyuyor, Defne kilitli kapıya bakıyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "İki kapıyı gezdik: kılıçlı ve açık imamın Zeydiyye'si, perdeli ve bâtınî İsmâiliyye."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Üçüncü kapının on iki kemeri var. Onu Şiîlik II'de açacağız: İmâmiyye, on iki imam ve gaybet."
+        }
+       ],
+       "kanca": "Avludan özet: Zeydiyye = kılıç, açık imam, dört kandil, Yemen. İsmâiliyye = perde (setr), çift dipli sandık (zâhir-bâtın), yedi basamak (Seb'iyye), ikiye bölünen nar (Nizârî-Müsta'lî). Kilitli on iki kemerli kapı = İmâmiyye (Ünite 6).",
+       "sayfa": "86, 98"
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "İsmâilî düşüncenin en önemli unsuru aşağıdakilerden hangisidir?",
+       "secenekler": [
+        "Gizlilik döneminde benimsenen görüşler",
+        "Kutsal kitap ve şer'î hükümlerin zâhir ve bâtını arasında ayrıma gidilmesi",
+        "İmametin gerekliliği düşüncesi",
+        "Ebû Bekir ve Ömer'in hilafetinin reddedilmesi",
+        "İmamların masum olduğuna inanılması"
+       ],
+       "cevap": 1,
+       "sayfa": "96",
+       "cikmis": "2024-2025, 2025-2026, 2026-2027 güz vizeleri"
+      },
+      {
+       "soru": "İlk İsmâilîlere göre yedinci ve son devri başlatacak olan Kâim-Mehdî kimdir?",
+       "secenekler": [
+        "Cafer Sâdık",
+        "Musâ Kâzım",
+        "Muhammed b. İsmail",
+        "Ubeydullah el-Mehdî",
+        "Hasan Sabbah"
+       ],
+       "cevap": 2,
+       "sayfa": "97"
+      }
+     ]
     }
    ]
   }
