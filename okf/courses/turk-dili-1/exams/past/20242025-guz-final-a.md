@@ -10,7 +10,7 @@ term: guz
 question_count: 60
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T21:52:40Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T22:10:47Z }
 resource: /courses/turk-dili-1/exams/past/20242025-guz-final-a.md
 ---
 
@@ -1031,7 +1031,7 @@ E) Sporu bırakınca bu aralar biraz kilo aldım.
 A) Ana haber sunucusu çok akıcı konuşuyor.
 B) Eylül ayında tatil beldelerindeki otel fiyatlarında düşüş olmuyor mu?
 C) Gençler gösteri yerine show demeyi sanırım daha havalı buluyorlar.
-D) Bu günlerde okuduğum çeviri kitaplarda yazım yanlışlarını çok görüyorum.
+D) Bugünlerde okuduğum çeviri kitaplarda yazım yanlışlarını çok görüyorum.
 E) Misafirlere kahve alıp almayacaklarını sormalısın hemen. *
 
 **Çözüm:** Doğru cevap E) Misafirlere kahve alıp almayacaklarını sormalısın hemen.; konu ünitesi Diller Arası Etkileşim ve Türkçe; ilgili ders bölümleri 7. bölüm.

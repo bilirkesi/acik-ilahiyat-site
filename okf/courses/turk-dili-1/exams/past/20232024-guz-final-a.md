@@ -10,7 +10,7 @@ term: guz
 question_count: 60
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T21:52:40Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T22:10:47Z }
 resource: /courses/turk-dili-1/exams/past/20232024-guz-final-a.md
 ---
 
@@ -375,7 +375,7 @@ E) Bu konuyu hemen ele alıyormuş.
 **Cevap anahtarı:** C) Her zamanki gibi çok iyi konuştu bizimle.
 
 A) İyi insanlar, bizim zor günlerimizde hep yanımızda oldular.
-B) Bu günlerde iyi dostluklar kurmak her zamankinden daha zor.
+B) Bugünlerde iyi dostluklar kurmak her zamankinden daha zor.
 C) Her zamanki gibi çok iyi konuştu bizimle. *
 D) İyi bir öğretmen, öğrencilerine davranışlarıyla da örnek olur.
 E) İyi günler için umudumu hiç yitirmedim.

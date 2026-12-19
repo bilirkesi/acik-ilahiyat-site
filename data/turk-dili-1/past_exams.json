@@ -71,7 +71,7 @@
   "questions": [
    {
     "n": 1,
-    "stem": "\"Dil hem araç, hem malzeme, hem de bu aracı kullanan sistemdir. \" ifade si dilin aşağıdaki özelliklerinden hangisini vurgular?",
+    "stem": "\"Dil hem araç, hem malzeme, hem de bu aracı kullanan sistemdir. \" ifadesi dilin aşağıdaki özelliklerinden hangisini vurgular?",
     "options": [
      {
       "key": "A",
@@ -167,7 +167,7 @@
    },
    {
     "n": 4,
-    "stem": "insanların doğuştan itibaren yakın çevresinden öğrendiği ve geliştirdiği dil ; ------- ise bir dile kaynaklık eden dildir. Yukarıdaki cümle de boş bırakılan yerleri aşağıdakilerden hangisi sırasıyla ve doğru şekilde tamamlar?",
+    "stem": "insanların doğuştan itibaren yakın çevresinden öğrendiği ve geliştirdiği dil ; ------- ise bir dile kaynaklık eden dildir. Yukarıdaki cümlede boş bırakılan yerleri aşağıdakilerden hangisi sırasıyla ve doğru şekilde tamamlar?",
     "options": [
      {
       "key": "A",
@@ -199,7 +199,7 @@
    },
    {
     "n": 5,
-    "stem": "Almanya'da çalışan iki Türk editör kendi aralarında Türkçe konuşurken Alman yöneticileri toplantıya girdiğinde Almanca konuşma ya geçmektedirler. Yukarıda ifade edilen dil davranışı na ne ad verilir?",
+    "stem": "Almanya'da çalışan iki Türk editör kendi aralarında Türkçe konuşurken Alman yöneticileri toplantıya girdiğinde Almanca konuşmaya geçmektedirler. Yukarıda ifade edilen dil davranışı na ne ad verilir?",
     "options": [
      {
       "key": "A",
@@ -519,7 +519,7 @@
    },
    {
     "n": 15,
-    "stem": "Kendi içinde doğu ve batı olmak üzere iki alt gruba ayrıl an Güneybatı (Oğuz) Türkçesi nin doğu (GBd) kolu aşağıdakilerden hangisidir?",
+    "stem": "Kendi içinde doğu ve batı olmak üzere iki alt gruba ayrılan Güneybatı (Oğuz) Türkçesi nin doğu (GBd) kolu aşağıdakilerden hangisidir?",
     "options": [
      {
       "key": "A",
@@ -775,7 +775,7 @@
    },
    {
     "n": 23,
-    "stem": "Beş büyük mesnevî yazan ilk Türk şairi olan -------; ilk şairler tezkiresi Mecalisü’n-Nefayis, Farsça ile Türkçeyi kar şılaştırarak Türkçenin daha üstün bir dil oldu ğu sonucuna ula ştığı Muhakemetü’l-Lügateyn, Türk kültür tarihi açısından çok önemli olan Nesayimü’l-Mahabbe, dört adet divân ve Türk edebiyat ının ilk biyografi örneklerinin yazarıdır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+    "stem": "Beş büyük mesnevî yazan ilk Türk şairi olan -------; ilk şairler tezkiresi Mecalisü’n-Nefayis, Farsça ile Türkçeyi kar şılaştırarak Türkçenin daha üstün bir dil olduğu sonucuna ula ştığı Muhakemetü’l-Lügateyn, Türk kültür tarihi açısından çok önemli olan Nesayimü’l-Mahabbe, dört adet divân ve Türk edebiyat ının ilk biyografi örneklerinin yazarıdır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
     "options": [
      {
       "key": "A",
@@ -1195,7 +1195,7 @@
     "options": [
      {
       "key": "A",
-      "text": "Harf ve ses her durumda aynı kavram ı ifade etmektedir.",
+      "text": "Harf ve ses her durumda aynı kavramı ifade etmektedir.",
       "isCorrect": false
      },
      {
@@ -1451,12 +1451,12 @@
     "options": [
      {
       "key": "A",
-      "text": "Ünlü daralması - Ü nlü düşmesi - Ü nlü birleşmesi",
+      "text": "Ünlü daralması - Ünlü düşmesi - Ünlü birleşmesi",
       "isCorrect": false
      },
      {
       "key": "B",
-      "text": "Ünlü düşmesi - Ü nlü daralması - Ü nlü türemesi",
+      "text": "Ünlü düşmesi - Ünlü daralması - Ünlü türemesi",
       "isCorrect": true
      },
      {
@@ -2063,7 +2063,7 @@
   "questions": [
    {
     "n": 1,
-    "stem": "Almanya'da çalışan iki Türk editör kendi aralarında Türkçe konuşurken Alman yöneticileri toplantıya girdiğinde Almanca konuşma ya geçmektedirler. Yukarıda ifade edilen dil davranışı na ne ad verilir?",
+    "stem": "Almanya'da çalışan iki Türk editör kendi aralarında Türkçe konuşurken Alman yöneticileri toplantıya girdiğinde Almanca konuşmaya geçmektedirler. Yukarıda ifade edilen dil davranışı na ne ad verilir?",
     "options": [
      {
       "key": "A",
@@ -2159,7 +2159,7 @@
    },
    {
     "n": 4,
-    "stem": "insanların doğuştan itibaren yakın çevresinden öğrendiği ve geliştirdiği dil ; ------- ise bir dile kaynaklık eden dildir. Yukarıdaki cümle de boş bırakılan yerleri aşağıdakilerden hangisi sırasıyla ve doğru şekilde tamamlar?",
+    "stem": "insanların doğuştan itibaren yakın çevresinden öğrendiği ve geliştirdiği dil ; ------- ise bir dile kaynaklık eden dildir. Yukarıdaki cümlede boş bırakılan yerleri aşağıdakilerden hangisi sırasıyla ve doğru şekilde tamamlar?",
     "options": [
      {
       "key": "A",
@@ -2319,7 +2319,7 @@
    },
    {
     "n": 9,
-    "stem": "Kendi içinde doğu ve batı olmak üzere iki alt gruba ayrıl an Güneybatı (Oğuz) Türkçesi nin doğu (GBd) kolu aşağıdakilerden hangisidir?",
+    "stem": "Kendi içinde doğu ve batı olmak üzere iki alt gruba ayrılan Güneybatı (Oğuz) Türkçesi nin doğu (GBd) kolu aşağıdakilerden hangisidir?",
     "options": [
      {
       "key": "A",
@@ -2415,7 +2415,7 @@
    },
    {
     "n": 12,
-    "stem": "\"Dil hem araç, hem malzeme, hem de bu aracı kullanan sistemdir. \" ifade si dilin aşağıdaki özelliklerinden hangisini vurgular?",
+    "stem": "\"Dil hem araç, hem malzeme, hem de bu aracı kullanan sistemdir. \" ifadesi dilin aşağıdaki özelliklerinden hangisini vurgular?",
     "options": [
      {
       "key": "A",
@@ -2671,7 +2671,7 @@
    },
    {
     "n": 20,
-    "stem": "Beş büyük mesnevî yazan ilk Türk şairi olan -------; ilk şairler tezkiresi Mecalisü’n-Nefayis, Farsça ile Türkçeyi kar şılaştırarak Türkçenin daha üstün bir dil oldu ğu sonucuna ula ştığı Muhakemetü’l-Lügateyn, Türk kültür tarihi açısından çok önemli olan Nesayimü’l-Mahabbe, dört adet divân ve Türk edebiyat ının ilk biyografi örneklerinin yazarıdır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+    "stem": "Beş büyük mesnevî yazan ilk Türk şairi olan -------; ilk şairler tezkiresi Mecalisü’n-Nefayis, Farsça ile Türkçeyi kar şılaştırarak Türkçenin daha üstün bir dil olduğu sonucuna ula ştığı Muhakemetü’l-Lügateyn, Türk kültür tarihi açısından çok önemli olan Nesayimü’l-Mahabbe, dört adet divân ve Türk edebiyat ının ilk biyografi örneklerinin yazarıdır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
     "options": [
      {
       "key": "A",
@@ -3251,7 +3251,7 @@
     "options": [
      {
       "key": "A",
-      "text": "Harf ve ses her durumda aynı kavram ı ifade etmektedir.",
+      "text": "Harf ve ses her durumda aynı kavramı ifade etmektedir.",
       "isCorrect": false
      },
      {
@@ -3379,12 +3379,12 @@
     "options": [
      {
       "key": "A",
-      "text": "Ünlü düşmesi - Ü nlü daralması - Ü nlü türemesi",
+      "text": "Ünlü düşmesi - Ünlü daralması - Ünlü türemesi",
       "isCorrect": true
      },
      {
       "key": "B",
-      "text": "Ünlü daralması - Ü nlü düşmesi - Ü nlü birleşmesi",
+      "text": "Ünlü daralması - Ünlü düşmesi - Ünlü birleşmesi",
       "isCorrect": false
      },
      {
@@ -4055,7 +4055,7 @@
   "questions": [
    {
     "n": 1,
-    "stem": "Almanya'da çalışan iki Türk editör kendi aralarında Türkçe konuşurken Alman yöneticileri toplantıya girdiğinde Almanca konuşma ya geçmektedirler. Yukarıda ifade edilen dil davranışı na ne ad verilir?",
+    "stem": "Almanya'da çalışan iki Türk editör kendi aralarında Türkçe konuşurken Alman yöneticileri toplantıya girdiğinde Almanca konuşmaya geçmektedirler. Yukarıda ifade edilen dil davranışı na ne ad verilir?",
     "options": [
      {
       "key": "A",
@@ -4119,7 +4119,7 @@
    },
    {
     "n": 3,
-    "stem": "\"Dil hem araç, hem malzeme, hem de bu aracı kullanan sistemdir. \" ifade si dilin aşağıdaki özelliklerinden hangisini vurgular?",
+    "stem": "\"Dil hem araç, hem malzeme, hem de bu aracı kullanan sistemdir. \" ifadesi dilin aşağıdaki özelliklerinden hangisini vurgular?",
     "options": [
      {
       "key": "A",
@@ -4343,7 +4343,7 @@
    },
    {
     "n": 10,
-    "stem": "Kendi içinde doğu ve batı olmak üzere iki alt gruba ayrıl an Güneybatı (Oğuz) Türkçesi nin doğu (GBd) kolu aşağıdakilerden hangisidir?",
+    "stem": "Kendi içinde doğu ve batı olmak üzere iki alt gruba ayrılan Güneybatı (Oğuz) Türkçesi nin doğu (GBd) kolu aşağıdakilerden hangisidir?",
     "options": [
      {
       "key": "A",
@@ -4471,7 +4471,7 @@
    },
    {
     "n": 14,
-    "stem": "insanların doğuştan itibaren yakın çevresinden öğrendiği ve geliştirdiği dil ; ------- ise bir dile kaynaklık eden dildir. Yukarıdaki cümle de boş bırakılan yerleri aşağıdakilerden hangisi sırasıyla ve doğru şekilde tamamlar?",
+    "stem": "insanların doğuştan itibaren yakın çevresinden öğrendiği ve geliştirdiği dil ; ------- ise bir dile kaynaklık eden dildir. Yukarıdaki cümlede boş bırakılan yerleri aşağıdakilerden hangisi sırasıyla ve doğru şekilde tamamlar?",
     "options": [
      {
       "key": "A",
@@ -4599,7 +4599,7 @@
    },
    {
     "n": 18,
-    "stem": "Beş büyük mesnevî yazan ilk Türk şairi olan -------; ilk şairler tezkiresi Mecalisü’n-Nefayis, Farsça ile Türkçeyi kar şılaştırarak Türkçenin daha üstün bir dil oldu ğu sonucuna ula ştığı Muhakemetü’l-Lügateyn, Türk kültür tarihi açısından çok önemli olan Nesayimü’l-Mahabbe, dört adet divân ve Türk edebiyat ının ilk biyografi örneklerinin yazarıdır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+    "stem": "Beş büyük mesnevî yazan ilk Türk şairi olan -------; ilk şairler tezkiresi Mecalisü’n-Nefayis, Farsça ile Türkçeyi kar şılaştırarak Türkçenin daha üstün bir dil olduğu sonucuna ula ştığı Muhakemetü’l-Lügateyn, Türk kültür tarihi açısından çok önemli olan Nesayimü’l-Mahabbe, dört adet divân ve Türk edebiyat ının ilk biyografi örneklerinin yazarıdır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
     "options": [
      {
       "key": "A",
@@ -5024,12 +5024,12 @@
      },
      {
       "key": "B",
-      "text": "Ünlü daralması - Ü nlü düşmesi - Ü nlü birleşmesi",
+      "text": "Ünlü daralması - Ünlü düşmesi - Ünlü birleşmesi",
       "isCorrect": false
      },
      {
       "key": "C",
-      "text": "Ünlü düşmesi - Ü nlü daralması - Ü nlü türemesi",
+      "text": "Ünlü düşmesi - Ünlü daralması - Ünlü türemesi",
       "isCorrect": true
      },
      {
@@ -5051,7 +5051,7 @@
     "options": [
      {
       "key": "A",
-      "text": "Harf ve ses her durumda aynı kavram ı ifade etmektedir.",
+      "text": "Harf ve ses her durumda aynı kavramı ifade etmektedir.",
       "isCorrect": false
      },
      {
@@ -6047,7 +6047,7 @@
   "questions": [
    {
     "n": 1,
-    "stem": "\"Dil hem araç, hem malzeme, hem de bu aracı kullanan sistemdir. \" ifade si dilin aşağıdaki özelliklerinden hangisini vurgular?",
+    "stem": "\"Dil hem araç, hem malzeme, hem de bu aracı kullanan sistemdir. \" ifadesi dilin aşağıdaki özelliklerinden hangisini vurgular?",
     "options": [
      {
       "key": "A",
@@ -6079,7 +6079,7 @@
    },
    {
     "n": 2,
-    "stem": "Almanya'da çalışan iki Türk editör kendi aralarında Türkçe konuşurken Alman yöneticileri toplantıya girdiğinde Almanca konuşma ya geçmektedirler. Yukarıda ifade edilen dil davranışı na ne ad verilir?",
+    "stem": "Almanya'da çalışan iki Türk editör kendi aralarında Türkçe konuşurken Alman yöneticileri toplantıya girdiğinde Almanca konuşmaya geçmektedirler. Yukarıda ifade edilen dil davranışı na ne ad verilir?",
     "options": [
      {
       "key": "A",
@@ -6175,7 +6175,7 @@
    },
    {
     "n": 5,
-    "stem": "Kendi içinde doğu ve batı olmak üzere iki alt gruba ayrıl an Güneybatı (Oğuz) Türkçesi nin doğu (GBd) kolu aşağıdakilerden hangisidir?",
+    "stem": "Kendi içinde doğu ve batı olmak üzere iki alt gruba ayrılan Güneybatı (Oğuz) Türkçesi nin doğu (GBd) kolu aşağıdakilerden hangisidir?",
     "options": [
      {
       "key": "A",
@@ -6495,7 +6495,7 @@
    },
    {
     "n": 15,
-    "stem": "insanların doğuştan itibaren yakın çevresinden öğrendiği ve geliştirdiği dil ; ------- ise bir dile kaynaklık eden dildir. Yukarıdaki cümle de boş bırakılan yerleri aşağıdakilerden hangisi sırasıyla ve doğru şekilde tamamlar?",
+    "stem": "insanların doğuştan itibaren yakın çevresinden öğrendiği ve geliştirdiği dil ; ------- ise bir dile kaynaklık eden dildir. Yukarıdaki cümlede boş bırakılan yerleri aşağıdakilerden hangisi sırasıyla ve doğru şekilde tamamlar?",
     "options": [
      {
       "key": "A",
@@ -6687,7 +6687,7 @@
    },
    {
     "n": 21,
-    "stem": "Beş büyük mesnevî yazan ilk Türk şairi olan -------; ilk şairler tezkiresi Mecalisü’n-Nefayis, Farsça ile Türkçeyi kar şılaştırarak Türkçenin daha üstün bir dil oldu ğu sonucuna ula ştığı Muhakemetü’l-Lügateyn, Türk kültür tarihi açısından çok önemli olan Nesayimü’l-Mahabbe, dört adet divân ve Türk edebiyat ının ilk biyografi örneklerinin yazarıdır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+    "stem": "Beş büyük mesnevî yazan ilk Türk şairi olan -------; ilk şairler tezkiresi Mecalisü’n-Nefayis, Farsça ile Türkçeyi kar şılaştırarak Türkçenin daha üstün bir dil olduğu sonucuna ula ştığı Muhakemetü’l-Lügateyn, Türk kültür tarihi açısından çok önemli olan Nesayimü’l-Mahabbe, dört adet divân ve Türk edebiyat ının ilk biyografi örneklerinin yazarıdır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
     "options": [
      {
       "key": "A",
@@ -7011,12 +7011,12 @@
     "options": [
      {
       "key": "A",
-      "text": "Ünlü düşmesi - Ü nlü daralması - Ü nlü türemesi",
+      "text": "Ünlü düşmesi - Ünlü daralması - Ünlü türemesi",
       "isCorrect": true
      },
      {
       "key": "B",
-      "text": "Ünlü daralması - Ü nlü düşmesi - Ü nlü birleşmesi",
+      "text": "Ünlü daralması - Ünlü düşmesi - Ünlü birleşmesi",
       "isCorrect": false
      },
      {
@@ -7107,7 +7107,7 @@
     "options": [
      {
       "key": "A",
-      "text": "Harf ve ses her durumda aynı kavram ı ifade etmektedir.",
+      "text": "Harf ve ses her durumda aynı kavramı ifade etmektedir.",
       "isCorrect": false
      },
      {
@@ -8063,7 +8063,7 @@
    },
    {
     "n": 3,
-    "stem": "Tanzimat döneminde Şemsettin Sami tarafından hazırlanan ve Türkçenin son yıllara kadar ki en iyi sözlüklerinden biri kabul edilen eser a şağıdakilerden hangisidir?",
+    "stem": "Tanzimat döneminde Şemsettin Sami tarafından hazırlanan ve Türkçenin son yıllara kadarki en iyi sözlüklerinden biri kabul edilen eser aşağıdakilerden hangisidir?",
     "options": [
      {
       "key": "A",
@@ -8506,7 +8506,7 @@
    },
    {
     "n": 17,
-    "stem": "Bir toplumun söz varlığın a bakılarak aşağıdaki bilgilerden hangisine varılamaz?",
+    "stem": "Bir toplumun söz varlığına bakılarak aşağıdaki bilgilerden hangisine varılamaz?",
     "options": [
      {
       "key": "A",
@@ -8602,7 +8602,7 @@
    },
    {
     "n": 20,
-    "stem": "Türkçede sözcüklerin cinsiyeti bulunmamasına karşın Arapçadan Osmanlı Türkçesine geçen sözcüklerde erillik ve dişilliklerin korun duğu, tamlamaların da sözcüklerin cinsiyeti gözetilerek yapıldığı görülmektedir. Aşağıdakilerden hangisi yukarıda verilen etkilenmeye bir örnektir?",
+    "stem": "Türkçede sözcüklerin cinsiyeti bulunmamasına karşın Arapçadan Osmanlı Türkçesine geçen sözcüklerde erillik ve dişilliklerin korun duğu, tamlamalarında sözcüklerin cinsiyeti gözetilerek yapıldığı görülmektedir. Aşağıdakilerden hangisi yukarıda verilen etkilenmeye bir örnektir?",
     "options": [
      {
       "key": "A",
@@ -8762,7 +8762,7 @@
    },
    {
     "n": 4,
-    "stem": "Tanzimat döneminde Şemsettin Sami tarafından hazırlanan ve Türkçenin son yıllara kadar ki en iyi sözlüklerinden biri kabul edilen eser a şağıdakilerden hangisidir?",
+    "stem": "Tanzimat döneminde Şemsettin Sami tarafından hazırlanan ve Türkçenin son yıllara kadarki en iyi sözlüklerinden biri kabul edilen eser aşağıdakilerden hangisidir?",
     "options": [
      {
       "key": "A",
@@ -9205,7 +9205,7 @@
    },
    {
     "n": 18,
-    "stem": "Türkçede sözcüklerin cinsiyeti bulunmamasına karşın Arapçadan Osmanlı Türkçesine geçen sözcüklerde erillik ve dişilliklerin korun duğu, tamlamaların da sözcüklerin cinsiyeti gözetilerek yapıldığı görülmektedir. Aşağıdakilerden hangisi yukarıda verilen etkilenmeye bir örnektir?",
+    "stem": "Türkçede sözcüklerin cinsiyeti bulunmamasına karşın Arapçadan Osmanlı Türkçesine geçen sözcüklerde erillik ve dişilliklerin korun duğu, tamlamalarında sözcüklerin cinsiyeti gözetilerek yapıldığı görülmektedir. Aşağıdakilerden hangisi yukarıda verilen etkilenmeye bir örnektir?",
     "options": [
      {
       "key": "A",
@@ -9237,7 +9237,7 @@
    },
    {
     "n": 19,
-    "stem": "Bir toplumun söz varlığın a bakılarak aşağıdaki bilgilerden hangisine varılamaz?",
+    "stem": "Bir toplumun söz varlığına bakılarak aşağıdaki bilgilerden hangisine varılamaz?",
     "options": [
      {
       "key": "A",
@@ -9397,7 +9397,7 @@
    },
    {
     "n": 3,
-    "stem": "Tanzimat döneminde Şemsettin Sami tarafından hazırlanan ve Türkçenin son yıllara kadar ki en iyi sözlüklerinden biri kabul edilen eser a şağıdakilerden hangisidir?",
+    "stem": "Tanzimat döneminde Şemsettin Sami tarafından hazırlanan ve Türkçenin son yıllara kadarki en iyi sözlüklerinden biri kabul edilen eser aşağıdakilerden hangisidir?",
     "options": [
      {
       "key": "A",
@@ -9840,7 +9840,7 @@
    },
    {
     "n": 17,
-    "stem": "Bir toplumun söz varlığın a bakılarak aşağıdaki bilgilerden hangisine varılamaz?",
+    "stem": "Bir toplumun söz varlığına bakılarak aşağıdaki bilgilerden hangisine varılamaz?",
     "options": [
      {
       "key": "A",
@@ -9936,7 +9936,7 @@
    },
    {
     "n": 20,
-    "stem": "Türkçede sözcüklerin cinsiyeti bulunmamasına karşın Arapçadan Osmanlı Türkçesine geçen sözcüklerde erillik ve dişilliklerin korun duğu, tamlamaların da sözcüklerin cinsiyeti gözetilerek yapıldığı görülmektedir. Aşağıdakilerden hangisi yukarıda verilen etkilenmeye bir örnektir?",
+    "stem": "Türkçede sözcüklerin cinsiyeti bulunmamasına karşın Arapçadan Osmanlı Türkçesine geçen sözcüklerde erillik ve dişilliklerin korun duğu, tamlamalarında sözcüklerin cinsiyeti gözetilerek yapıldığı görülmektedir. Aşağıdakilerden hangisi yukarıda verilen etkilenmeye bir örnektir?",
     "options": [
      {
       "key": "A",
@@ -10000,7 +10000,7 @@
   "questions": [
    {
     "n": 1,
-    "stem": "Tanzimat döneminde Şemsettin Sami tarafından hazırlanan ve Türkçenin son yıllara kadar ki en iyi sözlüklerinden biri kabul edilen eser a şağıdakilerden hangisidir?",
+    "stem": "Tanzimat döneminde Şemsettin Sami tarafından hazırlanan ve Türkçenin son yıllara kadarki en iyi sözlüklerinden biri kabul edilen eser aşağıdakilerden hangisidir?",
     "options": [
      {
       "key": "A",
@@ -10539,7 +10539,7 @@
    },
    {
     "n": 18,
-    "stem": "Bir toplumun söz varlığın a bakılarak aşağıdaki bilgilerden hangisine varılamaz?",
+    "stem": "Bir toplumun söz varlığına bakılarak aşağıdaki bilgilerden hangisine varılamaz?",
     "options": [
      {
       "key": "A",
@@ -10571,7 +10571,7 @@
    },
    {
     "n": 19,
-    "stem": "Türkçede sözcüklerin cinsiyeti bulunmamasına karşın Arapçadan Osmanlı Türkçesine geçen sözcüklerde erillik ve dişilliklerin korun duğu, tamlamaların da sözcüklerin cinsiyeti gözetilerek yapıldığı görülmektedir. Aşağıdakilerden hangisi yukarıda verilen etkilenmeye bir örnektir?",
+    "stem": "Türkçede sözcüklerin cinsiyeti bulunmamasına karşın Arapçadan Osmanlı Türkçesine geçen sözcüklerde erillik ve dişilliklerin korun duğu, tamlamalarında sözcüklerin cinsiyeti gözetilerek yapıldığı görülmektedir. Aşağıdakilerden hangisi yukarıda verilen etkilenmeye bir örnektir?",
     "options": [
      {
       "key": "A",
@@ -23122,7 +23122,7 @@
      },
      {
       "key": "D",
-      "text": "Bu günlerde okuduğum çeviri kitaplarda yazım yanlışlarını çok görüyorum.",
+      "text": "Bugünlerde okuduğum çeviri kitaplarda yazım yanlışlarını çok görüyorum.",
       "isCorrect": false
      },
      {
@@ -26491,7 +26491,7 @@
      },
      {
       "key": "B",
-      "text": "Bu günlerde iyi dostluklar kurmak her zamankinden daha zor.",
+      "text": "Bugünlerde iyi dostluklar kurmak her zamankinden daha zor.",
       "isCorrect": false
      },
      {
@@ -31717,7 +31717,7 @@
    },
    {
     "n": 43,
-    "stem": "Aşağıdaki cümlelerin hangisinde ö gelere ayırmada bir yanlışlık yapılmıştır?",
+    "stem": "Aşağıdaki cümlelerin hangisinde ögelere ayırmada bir yanlışlık yapılmıştır?",
     "options": [
      {
       "key": "A",
@@ -33709,7 +33709,7 @@
    },
    {
     "n": 43,
-    "stem": "Aşağıdaki cümlelerin hangisinde ö gelere ayırmada bir yanlışlık yapılmıştır?",
+    "stem": "Aşağıdaki cümlelerin hangisinde ögelere ayırmada bir yanlışlık yapılmıştır?",
     "options": [
      {
       "key": "A",
@@ -35546,7 +35546,7 @@
     "options": [
      {
       "key": "A",
-      "text": "Bu günlerde iyi dostluklar kurmak her zamankinden daha zor.",
+      "text": "Bugünlerde iyi dostluklar kurmak her zamankinden daha zor.",
       "isCorrect": false
      },
      {
@@ -37092,7 +37092,7 @@
     "options": [
      {
       "key": "A",
-      "text": "Bu günlerde iyi dostluklar kurmak her zamankinden daha zor.",
+      "text": "Bugünlerde iyi dostluklar kurmak her zamankinden daha zor.",
       "isCorrect": false
      },
      {
@@ -37682,7 +37682,7 @@
      },
      {
       "key": "C",
-      "text": "Atasözleri ağızdan ağ ıza nakledil diğinden kalıplaşırlar.",
+      "text": "Atasözleri ağızdan ağıza nakledildiğinden kalıplaşırlar.",
       "isCorrect": false
      },
      {
@@ -41243,7 +41243,7 @@
    },
    {
     "n": 64,
-    "stem": "ova sözcü ğü ile doğadaki ova arasında bir ilişki yoktur. Bu durumun bütün dillerde aynı olması dilin aşağıdaki özelliklerinden hangisi ile ilişkilidir?",
+    "stem": "ova sözcüğü ile doğadaki ova arasında bir ilişki yoktur. Bu durumun bütün dillerde aynı olması dilin aşağıdaki özelliklerinden hangisi ile ilişkilidir?",
     "options": [
      {
       "key": "A",
@@ -41375,7 +41375,7 @@
     "options": [
      {
       "key": "A",
-      "text": "Yabancı kelimeleri T ürkçedeki s öylenişiyle yazmak",
+      "text": "Yabancı kelimeleri Türkçedeki söylenişiyle yazmak",
       "isCorrect": false
      },
      {
@@ -41390,7 +41390,7 @@
      },
      {
       "key": "D",
-      "text": "Arapça ve Fars ça gramer kurallarını kullanmak",
+      "text": "Arapça ve Farsça gramer kurallarını kullanmak",
       "isCorrect": true
      },
      {
@@ -43813,7 +43813,7 @@
    },
    {
     "n": 64,
-    "stem": "ova sözcü ğü ile doğadaki ova arasında bir ilişki yoktur. Bu durumun bütün dillerde aynı olması dilin aşağıdaki özelliklerinden hangisi ile ilişkilidir?",
+    "stem": "ova sözcüğü ile doğadaki ova arasında bir ilişki yoktur. Bu durumun bütün dillerde aynı olması dilin aşağıdaki özelliklerinden hangisi ile ilişkilidir?",
     "options": [
      {
       "key": "A",
@@ -43945,7 +43945,7 @@
     "options": [
      {
       "key": "A",
-      "text": "Yabancı kelimeleri T ürkçedeki s öylenişiyle yazmak",
+      "text": "Yabancı kelimeleri Türkçedeki söylenişiyle yazmak",
       "isCorrect": false
      },
      {
@@ -43960,7 +43960,7 @@
      },
      {
       "key": "D",
-      "text": "Arapça ve Fars ça gramer kurallarını kullanmak",
+      "text": "Arapça ve Farsça gramer kurallarını kullanmak",
       "isCorrect": true
      },
      {
@@ -44614,7 +44614,7 @@
    },
    {
     "n": 8,
-    "stem": "Aşağıdakilerden hangisi Türkçe üzerinde İngilizcenin etkisi nin art masına neden olan temel olaylardan biridir?",
+    "stem": "Aşağıdakilerden hangisi Türkçe üzerinde İngilizcenin etkisi nin artmasına neden olan temel olaylardan biridir?",
     "options": [
      {
       "key": "A",
@@ -44623,7 +44623,7 @@
      },
      {
       "key": "B",
-      "text": "Tanzimat Fermanı ile birlikte Batı’ya yöneli ş",
+      "text": "Tanzimat Fermanı ile birlikte Batı’ya yöneliş",
       "isCorrect": false
      },
      {

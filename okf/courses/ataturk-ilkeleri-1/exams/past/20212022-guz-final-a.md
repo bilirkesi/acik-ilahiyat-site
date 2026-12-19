@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T21:52:40Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T22:10:47Z }
 resource: /courses/ataturk-ilkeleri-1/exams/past/20212022-guz-final-a.md
 ---
 
@@ -144,7 +144,7 @@ E) Onuncu yıl törenlerinde
 
 **Çözüm:** Doğru cevap B) Türkiye (İzmir) İktisat Kongresi’nde; konu ünitesi Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler; ilgili ders bölümleri 5. bölüm.
 
-## 8. İtilaf Devletleri Lozan Konferansı'na TBMM Hükümeti'nin yanında İstanbul Hükümeti'ni de çağ ırmakla aşağıdakilerden hangisi ni amaçlamıştır?
+## 8. İtilaf Devletleri Lozan Konferansı'na TBMM Hükümeti'nin yanında İstanbul Hükümeti'ni de çağ ırmakla aşağıdakilerden hangisini amaçlamıştır?
 
 *Ünite:* Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi
 
@@ -155,7 +155,7 @@ E) Onuncu yıl törenlerinde
 **Cevap anahtarı:** E) Türk milleti arasında ikilik yaratmak ve Milli Mücadeleyi akamete uğratmak
 
 A) İstanbul Hükümeti ile TBMM Hükümeti arasındaki anlaşmazlıkları çözmek
-B) İstanbul Hükümeti 'nin TBMM Hükümeti 'ni tanımasını sağlamak
+B) İstanbul Hükümeti'nin TBMM Hükümeti'ni tanımasını sağlamak
 C) TBMM Hükümeti'nin Avrupa'ya tanıtılmasını sağlamak
 D) İki hükümetin de güvenini kazanmak
 E) Türk milleti arasında ikilik yaratmak ve Milli Mücadeleyi akamete uğratmak *
@@ -198,7 +198,7 @@ E) halifelik
 
 **Çözüm:** Doğru cevap C) saltanat; konu ünitesi Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi; ilgili ders bölümleri 6. bölüm.
 
-## 11. Doğu Cephesi'nde Ermenilere karşı verilen silahlı mücadel enin başındaki komutan aşağıdakilerden hangisidir?
+## 11. Doğu Cephesi'nde Ermenilere karşı verilen silahlı mücadelenin başındaki komutan aşağıdakilerden hangisidir?
 
 *Ünite:* Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler
 
@@ -288,7 +288,7 @@ E) Egemenliğin kayıtsız şartsız ulusa ait olması
 
 **Çözüm:** Doğru cevap D) Aşar vergisinin olduğu gibi korunup devletin gelirinin artırılması; konu ünitesi Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler; ilgili ders bölümleri 5. bölüm.
 
-## 16. Mustafa Kemal Paşa'nın 1 Nisan 1923 tarihinde TBMM'de seçim kararı al ındıktan sonra 8 Nisan'da Müdafaa-i Hukuk Grubu'na açıkladığı ilkelere ne ad verilir?
+## 16. Mustafa Kemal Paşa'nın 1 Nisan 1923 tarihinde TBMM'de seçim kararı alındıktan sonra 8 Nisan'da Müdafaa-i Hukuk Grubu'na açıkladığı ilkelere ne ad verilir?
 
 *Ünite:* Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri
 

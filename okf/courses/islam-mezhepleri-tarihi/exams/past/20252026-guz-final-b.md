@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T21:52:40Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T22:10:47Z }
 resource: /courses/islam-mezhepleri-tarihi/exams/past/20252026-guz-final-b.md
 ---
 
@@ -272,15 +272,15 @@ E) İki evli çiftin arasında yol kardeşliği kurulması
 
 *Anahtar kelimeler:* Yahudilikteki
 
-**Cevap anahtarı:** A) Dâvûd soyundan olaca k, İsrâiloğullarını esaretten ve sürgünden kurtarıp “vaat edilmiş topraklara” kavuşturacaktır.
+**Cevap anahtarı:** A) Dâvûd soyundan olacak, İsrâiloğullarını esaretten ve sürgünden kurtarıp “vaat edilmiş topraklara” kavuşturacaktır.
 
-A) Dâvûd soyundan olaca k, İsrâiloğullarını esaretten ve sürgünden kurtarıp “vaat edilmiş topraklara” kavuşturacaktır. *
+A) Dâvûd soyundan olacak, İsrâiloğullarını esaretten ve sürgünden kurtarıp “vaat edilmiş topraklara” kavuşturacaktır. *
 B) On ikinci imam tekrar yeryüzüne dönerek adaleti tesis edecektir.
 C) İsa kıyametten önce yeniden yeryüzüne inecek ve insanlığı kurtaracaktır.
 D) Peygamber neslinden Muhammed b. Abdullah mesih olarak gelecektir.
 E) Tanrı insan suretinde dünyaya gelecektir.
 
-**Çözüm:** Doğru cevap A) Dâvûd soyundan olaca k, İsrâiloğullarını esaretten ve sürgünden kurtarıp “vaat edilmiş topraklara” kavuşturacaktır.; konu ünitesi Yönetim, İman-Küfür ve Kader Meseleleri Etrafında Oluşan İlk Mezhepler; ilgili ders bölümleri 3. bölüm, 4. bölüm.
+**Çözüm:** Doğru cevap A) Dâvûd soyundan olacak, İsrâiloğullarını esaretten ve sürgünden kurtarıp “vaat edilmiş topraklara” kavuşturacaktır.; konu ünitesi Yönetim, İman-Küfür ve Kader Meseleleri Etrafında Oluşan İlk Mezhepler; ilgili ders bölümleri 3. bölüm, 4. bölüm.
 
 ## 16. Şiilik ve Sünniliğin mehdi konusundaki temel ayrılık noktası aşağıdakilerden hangisidir?
 

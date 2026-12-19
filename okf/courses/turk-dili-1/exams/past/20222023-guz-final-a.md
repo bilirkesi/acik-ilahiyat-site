@@ -10,7 +10,7 @@ term: guz
 question_count: 60
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T21:52:40Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T22:10:47Z }
 resource: /courses/turk-dili-1/exams/past/20222023-guz-final-a.md
 ---
 
@@ -722,7 +722,7 @@ E) Ünsüz Benzeşmesi
 
 **Çözüm:** Doğru cevap B) Ünsüz İkizleşmesi; konu ünitesi Ses Bilgisi; ilgili ders bölümleri 3. bölüm.
 
-## 43. Aşağıdaki cümlelerin hangisinde ö gelere ayırmada bir yanlışlık yapılmıştır?
+## 43. Aşağıdaki cümlelerin hangisinde ögelere ayırmada bir yanlışlık yapılmıştır?
 
 *Ünite:* Cümle Bilgisi
 
