@@ -2,7 +2,7 @@
 # Colab hücresinde çalıştır: os.environ["CZ_PROJECT"] = "<faturalı, Vertex AI açık proje>" (yoksa gcloud projesi),
 # os.environ["CZ_SLUG"] = "<ders>" (varsayılan ataturk-ilkeleri-1), isteğe bağlı os.environ["CZ_UNIT"] = "<ünite>".
 # Her balon tek sesli ayrı istekle okunur: çok konuşmacılı istek Nuri'yi de kadın sesiyle okuyordu (PR #86).
-# Çıktı: Drive klasörü acik-ilahiyat-cizgi-ses (u<ünite>-s<şerit>.mp3 + ses.json) -> scripts/cizgi_ses_ekle.py
+# Çıktı: Drive klasörü acik-ilahiyat-cizgi-ses-<ders> (CZ_FOLDER ile değişir; u<ünite>-s<şerit>.mp3 + ses.json) -> scripts/cizgi_ses_ekle.py
 # Kota/kesinti ile yarım kalan koşuda aynı hücre tekrar çalıştırılır: Drive'da ses.json'u olan şerit üretilmez,
 # böylece kota yeniden s1/s2'ye harcanmaz (her koşu öncesi Drive'daki ses.json ve atlanan MP3'ler inilir).
 import json, os, re, subprocess, sys, time, urllib.request, wave
@@ -26,9 +26,11 @@ os.makedirs(OUT, exist_ok=True)
 from googleapiclient.discovery import build as gbuild
 from googleapiclient.http import MediaFileUpload
 gd = gbuild("drive", "v3")
-q = "name='acik-ilahiyat-cizgi-ses' and mimeType='application/vnd.google-apps.folder' and trashed=false"
+# Ders başına ayrı klasör: ortak klasörde başka dersin aynı ünite numaralı ses.json'u yeni şeritleri "zaten var" diye atlatıyordu.
+FNAME = os.environ.get("CZ_FOLDER") or f"acik-ilahiyat-cizgi-ses-{SLUG}"
+q = f"name='{FNAME}' and mimeType='application/vnd.google-apps.folder' and trashed=false"
 fl = gd.files().list(q=q, fields="files(id)").execute()["files"]
-FOLDER = fl[0]["id"] if fl else gd.files().create(body={"name": "acik-ilahiyat-cizgi-ses", "mimeType": "application/vnd.google-apps.folder"}, fields="id").execute()["id"]
+FOLDER = fl[0]["id"] if fl else gd.files().create(body={"name": FNAME, "mimeType": "application/vnd.google-apps.folder"}, fields="id").execute()["id"]
 def dl(name):
     """Drive'daki dosyayı /content/cz altına indir; yoksa False (yerden devam için)."""
     got = gd.files().list(q=f"name='{name}' and '{FOLDER}' in parents and trashed=false", fields="files(id)").execute()["files"]
@@ -102,7 +104,7 @@ for u in src["uniteler"]:
         json.dump(meta, open(f"{OUT}/ses.json", "w"), ensure_ascii=False, indent=1)
         up(f"{OUT}/{base}.mp3", "audio/mpeg"); up(f"{OUT}/ses.json", "application/json")
         print(base, "Drive'a yüklendi", meta["units"][str(u["unite"])][str(s["id"])]["duration"], "sn")
-print("BİTTİ", "Drive klasörü: acik-ilahiyat-cizgi-ses", FOLDER)
+print("BİTTİ", "Drive klasörü:", FNAME, FOLDER)
 
 # Kontrol: her şerit kaydını gemini-2.5-flash ile yazıya döker ve metinle karşılaştırır (CZ_CHECK=0 kapatır).
 # Uyarı verir: döküm uzunluğu metinden %15'ten fazla saparsa (eksik/fazla okuma) ya da stil talimatı sesli okunmuşsa.

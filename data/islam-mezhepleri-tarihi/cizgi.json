@@ -996,7 +996,19 @@
        "sayfa": "81",
        "cikmis": "2023-2024 yaz okulu"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/islam-mezhepleri-tarihi/cizgi-u5-s1.mp3",
+      "sure": 102.9,
+      "paneller": [
+       0.0,
+       17.47,
+       36.5,
+       59.53,
+       78.64
+      ],
+      "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
+     }
     },
     {
      "id": 2,
@@ -1155,7 +1167,19 @@
        "sayfa": "85",
        "cikmis": "2020-2021 yaz okulu"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/islam-mezhepleri-tarihi/cizgi-u5-s2.mp3",
+      "sure": 118.0,
+      "paneller": [
+       0.0,
+       22.51,
+       45.9,
+       65.93,
+       93.48
+      ],
+      "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
+     }
     },
     {
      "id": 3,
@@ -1284,7 +1308,19 @@
        "sayfa": "85",
        "cikmis": "2025-2026 güz vizesi"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/islam-mezhepleri-tarihi/cizgi-u5-s3.mp3",
+      "sure": 116.5,
+      "paneller": [
+       0.0,
+       23.75,
+       44.78,
+       63.85,
+       95.08
+      ],
+      "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
+     }
     },
     {
      "id": 4,
@@ -1413,7 +1449,19 @@
        "sayfa": "90",
        "cikmis": "2021-2022 güz vizesi"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/islam-mezhepleri-tarihi/cizgi-u5-s4.mp3",
+      "sure": 115.5,
+      "paneller": [
+       0.0,
+       22.07,
+       46.94,
+       71.61,
+       95.36
+      ],
+      "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
+     }
     },
     {
      "id": 5,
@@ -1547,7 +1595,19 @@
        "sayfa": "92",
        "cikmis": "2024-2025 güz vizesi"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/islam-mezhepleri-tarihi/cizgi-u5-s5.mp3",
+      "sure": 93.5,
+      "paneller": [
+       0.0,
+       17.75,
+       37.9,
+       55.53,
+       75.56
+      ],
+      "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
+     }
     },
     {
      "id": 6,
@@ -1696,7 +1756,19 @@
        "sayfa": "95",
        "cikmis": "2025-2026 güz finali"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/islam-mezhepleri-tarihi/cizgi-u5-s6.mp3",
+      "sure": 106.8,
+      "paneller": [
+       0.0,
+       23.39,
+       38.82,
+       64.85,
+       84.6
+      ],
+      "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
+     }
     },
     {
      "id": 7,
@@ -1817,7 +1889,19 @@
        "cevap": 2,
        "sayfa": "97"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/islam-mezhepleri-tarihi/cizgi-u5-s7.mp3",
+      "sure": 108.4,
+      "paneller": [
+       0.0,
+       20.75,
+       38.62,
+       63.85,
+       88.64
+      ],
+      "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
+     }
     }
    ]
   }
