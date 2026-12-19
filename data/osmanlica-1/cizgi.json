@@ -738,7 +738,19 @@
        "cevap": 0,
        "sayfa": "141-153"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/osmanlica-1/cizgi-u8-s1.mp3",
+      "sure": 100.2,
+      "paneller": [
+       0.0,
+       17.35,
+       36.42,
+       56.41,
+       79.84
+      ],
+      "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
+     }
     },
     {
      "id": 2,
@@ -867,7 +879,19 @@
        "sayfa": "142",
        "cikmis": "2022-2023 yaz okulu"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/osmanlica-1/cizgi-u8-s2.mp3",
+      "sure": 99.7,
+      "paneller": [
+       0.0,
+       17.87,
+       37.9,
+       58.73,
+       79.64
+      ],
+      "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
+     }
     },
     {
      "id": 3,
@@ -1001,7 +1025,19 @@
        "sayfa": "146",
        "cikmis": "2025-2026 güz finali"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/osmanlica-1/cizgi-u8-s3.mp3",
+      "sure": 104.3,
+      "paneller": [
+       0.0,
+       18.19,
+       47.34,
+       64.81,
+       83.68
+      ],
+      "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
+     }
     },
     {
      "id": 4,
@@ -1130,7 +1166,19 @@
        "sayfa": "148",
        "cikmis": "2024-2025 güz finali"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/osmanlica-1/cizgi-u8-s4.mp3",
+      "sure": 93.0,
+      "paneller": [
+       0.0,
+       14.47,
+       32.58,
+       45.89,
+       70.96
+      ],
+      "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
+     }
     },
     {
      "id": 5,
@@ -1251,7 +1299,19 @@
        "cevap": 3,
        "sayfa": "150"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/osmanlica-1/cizgi-u8-s5.mp3",
+      "sure": 111.5,
+      "paneller": [
+       0.0,
+       21.03,
+       37.5,
+       64.89,
+       86.52
+      ],
+      "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
+     }
     },
     {
      "id": 6,
@@ -1385,7 +1445,19 @@
        "sayfa": "148, 152",
        "cikmis": "2020-2021 yaz okulu"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/osmanlica-1/cizgi-u8-s6.mp3",
+      "sure": 122.9,
+      "paneller": [
+       0.0,
+       19.47,
+       43.82,
+       67.37,
+       88.24
+      ],
+      "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
+     }
     }
    ]
   }
