@@ -14,9 +14,10 @@ import shutil
 import subprocess
 import unittest
 from pathlib import Path
+from app_template import app_source
 
 ROOT = Path(__file__).resolve().parent.parent
-APP = (ROOT / "generator" / "site-template" / "app.js").read_text(encoding="utf-8")
+APP = app_source()
 BOOT = (ROOT / "generator" / "site-template" / "boot.js").read_text(encoding="utf-8")
 KEY = "pu.test.v1"
 

@@ -174,3 +174,46 @@ class TestCourseGraphBundleIsStable(unittest.TestCase):
     def test_the_site_export_carries_no_wall_clock(self) -> None:
         src = (ROOT / "coursegraph" / "site_export.py").read_text(encoding="utf-8")
         self.assertNotIn("datetime.now", src)
+
+
+class TestAppParts(unittest.TestCase):
+    """site/app.js is written from generator/site-template/app/NN-*.js joined in name order."""
+
+    def setUp(self) -> None:
+        from common import app_parts, app_source
+        self.parts = app_parts()
+        self.source = app_source()
+
+    def test_there_is_no_single_template_file_left(self) -> None:
+        """Two sources would drift; the parts are the only app.js source."""
+        self.assertFalse((ROOT / "generator" / "site-template" / "app.js").exists())
+
+    def test_parts_are_numbered_without_gaps(self) -> None:
+        nums = [int(p.name[:2]) for p in self.parts]
+        self.assertGreater(len(nums), 1)
+        self.assertEqual(nums, list(range(len(nums))))
+
+    def test_the_first_part_opens_and_the_last_closes_the_iife(self) -> None:
+        self.assertIn("(function () {", self.parts[0].read_text(encoding="utf-8"))
+        self.assertTrue(self.parts[-1].read_text(encoding="utf-8").rstrip().endswith("})();"))
+
+    def test_every_later_part_starts_at_a_section_marker(self) -> None:
+        for p in self.parts[1:]:
+            self.assertTrue(p.read_text(encoding="utf-8").startswith("  // ---- "), p.name)
+
+    def test_the_joined_source_parses(self) -> None:
+        node = shutil.which("node")
+        if not node:
+            self.skipTest("node yok")
+        import subprocess
+        with tempfile.NamedTemporaryFile("w", suffix=".js", delete=False, encoding="utf-8") as f:
+            f.write(self.source)
+        self.addCleanup(Path(f.name).unlink)
+        r = subprocess.run([node, "--check", f.name], capture_output=True, text=True)
+        self.assertEqual(r.returncode, 0, r.stderr)
+
+    def test_the_built_app_js_is_the_joined_source(self) -> None:
+        built = ROOT / "site" / "app.js"
+        if not built.exists():
+            self.skipTest("site/app.js yok")
+        self.assertEqual(built.read_text(encoding="utf-8"), self.source)

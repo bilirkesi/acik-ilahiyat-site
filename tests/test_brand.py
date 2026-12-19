@@ -5,9 +5,9 @@ import json
 import re
 import unittest
 from pathlib import Path
+from app_template import app_source
 
 ROOT = Path(__file__).resolve().parent.parent
-APP = ROOT / "generator" / "site-template" / "app.js"
 CREST = ROOT / "generator" / "site-template" / "crest.svg"
 FAVICON = ROOT / "generator" / "site-template" / "favicon.svg"
 ICONS = ROOT / "generator" / "site-template" / "icons"
@@ -49,11 +49,11 @@ class TestBrandName(unittest.TestCase):
 
     def test_the_other_projects_brand_is_not_used_here(self) -> None:
         """"Acik Akademi" adi ayri bir projeye ait; bu depo "Acik Ilahiyat" markasini tasir."""
-        for rel in ("university.json", "universities.json",
-                    "generator/site-template/app.js", "generator/site-template/index.html",
+        for rel in ("university.json", "universities.json", "generator/site-template/index.html",
                     "scripts/export_okf.py", "coursegraph/server.py"):
             text = (ROOT / rel).read_text(encoding="utf-8-sig")
             self.assertNotIn("Açık Akademi", text, rel)
+        self.assertNotIn("Açık Akademi", app_source(), "generator/site-template/app/")
 
 
 class TestBrandEmblem(unittest.TestCase):
@@ -70,7 +70,7 @@ class TestBrandEmblem(unittest.TestCase):
 
     def test_the_crest_in_the_app_matches_the_crest_file(self) -> None:
         """app.js'teki arma, crest.svg ile ayni koordinatlari kullanir."""
-        app = APP.read_text(encoding="utf-8")
+        app = app_source()
         m = re.search(r"function crest\(\).*?\n  \}", app, re.S)
         self.assertIsNotNone(m, "crest() bulunamadi")
         body = m.group(0)

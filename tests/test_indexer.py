@@ -10,6 +10,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from coursegraph.indexer import ROOT, TR_FOLD_MAP, GraphBuilder, fold, tokenize
+from app_template import app_source
 
 
 class TestFold(unittest.TestCase):
@@ -36,7 +37,7 @@ class TestFold(unittest.TestCase):
     def test_matches_site_fold_table(self) -> None:
         # app.js CG_FOLD tek tablodur (TR_FOLD ve chatNorm onu kullanır); Python tablosuyla aynı olmalı.
         # Depo genelindeki kopyaları tests/test_turkish_fold.py denetler.
-        app = (ROOT / "generator" / "site-template" / "app.js").read_text(encoding="utf-8")
+        app = app_source()
         m = re.search(r"const CG_FOLD = (\{[^}]*\});", app)
         self.assertIsNotNone(m)
         self.assertEqual(json.loads(m.group(1)), TR_FOLD_MAP)

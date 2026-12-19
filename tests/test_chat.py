@@ -10,6 +10,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from app_template import app_source
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "generator" / "scripts"))
@@ -86,11 +87,10 @@ class TestChatExport(unittest.TestCase):
 class TestChatRetrieval(unittest.TestCase):
     """Sitenin getirme kurali: zayif eslesmeler reddedilir."""
 
-    APP = ROOT / "generator" / "site-template" / "app.js"
 
     @classmethod
     def setUpClass(cls) -> None:
-        src = cls.APP.read_text(encoding="utf-8")
+        src = app_source()
         m = re.search(r"const CHAT_STOP = new Set\(\[(.*?)\]\)", src, re.S)
         assert m, "CHAT_STOP bulunamadi"
         cls.stop = set(re.findall(r'"([^"]+)"', m.group(1)))

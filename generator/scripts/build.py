@@ -11,7 +11,7 @@ without touching site/ when an item is broken. `--skip-content-check` builds any
 """
 import hashlib, html, json, re, shutil, subprocess, sys, time, zipfile
 from pathlib import Path
-from common import TEMPLATE_DIR, Project, language_code, load_university
+from common import TEMPLATE_DIR, Project, app_source, language_code, load_university
 import content_check
 
 
@@ -850,7 +850,7 @@ if __name__ == "__main__":
                                   + ";\n", encoding="utf-8")
     write_okuma(proj.root, site, order)
     write_cizgi(proj.root, site, order)
-    shutil.copy2(TEMPLATE_DIR / "app.js", site / "app.js")
+    (site / "app.js").write_bytes(app_source().encode("utf-8"))  # site-template/app/NN-*.js birleşir
     shutil.copy2(TEMPLATE_DIR / "boot.js", site / "boot.js")
     shutil.copy2(TEMPLATE_DIR / "styles.css", site / "styles.css")
     shutil.copy2(TEMPLATE_DIR / "favicon.svg", site / "favicon.svg")

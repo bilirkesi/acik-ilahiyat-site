@@ -1,0 +1,675 @@
+  // ---- #/okuma: Osmanlıca okuma parçaları (data/<slug>/okuma.json → okuma.js) ----------------
+  // Kitaptaki görsel sayfalardan yazıya geçirilmiş Arap harfli metin + çeviri yazı. Paragrafa dokununca
+  // çeviri yazı cihazın Türkçe sesiyle okunur; sözlükte olan kelimeler işaretlidir.
+  // ---- çizgi roman (#/course/<slug>/cizgi/<ünite>) ------------------------------
+  // Senaryo tembel `cizgi.js` paketinde (window.CIZGI); panel görselleri yazısızdır, konuşma
+  // balonları burada HTML olarak basılır: sesli okunur, aranır, düzeltilebilir. Her balon ve
+  // kanca kitap sayfasıyla gelir; şerit sonu soruları study.cizgi'de "slug:ünite:şerit:soru" → 1/0.
+  const CIZGI = () => window.CIZGI || {};
+  function cizgiUnit(c, n) {
+    const d = CIZGI()[c.slug];
+    const us = (d && d.uniteler) || [];
+    return { d, u: us.find((x) => x.unite === n) || (us.length === 1 && !n ? us[0] : null), us };
+  }
+  // Kancanın "imge = kavram" ilk cümlesi: panel oyununun şıkkı. "=" yoksa panel oyuna girmez.
+  function czLabel(k) {
+    const t = String(k || "").split(/\.\s|\s(?:SINAVDA|Tuzak)/)[0];
+    return / = /.test(t) ? (t.length > 120 ? t.slice(0, 117) + "…" : t) : "";
+  }
+  // Hatalarım → çizgi roman: sorunun kökü + doğru şıkkı ile panel metni (kanca + balonlar) arasında ortak
+  // sözcük başları (4+ harfli sözcüğün ilk 5 harfi), her biri kaç panelde geçtiğinin tersiyle ağırlıklı
+  // (hamir, kirpik gibi tek panelde geçen örnek sözcük ağır basar). Eşik 1,5 (ünite bilinmiyorsa 2) ve
+  // ikinci adaydan açık fark: emin olunmayan eşleşmede bağlantı gösterilmez.
+  const CZ_STOP = new Set(["sözcü", "aşağı", "hangi", "örnek", "olmuş", "bulun", "veril", "cümle", "türkç", "değil", "dilin", "yazıl", "olara", "olduğ", "bunla", "şekli", "ünite", "kitap", "sınav", "şerit", "nuri", "defne", "hoca", "için", "olan", "gibi", "daha", "eski", "sonra", "önce", "burad", "bunu"]);
+  const czStems = (t) => new Set((String(t).toLocaleLowerCase("tr").match(/[a-zçğıöşüâîû]{4,}/g) || []).map((w) => w.slice(0, 5)).filter((w) => !CZ_STOP.has(w) && !CZ_STOP.has(w.slice(0, 4))));
+  const czIdx = new WeakMap();
+  function czPanelFor(slug, unit, text) {
+    const d = CIZGI()[slug];
+    if (!d) return null;
+    let idx = czIdx.get(d);
+    if (!idx) {
+      const panels = [], df = new Map();
+      for (const u of d.uniteler) for (const s of u.seritler) s.paneller.forEach((p, i) => {
+        const st = czStems(p.kanca + " " + p.balon.map((b) => b.metin).join(" "));
+        st.forEach((w) => df.set(w, (df.get(w) || 0) + 1));
+        panels.push({ unit: u.unite, href: `#/course/${slug}/cizgi/${u.unite}?p=s${s.id}p${i + 1}`, st });
+      });
+      czIdx.set(d, (idx = { panels, df }));
+    }
+    const q = czStems(text);
+    const scored = idx.panels.filter((p) => !unit || p.unit === unit).map((p) => {
+      let n = 0;
+      q.forEach((w) => { if (p.st.has(w)) n += 1 / idx.df.get(w); });
+      return [n, p.href];
+    }).sort((a, b) => b[0] - a[0]);
+    const [best, second] = [scored[0] || [0], scored[1] || [0]];
+    return best[0] >= (unit ? 1.5 : 2) && best[0] >= 1.4 * second[0] ? best[1] : null;
+  }
+  function viewCizgi(c, n) {
+    const { d, u, us } = cizgiUnit(c, n);
+    const crumbs = `<p class="crumbs"><a href="#/">Katalog</a> / <a href="#/course/${c.slug}">${esc(c.subject)}</a> / `;
+    if (!d) {
+      const off = navigator.onLine === false;
+      return `${crumbs}Çizgi roman</p><h1>Çizgi roman</h1>
+        <div class="desk-card empty-state"><h3>Çizgi roman paketi bu cihaza inmedi</h3>
+        <p class="muted">${off ? "İnternet yok ve çizgi roman bu cihazda kayıtlı değil." : "Çizgi roman paketi yüklenemedi."} Bir kez çevrimiçi açtıktan sonra çevrimdışı da okunur; görseller için dersin çevrimdışı paketini indir.</p>
+        <div class="btn-row"><a class="btn" href="#/cevrimdisi">Çevrimdışı sayfası</a><a class="btn ghost" href="#/course/${c.slug}">Derse dön</a></div></div>`;
+    }
+    if (!u) {
+      return `${crumbs}Çizgi roman</p><p class="eyebrow">${esc(c.subject)}</p><h1>Çizgi roman</h1>
+        <ul class="ok-list">${us.map((x) => `<li><a href="#/course/${c.slug}/cizgi/${x.unite}"><b>Ünite ${x.unite}: ${esc(x.baslik)}</b><span>${x.seritler.length} şerit · kitap s. ${esc(x.sayfalar)}</span></a></li>`).join("")}</ul>`;
+    }
+    const st = study.cizgi || {};
+    const who = (k) => (/^defne/i.test(k) ? "defne" : "nuri");
+    const strips = u.seritler.map((s) => {
+      const panels = s.paneller.map((p, i) => `<figure class="cz-panel" id="s${s.id}p${i + 1}">
+          <div class="cz-bals">${p.balon.map((b) => `<p class="cz-bal cz-${who(b.kim)}"><b>${esc(b.kim)}:</b> ${esc(b.metin)}</p>`).join("")}</div>
+          <img src="${esc(p.gorsel)}" alt="${esc(p.sahne)}" width="768" height="1029" loading="lazy" decoding="async">
+          <figcaption><span class="cz-no">${i + 1}</span> <b>Hafıza kancası:</b> ${esc(p.kanca)} <span class="muted small">Kitap s. ${esc(p.sayfa)}</span>
+            ${(p.cikmis || []).map((x) => `<span class="cz-exam"><b>Sınavda çıktı</b> ${esc(x.sinav)}: ${esc(x.konu)} <span class="muted">(kitap s. ${esc(x.sayfa)})</span></span>`).join("")}</figcaption>
+        </figure>`).join("");
+      const qs = s.sorular.map((q, qi) => {
+        const key = `${c.slug}:${u.unite}:${s.id}:${qi}`;
+        const done = key in st;
+        return `<li class="cz-q" data-cz-q="${esc(key)}" data-cz-a="${q.cevap}">
+          <p>${esc(q.soru)}${q.cikmis ? ` <span class="cz-tag">Çıkmış: ${esc(q.cikmis)}</span>` : ""}</p>
+          <div class="cz-opts">${q.secenekler.map((o, oi) => `<button type="button" class="btn ghost small${done && oi === q.cevap ? " right" : ""}" data-cz-o="${oi}">${"ABCDE"[oi]}) ${esc(o)}</button>`).join("")}</div>
+          <p class="cz-fb muted small"${done ? "" : " hidden"}>Doğru cevap: ${"ABCDE"[q.cevap]}) ${esc(q.secenekler[q.cevap])} · kitap s. ${esc(q.sayfa)}</p>
+        </li>`;
+      }).join("");
+      return `<section class="cz-strip" id="s${s.id}">
+        <h2>Şerit ${s.id}: ${esc(s.baslik)}</h2>
+        <p class="muted small">Kitap s. ${esc(s.sayfalar)}${s.not ? ". " + esc(s.not) : ""}</p>
+        <div class="btn-row"><button type="button" class="btn ghost small" data-cz-say="${s.id}">Şeridi dinle</button>${s.ses ? `<span class="muted small">İki sesli kayıt, ${Math.max(1, Math.round(s.ses.sure / 60))} dk · ${esc(s.ses.kaynak)}</span>` : ""}</div>
+        <div class="cz-panels${study.czHide ? " cz-hide" : ""}">${panels}</div>
+        ${s.video ? `<figure class="cz-video"><video controls preload="none" playsinline width="720" height="1280" data-rel="${esc(s.video)}" poster="${esc((s.paneller[0] || {}).gorsel || "")}" src="${esc(s.video)}"><track kind="captions" src="${esc(s.video.replace(/\.mp4$/, ".vtt"))}" srclang="tr" label="Türkçe"></video>
+          <div class="cz-tools"><span class="muted small">Hız</span>${[0.75, 1, 1.25, 1.5].map((r) => `<button type="button" class="cz-rate" data-rate="${r}" aria-pressed="${(study.vrate || 1) === r}">${r}×</button>`).join("")}<button type="button" class="cz-sleep" data-sleep="30">30 dk sonra dur</button><button type="button" class="cz-off" data-off="${esc(s.video)}">Çevrimdışına al</button></div>
+          <figcaption class="muted small">Şeridin videosu: paneller ve iki sesli anlatım birlikte. <a href="${esc(s.video)}" download>Videoyu indir</a>.</figcaption></figure>` : ""}
+        <h3>Şerit sonu soruları</h3><ol class="cz-qs">${qs}</ol>
+      </section>`;
+    }).join("");
+    const solved = u.seritler.reduce((a, s) => a + s.sorular.filter((q, qi) => st[`${c.slug}:${u.unite}:${s.id}:${qi}`] === 1).length, 0);
+    const total = u.seritler.reduce((a, s) => a + s.sorular.length, 0);
+    return `${crumbs}Çizgi roman: Ünite ${u.unite}</p>
+      <p class="eyebrow">${esc(c.subject)} · Ünite ${u.unite}</p><h1>${esc(u.baslik)}</h1>
+      <p class="lead muted">${esc(u.hafizaEvi)}</p>
+      ${u.harita ? `<figure class="cz-map"><div class="cz-map-box"><img src="${esc(u.harita.gorsel)}" alt="Hafıza yolu haritası: ${esc(u.hafizaEvi)}" width="768" height="1029" decoding="async">
+        ${u.harita.duraklar.map((h) => { const s = u.seritler.find((x) => x.id === h.serit); return s ? `<a class="cz-pin" href="#s${s.id}" data-cz-jump="s${s.id}" style="left:${h.x}%;top:${h.y}%" title="Şerit ${s.id}: ${esc(s.baslik)}"><span>${s.id}</span></a>` : ""; }).join("")}</div>
+        <figcaption class="muted small">Hafıza yolu: duraklar ünite sırasıdır. Bir durağa dokun, o şeride git.${u.harita.duraklar.length ? " " + u.harita.duraklar.map((h) => { const s = u.seritler.find((x) => x.id === h.serit); return s ? `<b>${s.id}</b> ${esc(s.baslik.split(":")[0])}` : ""; }).join(" · ") : ""}</figcaption></figure>` : ""}
+      <p class="muted small">${d.karakterler.map((k) => `<b>${esc(k.ad)}</b>: ${esc(k.tanim)}`).join(" ")} ${esc(d.not)}</p>
+      <nav class="chip-row filter-row" aria-label="Şeritler">${u.seritler.map((s) => `<a class="chip" href="#s${s.id}" data-cz-jump="s${s.id}">Şerit ${s.id}</a>`).join("")}</nav>
+      <p class="muted small" data-cz-score>Şerit sonu soruları: ${solved}/${total} doğru.</p>
+      <div class="btn-row"><button type="button" class="btn ghost small" data-cz-hide aria-pressed="${study.czHide ? "true" : "false"}">${study.czHide ? "Balonları göster" : "Balonları gizle"}</button>${u.seritler.some((s) => s.ses) ? `<button type="button" class="btn ghost small" data-cz-all>Üniteyi baştan dinle</button>` : ""}</div>
+      <p class="muted small">Balonlar gizliyken önce konuşmayı kendin söyle, sonra balona dokunup kontrol et.</p>
+      <section class="desk-card cz-game">
+        <h2>Hangi kanca?</h2>
+        <p class="muted small">Balonları gizli bir panel gelir; panelin hangi kavramı anlattığını seç. Görsel kancayı hatırlamak, sınavda kavramı hatırlatır.</p>
+        <div data-cz-game></div>
+        <div class="btn-row"><button type="button" class="btn small" data-cz-game-go>Oyunu başlat</button><span class="muted small" data-cz-game-score></span></div>
+      </section>
+      ${strips}
+      <p class="muted small">Kaynak: ${esc(d.kaynak)}, s. ${esc(u.sayfalar)}.</p>
+      <div class="btn-row"><a class="btn ghost" href="#/course/${c.slug}">Derse dön</a></div>`;
+  }
+  function bindCizgi(c, n, query) {
+    const { u } = cizgiUnit(c, n);
+    if (!u) return;
+    hydrateCizgiVideos();
+    document.querySelectorAll("figure.cz-video").forEach(wireCizgiPlayer);
+    // ?p=s3p2 (Hatalarım'dan gelen bağlantı): o panele kaydır ve işaretle.
+    const pk = query && /^s\d+p\d+$/.test(query.p || "") && document.getElementById(query.p);
+    if (pk) { pk.classList.add("cz-now"); setTimeout(() => pk.scrollIntoView({ block: "center" }), 60); }
+    // Boş balon modu: balon metni bulanık; dokunulan balon açılır. Tercih study.czHide'da kalır.
+    const hideBtn = app.querySelector("[data-cz-hide]");
+    if (hideBtn) hideBtn.onclick = () => {
+      study.czHide = !study.czHide; saveStudy();
+      app.querySelectorAll(".cz-panels").forEach((x) => x.classList.toggle("cz-hide", study.czHide));
+      app.querySelectorAll(".cz-bal.cz-open").forEach((x) => x.classList.remove("cz-open"));
+      hideBtn.textContent = study.czHide ? "Balonları göster" : "Balonları gizle";
+      hideBtn.setAttribute("aria-pressed", study.czHide ? "true" : "false");
+    };
+    app.querySelectorAll(".cz-bal").forEach((x) => (x.onclick = () => { if (x.closest(".cz-hide")) x.classList.toggle("cz-open"); }));
+    const allBtn = app.querySelector("[data-cz-all]");
+    if (allBtn) allBtn.onclick = () => { const f = app.querySelector("[data-cz-say]"); if (f) f.click(); };
+    // Panel oyunu: balonsuz panel + aynı ünitenin 4 kancası; puan yalnızca bu sayfada tutulur.
+    const pool = u.seritler.flatMap((s) => s.paneller.map((p, i) => ({ s, p, i, l: czLabel(p.kanca) }))).filter((x) => x.l);
+    const gBox = app.querySelector("[data-cz-game]"), gGo = app.querySelector("[data-cz-game-go]"), gSc = app.querySelector("[data-cz-game-score]");
+    const gTally = [0, 0];
+    let gLast = null;
+    const gRound = () => {
+      const cand = pool.filter((x) => x !== gLast);
+      const ans = cand[Math.floor(Math.random() * cand.length)];
+      gLast = ans;
+      const opts = shuffle([ans, ...shuffle(pool.filter((x) => x.l !== ans.l)).slice(0, 3)]);
+      gBox.innerHTML = `<img class="cz-game-img" src="${esc(ans.p.gorsel)}" alt="Balonları gizlenmiş çizgi roman paneli" width="768" height="1029" decoding="async">
+        <div class="cz-opts">${opts.map((o, k) => `<button type="button" class="btn ghost small" data-cz-g="${k}">${esc(o.l)}</button>`).join("")}</div>
+        <p class="cz-fb muted small" hidden></p>`;
+      gGo.hidden = true;
+      gBox.querySelectorAll("[data-cz-g]").forEach((b) => (b.onclick = () => {
+        if (gBox.dataset.done) return;
+        gBox.dataset.done = "1";
+        const ok = opts[+b.dataset.czG] === ans;
+        gBox.querySelectorAll("[data-cz-g]").forEach((x) => { if (opts[+x.dataset.czG] === ans) x.classList.add("right"); });
+        if (!ok) b.classList.add("wrong");
+        gTally[0] += ok ? 1 : 0; gTally[1]++;
+        gSc.textContent = `${gTally[0]}/${gTally[1]} doğru`;
+        const fb = gBox.querySelector(".cz-fb");
+        fb.hidden = false;
+        fb.innerHTML = `${ok ? "Doğru." : "Bu panel başka kancayı anlatıyor."} Şerit ${ans.s.id}, panel ${ans.i + 1} · kitap s. ${esc(ans.p.sayfa)} · <a href="#s${ans.s.id}p${ans.i + 1}" data-cz-see="s${ans.s.id}p${ans.i + 1}">panele git</a>`;
+        fb.querySelector("[data-cz-see]").onclick = (e) => { e.preventDefault(); const t = document.getElementById(e.target.dataset.czSee); if (t) t.scrollIntoView({ behavior: "smooth", block: "center" }); };
+        gGo.hidden = false; gGo.textContent = "Sonraki panel";
+      }));
+      delete gBox.dataset.done;
+    };
+    if (gGo) { if (pool.length < 4) gGo.closest(".cz-game").hidden = true; else gGo.onclick = gRound; }
+    app.querySelectorAll("[data-cz-jump]").forEach((a) => (a.onclick = (e) => {
+      e.preventDefault();
+      const t = document.getElementById(a.dataset.czJump);
+      if (t) t.scrollIntoView({ behavior: "smooth", block: "start" });
+    }));
+    // Şeridi dinle: şeridin hazır kaydı (s.ses, Gemini TTS ile iki sesli MP3) varsa onu çalar ve
+    // konuşulan paneli işaretler. Kayıt yoksa ya da açılamazsa (çevrimdışı, ses paketi inmemiş)
+    // cihaz sesine döner: mobil tarayıcılar ses listesini geç yükler ve birden çok sözceyi tek
+    // seferde kuyruğa alınca çoğu zaman sessiz kalır; bu yüzden balonlar birer birer okunur.
+    // Bir şerit bitince 2 sn sonra sıradakine geçer; bekleme sırasında sıradaki düğme "Durdur" olur.
+    // Tek bir ses öğesi yeniden kullanılır: iOS Safari dokunuşla açılan öğede sonraki şeritleri de çalar.
+    let czTok = 0, czAud = null, czEl = null;
+    const czMark = (sid, k) => {
+      app.querySelectorAll(".cz-panel.cz-now").forEach((x) => x.classList.remove("cz-now"));
+      const el = k >= 0 && document.getElementById(`s${sid}p${k + 1}`);
+      if (el) { el.classList.add("cz-now"); el.scrollIntoView({ behavior: "smooth", block: "nearest" }); }
+    };
+    const czReset = (b) => { delete b.dataset.on; b.textContent = "Şeridi dinle"; czMark(0, -1); };
+    const czDone = (b, tok) => {
+      czReset(b);
+      const all = [...app.querySelectorAll("[data-cz-say]")];
+      const nb = all[all.indexOf(b) + 1];
+      if (!nb) return;
+      nb.dataset.on = "1"; nb.textContent = "Durdur";
+      const strip = nb.closest(".cz-strip");
+      if (strip) strip.scrollIntoView({ behavior: "smooth", block: "start" });
+      setTimeout(() => {
+        if (tok !== czTok || !nb.isConnected || !nb.dataset.on) return;
+        delete nb.dataset.on;
+        nb.click();
+      }, 2000);
+    };
+    app.querySelectorAll("[data-cz-say]").forEach((b) => (b.onclick = async () => {
+      const s = u.seritler.find((x) => String(x.id) === b.dataset.czSay);
+      if (!s) return;
+      const synth = window.speechSynthesis;
+      const tok = ++czTok;
+      if (lis && lis.playing) lisStop();
+      if (synth) synth.cancel();
+      if (czAud) { czAud.pause(); czAud = null; }
+      if (b.dataset.on) { czReset(b); return; }
+      app.querySelectorAll("[data-cz-say][data-on]").forEach(czReset);
+      b.dataset.on = "1"; b.textContent = "Durdur";
+      if (s.ses) {
+        // play() tıklamanın içinde, beklemeden çağrılır: iOS Safari başka türlü sesi engeller.
+        const a = czEl || (czEl = new Audio());
+        a.src = s.ses.dosya;
+        // Kilit ekranı: şerit adı + ilk panel; önceki/sonraki şerit düğmeleri sıradaki şeridi çalar.
+        if ("mediaSession" in navigator) try {
+          navigator.mediaSession.metadata = new MediaMetadata({
+            title: `Şerit ${s.id}: ${s.baslik}`, artist: c.subject, album: `Çizgi roman · Ünite ${u.unite}`,
+            artwork: [{ src: s.paneller[0].gorsel, sizes: "768x1029", type: "image/webp" }],
+          });
+          const all = [...app.querySelectorAll("[data-cz-say]")], at = all.indexOf(b);
+          const jump = (d) => () => { const t = all[at + d]; if (t) t.click(); };
+          navigator.mediaSession.setActionHandler("nexttrack", at < all.length - 1 ? jump(1) : null);
+          navigator.mediaSession.setActionHandler("previoustrack", at > 0 ? jump(-1) : null);
+          navigator.mediaSession.setActionHandler("play", () => a.play());
+          navigator.mediaSession.setActionHandler("pause", () => a.pause());
+        } catch (e) { /* eski tarayıcı */ }
+        a.playbackRate = study.arate || 1;
+        czAud = a;
+        let k = -1;
+        a.ontimeupdate = () => {
+          if (!b.isConnected) { a.pause(); return; }
+          let j = 0;
+          s.ses.paneller.forEach((t, i) => { if (a.currentTime >= t) j = i; });
+          if (j !== k) { k = j; czMark(s.id, j); }
+        };
+        a.onended = () => { if (tok === czTok) { czAud = null; czDone(b, tok); } };
+        try {
+          await a.play();
+          return;
+        } catch (e) {
+          if (tok !== czTok) return;
+          czAud = null;
+          showToast("Şerit kaydı açılamadı; cihaz sesiyle okunuyor.");
+        }
+      }
+      if (!synth) { czReset(b); showToast("Bu tarayıcı sesli okumayı desteklemiyor."); return; }
+      const vs = await voicesReady(1500);
+      if (tok !== czTok) return;
+      const v = pickVoice(vs, "tr");
+      if (!v) {
+        czReset(b);
+        showToast("Bu cihazda Türkçe okuma sesi bulunamadı.", "Nasıl eklerim?", () => { location.hash = "#/ses"; });
+        return;
+      }
+      const parts = s.paneller.flatMap((p, k) => p.balon.flatMap((x) => listenChunks(sayText(`${x.kim}: ${x.metin}`.replace(/[[\]]/g, ""))).map((t) => ({ t, k }))));
+      let i = 0;
+      const next = () => {
+        if (tok !== czTok) return;
+        if (!b.isConnected) { synth.cancel(); return; }
+        if (i >= parts.length) { czDone(b, tok); return; }
+        const part = parts[i++];
+        czMark(s.id, part.k);
+        const ut = new SpeechSynthesisUtterance(part.t);
+        ut.lang = "tr-TR"; ut.rate = study.lrate || 1;
+        try { ut.voice = v; } catch (e) { /* yalnız dil ile oku */ }
+        ut.onend = next;
+        ut.onerror = (e) => {
+          if (tok !== czTok) return;
+          czReset(b);
+          if (e.error && e.error !== "interrupted" && e.error !== "canceled") showToast("Okuma durdu. Tekrar denemek için Şeridi dinle düğmesine dokun.");
+        };
+        synth.speak(ut);
+        if (synth.paused) synth.resume();
+      };
+      next();
+    }));
+    app.querySelectorAll("[data-cz-q]").forEach((li) => li.querySelectorAll("[data-cz-o]").forEach((b) => (b.onclick = () => {
+      const a = +li.dataset.czA, pick = +b.dataset.czO, ok = pick === a;
+      li.querySelectorAll("[data-cz-o]").forEach((x) => { x.classList.remove("right", "wrong"); if (+x.dataset.czO === a) x.classList.add("right"); });
+      if (!ok) b.classList.add("wrong");
+      li.querySelector(".cz-fb").hidden = false;
+      const st = study.cizgi || (study.cizgi = {});
+      if (!(li.dataset.czQ in st)) { st[li.dataset.czQ] = ok ? 1 : 0; saveStudy(); }
+      // İlk cevap kart olarak da yazılır: yanlışsa Hatalarım'a düşer, doğruysa aralıklı tekrara girer.
+      if (!study.cards["z:" + li.dataset.czQ]) { recordAnswer("z:" + li.dataset.czQ, ok, ok ? 3 : 1, "fresh"); saveStudy(); }
+    })));
+  }
+
+  const OKUMA = () => window.OKUMA || {};
+  const okCourse = () => COURSES.find((c) => (c.okuma || []).length);
+  const okWordKey = (w) => otaBare(otaKey(w.replace(/[،؛؟.,:;!?«»()\[\]﴾﴿"“”…–-]/g, "")));
+  // Sözlük kelimesi ↔ metindeki biçimleri: { "<biçim>": "<sözlük anahtarı>" }
+  function okBag(slug) {
+    const d = OKUMA()[slug];
+    const out = new Map();
+    for (const [k, forms] of Object.entries((d && d.sozlukBag && d.sozlukBag.kelimeler) || {}))
+      for (const f of forms) out.set(okWordKey(f), k);
+    return out;
+  }
+  // Sözlük kelimesinin geçtiği okuma parçaları: [{ m, p, i }]. Sözlük sayfası bunu 227 kelimenin her biri
+  // için sorar; her soruda tüm parçaları yeniden bölmek telefonda saniyeler sürüyordu. Dizin parça verisi
+  // başına bir kez kurulur (WeakMap: okuma.js yeniden yüklenirse yeni veriyle yeniden kurulur).
+  const okUsesIdx = new WeakMap();
+  function okUses(slug, key) {
+    const d = OKUMA()[slug];
+    if (!d) return [];
+    let idx = okUsesIdx.get(d);
+    if (!idx) {
+      idx = new Map();
+      const bag = okBag(slug);
+      for (const m of d.metinler) m.parcalar.forEach((p, i) => {
+        const keys = new Set();
+        for (const w of p.ota.split(/\s+/)) { const k = bag.get(okWordKey(w)); if (k !== undefined) keys.add(k); }
+        for (const k of keys) { if (!idx.has(k)) idx.set(k, []); idx.get(k).push({ m, p, i }); }
+      });
+      okUsesIdx.set(d, idx);
+    }
+    return (idx.get(key) || []).slice();
+  }
+  // Uzun paragraf tek seferde okunursa bazı tarayıcılar yarıda keser: cümle cümle sıraya koy.
+  function okSay(text, onEnd) {
+    if (!("speechSynthesis" in window)) return;
+    if (lis && lis.playing) lisStop();
+    speechSynthesis.cancel();
+    const parts = [];
+    for (const s of sayText(text).split(/(?<=[.!?:;])\s+/)) {
+      if (parts.length && (parts[parts.length - 1] + " " + s).length < 220) parts[parts.length - 1] += " " + s;
+      else parts.push(s);
+    }
+    const v = trVoice();
+    parts.forEach((s, i) => {
+      const u = new SpeechSynthesisUtterance(s);
+      u.lang = "tr-TR"; u.rate = 0.85;
+      if (v) u.voice = v;
+      if (i === parts.length - 1 && onEnd) { u.onend = onEnd; u.onerror = onEnd; }
+      speechSynthesis.speak(u);
+    });
+  }
+  function okOtaHtml(ota, bag) {
+    return ota.split(/(\s+)/).map((w) => {
+      if (/^\s+$/.test(w) || !w) return w;
+      const k = bag.get(okWordKey(w));
+      return k ? `<button type="button" class="ok-w" data-ok-w="${esc(k)}">${esc(w)}</button>` : esc(w);
+    }).join("");
+  }
+
+  function viewOkuma(id, query) {
+    const c = okCourse();
+    const d = c && OKUMA()[c.slug];
+    // Okuma parçaları tembel `okuma.js` paketinde gelir. Paket yüklenemediğinde
+    // "Sayfa bulunamadı" yanıltıcı olur: sayfa var, verisi bu cihazda yok.
+    if (!d) {
+      const off = navigator.onLine === false;
+      return `<p class="eyebrow">Osmanlı Türkçesi</p><h1>Okuma parçaları</h1>
+        <div class="desk-card empty-state"><h3>Okuma paketi bu cihaza inmedi</h3>
+        <p class="muted">${off
+          ? "İnternet yok ve okuma parçaları bu cihazda kayıtlı değil."
+          : "Okuma paketi yüklenemedi."} Bir kez çevrimiçi açtıktan sonra çevrimdışı da okunur.</p>
+        <div class="btn-row"><a class="btn" href="#/cevrimdisi">Çevrimdışı sayfası</a><a class="btn ghost" href="#/">Kataloğa dön</a></div></div>`;
+    }
+    const crumbs = `<p class="crumbs"><a href="#/">Katalog</a> / <a href="#/course/${c.slug}">${esc(c.subject)}</a> / <a href="#/harfler">Harf atölyesi</a> / ${id ? `<a href="#/okuma">Okuma parçaları</a> / ` : ""}`;
+    if (!id) {
+      const st = study.okuma || {};
+      return `${crumbs}Okuma parçaları</p>
+        <p class="eyebrow">${esc(c.subject)}</p><h1>Okuma parçaları</h1>
+        <p class="lead muted">${esc(d.kaynakKisa)} kitabındaki örnek metinler (ve telif süresi dolmuş ek metinler), Arap harfli sayfalardan yazıya geçirildi. Her paragrafın Arap harfli hâli ve çeviri yazısı yan yana durur; paragrafa dokununca okunuşu sesli okunur. Altı çizili kelimeler sözlükte var.</p>
+        <ul class="ok-list">${d.metinler.map((m) => {
+          const seen = (st[m.id] || []).length;
+          return `<li><a href="#/okuma/${esc(m.id)}"><b>${esc(m.baslik)}</b><span>${m.unite}. ünite · ${esc(m.yazar)} · ${m.kaynak ? esc(m.kaynakKisa || "ek metin") : `s. ${esc(m.sayfalar)}`}</span>
+            <span class="muted">${esc(m.aciklama || "")}</span>
+            <span class="ok-meta">${m.parcalar.filter((p) => !p.baslik).length} paragraf${seen ? ` · ${seen} paragraf okundu` : ""} · çeviri yazı: ${m.ceviri === "kitap" ? "kitaptan" : m.kaynak ? "Claude okuması" : "Claude okuması, kitapta yok"}</span></a></li>`;
+        }).join("")}</ul>
+        <p class="muted small">${esc(d.not || "")} Kaynak: ${esc(d.kaynak)}.</p>`;
+    }
+    const m = d.metinler.find((x) => x.id === id);
+    if (!m) return viewNotFound();
+    const bag = okBag(c.slug);
+    const hide = query.gizle === "1";
+    const read = new Set(((study.okuma || {})[m.id]) || []);
+    const words = [...new Set(m.parcalar.flatMap((p) => p.ota.split(/\s+/).map((w) => bag.get(okWordKey(w))).filter(Boolean)))];
+    const i0 = d.metinler.indexOf(m);
+    const prev = d.metinler[i0 - 1], next = d.metinler[i0 + 1];
+    const body = m.parcalar.map((p, i) => p.baslik
+      ? `<h2 class="ok-h" id="p${i}"><span class="ota" lang="ota" dir="rtl">${esc(p.ota)}</span> <small>${esc(p.latin)}</small></h2>`
+      : `<section class="ok-p${read.has(i) ? " done" : ""}" id="p${i}" data-ok-i="${i}">
+          <p class="ok-ota ota" lang="ota" dir="rtl">${okOtaHtml(p.ota, bag)}</p>
+          <p class="ok-lat${hide ? " hidden-lat" : ""}" ${hide ? `tabindex="0" title="Okunuşu göster"` : ""}>${esc(p.latin)}</p>
+          ${p.not ? `<p class="ok-not muted">${esc(p.not)}</p>` : ""}
+          ${(p.belirsiz || []).length ? `<p class="ok-not warn">Emin olunamayan okuma: <span class="ota" lang="ota" dir="rtl">${p.belirsiz.map(esc).join("، ")}</span></p>` : ""}
+          <div class="ok-bar"><button type="button" class="btn ghost small" data-ok-say="${i}">Dinle</button><span class="muted">Kaynak: ${esc(m.kaynakKisa || d.kaynakKisa)}${p.s ? ` s. ${esc(p.s)}` : ""}</span></div>
+        </section>`).join("");
+    return `${crumbs}${esc(m.baslik)}</p>
+      <p class="eyebrow">${m.unite}. ünite · ${esc(m.yazar)}</p><h1>${esc(m.baslik)}</h1>
+      <p class="muted">${esc(m.aciklama || "")} ${m.kaynak
+        ? `Kaynak: ${m.kaynakUrl ? `<a href="${esc(m.kaynakUrl)}" target="_blank" rel="noopener">${esc(m.kaynak)}</a>` : esc(m.kaynak)}`
+        : `Kitapta s. ${esc(m.sayfalar)}; çeviri yazı ${m.ceviri === "kitap" ? `kitabın s. ${esc(m.ceviriSayfalar)} sayfalarından` : "Claude'un okuması (kitapta yok, emin olunamayan kelimeler işaretli)"}.`}</p>
+      ${m.kaynakNot ? `<p class="muted small">${esc(m.kaynakNot)}</p>` : ""}
+      <div class="chip-row filter-row">
+        ${chipLink(`#/okuma/${esc(m.id)}`, !hide, "Okunuş açık")}
+        ${chipLink(`#/okuma/${esc(m.id)}?gizle=1`, hide, "Önce kendim okuyayım")}
+      </div>
+      ${hide ? `<p class="muted small">Okunuşlar gizli: Arap harfli metni oku, sonra okunuşa dokunup kontrol et.</p>` : ""}
+      ${words.length ? `<details class="ok-words"><summary>Bu metindeki sözlük kelimeleri (${words.length})</summary><p>${words.map((k) => `<button type="button" class="chip ok-w" data-ok-w="${esc(k)}"><span class="ota" lang="ota" dir="rtl">${esc(k)}</span> ${esc((c.sozluk[k] || {}).tr || "")}</button>`).join(" ")}</p><p class="muted small"><a href="#/harfler?mod=sozluk">Sözlüğün tamamı</a></p></details>` : ""}
+      <div class="ok-text">${body}</div>
+      <div class="btn-row">${prev ? `<a class="btn ghost" href="#/okuma/${esc(prev.id)}">← ${esc(prev.baslik)}</a>` : ""}<a class="btn ghost" href="#/okuma">Tüm parçalar</a>${next ? `<a class="btn" href="#/okuma/${esc(next.id)}">${esc(next.baslik)} →</a>` : ""}</div>`;
+  }
+
+  function bindOkuma(id) {
+    const c = okCourse();
+    const d = c && OKUMA()[c.slug];
+    const m = d && d.metinler.find((x) => x.id === id);
+    app.querySelectorAll("[data-ok-w]").forEach((b) => (b.onclick = (e) => {
+      e.stopPropagation();
+      const k = b.dataset.okW, s = (c.sozluk || {})[k] || {};
+      const r = (c.okunus || {})[k] || s.tr || "";
+      harfSay(r);
+      showToast(`${r}${s.tr && s.tr !== r ? " · " + s.tr : ""}`, "Sözlükte aç", () => { location.hash = "#/harfler?mod=sozluk&k=" + encodeURIComponent(k); });
+    }));
+    if (!m) return;
+    const mark = (i) => {
+      const st = study.okuma || (study.okuma = {});
+      const arr = st[m.id] || (st[m.id] = []);
+      if (!arr.includes(i)) { arr.push(i); saveStudy(); }
+    };
+    app.querySelectorAll("[data-ok-say]").forEach((b) => (b.onclick = () => {
+      const i = +b.dataset.okSay, sec = b.closest(".ok-p");
+      app.querySelectorAll(".ok-p.speaking").forEach((x) => x.classList.remove("speaking"));
+      sec.classList.add("speaking");
+      okSay(m.parcalar[i].latin, () => sec.classList.remove("speaking"));
+      mark(i); sec.classList.add("done");
+    }));
+    app.querySelectorAll(".ok-lat.hidden-lat").forEach((p) => {
+      const show = () => { p.classList.remove("hidden-lat"); const i = +p.closest(".ok-p").dataset.okI; mark(i); p.closest(".ok-p").classList.add("done"); };
+      p.onclick = show;
+      p.onkeydown = (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); show(); } };
+    });
+    const h = location.hash.match(/[?&]p=(\d+)/);
+    if (h) { const el = document.getElementById("p" + h[1]); if (el) { el.classList.add("flash"); setTimeout(() => el.scrollIntoView({ block: "center" }), 50); } }
+  }
+
+  // ---- #/harfler: Osmanlıca harf atölyesi ------------------------------------------------
+  // Harflerin dört yazılışı tarayıcının Arap yazısı şekillendirmesiyle üretilir: harfin önüne/arkasına
+  // sıfır genişlikli birleştirici (ZWJ) konunca baş, orta ve son biçimi çizilir; ek dosya gerekmez.
+  // Bitişmeyen harfler (ا د ذ ر ز ژ و) solundaki harfe bağlanmaz: baş biçimi tek, orta biçimi son biçimiyle aynıdır.
+  // Alıştırma sonuçları: study.harf = { L: { "ب": [n, ok] }, W: [n, ok] }.
+  const ZWJ = "‍";
+  const HARFLER = [
+    ["ا", "elif", "a, e", 1], ["ب", "be", "b", 0], ["پ", "pe", "p", 0], ["ت", "te", "t", 0], ["ث", "se", "s", 0],
+    ["ج", "cim", "c", 0], ["چ", "çim", "ç", 0], ["ح", "ha", "h", 0], ["خ", "hı", "h", 0], ["د", "dal", "d", 1],
+    ["ذ", "zel", "z", 1], ["ر", "re", "r", 1], ["ز", "ze", "z", 1], ["ژ", "je", "j", 1], ["س", "sin", "s", 0],
+    ["ش", "şın", "ş", 0], ["ص", "sad", "s", 0], ["ض", "dad", "d, z", 0], ["ط", "tı", "t", 0], ["ظ", "zı", "z", 0],
+    ["ع", "ayın", "ʿ (boğazdan)", 0], ["غ", "gayın", "ğ, g", 0], ["ف", "fe", "f", 0], ["ق", "kaf", "k", 0],
+    ["ك", "kef", "k, g, ğ, n", 0], ["ڭ", "sağır kef", "n (nazal)", 0], ["ل", "lam", "l", 0], ["م", "mim", "m", 0],
+    ["ن", "nun", "n", 0], ["و", "vav", "v, o, ö, u, ü", 1], ["ه", "he", "h, a, e", 0], ["ی", "ye", "y, ı, i", 0],
+  ].map(([ch, name, val, sep]) => ({ ch, name, val, sep: !!sep }));
+  // Birbirine benzeyen harfler: tanıma alıştırmasında çeldirici olarak önce bunlar gelir.
+  const HARF_GROUPS = ["بپتثنی", "جچحخ", "دذ", "رزژ", "سش", "صض", "طظ", "عغ", "فق", "كڭل", "اله", "مه", "وه"];
+  const harfForm = (h, f) => (f === "bas" ? (h.sep ? h.ch : h.ch + ZWJ) : f === "orta" ? (h.sep ? ZWJ + h.ch : ZWJ + h.ch + ZWJ) : f === "son" ? ZWJ + h.ch : h.ch);
+  const HARF_FORMS = [["tek", "Tek"], ["son", "Sonda"], ["orta", "Ortada"], ["bas", "Başta"]];
+  const harfCourse = () => COURSES.find((c) => c.okunus);
+  // Sözlük (data/<slug>/sozluk.json) varsa kelime okuma yalnızca anlamı ve örnek cümlesi yazılmış kelimeleri sorar.
+  function harfWords() {
+    const c = harfCourse();
+    if (!c) return [];
+    if (c.sozluk) return Object.entries(c.sozluk).filter(([k]) => c.okunus[k]).map(([k, s]) => ({ w: k, r: c.okunus[k].trim(), s }));
+    const seen = new Set();
+    return Object.entries(c.okunus).filter(([k, v]) => !/\s/.test(k.trim()) && k.trim().length >= 2 && v && !/[,;]/.test(v) && !/^(medli |hemze)/.test(v))
+      .map(([k, v]) => ({ w: k.trim(), r: v.trim() })).filter((x) => !seen.has(x.r) && seen.add(x.r));
+  }
+  const harfStat = () => study.harf || (study.harf = { L: {}, W: [0, 0] });
+  function harfSay(text) {
+    if (!("speechSynthesis" in window)) return;
+    if (lis && lis.playing) lisStop();
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(sayText(text));
+    u.lang = "tr-TR"; u.rate = 0.85;
+    const v = trVoice();
+    if (v) u.voice = v;
+    speechSynthesis.speak(u);
+  }
+
+  function viewHarfler(query) {
+    const c = harfCourse();
+    if (!c) return viewNotFound();
+    const tab = ["tani", "oku", "iz", "sozluk"].includes(query.mod) && (query.mod !== "sozluk" || c.sozluk) ? query.mod : "tablo";
+    const st = harfStat();
+    const tabs = [["tablo", "Harf tablosu"], ["tani", "Harfi tanı"], ["oku", "Kelime oku"], ["iz", "İz sür"]].concat(c.sozluk ? [["sozluk", "Sözlük"]] : [])
+      .map(([k, l]) => chipLink(`#/harfler${k === "tablo" ? "" : "?mod=" + k}`, tab === k, l)).join("")
+      + (okCourse() ? `<a class="chip" href="#/okuma">Okuma parçaları</a>` : "");
+    const head = `<p class="crumbs"><a href="#/">Katalog</a> / <a href="#/course/${c.slug}">${esc(c.subject)}</a> / Harf atölyesi</p>
+      <p class="eyebrow">${esc(c.subject)}</p><h1>Harf atölyesi</h1>
+      <div class="chip-row filter-row">${tabs}</div>`;
+    if (tab === "tablo") {
+      const acc = (h) => { const r = st.L[h.ch]; return r && r[0] >= 3 ? Math.round((r[1] / r[0]) * 100) : null; };
+      const rows = HARFLER.map((h) => {
+        const a = acc(h);
+        return `<tr><th scope="row"><button type="button" class="hf-name" data-hf-say="${esc(h.name)}">${esc(h.name)}</button><small>${esc(h.val)}</small>${a !== null ? `<span class="hf-acc${a < 70 ? " low" : ""}">%${a}</span>` : ""}</th>
+          ${HARF_FORMS.map(([f]) => `<td><span class="ota hf-g" lang="ota" dir="rtl">${harfForm(h, f)}</span></td>`).join("")}</tr>`;
+      }).join("");
+      return `${head}<p class="lead muted">Osmanlı Türkçesinde harfler kelimedeki yerine göre biçim değiştirir. Tablo sağdan sola okunur: tek başına, sonda, ortada ve başta. Harf adına dokununca sesli okunur.</p>
+        <div class="hf-wrap"><table class="hf-table"><thead><tr><th scope="col">Harf</th>${HARF_FORMS.map(([, l]) => `<th scope="col">${l}</th>`).join("")}</tr></thead><tbody>${rows}</tbody></table></div>
+        <div class="panel hf-notes"><h3>Bilinmesi gerekenler</h3><ul>
+          <li><b>Bitişmeyen harfler:</b> <span class="ota" lang="ota" dir="rtl">ا د ذ ر ز ژ و</span> kendinden sonraki (solundaki) harfe bağlanmaz; bu yüzden kelime ortasında boşluk varmış gibi görünür.</li>
+          <li><b>Benzer harfler:</b> birçok harf aynı gövdeyi paylaşır, yalnız noktaları ayırır: <span class="ota" lang="ota" dir="rtl">ب پ ت ث</span>, <span class="ota" lang="ota" dir="rtl">ج چ ح خ</span>, <span class="ota" lang="ota" dir="rtl">س ش</span>. Önce noktaların sayısına ve yerine bak.</li>
+          <li><b>Ünlüler:</b> <span class="ota" lang="ota" dir="rtl">ا و ه ی</span> hem ünsüz hem ünlü okunabilir; kısa ünlülerin çoğu yazılmaz.</li>
+          <li><b>Lamelif ve hemze:</b> lam ile elif yan yana gelince <span class="ota" lang="ota" dir="rtl">لا</span> biçimini alır; hemze (<span class="ota" lang="ota" dir="rtl">ء</span>) kesme gibi bir duraklama gösterir.</li>
+        </ul></div>
+        <div class="btn-row"><a class="btn" href="#/harfler?mod=tani">Harfi tanı alıştırması</a><a class="btn ghost" href="#/harfler?mod=oku">Kelime okuma</a></div>`;
+    }
+    if (tab === "sozluk") {
+      const items = harfWords().sort((a, b) => a.r.localeCompare(b.r, "tr"));
+      return `${head}<p class="muted">Kelime okuma alıştırmasındaki ${items.length} kelime: okunuşu, bugünkü Türkçe karşılığı ve kısa bir örnek. Arap harfli yazıya dokununca okunuşu sesli okunur. Kaynağı yazılı örnekler Ali Öztürk ve Reyhan Çorak'ın <i>Osmanlı Türkçesi</i> kitabından (İÜ AUZEF) alındı; diğer örnek cümleler alıştırma için yazıldı.</p>
+        <label class="field hf-find"><span class="sr-only">Sözlükte ara</span><input type="search" placeholder="Kelime ya da anlam ara" data-hf-find></label>
+        <ul class="hf-dict">${items.map((x) => `<li data-hf-key="${esc((x.r + " " + x.s.tr + " " + x.s.anlam).toLocaleLowerCase("tr"))}" data-hf-w="${esc(x.w)}">${harfInfo(x, true)}${okUsesHtml(x.w)}</li>`).join("")}</ul>`;
+    }
+    if (tab === "iz") {
+      return `${head}<p class="muted">Soluk harfin üzerinden parmağınla ya da fareyle geç. Arap yazısı sağdan sola ve çoğunlukla yukarıdan aşağıya yazılır; noktaları en sona bırak.</p>
+        <div class="hf-trace" id="hf-trace">
+          <div class="hf-trace-top"><b class="ota" lang="ota" dir="rtl" data-hf-cur></b><span data-hf-curname></span>
+            <label class="hf-formsel"><span class="sr-only">Biçim</span><select data-hf-form>${HARF_FORMS.map(([f, l]) => `<option value="${f}">${l}</option>`).join("")}</select></label></div>
+          <canvas width="600" height="600" aria-label="İz sürme alanı"></canvas>
+          <div class="btn-row"><button class="btn ghost" type="button" data-hf-prev>Önceki</button><button class="btn ghost" type="button" data-hf-clear>Temizle</button><button class="btn" type="button" data-hf-next>Sonraki harf</button></div>
+        </div>`;
+    }
+    const total = tab === "tani" ? Object.values(st.L).reduce((a, r) => [a[0] + r[0], a[1] + r[1]], [0, 0]) : st.W;
+    return `${head}<p class="muted">${tab === "tani" ? "Gösterilen harfin adını seç. Harf tek başına ya da kelimedeki baş, orta veya son biçimiyle gelir." : "Arap harfli kelimenin okunuşunu seç. Cevaptan sonra doğru okunuş sesli okunur, kelimenin bugünkü karşılığı ve örnek bir cümle görünür."}
+      ${total[0] ? ` Şimdiye kadar ${total[0]} cevap, %${Math.round((total[1] / total[0]) * 100)} doğru.` : ""}</p>
+      <div id="hf-quiz" data-mod="${tab}"></div>`;
+  }
+
+  // Kelimenin güncel karşılığı ve örnek cümlesi (kelime okuma cevabı ve sözlük sekmesi).
+  function harfInfo(x, withWord) {
+    const s = x.s;
+    return `${withWord ? `<p class="hf-dw"><button type="button" class="ota hf-say" lang="ota" dir="rtl" data-hf-say="${esc(x.r)}">${esc(x.w)}</button> <b>${esc(x.r)}</b></p>` : ""}
+      <p class="hf-tr"><span class="muted">Güncel Türkçe:</span> <b>${esc(s.tr)}</b></p>
+      <p class="hf-ex"><button type="button" class="ota hf-say" lang="ota" dir="rtl" data-hf-say="${esc(s.okunus)}">${esc(s.ornek)}</button></p>
+      <p class="hf-exr"><i>${esc(s.okunus)}</i>${s.anlam && s.anlam !== s.okunus ? ` <span class="muted">· ${esc(s.anlam)}</span>` : ""}</p>${s.kaynak ? `
+      <p class="hf-src muted">Kaynak: ${esc(s.kaynak)}</p>` : ""}`;
+  }
+
+  // Sözlük kelimesinin okuma parçalarında geçtiği yerler (okuma.js yüklüyse).
+  function okUsesHtml(w) {
+    const c = okCourse();
+    if (!c || !window.OKUMA) return "";
+    const uses = okUses(c.slug, w);
+    if (!uses.length) return "";
+    const seen = new Set();
+    // Kitap dışı ek metinlerde sayfa yok: aynı metnin ilk geçtiği yer yeter.
+    const links = uses.filter((u) => !seen.has(u.m.id + (u.p.s || "")) && seen.add(u.m.id + (u.p.s || ""))).slice(0, 4)
+      .map((u) => `<a href="#/okuma/${esc(u.m.id)}?p=${u.i}">${esc(u.m.baslik)}${u.p.s ? ` s. ${esc(u.p.s)}` : ""}</a>`);
+    return `<p class="hf-src muted">Okuma parçalarında: ${links.join(", ")}${uses.length > 4 ? " …" : ""}</p>`;
+  }
+
+  function bindHarfler() {
+    const want = (parseLoc().query || {}).k;
+    if (want) {
+      const li = [...app.querySelectorAll(".hf-dict > li")].find((x) => x.dataset.hfW === want);
+      // route() bind'den sonra sayfayı başa sarar: kaydırmayı bir sonraki kareye bırak.
+      if (li) { li.classList.add("flash"); setTimeout(() => li.scrollIntoView({ block: "center" }), 50); }
+    }
+    app.querySelectorAll("[data-hf-say]").forEach((b) => (b.onclick = () => harfSay(b.dataset.hfSay)));
+    const find = app.querySelector("[data-hf-find]");
+    if (find) find.oninput = () => {
+      const q = find.value.trim().toLocaleLowerCase("tr");
+      app.querySelectorAll(".hf-dict > li").forEach((li) => (li.hidden = !!q && !li.dataset.hfKey.includes(q)));
+    };
+    const quiz = document.getElementById("hf-quiz");
+    if (quiz) runHarfQuiz(quiz);
+    const trace = document.getElementById("hf-trace");
+    if (trace) runHarfTrace(trace);
+  }
+
+  function runHarfQuiz(root) {
+    const mod = root.dataset.mod, st = harfStat();
+    const words = harfWords();
+    const N = 10;
+    let i = 0, ok = 0;
+    const weight = (h) => { const r = st.L[h.ch]; return r ? 1 + (r[0] - r[1]) * 2 / (1 + r[0]) * 3 : 2; }; // zayıf ve yeni harf daha sık
+    const pickLetter = () => {
+      const tot = HARFLER.reduce((a, h) => a + weight(h), 0);
+      let x = Math.random() * tot;
+      return HARFLER.find((h) => (x -= weight(h)) <= 0) || HARFLER[0];
+    };
+    const letterQ = () => {
+      const h = pickLetter();
+      const form = HARF_FORMS[Math.floor(Math.random() * HARF_FORMS.length)][0];
+      const group = HARF_GROUPS.find((g) => g.includes(h.ch)) || "";
+      const near = shuffle(HARFLER.filter((x) => x !== h && group.includes(x.ch)));
+      const rest = shuffle(HARFLER.filter((x) => x !== h && !near.includes(x)));
+      const opts = shuffle([h].concat(near.slice(0, 2), rest).slice(0, 4));
+      return { key: h.ch, show: harfForm(h, form), sub: HARF_FORMS.find(([f]) => f === form)[1] + " biçimi", opts: opts.map((x) => x.name), right: h.name, say: h.name };
+    };
+    const wordQ = () => {
+      const x = words[Math.floor(Math.random() * words.length)];
+      const others = shuffle(words.filter((y) => y !== x)).sort((a, b) => Math.abs(a.r.length - x.r.length) - Math.abs(b.r.length - x.r.length)).slice(0, 8);
+      const opts = shuffle([x.r].concat(shuffle(others).slice(0, 3).map((y) => y.r)));
+      return { show: x.w, sub: "", opts, right: x.r, say: x.r, info: x.s ? harfInfo(x) : "" };
+    };
+    if (mod === "oku" && words.length < 4) { root.innerHTML = `<p class="muted">Okuma alıştırması için yeterli kelime yok.</p>`; return; }
+    const ask = () => {
+      if (!document.body.contains(root)) return;
+      if (i >= N) return finish();
+      const q = mod === "oku" ? wordQ() : letterQ();
+      root.innerHTML = `<div class="hud session-hud"><div class="hud-item"><span class="hud-k">Soru</span><span class="hud-v">${i + 1}/${N}</span></div>
+          <div class="hud-item"><span class="hud-k">Doğru</span><span class="hud-v">${ok}</span></div>
+          <div class="hud-bar" aria-hidden="true"><i style="width:${(i / N) * 100}%"></i></div></div>
+        <div class="hf-card"><p class="hf-big ota" lang="ota" dir="rtl">${q.show}</p>${q.sub ? `<p class="muted small">${q.sub}</p>` : ""}
+          <div class="hf-opts">${q.opts.map((o) => `<button class="btn ghost hf-opt" type="button" data-o="${esc(o)}">${esc(o)}</button>`).join("")}</div>
+          <p class="hf-fb" role="status"></p><div class="btn-row" hidden data-hf-next-row><button class="btn" type="button" data-hf-go>${i + 1 < N ? "Sonraki" : "Sonucu gör"}</button></div></div>`;
+      root.querySelectorAll(".hf-opt").forEach((b) => (b.onclick = () => {
+        const good = b.dataset.o === q.right;
+        root.querySelectorAll(".hf-opt").forEach((x) => { x.disabled = true; if (x.dataset.o === q.right) x.classList.add("correct"); });
+        if (!good) b.classList.add("wrong");
+        if (good) ok++;
+        if (mod === "oku") { st.W[0]++; if (good) st.W[1]++; }
+        else { const r = st.L[q.key] || (st.L[q.key] = [0, 0]); r[0]++; if (good) r[1]++; }
+        saveStudy();
+        const fb = root.querySelector(".hf-fb");
+        fb.innerHTML = (good ? "<b>Doğru.</b>" : `<b>Doğrusu:</b> ${esc(q.right)}`) + (q.info ? `<div class="hf-info">${q.info}</div>` : "");
+        fb.querySelectorAll("[data-hf-say]").forEach((x) => (x.onclick = () => harfSay(x.dataset.hfSay)));
+        harfSay(q.say);
+        root.querySelector("[data-hf-next-row]").hidden = false;
+        const go = root.querySelector("[data-hf-go]");
+        go.onclick = () => { i++; ask(); };
+        go.focus();
+      }));
+    };
+    const finish = () => {
+      const key = dayKey(Date.now()), wasActive = isActive(key);
+      const day = dayRec(key);
+      day.game = (day.game || 0) + 1;
+      saveStudy();
+      afterActivity(wasActive, key);
+      root.innerHTML = `<div class="desk-card empty-state"><h3>${ok}/${N} doğru</h3>
+        <p class="muted">${ok >= 9 ? "Çok iyi. Bir sonraki adımda kelime okumayı dene." : ok >= 6 ? "İyi gidiyor. Zorlandığın harfler bir sonraki turda daha sık gelecek." : "Tabloya bir göz atıp yeniden dene; zorlandığın harfler daha sık gelecek."}</p>
+        <div class="btn-row"><button class="btn" type="button" data-hf-again>Yeni tur</button><a class="btn ghost" href="#/harfler">Harf tablosu</a></div></div>`;
+      root.querySelector("[data-hf-again]").onclick = () => { i = 0; ok = 0; ask(); };
+    };
+    ask();
+  }
+
+  function runHarfTrace(root) {
+    const cv = root.querySelector("canvas"), ctx = cv.getContext("2d");
+    const sel = root.querySelector("[data-hf-form]");
+    let idx = 0, drawing = false, last = null;
+    const css = getComputedStyle(document.documentElement);
+    const paint = () => {
+      const h = HARFLER[idx], g = harfForm(h, sel.value);
+      root.querySelector("[data-hf-cur]").textContent = g;
+      root.querySelector("[data-hf-curname]").textContent = `${h.name} · ${h.val}`;
+      ctx.clearRect(0, 0, cv.width, cv.height);
+      ctx.fillStyle = css.getPropertyValue("--line-strong").trim() || "#bbb";
+      ctx.globalAlpha = 0.45;
+      ctx.font = '360px "Noto Naskh Arabic", serif';
+      ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.direction = "rtl";
+      ctx.fillText(g, cv.width / 2, cv.height / 2 + 20);
+      ctx.globalAlpha = 1;
+    };
+    const pos = (e) => { const r = cv.getBoundingClientRect(); return [(e.clientX - r.left) * cv.width / r.width, (e.clientY - r.top) * cv.height / r.height]; };
+    cv.addEventListener("pointerdown", (e) => { drawing = true; last = pos(e); cv.setPointerCapture(e.pointerId); e.preventDefault(); });
+    cv.addEventListener("pointermove", (e) => {
+      if (!drawing) return;
+      const p = pos(e);
+      ctx.strokeStyle = css.getPropertyValue("--navy").trim() || "#1b2a4a";
+      ctx.lineWidth = 18; ctx.lineCap = "round"; ctx.lineJoin = "round";
+      ctx.beginPath(); ctx.moveTo(last[0], last[1]); ctx.lineTo(p[0], p[1]); ctx.stroke();
+      last = p;
+    });
+    const end = () => { drawing = false; };
+    cv.addEventListener("pointerup", end); cv.addEventListener("pointercancel", end);
+    root.querySelector("[data-hf-clear]").onclick = paint;
+    root.querySelector("[data-hf-next]").onclick = () => { idx = (idx + 1) % HARFLER.length; paint(); harfSay(HARFLER[idx].name); };
+    root.querySelector("[data-hf-prev]").onclick = () => { idx = (idx + HARFLER.length - 1) % HARFLER.length; paint(); harfSay(HARFLER[idx].name); };
+    sel.onchange = paint;
+    (document.fonts && document.fonts.load ? document.fonts.load('40px "Noto Naskh Arabic"', "ب") : Promise.resolve()).then(paint, paint);
+  }
+

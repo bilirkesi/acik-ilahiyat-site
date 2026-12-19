@@ -25,6 +25,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
 from coursegraph.indexer import TR_FOLD_MAP, fold  # noqa: E402
+from app_template import app_source
 
 # Elle yazılan kaynak; site/ build çıktısıdır (template'ten kopyalanır), taranmaz.
 SOURCE_DIRS = ("coursegraph", "scripts", "generator", "extensions", "tests")
@@ -75,7 +76,7 @@ class TestOneFoldTable(unittest.TestCase):
                                  "harf kayması görünmez. Sözlük ya da TR_FOLD_MAP kullan.")
 
     def test_site_template_has_one_fold_table(self) -> None:
-        app = (ROOT / "generator" / "site-template" / "app.js").read_text(encoding="utf-8")
+        app = app_source()
         # PLAIN (sesli okunuş için büyük harfi koruyan â/î/û sadeleştirmesi) katlama tablosu değildir.
         tables = [o for o in OBJ.findall(app) if is_fold_table(o)]
         self.assertEqual(len(tables), 1, "app.js'te tek Türkçe katlama tablosu (CG_FOLD) olmalı")
@@ -84,7 +85,7 @@ class TestOneFoldTable(unittest.TestCase):
 @unittest.skipUnless(shutil.which("node"), "node yok")
 class TestBrowserFoldMatchesPython(unittest.TestCase):
     def test_fold_norm_and_chat_norm(self) -> None:
-        app = (ROOT / "generator" / "site-template" / "app.js").read_text(encoding="utf-8")
+        app = app_source()
         grab = lambda pat: re.search(pat, app, re.S).group(0)  # noqa: E731
         js = "\n".join([
             grab(r"const CG_FOLD = \{[^}]*\};"),
