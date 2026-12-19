@@ -778,6 +778,27 @@ def write_static_pages(site, site_url, uni, data, robots, v, csp_meta):
     return paths
 
 
+# Sürüm damgasına giren, kabuk dışındaki site kökü dosyaları: app.js bunları ?v=<sürüm> ile tembel yükler.
+VERSION_EXTRA = ["chat.js"]
+
+
+def content_version(site, page_template):
+    """Sürüm damgası (pu-version, sw.js VERSION, ?v=) içerikten hesaplanır, saatten değil.
+
+    Aynı girdiler aynı damgayı verir: içerik değişmeyen bir yayın service worker'ı güncellemez,
+    telefonlar kabuğu yeniden indirmez, açık sekmeler yenilenmez. index.html damgayı kendisi
+    taşıdığı için özete {{V}} yerleştirilmemiş şablonu girer; sw.js özetin sonucudur, girmez."""
+    h = hashlib.sha256()
+    for path, r in shell_manifest(site):
+        if path != "index.html":
+            h.update(f"{path}\0{r}\n".encode())
+    for name in VERSION_EXTRA:
+        if (site / name).exists():
+            h.update(f"{name}\0{rev(site / name)}\n".encode())
+    h.update(page_template.encode("utf-8"))
+    return str(int(h.hexdigest()[:10], 16))
+
+
 def shell_manifest(site):
     files = [site / n for n in SHELL_FILES if (site / n).exists()]
     for d in SHELL_DIRS:
@@ -829,7 +850,6 @@ if __name__ == "__main__":
                                   + ";\n", encoding="utf-8")
     write_okuma(proj.root, site, order)
     write_cizgi(proj.root, site, order)
-    v = str(int(time.time()))
     shutil.copy2(TEMPLATE_DIR / "app.js", site / "app.js")
     shutil.copy2(TEMPLATE_DIR / "boot.js", site / "boot.js")
     shutil.copy2(TEMPLATE_DIR / "styles.css", site / "styles.css")
@@ -879,24 +899,26 @@ if __name__ == "__main__":
     gsv_tag = f'<meta name="google-site-verification" content="{html.escape(gsv)}">\n' if gsv else ""
     page = (TEMPLATE_DIR / "index.html").read_text(encoding="utf-8")
     csp_meta = "".join(re.findall(r'<meta http-equiv="Content-Security-Policy"[^>]*>\n', page))
-    static_paths = write_static_pages(site, site_url, uni, data, robots, v, csp_meta)
-    write_sitemap(site, site_url, noindex, static_paths)
     static_links = " · ".join(f'<a href="{STATIC_DIR}/{x["slug"]}/">{html.escape(x.get("subject") or x["slug"])}</a>'
                               for x in data)
     for k, val in {"{{NAME}}": html.escape(uni["name"]), "{{TAGLINE}}": html.escape(uni.get("tagline", "")),
-                   "{{DESCRIPTION}}": html.escape(desc), "{{ISSUER}}": issuer, "{{V}}": v,
+                   "{{DESCRIPTION}}": html.escape(desc), "{{ISSUER}}": issuer,
                    "{{PRIMARY}}": primary, "{{SHORT}}": html.escape(short), "{{URL}}": html.escape(site_url),
                    "{{ROBOTS}}": robots, "{{GSV}}": gsv_tag, "{{STATIC_LINKS}}": static_links}.items():
         page = page.replace(k, val)
     if not site_url:  # adres bilinmiyorsa mutlak adres isteyen etiketleri at (görsel göreli kalır)
         page = re.sub(r'<link rel="canonical" href="">\n|<meta property="og:url" content="">\n', "", page)
-    (site / "index.html").write_text(page, encoding="utf-8")
-    # PWA: manifest + service worker (aynı {{V}} ile önbellek kırılır).
+    # PWA: manifest + service worker (aynı {{V}} ile önbellek kırılır). Manifest kabukta olduğu
+    # için damgadan önce yazılır.
     manifest = (TEMPLATE_DIR / "manifest.webmanifest").read_text(encoding="utf-8")
     for k, val in {"{{NAME}}": uni["name"], "{{SHORT}}": short, "{{DESCRIPTION}}": desc,
                    "{{PAPER}}": paper, "{{PRIMARY}}": primary}.items():
         manifest = manifest.replace(k, val)
     (site / "manifest.webmanifest").write_text(manifest, encoding="utf-8")
+    v = content_version(site, page)
+    static_paths = write_static_pages(site, site_url, uni, data, robots, v, csp_meta)
+    write_sitemap(site, site_url, noindex, static_paths)
+    (site / "index.html").write_text(page.replace("{{V}}", v), encoding="utf-8")
     shell = shell_manifest(site)
     sw = (TEMPLATE_DIR / "sw.js").read_text(encoding="utf-8").replace("{{V}}", v).replace("/*SHELL*/[]", json.dumps(shell))
     (site / "sw.js").write_text(sw, encoding="utf-8")
