@@ -10,7 +10,7 @@ term: guz
 question_count: 60
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T21:52:40Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T22:10:47Z }
 resource: /courses/ataturk-ilkeleri-1/exams/past/20242025-guz-final-a.md
 ---
 
@@ -108,7 +108,7 @@ E) Genel Deniz Seferleri Antlaşması
 
 **Çözüm:** Doğru cevap A) Montrö Boğazlar Sözleşmesi; konu ünitesi Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi; ilgili ders bölümleri 6. bölüm.
 
-## 6. Yunanlılar, Kütahya-Eskişehir Muharebeleri başarılarından elde ettikleri moral ve İngilizlerin de teşvikiyle Anadolu’da ilerlemelerine devam etmek ve Millî Hükûmeti zor duruma sok mak istemişlerdir. Ayrıca İngiliz Başbakanı Lloyd George’un İngiltere Parlamentosunda “Türk ordu - sunu yenmiş bulunan Yunanistan’ın Sevr Antlaş - ması esaslarıyla yetinmeyeceği” şeklindeki kışkırtıcı söylemleri de Yunanistan’ı taarruz konusunda cesa retlendirmiştir. Kesintisiz 22 gün 22 gece devam eden kanlı muharebenin sonunda Yunanlılar Türkler karşısında yenilgiye uğramıştır. Yukarıdaki parçada sözü edilen Milli Mücadele muharebesi aşağıdakilerden hangisidir?
+## 6. Yunanlılar, Kütahya-Eskişehir Muharebeleri başarılarından elde ettikleri moral ve İngilizlerin de teşvikiyle Anadolu’da ilerlemelerine devam etmek ve Millî Hükûmeti zor duruma sokmak istemişlerdir. Ayrıca İngiliz Başbakanı Lloyd George’un İngiltere Parlamentosunda “Türk ordu - sunu yenmiş bulunan Yunanistan’ın Sevr Antlaş - ması esaslarıyla yetinmeyeceği” şeklindeki kışkırtıcı söylemleri de Yunanistan’ı taarruz konusunda cesa retlendirmiştir. Kesintisiz 22 gün 22 gece devam eden kanlı muharebenin sonunda Yunanlılar Türkler karşısında yenilgiye uğramıştır. Yukarıdaki parçada sözü edilen Milli Mücadele muharebesi aşağıdakilerden hangisidir?
 
 *Ünite:* Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler
 
@@ -126,7 +126,7 @@ E) Başkomutanlık Meydan Muharebesi
 
 **Çözüm:** Doğru cevap C) Sakarya Meydan Muharebesi; konu ünitesi Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler; ilgili ders bölümleri 5. bölüm.
 
-## 7. “Dünya Savaşı bize bir ders verdi ve tecrübe ka - zandırdı. Saltanat ve halifelik İstanbul’da kalacaksa da gerçek hükümetin, milli hü kümetin merkezi Anadolu’da olacak; yani, İstanbul’dan daha iyi korunan yurdun orta yerinde bulunacaktır.” Mustafa Kemal Paşa'nın 1921 yılında Amerikalı bir gazeteciye verdiği yukarıdaki demeçte ifade ettiği konu aşağıdakilerden hangisidir?
+## 7. “Dünya Savaşı bize bir ders verdi ve tecrübe ka - zandırdı. Saltanat ve halifelik İstanbul’da kalacaksa da gerçek hükümetin, milli hükümetin merkezi Anadolu’da olacak; yani, İstanbul’dan daha iyi korunan yurdun orta yerinde bulunacaktır.” Mustafa Kemal Paşa'nın 1921 yılında Amerikalı bir gazeteciye verdiği yukarıdaki demeçte ifade ettiği konu aşağıdakilerden hangisidir?
 
 *Ünite:* Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri
 
@@ -162,7 +162,7 @@ E) Sevr Antlaşması
 
 **Çözüm:** Doğru cevap D) Mudanya Mütarekesi; konu ünitesi Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu; ilgili ders bölümleri 3. bölüm.
 
-## 9. İtilaf Devletleri Lozan Konferansı'na TBMM Hükümeti'nin yanında İstanbul Hükümeti'ni de çağ ırmakla aşağıdakilerden hangisi ni amaçlamıştır?
+## 9. İtilaf Devletleri Lozan Konferansı'na TBMM Hükümeti'nin yanında İstanbul Hükümeti'ni de çağ ırmakla aşağıdakilerden hangisini amaçlamıştır?
 
 *Ünite:* Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi
 
@@ -173,7 +173,7 @@ E) Sevr Antlaşması
 **Cevap anahtarı:** E) Türk milleti arasında ikilik yarat mayı ve Milli Mücadeleyi akamete uğratmayı
 
 A) İstanbul Hük ûmeti ile TBMM Hük ûmeti arasındaki anlaşmazlıkları çözmeyi
-B) İstanbul Hükümeti 'nin TBMM Hükümeti 'ni tanımasını sağlamayı
+B) İstanbul Hükümeti'nin TBMM Hükümeti'ni tanımasını sağlamayı
 C) TBMM Hükümeti'nin Avrupa'ya tanıtılmasını sağlamayı
 D) İki hükümetin de güvenini kazanmayı
 E) Türk milleti arasında ikilik yarat mayı ve Milli Mücadeleyi akamete uğratmayı *
@@ -358,7 +358,7 @@ E) Bulgaristan
 
 **Çözüm:** Doğru cevap C) Fransa; konu ünitesi Atatürk Dönemi Türk Dış Politikası (1923-1938); ilgili ders bölümleri 8. bölüm.
 
-## 20. olağanüstü bir dönem de ihtiyaçları karşılamak ve geçici olarak ortaya çıkan kısmi iktidar boşluğunu doldurmak üzere hazırlanmış kısa bir anayasadır. Bu Anayasa aynı zamanda yeni oluşmakta olan Yeni Türk Devleti’nin kuruluş felsefesinin önemli aşamalarından biridir. Yukarıdaki parçada boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+## 20. olağanüstü bir dönemde ihtiyaçları karşılamak ve geçici olarak ortaya çıkan kısmi iktidar boşluğunu doldurmak üzere hazırlanmış kısa bir anayasadır. Bu Anayasa aynı zamanda yeni oluşmakta olan Yeni Türk Devleti’nin kuruluş felsefesinin önemli aşamalarından biridir. Yukarıdaki parçada boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
 
 *Ünite:* İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar
 
@@ -502,7 +502,7 @@ E) Kars Antlaşması
 
 **Çözüm:** Doğru cevap B) Gümrü Antlaşması; konu ünitesi Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi; ilgili ders bölümleri 6. bölüm.
 
-## 28. TBMM Hükûmeti'nin İtilaf Devletleri'nce resmen tanınmasını sağlayan -------, Türk Kurtuluş Savaşı’nın zaferle sonuçlandığını gösteren ilk diplomatik ve siyasi belge olması açısından fevkâlede önemlidir. Yukarıdaki parçada boş bırakılan yer i aşağıdakilerden hangisi doğru şekilde tamamlar?
+## 28. TBMM Hükûmeti'nin İtilaf Devletleri'nce resmen tanınmasını sağlayan -------, Türk Kurtuluş Savaşı’nın zaferle sonuçlandığını gösteren ilk diplomatik ve siyasi belge olması açısından fevkâlede önemlidir. Yukarıdaki parçada boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
 
 *Ünite:* Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi
 
@@ -531,7 +531,7 @@ E) Mudanya Mütarekesi *
 **Cevap anahtarı:** D) Büyük Millet Meclisi nin, illerin ileri gelenleri arasından belirlenen üyelerden oluşması
 
 A) Türkiye Devleti 'nin, Büyük Millet Meclisi tarafından yönetilmesi
-B) Egemenliğin kayıtsız şartsız millet e ait olması
+B) Egemenliğin kayıtsız şartsız millete ait olması
 C) Yönetim şekli nin halkın, mukadderatını bizzat ve bilfiil idare etmesi esasına dayanması
 D) Büyük Millet Meclisi nin, illerin ileri gelenleri arasından belirlenen üyelerden oluşması *
 E) Yürütme gücü ve yasama yetkisi nin milletin tek ve hakiki temsilcisi olan Büyük Millet Meclisinde toplanması
@@ -574,7 +574,7 @@ E) Sanayi açıdan gelişmiş bir şehir olması
 
 **Çözüm:** Doğru cevap B) Millî Mücadele’nin merkezi olması; konu ünitesi Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler; ilgili ders bölümleri 7. bölüm.
 
-## 32. Başta İngilizler olmak üzere İtilaf Devletleri Mebusan Meclisini, Türklerle imzalayacakları kalıcı barışı onaylayacak hukuki bir zemin olarak gördüklerinden tepki göstermemişlerdir. Ancak Türk mil leti ve Kuvayı Milliye’nin birlikte vermiş olduğu kararlı mücadeleden rahatsız olan ve prestij kaybettiğini düşünen İtilaf devletleri, Meclisin almış olduğu Misak-ı Millî kararları karşısında Londra’da bir araya gelmiş ve özellikle de Lloyd George’nin yo ğun çabaları sonunda ------- karar vermişlerdir. Yukarıdaki parçada boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+## 32. Başta İngilizler olmak üzere İtilaf Devletleri Mebusan Meclisini, Türklerle imzalayacakları kalıcı barışı onaylayacak hukuki bir zemin olarak gördüklerinden tepki göstermemişlerdir. Ancak Türk milleti ve Kuvayı Milliye’nin birlikte vermiş olduğu kararlı mücadeleden rahatsız olan ve prestij kaybettiğini düşünen İtilaf devletleri, Meclisin almış olduğu Misak-ı Millî kararları karşısında Londra’da bir araya gelmiş ve özellikle de Lloyd George’nin yoğun çabaları sonunda ------- karar vermişlerdir. Yukarıdaki parçada boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
 
 *Ünite:* Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu
 
@@ -912,7 +912,7 @@ E) Kazanılan savaşa rağmen düzenli ordu-Kuvayı Milliye tartışması nın s
 
 **Çözüm:** Doğru cevap E) Kazanılan savaşa rağmen düzenli ordu-Kuvayı Milliye tartışması nın son bulmaması; konu ünitesi Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler; ilgili ders bölümleri 5. bölüm.
 
-## 51. Milli Mücadele'de direnişin sürdüğü sırada TBMM tarafından 6 Şu bat 1921 tarih ve 93 numaralı Kanun ile “Gazi” ünvanı verilen il aşağıdakilerden hangisidir?
+## 51. Milli Mücadele'de direnişin sürdüğü sırada TBMM tarafından 6 Şubat 1921 tarih ve 93 numaralı Kanun ile “Gazi” ünvanı verilen il aşağıdakilerden hangisidir?
 
 *Ünite:* Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu
 

@@ -10,7 +10,7 @@ term: guz
 question_count: 60
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T21:52:40Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T22:10:47Z }
 resource: /courses/ataturk-ilkeleri-1/exams/past/20252026-guz-final-d.md
 ---
 
@@ -72,7 +72,7 @@ E) Üyelerinin kendi aralarında anlaşmazlık yaşaması
 
 **Çözüm:** Doğru cevap C) Şeyh Sait İsyanı ile bağlantısının olması; konu ünitesi Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler; ilgili ders bölümleri 7. bölüm.
 
-## 4. Mondros Mütarekesi'nden sonr a, mütarekede işgaline dair bir hüküm bulunmadığı halde hiçbir kanuni dayanağı olma dan İngilizler tarafından ilk işgal edilen Türk toprağı aşağıdakilerden hangisidir?
+## 4. Mondros Mütarekesi'nden sonra, mütarekede işgaline dair bir hüküm bulunmadığı halde hiçbir kanuni dayanağı olma dan İngilizler tarafından ilk işgal edilen Türk toprağı aşağıdakilerden hangisidir?
 
 *Ünite:* Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu
 
@@ -108,7 +108,7 @@ E) Halifeliğin kaldırılması
 
 **Çözüm:** Doğru cevap D) Saltanatın kaldırılması; konu ünitesi Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi; ilgili ders bölümleri 6. bölüm.
 
-## 6. 23 Nisan 1920’de açılan TBMM bir meclis hükûmeti kurması ve birçok kararlar almasına ve uygulamasına karşın, kendisi anayasa temeline sahip değildi. Nitekim Mecliste yapılan konuşmalarda bir anayasanın yapılması gerekliliği sık sık dile getiriliyordu. Meclis bünyesinde kurulan Encümen-i Mahsusa (Özel Komisyon) 24 madde ve bir geçi ci maddeden oluşan Anayasa taslağını hazırlayarak Meclise sundu. Taslak üzerinde yapılan görüşmeler den sonra 20 Ocak 1921’de TBMM’nin çıkardığı 85. Kanun olarak kabul edildi. Yukarıdaki parçada sözü edilen kanun aşağıdakilerden hangisidir?
+## 6. 23 Nisan 1920’de açılan TBMM bir meclis hükûmeti kurması ve birçok kararlar almasına ve uygulamasına karşın, kendisi anayasa temeline sahip değildi. Nitekim Mecliste yapılan konuşmalarda bir anayasanın yapılması gerekliliği sık sık dile getiriliyordu. Meclis bünyesinde kurulan Encümen-i Mahsusa (Özel Komisyon) 24 madde ve bir geçici maddeden oluşan Anayasa taslağını hazırlayarak Meclise sundu. Taslak üzerinde yapılan görüşmeler den sonra 20 Ocak 1921’de TBMM’nin çıkardığı 85. Kanun olarak kabul edildi. Yukarıdaki parçada sözü edilen kanun aşağıdakilerden hangisidir?
 
 *Ünite:* Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi
 
@@ -786,7 +786,7 @@ E) Akılcı
 
 A) Düşmanın işgallerinde caydırıcı rol oynamaları
 B) Düşman birliklerine zarar vermeleri
-C) TBMM’ye yönelik ayaklanmaları n bastırılmasında önemli rol oynamaları
+C) TBMM’ye yönelik ayaklanmaların bastırılmasında önemli rol oynamaları
 D) Düşman birliklerinin ilerleyişini kesin olarak durdurmaları *
 E) Düzenli ordu kuruluncaya kadar yurdu savunmaları
 

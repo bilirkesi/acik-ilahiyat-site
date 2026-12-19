@@ -10,7 +10,7 @@ term: guz
 question_count: 60
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T21:52:40Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T22:10:47Z }
 resource: /courses/ataturk-ilkeleri-1/exams/past/20222023-guz-final-a.md
 ---
 
@@ -270,7 +270,7 @@ E) Balfour Deklarasyonu *
 
 **Çözüm:** Doğru cevap E) Balfour Deklarasyonu; konu ünitesi Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler; ilgili ders bölümleri 5. bölüm.
 
-## 15. -------, 10 Ağustos 1920’de Osmanlı Devleti ile İngiltere, Fransa, İtalya, Japonya, Ermenistan, Belçika, Yunanistan, Polonya, Romanya, Sırp-Hırvat-Slovenya ve Çekoslovakya arasında imzalanmıştır. Toplam 433 maddeden oluşan antlaşma ile Türkler için büyük güçlerin denetimi altında olan İstanbul ve küçülmüş bir Anadolu öngörülmüştür. Yukarıdaki par çada boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+## 15. -------, 10 Ağustos 1920’de Osmanlı Devleti ile İngiltere, Fransa, İtalya, Japonya, Ermenistan, Belçika, Yunanistan, Polonya, Romanya, Sırp-Hırvat-Slovenya ve Çekoslovakya arasında imzalanmıştır. Toplam 433 maddeden oluşan antlaşma ile Türkler için büyük güçlerin denetimi altında olan İstanbul ve küçülmüş bir Anadolu öngörülmüştür. Yukarıdaki parçada boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
 
 *Ünite:* Atatürk Dönemi Türk Dış Politikası (1923-1938)
 
@@ -538,7 +538,7 @@ E) Mondros Mütarekesi'nin imzalanması
 
 **Çözüm:** Doğru cevap C) Yunanlıların İzmir’i işgali; konu ünitesi Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu; ilgili ders bölümleri 3. bölüm.
 
-## 30. 1912 yılından itibaren İtalya'nın işgali altında bulunan ve Lozan Barış Antlaşması ile resmen İtalya'ya bırakıl an adalar aşağıdakilerin hangisinde birlikte ve doğru olarak verilmiştir?
+## 30. 1912 yılından itibaren İtalya'nın işgali altında bulunan ve Lozan Barış Antlaşması ile resmen İtalya'ya bırakılan adalar aşağıdakilerin hangisinde birlikte ve doğru olarak verilmiştir?
 
 *Ünite:* Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi
 
@@ -628,7 +628,7 @@ E) Jeopolitik önemi *
 
 **Çözüm:** Doğru cevap E) Jeopolitik önemi; konu ünitesi Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri; ilgili ders bölümleri 4. bölüm.
 
-## 35. "Dilde, fikirde, işte birlik" sözünün s öyleyen Osmanlı aydını aşağıdakilerden hangisidir?
+## 35. "Dilde, fikirde, işte birlik" sözünün söyleyen Osmanlı aydını aşağıdakilerden hangisidir?
 
 *Ünite:* Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu
 
@@ -676,7 +676,7 @@ E) Azınlıklar Türklerle beraber eğitim alacak kendi okullarını açamayacak
 
 A) Yönetim şekli nin halkın, mukadderatını bizzat ve bilfiil idare etmesi esasına dayanması
 B) Yürütme gücü ve yasama yetkisi nin milletin tek ve hakiki temsilcisi olan Büyük Millet Meclisinde toplanması
-C) Egemenliğin kayıtsız şartsız millet e ait olması
+C) Egemenliğin kayıtsız şartsız millete ait olması
 D) Büyük Millet Meclisi nin, illerin ileri gelenleri arasından belirlenen üyelerden oluşması *
 E) Türkiye Devleti 'nin, Büyük Millet Meclisi tarafından yönetilmesi
 
@@ -700,11 +700,11 @@ E) Osmanlı Bankası *
 
 **Çözüm:** Doğru cevap E) Osmanlı Bankası; konu ünitesi Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi; ilgili ders bölümleri 6. bölüm.
 
-## 39. Aşağıdakilerden hangisi Halife Abdülmecid'in halifeliğin kaldırılmasın a etk i eden davranışlarından biri değildir?
+## 39. Aşağıdakilerden hangisi Halife Abdülmecid'in halifeliğin kaldırılmasına etki eden davranışlarından biri değildir?
 
-*Ünite:* Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler
+*Ünite:* Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu
 
-*İlgili bölümler:* 7. bölüm (Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler)
+*İlgili bölümler:* 1. bölüm (Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu)
 
 *Anahtar kelimeler:* Halife Abdülmecid'in
 
@@ -716,7 +716,7 @@ C) Allah’ın Gölgesi (Zıllullah) unvanını da kullanarak İstanbul’daki y
 D) "Halife-i Müslimin" unvanı kullanmakta ısrar etmesi *
 E) Başbakan İsmet İnönü'ye bir mektup göndererek, halifelik hazinesi oluşturularak devlet bütçesinden yardım yapılmasını talep etmesi
 
-**Çözüm:** Doğru cevap D) "Halife-i Müslimin" unvanı kullanmakta ısrar etmesi; konu ünitesi Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler; ilgili ders bölümleri 7. bölüm.
+**Çözüm:** Doğru cevap D) "Halife-i Müslimin" unvanı kullanmakta ısrar etmesi; konu ünitesi Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu; ilgili ders bölümleri 1. bölüm.
 
 ## 40. 1923-1932 Türkiye-Sovyet Rusya ilişkileriyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?
 
@@ -914,7 +914,7 @@ E) Başkomutanlık Muharebesi
 
 **Çözüm:** Doğru cevap C) Sakarya Muharebesi; konu ünitesi Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler; ilgili ders bölümleri 5. bölüm.
 
-## 51. Halk Fırkası'nın (Partisi'nin) örgütsel temeli ni oluşturan cemiyet aşağıdakilerden hangisidir?
+## 51. Halk Fırkası'nın (Partisi'nin) örgütsel temelini oluşturan cemiyet aşağıdakilerden hangisidir?
 
 *Ünite:* İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar
 
@@ -932,7 +932,7 @@ E) Türk Ocakları
 
 **Çözüm:** Doğru cevap D) Anadolu ve Rumeli Müdafaa-ı Hukuk Cemiyeti; konu ünitesi İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar; ilgili ders bölümleri 2. bölüm.
 
-## 52. “Dünya Savaşı bize bir ders verdi ve tecrübe ka - zandırdı. Saltanat ve halifelik İstanbul’da kalacaksa da gerçek hükümetin, milli hü kümetin merkezi Anadolu’da olacak; yani, İstanbul’dan daha iyi korunan yurdun orta yerinde bulunacaktır.” Mustafa Kemal Paşa'nın 1921 yılında Amerikalı bir gazeteciye verdiği yukarıdaki demeçte ifade ettiği konu aşağıdakilerden hangisidir?
+## 52. “Dünya Savaşı bize bir ders verdi ve tecrübe ka - zandırdı. Saltanat ve halifelik İstanbul’da kalacaksa da gerçek hükümetin, milli hükümetin merkezi Anadolu’da olacak; yani, İstanbul’dan daha iyi korunan yurdun orta yerinde bulunacaktır.” Mustafa Kemal Paşa'nın 1921 yılında Amerikalı bir gazeteciye verdiği yukarıdaki demeçte ifade ettiği konu aşağıdakilerden hangisidir?
 
 *Ünite:* Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri
 
@@ -986,7 +986,7 @@ E) Londra Sözleşmesi
 
 **Çözüm:** Doğru cevap C) Sykes-Picot Antlaşması; konu ünitesi Atatürk Dönemi Türk Dış Politikası (1923-1938); ilgili ders bölümleri 8. bölüm.
 
-## 55. Mondros Mütarekesi'nden sonr a, mütarekede işgaline dair bir hüküm bulunmadığı halde hiçbir kanuni dayanağı olma dan İngilizler tarafından ilk işgal edilen Türk toprağı aşağıdakilerden hangisidir?
+## 55. Mondros Mütarekesi'nden sonra, mütarekede işgaline dair bir hüküm bulunmadığı halde hiçbir kanuni dayanağı olma dan İngilizler tarafından ilk işgal edilen Türk toprağı aşağıdakilerden hangisidir?
 
 *Ünite:* Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu
 
@@ -1004,7 +1004,7 @@ E) Musul *
 
 **Çözüm:** Doğru cevap E) Musul; konu ünitesi Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu; ilgili ders bölümleri 3. bölüm.
 
-## 56. Mustafa Kemal Paşa'nın 1 Nisan 1923 tarihinde TBMM'de seçim kararı al ındıktan sonra 8 Nisan'da Müdafaa-i Hukuk Grubu'na açıkladığı ilkelere ne ad verilir?
+## 56. Mustafa Kemal Paşa'nın 1 Nisan 1923 tarihinde TBMM'de seçim kararı alındıktan sonra 8 Nisan'da Müdafaa-i Hukuk Grubu'na açıkladığı ilkelere ne ad verilir?
 
 *Ünite:* Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri
 
@@ -1040,13 +1040,13 @@ E) Ziya Gökalp *
 
 **Çözüm:** Doğru cevap E) Ziya Gökalp; konu ünitesi Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler; ilgili ders bölümleri 7. bölüm.
 
-## 58. Aşağıdakilerden hangisi Sevr Antlaşması 'na karşı gösterilen tepkilerden biri değildir?
+## 58. Aşağıdakilerden hangisi Sevr Antlaşması'na karşı gösterilen tepkilerden biri değildir?
 
 *Ünite:* Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri
 
 *İlgili bölümler:* 4. bölüm (Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri)
 
-*Anahtar kelimeler:* Sevr Antlaşması
+*Anahtar kelimeler:* Sevr Antlaşması'na
 
 **Cevap anahtarı:** B) İstanbul basını tarafından antlaşmanın Türkler için öngördüğü esaslarının yoğun bir şekilde desteklenmesi
 

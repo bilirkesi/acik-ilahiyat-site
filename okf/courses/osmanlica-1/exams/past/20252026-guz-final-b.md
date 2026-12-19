@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T13:45:24Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T22:10:47Z }
 resource: /courses/osmanlica-1/exams/past/20252026-guz-final-b.md
 ---
 
@@ -112,7 +112,7 @@ E) aslî harfler
 
 **Çözüm:** Doğru cevap C) zâid harfler; konu ünitesi Arapça Kelimelerin Yapısı; ilgili ders bölümleri 6. bölüm.
 
-## 6. Arap alfabesindeki kef ’in üzerine “keşide” denilen çizgi ilavesiyle oluşturulan harf aşağıdakilerden hangisidir?
+## 6. Arap alfabesindeki kef’in üzerine “keşide” denilen çizgi ilavesiyle oluşturulan harf aşağıdakilerden hangisidir?
 
 *Ünite:* Osmanlı Türkçesi Alfabesi
 

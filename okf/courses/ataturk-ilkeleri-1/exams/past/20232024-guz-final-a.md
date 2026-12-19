@@ -10,7 +10,7 @@ term: guz
 question_count: 59
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T21:52:40Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T22:10:47Z }
 resource: /courses/ataturk-ilkeleri-1/exams/past/20232024-guz-final-a.md
 ---
 
@@ -558,7 +558,7 @@ E) Egemenliğin kayıtsız şartsız ulusa ait olması
 
 **Çözüm:** Doğru cevap C) Aşar vergisinin olduğu gibi korunup devletin gelirinin artırılması; konu ünitesi Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler; ilgili ders bölümleri 5. bölüm.
 
-## 31. Başta İzmir olmak üzere bütün Anadolu'da İzmir’in Yunanistan’a katılmasını kabul etmeyenler tarafından kurul an cemiyet aşağıdakilerden hangisidir?
+## 31. Başta İzmir olmak üzere bütün Anadolu'da İzmir’in Yunanistan’a katılmasını kabul etmeyenler tarafından kurulan cemiyet aşağıdakilerden hangisidir?
 
 *Ünite:* Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu
 
@@ -774,7 +774,7 @@ E) Vilayat-ı Şarkiye Müdafaa-i Hukuk Cemiyeti
 
 **Çözüm:** Doğru cevap C) Hınçak Cemiyeti; konu ünitesi Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu; ilgili ders bölümleri 3. bölüm.
 
-## 43. Sivas Kongresi sonrasında alınan kararların halka duyurulması ve millî birli ğin sağlanması i çin çıkarılan ve Milli Mücadele’nin ilk resmî yayın organı da sayılabilecek gazete aşağıdakilerden hangisidir?
+## 43. Sivas Kongresi sonrasında alınan kararların halka duyurulması ve millî birli ğin sağlanması için çıkarılan ve Milli Mücadele’nin ilk resmî yayın organı da sayılabilecek gazete aşağıdakilerden hangisidir?
 
 *Ünite:* İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar
 

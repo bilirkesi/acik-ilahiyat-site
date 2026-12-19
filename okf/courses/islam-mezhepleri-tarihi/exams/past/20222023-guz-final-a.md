@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T21:52:40Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T22:10:47Z }
 resource: /courses/islam-mezhepleri-tarihi/exams/past/20222023-guz-final-a.md
 ---
 
@@ -226,7 +226,7 @@ E) Düşkünlük
 
 **Çözüm:** Doğru cevap A) Musâhiplik; konu ünitesi Alevîlik ve Bektaşîlik; ilgili ders bölümleri 8. bölüm.
 
-## 13. Alevilikte yola giren canların, yılda bir kez pîrin önderliğinde toplum huzurunda sorgulamadan ge çip aklanması amacıyla yapılan erkâna ne ad verilir?
+## 13. Alevilikte yola giren canların, yılda bir kez pîrin önderliğinde toplum huzurunda sorgulamadan geçip aklanması amacıyla yapılan erkâna ne ad verilir?
 
 *Ünite:* Alevîlik ve Bektaşîlik
 

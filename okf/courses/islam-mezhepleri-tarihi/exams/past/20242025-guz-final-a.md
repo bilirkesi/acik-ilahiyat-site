@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T21:52:40Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T22:10:47Z }
 resource: /courses/islam-mezhepleri-tarihi/exams/past/20242025-guz-final-a.md
 ---
 
@@ -28,7 +28,7 @@ Ders: İslam Mezhepleri Tarihi · İÜ. 20 soru. Cevap anahtarı var (PDF son sa
 
 A) Mezhep ve gruplar arasındaki önyargıları giderici bir işlev görmek
 B) Mezhep ve dinî grupların tarihte bıraktıkları olumlu ya da olumsuz izleri görünür kılmak
-C) Günümüz Müslümanlarının sahip oldukları değişik düşünce biçimlerini n daha iyi anlaşılmasını sağlamak
+C) Günümüz Müslümanlarının sahip oldukları değişik düşünce biçimlerinin daha iyi anlaşılmasını sağlamak
 D) Hangi mezhebin hak olduğunu tespit etmek *
 E) Müslümanlar arasındaki sorunların çözümünde yeni fırsatlar ortaya çıkartmak
 
