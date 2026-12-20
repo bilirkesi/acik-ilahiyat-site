@@ -1635,6 +1635,33 @@ p, li, dd, blockquote, figcaption { text-wrap: pretty; }
 .cz-pin { position: absolute; transform: translate(-50%, -50%); width: 2.4rem; height: 2.4rem; border-radius: 50%; background: var(--gold); color: var(--ink); border: 2px solid var(--ink); display: grid; place-items: center; font-weight: 700; text-decoration: none; box-shadow: 0 2px 6px rgb(0 0 0 / .35); }
 .cz-pin:focus-visible, .cz-pin:hover { outline: 3px solid var(--ink); outline-offset: 2px; }
 .cz-map figcaption { margin-top: .5rem; }
+/* iki renkli su: esre/ism-i fâ'il mavi, üstün/ism-i mef'ûl altın; tuzak defteri; özet tablosu */
+.cz-kural, .cz-tuzak, .cz-ozet { margin: 1rem 0 1.5rem; }
+.cz-wa, .cz-wb { padding: 0 .2em; border-radius: 3px; color: inherit; font-weight: 600; }
+.cz-wa, .cz-kural-a, .cz-ca { background: color-mix(in srgb, #2b6cb0 18%, transparent); }
+.cz-wb, .cz-kural-b, .cz-cb { background: color-mix(in srgb, #d69e2e 26%, transparent); }
+.cz-wa { box-shadow: inset 0 -2px #2b6cb0; }
+.cz-wb { box-shadow: inset 0 -2px #b7791f; }
+.cz-kural-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: .6rem; }
+.cz-kural-row p { margin: 0; padding: .6rem .75rem; border-radius: 6px; border-left: 5px solid #2b6cb0; }
+.cz-kural-row .cz-kural-b { border-left-color: #b7791f; }
+.cz-tuzak-list { padding-left: 1.4rem; }
+.cz-tuzak-list li { margin: .4rem 0; }
+.cz-tuzak-list summary { cursor: pointer; }
+.cz-tuzak-list details > p { margin: .35rem 0 .2rem; }
+.cz-t-done > summary::after { content: " ✓"; color: var(--ok); font-weight: 700; }
+.cz-ozet .table-scroll { overflow-x: auto; }
+.cz-ozet-t { border-collapse: collapse; min-width: 640px; width: 100%; font-size: .95em; }
+.cz-ozet-t th, .cz-ozet-t td { border: 1px solid var(--line); padding: .4rem .5rem; text-align: left; vertical-align: top; }
+@media (max-width: 680px) {
+  .cz-ozet-t { min-width: 0; }
+  .cz-ozet-t thead { display: none; }
+  .cz-ozet-t, .cz-ozet-t tbody, .cz-ozet-t tr, .cz-ozet-t th, .cz-ozet-t td { display: block; width: auto; }
+  .cz-ozet-t tr { border: 1px solid var(--line); border-radius: 6px; margin: 0 0 .6rem; overflow: hidden; }
+  .cz-ozet-t th, .cz-ozet-t td { border: 0; border-top: 1px solid var(--line); }
+  .cz-ozet-t tbody th { border-top: 0; font-size: 1.05em; }
+  .cz-ozet-t td::before { content: attr(data-label) ": "; font-weight: 600; color: var(--muted); }
+}
 
 /* talep ve öneri formu (#/talep) */
 .talep-form { max-width: 560px; }

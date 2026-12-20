@@ -145,7 +145,7 @@ def semantic_chapters(label: str, items: list, n_chapters: int) -> list[str]:
 
 
 def semantic_cizgi(root: Path, rel: str, data: dict) -> list[str]:
-    """Çizgi roman: cevap seçeneklerin içinde, panel/harita görseli ve şerit kaydı site/ altında var, harita durakları var olan şeritler."""
+    """Çizgi roman: cevap seçeneklerin içinde, panel/harita görseli ve şerit kaydı site/ altında var, harita durakları ve tuzaklar var olan şerit/panel, özet satırları sütun sayısında."""
     out = []
     for u in data.get("uniteler") or []:
         h = u.get("harita")
@@ -156,6 +156,18 @@ def semantic_cizgi(root: Path, rel: str, data: dict) -> list[str]:
             for d in h.get("duraklar") or []:
                 if d.get("serit") not in ids:
                     out.append(f"{rel}: ünite {u.get('unite')} haritasında olmayan şerit: {d.get('serit')}")
+        pc = {s.get("id"): len(s.get("paneller") or []) for s in u.get("seritler") or []}
+        for i, t in enumerate(u.get("tuzaklar") or []):
+            if not 1 <= (t.get("panel") or 0) <= pc.get(t.get("serit"), 0):
+                out.append(f"{rel}: ünite {u.get('unite')} tuzak {i + 1}: şerit {t.get('serit')} panel {t.get('panel')} yok")
+        o = u.get("ozet")
+        if isinstance(o, dict):
+            n = len(o.get("sutunlar") or [])
+            if any(len(r) != n for r in o.get("satirlar") or []):
+                out.append(f"{rel}: ünite {u.get('unite')} özet: satır uzunluğu sütun sayısına eşit değil")
+            for k in ("a", "b"):
+                if isinstance(o.get(k), int) and not 0 < o[k] < n:
+                    out.append(f"{rel}: ünite {u.get('unite')} özet: '{k}' sütunu yok")
         for s in u.get("seritler") or []:
             for i, q in enumerate(s.get("sorular") or []):
                 if isinstance(q.get("cevap"), int) and not 0 <= q["cevap"] < len(q.get("secenekler") or []):
