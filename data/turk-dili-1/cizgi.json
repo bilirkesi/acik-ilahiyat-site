@@ -1039,6 +1039,97 @@
    "baslik": "Cümle Bilgisi: Cümle Kalesi",
    "sayfalar": "124-160",
    "hafizaEvi": "Cümle Kalesi: Anadolu taş kalesi. Duraklar ünitenin sırasıdır: dış sur (sözcük öbekleri: tamlayan-tamlanan öbekleri, aitlik -ki, kısaltma öbekleri), kule iskeleti (cümlenin temel ve tamamlayıcı ögeleri), avlu nişleri (cümle dışı ögeler ve öğe dizilişi), ters merdiven (devrik cümle), kırmızı kapı (ek-eylem ve kipler, bağlı cümle, emir cümlesi), terk edilmiş iç kale (cümle türleri). Her konu bir taş, her kural bir mimari detaydır: duvar öbekle örülü, iskelet özne-yükleme dayanır, kapı bağlaçla kapanır.",
+   "harita": {
+    "gorsel": "assets/turk-dili-1/cizgi/u5-harita.webp",
+    "duraklar": [
+     {
+      "serit": 1,
+      "x": 37,
+      "y": 93
+     },
+     {
+      "serit": 2,
+      "x": 61,
+      "y": 68
+     },
+     {
+      "serit": 3,
+      "x": 44,
+      "y": 59
+     },
+     {
+      "serit": 4,
+      "x": 59,
+      "y": 44
+     },
+     {
+      "serit": 5,
+      "x": 33,
+      "y": 35
+     },
+     {
+      "serit": 6,
+      "x": 55,
+      "y": 13
+     }
+    ]
+   },
+   "tuzaklar": [
+    {
+     "kelime": "yani",
+     "soru": "\"Z Kuşağı, yani internet teknolojileri içine doğan kuşak, dikkat çekiyor.\" Virgüller arasındaki açıklama ayrı bir öge mi?",
+     "cevap": "Hayır. Virgüller arasındaki söz arasözdür ve öge sayılmaz. Cümle yalnızca özne ve yüklemden oluşur.",
+     "serit": 2,
+     "panel": 1,
+     "sayfa": "133, 142",
+     "sinav": "2024-2025 yaz okulu"
+    },
+    {
+     "kelime": "hitap",
+     "soru": "\"Sevgili öğrencilerim, yeni dönemde de sizlerleyiz.\" \"Sevgili öğrencilerim\" cümlenin öznesi mi?",
+     "cevap": "Hayır. Hitap sözü cümle dışı ögedir. Özne, yüklemin kişi ekinden anlaşılan gizli \"biz\"dir.",
+     "serit": 3,
+     "panel": 1,
+     "sayfa": "135-136, 142",
+     "sinav": "2025-2026 güz finali"
+    },
+    {
+     "kelime": "gizli özne",
+     "soru": "\"Kitaplığın önünde duran çantasına okumakta olduğu dergiyi yerleştirdi.\" Öge dizilişi Özne ile mi başlar?",
+     "cevap": "Hayır. Özne gizlidir ve dizilişe yazılmaz: Dolaylı tümleç – Nesne – Yüklem.",
+     "serit": 3,
+     "panel": 4,
+     "sayfa": "135-139, 147",
+     "sinav": "2023-2024 güz finali"
+    },
+    {
+     "kelime": "zordu",
+     "soru": "\"Burada oturup onun dertlerini dinlemek çok zordu gerçekten.\" Bu bir eylem cümlesi mi?",
+     "cevap": "Hayır. Yüklem \"zordu\" ad + ek-eylemdir ve sonda değildir: devrik, olumlu bir ad cümlesi.",
+     "serit": 4,
+     "panel": 6,
+     "sayfa": "147-148",
+     "sinav": "2025-2026 güz finali"
+    },
+    {
+     "kelime": "ancak",
+     "soru": "\"Sen bu cezayı çoktan hak etmişsin ancak yine de O, seni affediyor.\" Bu sıralı bir cümle mi?",
+     "cevap": "Hayır. İki bağımsız cümle \"ancak\" bağlacıyla bağlanmıştır. Yapı bakımından bağlı cümledir; sıralı cümlede bağlaç bulunmaz.",
+     "serit": 5,
+     "panel": 6,
+     "sayfa": "145-146",
+     "sinav": "2023-2024 yaz okulu"
+    },
+    {
+     "kelime": "devam etti",
+     "soru": "\"Hiçbir şey olmamış gibi yemeğine devam etti.\" \"Devam\" bir ad olduğuna göre bu bir ad cümlesi mi?",
+     "cevap": "Hayır. \"Devam\" adı \"et-\" yardımcı eylemiyle birleşerek birleşik eylem olur. Yüklem çekimli bir eylem olduğu için bu bir eylem cümlesidir.",
+     "serit": 6,
+     "panel": 4,
+     "sayfa": "131, 146",
+     "sinav": "2022-2023 güz finali"
+    }
+   ],
    "seritler": [
     {
      "id": 1,
@@ -1947,42 +2038,7 @@
       "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
      }
     }
-   ],
-   "harita": {
-    "gorsel": "assets/turk-dili-1/cizgi/u5-harita.webp",
-    "duraklar": [
-     {
-      "serit": 1,
-      "x": 37,
-      "y": 93
-     },
-     {
-      "serit": 2,
-      "x": 61,
-      "y": 68
-     },
-     {
-      "serit": 3,
-      "x": 44,
-      "y": 59
-     },
-     {
-      "serit": 4,
-      "x": 59,
-      "y": 44
-     },
-     {
-      "serit": 5,
-      "x": 33,
-      "y": 35
-     },
-     {
-      "serit": 6,
-      "x": 55,
-      "y": 13
-     }
-    ]
-   }
+   ]
   }
  ]
 }
