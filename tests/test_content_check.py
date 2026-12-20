@@ -71,6 +71,37 @@ class TestValidator(unittest.TestCase):
         self.assertFalse(cc.semantic_chapters("f", [{"chapter": 8}], 8))
 
 
+class TestCizgiQuestionPages(unittest.TestCase):
+    """Bir şerit sorusu, cite ettiği kitap sayfalarından en az biri o şeridin panellerinde görünmeli.
+
+    Site de aynı kesişimi arar (app.js `cites`): kesişim yoksa derin bağlantı ve kanca anlamsızdır.
+    """
+
+    @staticmethod
+    def data(panel_sayfa, q_sayfa) -> dict:
+        # style_cizgi de aynı çağrılıyor: ünite/şerit sayfa aralığı alanları dolu olmalı.
+        return {"uniteler": [{"unite": 1, "sayfalar": "1-100", "seritler": [{
+            "id": 1, "sayfalar": "1-100",
+            "paneller": [{"sayfa": s} for s in panel_sayfa],
+            "sorular": [{"soru": "?", "secenekler": ["a", "b"], "cevap": 0, "sayfa": q_sayfa}],
+        }]}]}
+
+    def test_covered_pages_pass(self) -> None:
+        self.assertEqual(cc.semantic_cizgi(ROOT, "cizgi.json", self.data(["12-13"], "12-13")), [])
+        self.assertEqual(cc.semantic_cizgi(ROOT, "cizgi.json", self.data(["7, 13"], "13")), [])
+
+    def test_one_cited_page_on_the_strip_is_enough(self) -> None:
+        # Gerçek veride görülen biçim: konu kitapta başka sayfada da geçer, şerit yalnız birini gösterir.
+        self.assertEqual(cc.semantic_cizgi(ROOT, "cizgi.json", self.data(["7, 13"], "13, 14")), [])
+        self.assertEqual(cc.semantic_cizgi(ROOT, "cizgi.json", self.data(["41", "42"], "37, 41")), [])
+
+    def test_no_cited_page_on_the_strip_is_flagged(self) -> None:
+        out = cc.semantic_cizgi(ROOT, "cizgi.json", self.data(["7"], "5"))
+        self.assertEqual(len(out), 1, out)
+        self.assertIn("kitap s. 5", out[0])
+        self.assertIn("kesişmiyor", out[0])
+
+
 class TestProject(unittest.TestCase):
     def test_real_data_passes(self) -> None:
         problems, _ = cc.check_project(ROOT)

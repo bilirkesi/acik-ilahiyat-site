@@ -4,6 +4,8 @@ from __future__ import annotations
 import importlib.util
 import json
 import re
+import shutil
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -257,6 +259,36 @@ class TestCizgiBundle(unittest.TestCase):
 
     def test_progress_is_reset_with_results(self) -> None:
         self.assertTrue(re.search(r'"karne", "cizgi"\]\) study\[k\]', APP))
+
+    def test_strip_question_lands_on_a_panel_that_cites_its_pages(self) -> None:
+        """Soru → panel eşleşmesi sayfa kesişimiyle yapılır; tam metin eşitliği üst üste binen
+        sayfaları ("166-167" ≠ "166-168") kaçırdığı için kalktı. Kanca yalnız sayfası gerçekten
+        kesişen panele bağlanır."""
+        i = APP.index("for (const [slug, d] of Object.entries(window.CIZGI")
+        body = APP[i:APP.index("bankCache = bank", i)]
+        self.assertIn("pageSet(cq.sayfa)", body)
+        self.assertIn("findIndex(cites)", body)
+        self.assertNotIn("String(p.sayfa) === String(cq.sayfa)", body)
+        self.assertIn("cited ? `Kanca:", body)
+
+    def test_a_stale_panel_link_falls_back_to_the_strip_start(self) -> None:
+        """`?p=s3p99` gibi aralık dışı bir derin bağlantı şeridin ilk paneline düşer, sessizce kaybolmaz."""
+        i = APP.index("function bindCizgi")
+        body = APP[i:APP.index("data-cz-q", i)]
+        self.assertIn("getElementById(`s${pm[1]}p1`)", body)
+
+    @unittest.skipUnless(shutil.which("node"), "node yok: sayfa ayrıştırması koşulamıyor")
+    def test_page_parsing_agrees_with_the_content_gate(self) -> None:
+        """Aynı kural iki yerde: app.js `pageSet` ile content_check `cz_pages` aynı kümedir."""
+        i = APP.index("function pageSet")
+        j = APP.index("// id -> { q, slug", i)
+        specs = ["", "0", "5", "12-13", "7, 13", "166-167", "37, 41", "41, 55", "13", "12-14"]
+        script = (APP[i:j] + "\nconsole.log(JSON.stringify("
+                  + json.dumps(specs) + ".map((s) => [...pageSet(s)].sort((a, b) => a - b))));\n")
+        run = subprocess.run(["node", "-e", script], capture_output=True, text=True, timeout=60)
+        self.assertEqual(run.returncode, 0, run.stderr)
+        self.assertEqual(json.loads(run.stdout),
+                         [sorted(content_check.cz_pages(s)) for s in specs])
 
 
 def _load_video_module():

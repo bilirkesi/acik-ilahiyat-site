@@ -19,19 +19,19 @@ One module per contract; the test names and docstrings carry the details.
 - `test_graph.py` — `CourseGraph` query layer on a fixture graph.
 - `test_mcp_server.py` — MCP JSON-RPC over stdio (`initialize`, `tools/list`, `tools/call`, `-32602`, `-32700`).
 - `test_quiz_data.py` — the quiz checker on bad input, real-data integrity, `site/unit_quizzes.js` consistency.
-- `test_content_check.py` — `generator/scripts/content_check.py` schema subset and semantic rules, real data passes.
+- `test_content_check.py` — `generator/scripts/content_check.py` schema subset and semantic rules (incl. the strip-question page-intersection rule), real data passes.
 - `test_text_encoding.py` — `read_text()` always has an encoding, no BOM in `data/*.json`, extractors write UTF-8.
 - `test_exports.py` — `chapter_meta`/`build_solution`, bundle contracts, OKF export leaves the bundle intact on broken input, grounding helpers and `audit_sources.audit`.
 - `test_common.py` — `generator/scripts/common.py`: `Lock`/`_pid_alive` (Windows-safe), `source_tier`, `notebook_source_id` and its consumers, `with_authority`/`excluded_from_grounding`, per-course config, `quiz_types.py` vs the site's `GRADED`.
 - `test_build.py` — `build.py`: `clean()`, `chat.js` outside the shell as the `soru` pack, `forecast_snapshots()`, `TestContentVersion` (content-derived stamp), `TestCourseGraphBundleIsStable`, `TestAppParts` (gapless parts, one IIFE, `node --check`, `site/app.js` equals the join).
-- `test_site_copy.py` — template copy and UI contracts: Turkish noun forms, `HAS_NOTEBOOK`/`HAS_QUIZ` gates and the no-quiz path, `chipLink()`/`sameRoute()` (no self-links), `#/okuma`/`#/soru` empty states, `runMock` without `window.confirm`, scope badges on `#/sikcikan`, `?soru=` reset on replay, glossary queue, `qa.py` disclaimer gate (temp root via `mirror_entry`), unique top-level names. Node checks skip without node.
+- `test_site_copy.py` — template copy and UI contracts: Turkish noun forms, `HAS_NOTEBOOK`/`HAS_QUIZ` gates and the no-quiz path, `chipLink()`/`sameRoute()` (no self-links), `#/okuma`/`#/soru` empty states, `runMock` without `window.confirm`, scope badges on `#/sikcikan`, `?soru=` reset on replay, glossary queue, `qa.py` disclaimer gate (temp root via `mirror_entry`), unique top-level names, and the Hatalarım filter counts in node (header, chips, button and rows count the same bank-filtered list; an out-of-range `?unite` is ignored; the unit empty state names the unit). Node checks skip without node.
 - `test_site_artifact.py` — release contract: CSP `script-src 'self'`, vendored KaTeX and its digests, `verify_site.py` on good and bad trees, the built `site/` passes; `sw.js` run under node on fakes (install/activate, cache cleanup, busy window left alone, offline fallback and readable `503`).
 - `test_search_indexing.py` — no fixed noindex, sitemap lists root plus `ders/` pages, static course/chapter pages.
 - `test_talep_form.py` — `#/talep` posts only to Web3Forms, CSP allows only that host, key from `university.json`, offline queue.
 - `test_brand.py` — brand name, stable `storageKey`, shared emblem geometry, notes don't address the reader as a student.
 - `test_book_checks.py` — `data/<slug>/book_checks.json` shape and its embedding in `data.js`.
 - `test_okuma.py` — `data/osmanlica-1/okuma.json` shape and the `okuma.js` bundle.
-- `test_cizgi.py` — `cizgi.json` schema, book pages, textless WebP panels, audio windows, `cizgi.js` bundle, `scripts/cizgi_video.py` helpers (Pillow-free stub).
+- `test_cizgi.py` — `cizgi.json` schema, book pages, textless WebP panels, audio windows, the question→panel page-intersection lookup (app.js `pageSet` compared with `content_check.cz_pages` in node; a stale `?p=` link falls back to the strip's first panel), `cizgi.js` bundle, `scripts/cizgi_video.py` helpers (Pillow-free stub).
 - `test_chat.py` — chat corpus generation/parse, export, OKF page, and the `#/soru` retrieval thresholds read from `app.js`.
 - `test_check_chat_corpus.py` — `scripts/check_chat_corpus.py` errors and warnings; repo corpora stay error-free.
 - `test_study_app.py` — `scripts/build_study_app.py`: one self-contained HTML, embedded data, deck fallback, `</script>` safety, four question types, `qid` stability, review schedule, backup, per-course progress key migration; `pipeline.parse_cards`.

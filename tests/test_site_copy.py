@@ -117,6 +117,84 @@ console.log(JSON.stringify([
         ])
 
 
+class TestMistakesCountsFollowTheFilter(unittest.TestCase):
+    """#/hatalar: başlık, ders çipleri, çözüm düğmesi ve satırlar hep süzgeçli listeyi sayar.
+
+    Bankaya girmeyen kart (cevap anahtarı olmayan çıkmış soru) hiçbir sayacı şişirmez; dersin
+    bölüm sayısı dışı bir ünite (`?unite=99`) süzgeci yok sayılır, uydurma çip ve ölü bağlantı
+    üretmez; ünite süzgeci altındaki boş durum üniteden söz eder.
+    """
+
+    STUBS = """const location = { hash: "" };
+const bySlug = {
+  a: { slug: "a", subject: "Ders A", chapters: new Array(10), cizgi: [] },
+  b: { slug: "b", subject: "Ders B", chapters: new Array(6), cizgi: [] },
+};
+const COURSES = [{ slug: "a", subject: "Ders A" }, { slug: "b", subject: "Ders B" }];
+const study = { cards: { "p:a:s1:3": { ok: true, fixedAt: Date.now() - 1000 } } };
+let OPEN = [
+  ["p:a:s1:1", { ok: false, wrong: 1, last: 1000 }],
+  ["p:a:s1:7", { ok: false, wrong: 2, last: 2000 }],
+  ["p:b:s2:1", { ok: false, wrong: 1, last: 3000 }],
+  ["p:a:s1:9", { ok: false, wrong: 1, last: 4000 }],
+];
+const openMistakes = () => OPEN.map(([id, c]) => [id, c]);
+const BANK = new Map([
+  ["p:a:s1:1", { slug: "a", unit: 3, label: "A · 1", href: "#a1", q: { question: "Soru A1", _qid: "p:a:s1:1" } }],
+  ["p:a:s1:3", { slug: "a", unit: 3, label: "A · 3", href: "#a3", q: { question: "Soru A3", _qid: "p:a:s1:3" } }],
+  ["p:a:s1:7", { slug: "a", unit: 5, label: "A · 7", href: "#a7", q: { question: "Soru A7", _qid: "p:a:s1:7" } }],
+  ["p:b:s2:1", { slug: "b", unit: 1, label: "B · 1", href: "#b1", q: { question: "Soru B1", _qid: "p:b:s2:1" } }],
+]);
+const questionBank = () => BANK;
+const courseOfId = (id) => id.split(":")[1];
+const addDays = (t, d) => t + d * 86400000;
+const dayKey = (t) => String(t);
+const fmtDay = (s) => String(s);
+const esc = (s) => String(s);
+const txt = (s) => String(s);
+"""
+
+    ASSERTS = """
+const head = (h) => (h.match(/[0-9]+ açık hata · son 7 günde [0-9]+ düzeltildi/) || [""])[0];
+const rows = (h) => (h.match(/<li class="mistake"/g) || []).length;
+const s1 = viewMistakes({ ders: "a", unite: 3 });
+const s2 = viewMistakes({ ders: "a", unite: 99 });
+const s3 = viewMistakes({ ders: "a", unite: 8 });
+const s4 = viewMistakes({});
+OPEN = [];
+const s5 = viewMistakes({});
+console.log(JSON.stringify({
+  filtered: { header: head(s1), btn: /Yanlışlarımı çöz \\(1\\)/.test(s1), rows: rows(s1) },
+  badUnit: { header: head(s2), fabricates: s2.includes("Ünite 99") || s2.includes("chapter/99") },
+  emptyUnit: { header: head(s3), title: s3.includes("Bu ünitede açık hata yok"),
+               btn: s3.includes("Yanlışlarımı çöz") },
+  all: { header: head(s4), rows: rows(s4), totalChip: s4.includes("Tümü · 3"),
+         courseChips: s4.includes("Ders A · 2") && s4.includes("Ders B · 1") },
+  none: { title: s5.includes("Henüz hata yok"), header: head(s5) },
+}));
+"""
+
+    @unittest.skipUnless(shutil.which("node"), "node yok: hatalarım davranışı koşulamıyor")
+    def test_header_buttons_and_rows_count_the_same_filtered_list(self) -> None:
+        src = template_source()
+        block = src[src.index("function sameRoute"):src.index("function bindMistakes")]
+        run = subprocess.run(["node", "-e", self.STUBS + block + self.ASSERTS],
+                             capture_output=True, text=True, timeout=60)
+        self.assertEqual(run.returncode, 0, run.stderr)
+        self.assertEqual(json.loads(run.stdout), {
+            # Süzgeç: başlık global yerine süzgeçli listeyi, düğme ve satır aynı sayıyı gösterir.
+            "filtered": {"header": "1 açık hata · son 7 günde 1 düzeltildi", "btn": True, "rows": 1},
+            # Bölüm sayısı (10) dışı ünite yok sayılır: uydurma çip ve ölü chapter/99 bağlantısı yok.
+            "badUnit": {"header": "2 açık hata · son 7 günde 1 düzeltildi", "fabricates": False},
+            # Geçerli ama hatasız ünite: boş durum üniteden söz eder, çözüm düğmesi çizilmez.
+            "emptyUnit": {"header": "0 açık hata · son 7 günde 0 düzeltildi", "title": True, "btn": False},
+            # Bankada olmayan kart (p:a:s1:9) sayılmaz: 4 değil 3 açık hata.
+            "all": {"header": "3 açık hata · son 7 günde 1 düzeltildi", "rows": 3,
+                    "totalChip": True, "courseChips": True},
+            "none": {"title": True, "header": "0 açık hata · son 7 günde 1 düzeltildi"},
+        })
+
+
 class TestBothContentPaths(unittest.TestCase):
     """NotebookLM'siz proje, sahip olmadığı defteri iddia etmemeli."""
 
