@@ -1077,18 +1077,18 @@
    "kural": {
     "metin": "Cümle Kalesi'nin duvarında iki şey vardır. Mavi taşlar cümlenin ögeleridir; yükü onlar taşır ve öge dizilişinde sayılırlar. Araya sokulan amber şeritler öge değildir; çıkarsan duvar yine ayakta kalır. Sınavda önce şeritleri ayıkla, sonra taşları say.",
     "a": {
-     "etiket": "Mavi taş · öge sayılır",
+     "etiket": "Mavi Taş · Öge Sayılır",
      "anlam": "yüklem; özne; nesne; yer tamlayıcısı; zarf tümleci"
     },
     "b": {
-     "etiket": "Amber şerit · öge sayılmaz",
+     "etiket": "Amber Şerit · Öge Sayılmaz",
      "anlam": "hitap; ünlem; ünlem öbeği; bağlama öbeği; arasöz; açıklama cümlesi"
     },
     "sayfa": "132-142"
    },
    "tuzaklar": [
     {
-     "kelime": "yani",
+     "kelime": "Yani",
      "soru": "\"Z Kuşağı, yani internet teknolojileri içine doğan kuşak, dikkat çekiyor.\" Virgüller arasındaki açıklama ayrı bir öge mi?",
      "cevap": "Hayır. Virgüller arasındaki söz arasözdür ve öge sayılmaz. Cümle yalnızca özne ve yüklemden oluşur.",
      "serit": 2,
@@ -1097,7 +1097,7 @@
      "sinav": "2024-2025 yaz okulu"
     },
     {
-     "kelime": "hitap",
+     "kelime": "Hitap",
      "soru": "\"Sevgili öğrencilerim, yeni dönemde de sizlerleyiz.\" \"Sevgili öğrencilerim\" cümlenin öznesi mi?",
      "cevap": "Hayır. Hitap sözü cümle dışı ögedir. Özne, yüklemin kişi ekinden anlaşılan gizli \"biz\"dir.",
      "serit": 3,
@@ -1106,7 +1106,7 @@
      "sinav": "2025-2026 güz finali"
     },
     {
-     "kelime": "gizli özne",
+     "kelime": "Gizli Özne",
      "soru": "\"Kitaplığın önünde duran çantasına okumakta olduğu dergiyi yerleştirdi.\" Öge dizilişi Özne ile mi başlar?",
      "cevap": "Hayır. Özne gizlidir ve dizilişe yazılmaz: Dolaylı tümleç – Nesne – Yüklem.",
      "serit": 3,
@@ -1115,7 +1115,7 @@
      "sinav": "2023-2024 güz finali"
     },
     {
-     "kelime": "zordu",
+     "kelime": "\"zordu\"",
      "soru": "\"Burada oturup onun dertlerini dinlemek çok zordu gerçekten.\" Bu bir eylem cümlesi mi?",
      "cevap": "Hayır. Yüklem \"zordu\" ad + ek-eylemdir ve sonda değildir: devrik, olumlu bir ad cümlesi.",
      "serit": 4,
@@ -1124,7 +1124,7 @@
      "sinav": "2025-2026 güz finali"
     },
     {
-     "kelime": "ancak",
+     "kelime": "\"ancak\"",
      "soru": "\"Sen bu cezayı çoktan hak etmişsin ancak yine de O, seni affediyor.\" Bu sıralı bir cümle mi?",
      "cevap": "Hayır. İki bağımsız cümle \"ancak\" bağlacıyla bağlanmıştır. Yapı bakımından bağlı cümledir; sıralı cümlede bağlaç bulunmaz.",
      "serit": 5,
@@ -1133,7 +1133,7 @@
      "sinav": "2023-2024 yaz okulu"
     },
     {
-     "kelime": "devam etti",
+     "kelime": "\"devam etti\"",
      "soru": "\"Hiçbir şey olmamış gibi yemeğine devam etti.\" \"Devam\" bir ad olduğuna göre bu bir ad cümlesi mi?",
      "cevap": "Hayır. \"Devam\" adı \"et-\" yardımcı eylemiyle birleşerek birleşik eylem olur. Yüklem çekimli bir eylem olduğu için bu bir eylem cümlesidir.",
      "serit": 6,
@@ -1143,40 +1143,40 @@
     }
    ],
    "ozet": {
-    "baslik": "Cümle Kalesi tek bakışta",
+    "baslik": "Cümle Kalesi Tek Bakışta",
     "sutunlar": [
      "Konu",
-     "Mavi taş: öge",
-     "Amber şerit: öge değil"
+     "Mavi Taş: Öge",
+     "Amber Şerit: Öge Değil"
     ],
     "satirlar": [
      [
-      "Temel ögeler",
+      "Temel Ögeler",
       "yüklem; özne",
       "—"
      ],
      [
-      "Tamamlayıcı ögeler",
+      "Tamamlayıcı Ögeler",
       "nesne; yer tamlayıcısı; zarf tümleci",
       "—"
      ],
      [
-      "Cümle dışı ögeler",
+      "Cümle Dışı Ögeler",
       "—",
       "hitap; ünlem; ünlem öbeği; bağlama öbeği"
      ],
      [
-      "Araya girenler",
+      "Araya Girenler",
       "—",
       "arasöz; açıklama cümlesi"
      ],
      [
-      "Gizli özne",
+      "Gizli Özne",
       "yükleme kişi ekinden anlaşılır",
       "öge dizilişine yazılmaz"
      ],
      [
-      "Öge dizilişi",
+      "Öge Dizilişi",
       "Özne + Nesne/Tümleç + Yüklem",
       "dizilişte sayılmaz"
      ]

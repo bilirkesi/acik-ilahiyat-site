@@ -586,11 +586,11 @@
    "kural": {
     "metin": "Her çeşmenin iki lülesi var. Üstteki mavi su esreli (i) akar: ism-i fâ'il, yani işi yapan. Alttaki altın su üstünlü (a) akar: ism-i mef'ûl, yani işin yapıldığı. Önce kapıyı (bâbı) tanı, sonra ikinci aslî harfin harekesine bak.",
     "a": {
-     "etiket": "Esre (i) · mavi su",
+     "etiket": "Esre (i) · Mavi Su",
      "anlam": "İsm-i fâ'il, yapan: mükrim, müderris, mütekebbir, mütekâmil, muhâfız"
     },
     "b": {
-     "etiket": "Üstün (a) · altın su",
+     "etiket": "Üstün (a) · Altın Su",
      "anlam": "İsm-i mef'ûl, yapılan: münker, mükerrem, müteşebbes, mütedâvel, muhâtab"
     },
     "sayfa": "141-153"
@@ -642,14 +642,14 @@
     }
    ],
    "ozet": {
-    "baslik": "Beş çeşme tek bakışta",
+    "baslik": "Beş Çeşme Tek Bakışta",
     "sutunlar": [
-     "Çeşme (bâb)",
+     "Çeşme (Bâb)",
      "Kalıp",
-     "Katılan anlam",
-     "Masdar örneği",
-     "İsm-i fâ'il (esre)",
-     "İsm-i mef'ûl (üstün)"
+     "Katılan Anlam",
+     "Masdar Örneği",
+     "İsm-i Fâ'il (Esre)",
+     "İsm-i Mef'ûl (Üstün)"
     ],
     "satirlar": [
      [

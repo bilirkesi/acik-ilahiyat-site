@@ -1650,18 +1650,36 @@ p, li, dd, blockquote, figcaption { text-wrap: pretty; }
 .cz-tuzak-list summary { cursor: pointer; }
 .cz-tuzak-list details > p { margin: .35rem 0 .2rem; }
 .cz-t-done > summary::after { content: " ✓"; color: var(--ok); font-weight: 700; }
-.cz-ozet .table-scroll { overflow-x: auto; }
-.cz-ozet-t { border-collapse: collapse; min-width: 640px; width: 100%; font-size: .95em; }
-.cz-ozet-t th, .cz-ozet-t td { border: 1px solid var(--line); padding: .4rem .5rem; text-align: left; vertical-align: top; }
-@media (max-width: 680px) {
-  .cz-ozet-t { min-width: 0; }
-  .cz-ozet-t thead { display: none; }
-  .cz-ozet-t, .cz-ozet-t tbody, .cz-ozet-t tr, .cz-ozet-t th, .cz-ozet-t td { display: block; width: auto; }
-  .cz-ozet-t tr { border: 1px solid var(--line); border-radius: 6px; margin: 0 0 .6rem; overflow: hidden; }
-  .cz-ozet-t th, .cz-ozet-t td { border: 0; border-top: 1px solid var(--line); }
-  .cz-ozet-t tbody th { border-top: 0; font-size: 1.05em; }
-  .cz-ozet-t td::before { content: attr(data-label) ": "; font-weight: 600; color: var(--muted); }
-}
+/* tek bakışta: numaralı duraklar, iki renkli şerit, kendini sına */
+.cz-oz-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem; }
+.cz-oz-top h2 { margin: 0; }
+.cz-oz-legend { display: flex; flex-wrap: wrap; gap: .4rem .9rem; margin: .2rem 0 .8rem; font-size: .9em; font-weight: 600; }
+.cz-oz-key { display: inline-flex; align-items: center; gap: .4rem; }
+.cz-oz-dot { width: .8rem; height: .8rem; border-radius: 50%; flex: none; background: #2b6cb0; }
+.cz-oz-b .cz-oz-dot { background: #b7791f; }
+.cz-oz-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .7rem; counter-reset: none; }
+.cz-oz-row { border: 1px solid var(--line); border-radius: 10px; padding: .65rem .75rem .75rem; background: var(--surface); }
+.cz-oz-head { display: flex; align-items: center; gap: .55rem; margin-bottom: .5rem; }
+.cz-oz-head h3 { margin: 0; font-size: 1.05rem; }
+.cz-oz-n { display: inline-grid; place-items: center; width: 1.9rem; height: 1.9rem; border-radius: 50%; flex: none; background: var(--gold); color: #fff; font-weight: 700; font-size: .95rem; box-shadow: 0 0 0 2px var(--gold-soft); }
+.cz-oz-dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: .25rem .8rem; margin: 0 0 .55rem; font-size: .92em; }
+.cz-oz-dl dt { color: var(--muted); font-size: .85em; font-weight: 600; }
+.cz-oz-dl dd { margin: 0; }
+.cz-oz-lanes { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; }
+@media (max-width: 520px) { .cz-oz-lanes { grid-template-columns: 1fr; } }
+.cz-oz-lane { display: block; width: 100%; text-align: left; font: inherit; color: inherit; cursor: default; padding: .5rem .6rem; border: 0; border-left: 5px solid #2b6cb0; border-radius: 6px; background: color-mix(in srgb, #2b6cb0 12%, var(--surface)); }
+.cz-oz-lane.cz-oz-b { border-left-color: #b7791f; background: color-mix(in srgb, #d69e2e 18%, var(--surface)); }
+.cz-oz-lbl { display: flex; align-items: center; gap: .4rem; font-size: .8em; font-weight: 700; letter-spacing: .02em; color: var(--muted); margin-bottom: .3rem; }
+.cz-oz-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .3rem; }
+.cz-oz-chips li { padding: .15rem .5rem; border-radius: 999px; background: var(--surface); border: 1px solid color-mix(in srgb, #2b6cb0 35%, transparent); font-size: .93em; }
+.cz-oz-b .cz-oz-chips li { border-color: color-mix(in srgb, #b7791f 45%, transparent); }
+.cz-oz-none { margin: 0; color: var(--muted); font-style: italic; font-size: .9em; }
+.cz-oz-quiz .cz-oz-lane { cursor: pointer; }
+.cz-oz-quiz .cz-oz-lane:not(.cz-oz-open) .cz-oz-chips, .cz-oz-quiz .cz-oz-lane:not(.cz-oz-open) .cz-oz-none { filter: blur(6px); user-select: none; }
+.cz-oz-quiz .cz-oz-lane:not(.cz-oz-open)::after { content: "Hatırla, sonra dokun"; display: block; margin-top: .3rem; font-size: .78em; color: var(--muted); }
+.cz-oz-lane:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+@media print { .cz-oz-quiz-btn { display: none; } .cz-oz-row { break-inside: avoid; } }
+@media (prefers-reduced-motion: no-preference) { .cz-oz-chips { transition: filter .2s; } }
 
 /* talep ve öneri formu (#/talep) */
 .talep-form { max-width: 560px; }
