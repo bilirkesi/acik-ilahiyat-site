@@ -2723,12 +2723,16 @@
     const all = openMistakes().filter(([id]) => bySlug[courseOfId(id)]);
     // Emin olup yanlış yaptıkların ("yanlış bildiklerin") en üstte.
     const sureWrong = (c) => (c.cf === 1 ? 1 : 0);
-    const list = all.filter(([id]) => !slug || courseOfId(id) === slug).sort((a, b) => (sureWrong(b[1]) - sureWrong(a[1])) || (b[1].wrong - a[1].wrong) || (b[1].last - a[1].last));
-    const fixedWeek = Object.values(study.cards).filter((c) => c.ok && c.fixedAt && c.fixedAt > addDays(Date.now(), -7)).length;
     const bank = questionBank();
+    // ?unite=N (ders seçiliyken): yalnız o ünitenin soruları. Final deneme sorularının ünitesi yoktur.
+    const unite = slug && +query.unite > 0 ? +query.unite : 0;
+    const unitOf = (id) => { const x = bank.get(id); return x && x.unit ? x.unit : 0; };
+    const list = all.filter(([id]) => (!slug || courseOfId(id) === slug) && (!unite || unitOf(id) === unite)).sort((a, b) => (sureWrong(b[1]) - sureWrong(a[1])) || (b[1].wrong - a[1].wrong) || (b[1].last - a[1].last));
+    const fixedWeek = Object.values(study.cards).filter((c) => c.ok && c.fixedAt && c.fixedAt > addDays(Date.now(), -7)).length;
     const units = {};
-    for (const [id] of list) { const x = bank.get(id); const u = x && x.unit ? x.unit : 0; units[u] = (units[u] || 0) + 1; }
+    for (const [id] of all.filter(([i]) => slug && courseOfId(i) === slug)) { const x = bank.get(id); const u = x && x.unit ? x.unit : 0; units[u] = (units[u] || 0) + 1; }
     const weakest = !slug ? [] : Object.entries(units).filter(([u]) => +u).sort((a, b) => b[1] - a[1]).slice(0, 3);
+    if (unite && !weakest.some(([u]) => +u === unite)) weakest.push([String(unite), units[unite] || 0]);
     const rows = list.map(([id, card]) => {
       const x = bank.get(id);
       if (!x) return "";
@@ -2755,8 +2759,8 @@
       </div>
       <p class="muted">Bir soruyu yanlış cevapladığında buraya düşer, doğru cevapladığında listeden çıkar. Pasif okumak yerine yanlışlarını yeniden çözmek en hızlı kazanımdır.</p>
       ${all.length ? courseFilterHtml("hatalar", slug, countBy(all)) : ""}
-      ${weakest.length ? `<p class="weak-units">En çok hata: ${weakest.map(([u, n]) => `<span class="chip">Ünite ${u} · ${n}</span>`).join(" ")}${slug ? ` <a href="#/course/${slug}/chapter/${weakest[0][0]}">Ünite ${weakest[0][0]} konu anlatımına git</a>` : ""}</p>` : ""}
-      <div id="session" data-mode="hatalar" data-course="${esc(slug)}" hidden></div>
+      ${weakest.length ? `<p class="weak-units">En çok hata: ${weakest.map(([u, n]) => chipLink(`#/hatalar?ders=${slug}&unite=${u}`, unite === +u, `Ünite ${u} · ${n}`)).join(" ")}${unite ? ` ${chipLink(`#/hatalar?ders=${slug}`, false, "Tüm üniteler")}` : ""} <a href="#/course/${slug}/chapter/${unite || weakest[0][0]}">Ünite ${unite || weakest[0][0]} konu anlatımına git</a></p>` : ""}
+      <div id="session" data-mode="hatalar" data-course="${esc(slug)}"${unite ? ` data-unite="${unite}"` : ""} hidden></div>
       ${list.length
         ? `<div class="btn-row" id="mistake-start"><button class="btn" type="button" data-start>Yanlışlarımı çöz (${list.length})</button></div><ol class="mistake-list">${rows}</ol>`
         : `<div class="desk-card empty-state"><h3>${all.length ? "Bu derste açık hata yok" : "Henüz hata yok"}</h3><p class="muted">Sınav, ünite quiz'i ya da çıkmış vize çözdükçe yanlışların burada toplanır.</p><div class="btn-row"><a class="btn" href="#/sinavlar">Sınavlara git</a></div></div>`}`;
@@ -2797,7 +2801,8 @@
     const mode = root.dataset.mode;
     const slug = root.dataset.course;
     const bank = questionBank();
-    const inScope = (id) => bank.has(id) && (!slug || courseOfId(id) === slug);
+    const unite = +root.dataset.unite || 0;
+    const inScope = (id) => bank.has(id) && (!slug || courseOfId(id) === slug) && (!unite || bank.get(id).unit === unite);
     let queue, freshIds = new Set();
     if (mode === "tekrar") {
       const due = dueCards(Date.now() + 20 * 60000).filter(([id]) => inScope(id)).sort((a, b) => a[1].due - b[1].due).map(([id]) => id);
@@ -9482,9 +9487,9 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     const courseUnits = slug ? sonturUnits(slug) : [];
     const unite = courseUnits.some((x) => x.u.unite === +query.unite) ? +query.unite : 0;
     const units = unite ? courseUnits.filter((x) => x.u.unite === unite) : sonturUnits(slug);
-    const st = study.cizgi || {};
     const bank = questionBank();
-    const mist = openMistakes().filter(([id]) => bank.has(id) && (!slug || courseOfId(id) === slug)).length;
+    const mist = openMistakes().filter(([id]) => bank.has(id) && (!slug || courseOfId(id) === slug) && (!unite || bank.get(id).unit === unite)).length;
+    const st = study.cizgi || {};
     const head = `<p class="crumbs"><a href="#/calisma">Çalışma masan</a> / Son Tur</p>
       <p class="eyebrow">Sınav sabahı</p><h1>Son Tur</h1>
       <p class="lead muted">${plan ? `${esc(plan.exam.name)} \u00b7 ${plan.days <= 0 ? "sınav bugün" : `${plan.days} gün kaldı`}. ` : ""}Yeni konu yok: her ünitenin tek kuralı, sınav tuzakları, tek bakışta özet ve açık hataların. Bir ders yaklaşık 10-15 dakika sürer; sınav sabahı o günün dersini seç.</p>`;
@@ -9526,7 +9531,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       ${traps.length ? step(2, "Tuzak Defteri", "Çıkmış sınavların tuzakları. Açtıkların çizgi roman sayfasında da açılmış görünür.") + trapHtml : ""}
       ${sums.length ? step(3, "Tek Bakışta", "Değerler gizli. Önce hatırla, sonra şeride dokun.") + sumHtml : ""}
       ${step(4, "Açık Hatalar", mist ? `${mist} soru hâlâ yanlış. Son olarak onları kapat.` : "Açık hatan yok.")}
-      <div class="btn-row">${mist ? `<a class="btn" href="#/hatalar${slug ? `?ders=${esc(slug)}` : ""}">Hatalarımı çöz</a>` : ""}<a class="btn ghost" href="#/son72">Son 72 saat</a></div>`;
+      <div class="btn-row">${mist ? `<a class="btn" href="#/hatalar${slug ? `?ders=${esc(slug)}${unite ? `&unite=${unite}` : ""}` : ""}">Hatalarımı çöz</a>` : ""}<a class="btn ghost" href="#/son72">Son 72 saat</a></div>`;
   }
   let sonturTick = null;
   function bindSonTur() {
