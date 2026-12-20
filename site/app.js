@@ -2167,7 +2167,7 @@
       <a class="ts-item" href="#/tekrar"><span><b>${due}</b> tekrar bekliyor</span></a>
       <a class="ts-item" href="#/hatalar"><span><b>${mist}</b> açık hata</span></a>
       ${plan ? `<a class="ts-item ts-plan" href="#/plan" title="${esc(plan.exam.name)}"><span>${plan.days === 0 ? "<b>Sınav bugün</b>" : `${plan.scope === "vize" ? "Vizeye" : "Finale"} <b>${plan.days}</b> gün`}</span></a>` : ""}
-      ${plan && plan.days <= 3 ? `<a class="ts-item" href="#/son72" title="Sınav haftası"><span>Son 72 saat</span></a>` : ""}
+      ${plan && plan.days <= 3 ? `<a class="ts-item" href="#/son72" title="Sınav haftası"><span>Son 72 saat</span></a><a class="ts-item" href="#/sontur" title="Sınav sabahı"><span>Son Tur</span></a>` : ""}
       <a class="btn ts-cta" href="#/tekrar">${due ? "Tekrara başla" : "Yeni kart öğren"}</a>
     </section>`;
   }
@@ -2500,6 +2500,7 @@
     const wrong = cards.filter((c) => c.ok === false).length;
     const due = dueCards().length;
     const steps = [
+      ...(COURSES.some((c) => (c.cizgi || []).length) ? [{ href: "#/sontur", t: "Son Tur", d: "20 dakikada tek kurallar, tuzaklar ve tek bakışta özetler" }] : []),
       { href: "#/hatalar", t: "Hataları kapat", d: wrong ? `${wrong} soru hâlâ yanlış` : "Açık hata yok" },
       { href: "#/tekrar", t: "Tekrar oturumu", d: due ? `${due} kart sırada` : "Tekrar bekleyen kart yok" },
       { href: "#/sikcikan", t: "Sık çıkan konular", d: "Geçmiş sınav ağırlığına göre" },
@@ -8802,6 +8803,27 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       <ol class="cz-oz-list">${rows}</ol>
       ${o.sayfa ? `<p class="muted small">Kitap s. ${esc(o.sayfa)}</p>` : ""}</section>`;
   }
+  // Kural/tuzak/özet etkileşimleri: çizgi roman sayfası ve #/sontur ortak kullanır.
+  function czBindStudy(app) {
+      app.querySelectorAll("[data-cz-ozq]").forEach((b) => (b.onclick = () => {
+        const box = b.closest(".cz-ozet"), on = !box.classList.contains("cz-oz-quiz");
+        box.classList.toggle("cz-oz-quiz", on);
+        box.querySelectorAll(".cz-oz-open").forEach((x) => x.classList.remove("cz-oz-open"));
+        b.setAttribute("aria-pressed", String(on));
+        b.textContent = on ? "Hepsini Göster" : "Kendini Sına";
+      }));
+      app.querySelectorAll("[data-cz-lane]").forEach((l) => (l.onclick = () => {
+        if (l.closest(".cz-oz-quiz")) l.classList.toggle("cz-oz-open");
+      }));
+      app.querySelectorAll("[data-cz-t]").forEach((dt) => dt.addEventListener("toggle", () => {
+        if (!dt.open) return;
+        const st = study.cizgi || (study.cizgi = {});
+        if (!st[dt.dataset.czT]) { st[dt.dataset.czT] = 1; saveStudy(); }
+        dt.classList.add("cz-t-done");
+        const box = dt.closest(".cz-tuzak"), sc = box && box.querySelector("[data-cz-tsc]");
+        if (sc) sc.textContent = `${box.querySelectorAll(".cz-t-done").length}/${box.querySelectorAll("[data-cz-t]").length} açıldı.`;
+      }));
+  }
   function viewCizgi(c, n) {
     const { d, u, us } = cizgiUnit(c, n);
     const crumbs = `<p class="crumbs"><a href="#/">Katalog</a> / <a href="#/course/${c.slug}">${esc(c.subject)}</a> / `;
@@ -8814,7 +8836,8 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     }
     if (!u) {
       return `${crumbs}Çizgi roman</p><p class="eyebrow">${esc(c.subject)}</p><h1>Çizgi roman</h1>
-        <ul class="ok-list">${us.map((x) => `<li><a href="#/course/${c.slug}/cizgi/${x.unite}"><b>Ünite ${x.unite}: ${esc(x.baslik)}</b><span>${x.seritler.length} şerit · kitap s. ${esc(x.sayfalar)}</span></a></li>`).join("")}</ul>`;
+        <ul class="ok-list">${us.map((x) => `<li><a href="#/course/${c.slug}/cizgi/${x.unite}"><b>Ünite ${x.unite}: ${esc(x.baslik)}</b><span>${x.seritler.length} şerit · kitap s. ${esc(x.sayfalar)}</span></a></li>`).join("")}</ul>
+        <p><a class="btn ghost" href="#/sontur?ders=${c.slug}">Son Tur: kurallar, tuzaklar ve özetler bir arada</a></p>`;
     }
     const st = study.cizgi || {};
     const who = (k) => (/^defne/i.test(k) ? "defne" : "nuri");
@@ -9034,24 +9057,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       };
       next();
     }));
-    app.querySelectorAll("[data-cz-ozq]").forEach((b) => (b.onclick = () => {
-      const box = b.closest(".cz-ozet"), on = !box.classList.contains("cz-oz-quiz");
-      box.classList.toggle("cz-oz-quiz", on);
-      box.querySelectorAll(".cz-oz-open").forEach((x) => x.classList.remove("cz-oz-open"));
-      b.setAttribute("aria-pressed", String(on));
-      b.textContent = on ? "Hepsini Göster" : "Kendini Sına";
-    }));
-    app.querySelectorAll("[data-cz-lane]").forEach((l) => (l.onclick = () => {
-      if (l.closest(".cz-oz-quiz")) l.classList.toggle("cz-oz-open");
-    }));
-    app.querySelectorAll("[data-cz-t]").forEach((dt) => dt.addEventListener("toggle", () => {
-      if (!dt.open) return;
-      const st = study.cizgi || (study.cizgi = {});
-      if (!st[dt.dataset.czT]) { st[dt.dataset.czT] = 1; saveStudy(); }
-      dt.classList.add("cz-t-done");
-      const box = dt.closest(".cz-tuzak"), sc = box && box.querySelector("[data-cz-tsc]");
-      if (sc) sc.textContent = `${box.querySelectorAll(".cz-t-done").length}/${box.querySelectorAll("[data-cz-t]").length} açıldı.`;
-    }));
+    czBindStudy(app);
     app.querySelectorAll("[data-cz-q]").forEach((li) => li.querySelectorAll("[data-cz-o]").forEach((b) => (b.onclick = () => {
       const a = +li.dataset.czA, pick = +b.dataset.czO, ok = pick === a;
       li.querySelectorAll("[data-cz-o]").forEach((x) => { x.classList.remove("right", "wrong"); if (+x.dataset.czO === a) x.classList.add("right"); });
@@ -9453,6 +9459,89 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     (document.fonts && document.fonts.load ? document.fonts.load('40px "Noto Naskh Arabic"', "ب") : Promise.resolve()).then(paint, paint);
   }
 
+
+  // ---- #/sontur: sınav sabahı 20 dakikalık son tur ------------------------------------
+  // Çizgi roman ünitelerinin tek kuralı, tuzak defteri ve "Kendini Sına" özeti tek sayfada, ardından
+  // açık hatalar. Yeni konu yok. Tuzak anahtarları çizgi roman sayfasıyla aynı (t:slug:ünite:sıra),
+  // böylece burada açılan tuzak orada da açılmış görünür.
+  const SONTUR_MIN = 20;
+  function sonturUnits(slug) {
+    const out = [];
+    for (const c of COURSES) {
+      if (slug && c.slug !== slug) continue;
+      const d = CIZGI()[c.slug];
+      for (const u of (d && d.uniteler) || []) if (u.kural || (u.tuzaklar || []).length || u.ozet) out.push({ c, u });
+    }
+    return out;
+  }
+  function viewSonTur(query) {
+    const plan = activePlan();
+    const slug = bySlug[query.ders] ? query.ders : "";
+    const all = sonturUnits("");
+    const units = sonturUnits(slug);
+    const st = study.cizgi || {};
+    const bank = questionBank();
+    const mist = openMistakes().filter(([id]) => bank.has(id) && (!slug || courseOfId(id) === slug)).length;
+    const head = `<p class="crumbs"><a href="#/calisma">Çalışma masan</a> / Son Tur</p>
+      <p class="eyebrow">Sınav sabahı</p><h1>Son Tur</h1>
+      <p class="lead muted">${plan ? `${esc(plan.exam.name)} \u00b7 ${plan.days <= 0 ? "sınav bugün" : `${plan.days} gün kaldı`}. ` : ""}Yeni konu yok: her ünitenin tek kuralı, sınav tuzakları, tek bakışta özet ve açık hataların. Bir ders yaklaşık 10-15 dakika sürer; sınav sabahı o günün dersini seç.</p>`;
+    if (!all.length) {
+      return `${head}<div class="desk-card empty-state"><h3>Çizgi roman paketi bu cihaza inmedi</h3>
+        <p class="muted">Son Tur, çizgi roman ünitelerinin kural, tuzak ve özetlerinden kurulur. Bir kez çevrimiçi açınca çevrimdışı da çalışır.</p>
+        <div class="btn-row"><a class="btn" href="#/son72">Son 72 saat</a><a class="btn ghost" href="#/hatalar">Hatalarım</a></div></div>`;
+    }
+    const counts = {};
+    all.forEach(({ c }) => (counts[c.slug] = (counts[c.slug] || 0) + 1));
+    const chips = courseFilterHtml("sontur", slug, counts);
+    const name = ({ c, u }) => `${esc(c.subject)} \u00b7 Ünite ${u.unite}`;
+    const link = ({ c, u }, p) => `#/course/${c.slug}/cizgi/${u.unite}${p ? `?p=${p}` : ""}`;
+    const rules = units.filter((x) => x.u.kural);
+    const traps = units.flatMap((x) => (x.u.tuzaklar || []).map((t, i) => ({ x, t, key: `t:${x.c.slug}:${x.u.unite}:${i}` })));
+    const sums = units.filter((x) => x.u.ozet);
+    const done = traps.filter((r) => st[r.key]).length;
+    // Süre tahmini: kural 1 dk, tuzak yarım dk, özet satırı çeyrek dk, hata 1 dk (en çok 5 hata).
+    const mins = Math.round(rules.length + traps.length * 0.5 + sums.reduce((n, x) => n + x.u.ozet.satirlar.length * 0.25, 0) + Math.min(mist, 5));
+    const step = (n, t, d) => `<div class="st-step"><span class="son72-n" aria-hidden="true">${n}</span><div><h2>${t}</h2><p class="muted small">${d}</p></div></div>`;
+    const ruleHtml = rules.map((x) => czKuralHtml(x.u).replace("<h2>Tek Kural</h2>", `<h3><a href="${link(x)}">${name(x)}</a></h3>`)).join("");
+    const trapHtml = traps.length ? `<section class="desk-card cz-tuzak st-traps">
+      <p class="muted small">Önce cevabı kendin söyle, sonra aç. <span data-cz-tsc>${done}/${traps.length} açıldı.</span></p>
+      <ol class="cz-tuzak-list">${traps.map(({ x, t, key }) => `<li><details data-cz-t="${esc(key)}"${st[key] ? ' class="cz-t-done"' : ""}><summary><b>${esc(t.kelime)}</b>: ${esc(t.soru)} <span class="cz-tag">${name(x)}</span>${t.sinav ? ` <span class="cz-tag">Çıkmış: ${esc(t.sinav)}</span>` : ""}</summary>
+        <p>${esc(t.cevap)} <a href="${link(x, `s${t.serit}p${t.panel}`)}">Şerit ${t.serit}, panel ${t.panel}</a> <span class="muted small">\u00b7 kitap s. ${esc(t.sayfa)}</span></p></details></li>`).join("")}</ol></section>` : "";
+    // Özet doğrudan "Kendini Sına" kipinde açılır; şeride dokununca değer görünür.
+    const sumHtml = sums.map((x) => czOzetHtml(x.u)
+      .replace(' id="cz-ozet"', "")
+      .replace('class="desk-card cz-ozet"', 'class="desk-card cz-ozet cz-oz-quiz"')
+      .replace('aria-pressed="false">Kendini Sına', 'aria-pressed="true">Hepsini Göster')
+      .replace(/<h2>([^<]*)<\/h2>/, `<h3><a href="${link(x)}">${name(x)}</a>: $1</h3>`)).join("");
+    return `${head}${chips}
+      <div class="st-bar desk-card"><p><b>${units.length}</b> ünite \u00b7 <b>${traps.length}</b> tuzak \u00b7 <b>${mist}</b> açık hata \u00b7 yaklaşık <b>${mins}</b> dk</p>
+        <button type="button" class="btn" data-st-timer aria-live="polite">${SONTUR_MIN} dakikayı başlat</button></div>
+      ${rules.length ? step(1, "Tek Kurallar", "Her ünitenin iki renkli kuralı. Rengi ve nesneyi hatırla.") + `<div class="st-rules">${ruleHtml}</div>` : ""}
+      ${traps.length ? step(2, "Tuzak Defteri", "Çıkmış sınavların tuzakları. Açtıkların çizgi roman sayfasında da açılmış görünür.") + trapHtml : ""}
+      ${sums.length ? step(3, "Tek Bakışta", "Değerler gizli. Önce hatırla, sonra şeride dokun.") + sumHtml : ""}
+      ${step(4, "Açık Hatalar", mist ? `${mist} soru hâlâ yanlış. Son olarak onları kapat.` : "Açık hatan yok.")}
+      <div class="btn-row">${mist ? `<a class="btn" href="#/hatalar${slug ? `?ders=${esc(slug)}` : ""}">Hatalarımı çöz</a>` : ""}<a class="btn ghost" href="#/son72">Son 72 saat</a></div>`;
+  }
+  let sonturTick = null;
+  function bindSonTur() {
+    czBindStudy(app);
+    const b = app.querySelector("[data-st-timer]");
+    if (!b) return;
+    clearInterval(sonturTick);
+    let end = 0;
+    const paint = () => {
+      if (!b.isConnected) { clearInterval(sonturTick); return; }
+      const left = Math.max(0, end - Date.now()), m = Math.floor(left / 60000), s = Math.floor((left % 60000) / 1000);
+      b.textContent = left ? `Kalan ${m}:${String(s).padStart(2, "0")} \u00b7 durdur` : "Süre doldu. Başarılar!";
+      if (!left) { clearInterval(sonturTick); end = 0; }
+    };
+    b.onclick = () => {
+      if (end) { clearInterval(sonturTick); end = 0; b.textContent = `${SONTUR_MIN} dakikayı başlat`; return; }
+      end = Date.now() + SONTUR_MIN * 60000;
+      paint();
+      sonturTick = setInterval(paint, 1000);
+    };
+  }
   // ---- oyun merkezi ----
   function viewGames(query) {
     const list = COURSES.filter((c) => gameUnits(c).length);
@@ -10236,6 +10325,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     }
     else if (parts[0] === "zayif") { needExamData(); need.add("interactive"); }
     else if (parts[0] === "son72") needExamData();
+    else if (parts[0] === "sontur") { needExamData(); need.add("cizgi"); }
     else if (parts[0] === "sikcikan") { needExamData(); need.add("interactive"); }
     else if (parts[0] === "course" && bySlug[parts[1]]) {
       if (parts[2] === "chapter") { need.add("interactive"); need.add("past_exams"); }
@@ -10269,6 +10359,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     else if (parts[0] === "analiz") { html = viewAnalysis(query); bind = () => {}; }
     else if (parts[0] === "zayif") { html = viewZayif(query); bind = bindZayif; }
     else if (parts[0] === "son72") html = viewSon72();
+    else if (parts[0] === "sontur") { html = viewSonTur(query); bind = bindSonTur; }
     else if (parts[0] === "plan") { html = viewPlan(); bind = bindPlan; }
     else if (parts[0] === "sikcikan") html = viewFrequent(query);
     else if (parts[0] === "puan") { html = viewGrades(); bind = bindGrades; }

@@ -17,6 +17,107 @@
    "baslik": "Türk İstiklal Harbi: Ya İstiklal Ya Ölüm",
    "sayfalar": "137-141, 154-190",
    "hafizaEvi": "Hafıza Evi: Ankara'da iki katlı eski bir konak. Odalar ünitenin sırasıdır: giriş holü (düzenli ordu), doğu penceresi (Doğu Cephesi), mutfak (Güney ve Elcezire), salon (Batı Cephesi 1921 başı), üst kat (Sakarya'dan İzmir'e). Kiler (Millî Mücadele'nin kasası: mali kaynaklar, vizelerin en sık sorduğu ekonomi konusu).",
+   "kural": {
+    "metin": "Hafıza Evi'nin merdiveninde iki tür basamak var. Mavi basamak zaferdir ve ardından bir belge ya da unvan gelir: Gümrü, Teşkilat-ı Esasiye, Gazi unvanı ve Mareşal rütbesi, Kars ve Ankara antlaşmaları. Amber basamak tökezlemedir ve ardından bir kurum doğar: Gediz'den düzenli ordu, Kütahya-Eskişehir'den Başkomutanlık Kanunu ve Tekâlif-i Millîye. Sınavda önce olayın basamağını bul, sonra ardından geleni söyle.",
+    "a": {
+     "etiket": "Mavi Basamak · Zafer ve Kazanım",
+     "anlam": "Gümrü; Birinci ve İkinci İnönü; Sakarya; Büyük Taarruz; Gazi ve Mareşal; Kars ve Ankara antlaşmaları"
+    },
+    "b": {
+     "etiket": "Amber Basamak · Tökezleme ve Sonucu",
+     "anlam": "Gediz → düzenli ordu; Aslıhanlar ve Dumlupınar → yeni savunma hattı; Kütahya-Eskişehir → Başkomutanlık Kanunu ve Tekâlif-i Millîye"
+    },
+    "sayfa": "156-182"
+   },
+   "tuzaklar": [
+    {
+     "kelime": "Hepsi Katıldı",
+     "soru": "Kuvayı Milliye birliklerinin hepsi düzenli orduya sorunsuz katıldı mı?",
+     "cevap": "Hayır. Çerkez Ethem ve Demirci Mehmet Efe katılmak istemedi; Ethem'in tepkisi isyana dönüştü. Demirci Efe vizelerde üç ayrı yılda soruldu.",
+     "serit": 1,
+     "panel": 5,
+     "sayfa": "156",
+     "sinav": "2021, 2022, 2023, 2025 güz vizesi"
+    },
+    {
+     "kelime": "Başkomutanlık",
+     "soru": "Başkomutanlık Kanunu Gediz Taarruzu'ndan sonra mı çıkarıldı?",
+     "cevap": "Hayır. Kütahya-Eskişehir yenilgisinden sonra, 5 Ağustos 1921'de çıkarıldı. Gediz'in sonucu düzenli orduya geçiştir.",
+     "serit": 4,
+     "panel": 2,
+     "sayfa": "156, 175-176"
+    },
+    {
+     "kelime": "Tekâlif-i Resmiye",
+     "soru": "Tekâlif-i Resmiye, Millî Mücadele'nin kaynaklarından biri mi?",
+     "cevap": "Hayır, böyle bir kaynak yok. Halktan istenen Tekâlif-i Millîye'dir: 7-8 Ağustos 1921, Başkomutanlık Kanunu'ndan iki gün sonra.",
+     "serit": 4,
+     "panel": 3,
+     "sayfa": "176",
+     "sinav": "2023 güz vizesi"
+    },
+    {
+     "kelime": "Oktura",
+     "soru": "Şehre ticaret için dışarıdan getirilen mallardan alınan giriş vergisi Tekâlif-i Millîye mi?",
+     "cevap": "Hayır, Oktura Resmi. Özel vergilerden biridir; şehir kapısındaki tartıyı hatırla.",
+     "serit": 5,
+     "panel": 3,
+     "sayfa": "139",
+     "sinav": "2022, 2024 güz vizesi"
+    },
+    {
+     "kelime": "Hint Yardımı",
+     "soru": "Hint Müslümanlarının yardımları iç kaynaklardan mı?",
+     "cevap": "Hayır, dış kaynaktır. Dış yardımlar üç sandıktır: Sovyet Rusya, Hint Müslümanları, Buhara.",
+     "serit": 5,
+     "panel": 4,
+     "sayfa": "137, 140-141",
+     "sinav": "2023 güz vizesi"
+    }
+   ],
+   "ozet": {
+    "baslik": "Hafıza Evi Tek Bakışta",
+    "sutunlar": [
+     "Oda",
+     "Mavi Basamak: Zafer ve Kazanım",
+     "Amber Basamak: Tökezleme ve Sonucu"
+    ],
+    "satirlar": [
+     [
+      "Giriş Holü: Düzenli Ordu",
+      "Albay Şefik; düzenli ordu; Genelkurmay; Millî Savunma",
+      "Gediz Taarruzu; Çerkez Ethem; Demirci Efe"
+     ],
+     [
+      "Doğu Penceresi",
+      "Sarıkamış; Kars; Gümrü",
+      "—"
+     ],
+     [
+      "Mutfak: Güney ve Elcezire",
+      "Kahraman Maraş; Şanlı Urfa; Gazi Antep; Revandiz; Ankara Antlaşması",
+      "—"
+     ],
+     [
+      "Salon: 1921 Baharı",
+      "Birinci İnönü; Teşkilat-ı Esasiye; İstiklal Marşı; Moskova Antlaşması; İkinci İnönü",
+      "Aslıhanlar; Dumlupınar"
+     ],
+     [
+      "Üst Kat: Sakarya'dan İzmir'e",
+      "Sakarya; Gazi; Mareşal; Büyük Taarruz; Kocatepe",
+      "Kütahya-Eskişehir; Başkomutanlık Kanunu; Tekâlif-i Millîye"
+     ],
+     [
+      "Kiler: Mali Kaynaklar",
+      "iç kaynaklar; Oktura; Sovyet Rusya; Hint Müslümanları; Buhara",
+      "—"
+     ]
+    ],
+    "a": 1,
+    "b": 2,
+    "sayfa": "137-182"
+   },
    "harita": {
     "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u5-harita.webp",
     "duraklar": [

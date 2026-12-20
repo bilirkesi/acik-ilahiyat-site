@@ -126,6 +126,7 @@
     const wrong = cards.filter((c) => c.ok === false).length;
     const due = dueCards().length;
     const steps = [
+      ...(COURSES.some((c) => (c.cizgi || []).length) ? [{ href: "#/sontur", t: "Son Tur", d: "20 dakikada tek kurallar, tuzaklar ve tek bakışta özetler" }] : []),
       { href: "#/hatalar", t: "Hataları kapat", d: wrong ? `${wrong} soru hâlâ yanlış` : "Açık hata yok" },
       { href: "#/tekrar", t: "Tekrar oturumu", d: due ? `${due} kart sırada` : "Tekrar bekleyen kart yok" },
       { href: "#/sikcikan", t: "Sık çıkan konular", d: "Geçmiş sınav ağırlığına göre" },

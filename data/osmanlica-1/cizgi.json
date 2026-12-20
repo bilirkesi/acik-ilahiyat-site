@@ -17,6 +17,130 @@
    "baslik": "Harf Çarşısı: Osmanlı Türkçesi Alfabesi",
    "sayfalar": "2-16",
    "hafizaEvi": "Harf Çarşısı: üç kemerli girişi, arastası, kuyumcusu, bakırcısı, simitçisi ve hattatı olan eski bir Osmanlı çarşısı. Her dükkân bir harf grubu ya da işarettir; harfin biçimi bir nesneye bağlanır (be-pe-te-se = susamlı kayık çörekler, med = elif sütununun tepesindeki uzun şerit, cezm = kavanoz kapağı, şedde = tek basışta iki desen çıkaran mühür). Bitişmeyen sekiz harf, sol yanı boş sekiz dükkândır.",
+   "kural": {
+    "metin": "Harf Çarşısı'nda her işaretin yeri bellidir. Mavi saçak harfin üstüdür: üstün, ötre, med, şedde, cezm ve te, se, je'nin noktaları orada. Amber eşik harfin altıdır: esre ile esreli tenvin ve be, pe, çe'nin noktaları orada. Kanca: ESre = ESik altı.",
+    "a": {
+     "etiket": "Mavi Saçak · Harfin Üstünde",
+     "anlam": "üstün (a/e); ötre (o/ö/u/ü); üstünlü ve ötreli tenvin; med; şedde; cezm; te, se, je noktaları"
+    },
+    "b": {
+     "etiket": "Amber Eşik · Harfin Altında",
+     "anlam": "esre (ı/i); esreli tenvin (-ın/-in); be, pe, çe noktaları"
+    },
+    "sayfa": "3-7"
+   },
+   "tuzaklar": [
+    {
+     "kelime": "Je",
+     "soru": "Je ژ, Arap alfabesinin 28 harfinden biri mi?",
+     "cevap": "Hayır. Pe, çe ve je'yi İranlılar ekledi. 'Arap alfabesinde bulunmayan harf' sorusunun cevabı bu üçünden biridir.",
+     "serit": 1,
+     "panel": 2,
+     "sayfa": "3",
+     "sinav": "2021, 2022, 2025 güz vizesi"
+    },
+    {
+     "kelime": "Klâsik Dönem",
+     "soru": "15. yüzyıl ortasından 19. yüzyıla kadarki dönem Yeni Osmanlı Türkçesi mi?",
+     "cevap": "Hayır, Klâsik Osmanlı Türkçesi. Yeni Osmanlı Türkçesi Tanzimat'tan 1908'e kadardır.",
+     "serit": 1,
+     "panel": 1,
+     "sayfa": "3",
+     "sinav": "2021 güz vizesi"
+    },
+    {
+     "kelime": "Esreli Tenvin",
+     "soru": "Son harfi -ın/-in okutan işaret üstünlü tenvin mi?",
+     "cevap": "Hayır, esreli tenvin. Üstünlü tenvin -an/-en okutur ve sona tenvin elifi alır: sâlimen, umûmen.",
+     "serit": 2,
+     "panel": 2,
+     "sayfa": "4",
+     "sinav": "2023, 2025 güz vizesi"
+    },
+    {
+     "kelime": "Külfet",
+     "soru": "'Külfet' kelimesi şeddeyle mi yazılır?",
+     "cevap": "Hayır. Şedde aynı ünsüz yan yana gelince konur: cennet, millet, şiddet, Mekke. Külfet ve nedamette şedde yoktur.",
+     "serit": 2,
+     "panel": 4,
+     "sayfa": "5-6",
+     "sinav": "2021, 2022 güz vizesi"
+    },
+    {
+     "kelime": "Millet",
+     "soru": "'Millet' kelimesindeki işaretler sırasıyla esre-cezm-şedde mi?",
+     "cevap": "Hayır: esre, şedde, cezm (mil-let). Âmir'de ise med, esre, cezm.",
+     "serit": 2,
+     "panel": 5,
+     "sayfa": "5",
+     "sinav": "2024, 2025 güz vizesi"
+    },
+    {
+     "kelime": "Vav",
+     "soru": "Vav و kendisinden sonraki harfle bitişir mi?",
+     "cevap": "Hayır. Bitişmeyen sekiz harf: elif, dal, zel, re, ze, je, vav, he (Ali Dede Zekâyla Ressam Zehra'ya Jale Vazosu Hediye etti). İki yana bitişen örnek: ye.",
+     "serit": 3,
+     "panel": 2,
+     "sayfa": "8",
+     "sinav": "2023, 2024, 2025 güz vizesi"
+    }
+   ],
+   "ozet": {
+    "baslik": "Harf Çarşısı Tek Bakışta",
+    "sutunlar": [
+     "İşaret Ailesi",
+     "Mavi Saçak: Üstte",
+     "Amber Eşik: Altta",
+     "Ne Okutur"
+    ],
+    "satirlar": [
+     [
+      "Hareke",
+      "üstün; ötre",
+      "esre",
+      "üstün a/e; ötre o/ö/u/ü; esre ı/i"
+     ],
+     [
+      "Tenvin",
+      "üstünlü tenvin; ötreli tenvin",
+      "esreli tenvin",
+      "-an/-en (sâlimen); -un/-ün; -ın/-in"
+     ],
+     [
+      "Med",
+      "med",
+      "—",
+      "uzun â: âmir, âkil; at, âş"
+     ],
+     [
+      "Şedde",
+      "şedde",
+      "—",
+      "tek yazılır iki okunur: cennet, millet, Mekke"
+     ],
+     [
+      "Cezm",
+      "cezm",
+      "—",
+      "ünsüz okutur: bir, terk; millet = esre-şedde-cezm"
+     ],
+     [
+      "Be Ailesi Noktaları",
+      "te (2 nokta); se (3 nokta)",
+      "be (1 nokta); pe (3 nokta)",
+      "aynı kayık gövde, noktanın yeri ayırır"
+     ],
+     [
+      "İran'ın Üç Harfi",
+      "je (3 nokta)",
+      "pe (3 nokta); çe (3 nokta)",
+      "Arap alfabesinde yok"
+     ]
+    ],
+    "a": 1,
+    "b": 2,
+    "sayfa": "3-7"
+   },
    "harita": {
     "gorsel": "assets/osmanlica-1/cizgi/u1-harita.webp",
     "duraklar": [

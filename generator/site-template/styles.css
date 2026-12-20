@@ -1710,3 +1710,15 @@ textarea.tl-in { resize: vertical; }
 .tl-key { flex: none; width: 1.2rem; font-weight: 700; }
 .tl-opt .tl-in { flex: 1 1 auto; }
 .tl-opt img { max-height: 34px; }
+
+/* #/sontur: sınav sabahı son tur */
+.st-bar { display: flex; flex-wrap: wrap; gap: .6rem 1rem; align-items: center; justify-content: space-between; margin: 1rem 0; }
+.st-bar p { margin: 0; }
+.st-step { display: flex; gap: .8rem; align-items: flex-start; margin: 1.6rem 0 .6rem; }
+.st-step h2 { margin: 0; }
+.st-step p { margin: .2rem 0 0; }
+.st-rules { display: grid; gap: .8rem; }
+.st-rules .cz-kural h3, .cz-ozet h3 a, .st-rules h3 a { color: inherit; }
+.st-rules .cz-kural h3 { margin: 0 0 .4rem; }
+.cz-oz-top h3 { margin: 0; font-size: 1.05rem; }
+@media print { .st-bar button { display: none; } }

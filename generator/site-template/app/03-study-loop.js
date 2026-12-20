@@ -320,7 +320,7 @@
       <a class="ts-item" href="#/tekrar"><span><b>${due}</b> tekrar bekliyor</span></a>
       <a class="ts-item" href="#/hatalar"><span><b>${mist}</b> açık hata</span></a>
       ${plan ? `<a class="ts-item ts-plan" href="#/plan" title="${esc(plan.exam.name)}"><span>${plan.days === 0 ? "<b>Sınav bugün</b>" : `${plan.scope === "vize" ? "Vizeye" : "Finale"} <b>${plan.days}</b> gün`}</span></a>` : ""}
-      ${plan && plan.days <= 3 ? `<a class="ts-item" href="#/son72" title="Sınav haftası"><span>Son 72 saat</span></a>` : ""}
+      ${plan && plan.days <= 3 ? `<a class="ts-item" href="#/son72" title="Sınav haftası"><span>Son 72 saat</span></a><a class="ts-item" href="#/sontur" title="Sınav sabahı"><span>Son Tur</span></a>` : ""}
       <a class="btn ts-cta" href="#/tekrar">${due ? "Tekrara başla" : "Yeni kart öğren"}</a>
     </section>`;
   }
