@@ -2047,6 +2047,53 @@
     return bank;
   }
 
+  // Tuzak defteri kartları: id "zt:slug:ünite:sıra". Çoktan seçmeli değil, kendini sınama kartıdır
+  // (önce cevabı söyle, sonra aç ve "Bildim / Bilemedim" de). Bu yüzden questionBank()'a girmez:
+  // karışık test, deneme ve istatistikler yalnız soruları görür. Tekrar ve Hatalarım reviewBank() kullanır.
+  // Defterde ya da Son Tur'da açılan tuzak (study.cizgi "t:slug:ünite:sıra") desteye kart olarak girer.
+  const czTrapId = (slug, unite, i) => `zt:${slug}:${unite}:${i}`;
+  let trapCache = null, trapSig = "";
+  function trapBank() {
+    const sig = Object.keys(window.CIZGI || {}).join(",");
+    if (trapCache && sig === trapSig) return trapCache;
+    const bank = new Map();
+    for (const [slug, d] of Object.entries(window.CIZGI || {})) {
+      if (!bySlug[slug]) continue;
+      for (const u of d.uniteler || []) (u.tuzaklar || []).forEach((t, i) => {
+        const id = czTrapId(slug, u.unite, i);
+        const q = { _qid: id, _slug: slug, type: "trap", question: `${t.kelime}: ${t.soru}`, kelime: t.kelime, soru: t.soru, cevap: t.cevap, sinav: t.sinav || "", sayfa: t.sayfa };
+        bank.set(id, { q, slug, unit: u.unite, label: `Tuzak defteri · Ünite ${u.unite}, ${i + 1}. tuzak`, href: `#/course/${slug}/cizgi/${u.unite}?p=s${t.serit}p${t.panel}` });
+      });
+    }
+    trapCache = bank; trapSig = sig;
+    czSyncTrapCards();
+    return bank;
+  }
+  let reviewCache = null, reviewSig = null;
+  function reviewBank() {
+    const qb = questionBank(), tb = trapBank();
+    if (reviewCache && reviewSig && reviewSig[0] === qb && reviewSig[1] === tb) return reviewCache;
+    reviewCache = new Map([...qb, ...tb]);
+    reviewSig = [qb, tb];
+    return reviewCache;
+  }
+  // Açılmış ama henüz kartı olmayan tuzaklara kart aç. Yeni açılan tuzak ertesi gün, daha önce
+  // açılmış olanlar (bu özellikten önce) bugün tekrara gelir. Kart değerlendirilene kadar reps 0'dır.
+  function czTrapCard(key, dueNow) {
+    const m = /^t:([^:]+):(\d+):(\d+)$/.exec(key);
+    if (!m) return false;
+    const id = czTrapId(m[1], m[2], m[3]);
+    if (study.cards[id]) return false;
+    const now = Date.now();
+    study.cards[id] = { s: 0, d: 0, due: dueNow ? dayStart(now) : addDays(dayStart(now), 1), last: now, reps: 0, lapses: 0, right: 0, wrong: 0 };
+    return true;
+  }
+  function czSyncTrapCards() {
+    let n = 0;
+    for (const [k, v] of Object.entries(study.cizgi || {})) if (v && k.startsWith("t:") && czTrapCard(k, true)) n++;
+    if (n) saveStudy();
+  }
+
   // -- cevap kaydı: tüm sınav modları buradan geçer --
   // g verilmezse doğru=İyi(3), yanlış=Tekrar(1) sayılır. kind: "exam" | "review" | "fresh"
   // Son kontrol edilen sorunun "Emin misin?" seçimi (showFeedback yazar, recordAnswer aynı soru için tüketir).
@@ -2713,7 +2760,7 @@
   }
 
   function czLink(x, stem) {
-    if (!(bySlug[x.slug].cizgi || []).length || x.q._qid.startsWith("z:")) return "";
+    if (!(bySlug[x.slug].cizgi || []).length || x.q._qid.startsWith("z")) return "";
     const right = (x.q.answerOptions || []).filter((o) => o.isCorrect).map((o) => o.text || "").join(" ");
     const href = czPanelFor(x.slug, x.unit, `${stem} ${right}`);
     return href ? `<a class="btn ghost sm-mini" href="${esc(href)}">Çizgi romanda gör</a>` : "";
@@ -2723,7 +2770,7 @@
     const all = openMistakes().filter(([id]) => bySlug[courseOfId(id)]);
     // Emin olup yanlış yaptıkların ("yanlış bildiklerin") en üstte.
     const sureWrong = (c) => (c.cf === 1 ? 1 : 0);
-    const bank = questionBank();
+    const bank = reviewBank();
     // ?unite=N (ders seçiliyken): yalnız o ünitenin soruları. Final deneme sorularının ünitesi yoktur.
     const unite = slug && +query.unite > 0 ? +query.unite : 0;
     const unitOf = (id) => { const x = bank.get(id); return x && x.unit ? x.unit : 0; };
@@ -2746,7 +2793,7 @@
         </div>
         <div class="mistake-actions">
           <button class="btn sm-mini" type="button" data-ask="${esc(id)}">Soruyu sor</button>
-          <a class="btn ghost sm-mini" href="${esc(x.href)}">Çözüme bak</a>
+          <a class="btn ghost sm-mini" href="${esc(x.href)}">${x.q.type === "trap" ? "Çizgi romanda gör" : "Çözüme bak"}</a>
           ${czLink(x, stem)}
           <button class="btn ghost sm-mini" type="button" data-drop="${esc(id)}">Listeden çıkar</button>
         </div>
@@ -2763,7 +2810,7 @@
       <div id="session" data-mode="hatalar" data-course="${esc(slug)}"${unite ? ` data-unite="${unite}"` : ""} hidden></div>
       ${list.length
         ? `<div class="btn-row" id="mistake-start"><button class="btn" type="button" data-start>Yanlışlarımı çöz (${list.length})</button></div><ol class="mistake-list">${rows}</ol>`
-        : `<div class="desk-card empty-state"><h3>${all.length ? "Bu derste açık hata yok" : "Henüz hata yok"}</h3><p class="muted">Sınav, ünite quiz'i ya da çıkmış vize çözdükçe yanlışların burada toplanır.</p><div class="btn-row"><a class="btn" href="#/sinavlar">Sınavlara git</a></div></div>`}`;
+        : `<div class="desk-card empty-state"><h3>${all.length ? "Bu derste açık hata yok" : "Henüz hata yok"}</h3><p class="muted">Sınav, ünite quiz'i ya da çıkmış vize çözdükçe, tuzak defterinde "Bilemedim" dedikçe yanlışların burada toplanır.</p><div class="btn-row"><a class="btn" href="#/sinavlar">Sınavlara git</a></div></div>`}`;
   }
 
   function bindMistakes() {
@@ -2800,13 +2847,15 @@
   function runSession(root) {
     const mode = root.dataset.mode;
     const slug = root.dataset.course;
-    const bank = questionBank();
+    const bank = reviewBank();
     const unite = +root.dataset.unite || 0;
     const inScope = (id) => bank.has(id) && (!slug || courseOfId(id) === slug) && (!unite || bank.get(id).unit === unite);
     let queue, freshIds = new Set();
     if (mode === "tekrar") {
       const due = dueCards(Date.now() + 20 * 60000).filter(([id]) => inScope(id)).sort((a, b) => a[1].due - b[1].due).map(([id]) => id);
-      const fresh = freshCandidates(freshLeftToday(), slug ? new Map([...bank].filter(([, x]) => x.slug === slug)) : bank);
+      // Yeni kart yalnız sorulardan gelir; tuzak kartı defterde açılınca girer.
+      const qb = questionBank();
+      const fresh = freshCandidates(freshLeftToday(), slug ? new Map([...qb].filter(([, x]) => x.slug === slug)) : qb);
       fresh.forEach((id) => freshIds.add(id));
       queue = due.concat(fresh);
     } else if (root.dataset.only) {
@@ -2856,6 +2905,7 @@
       const card = study.cards[id];
       const isFresh = !card;
       const q = x.q;
+      if (q.type === "trap") return trapCard(id, x, c, card);
       root.innerHTML = `${hudHtml()}
         <div class="q game-q review-q" data-q="0">
           <p class="review-src"><span class="chip">${esc(c.subject)}</span> <span>${esc(x.label)}</span>${isFresh ? ` <span class="badge none">Yeni kart</span>` : card.ok === false ? ` <span class="badge fail">Hata</span>` : ""}</p>
@@ -2924,6 +2974,46 @@
           root.querySelector("#rv-check").click();
         }
       });
+    }
+
+    // Tuzak kartı: önce cevabı kendin söyle, sonra aç ve ne kadar bildiğini işaretle.
+    // Hatalar kipinde Bildim/Bilemedim; tekrar kipinde dört derece (Bilemedim = Tekrar).
+    function trapCard(id, x, c, card) {
+      const q = x.q;
+      root.innerHTML = `${hudHtml()}
+        <div class="q game-q review-q trap-q">
+          <p class="review-src"><span class="chip">${esc(c.subject)}</span> <span>${esc(x.label)}</span>${card && card.ok === false ? ` <span class="badge fail">Hata</span>` : ""}${q.sinav ? ` <span class="cz-tag">Çıkmış: ${esc(q.sinav)}</span>` : ""}</p>
+          <div class="qt"><b>${esc(q.kelime)}</b>: ${esc(q.soru)}</div>
+          <p class="muted small">Önce cevabı kendin söyle, sonra aç.</p>
+          <div class="trap-a" hidden><p>${esc(q.cevap)}</p><p class="muted small"><a href="${esc(x.href)}">Çizgi romanda gör</a> \u00b7 kitap s. ${esc(q.sayfa)}</p></div>
+          <div class="btn-row game-actions" id="rv-actions"><button class="btn" type="button" id="rv-show">Cevabı göster</button></div>
+        </div>`;
+      const actions = root.querySelector("#rv-actions");
+      const box = root.querySelector(".trap-q");
+      const base = card && card.reps ? card : {};
+      const show = () => {
+        root.querySelector(".trap-a").hidden = false;
+        const grades = mode === "hatalar" ? [[1, "Bilemedim"], [3, "Bildim"]] : [[1, "Bilemedim"], [2, "Zor"], [3, "İyi"], [4, "Kolay"]];
+        actions.innerHTML = `<p class="rate-q">Ne kadar iyi hatırladın?</p>
+          <div class="rate-row">${grades.map(([g, label]) => `<button class="btn${g === 3 ? "" : " ghost"} rate" type="button" data-g="${g}"><span>${label}</span>${mode === "hatalar" ? "" : `<small>${fmtInterval(base, g)}</small>`}</button>`).join("")}</div>`;
+        const rate = (g) => {
+          const ok = g > 1;
+          recordAnswer(id, ok, g, mode === "hatalar" ? "exam" : "review");
+          tally.done++;
+          if (ok) tally.ok++;
+          else tally.again++;
+          box.classList.add(ok ? "hit" : "miss");
+          if (mode === "hatalar" && root.dataset.only) { setKeys(null); route(); return; }
+          if (mode !== "hatalar" && g === 1) queue.splice(Math.min(queue.length, 3), 0, id);
+          next();
+        };
+        actions.querySelectorAll("[data-g]").forEach((b) => (b.onclick = () => rate(+b.dataset.g)));
+        actions.querySelector('[data-g="3"]').focus();
+        setKeys((e) => { const g = +e.key; if (grades.some(([v]) => v === g)) { e.preventDefault(); rate(g); } });
+      };
+      root.querySelector("#rv-show").onclick = show;
+      root.querySelector("#rv-show").focus();
+      setKeys((e) => { if ((e.key === " " || e.key === "Enter") && e.target.tagName !== "A") { e.preventDefault(); show(); } });
     }
 
     function finish() {
@@ -8780,7 +8870,20 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     return `<section class="desk-card cz-tuzak"><h2>Tuzak Defteri</h2>
       <p class="muted small">Defne'nin defterindeki sınav tuzakları. Önce cevabı kendin söyle, sonra aç. Her tuzağın çözüldüğü panel hikâyenin içinde. <span data-cz-tsc>${done}/${t.length} açıldı.</span></p>
       <ol class="cz-tuzak-list">${t.map((x, i) => `<li><details data-cz-t="${esc(key(i))}"${st[key(i)] ? ' class="cz-t-done"' : ""}><summary><b>${esc(x.kelime)}</b>: ${esc(x.soru)}${x.sinav ? ` <span class="cz-tag">Çıkmış: ${esc(x.sinav)}</span>` : ""}</summary>
-        <p>${esc(x.cevap)} <a href="#s${x.serit}p${x.panel}" data-cz-jump="s${x.serit}p${x.panel}">Şerit ${x.serit}, panel ${x.panel}</a> <span class="muted small">· kitap s. ${esc(x.sayfa)}</span></p></details></li>`).join("")}</ol></section>`;
+        <p>${esc(x.cevap)} <a href="#s${x.serit}p${x.panel}" data-cz-jump="s${x.serit}p${x.panel}">Şerit ${x.serit}, panel ${x.panel}</a> <span class="muted small">· kitap s. ${esc(x.sayfa)}</span></p>${czTrapRateHtml(czTrapId(c.slug, u.unite, i))}</details></li>`).join("")}</ol></section>`;
+  }
+  // Tuzak açıldıktan sonra kendini değerlendirme: Bildim kartı ileri atar, Bilemedim Hatalarım'a ve
+  // 10 dakika sonraki tekrara düşürür (soru kartlarıyla aynı FSRS kaydı, recordAnswer).
+  function czTrapStatus(id) {
+    const card = study.cards[id];
+    if (!card || !card.reps) return "";
+    if (card.ok === false) return "Hatalarım'da. Tekrarda yeniden gelecek.";
+    return `Tekrar destende. Sıradaki tekrar: ${fmtDay(dayKey(card.due))}.`;
+  }
+  function czTrapRateHtml(id) {
+    const card = study.cards[id];
+    const ratedToday = card && card.reps && dayKey(card.last) === todayKey();
+    return `<p class="cz-t-rate" data-cz-tr="${esc(id)}">${ratedToday ? "" : `<span>Bildin mi?</span> <button type="button" class="btn sm-mini" data-ok="1">Bildim</button> <button type="button" class="btn ghost sm-mini" data-ok="0">Bilemedim</button> `}<span class="muted small" data-cz-trs>${esc(czTrapStatus(id) || "Açtığın tuzak tekrar destene girer.")}</span></p>`;
   }
   function czOzetHtml(u) {
     const o = u.ozet;
@@ -8823,10 +8926,19 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       app.querySelectorAll("[data-cz-t]").forEach((dt) => dt.addEventListener("toggle", () => {
         if (!dt.open) return;
         const st = study.cizgi || (study.cizgi = {});
-        if (!st[dt.dataset.czT]) { st[dt.dataset.czT] = 1; saveStudy(); }
+        if (!st[dt.dataset.czT]) st[dt.dataset.czT] = 1;
+        czTrapCard(dt.dataset.czT, false);
+        saveStudy();
+        paintStudyBadges();
         dt.classList.add("cz-t-done");
         const box = dt.closest(".cz-tuzak"), sc = box && box.querySelector("[data-cz-tsc]");
         if (sc) sc.textContent = `${box.querySelectorAll(".cz-t-done").length}/${box.querySelectorAll("[data-cz-t]").length} açıldı.`;
+      }));
+      app.querySelectorAll("[data-cz-tr] [data-ok]").forEach((b) => (b.onclick = () => {
+        const row = b.closest("[data-cz-tr]"), id = row.dataset.czTr, ok = b.dataset.ok === "1";
+        recordAnswer(id, ok, ok ? 3 : 1, "review");
+        row.querySelectorAll("button, span:not([data-cz-trs])").forEach((x) => x.remove());
+        row.querySelector("[data-cz-trs]").textContent = czTrapStatus(id);
       }));
   }
   function viewCizgi(c, n) {
@@ -9487,7 +9599,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     const courseUnits = slug ? sonturUnits(slug) : [];
     const unite = courseUnits.some((x) => x.u.unite === +query.unite) ? +query.unite : 0;
     const units = unite ? courseUnits.filter((x) => x.u.unite === unite) : sonturUnits(slug);
-    const bank = questionBank();
+    const bank = reviewBank();
     const mist = openMistakes().filter(([id]) => bank.has(id) && (!slug || courseOfId(id) === slug) && (!unite || bank.get(id).unit === unite)).length;
     const st = study.cizgi || {};
     const head = `<p class="crumbs"><a href="#/calisma">Çalışma masan</a> / Son Tur</p>
@@ -9507,7 +9619,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     const name = ({ c, u }) => `${esc(c.subject)} \u00b7 Ünite ${u.unite}`;
     const link = ({ c, u }, p) => `#/course/${c.slug}/cizgi/${u.unite}${p ? `?p=${p}` : ""}`;
     const rules = units.filter((x) => x.u.kural);
-    const traps = units.flatMap((x) => (x.u.tuzaklar || []).map((t, i) => ({ x, t, key: `t:${x.c.slug}:${x.u.unite}:${i}` })));
+    const traps = units.flatMap((x) => (x.u.tuzaklar || []).map((t, i) => ({ x, t, i, key: `t:${x.c.slug}:${x.u.unite}:${i}` })));
     const sums = units.filter((x) => x.u.ozet);
     const done = traps.filter((r) => st[r.key]).length;
     // Süre tahmini: kural 1 dk, tuzak yarım dk, özet satırı çeyrek dk, hata 1 dk (en çok 5 hata).
@@ -9516,8 +9628,8 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     const ruleHtml = rules.map((x) => czKuralHtml(x.u).replace("<h2>Tek Kural</h2>", `<h3><a href="${link(x)}">${name(x)}</a></h3>`)).join("");
     const trapHtml = traps.length ? `<section class="desk-card cz-tuzak st-traps">
       <p class="muted small">Önce cevabı kendin söyle, sonra aç. <span data-cz-tsc>${done}/${traps.length} açıldı.</span></p>
-      <ol class="cz-tuzak-list">${traps.map(({ x, t, key }) => `<li><details data-cz-t="${esc(key)}"${st[key] ? ' class="cz-t-done"' : ""}><summary><b>${esc(t.kelime)}</b>: ${esc(t.soru)} <span class="cz-tag">${name(x)}</span>${t.sinav ? ` <span class="cz-tag">Çıkmış: ${esc(t.sinav)}</span>` : ""}</summary>
-        <p>${esc(t.cevap)} <a href="${link(x, `s${t.serit}p${t.panel}`)}">Şerit ${t.serit}, panel ${t.panel}</a> <span class="muted small">\u00b7 kitap s. ${esc(t.sayfa)}</span></p></details></li>`).join("")}</ol></section>` : "";
+      <ol class="cz-tuzak-list">${traps.map(({ x, t, i, key }) => `<li><details data-cz-t="${esc(key)}"${st[key] ? ' class="cz-t-done"' : ""}><summary><b>${esc(t.kelime)}</b>: ${esc(t.soru)} <span class="cz-tag">${name(x)}</span>${t.sinav ? ` <span class="cz-tag">Çıkmış: ${esc(t.sinav)}</span>` : ""}</summary>
+        <p>${esc(t.cevap)} <a href="${link(x, `s${t.serit}p${t.panel}`)}">Şerit ${t.serit}, panel ${t.panel}</a> <span class="muted small">\u00b7 kitap s. ${esc(t.sayfa)}</span></p>${czTrapRateHtml(czTrapId(x.c.slug, x.u.unite, i))}</details></li>`).join("")}</ol></section>` : "";
     // Özet doğrudan "Kendini Sına" kipinde açılır; şeride dokununca değer görünür.
     const sumHtml = sums.map((x) => czOzetHtml(x.u)
       .replace(' id="cz-ozet"', "")
@@ -9528,7 +9640,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       <div class="st-bar desk-card"><p><b>${units.length}</b> ünite \u00b7 <b>${traps.length}</b> tuzak \u00b7 <b>${mist}</b> açık hata \u00b7 yaklaşık <b>${mins}</b> dk</p>
         <button type="button" class="btn" data-st-timer aria-live="polite">${SONTUR_MIN} dakikayı başlat</button></div>
       ${rules.length ? step(1, "Tek Kurallar", "Her ünitenin iki renkli kuralı. Rengi ve nesneyi hatırla.") + `<div class="st-rules">${ruleHtml}</div>` : ""}
-      ${traps.length ? step(2, "Tuzak Defteri", "Çıkmış sınavların tuzakları. Açtıkların çizgi roman sayfasında da açılmış görünür.") + trapHtml : ""}
+      ${traps.length ? step(2, "Tuzak Defteri", "Çıkmış sınavların tuzakları. Açtığın tuzak tekrar destene girer; bilemediğin Hatalarım'a düşer.") + trapHtml : ""}
       ${sums.length ? step(3, "Tek Bakışta", "Değerler gizli. Önce hatırla, sonra şeride dokun.") + sumHtml : ""}
       ${step(4, "Açık Hatalar", mist ? `${mist} soru hâlâ yanlış. Son olarak onları kapat.` : "Açık hatan yok.")}
       <div class="btn-row">${mist ? `<a class="btn" href="#/hatalar${slug ? `?ders=${esc(slug)}${unite ? `&unite=${unite}` : ""}` : ""}">Hatalarımı çöz</a>` : ""}<a class="btn ghost" href="#/son72">Son 72 saat</a></div>`;

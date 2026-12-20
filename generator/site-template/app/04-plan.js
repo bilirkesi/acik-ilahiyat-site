@@ -339,7 +339,7 @@
   }
 
   function czLink(x, stem) {
-    if (!(bySlug[x.slug].cizgi || []).length || x.q._qid.startsWith("z:")) return "";
+    if (!(bySlug[x.slug].cizgi || []).length || x.q._qid.startsWith("z")) return "";
     const right = (x.q.answerOptions || []).filter((o) => o.isCorrect).map((o) => o.text || "").join(" ");
     const href = czPanelFor(x.slug, x.unit, `${stem} ${right}`);
     return href ? `<a class="btn ghost sm-mini" href="${esc(href)}">Çizgi romanda gör</a>` : "";
@@ -349,7 +349,7 @@
     const all = openMistakes().filter(([id]) => bySlug[courseOfId(id)]);
     // Emin olup yanlış yaptıkların ("yanlış bildiklerin") en üstte.
     const sureWrong = (c) => (c.cf === 1 ? 1 : 0);
-    const bank = questionBank();
+    const bank = reviewBank();
     // ?unite=N (ders seçiliyken): yalnız o ünitenin soruları. Final deneme sorularının ünitesi yoktur.
     const unite = slug && +query.unite > 0 ? +query.unite : 0;
     const unitOf = (id) => { const x = bank.get(id); return x && x.unit ? x.unit : 0; };
@@ -372,7 +372,7 @@
         </div>
         <div class="mistake-actions">
           <button class="btn sm-mini" type="button" data-ask="${esc(id)}">Soruyu sor</button>
-          <a class="btn ghost sm-mini" href="${esc(x.href)}">Çözüme bak</a>
+          <a class="btn ghost sm-mini" href="${esc(x.href)}">${x.q.type === "trap" ? "Çizgi romanda gör" : "Çözüme bak"}</a>
           ${czLink(x, stem)}
           <button class="btn ghost sm-mini" type="button" data-drop="${esc(id)}">Listeden çıkar</button>
         </div>
@@ -389,7 +389,7 @@
       <div id="session" data-mode="hatalar" data-course="${esc(slug)}"${unite ? ` data-unite="${unite}"` : ""} hidden></div>
       ${list.length
         ? `<div class="btn-row" id="mistake-start"><button class="btn" type="button" data-start>Yanlışlarımı çöz (${list.length})</button></div><ol class="mistake-list">${rows}</ol>`
-        : `<div class="desk-card empty-state"><h3>${all.length ? "Bu derste açık hata yok" : "Henüz hata yok"}</h3><p class="muted">Sınav, ünite quiz'i ya da çıkmış vize çözdükçe yanlışların burada toplanır.</p><div class="btn-row"><a class="btn" href="#/sinavlar">Sınavlara git</a></div></div>`}`;
+        : `<div class="desk-card empty-state"><h3>${all.length ? "Bu derste açık hata yok" : "Henüz hata yok"}</h3><p class="muted">Sınav, ünite quiz'i ya da çıkmış vize çözdükçe, tuzak defterinde "Bilemedim" dedikçe yanlışların burada toplanır.</p><div class="btn-row"><a class="btn" href="#/sinavlar">Sınavlara git</a></div></div>`}`;
   }
 
   function bindMistakes() {
@@ -426,13 +426,15 @@
   function runSession(root) {
     const mode = root.dataset.mode;
     const slug = root.dataset.course;
-    const bank = questionBank();
+    const bank = reviewBank();
     const unite = +root.dataset.unite || 0;
     const inScope = (id) => bank.has(id) && (!slug || courseOfId(id) === slug) && (!unite || bank.get(id).unit === unite);
     let queue, freshIds = new Set();
     if (mode === "tekrar") {
       const due = dueCards(Date.now() + 20 * 60000).filter(([id]) => inScope(id)).sort((a, b) => a[1].due - b[1].due).map(([id]) => id);
-      const fresh = freshCandidates(freshLeftToday(), slug ? new Map([...bank].filter(([, x]) => x.slug === slug)) : bank);
+      // Yeni kart yalnız sorulardan gelir; tuzak kartı defterde açılınca girer.
+      const qb = questionBank();
+      const fresh = freshCandidates(freshLeftToday(), slug ? new Map([...qb].filter(([, x]) => x.slug === slug)) : qb);
       fresh.forEach((id) => freshIds.add(id));
       queue = due.concat(fresh);
     } else if (root.dataset.only) {
@@ -482,6 +484,7 @@
       const card = study.cards[id];
       const isFresh = !card;
       const q = x.q;
+      if (q.type === "trap") return trapCard(id, x, c, card);
       root.innerHTML = `${hudHtml()}
         <div class="q game-q review-q" data-q="0">
           <p class="review-src"><span class="chip">${esc(c.subject)}</span> <span>${esc(x.label)}</span>${isFresh ? ` <span class="badge none">Yeni kart</span>` : card.ok === false ? ` <span class="badge fail">Hata</span>` : ""}</p>
@@ -550,6 +553,46 @@
           root.querySelector("#rv-check").click();
         }
       });
+    }
+
+    // Tuzak kartı: önce cevabı kendin söyle, sonra aç ve ne kadar bildiğini işaretle.
+    // Hatalar kipinde Bildim/Bilemedim; tekrar kipinde dört derece (Bilemedim = Tekrar).
+    function trapCard(id, x, c, card) {
+      const q = x.q;
+      root.innerHTML = `${hudHtml()}
+        <div class="q game-q review-q trap-q">
+          <p class="review-src"><span class="chip">${esc(c.subject)}</span> <span>${esc(x.label)}</span>${card && card.ok === false ? ` <span class="badge fail">Hata</span>` : ""}${q.sinav ? ` <span class="cz-tag">Çıkmış: ${esc(q.sinav)}</span>` : ""}</p>
+          <div class="qt"><b>${esc(q.kelime)}</b>: ${esc(q.soru)}</div>
+          <p class="muted small">Önce cevabı kendin söyle, sonra aç.</p>
+          <div class="trap-a" hidden><p>${esc(q.cevap)}</p><p class="muted small"><a href="${esc(x.href)}">Çizgi romanda gör</a> \u00b7 kitap s. ${esc(q.sayfa)}</p></div>
+          <div class="btn-row game-actions" id="rv-actions"><button class="btn" type="button" id="rv-show">Cevabı göster</button></div>
+        </div>`;
+      const actions = root.querySelector("#rv-actions");
+      const box = root.querySelector(".trap-q");
+      const base = card && card.reps ? card : {};
+      const show = () => {
+        root.querySelector(".trap-a").hidden = false;
+        const grades = mode === "hatalar" ? [[1, "Bilemedim"], [3, "Bildim"]] : [[1, "Bilemedim"], [2, "Zor"], [3, "İyi"], [4, "Kolay"]];
+        actions.innerHTML = `<p class="rate-q">Ne kadar iyi hatırladın?</p>
+          <div class="rate-row">${grades.map(([g, label]) => `<button class="btn${g === 3 ? "" : " ghost"} rate" type="button" data-g="${g}"><span>${label}</span>${mode === "hatalar" ? "" : `<small>${fmtInterval(base, g)}</small>`}</button>`).join("")}</div>`;
+        const rate = (g) => {
+          const ok = g > 1;
+          recordAnswer(id, ok, g, mode === "hatalar" ? "exam" : "review");
+          tally.done++;
+          if (ok) tally.ok++;
+          else tally.again++;
+          box.classList.add(ok ? "hit" : "miss");
+          if (mode === "hatalar" && root.dataset.only) { setKeys(null); route(); return; }
+          if (mode !== "hatalar" && g === 1) queue.splice(Math.min(queue.length, 3), 0, id);
+          next();
+        };
+        actions.querySelectorAll("[data-g]").forEach((b) => (b.onclick = () => rate(+b.dataset.g)));
+        actions.querySelector('[data-g="3"]').focus();
+        setKeys((e) => { const g = +e.key; if (grades.some(([v]) => v === g)) { e.preventDefault(); rate(g); } });
+      };
+      root.querySelector("#rv-show").onclick = show;
+      root.querySelector("#rv-show").focus();
+      setKeys((e) => { if ((e.key === " " || e.key === "Enter") && e.target.tagName !== "A") { e.preventDefault(); show(); } });
     }
 
     function finish() {

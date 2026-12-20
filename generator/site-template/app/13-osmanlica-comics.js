@@ -86,7 +86,20 @@
     return `<section class="desk-card cz-tuzak"><h2>Tuzak Defteri</h2>
       <p class="muted small">Defne'nin defterindeki sınav tuzakları. Önce cevabı kendin söyle, sonra aç. Her tuzağın çözüldüğü panel hikâyenin içinde. <span data-cz-tsc>${done}/${t.length} açıldı.</span></p>
       <ol class="cz-tuzak-list">${t.map((x, i) => `<li><details data-cz-t="${esc(key(i))}"${st[key(i)] ? ' class="cz-t-done"' : ""}><summary><b>${esc(x.kelime)}</b>: ${esc(x.soru)}${x.sinav ? ` <span class="cz-tag">Çıkmış: ${esc(x.sinav)}</span>` : ""}</summary>
-        <p>${esc(x.cevap)} <a href="#s${x.serit}p${x.panel}" data-cz-jump="s${x.serit}p${x.panel}">Şerit ${x.serit}, panel ${x.panel}</a> <span class="muted small">· kitap s. ${esc(x.sayfa)}</span></p></details></li>`).join("")}</ol></section>`;
+        <p>${esc(x.cevap)} <a href="#s${x.serit}p${x.panel}" data-cz-jump="s${x.serit}p${x.panel}">Şerit ${x.serit}, panel ${x.panel}</a> <span class="muted small">· kitap s. ${esc(x.sayfa)}</span></p>${czTrapRateHtml(czTrapId(c.slug, u.unite, i))}</details></li>`).join("")}</ol></section>`;
+  }
+  // Tuzak açıldıktan sonra kendini değerlendirme: Bildim kartı ileri atar, Bilemedim Hatalarım'a ve
+  // 10 dakika sonraki tekrara düşürür (soru kartlarıyla aynı FSRS kaydı, recordAnswer).
+  function czTrapStatus(id) {
+    const card = study.cards[id];
+    if (!card || !card.reps) return "";
+    if (card.ok === false) return "Hatalarım'da. Tekrarda yeniden gelecek.";
+    return `Tekrar destende. Sıradaki tekrar: ${fmtDay(dayKey(card.due))}.`;
+  }
+  function czTrapRateHtml(id) {
+    const card = study.cards[id];
+    const ratedToday = card && card.reps && dayKey(card.last) === todayKey();
+    return `<p class="cz-t-rate" data-cz-tr="${esc(id)}">${ratedToday ? "" : `<span>Bildin mi?</span> <button type="button" class="btn sm-mini" data-ok="1">Bildim</button> <button type="button" class="btn ghost sm-mini" data-ok="0">Bilemedim</button> `}<span class="muted small" data-cz-trs>${esc(czTrapStatus(id) || "Açtığın tuzak tekrar destene girer.")}</span></p>`;
   }
   function czOzetHtml(u) {
     const o = u.ozet;
@@ -129,10 +142,19 @@
       app.querySelectorAll("[data-cz-t]").forEach((dt) => dt.addEventListener("toggle", () => {
         if (!dt.open) return;
         const st = study.cizgi || (study.cizgi = {});
-        if (!st[dt.dataset.czT]) { st[dt.dataset.czT] = 1; saveStudy(); }
+        if (!st[dt.dataset.czT]) st[dt.dataset.czT] = 1;
+        czTrapCard(dt.dataset.czT, false);
+        saveStudy();
+        paintStudyBadges();
         dt.classList.add("cz-t-done");
         const box = dt.closest(".cz-tuzak"), sc = box && box.querySelector("[data-cz-tsc]");
         if (sc) sc.textContent = `${box.querySelectorAll(".cz-t-done").length}/${box.querySelectorAll("[data-cz-t]").length} açıldı.`;
+      }));
+      app.querySelectorAll("[data-cz-tr] [data-ok]").forEach((b) => (b.onclick = () => {
+        const row = b.closest("[data-cz-tr]"), id = row.dataset.czTr, ok = b.dataset.ok === "1";
+        recordAnswer(id, ok, ok ? 3 : 1, "review");
+        row.querySelectorAll("button, span:not([data-cz-trs])").forEach((x) => x.remove());
+        row.querySelector("[data-cz-trs]").textContent = czTrapStatus(id);
       }));
   }
   function viewCizgi(c, n) {
@@ -793,7 +815,7 @@
     const courseUnits = slug ? sonturUnits(slug) : [];
     const unite = courseUnits.some((x) => x.u.unite === +query.unite) ? +query.unite : 0;
     const units = unite ? courseUnits.filter((x) => x.u.unite === unite) : sonturUnits(slug);
-    const bank = questionBank();
+    const bank = reviewBank();
     const mist = openMistakes().filter(([id]) => bank.has(id) && (!slug || courseOfId(id) === slug) && (!unite || bank.get(id).unit === unite)).length;
     const st = study.cizgi || {};
     const head = `<p class="crumbs"><a href="#/calisma">Çalışma masan</a> / Son Tur</p>
@@ -813,7 +835,7 @@
     const name = ({ c, u }) => `${esc(c.subject)} \u00b7 Ünite ${u.unite}`;
     const link = ({ c, u }, p) => `#/course/${c.slug}/cizgi/${u.unite}${p ? `?p=${p}` : ""}`;
     const rules = units.filter((x) => x.u.kural);
-    const traps = units.flatMap((x) => (x.u.tuzaklar || []).map((t, i) => ({ x, t, key: `t:${x.c.slug}:${x.u.unite}:${i}` })));
+    const traps = units.flatMap((x) => (x.u.tuzaklar || []).map((t, i) => ({ x, t, i, key: `t:${x.c.slug}:${x.u.unite}:${i}` })));
     const sums = units.filter((x) => x.u.ozet);
     const done = traps.filter((r) => st[r.key]).length;
     // Süre tahmini: kural 1 dk, tuzak yarım dk, özet satırı çeyrek dk, hata 1 dk (en çok 5 hata).
@@ -822,8 +844,8 @@
     const ruleHtml = rules.map((x) => czKuralHtml(x.u).replace("<h2>Tek Kural</h2>", `<h3><a href="${link(x)}">${name(x)}</a></h3>`)).join("");
     const trapHtml = traps.length ? `<section class="desk-card cz-tuzak st-traps">
       <p class="muted small">Önce cevabı kendin söyle, sonra aç. <span data-cz-tsc>${done}/${traps.length} açıldı.</span></p>
-      <ol class="cz-tuzak-list">${traps.map(({ x, t, key }) => `<li><details data-cz-t="${esc(key)}"${st[key] ? ' class="cz-t-done"' : ""}><summary><b>${esc(t.kelime)}</b>: ${esc(t.soru)} <span class="cz-tag">${name(x)}</span>${t.sinav ? ` <span class="cz-tag">Çıkmış: ${esc(t.sinav)}</span>` : ""}</summary>
-        <p>${esc(t.cevap)} <a href="${link(x, `s${t.serit}p${t.panel}`)}">Şerit ${t.serit}, panel ${t.panel}</a> <span class="muted small">\u00b7 kitap s. ${esc(t.sayfa)}</span></p></details></li>`).join("")}</ol></section>` : "";
+      <ol class="cz-tuzak-list">${traps.map(({ x, t, i, key }) => `<li><details data-cz-t="${esc(key)}"${st[key] ? ' class="cz-t-done"' : ""}><summary><b>${esc(t.kelime)}</b>: ${esc(t.soru)} <span class="cz-tag">${name(x)}</span>${t.sinav ? ` <span class="cz-tag">Çıkmış: ${esc(t.sinav)}</span>` : ""}</summary>
+        <p>${esc(t.cevap)} <a href="${link(x, `s${t.serit}p${t.panel}`)}">Şerit ${t.serit}, panel ${t.panel}</a> <span class="muted small">\u00b7 kitap s. ${esc(t.sayfa)}</span></p>${czTrapRateHtml(czTrapId(x.c.slug, x.u.unite, i))}</details></li>`).join("")}</ol></section>` : "";
     // Özet doğrudan "Kendini Sına" kipinde açılır; şeride dokununca değer görünür.
     const sumHtml = sums.map((x) => czOzetHtml(x.u)
       .replace(' id="cz-ozet"', "")
@@ -834,7 +856,7 @@
       <div class="st-bar desk-card"><p><b>${units.length}</b> ünite \u00b7 <b>${traps.length}</b> tuzak \u00b7 <b>${mist}</b> açık hata \u00b7 yaklaşık <b>${mins}</b> dk</p>
         <button type="button" class="btn" data-st-timer aria-live="polite">${SONTUR_MIN} dakikayı başlat</button></div>
       ${rules.length ? step(1, "Tek Kurallar", "Her ünitenin iki renkli kuralı. Rengi ve nesneyi hatırla.") + `<div class="st-rules">${ruleHtml}</div>` : ""}
-      ${traps.length ? step(2, "Tuzak Defteri", "Çıkmış sınavların tuzakları. Açtıkların çizgi roman sayfasında da açılmış görünür.") + trapHtml : ""}
+      ${traps.length ? step(2, "Tuzak Defteri", "Çıkmış sınavların tuzakları. Açtığın tuzak tekrar destene girer; bilemediğin Hatalarım'a düşer.") + trapHtml : ""}
       ${sums.length ? step(3, "Tek Bakışta", "Değerler gizli. Önce hatırla, sonra şeride dokun.") + sumHtml : ""}
       ${step(4, "Açık Hatalar", mist ? `${mist} soru hâlâ yanlış. Son olarak onları kapat.` : "Açık hatan yok.")}
       <div class="btn-row">${mist ? `<a class="btn" href="#/hatalar${slug ? `?ders=${esc(slug)}${unite ? `&unite=${unite}` : ""}` : ""}">Hatalarımı çöz</a>` : ""}<a class="btn ghost" href="#/son72">Son 72 saat</a></div>`;
