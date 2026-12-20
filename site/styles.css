@@ -668,6 +668,10 @@ table.transcript { width: 100%; border-collapse: collapse; background: var(--pap
 .pack-text .badge { margin-right: .3rem; }
 .pack-actions { display: flex; gap: .5rem; }
 .pack-actions .btn { min-height: 44px; }
+.pack-course { display: grid; gap: .5rem; }
+.pack-course + .pack-course { margin-top: .6rem; }
+.pack-head { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: .5rem 1rem; }
+.pack-course .pack { margin-left: .8rem; }
 .pack-bar { grid-column: 1 / -1; height: 6px; background: var(--gold-soft); overflow: hidden; }
 .pack-bar i { display: block; height: 100%; width: 0; background: var(--navy); transition: width .2s; }
 .steps { padding-left: 1.3rem; }
@@ -682,7 +686,7 @@ table.transcript { width: 100%; border-collapse: collapse; background: var(--pap
 .toast span { flex: 1; }
 .toast .btn { background: var(--gold); border-color: var(--gold); color: var(--chrome); white-space: nowrap; }
 .toast-x { appearance: none; border: 0; background: transparent; color: inherit; font-size: 1.4rem; line-height: 1; padding: .2rem .4rem; cursor: pointer; min-width: 44px; min-height: 44px; }
-@media (max-width: 560px) { .pack { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 560px) { .pack, .pack-head { grid-template-columns: minmax(0, 1fr); } .pack-course .pack { margin-left: 0; } }
 picture { display: block; }
 .more-pages { margin-top: .7rem; width: 100%; min-height: 44px; }
 .net-badge { position: fixed; right: calc(10px + env(safe-area-inset-right, 0px)); top: calc(10px + env(safe-area-inset-top, 0px)); z-index: 49;

@@ -472,6 +472,12 @@ def chat_summary(root, slugs):
     return {"questions": questions, "courses": courses}
 
 
+def cizgi_part(files):
+    """Paketteki çizgi roman payı [dosya, bayt]: çevrimdışı sayfası boyutu parça parça gösterir."""
+    hits = [f for f in files if "/cizgi" in f[0]]
+    return [len(hits), sum(f[2] for f in hits)]
+
+
 def offline_packs(site, data, images):
     """Ders başına çevrimdışı paket: data.js'in andığı görseller (WebP kopyası varsa onlar)."""
     packs = {}
@@ -484,18 +490,15 @@ def offline_packs(site, data, images):
                                       json.dumps(course, ensure_ascii=False) + extra)))
         files = []
         for p in paths:
-            if p in images:
-                webp = p[:-4] + ".webp"
-                variants = [webp, p[:-4] + "-sm.webp"] if images[p][2] else [webp]
-            else:
-                variants = [p]
-            for q in variants:
-                f = site / q
-                if not f.exists():
-                    print(f"warning: {q} is referenced but missing", file=sys.stderr)
-                    continue
-                files.append([q, rev(f), f.stat().st_size])
-        packs[slug] = {"bytes": sum(x[2] for x in files), "files": files}
+            # Pakete yalnız tam boy WebP girer: telefonlar (2-3x ekran) zaten onu seçer, yakınlaştırma
+            # da onu açar. -sm.webp istenirse sw.js paketteki tam boya düşer (PACK_FALLBACK).
+            q = p[:-4] + ".webp" if p in images else p
+            f = site / q
+            if not f.exists():
+                print(f"warning: {q} is referenced but missing", file=sys.stderr)
+                continue
+            files.append([q, rev(f), f.stat().st_size])
+        packs[slug] = {"bytes": sum(x[2] for x in files), "files": files, "cizgi": cizgi_part(files)}
         # Sesli dersler ayrı paket: görsellerden bağımsız indirilip silinebilsin.
         audio = [[a["src"], rev(site / a["src"]), a["bytes"]] for _, a in sorted((course.get("audio") or {}).items(), key=lambda x: int(x[0]))]
         # Çizgi roman şerit kayıtları (audio/<ders>/cizgi-*.mp3) da ses paketine girer.
@@ -506,7 +509,7 @@ def offline_packs(site, data, images):
             else:
                 print(f"warning: {src} is referenced but missing", file=sys.stderr)
         if audio:
-            packs[slug + "-ses"] = {"bytes": sum(x[2] for x in audio), "files": audio}
+            packs[slug + "-ses"] = {"bytes": sum(x[2] for x in audio), "files": audio, "cizgi": cizgi_part(audio)}
     # Soru-cevap korpusu kabukta değil: soru soran öğrenci tek dosyalık paketi kendisi indirir.
     chat = site / "chat.js"
     if chat.exists():

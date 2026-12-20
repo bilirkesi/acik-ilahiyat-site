@@ -7451,28 +7451,59 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
 
   // Paket anahtarı "<ders>" görseller, "<ders>-ses" sesli dersler içindir.
   const isAudioPack = (key) => key.endsWith("-ses") && !!PACKS[key];
-  const packNoun = (key) => (key === "soru" ? "dosya" : isAudioPack(key) ? "sesli ders" : "görsel");
+  // Paket içeriği tek satırda: "52 görsel + 66 çizgi roman paneli" / "8 sesli ders + 12 çizgi roman sesi".
+  // build.py her pakete çizgi roman payını [dosya, bayt] olarak yazar (cizgi_part).
+  function packParts(key) {
+    const pack = PACKS[key];
+    if (key === "soru") return `${pack.files.length} dosya`;
+    const [cn] = pack.cizgi || [0, 0];
+    const rest = pack.files.length - cn;
+    const out = [];
+    if (rest) out.push(`${rest} ${isAudioPack(key) ? "sesli ders" : "görsel"}`);
+    if (cn) out.push(`${cn} çizgi roman ${isAudioPack(key) ? "sesi" : "paneli"}`);
+    return out.join(" + ");
+  }
   const packSubject = (key) => {
     if (key === "soru") return "Soru & Cevap";
     const c = bySlug[isAudioPack(key) ? key.slice(0, -4) : key];
     return c ? c.subject : "Ders";
   };
+  // Görsel paketinin düğmesi "Sesler olmadan indir" der: sesler dersin en büyük parçasıdır
+  // (ders başına ~25 MB), yeri az telefonda yalnız görseller ve çizgi roman panelleri indirilir.
+  const packTitle = (c, key) => (key === "soru" ? c.subject : isAudioPack(key) ? "Sesler" : "Görseller ve çizgi romanlar");
+  const getLabel = (key) => (key === "soru" ? "İndir" : isAudioPack(key) ? "Sesleri indir" : "Sesler olmadan indir");
   function packRowHtml(c, key) {
     key = key || c.slug;
     const pack = PACKS[key];
     if (!pack) return "";
     return `<div class="pack" data-pack="${esc(key)}">
-        <div class="pack-text"><b>${esc(c.subject)}${isAudioPack(key) ? " · sesli dersler" : ""}</b><span class="muted" data-pack-info>${pack.files.length} ${packNoun(key)} · ${mb(pack.bytes)}</span></div>
+        <div class="pack-text"><b>${esc(packTitle(c, key))}</b><span class="muted" data-pack-info>${packParts(key)} · ${mb(pack.bytes)}</span></div>
         <div class="pack-bar" hidden><i></i></div>
         <div class="pack-actions" data-pack-actions></div>
+      </div>`;
+  }
+
+  // Bir dersin iki paketi bir arada: başlıkta toplam ve "sesler olmadan" boyutu, "Hepsini indir".
+  const coursePackKeys = (c) => [c.slug, c.slug + "-ses"].filter((k) => PACKS[k]);
+  const packsBytes = (keys) => keys.reduce((n, k) => n + PACKS[k].bytes, 0);
+  function packGroupHtml(c) {
+    const keys = coursePackKeys(c);
+    if (!keys.length) return "";
+    const sizes = keys.length > 1
+      ? `Hepsi ${mb(packsBytes(keys))} · sesler olmadan ${mb(PACKS[c.slug].bytes)}`
+      : mb(packsBytes(keys));
+    return `<div class="pack-course" data-pack-course="${esc(c.slug)}">
+        <div class="pack-head"><div class="pack-text"><b>${esc(c.subject)}</b><span class="muted small">${sizes}</span></div>
+          ${keys.length > 1 ? `<div class="pack-actions" data-pack-all-box></div>` : ""}</div>
+        ${keys.map((k) => packRowHtml(c, k)).join("")}
       </div>`;
   }
 
   function offlineCourseCardHtml(c) {
     if (!PACKS[c.slug] || !canCache) return "";
     return `<section class="offline-card"><p class="eyebrow">Çevrimdışı</p>
-      <p>Ders notları, testler ve çıkmış sorular siteyi bir kez açınca bu cihaza kaydedilir. Görselleri de internetsiz görmek için dersi indirin.</p>
-      ${packRowHtml(c)}${packRowHtml(c, c.slug + "-ses")}
+      <p>Ders notları, testler ve çıkmış sorular siteyi bir kez açınca bu cihaza kaydedilir. Görselleri ve sesli dersleri de internetsiz kullanmak için dersi indirin; telefonda yer azsa <b>sesler olmadan</b> indirin.</p>
+      ${packGroupHtml(c)}
       <p class="muted small"><a href="#/cevrimdisi">Tüm dersler, yedek ve kurulum</a></p></section>`;
   }
 
@@ -7495,22 +7526,65 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     try { st = await packStatus(slug); } catch (e) { st = null; }
     if (!st) { info.textContent = "Bu tarayıcı indirmeyi desteklemiyor."; actions.innerHTML = ""; return; }
     if (st.ready === st.files) {
-      info.innerHTML = `<span class="badge pass">İndirildi</span> ${pack.files.length} ${packNoun(slug)} · ${mb(pack.bytes)}`;
+      info.innerHTML = `<span class="badge pass">İndirildi</span> ${packParts(slug)} · ${mb(pack.bytes)}`;
       actions.innerHTML = `<button class="btn ghost" data-pack-del>Sil</button>`;
     } else if (st.ready > 0) {
       info.innerHTML = `<span class="badge fail">Güncelleme var</span> ${mb(st.missingBytes)} indirilecek`;
       actions.innerHTML = `<button class="btn" data-pack-get>Güncelle</button><button class="btn ghost" data-pack-del>Sil</button>`;
     } else {
-      info.textContent = `${pack.files.length} ${packNoun(slug)} · ${mb(pack.bytes)}`;
-      actions.innerHTML = `<button class="btn" data-pack-get>İndir</button>`;
+      info.textContent = `${packParts(slug)} · ${mb(pack.bytes)}`;
+      actions.innerHTML = `<button class="btn" data-pack-get>${getLabel(slug)}</button>`;
     }
+  }
+
+  // "Hepsini indir" yalnız dersin paketlerinden biri eksikken ve indirme sürmüyorken görünür.
+  async function paintGroup(el) {
+    const box = el.querySelector("[data-pack-all-box]");
+    if (!box) return;
+    const c = bySlug[el.dataset.packCourse];
+    const keys = coursePackKeys(c);
+    if (keys.some((k) => activeDownloads[k])) { box.innerHTML = ""; return; }
+    let missing = 0;
+    for (const k of keys) {
+      let st = null;
+      try { st = await packStatus(k); } catch (e) { st = null; }
+      if (!st) { box.innerHTML = ""; return; }
+      missing += st.missingBytes;
+    }
+    box.innerHTML = missing ? `<button class="btn ghost" data-pack-all>Hepsini indir · ${mb(missing)}</button>` : "";
   }
 
   function paintPacks() {
     document.querySelectorAll("[data-pack]").forEach((el) => { paintPack(el); });
+    document.querySelectorAll("[data-pack-course]").forEach((el) => { paintGroup(el); });
+  }
+
+  // Cihazdaki boş yer paketten azsa indirmeye hiç başlama: yarıda kalan indirme hem yer tüketir
+  // hem bir şey kazandırmaz. Tahmin yoksa (eski tarayıcı) indirmeye izin verilir; kota hatası yine yakalanır.
+  async function roomFor(bytes) {
+    try {
+      if (!(navigator.storage && navigator.storage.estimate)) return true;
+      const est = await navigator.storage.estimate();
+      if (!est.quota) return true;
+      const free = est.quota - (est.usage || 0);
+      if (free >= bytes * 1.05) return true;
+      showToast(`Cihazda bu site için yaklaşık ${mb(Math.max(0, free))} yer var, indirilecek ${mb(bytes)}. Sesler olmadan indirmeyi ya da başka bir dersi silmeyi deneyin.`);
+      return false;
+    } catch (e) { return true; }
   }
 
   document.addEventListener("click", async (e) => {
+    const all = e.target.closest("[data-pack-all]");
+    if (all) {
+      const c = bySlug[e.target.closest("[data-pack-course]").dataset.packCourse];
+      const keys = coursePackKeys(c);
+      let need = 0;
+      for (const k of keys) { const st = await packStatus(k); need += st ? st.missingBytes : 0; }
+      if (navigator.onLine === false) { showToast("İndirmek için internet bağlantısı gerekiyor."); return; }
+      if (!(await roomFor(need))) return;
+      for (const k of keys) if (!(await startDownload(k, true))) break;
+      return;
+    }
     const get = e.target.closest("[data-pack-get]");
     const del = e.target.closest("[data-pack-del]");
     if (!get && !del) return;
@@ -7521,26 +7595,38 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       paintStorage();
       return;
     }
-    if (activeDownloads[slug]) return;
-    if (navigator.onLine === false) { showToast("İndirmek için internet bağlantısı gerekiyor."); return; }
+    await startDownload(slug, false);
+  });
+
+  // Tek paketi indirir; başarıda true. checked: boş yer "Hepsini indir"de toplu denetlendi.
+  async function startDownload(slug, checked) {
+    if (activeDownloads[slug]) return false;
+    if (navigator.onLine === false) { showToast("İndirmek için internet bağlantısı gerekiyor."); return false; }
+    if (!checked) {
+      const st = await packStatus(slug);
+      if (st && !(await roomFor(st.missingBytes))) return false;
+    }
     activeDownloads[slug] = { done: 0, total: 0 };
     paintPacks();
+    let ok = true;
     try {
       await downloadPack(slug, (done, total) => { activeDownloads[slug] = { done, total }; paintPacks(); });
       delete activeDownloads[slug];
-      const done = isAudioPack(slug) ? "sesli dersleri indirildi. Artık internetsiz dinlenebilir."
+      const done = isAudioPack(slug) ? "sesleri indirildi. Sesli dersler ve çizgi roman sesleri artık internetsiz çalar."
         : slug === "soru" ? "korpusu indirildi. Artık internetsiz de soru sorabilirsin."
-        : "indirildi. Görseller artık internetsiz de açılır.";
+        : "görselleri indirildi. Görseller ve çizgi romanlar artık internetsiz de açılır.";
       showToast(`${packSubject(slug)} ${done}`);
     } catch (err) {
+      ok = false;
       delete activeDownloads[slug];
       const full = err && (err.name === "QuotaExceededError" || /quota/i.test(String(err.message)));
-      showToast(full ? "Cihazda yer kalmadı. Başka bir dersi silip tekrar deneyin."
+      showToast(full ? "Cihazda yer kalmadı. Sesler olmadan indirmeyi ya da başka bir dersi silmeyi deneyin."
         : "İndirme yarıda kaldı. Bağlantı gelince tekrar dokunun; indirilenler korunur.");
     }
     paintPacks();
     paintStorage();
-  });
+    return ok;
+  }
 
   async function paintStorage() {
     const el = document.getElementById("storage-info");
@@ -7678,12 +7764,16 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
   }
 
   function viewOffline() {
-    const rows = COURSES.map((c) => packRowHtml(c) + packRowHtml(c, c.slug + "-ses")).join("");
+    const rows = COURSES.map(packGroupHtml).join("");
+    const keys = COURSES.flatMap(coursePackKeys);
+    const quiet = COURSES.filter((c) => PACKS[c.slug]).map((c) => c.slug);
     return `<p class="eyebrow">İnternetsiz çalışma</p><h1>Çevrimdışı kullanım</h1>
-      <p class="lead muted">Siteyi bir kez açtığınızda ders notları, testler, çıkmış sorular ve arama bu cihaza kaydedilir. İnfografikler büyük olduğu için ders ders indirilir.</p>
+      <p class="lead muted">Siteyi bir kez açtığınızda ders notları, testler, çıkmış sorular ve arama bu cihaza kaydedilir. Görseller, çizgi romanlar ve sesler büyük olduğu için ders ders indirilir. Paketin en büyük kısmı seslerdir; telefonda yer azsa <b>sesler olmadan</b> indirin, sesleri sonra ekleyebilirsiniz.</p>
       <p id="shell-state" class="muted">${canCache ? "Kontrol ediliyor…" : "Bu tarayıcı çevrimdışı kaydı desteklemiyor."}</p>
-      <h2>Ders görselleri</h2>
-      ${canCache ? `<div class="packs">${rows}</div><p class="muted small" id="storage-info"></p>` : ""}
+      <h2>Ders paketleri</h2>
+      ${canCache ? `<div class="packs">${rows}</div>
+        <p class="muted small">Tüm dersler: hepsi ${mb(packsBytes(keys))}, sesler olmadan ${mb(packsBytes(quiet))}.</p>
+        <p class="muted small" id="storage-info"></p>` : ""}
       <h2>Soru &amp; Cevap korpusu</h2>
       <p class="muted small">Soru sayfası cevapları bu dosyadan okur; ilk açılışta kabuğun parçası değildir. İndirirseniz internetsiz de soru sorabilirsiniz.</p>
       ${canCache ? `<div class="packs">${packRowHtml({ subject: "Soru & Cevap" }, "soru")}</div>` : ""}
