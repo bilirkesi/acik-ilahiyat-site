@@ -4,7 +4,8 @@
  *   Liste ve her dosyanın içerik özeti (rev) build.py tarafından aşağıya yazılır; içerik değişince
  *   bu dosya da değişir ve tarayıcı yeni sürümü kurar.
  * - Ders görselleri (assets/<ders>/) kullanıcı "Çevrimdışı" sayfasından indirirse "pu-pack-<ders>"
- *   önbelleğine girer. Gezinirken görülen görseller sınırlı bir çalışma önbelleğinde tutulur.
+ *   önbelleğine girer (yalnız tam boy WebP; "-sm.webp" isteği ona düşer). Gezinirken görülen
+ *   görseller sınırlı bir çalışma önbelleğinde tutulur.
  * - Sesli dersler (audio/<ders>/) indirilirse "pu-pack-<ders>-ses" önbelleğinden aralıklı (206) yanıtla
  *   sunulur; Safari ses öğesine tam dosya değil Range yanıtı ister. İndirilmemiş ses ağdan gelir.
  * - Önbellek anahtarları sorgu dizesi olmadan tutulur (app.js?v=... ile app.js aynı kayıttır).
@@ -137,10 +138,18 @@ function offline() {
   });
 }
 
+// Ders paketinde yalnız tam boy WebP durur (build.py offline_packs). Tarayıcı küçük ekranda
+// 640px'lik "-sm.webp"yi isterse ağa gitmeden ya da çevrimdışı hata vermeden paketteki tam boy sunulur.
+const PACK_FALLBACK = /-sm\.webp$/;
+
 async function respond(req, url) {
   const key = url.origin + url.pathname;
   const hit = await match(key);
   if (hit) return hit;
+  if (PACK_FALLBACK.test(key)) {
+    const full = await match(key.replace(PACK_FALLBACK, ".webp"));
+    if (full) return full;
+  }
   try {
     const res = await fetch(req);
     if (res.ok && url.pathname.includes("/assets/")) remember(key, res.clone());
