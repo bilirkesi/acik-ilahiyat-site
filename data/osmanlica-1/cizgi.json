@@ -928,7 +928,7 @@
       },
       {
        "gorsel": "assets/osmanlica-1/cizgi/u8-s2-p4.webp",
-       "sahne": "Çeşmenin başında, beyaz sarıklı bir çeşmeci ustası bakır taslarla misafirlere su ikram ediyor; tasları hazırlıyor. Yüzü az görünüyor. Defne ile Nuri Hoca taslarını alıyor.",
+       "sahne": "Sütunlu if'âl çeşmesinin üst lülesinden mavi su akıyor; beyaz sarıklı çeşmeci ustası (ikram eden, yüzü az görünüyor) mavi suyu bakır tasa doldurup misafire uzatıyor. Defne mavi suyu gösteriyor, Nuri Hoca başını sallıyor.",
        "balon": [
         {
          "kim": "Defne",
@@ -944,7 +944,7 @@
       },
       {
        "gorsel": "assets/osmanlica-1/cizgi/u8-s2-p5.webp",
-       "sahne": "Aynı çeşmede bu kez ikram edilen misafir: Defne elinde bakır tasla, saygıyla ağırlanıyor. Yanda mühürlenmiş, iple bağlı sade bir sandık (sağlamlaştırılmış) ve kapağı kapalı bir sepet duruyor.",
+       "sahne": "Aynı sütunlu çeşmenin alt lülesinden altın sarısı su, ağırlanan misafir Defne'nin elindeki bakır tasa doluyor (ikram edilen). Yanda mühürlenmiş, iple bağlı sade bir sandık.",
        "balon": [
         {
          "kim": "Nuri",
@@ -1062,7 +1062,7 @@
       },
       {
        "gorsel": "assets/osmanlica-1/cizgi/u8-s3-p4.webp",
-       "sahne": "Nuri Hoca rahlede ders veriyor; elini kaldırmış anlatıyor, karşısında diz çökmüş öğrenciler. Defne arkada notunu alıyor.",
+       "sahne": "Sıbyan mektebinin avlusu: çeşmenin uzun lülesinden mavi su, rahlede ders veren Nuri Hoca'nın önündeki tasa akıyor; karşısında diz çökmüş öğrenciler. Defne arkada not alıyor.",
        "balon": [
         {
          "kim": "Defne",
@@ -1090,7 +1090,7 @@
       },
       {
        "gorsel": "assets/osmanlica-1/cizgi/u8-s3-p5.webp",
-       "sahne": "Mektebin avlusunda bir öğrenci saygıyla ağırlanıyor: başına sarık sarılıyor, önüne şerbet konuyor. Yanında renkli taşlardan karışık bir mozaik kutusu ve üçgen bir ahşap levha (yazısız). Defne üçgeni tutuyor.",
+       "sahne": "Aynı avlu: alt lüleden altın sarısı su, saygıyla ağırlanan öğrencinin önündeki tasa akıyor; başına sarık sarılıyor. Yanında renkli taşlardan mozaik kutusu ve yazısız üçgen levha; Defne üçgeni tutuyor.",
        "balon": [
         {
          "kim": "Nuri",
@@ -1215,7 +1215,7 @@
       },
       {
        "gorsel": "assets/osmanlica-1/cizgi/u8-s4-p4.webp",
-       "sahne": "Çeşmenin karşısında bir vakıf binası; kapısında söz veren bir müteahhid gibi elini kalbine koymuş bir esnaf, yanında burnu havada kibirli bir adam. Yüzleri seçilmiyor. Defne ikisini karşılaştırıyor.",
+       "sahne": "İkiz lüleli, ayna yalaklı çeşme: üst lüleden mavi su, burnu havada kibirli bir adamın tuttuğu tasa akıyor; yanında elini kalbine koymuş bir esnaf. Defne mavi suyu gösteriyor.",
        "balon": [
         {
          "kim": "Nuri",
@@ -1231,7 +1231,7 @@
       },
       {
        "gorsel": "assets/osmanlica-1/cizgi/u8-s4-p5.webp",
-       "sahne": "Vakıf binasının bahçesinde girişilmiş bir iş: yarım kalmış bir duvar ve iskele, yanında incelenen bir sandık. Nuri Hoca iskeleyi gösteriyor; Defne sandığı açıyor.",
+       "sahne": "Aynı ayna yalaklı çeşme: alt lüleden altın sarısı su, vakıf bahçesinde yarım kalmış duvarın önündeki kovaya akıyor (girişilmiş iş). Nuri Hoca iskeleyi gösteriyor, Defne sandığı açıyor.",
        "balon": [
         {
          "kim": "Nuri",
@@ -1349,7 +1349,7 @@
       },
       {
        "gorsel": "assets/osmanlica-1/cizgi/u8-s5-p4.webp",
-       "sahne": "Çeşme başında üç kişi: biri olgun, ak sakallı bir bilge (yüzü dönük), biri bilmezden gelen o adam, biri bir yana eğilmiş bir fidanı düzeltiyor. Nuri Hoca sırayla gösteriyor; Defne defterine işaret koyuyor.",
+       "sahne": "Karşılıklı lüleli çeşme: üst lüleden mavi su, ak sakallı olgun bir bilgenin (yüzü dönük) tasına akıyor; yanda eğik bir fidanı düzelten adam. Nuri Hoca gösteriyor, Defne defterine işaret koyuyor.",
        "balon": [
         {
          "kim": "Nuri",
@@ -1372,7 +1372,7 @@
       },
       {
        "gorsel": "assets/osmanlica-1/cizgi/u8-s5-p5.webp",
-       "sahne": "Çeşme başında elden ele dolaşan bir bakır tas; herkes tanıdığı bir yüzü selamlıyor. Defne tası bir sonraki kişiye uzatıyor.",
+       "sahne": "Aynı çeşme: alt lüleden altın sarısı su bir bakır tasa doluyor ve tas elden ele dolaşıyor; Defne tası bir sonraki kişiye uzatıyor.",
        "balon": [
         {
          "kim": "Nuri",
@@ -1473,7 +1473,7 @@
       },
       {
        "gorsel": "assets/osmanlica-1/cizgi/u8-s6-p3.webp",
-       "sahne": "Çarşı kapısında kılıçlı bir kapı bekçisi (muhafız) duruyor; yanında bir haberci elinde mühürlü mektupla koşuyor; bir tüccar sarraf terazisinde iki parayı değiştiriyor. Yüzler küçük. Defne parmağıyla üçünü sayıyor.",
+       "sahne": "Çarşı kapısındaki şadırvan: üst lüleden mavi su, kılıçlı kapı bekçisinin (muhafız) tasına akıyor; yanında mühürlü mektupla koşan bir haberci ve terazide iki parayı değiştiren bir tüccar. Defne parmağıyla üçünü sayıyor.",
        "balon": [
         {
          "kim": "Nuri",
@@ -1501,7 +1501,7 @@
       },
       {
        "gorsel": "assets/osmanlica-1/cizgi/u8-s6-p4.webp",
-       "sahne": "Şadırvanın başında Nuri Hoca, Defne'ye dönüp konuşuyor; Defne dinleyen taraf. Arkada çarşıdaki insanlar şadırvanı seyrediyor; yanda bereket simgesi olarak bolca nar ve buğday başakları dolu bir sepet.",
+       "sahne": "Aynı şadırvan: Nuri Hoca Defne'ye dönüp konuşuyor, Defne dinleyen taraf; alt lüleden altın sarısı su Defne'nin tasına akıyor. Yanda nar ve buğday başağı dolu bereket sepeti.",
        "balon": [
         {
          "kim": "Nuri",
@@ -1517,7 +1517,7 @@
       },
       {
        "gorsel": "assets/osmanlica-1/cizgi/u8-s6-p5.webp",
-       "sahne": "Tepeden bakış: maksemden çıkan beş kanal ve beş çeşme bir arada görünüyor; sütunlu çeşme, mektep çeşmesi, ikiz lüleli ayna çeşme, karşılıklı lüleli çeşme ve çarşıdaki şadırvan. Defne ile Nuri Hoca maksemin damından manzaraya bakıyor.",
+       "sahne": "Tepeden bakış: maksemden çıkan beş kanal ve beş çeşme; her çeşmenin üst lülesinden mavi, alt lülesinden altın sarısı su akıyor, mavi ve altın sular ayrı oluklarda toplanıyor. Defne ile Nuri Hoca maksemin damından bakıyor.",
        "balon": [
         {
          "kim": "Defne",
