@@ -8744,15 +8744,16 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     const kind = new Map();
     a.forEach((w) => kind.set(w.toLocaleLowerCase("tr"), "a"));
     b.forEach((w) => kind.set(w.toLocaleLowerCase("tr"), "b"));
-    const alt = [...kind.keys()].sort((x, y) => y.length - x.length).map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|");
+    const alt = [...kind.keys()].sort((x, y) => y.length - x.length).map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/i/g, "[iİ]").replace(/ı/g, "[ıI]")).join("|");
     const re = new RegExp(`(?<![\\p{L}'])(${alt})(?![\\p{L}'])`, "giu");
+    const tip = { a: u.kural?.a?.etiket || u.ozet.sutunlar[u.ozet.a] || "", b: u.kural?.b?.etiket || u.ozet.sutunlar[u.ozet.b] || "" };
     return (text) => {
       const t = String(text ?? "");
       let out = "", at = 0;
       for (const m of t.matchAll(re)) {
         const k = kind.get(m[1].toLocaleLowerCase("tr"));
         if (!k) continue;
-        out += esc(t.slice(at, m.index)) + `<mark class="cz-w${k}" title="${k === "a" ? "İsm-i fâ'il (esre)" : "İsm-i mef'ûl (üstün)"}">${esc(m[1])}</mark>`;
+        out += esc(t.slice(at, m.index)) + `<mark class="cz-w${k}" title="${esc(tip[k])}">${esc(m[1])}</mark>`;
         at = m.index + m[1].length;
       }
       return out + esc(t.slice(at));

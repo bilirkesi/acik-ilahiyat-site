@@ -823,6 +823,123 @@
    "baslik": "Şiîlik I: Üç Kapılı Kervansaray (Şîa'nın doğuşu, Zeydiyye, İsmâiliyye)",
    "sayfalar": "79-101",
    "hafizaEvi": "Üç Kapılı Kervansaray: Selçuklu usulü taç kapılı bir bozkır kervansarayı. Taç kapı = Şîa'nın adı ve imâmet (tek büyük kandil, beş parmaklı tokmak); avlu = doğuş (beş taş, mühürsüz rulo, ucu bulunmayan yumak, Kerbela minyatürü, Radvâ dağındaki kandil); mahzen = ğulâtın yedi eğri aynası (HU-TE-HU-BE-RE-TE-İ) ve kökeni hakkındaki üç kutu; Yemen kapısı = Zeydiyye (kılıç, kahve, efdal-mefdûl fincanları, dört yanan kandil, ardına kadar açık kapı, boş ismet sandığı); perdeli kapı = İsmâiliyye (TA-BA-ME-SE levhaları, setr perdesi, ikiye bölünen nar, Alamut kalesi, çift dipli sandık, yedi basamak); kilitli on iki kemerli kapı = İmâmiyye (Ünite 6). Ünite 3'ün beş kandiline geri bağlanır: Zeydiyye beşinden dördünü yakar.",
+   "kural": {
+    "metin": "Kervansarayın iki açık kapısı Şîa'nın bu ünitedeki iki kolunu ayırır. Kılıçlı, ardına kadar açık kapı Zeydiyye'dir: imam ortadadır, imametini ilan eder ve kıyam eder. Perdeli kapı İsmâiliyye'dir: imamlar bir dönem gizlenir (setr) ve her zâhirin bir bâtını vardır. Üçüncü, kilitli kapı İmâmiyye; o Şiîlik II ünitesinde.",
+    "a": {
+     "etiket": "Kılıçlı açık kapı · Zeydiyye",
+     "anlam": "Açık imam ve kıyam; efdal-mefdûl; kesbî ilim, ismet yok; Mu'tezile'nin beş esasından dördü; Yemen"
+    },
+    "b": {
+     "etiket": "Perdeli kapı · İsmâiliyye",
+     "anlam": "Setr (gizli imamlar); zâhir-bâtın; ta'lîm; yedi devir; Fâtımîler, Nizârîler, Bohralar"
+    },
+    "sayfa": "86-98"
+   },
+   "tuzaklar": [
+    {
+     "kelime": "İmâmet",
+     "soru": "Şîa'yı diğer fırkalardan ayıran en önemli itikat esası Ali'yi sevmek mi?",
+     "cevap": "Hayır, imâmet. Şîa'ya göre imâmet ümmetin seçimine bırakılmaz; imamı Allah, Peygamber aracılığıyla nas ve tayinle belirler. Ehl-i Sünnet'te imâmet seçimle olur.",
+     "serit": 1,
+     "panel": 4,
+     "sayfa": "81",
+     "sinav": "2021-2022…2025-2026 güz vizeleri"
+    },
+    {
+     "kelime": "Gaybet",
+     "soru": "Şîa'da gaybet fikrini ilk savunan fırka İmâmiyye mi?",
+     "cevap": "Hayır, Keysâniyye: İbnü'l-Hanefiyye ölmedi, Radvâ dağında gizlendi, dönecek dediler.",
+     "serit": 2,
+     "panel": 5,
+     "sayfa": "84-85",
+     "sinav": "2020-2021 yaz okulu"
+    },
+    {
+     "kelime": "el-menzile beyne'l-menzileteyn",
+     "soru": "Zeydiyye Mu'tezile'nin beş esasının hepsini alır mı?",
+     "cevap": "Hayır, dördünü alır: tevhid, adâlet, va'd-vaîd, emr bi'l-ma'rûf. El-menzile beyne'l-menzileteyni almaz.",
+     "serit": 5,
+     "panel": 1,
+     "sayfa": "90-91",
+     "sinav": "2026-2027 güz vizesi"
+    },
+    {
+     "kelime": "Zeydî imam",
+     "soru": "Zeydî imam masum mudur, gizlenebilir mi?",
+     "cevap": "Hayır. Zeydî imam açıktır, imametini ilan edip kıyam eder; ilmi kesbîdir, ismeti yoktur. 'İmam masumdur' ve 'her imamı bir önceki tayin eder' İmâmiyye'nin görüşüdür.",
+     "serit": 5,
+     "panel": 3,
+     "sayfa": "92",
+     "sinav": "2024-2025 güz vizesi"
+    },
+    {
+     "kelime": "Zâhir-bâtın",
+     "soru": "İsmâilî düşüncenin en önemli unsuru imamların masumluğu mu?",
+     "cevap": "Hayır. Kutsal kitap ve şer'î hükümlerde zâhir ile bâtın arasında ayrım yapmaktır; bu yüzden onlara Bâtıniyye de denir.",
+     "serit": 7,
+     "panel": 1,
+     "sayfa": "96",
+     "sinav": "2024-2025…2026-2027 güz vizeleri"
+    }
+   ],
+   "ozet": {
+    "baslik": "İki kapı tek bakışta",
+    "sutunlar": [
+     "Konu",
+     "Zeydiyye · kılıçlı açık kapı",
+     "İsmâiliyye · perdeli kapı"
+    ],
+    "satirlar": [
+     [
+      "Adı ve öteki adları",
+      "Zeydiyye; Zeydî",
+      "İsmâiliyye; Ta'lîmiyye; Bâtıniyye; Melâhide; Seb'iyye"
+     ],
+     [
+      "İmâmet kime geçti",
+      "Zeyd b. Ali",
+      "Cafer Sâdık'tan sonra büyük oğlu İsmail"
+     ],
+     [
+      "İmamın soyu",
+      "Hasan veya Hüseyin soyu",
+      "yalnız Hüseyin soyu"
+     ],
+     [
+      "İmam ortada mı",
+      "açık imam; kıyam",
+      "setr; gizli imamlar (Fâtımî devletine kadar)"
+     ],
+     [
+      "İmamın ilmi",
+      "kesbî ilim; ismet yok",
+      "ta'lîm: bâtını imam öğretir"
+     ],
+     [
+      "Ayırt edici fikir",
+      "efdal-mefdûl",
+      "zâhir-bâtın"
+     ],
+     [
+      "İtikat",
+      "Mu'tezile'nin dört esası (menzile hariç)",
+      "yedi devir; nâtık ve vasî"
+     ],
+     [
+      "Devletler",
+      "Taberistan; Yemen",
+      "Fâtımîler; Alamut"
+     ],
+     [
+      "Bölünme ve bugün",
+      "Yemen'de resmî mezhep",
+      "Nizâriyye; Müsta'liyye; bugün Nizârîler ve Bohralar"
+     ]
+    ],
+    "a": 1,
+    "b": 2,
+    "sayfa": "86-98"
+   },
    "harita": {
     "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u5-harita.webp",
     "duraklar": [
