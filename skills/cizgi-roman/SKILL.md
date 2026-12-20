@@ -37,6 +37,7 @@ NotebookLM Comics'in güçlü yanları (tek görsel kural, tuzakları hikâyeye 
    - `ozet{baslik, sutunlar, satirlar, a, b, sayfa}`: 6-9 satır; `a`/`b` sütunlarındaki terimler (";" ve "," ile ayrılır, ≥3 harf) balon ve kancalarda aynı renkle vurgulanır, o yüzden hücrelere kısa terim yaz.
    - Başlıklar (`baslik`, `sutunlar`, satır başlıkları, kural etiketleri, şerit başlıkları) her sözcüğün ilk harfi büyük.
    - Biçim: `data/AGENTS.md`, şema `#/$defs/cizgi`.
+   - Otomatik denetim (`content_check.style_cizgi`, derlemede ve `tests/test_cizgi.py`'de çalışır): başlık harfleri; her öğede kitap sayfası ve ünite `sayfalar` aralığında (çıkmış konu başka üniteyi gösterebilir); tuzağın bağlı paneli tuzağın sayfasında; özet `a`/`b` hücrelerinde terim ≤ 5 sözcük ve "/" yok.
 5. **Paneller (Google Flow, kullanıcının Chrome'u).** Proje `https://flow.google.com/project/9813be43-8acd-46f2-b75a-28d8b0b3b425` (karakter sayfası hazır; görsel yükleme hak onayı ister, yapma). Ajan sohbetine şerit başına bir mesaj (tek satır):
    - İlk mesaj tam stil: ligne-claire, siyah kontur, düz sıcak renk, 3:4, üst üçte boşluk, yazı yok, gerçek kişi yok, Türk-Osmanlı mekân, "same character reference sheet as the earlier u5 panels", "Name each image with its code", sonra `[u6-s1-p1] sahne …`.
    - Sonrakiler kısa: "Same style, same characters, same rules (no text, no real people). Name each image with its code." + sahneler.
