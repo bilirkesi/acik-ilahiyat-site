@@ -218,6 +218,53 @@
     return bank;
   }
 
+  // Tuzak defteri kartları: id "zt:slug:ünite:sıra". Çoktan seçmeli değil, kendini sınama kartıdır
+  // (önce cevabı söyle, sonra aç ve "Bildim / Bilemedim" de). Bu yüzden questionBank()'a girmez:
+  // karışık test, deneme ve istatistikler yalnız soruları görür. Tekrar ve Hatalarım reviewBank() kullanır.
+  // Defterde ya da Son Tur'da açılan tuzak (study.cizgi "t:slug:ünite:sıra") desteye kart olarak girer.
+  const czTrapId = (slug, unite, i) => `zt:${slug}:${unite}:${i}`;
+  let trapCache = null, trapSig = "";
+  function trapBank() {
+    const sig = Object.keys(window.CIZGI || {}).join(",");
+    if (trapCache && sig === trapSig) return trapCache;
+    const bank = new Map();
+    for (const [slug, d] of Object.entries(window.CIZGI || {})) {
+      if (!bySlug[slug]) continue;
+      for (const u of d.uniteler || []) (u.tuzaklar || []).forEach((t, i) => {
+        const id = czTrapId(slug, u.unite, i);
+        const q = { _qid: id, _slug: slug, type: "trap", question: `${t.kelime}: ${t.soru}`, kelime: t.kelime, soru: t.soru, cevap: t.cevap, sinav: t.sinav || "", sayfa: t.sayfa };
+        bank.set(id, { q, slug, unit: u.unite, label: `Tuzak defteri · Ünite ${u.unite}, ${i + 1}. tuzak`, href: `#/course/${slug}/cizgi/${u.unite}?p=s${t.serit}p${t.panel}` });
+      });
+    }
+    trapCache = bank; trapSig = sig;
+    czSyncTrapCards();
+    return bank;
+  }
+  let reviewCache = null, reviewSig = null;
+  function reviewBank() {
+    const qb = questionBank(), tb = trapBank();
+    if (reviewCache && reviewSig && reviewSig[0] === qb && reviewSig[1] === tb) return reviewCache;
+    reviewCache = new Map([...qb, ...tb]);
+    reviewSig = [qb, tb];
+    return reviewCache;
+  }
+  // Açılmış ama henüz kartı olmayan tuzaklara kart aç. Yeni açılan tuzak ertesi gün, daha önce
+  // açılmış olanlar (bu özellikten önce) bugün tekrara gelir. Kart değerlendirilene kadar reps 0'dır.
+  function czTrapCard(key, dueNow) {
+    const m = /^t:([^:]+):(\d+):(\d+)$/.exec(key);
+    if (!m) return false;
+    const id = czTrapId(m[1], m[2], m[3]);
+    if (study.cards[id]) return false;
+    const now = Date.now();
+    study.cards[id] = { s: 0, d: 0, due: dueNow ? dayStart(now) : addDays(dayStart(now), 1), last: now, reps: 0, lapses: 0, right: 0, wrong: 0 };
+    return true;
+  }
+  function czSyncTrapCards() {
+    let n = 0;
+    for (const [k, v] of Object.entries(study.cizgi || {})) if (v && k.startsWith("t:") && czTrapCard(k, true)) n++;
+    if (n) saveStudy();
+  }
+
   // -- cevap kaydı: tüm sınav modları buradan geçer --
   // g verilmezse doğru=İyi(3), yanlış=Tekrar(1) sayılır. kind: "exam" | "review" | "fresh"
   // Son kontrol edilen sorunun "Emin misin?" seçimi (showFeedback yazar, recordAnswer aynı soru için tüketir).

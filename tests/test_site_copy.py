@@ -146,6 +146,7 @@ const BANK = new Map([
   ["p:b:s2:1", { slug: "b", unit: 1, label: "B · 1", href: "#b1", q: { question: "Soru B1", _qid: "p:b:s2:1" } }],
 ]);
 const questionBank = () => BANK;
+const reviewBank = () => BANK; // Hatalarım soru + tuzak kartlarını okur
 const courseOfId = (id) => id.split(":")[1];
 const addDays = (t, d) => t + d * 86400000;
 const dayKey = (t) => String(t);

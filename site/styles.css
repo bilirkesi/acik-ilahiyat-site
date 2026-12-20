@@ -1654,6 +1654,9 @@ p, li, dd, blockquote, figcaption { text-wrap: pretty; }
 .cz-tuzak-list summary { cursor: pointer; }
 .cz-tuzak-list details > p { margin: .35rem 0 .2rem; }
 .cz-t-done > summary::after { content: " ✓"; color: var(--ok); font-weight: 700; }
+.cz-t-rate { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin: .3rem 0 .5rem; }
+.trap-q .qt { font-size: 1.1rem; }
+.trap-a { border-left: 3px solid var(--accent, #b08d4a); padding-left: .8rem; margin: .6rem 0; }
 /* tek bakışta: numaralı duraklar, iki renkli şerit, kendini sına */
 .cz-oz-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem; }
 .cz-oz-top h2 { margin: 0; }

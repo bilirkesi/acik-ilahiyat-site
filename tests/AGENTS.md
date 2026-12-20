@@ -29,6 +29,7 @@ One module per contract; the test names and docstrings carry the details.
 - `test_search_indexing.py` — no fixed noindex, sitemap lists root plus `ders/` pages, static course/chapter pages.
 - `test_smoke_live.py` — `scripts/smoke_live.py`: every app.js marker exists in the template source, the data.js marker is written by `build.py`, and the cizgi marker matches the question's `sayfa` in `data/osmanlica-1/cizgi.json`; tests never hit the network.
 - `test_talep_form.py` — `#/talep` posts only to Web3Forms, CSP allows only that host, key from `university.json`, offline queue.
+- `test_trap_cards.py` — comic trap cards: node run of `trapBank()`/`reviewBank()`/`czSyncTrapCards()` (`zt:` ids, opened traps get a card, `questionBank()` stays trap-free), `#/tekrar`/`#/hatalar` use `reviewBank()`, `mixPool` questions only.
 - `test_brand.py` — brand name, stable `storageKey`, shared emblem geometry, notes don't address the reader as a student.
 - `test_book_checks.py` — `data/<slug>/book_checks.json` shape and its embedding in `data.js`.
 - `test_okuma.py` — `data/osmanlica-1/okuma.json` shape and the `okuma.js` bundle.
