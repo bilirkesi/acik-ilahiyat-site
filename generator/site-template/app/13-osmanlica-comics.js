@@ -74,7 +74,7 @@
   function czKuralHtml(u) {
     const k = u.kural;
     if (!k) return "";
-    return `<section class="desk-card cz-kural"><h2>Tek kural</h2><p>${esc(k.metin)}</p>
+    return `<section class="desk-card cz-kural"><h2>Tek Kural</h2><p>${esc(k.metin)}</p>
       <div class="cz-kural-row"><p class="cz-kural-a"><b>${esc(k.a.etiket)}</b><br>${esc(k.a.anlam)}</p><p class="cz-kural-b"><b>${esc(k.b.etiket)}</b><br>${esc(k.b.anlam)}</p></div>
       <p class="muted small">Balon ve kancalarda bu kelimeler aynı renkle işaretli. Kitap s. ${esc(k.sayfa)}</p></section>`;
   }
@@ -83,18 +83,35 @@
     if (!t || !t.length) return "";
     const key = (i) => `t:${c.slug}:${u.unite}:${i}`;
     const done = t.filter((x, i) => st[key(i)]).length;
-    return `<section class="desk-card cz-tuzak"><h2>Tuzak defteri</h2>
+    return `<section class="desk-card cz-tuzak"><h2>Tuzak Defteri</h2>
       <p class="muted small">Defne'nin defterindeki sınav tuzakları. Önce cevabı kendin söyle, sonra aç. Her tuzağın çözüldüğü panel hikâyenin içinde. <span data-cz-tsc>${done}/${t.length} açıldı.</span></p>
       <ol class="cz-tuzak-list">${t.map((x, i) => `<li><details data-cz-t="${esc(key(i))}"${st[key(i)] ? ' class="cz-t-done"' : ""}><summary><b>${esc(x.kelime)}</b>: ${esc(x.soru)}${x.sinav ? ` <span class="cz-tag">Çıkmış: ${esc(x.sinav)}</span>` : ""}</summary>
         <p>${esc(x.cevap)} <a href="#s${x.serit}p${x.panel}" data-cz-jump="s${x.serit}p${x.panel}">Şerit ${x.serit}, panel ${x.panel}</a> <span class="muted small">· kitap s. ${esc(x.sayfa)}</span></p></details></li>`).join("")}</ol></section>`;
   }
-  function czOzetHtml(u, hl) {
+  function czOzetHtml(u) {
     const o = u.ozet;
     if (!o) return "";
-    const cls = (j) => (j === o.a ? ' class="cz-ca"' : j === o.b ? ' class="cz-cb"' : "");
-    return `<section class="desk-card cz-ozet" id="cz-ozet"><h2>${esc(o.baslik)}</h2>
-      <div class="table-scroll"><table class="cz-ozet-t"><thead><tr>${o.sutunlar.map((h, j) => `<th scope="col"${cls(j)}>${esc(h)}</th>`).join("")}</tr></thead>
-      <tbody>${o.satirlar.map((r) => `<tr>${r.map((v, j) => (j === 0 ? `<th scope="row">${esc(v)}</th>` : `<td${cls(j)} data-label="${esc(o.sutunlar[j] || "")}">${j === o.a || j === o.b ? hl(v) : esc(v)}</td>`)).join("")}</tr>`).join("")}</tbody></table></div>
+    // Tek bakışta: her satır hafıza yolunda numaralı bir durak; iki renkli şerit kuralın iki yanı.
+    // "Kendini Sına" değerleri gizler, şeride dokununca açılır (aktif hatırlama).
+    const head = (k) => String(o.sutunlar[o[k]] || "");
+    const key = (k) => String(u.kural?.[k]?.etiket || head(k));
+    const vals = (v) => {
+      const items = String(v ?? "").split(/[;,]/).map((x) => x.trim()).filter(Boolean);
+      if (!items.length || (items.length === 1 && items[0] === "\u2014")) return `<p class="cz-oz-none">Bu yanda yok</p>`;
+      return `<ul class="cz-oz-chips">${items.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>`;
+    };
+    const lane = (k, r) => `<button type="button" class="cz-oz-lane cz-oz-${k}" data-cz-lane aria-label="${esc(head(k))}">
+        <span class="cz-oz-lbl"><span class="cz-oz-dot" aria-hidden="true"></span>${esc(head(k))}</span>${vals(r[o[k]])}</button>`;
+    const extra = o.sutunlar.map((h, j) => j).filter((j) => j > 0 && j !== o.a && j !== o.b);
+    const rows = o.satirlar.map((r, i) => `<li class="cz-oz-row">
+        <div class="cz-oz-head"><span class="cz-oz-n" aria-hidden="true">${i + 1}</span><h3>${esc(r[0])}</h3></div>
+        ${extra.length ? `<dl class="cz-oz-dl">${extra.map((j) => `<div><dt>${esc(o.sutunlar[j])}</dt><dd>${esc(r[j] || "\u2014")}</dd></div>`).join("")}</dl>` : ""}
+        <div class="cz-oz-lanes">${lane("a", r)}${lane("b", r)}</div></li>`).join("");
+    return `<section class="desk-card cz-ozet" id="cz-ozet">
+      <div class="cz-oz-top"><h2>${esc(o.baslik)}</h2><button type="button" class="btn ghost cz-oz-quiz-btn" data-cz-ozq aria-pressed="false">Kendini Sına</button></div>
+      <p class="muted small">Her satır hafıza yolunda bir durak. Önce rengi hatırla, sonra içini. <b>Kendini Sına</b> değerleri gizler; şeride dokununca açılır.</p>
+      <div class="cz-oz-legend" aria-hidden="true"><span class="cz-oz-key cz-oz-a"><span class="cz-oz-dot"></span>${esc(key("a"))}</span><span class="cz-oz-key cz-oz-b"><span class="cz-oz-dot"></span>${esc(key("b"))}</span></div>
+      <ol class="cz-oz-list">${rows}</ol>
       ${o.sayfa ? `<p class="muted small">Kitap s. ${esc(o.sayfa)}</p>` : ""}</section>`;
   }
   function viewCizgi(c, n) {
@@ -153,7 +170,7 @@
       ${czKuralHtml(u)}
       ${czTuzakHtml(c, u, st)}
       <p class="muted small">${d.karakterler.map((k) => `<b>${esc(k.ad)}</b>: ${esc(k.tanim)}`).join(" ")} ${esc(d.not)}</p>
-      <nav class="chip-row filter-row" aria-label="Şeritler">${u.seritler.map((s) => `<a class="chip" href="#s${s.id}" data-cz-jump="s${s.id}">Şerit ${s.id}</a>`).join("")}${u.ozet ? `<a class="chip" href="#cz-ozet" data-cz-jump="cz-ozet">Tek bakışta</a>` : ""}</nav>
+      <nav class="chip-row filter-row" aria-label="Şeritler">${u.seritler.map((s) => `<a class="chip" href="#s${s.id}" data-cz-jump="s${s.id}">Şerit ${s.id}</a>`).join("")}${u.ozet ? `<a class="chip" href="#cz-ozet" data-cz-jump="cz-ozet">Tek Bakışta</a>` : ""}</nav>
       <p class="muted small" data-cz-score>Şerit sonu soruları: ${solved}/${total} doğru.</p>
       <div class="btn-row"><button type="button" class="btn ghost small" data-cz-hide aria-pressed="${study.czHide ? "true" : "false"}">${study.czHide ? "Balonları göster" : "Balonları gizle"}</button>${u.seritler.some((s) => s.ses) ? `<button type="button" class="btn ghost small" data-cz-all>Üniteyi baştan dinle</button>` : ""}</div>
       <p class="muted small">Balonlar gizliyken önce konuşmayı kendin söyle, sonra balona dokunup kontrol et.</p>
@@ -164,7 +181,7 @@
         <div class="btn-row"><button type="button" class="btn small" data-cz-game-go>Oyunu başlat</button><span class="muted small" data-cz-game-score></span></div>
       </section>
       ${strips}
-      ${czOzetHtml(u, hl)}
+      ${czOzetHtml(u)}
       <p class="muted small">Kaynak: ${esc(d.kaynak)}, s. ${esc(u.sayfalar)}.</p>
       <div class="btn-row"><a class="btn ghost" href="#/course/${c.slug}">Derse dön</a></div>`;
   }
@@ -328,6 +345,16 @@
         if (synth.paused) synth.resume();
       };
       next();
+    }));
+    app.querySelectorAll("[data-cz-ozq]").forEach((b) => (b.onclick = () => {
+      const box = b.closest(".cz-ozet"), on = !box.classList.contains("cz-oz-quiz");
+      box.classList.toggle("cz-oz-quiz", on);
+      box.querySelectorAll(".cz-oz-open").forEach((x) => x.classList.remove("cz-oz-open"));
+      b.setAttribute("aria-pressed", String(on));
+      b.textContent = on ? "Hepsini Göster" : "Kendini Sına";
+    }));
+    app.querySelectorAll("[data-cz-lane]").forEach((l) => (l.onclick = () => {
+      if (l.closest(".cz-oz-quiz")) l.classList.toggle("cz-oz-open");
     }));
     app.querySelectorAll("[data-cz-t]").forEach((dt) => dt.addEventListener("toggle", () => {
       if (!dt.open) return;

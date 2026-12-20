@@ -858,18 +858,18 @@
    "kural": {
     "metin": "Nuri Hoca'nın terazisi Lozan'ı ikiye ayırır. Mavi mühürlü dosyalar Lozan'da karara bağlananlardır. Turuncu kum saatli dosyalar Lozan'da çözülemeyen ya da geçici kalanlardır. Yolculuk Mudanya'dan başlar: zaferin ilk diplomatik belgesi Mudanya, savaşı siyasi alanda bitiren Lozan'dır.",
     "a": {
-     "etiket": "Mavi mühür · Lozan'da karara bağlanan",
+     "etiket": "Mavi Mühür · Lozan'da Karara Bağlanan",
      "anlam": "Doğu Trakya ve Meriç; Karaağaç; Gökçeada ve Bozcaada; kapitülasyonlar ve Düyun-u Umumiye kaldırıldı; kabotaj; savaş tazminatı yok"
     },
     "b": {
-     "etiket": "Turuncu kum saati · çözülemeyen ya da geçici",
+     "etiket": "Turuncu Kum Saati · Çözülemeyen ya da Geçici",
      "anlam": "Musul; Boğazlar Komisyonu ve silahsız kıyılar (Montrö 1936); Fransa ile borç ödemesi; mübadelede établi; Hatay"
     },
     "sayfa": "207-210"
    },
    "tuzaklar": [
     {
-     "kelime": "Çift davet",
+     "kelime": "Çift Davet",
      "soru": "İstanbul Hükûmeti'nin de Lozan'a çağrılması Cumhuriyet'in ilanına mı yol açtı?",
      "cevap": "Hayır. Saltanatın kaldırılmasına yol açtı: 1 Kasım 1922, Rıza Nur ve 78 arkadaşının önergesiyle, 16 Mart 1920'den geçerli.",
      "serit": 2,
@@ -878,7 +878,7 @@
      "sinav": "2025-2026 güz finali"
     },
     {
-     "kelime": "İlk diplomatik belge",
+     "kelime": "İlk Diplomatik Belge",
      "soru": "Kurtuluş Savaşı'nın zaferini gösteren ilk diplomatik belge Lozan mı?",
      "cevap": "Hayır, Mudanya Mütarekesi. TBMM Hükûmeti bununla İtilaf devletlerince resmen tanındı.",
      "serit": 1,
@@ -887,9 +887,9 @@
      "sinav": "2024-2025 güz finali"
     },
     {
-     "kelime": "Mudanya'nın önemi",
+     "kelime": "Mudanya'nın Önemi",
      "soru": "Mudanya ile siyasi safha bitti ve Sevr yok sayıldı mı?",
-     "cevap": "Hayır. ASKERÎ safha bitti ve MONDROS yok sayıldı. Siyasi safhayı Lozan bitirdi.",
+     "cevap": "Hayır. Mudanya ile askerî safha bitti ve Mondros yok sayıldı. Siyasi safhayı Lozan bitirdi.",
      "serit": 1,
      "panel": 4,
      "sayfa": "197",
@@ -915,15 +915,15 @@
     }
    ],
    "ozet": {
-    "baslik": "Lozan terazisi tek bakışta",
+    "baslik": "Lozan Terazisi Tek Bakışta",
     "sutunlar": [
      "Konu",
-     "Mavi mühür: karara bağlanan",
-     "Turuncu kum saati: çözülemeyen ya da geçici"
+     "Mavi Mühür: Karara Bağlanan",
+     "Turuncu Kum Saati: Çözülemeyen ya da Geçici"
     ],
     "satirlar": [
      [
-      "Batı sınırı",
+      "Batı Sınırı",
       "Doğu Trakya; Meriç; Karaağaç",
       "Batı Trakya (halk oylaması reddedildi)"
      ],
@@ -933,7 +933,7 @@
       "—"
      ],
      [
-      "Güney sınırı",
+      "Güney Sınırı",
       "Ankara Antlaşması (1921) sınırı",
       "Musul; Hatay"
      ],

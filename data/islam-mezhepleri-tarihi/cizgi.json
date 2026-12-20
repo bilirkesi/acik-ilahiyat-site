@@ -826,11 +826,11 @@
    "kural": {
     "metin": "Kervansarayın iki açık kapısı Şîa'nın bu ünitedeki iki kolunu ayırır. Kılıçlı, ardına kadar açık kapı Zeydiyye'dir: imam ortadadır, imametini ilan eder ve kıyam eder. Perdeli kapı İsmâiliyye'dir: imamlar bir dönem gizlenir (setr) ve her zâhirin bir bâtını vardır. Üçüncü, kilitli kapı İmâmiyye; o Şiîlik II ünitesinde.",
     "a": {
-     "etiket": "Kılıçlı açık kapı · Zeydiyye",
+     "etiket": "Kılıçlı Açık Kapı · Zeydiyye",
      "anlam": "Açık imam ve kıyam; efdal-mefdûl; kesbî ilim, ismet yok; Mu'tezile'nin beş esasından dördü; Yemen"
     },
     "b": {
-     "etiket": "Perdeli kapı · İsmâiliyye",
+     "etiket": "Perdeli Kapı · İsmâiliyye",
      "anlam": "Setr (gizli imamlar); zâhir-bâtın; ta'lîm; yedi devir; Fâtımîler, Nizârîler, Bohralar"
     },
     "sayfa": "86-98"
@@ -857,7 +857,7 @@
     {
      "kelime": "el-menzile beyne'l-menzileteyn",
      "soru": "Zeydiyye Mu'tezile'nin beş esasının hepsini alır mı?",
-     "cevap": "Hayır, dördünü alır: tevhid, adâlet, va'd-vaîd, emr bi'l-ma'rûf. El-menzile beyne'l-menzileteyni almaz.",
+     "cevap": "Hayır, dördünü alır: tevhid, adâlet, va'd-vaîd, emr bi'l-ma'rûf. El-menzile beyne'l-menzileteyn esasını almaz.",
      "serit": 5,
      "panel": 1,
      "sayfa": "90-91",
@@ -883,40 +883,40 @@
     }
    ],
    "ozet": {
-    "baslik": "İki kapı tek bakışta",
+    "baslik": "İki Kapı Tek Bakışta",
     "sutunlar": [
      "Konu",
-     "Zeydiyye · kılıçlı açık kapı",
-     "İsmâiliyye · perdeli kapı"
+     "Zeydiyye · Kılıçlı Açık Kapı",
+     "İsmâiliyye · Perdeli Kapı"
     ],
     "satirlar": [
      [
-      "Adı ve öteki adları",
+      "Adı ve Öteki Adları",
       "Zeydiyye; Zeydî",
       "İsmâiliyye; Ta'lîmiyye; Bâtıniyye; Melâhide; Seb'iyye"
      ],
      [
-      "İmâmet kime geçti",
+      "İmâmet Kime Geçti",
       "Zeyd b. Ali",
       "Cafer Sâdık'tan sonra büyük oğlu İsmail"
      ],
      [
-      "İmamın soyu",
+      "İmamın Soyu",
       "Hasan veya Hüseyin soyu",
       "yalnız Hüseyin soyu"
      ],
      [
-      "İmam ortada mı",
+      "İmam Ortada mı",
       "açık imam; kıyam",
       "setr; gizli imamlar (Fâtımî devletine kadar)"
      ],
      [
-      "İmamın ilmi",
+      "İmamın İlmi",
       "kesbî ilim; ismet yok",
       "ta'lîm: bâtını imam öğretir"
      ],
      [
-      "Ayırt edici fikir",
+      "Ayırt Edici Fikir",
       "efdal-mefdûl",
       "zâhir-bâtın"
      ],
@@ -931,7 +931,7 @@
       "Fâtımîler; Alamut"
      ],
      [
-      "Bölünme ve bugün",
+      "Bölünme ve Bugün",
       "Yemen'de resmî mezhep",
       "Nizâriyye; Müsta'liyye; bugün Nizârîler ve Bohralar"
      ]
