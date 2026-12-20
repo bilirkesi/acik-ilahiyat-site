@@ -3,7 +3,7 @@ type: Guide
 title: Osmanlı Türkçesi I çizgi roman senaryoları
 course: osmanlica-1
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-20T09:52:27Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-20T17:40:44Z }
 ---
 
 # Osmanlı Türkçesi I çizgi roman senaryoları
@@ -65,8 +65,8 @@ Kitap s. 7, 13.
 | 2 | Defne: Cim ج, çim چ, ha ح, hı خ: aynı kepçe, noktalar ayırıyor. Nuri: Dal-zel, re-ze-je, sin-şın, sad-dad, tı-zı, ayın-gayın, fe-kaf da böyle ikiz ve üçüzlerdir. | Dört kepçe = cim-çim-ha-hı. Nokta çiftleri: dal/zel, re/ze/je, sin/şın, sad/dad, tı/zı, ayın/gayın, fe/kaf. Noktayı unutan harfi karıştırır. | 7, 13 |
 | 3 | Nuri: Çarşıyı baştan geç: üç kemer, halılı dükkânlar, kuyumcu, bitişmeyen sekiz dükkân, noktalı çörekler. Defne: Alfabe artık bir harita gibi aklımda. | Hattat dükkânı = ünitenin özeti: dönemler, ilave harfler, harekeler (üstün, ötre, esre, tenvin), med-şedde-cezm, bitişmeyen 8 harf, noktalı benzer harfler. | 12-13 |
 
-1. Aşağıdakilerden hangisi med işaretinin doğru tanımıdır? Cevap: Elif harfinin üzerine konarak uzun â okutur. (s. 5)
-2. Aşağıdaki kelimelerden hangisinin Arap harfleriyle yazımında şedde kullanılır? Cevap: Mekke (s. 6)
+1. Aşağıdakilerden hangisi med işaretinin doğru tanımıdır? Cevap: Elif harfinin üzerine konarak uzun â okutur. (s. 12-13)
+2. Aşağıdaki kelimelerden hangisinin Arap harfleriyle yazımında şedde kullanılır? Cevap: Mekke (s. 12-13)
 
 ## Ünite 8: Beş Çeşmeli Su Yolu: Mezîdünfih Masdarlar (I)
 

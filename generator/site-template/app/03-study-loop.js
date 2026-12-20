@@ -154,6 +154,19 @@
     }
   }
   let bankCache = null, bankSig = "";
+  // Kitap sayfası listesi ("12-13", "7, 13") sayfa numaralarına çevrilir. Şerit sonu sorusunun
+  // doğru paneli sayfa kesişimiyle bulunur: tam metin eşitliği "166-167" ile "166-168" gibi
+  // üst üste binen sayfaları kaçırıyor ve soru sessizce şeridin son paneline düşüyordu.
+  function pageSet(spec) {
+    const out = new Set();
+    String(spec == null ? "" : spec).split(",").forEach((part) => {
+      const t = part.trim();
+      const m = /^(\d+)-(\d+)$/.exec(t);
+      if (m) for (let n = +m[1]; n <= +m[2]; n++) out.add(n);
+      else if (/^\d+$/.test(t)) out.add(+t);
+    });
+    return out;
+  }
   // id -> { q, slug, unit, label, href } ; çıkmış sorular past_exams.js yüklüyse eklenir.
   function questionBank() {
     const sig = Object.keys(PAST()).length + ":" + Object.keys(UQ()).length + ":" + Object.keys(window.CIZGI || {}).length;
@@ -186,12 +199,17 @@
     for (const [slug, d] of Object.entries(window.CIZGI || {})) {
       if (!bySlug[slug]) continue;
       for (const u of d.uniteler || []) for (const st of u.seritler) st.sorular.forEach((cq, qi) => {
-        let pi = st.paneller.findIndex((p) => String(p.sayfa) === String(cq.sayfa));
+        const qPages = pageSet(cq.sayfa);
+        const cites = (p) => { const pp = pageSet(p.sayfa); for (const n of qPages) if (pp.has(n)) return true; return false; };
+        let pi = st.paneller.findIndex(cites);
+        // Sayfaları kesişen panel yoksa (eski/yanlış veri) şeridin son paneline düşülür; kanca
+        // yalnız sayfası gerçekten kesişen panele bağlanır, başka panelin kancası sunulmaz.
+        const cited = pi >= 0;
         if (pi < 0) pi = st.paneller.length - 1;
         const kanca = st.paneller[pi].kanca;
         const q = {
           _qid: `z:${slug}:${u.unite}:${st.id}:${qi}`, _slug: slug, type: "multiple_choice", question: cq.soru,
-          answerOptions: cq.secenekler.map((t, j) => ({ text: t, isCorrect: j === cq.cevap, rationale: j === cq.cevap ? `Kanca: ${kanca} (kitap s. ${cq.sayfa})` : "" })),
+          answerOptions: cq.secenekler.map((t, j) => ({ text: t, isCorrect: j === cq.cevap, rationale: j === cq.cevap ? (cited ? `Kanca: ${kanca} (kitap s. ${cq.sayfa})` : `Kitap s. ${cq.sayfa}`) : "" })),
         };
         bank.set(q._qid, { q, slug, unit: u.unite, label: `Çizgi roman · Ünite ${u.unite}, Şerit ${st.id} · ${qi + 1}. soru`, href: `#/course/${slug}/cizgi/${u.unite}?p=s${st.id}p${pi + 1}` });
       });
@@ -229,7 +247,10 @@
       row[0]++;
       if (ok) row[1]++;
     }
-    study.cards[id] = card;
+    // Cevap anahtarı olmayan çıkmış soru bankada değildir; satırı, oturumu ve süzgeci olmayan bir
+    // "kart" hiçbir yerde gözden geçirilemez. Yeni kart bu yüzden oluşmaz; varsa (geçmişte
+    // "Bilemedim" ile açılmışsa) güncellenmeye devam eder, "Bildim" ile listeden çıkar.
+    if (prev || questionBank().has(id)) study.cards[id] = card;
     // Son cevaplar (karışık testte "son 50 cevapta yanlışlarım" süzgeci için), en fazla 3000 kayıt.
     study.log.push([now, id, ok ? 1 : 0]);
     if (study.log.length > 3000) study.log.splice(0, study.log.length - 3000);
