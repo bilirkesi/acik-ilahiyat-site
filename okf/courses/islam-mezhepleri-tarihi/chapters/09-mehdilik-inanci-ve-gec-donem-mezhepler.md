@@ -5,7 +5,7 @@ description: "Bu bölüm, bunalım dönemlerinde öne çıkan kurtarıcı (mehdi
 course: islam-mezhepleri-tarihi
 chapter: 9
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T18:22:38Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-20T09:52:27Z }
 notebook: "https://notebooklm.google.com/notebook/ad4a99c9-cc96-4f29-92f5-ca8638bc42c2"
 ---
 
@@ -161,13 +161,13 @@ verdi. Buna 16.. yüzyılda Ekber Şah’ın Hinduizm ile İslâm’ı da içine
 
 ### İlgili çıkmış final soruları
 - **2022-2023 final · Soru 16**: Mehdilik inancı temelinde oluşan geç dönem mezheplerinden Bâbîlik hakkında aşağıdakilerden hangisi yanlıştır?
-- **2022-2023 final · Soru 17**: 2023 GÜZ DÖNEM SONU - A Dönem Sonu Sınavı Şiî Mehdi tasavvurlarındaki ortak nokta aşağıdakilerden hangisidir?
+- **2022-2023 final · Soru 17**: Şiî Mehdi tasavvurlarındaki ortak nokta aşağıdakilerden hangisidir?
 - **2022-2023 final · Soru 19**: kökeni Diyobendîliğe dayanan ve bugün küresel çapta faaliyetleri olan bir cemaattir. 1926’da Delhi’nin güneybatısındaki Mevat’ta Mevlâna Muh
 - **2022-2023 final · Soru 20**: Tarihselci Modernizmin öncüsü aşağıdakilerden hangisidir?
 - **2021-2022 final · Soru 15**: Aşağıdakilerden hangisinde Bahâîliğin doğuşunu hazırlayan dini yapılar birlikte ve doğru olarak verilmiştir?
-- **2021-2022 final · Soru 17**: 2022 GÜZ DÖNEM SONU - A Dönem Sonu Sınavı Mehdilik inancı temelinde oluşan geç dönem mezheplerinden Bâbîlik hakkında aşağıdakilerden hangisi
-- **2022-2023 final · Soru 17**: 2023 GÜZ DÖNEM SONU - B Dönem Sonu Sınavı Mehdilik inancı temelinde oluşan geç dönem mezheplerinden Bâbîlik hakkında aşağıdakilerden hangisi
-- **2021-2022 final · Soru 16**: 2022 GÜZ DÖNEM SONU - B Dönem Sonu Sınavı Aşağıdakilerden hangisinde Bahâîliğin doğuşunu hazırlayan dini yapılar birlikte ve doğru olarak ve
+- **2021-2022 final · Soru 17**: Mehdilik inancı temelinde oluşan geç dönem mezheplerinden Bâbîlik hakkında aşağıdakilerden hangisi
+- **2022-2023 final · Soru 17**: Mehdilik inancı temelinde oluşan geç dönem mezheplerinden Bâbîlik hakkında aşağıdakilerden hangisi
+- **2021-2022 final · Soru 16**: Aşağıdakilerden hangisinde Bahâîliğin doğuşunu hazırlayan dini yapılar birlikte ve doğru olarak ve
 
 # Kaynaklar
 

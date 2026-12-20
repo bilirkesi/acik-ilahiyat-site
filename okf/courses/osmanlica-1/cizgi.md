@@ -3,7 +3,7 @@ type: Guide
 title: Osmanlı Türkçesi I çizgi roman senaryoları
 course: osmanlica-1
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T22:36:13Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-20T09:52:27Z }
 ---
 
 # Osmanlı Türkçesi I çizgi roman senaryoları
@@ -14,7 +14,7 @@ Senaryo kitapla karşılaştırıldı; her balon ve kancanın yanında kitap say
 
 Kitap s. 2-16. Harf Çarşısı: üç kemerli girişi, arastası, kuyumcusu, bakırcısı, simitçisi ve hattatı olan eski bir Osmanlı çarşısı. Her dükkân bir harf grubu ya da işarettir; harfin biçimi bir nesneye bağlanır (be-pe-te-se = susamlı kayık çörekler, med = elif sütununun tepesindeki uzun şerit, cezm = kavanoz kapağı, şedde = tek basışta iki desen çıkaran mühür). Bitişmeyen sekiz harf, sol yanı boş sekiz dükkândır.
 
-### Şerit 1: Çarşı kapısı: Osmanlı Türkçesi ve alfabe
+### Şerit 1: Çarşı Kapısı: Osmanlı Türkçesi ve Alfabe
 
 Kitap s. 3.
 
@@ -27,7 +27,7 @@ Kitap s. 3.
 1. Osmanlı Türkçesinin XV. yüzyılın ortasından XIX. yüzyıla kadar devam eden dönemine ne ad verilir? Cevap: Klâsik Osmanlı Türkçesi (s. 3)
 2. Aşağıdaki harflerden hangisi İranlılar tarafından Arap alfabesine ilave edilmiştir? Cevap: پ (pe) (s. 3)
 
-### Şerit 2: Kuyumcu Çarşısı: harekeler ve işaretler
+### Şerit 2: Kuyumcu Çarşısı: Harekeler ve İşaretler
 
 Kitap s. 4-6.
 
@@ -42,7 +42,7 @@ Kitap s. 4-6.
 1. Kelimenin son harfini 'ın-in' sesleri ile okutan işaret hangisidir? Cevap: Esreli tenvin (s. 4)
 2. Arap harfli yazımında millet (ملّت) kelimesindeki işaretler sırasıyla hangisidir? Cevap: esre-şedde-cezm (s. 5-6)
 
-### Şerit 3: Arasta: bitişen ve bitişmeyen dükkânlar
+### Şerit 3: Arasta: Bitişen ve Bitişmeyen Dükkânlar
 
 Kitap s. 8-9.
 
@@ -55,7 +55,7 @@ Kitap s. 8-9.
 1. Aşağıdaki harflerden hangisi kendisinden sonra gelen harfle bitişmez? Cevap: و (vav) (s. 8)
 2. Aşağıdaki harflerden hangisi hem kendisinden önceki hem de sonraki harfle birleşir? Cevap: ى (ye) (s. 8)
 
-### Şerit 4: Simitçi ve Nokta Çarşısı: benzer harfler
+### Şerit 4: Simitçi ve Nokta Çarşısı: Benzer Harfler
 
 Kitap s. 7, 13.
 
@@ -72,7 +72,7 @@ Kitap s. 7, 13.
 
 Kitap s. 141-153. Beş Çeşmeli Su Yolu: tepede bir maksem (su taksim binası) ve yalın kaynak havuzu (mücerred masdar). Havuzdan beş kanal, her kanalın ağzında bir kapı (bâb) ve sonunda bir çeşme var; su kapıdan geçince harf ve anlam kazanır. Sıra kitabın sırasıdır: önünde ve ortasında sütun olan çeşme (if'âl: hemze + elif, geçişli), sıbyan mektebinin uzun lüleli çeşmesi (tef'îl: te + uzun î, öğreten), ikiz lüleli ayna yalaklı çeşme (tefa''ül: şedde, dönüşlü), karşılıklı iki lüleli çeşme (tefâ'ül: te + elif, işteş ve yapmacık), çarşı meydanındaki şadırvan (müfâ'ale: mim + elif + e, karşılıklı). Her çeşmede fâ'il esreli (i), mef'ûl üstünlüdür (a).
 
-### Şerit 1: Maksem: masdar, bâb ve mezîdünfih
+### Şerit 1: Maksem: Masdar, Bâb ve Mezîdünfih
 
 Kitap s. 141.
 
@@ -87,7 +87,7 @@ Kitap s. 141.
 1. “Sülâsî mezîdünfih masdarlar, sülâsî mücerred masdarlardan belirli yapılarla elde edilirler. Bu yapılara ------- adı verilir.” Boşluğa hangisi gelmelidir? Cevap: bâb (s. 141)
 2. Aşağıdaki kelimelerden hangisi mezîdünfih masdar değildir? Cevap: belâgat بلاغت (s. 141-153)
 
-### Şerit 2: Birinci çeşme: İf'âl (geçişli yapan)
+### Şerit 2: Birinci Çeşme: İf'âl (Geçişli Yapan)
 
 Kitap s. 141-143.
 
@@ -102,7 +102,7 @@ Kitap s. 141-143.
 1. Aşağıdakilerden hangisi if'âl bâbında bir kelimenin ism-i mef'ûlü değildir? Cevap: mürekkeb (s. 143)
 2. İkāme (اقامه) kelimesi hangi mezîdünfih bâbının i'lâlli şeklidir? Cevap: if'âl (s. 142)
 
-### Şerit 3: İkinci çeşme: Tef'îl (öğreten kapı)
+### Şerit 3: İkinci Çeşme: Tef'îl (Öğreten Kapı)
 
 Kitap s. 145-146.
 
@@ -117,7 +117,7 @@ Kitap s. 145-146.
 1. Tedrîs (تدريس) masdarının ism-i fâ'ili aşağıdakilerden hangisidir? Cevap: müderris (s. 146)
 2. Tekrîm (تكريم) masdarının ism-i mef'ûlü aşağıdakilerden hangisidir? Cevap: mükerrem (s. 146)
 
-### Şerit 4: Üçüncü çeşme: Tefa''ül (kendine dönen)
+### Şerit 4: Üçüncü Çeşme: Tefa''ül (Kendine Dönen)
 
 Kitap s. 148.
 
@@ -132,7 +132,7 @@ Kitap s. 148.
 1. Haml (حمل, yüklemek) kökünden tefa''ül bâbında türeyen ve 'yüklenmek' anlamına gelen kelime hangisidir? Cevap: tahammül (s. 148)
 2. Aşağıdaki kelimelerden hangisi tefa''ül bâbının ism-i mef'ûl kalıbında türetilmiştir? Cevap: müteşebbes (s. 148)
 
-### Şerit 5: Dördüncü çeşme: Tefâ'ül (birlikte ve yapmacık)
+### Şerit 5: Dördüncü Çeşme: Tefâ'ül (Birlikte ve Yapmacık)
 
 Kitap s. 150-151.
 
@@ -147,7 +147,7 @@ Kitap s. 150-151.
 1. Aşağıdakilerden hangisi tefâ'ül bâbının ism-i fâ'ili değildir? Cevap: mütekebbir (s. 148, 150-151)
 2. Tecâhül (تجاهل) kelimesinde tefâ'ül bâbı kelimeye hangi anlamı katmıştır? Cevap: yapmacıklık, bilmezlikten gelme (s. 150)
 
-### Şerit 6: Beşinci çeşme: Müfâ'ale (karşılıklı pazar)
+### Şerit 6: Beşinci Çeşme: Müfâ'ale (Karşılıklı Pazar)
 
 Kitap s. 152-153.
 

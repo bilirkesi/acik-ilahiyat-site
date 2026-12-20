@@ -3,7 +3,7 @@ type: Guide
 title: Atatürk İlkeleri ve İnkılap Tarihi çizgi roman senaryoları
 course: ataturk-ilkeleri-1
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-20T09:52:27Z }
 ---
 
 # Atatürk İlkeleri ve İnkılap Tarihi çizgi roman senaryoları
@@ -14,7 +14,7 @@ Senaryo kitapla karşılaştırıldı; her balon ve kancanın yanında kitap say
 
 Kitap s. 137-141, 154-190. Hafıza Evi: Ankara'da iki katlı eski bir konak. Odalar ünitenin sırasıdır: giriş holü (düzenli ordu), doğu penceresi (Doğu Cephesi), mutfak (Güney ve Elcezire), salon (Batı Cephesi 1921 başı), üst kat (Sakarya'dan İzmir'e). Kiler (Millî Mücadele'nin kasası: mali kaynaklar, vizelerin en sık sorduğu ekonomi konusu).
 
-### Şerit 1: Giriş holü: Kuvayı Milliye'den düzenli orduya
+### Şerit 1: Giriş Holü: Kuvayı Milliye'den Düzenli Orduya
 
 Kitap s. 155-158.
 
@@ -31,7 +31,7 @@ Kitap s. 155-158.
 2. Kuvayı Milliye fikrini ilk ortaya atan komutan kimdir? Cevap: Albay Şefik [Aker] Bey (s. 155)
 3. Başarısız Gediz Taarruzu'nun sonuçlarından biri değildir? Cevap: Başkomutanlık Kanunu'nun çıkarılması (s. 156)
 
-### Şerit 2: Doğu penceresi ve mutfak: Doğu, Güney, Elcezire
+### Şerit 2: Doğu Penceresi ve Mutfak: Doğu, Güney, Elcezire
 
 Kitap s. 159-164, 180.
 
@@ -47,7 +47,7 @@ Kitap s. 159-164, 180.
 1. TBMM Hükûmeti'nin imzaladığı ilk siyasi antlaşma hangisidir? Cevap: Gümrü Antlaşması (s. 160)
 2. Urfa'da Kuvayı Milliye teşkilatını kuran kimdir? Cevap: Yüzbaşı Ali Saip [Ursavaş] (s. 162)
 
-### Şerit 3: Salon: 1921'in ilk baharı
+### Şerit 3: Salon: 1921'in İlk Baharı
 
 Kitap s. 166-174.
 
@@ -63,7 +63,7 @@ Kitap s. 166-174.
 1. Düzenli ordunun Batı Cephesi'ndeki ilk sınavı hangisidir? Cevap: Birinci İnönü (s. 166-167)
 2. Aşağıdakilerden hangisi Mart 1921'de gerçekleşmiştir? Cevap: İstiklal Marşı'nın kabulü (s. 170)
 
-### Şerit 4: Üst kat: Sakarya'dan İzmir'e
+### Şerit 4: Üst Kat: Sakarya'dan İzmir'e
 
 Kitap s. 174-183, 187.
 
@@ -80,7 +80,7 @@ Kitap s. 174-183, 187.
 2. Başkomutanlık Kanunu hangi muharebeden sonra çıkarılmıştır? Cevap: Kütahya-Eskişehir (s. 175)
 3. Mustafa Kemal Paşa'ya Gazi unvanı ve Mareşal rütbesi hangi zaferden sonra verilmiştir? Cevap: Sakarya (s. 179)
 
-### Şerit 5: Kiler: Millî Mücadele'nin kasası (vizelerin sık sorduğu mali kaynaklar)
+### Şerit 5: Kiler: Millî Mücadele'nin Kasası (Vizelerin Sık Sorduğu Mali Kaynaklar)
 
 Kitap s. 137-141.
 
@@ -95,4 +95,98 @@ Kitap s. 137-141.
 
 1. Millî Mücadele'nin cephe masrafları artınca, ticaret amacıyla şehirlere dışarıdan getirilen mallardan alınan giriş vergisi hangisidir? Cevap: Oktura vergisi (s. 139)
 2. Aşağıdakilerden hangisi Millî Mücadele'yi maddi olarak destekleyen iç kaynaklardan biri değildir? Cevap: Hint Müslümanlarının yardımları (s. 138-141)
+
+## Ünite 6: Türkiye Cumhuriyeti'nin Kuruluş Belgesi: Lozan
+
+Kitap s. 195-211. Arşiv Konağı: Nuri Hoca'nın eski Osmanlı konağı. Masadaki terazi ünitenin kuralıdır (mavi mühür = Lozan'da karara bağlanan, turuncu kum saati = çözülemeyen ya da geçici). Duraklar ünite sırasıdır: Mudanya iskelesi (mütareke), telgrafhane (çift davet ve saltanatın kaldırılması), heyet odası (heyet, 14 madde, katılımcılar), konferans masası (birinci dönem ve kesinti), İzmir'den imza masasına (kesinti dönemi, ikinci dönem, imza), terazi (hükümler ve çözülemeyenler).
+
+### Şerit 1: Mudanya İskelesi: Silahlar Susuyor
+
+Kitap s. 195-197.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Bu terazi Lozan'ın özeti. Mavi mühürlüler Lozan'da çözülenler, turuncu kum saatliler çözülemeyen ya da geçici kalanlar. Defne: O hâlde yolculuk Lozan'dan değil, Mudanya'dan başlıyor. | Arşiv konağı = Ünite 6. Terazi: MAVİ MÜHÜR = Lozan'da çözüldü, TURUNCU KUM SAATİ = çözülemedi ya da geçici kaldı. | 195 |
+| 2 | Nuri: 3 Ekim 1922'de görüşmeler bu evde başladı. TBMM'yi Batı Cephesi Komutanı İsmet Paşa temsil etti. Defne: Yunan heyeti masaya oturmadı; gelişmeleri bir gemiden izledi. Yunanistan'ı İngiltere temsil etti. | Körfezdeki gemi = Yunan heyeti görüşmelere katılmadı, gemiden izledi; Yunanistan'ı İngiltere temsil etti. TBMM'nin temsilcisi: İsmet Paşa. | 196 |
+| 3 | Nuri: Yunan askeri Doğu Trakya'yı on beş günde boşaltacak, bölge otuz günde Türk yönetimine geçecekti. Defne: Ama barış imzalanana kadar Türk ordusu Doğu Trakya'ya geçemeyecekti; yalnız 8.000'i aşmayan jandarma gidecekti. | Üç kale = Edirne, Kırklareli, Tekirdağ. SINAVDA tuzak madde: 'Türk ordusu Doğu Trakya'dan çekilmeyecek' YANLIŞ; doğrusu barışa kadar Türk ordusu Doğu Trakya'ya GEÇEMEZ, en çok 8.000 jandarma. | 196 |
+| 4 | Defne: Mudanya ile Millî Mücadele'nin askerî safhası bitti, Mondros Mütarekesi yok sayıldı. Nuri: 15 Mayıs 1919'da İzmir'in işgaliyle başlayan Türk-Yunan çatışması da sona erdi; Edirne dâhil Doğu Trakya savaşsız kurtuldu. | Kırık mühür = MONDROS yok sayıldı (Sevr değil!). Paslı tüfek = ASKERÎ safha bitti (siyasi safha Lozan'la biter). SINAVDA tuzak: 'siyasi safha bitti, Sevr yok sayıldı'. | 197 |
+| 5 | Nuri: Mudanya ile TBMM Hükûmeti İtilaf devletlerince resmen tanındı. Defne: Demek zaferi gösteren ilk diplomatik ve siyasi belge Lozan değil, Mudanya! | İlk mavi mühür = MUDANYA: TBMM resmen tanındı; Kurtuluş Savaşı'nın zaferini gösteren İLK diplomatik ve siyasi belge. Lozan ise savaşı siyasi alanda bitirir. | 197 |
+
+1. Mudanya Mütarekesi'nin önemi ile ilgili aşağıdaki ifadelerden hangisi yanlıştır? Cevap: Millî Mücadele'nin siyasi safhası başarıyla sonuçlanmış, Sevr Antlaşması yok sayılmıştır. (s. 197)
+2. Yunan delege heyetinin görüşmelere doğrudan katılmayıp gelişmeleri bir gemiden izlediği ve Yunanistan'ı İngiltere'nin temsil ettiği antlaşma hangisidir? Cevap: Mudanya Mütarekesi (s. 196)
+
+### Şerit 2: Telgrafhane: İki Davetiye, Tek Temsilci
+
+Kitap s. 198-199.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: TBMM 20 Ekim 1922 notasıyla konferansın İzmir'de toplanmasını önerdi. Defne: İtilaf devletleri ise tarafsız İsviçre'nin Lozan şehrini ve 13 Kasım 1922'yi seçti. | Telgraf şeridi = davet süreci: TBMM'nin teklifi İZMİR, İtilafın seçimi tarafsız LOZAN (13 Kasım 1922). | 198 |
+| 2 | Defne: 28 Ekim 1922 notasıyla iki hükûmeti birden mi çağırdılar? Nuri: Evet. Ankara'yı çağırmak TBMM'nin meşruluğunu pekiştirdi; İstanbul'u da çağırmak ise TBMM'de ikilik yaratma girişimi diye görüldü. | İki zarf = 28 Ekim 1922 çift davet. Amaç: Türk milleti arasında İKİLİK yaratmak. | 198 |
+| 3 | Nuri: Türk milletinin tek temsilcisi kimdi? Meclis bu soruya kesin bir cevap vermek zorundaydı. Defne: Yani iki başlı temsil olmayacaktı. | Uzaktaki tek bina = tek temsilci TBMM. İki başlı temsil olmaz. | 198 |
+| 4 | Nuri: Dr. Rıza Nur ve 78 arkadaşının önergesiyle 1 Kasım 1922'de saltanat halifelikten ayrılıp kaldırıldı. Defne: Hem de İstanbul'un işgal edildiği 16 Mart 1920'den geçerli olarak. Davetin sonucu Cumhuriyet değil, saltanatın kaldırılmasıymış! | İkiye ayrılan belge = SALTANAT ile HİLAFET ayrıldı; saltanat kalktı (1 Kasım 1922, 16 Mart 1920'den geçerli). SINAVDA tuzak: 'Cumhuriyet'in ilanı'. | 198-199 |
+| 5 | Nuri: Tevfik Paşa 4 Kasım'da sadrazamlıktan istifa etti. Vahdettin 17 Kasım'da Malaya zırhlısıyla Malta'ya gitti. Defne: 18 Kasım 1922'de Abdülmecit Efendi'yi TBMM halife seçti. Artık Lozan'a tek heyet gidecekti. | Uzaklaşan zırhlı = Malaya (17 Kasım 1922, Malta). 4 Kasım Tevfik Paşa istifa, 18 Kasım Abdülmecit halife. SINAVDA tuzak: 'Mehmet Reşat, ABD'ye sığındı'. | 199 |
+
+1. TBMM Hükûmeti'nin, İstanbul Hükûmeti'nin Lozan Barış Konferansı'na temsilci göndermesini ve zafere ortak olmasını engellemek için yaptığı girişim hangisidir? Cevap: Saltanatın kaldırılması (s. 198-199)
+2. Saltanatın kaldırılmasından sonra TBMM tarafından halife seçilen kimdir? Cevap: Abdülmecit Efendi (s. 199)
+
+### Şerit 3: Heyet Odası: Bavuldaki On Dört Madde
+
+Kitap s. 199-201.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Yusuf Kemal Bey istifa edince Hariciye Vekili İsmet Paşa oldu ve başdelege seçildi. Yardımcıları Dr. Rıza Nur ile Hasan Saka'ydı. Defne: Rauf Bey heyette yoktu; ben o sandalyeyi boş bırakıyorum. | Üç bavul = Türk heyeti: İSMET PAŞA (başdelege), Dr. Rıza Nur, Hasan Saka. Boş sandalye = Rauf (Orbay) heyette YOK. | 199-200 |
+| 2 | Nuri: Heyete on dört maddelik bir direktif verildi; temel ilke Misak-ı Millî'ydi. Defne: Güney ve doğu sınırı, Doğu Trakya'nın batı sınırı, adalar, kapitülasyonlar, azınlıklar, Düyun-u Umumiye ve yabancı kurumlarda taviz yok. | On dört zarf = 14 maddelik direktif, esas MİSAK-I MİLLÎ. Taviz yok: sınırlar, adalar, kapitülasyonlar, azınlıklar, Düyun-u Umumiye, yabancı kurumlar. SINAVDA tuzak: 'Osmanlı Bankası', 'sınır aşan sular' listede YOK. | 200 |
+| 3 | Nuri: İki konuda kesinlikle taviz verilmeyecekti: Doğu Anadolu'da Ermenilere toprak verilmesi ve kapitülasyonlar. Defne: Gerekirse görüşmeler kesilecekti. Kapı tokmağı bu yüzden burada. | Kırmızı kurdeleli iki zarf = ASLA taviz yok: Ermenilere toprak ve KAPİTÜLASYONLAR; gerekirse görüşmeleri kes. | 200 |
+| 4 | Defne: Katılımcılar beş gruptu. Çağrı yapanlar İngiltere, Fransa, İtalya ve Japonya. Nuri: Bütün görüşmelere katılanlar Türkiye, Yunanistan, Romanya ve Yugoslavya. Köşedeki hafif sandalye ise ABD'nin: yalnızca gözlemci. | Beş grup sandalye: ÇAĞIRANLAR (İngiltere, Fransa, İtalya, Japonya), HEPSİNE KATILANLAR (Türkiye, Yunanistan, Romanya, Yugoslavya), GÖZLEMCİ ABD. | 200-201 |
+| 5 | Nuri: Boğazlar konusu için Sovyet Rusya ve Bulgaristan çağrıldı. Defne: Ticaret sözleşmelerine de Belçika ve Portekiz katıldı. | Boğaz haritalı masa = SOVYET RUSYA ve BULGARİSTAN. Ticaret defterli masa = BELÇİKA ve PORTEKİZ. | 200-201 |
+
+1. Aşağıdakilerden hangisi Lozan Konferansı'na katılacak heyete taviz verilmemesi için talimat verilen konulardan biri değildir? Cevap: Osmanlı Bankası (s. 200)
+2. Aşağıdakilerden hangisi Lozan Barış Konferansı'nda sadece ticaret sözleşmelerine katılan devletlerden biridir? Cevap: Belçika (s. 201)
+
+### Şerit 4: Konferans Masası: Mondros Değil, Mudanya
+
+Kitap s. 200-203.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Defne: Konferans 13 Kasım'da toplanacaktı; neden bir hafta gecikti? Nuri: İngiltere'de hükûmet değişti. Konferans 20 Kasım 1922'de açıldı; görüşme dili Fransızcaydı. | Bir hafta ileri çevrilmiş takvim = gecikmenin nedeni İNGİLTERE'DE HÜKÛMET DEĞİŞİKLİĞİ. Açılış 20 Kasım 1922, dil Fransızca. | 200-201 |
+| 2 | Nuri: İtilaf devletleri Mondros'u, Türkler Mudanya'yı esas almak istedi. Defne: İsmet Paşa Lord Curzon'a 'Ben buraya Mondros'tan değil, Mudanya'dan geldim' dedi. | Solgun kâğıt = MONDROS (yenilgi), parlak kâğıt = MUDANYA (zafer). Sözün sahibi İSMET PAŞA, muhatabı Lord CURZON, yeri LOZAN. | 201 |
+| 3 | Nuri: Üç komisyon kuruldu: arazi ve Boğazlar, azınlıklar ve hukuk, maliye ve iktisat. Başkanları Curzon, Garroni ve Barrère'di. Defne: Türkiye birine başkanlık etmek istedi ama Curzon engelledi. | Üç kapı = üç komisyon: ARAZİ-ASKERLİK-BOĞAZLAR (Curzon), AZINLIKLAR-HUKUK (Garroni), MALİYE-İKTİSAT (Barrère). Türkiye başkanlık alamadı. | 201-202 |
+| 4 | Defne: İngiltere ile Musul ve Boğazlar, Fransa ile borçlar ve kapitülasyonlar, İtalya ile adalar ve kabotaj tartışıldı. Nuri: Yunanistan ile de tazminat, Karaağaç sınırı ve ahali mübadelesi. Birinci dönemde sınırlar çözülemedi; ilerleme daha çok Boğazlar'daydı. | Dört yığın: İNGİLTERE = Musul + Boğazlar (kandil + maket), FRANSA = borçlar + kapitülasyonlar (kese), İTALYA = adalar + kabotaj (çapa), YUNANİSTAN = tazminat + Karaağaç + mübadele (nehir taşı). | 202 |
+| 5 | Nuri: Osmanlı borçları ve kapitülasyonlarda uzlaşılamadı. İsmet Paşa 'Memleketimi esarete mahkûm eden bir belgeye imza koyamam' dedi. Defne: Görüşmeler 4 Şubat 1923'te kesildi, 23 Nisan'a kadar. | Masaya geri bırakılan kalem = 4 ŞUBAT 1923 kesintisi. İki neden: OSMANLI BORÇLARI ve KAPİTÜLASYONLAR. | 203 |
+
+1. Lozan Barış Konferansı'nın bir hafta gecikmeli toplanmasının nedeni aşağıdakilerden hangisidir? Cevap: İngiltere'de hükûmet değişikliği yaşanması (s. 200-201)
+2. Lozan görüşmelerinin 4 Şubat-23 Nisan 1923 tarihleri arasında kesintiye uğramasına neden olan iki konu hangi seçenekte birlikte verilmiştir? Cevap: Osmanlı borçları-Kapitülasyonlar (s. 203)
+
+### Şerit 5: İzmir'den İmza Masasına
+
+Kitap s. 203-206.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Kesinti döneminde, 17 Şubat-4 Mart 1923'te İzmir'de Türkiye İktisat Kongresi toplandı. Defne: Kazım Karabekir başkanlık etti, 1.135 üye katıldı ve Misak-ı İktisadi kabul edildi. | İzmir kongre salonu = TÜRKİYE İKTİSAT KONGRESİ (17 Şubat-4 Mart 1923), başkan Kazım Karabekir, 1.135 üye, MİSAK-I İKTİSADİ. Lozan'daki ekonomik direnişin arka planı. | 204 |
+| 2 | Nuri: Lozan'ın iki dönemi arasında Meclis'te gerginlik yaşandı; 1 Nisan 1923'te TBMM seçimlerin yenilenmesine karar verdi. Defne: Barış masasına yeni bir Meclis hazırlanıyordu. | Oy sandığı + nisan çiçeği = 1 NİSAN 1923 seçimlerin yenilenmesi kararı (iki dönem arası). | 204 |
+| 3 | Nuri: TBMM'nin 8 Mart tasarısına İtilaf devletleri 28 Mart'ta olumlu yanıt verdi. İkinci dönem 23 Nisan 1923'te Uşi'de başladı. Defne: Fransa ve İtalya savaş tazminatı isteğinden vazgeçti. | Bahar dalı = II. DÖNEM 23 Nisan 1923, Uşi. Fransa ve İtalya tazminattan vazgeçti. | 205 |
+| 4 | Nuri: Yunanistan'dan tazminat istenmedi; Karaağaç savaş tazminatı sayıldı. Defne: Ankara buna karşıydı; İsmet Paşa'nın kabulü Rauf Bey hükûmetiyle ilişkiyi kopma noktasına getirdi. Görüşmeler 17 Temmuz'da bitti. | Tepsideki köy = KARAAĞAÇ, Yunanistan'dan tazminat yerine alındı. Ankara-İsmet Paşa gerginliği (Rauf Bey hükûmeti). | 205-206 |
+| 5 | Nuri: Antlaşma 24 Temmuz 1923'te Rumine Sarayı'nda imzalandı; 143 madde ve 17 ekten oluşur. Defne: Türkiye, İngiltere, Fransa, İtalya, Japonya, Yunanistan, Romanya ve Yugoslavya imzaladı. Gözlemci ABD imzalamadı. | Kırmızı kurdeleli cilt = LOZAN, 24 Temmuz 1923, Rumine Sarayı, 143 madde + 17 ek. Kalemsiz sandalye = ABD imzalamadı (gözlemci). | 206 |
+
+1. 17 Şubat 1923'te Kazım Karabekir başkanlığında İzmir'de toplanan kongrede, ekonomik bağımsızlığın önemini vurgulayan hangi belge kabul edilmiştir? Cevap: Misak-ı İktisadi (s. 204)
+2. Lozan Barış Antlaşması'nın taraflarından biri olmayan, konferansa yalnızca gözlemci sıfatıyla katılan ülke hangisidir? Cevap: ABD (s. 206)
+
+### Şerit 6: Terazi: Mavi Mühürler, Turuncu Kum Saatleri
+
+Kitap s. 207-211.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Doğu sınırı Lozan'da tartışılmadı; Moskova ve Kars antlaşmaları ile İran sınırında Kasr-ı Şirin geçerli kaldı. Defne: Batıda Edirne dâhil Doğu Trakya bizde kaldı, Meriç sınır oldu; Batı Trakya için halk oylaması isteği ise reddedildi. | Mavi kumaş = DOĞU TRAKYA ve MERİÇ sınırı. Gri toprak = BATI TRAKYA elden çıktı (halk oylaması reddedildi). Doğu sınırı değişmedi. | 207 |
+| 2 | Defne: Gökçeada, Bozcaada ve Tavşan Adaları Türkiye'ye iade edildi. Rodos, Oniki Ada ve Meis ise resmen İtalya'ya verildi. Nuri: Suriye sınırı 1921 Ankara Antlaşması'na göre çizildi. İskenderun Sancağı özel statüde kaldı; Süleyman Şah'ın Caber Kalesi'ndeki mezarı Türk toprağı sayıldı. | İki mavi ada = GÖKÇEADA ve BOZCAADA (+ Tavşan Adaları) Türkiye'ye. Ayrı tepsi = RODOS, ONİKİ ADA ve MEİS İtalya'ya. Kubbe = Süleyman Şah türbesi. Hatay özel statü. | 207-208 |
+| 3 | Nuri: Kapitülasyonlar tüm sonuçlarıyla kaldırıldı; yalnız adli danışmanlar beş yıl, gümrük tarifeleri 1929'a kadar sürdü. Kabotaj 1 Temmuz 1926'dan itibaren Türk vatandaşlarına verildi. Defne: Düyun-u Umumiye kaldırıldı, borçlar ayrılan devletlere paylaştırıldı. Azınlıklar Türk vatandaşı sayıldı, savaş tazminatı ödenmedi. | Kırık zincir = KAPİTÜLASYONLAR kaldırıldı. Yırtık senet = DÜYUN-U UMUMİYE kaldırıldı, borçlar paylaştırıldı. Dümen = KABOTAJ (1 Temmuz 1926). Hepsi mavi mühür. | 208-209 |
+| 4 | Nuri: Musul dokuz ay Türk-İngiliz görüşmesine bırakıldı; Haliç Konferansı'nda uzlaşılamadı, Milletler Cemiyeti Irak'tan yana karar verdi, 1926 Ankara Antlaşması'yla Irak'a bırakıldı. Defne: Boğazlar Türk başkanlı uluslararası bir komisyona, iki yakası 15'er km silahsız kaldı; tam egemenlik ancak 1936 Montrö ile. Mübadelede de 'établi' anlaşmazlığı çıktı. | Turuncu kefe: KANDİL = MUSUL (çözülemedi: Haliç Konferansı 19 Mayıs-5 Haziran 1924, Milletler Cemiyeti, 1926 Ankara Antlaşması). BOĞAZ = komisyon + 15 km, MONTRÖ 1936. İki ev = MÜBADELE (établi). Fransa ile BORÇ ödemesi de bekledi. | 208-210 |
+| 5 | Nuri: Lozan ile I. Dünya Savaşı resmen bitti, Sevr tarihe gömüldü. Türkiye barışı görüşmeyle sağlayan tek mağlup devlet oldu; askerî alanda Mudanya, siyasi alanda Lozan. Defne: 6 Ekim 1923'te Türk askeri İstanbul'a girdi. Atatürk Lozan'ı 'büyük bir suikastın çöküşünü anlatan bir belge' diye niteledi. | İstanbul silueti = 6 EKİM 1923 Türk askeri İstanbul'da. Savaşı ASKERÎ alanda MUDANYA, SİYASİ alanda LOZAN bitirdi. 'Büyük bir suikastın çöküşü' = Atatürk'ün Lozan nitelemesi. | 210-211 |
+
+1. Aşağıdakilerden hangisi Lozan Barış Antlaşması'nda çözüme kavuşturulamayan konulardan biridir? Cevap: Musul (s. 209)
+2. Lozan'da çözülemeyen Musul meselesi için Türk ve İngiliz heyetleri arasında 19 Mayıs-5 Haziran 1924 tarihlerinde yapılan görüşme hangisidir? Cevap: Haliç Konferansı (s. 209-210)
 

@@ -5,7 +5,7 @@ description: Bu bölüm, göçebe ve yarı göçebe Türk topluluklarının önc
 course: islam-mezhepleri-tarihi
 chapter: 8
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T18:22:38Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-20T09:52:27Z }
 notebook: "https://notebooklm.google.com/notebook/ad4a99c9-cc96-4f29-92f5-ca8638bc42c2"
 ---
 
@@ -172,7 +172,7 @@ larından bahsetmek bir takım güçlükler içermektedir. Burada ilgili kaynakl
 - **2025-2026 final · Soru 12**: Aşağıdakilerden hangisi günümüz Alevi-Bektaşiliğine etki eden tasavvufi hareketlerden biri değildir?
 - **2025-2026 final · Soru 13**: Aşağıdakilerden hangisi Alevi-Bektaşi geleneğinde Abdalan-ı Rum olarak bilinen sûfîlerden biridir?
 - **2025-2026 final · Soru 14**: Alevîlik ve Bektaşîlik geleneğinde “düşkünlük erkânı” hangi amaçla uygulanır?
-- **2024-2025 final · Soru 12**: Dönem Sonu Sınavı Safeviyye tarikatına aynı zamanda Kızılbaş isminin verilmesinin sebebi aşağıdakilerden hangisidir?
+- **2024-2025 final · Soru 12**: Safeviyye tarikatına aynı zamanda Kızılbaş isminin verilmesinin sebebi aşağıdakilerden hangisidir?
 - **2024-2025 final · Soru 13**: Aleviliğe göre ''insan-ı kamil'' olmak için yapılması gereken aşağıdakilerden hangisidir?
 - **2024-2025 final · Soru 14**: Alevîlik’te ve Bektaşîlik’te Hakk'a yürüyen bir kimse için “helallık alma” temelli yapılan erkana ne ad verilir?
 - **2024-2025 final · Soru 15**: Ahmedîlerin Lahor ve Kadıyân şeklinde ikiye ayrılmasının temel sebebi aşağıdakilerden hangisidir?

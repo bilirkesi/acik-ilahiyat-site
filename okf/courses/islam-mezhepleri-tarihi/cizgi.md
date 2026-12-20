@@ -3,7 +3,7 @@ type: Guide
 title: İslam Mezhepleri Tarihi çizgi roman senaryoları
 course: islam-mezhepleri-tarihi
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T14:41:19Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-20T09:52:27Z }
 ---
 
 # İslam Mezhepleri Tarihi çizgi roman senaryoları
@@ -14,7 +14,7 @@ Senaryo kitapla karşılaştırıldı; her balon ve kancanın yanında kitap say
 
 Kitap s. 36-55. Dört Eyvanlı Medrese: Selçuklu usulü, ortası açık avlulu bir medrese. Avlu meselenin doğduğu yer (tahkimin kırık terazisi, Harici fırkalarının çınarı); dört eyvan dört ilk mezhep: Doğu = Hariciler (kapıdan çıkan izler), Batı = Mürcie (mühürlü sandık), Kuzey = Kaderiyye (Karagöz perdesi), Güney = Mu'tezile (beş kandil). Yeni teknikler: kelime kökü kancası (hurûc = çıkmak, ircâ' = ertelemek, i'tizâl = ayrılmak), karşıtlık üçlüsü (büyük günah: küfür / ertele / arada), kısaltma (MA-MU-HA-VE adları, TAV-ME beş esası, Mihne'nin üç kilidi) ve 'boş yer' kancası (altıncı kandil yok: İmamet beş esastan değil).
 
-### Şerit 1: Avlu ve Doğu Eyvanı: Hariciler kapıdan çıkıyor
+### Şerit 1: Avlu ve Doğu Eyvanı: Hariciler Kapıdan Çıkıyor
 
 Kitap s. 36-41.
 
@@ -29,7 +29,7 @@ Kitap s. 36-41.
 1. Sıffîn Savaşı'ndaki tahkim olayından sonra Hz. Ali'nin ordusundan ayrılarak ortaya çıkan fırka hangisidir? Cevap: Hariciler (s. 38)
 2. Sıffîn'deki tahkimde Hz. Ali tarafının (Iraklıların) hakemi kimdir? Cevap: Ebû Mûsâ el-Eş'arî (s. 38)
 
-### Şerit 2: Avludaki çınar: Harici fırkaları ve İbâdiyye
+### Şerit 2: Avludaki Çınar: Harici Fırkaları ve İbâdiyye
 
 Kitap s. 41-43.
 
@@ -44,7 +44,7 @@ Kitap s. 41-43.
 1. Varlığını günümüze kadar sürdürebilen tek Harici fırkası hangisidir? Cevap: İbâdiyye (s. 41-42)
 2. Aşağıdakilerden hangisi temel Harici fırkalarından biri değildir? Cevap: Harûriyye (s. 37, 41)
 
-### Şerit 3: Batı Eyvanı: Mürcie hükmü erteliyor
+### Şerit 3: Batı Eyvanı: Mürcie Hükmü Erteliyor
 
 Kitap s. 43-46.
 
@@ -59,7 +59,7 @@ Kitap s. 43-46.
 1. 'Tâatın kâfire faydası olmadığı gibi günahın da imana zararı yoktur' ilkesi hangi mezhebe aittir? Cevap: Mürcie (s. 45)
 2. Mürcie hakkında aşağıdakilerden hangisi doğrudur? Cevap: Kuşatıcı tavrıyla Türklerin İslamlaşmasında olumlu etkisi olmuştur. (s. 45, 53)
 
-### Şerit 4: Kuzey Eyvanı: Kaderiyye ipleri kesiyor
+### Şerit 4: Kuzey Eyvanı: Kaderiyye İpleri Kesiyor
 
 Kitap s. 46-47.
 
@@ -73,7 +73,7 @@ Kitap s. 46-47.
 1. Emevîlerin zulmün sorumluluğunu Allah'a yükleyen cebrî ideolojisine tepki olarak ortaya çıkan ve kulun fiillerinde hür olduğunu savunan fırka hangisidir? Cevap: Kaderiyye (s. 47)
 2. Kader konusunu ilk gündeme getiren ve Haccâc tarafından öldürülen kişi kimdir? Cevap: Ma'bed el-Cühenî (s. 46)
 
-### Şerit 5: Güney Eyvanı: Mu'tezile ve beş kandil
+### Şerit 5: Güney Eyvanı: Mu'tezile ve Beş Kandil
 
 Kitap s. 47-53.
 
@@ -88,11 +88,11 @@ Kitap s. 47-53.
 1. Aşağıdakilerden hangisi Mu'tezile'nin beş esasından (usûl-i hamse) biri değildir? Cevap: İmamet (s. 51)
 2. Me'mûn, Mu'tasım ve Vâsık dönemlerinde Kur'an'ın mahlûk olduğu görüşünü kabul ettirmek için kadı ve âlimlere uygulanan baskıya ne ad verilir? Cevap: Mihne (s. 49)
 
-## Ünite 5: Şiîlik I: Üç Kapılı Kervansaray (Şîa'nın doğuşu, Zeydiyye, İsmâiliyye)
+## Ünite 5: Şiîlik I: Üç Kapılı Kervansaray (Şîa'nın Doğuşu, Zeydiyye, İsmâiliyye)
 
 Kitap s. 79-101. Üç Kapılı Kervansaray: Selçuklu usulü taç kapılı bir bozkır kervansarayı. Taç kapı = Şîa'nın adı ve imâmet (tek büyük kandil, beş parmaklı tokmak); avlu = doğuş (beş taş, mühürsüz rulo, ucu bulunmayan yumak, Kerbela minyatürü, Radvâ dağındaki kandil); mahzen = ğulâtın yedi eğri aynası (HU-TE-HU-BE-RE-TE-İ) ve kökeni hakkındaki üç kutu; Yemen kapısı = Zeydiyye (kılıç, kahve, efdal-mefdûl fincanları, dört yanan kandil, ardına kadar açık kapı, boş ismet sandığı); perdeli kapı = İsmâiliyye (TA-BA-ME-SE levhaları, setr perdesi, ikiye bölünen nar, Alamut kalesi, çift dipli sandık, yedi basamak); kilitli on iki kemerli kapı = İmâmiyye (Ünite 6). Ünite 3'ün beş kandiline geri bağlanır: Zeydiyye beşinden dördünü yakar.
 
-### Şerit 1: Taç Kapı: Şîa ne demek, onu ayıran ne?
+### Şerit 1: Taç Kapı: Şîa Ne Demek, Onu Ayıran Ne?
 
 Kitap s. 79-81.
 
@@ -107,7 +107,7 @@ Kitap s. 79-81.
 1. Şîa'yı diğer İslamî fırkalardan ayıran en önemli itikat esası aşağıdakilerden hangisidir? Cevap: İmâmet (s. 81)
 2. Şîa kökenli bütün mezheplerin paylaştığı ortak itikat aşağıdakilerden hangisidir? Cevap: Hz. Muhammed'in dinî ve dünyevî işlerdeki halefi Hz. Ali'dir. (s. 81)
 
-### Şerit 2: Avlu: Kerbela'dan Keysâniyye'ye, Şîa nasıl doğdu?
+### Şerit 2: Avlu: Kerbela'dan Keysâniyye'ye, Şîa Nasıl Doğdu?
 
 Kitap s. 82-85.
 
@@ -123,7 +123,7 @@ Kitap s. 82-85.
 2. Aşağıdakilerden hangisi Şiîliğin ortaya çıkışı ve teşekkülüyle doğrudan ilişkili değildir? Cevap: Ezrakiyye fırkası (s. 84)
 3. Şîa'da gaybet fikrini savunan ilk fırka aşağıdakilerden hangisidir? Cevap: Keysâniyye (s. 85)
 
-### Şerit 3: Mahzen: Ğulât fikirleri ve Şîa'nın kökeni
+### Şerit 3: Mahzen: Ğulât Fikirleri ve Şîa'nın Kökeni
 
 Kitap s. 85-87.
 
@@ -138,7 +138,7 @@ Kitap s. 85-87.
 1. Şiî itikadında 'Allah bir şeyin iyi yahut kötü olarak ortaya çıkacağını bildirmişken aksinin zuhur etmesi' inancına ne ad verilir? Cevap: Bedâ (s. 85)
 2. Aşırı Şiî fırkalarca ileri sürülen ve ilâhî ruhun Hz. Peygamber'e, sonra Ali ve evlatlarına intikal ettiği düşüncesini ifade eden kavram hangisidir? Cevap: Hulûl (s. 85)
 
-### Şerit 4: Yemen Kapısı I: Zeyd b. Ali ve kılıçlı imam
+### Şerit 4: Yemen Kapısı I: Zeyd b. Ali ve Kılıçlı İmam
 
 Kitap s. 85-90.
 
@@ -153,7 +153,7 @@ Kitap s. 85-90.
 1. Aşağıdakilerden hangisi Şîa'nın günümüze kadar yaşamış büyük kollarından biridir? Cevap: Zeydiyye (s. 86)
 2. Günümüzde Zeydiyye mensuplarına ev sahipliği yapan ve resmî mezhebi Zeydîlik olan ülke hangisidir? Cevap: Yemen (s. 90)
 
-### Şerit 5: Yemen Kapısı II: Zeydiyye'nin dört kandili ve imamı
+### Şerit 5: Yemen Kapısı II: Zeydiyye'nin Dört Kandili ve İmamı
 
 Kitap s. 90-92.
 
@@ -168,7 +168,7 @@ Kitap s. 90-92.
 1. Aşağıdakilerden hangisi Zeydiyye'nin beş esasından biri değildir? Cevap: el-Menzile beyne'l-menzileteyn (s. 90)
 2. Zeydiyye'nin imamet anlayışıyla ilgili aşağıdakilerden hangisi doğrudur? Cevap: Gâib imam fikri geçerli değildir; imam imametini açıkça ilan eder. (s. 92)
 
-### Şerit 6: Perdeli Kapı I: İsmâiliyye'nin gizli imamları ve kaleleri
+### Şerit 6: Perdeli Kapı I: İsmâiliyye'nin Gizli İmamları ve Kaleleri
 
 Kitap s. 93-96.
 
@@ -184,7 +184,7 @@ Kitap s. 93-96.
 2. Aşağıdakilerden hangisi İmâmiyye Şîasına göre kabul edilen on iki imamdan biri değildir? Cevap: İsmail b. Cafer es-Sâdık (s. 93)
 3. Fâtımî halifesi Hâkim döneminde onun ilah olduğunu ileri süren aşırı fırka aşağıdakilerden hangisidir? Cevap: Dürzîlik (s. 95)
 
-### Şerit 7: Perdeli Kapı II: Zâhir, bâtın ve yedi devir
+### Şerit 7: Perdeli Kapı II: Zâhir, Bâtın ve Yedi Devir
 
 Kitap s. 96-98.
 

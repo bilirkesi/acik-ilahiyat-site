@@ -5,7 +5,7 @@ description: "Bu bölüm, 19. ve 20. yüzyılda sömürgecilik ve gerileme karş
 course: islam-mezhepleri-tarihi
 chapter: 10
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T18:22:38Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-20T09:52:27Z }
 notebook: "https://notebooklm.google.com/notebook/ad4a99c9-cc96-4f29-92f5-ca8638bc42c2"
 ---
 
@@ -170,7 +170,7 @@ lar. Ayrıca gelenek içinde bazı mertebeler oluşmuştur ve bu hiyerarşiye sa
 beklenir. Yapılanmada erkek egemen bir çalışma sistemi mevcuttur. Meseleler karşısında…
 
 ### İlgili çıkmış final soruları
-- **2025-2026 final · Soru 1**: Yayınlanmış eski sınav soruları http://eogrenme.anadolu.edu.tr adresinde yer alan deneme sınavı hizmetinde öğrencilerimize sunulmaktadır. D
+- **2025-2026 final · Soru 1**: Aşağıdakilerden hangisi İslam Mezhepleri Tarihi disiplininin ele aldığı başlıca konulardan biri değildir?
 - **2025-2026 final · Soru 3**: Aşağıdakilerden hangisi İslam Mezhepleri Tarihi disiplininin ele aldığı başlıca konulardan biri değildir?
 
 # Kaynaklar
