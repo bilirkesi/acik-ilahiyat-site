@@ -1074,6 +1074,18 @@
      }
     ]
    },
+   "kural": {
+    "metin": "Cümle Kalesi'nin duvarında iki şey vardır. Mavi taşlar cümlenin ögeleridir; yükü onlar taşır ve öge dizilişinde sayılırlar. Araya sokulan amber şeritler öge değildir; çıkarsan duvar yine ayakta kalır. Sınavda önce şeritleri ayıkla, sonra taşları say.",
+    "a": {
+     "etiket": "Mavi taş · öge sayılır",
+     "anlam": "yüklem; özne; nesne; yer tamlayıcısı; zarf tümleci"
+    },
+    "b": {
+     "etiket": "Amber şerit · öge sayılmaz",
+     "anlam": "hitap; ünlem; ünlem öbeği; bağlama öbeği; arasöz; açıklama cümlesi"
+    },
+    "sayfa": "132-142"
+   },
    "tuzaklar": [
     {
      "kelime": "yani",
@@ -1130,6 +1142,49 @@
      "sinav": "2022-2023 güz finali"
     }
    ],
+   "ozet": {
+    "baslik": "Cümle Kalesi tek bakışta",
+    "sutunlar": [
+     "Konu",
+     "Mavi taş: öge",
+     "Amber şerit: öge değil"
+    ],
+    "satirlar": [
+     [
+      "Temel ögeler",
+      "yüklem; özne",
+      "—"
+     ],
+     [
+      "Tamamlayıcı ögeler",
+      "nesne; yer tamlayıcısı; zarf tümleci",
+      "—"
+     ],
+     [
+      "Cümle dışı ögeler",
+      "—",
+      "hitap; ünlem; ünlem öbeği; bağlama öbeği"
+     ],
+     [
+      "Araya girenler",
+      "—",
+      "arasöz; açıklama cümlesi"
+     ],
+     [
+      "Gizli özne",
+      "yükleme kişi ekinden anlaşılır",
+      "öge dizilişine yazılmaz"
+     ],
+     [
+      "Öge dizilişi",
+      "Özne + Nesne/Tümleç + Yüklem",
+      "dizilişte sayılmaz"
+     ]
+    ],
+    "a": 1,
+    "b": 2,
+    "sayfa": "132-142, 147"
+   },
    "seritler": [
     {
      "id": 1,
