@@ -98,6 +98,69 @@ class TestEveryCourseCizgi(unittest.TestCase):
                             self.assertRegex(q["sayfa"], r"\d")
 
 
+class TestCizgiStyleRules(unittest.TestCase):
+    """content_check.style_cizgi: SKILL.md adım 4'teki yazım kuralları her derste ve yeni ünitede otomatik denetlenir."""
+
+    def setUp(self) -> None:
+        self.d = json.loads((ROOT / "data" / "turk-dili-1" / "cizgi.json").read_text(encoding="utf-8"))
+        self.u = self.d["uniteler"][0]
+
+    def errs(self) -> list[str]:
+        return content_check.style_cizgi("cizgi.json", self.d)
+
+    def test_every_course_follows_the_rules(self) -> None:
+        for f in ALL:
+            with self.subTest(slug=f.parent.name):
+                self.assertEqual(content_check.style_cizgi(f.name, json.loads(f.read_text(encoding="utf-8"))), [])
+
+    def test_title_case(self) -> None:
+        bad = content_check.cz_title_errors
+        for ok in ("İmam Ortada mı", "Çözülemeyen ya da Geçici", "Ya İstiklal Ya Ölüm", "Zeyd b. Ali ve Kılıçlı İmam",
+                   "Esre (i) · Mavi Su", "Mu'tezile ve Beş Kandil", "Ve Sonra: Ve Gelir", "el-Menzile Kapısı",
+                   "Sakarya'dan İzmir'e", "1921'in İlk Baharı", "Şîa Ne Demek, Onu Ayıran Ne?"):
+            self.assertEqual(bad(ok), [], ok)
+        self.assertEqual(bad("Ünlü Ve Ünsüz"), ["Ve"])
+        self.assertEqual(bad("Doğru Mu Yanlış Mı"), ["Mu", "Mı"])
+        self.assertEqual(bad("Çözülemeyen Ya Da Geçici"), ["Ya", "Da"])
+        self.assertEqual(bad("Zeyd B. Ali"), ["B."])
+        self.assertEqual(bad("Ünlü düşmesi"), ["düşmesi"])
+
+    def test_title_fields_are_checked(self) -> None:
+        self.u["seritler"][0]["baslik"] = "Konak kapısı"
+        self.u["kural"]["a"]["etiket"] = "Dar Geçit · ünlü Olayı"
+        self.u["ozet"]["sutunlar"][0] = "Durak Ve Yer"
+        self.u["ozet"]["satirlar"][1][0] = "Uyum sokağı"
+        e = self.errs()
+        for what in ("şerit 1 başlığı", "kural a etiketi", "özet sütunu", "özet satır başlığı"):
+            self.assertTrue(any(what in x for x in e), (what, e))
+
+    def test_every_item_has_a_page_inside_the_unit(self) -> None:
+        del self.u["ozet"]["sayfa"]
+        self.u["tuzaklar"][0]["sayfa"] = "200"
+        self.u["seritler"][1]["sorular"][0]["sayfa"] = "65-66"
+        e = self.errs()
+        self.assertTrue(any("özet: kitap sayfası yok" in x for x in e), e)
+        self.assertTrue(any("tuzak 1: s. 200 ünite aralığının" in x for x in e), e)
+        self.assertTrue(any("şerit 2 soru 1: s. 65-66" in x for x in e), e)
+
+    def test_trap_points_at_a_panel_on_its_page(self) -> None:
+        t = self.u["tuzaklar"][0]
+        t["serit"], t["panel"] = 1, 1  # şerit 1 panel 1 ünlüler sayfasında, tuzak s. 80'de
+        self.assertTrue(any("tuzak 1 'Okuyorum'" in x and "örtüşmüyor" in x for x in self.errs()))
+        t["panel"] = 99
+        self.assertTrue(any("tuzak 1: şerit 1 panel 99 yok" in x
+                            for x in content_check.semantic_cizgi(ROOT, "cizgi.json", self.d)))
+
+    def test_summary_cells_are_short_terms_without_slash(self) -> None:
+        o = self.u["ozet"]
+        o["satirlar"][0][o["a"]] = "kalın/ince; düz-yuvarlak"
+        o["satirlar"][1][o["b"]] = "ünsüz uyumu; sert ünsüzden sonra gelen ek de sertleşir"
+        e = self.errs()
+        self.assertTrue(any("hücresinde '/'" in x for x in e), e)
+        self.assertTrue(any("uzun terim (7 sözcük)" in x for x in e), e)
+        self.assertEqual(content_check.CZ_TERM_WORDS, 5)
+
+
 class TestCizgiBundle(unittest.TestCase):
     def test_player_prefers_recording_then_device_voice(self) -> None:
         i = APP.index("function bindCizgi")
