@@ -583,6 +583,120 @@
    "baslik": "Beş Çeşmeli Su Yolu: Mezîdünfih Masdarlar (I)",
    "sayfalar": "141-153",
    "hafizaEvi": "Beş Çeşmeli Su Yolu: tepede bir maksem (su taksim binası) ve yalın kaynak havuzu (mücerred masdar). Havuzdan beş kanal, her kanalın ağzında bir kapı (bâb) ve sonunda bir çeşme var; su kapıdan geçince harf ve anlam kazanır. Sıra kitabın sırasıdır: önünde ve ortasında sütun olan çeşme (if'âl: hemze + elif, geçişli), sıbyan mektebinin uzun lüleli çeşmesi (tef'îl: te + uzun î, öğreten), ikiz lüleli ayna yalaklı çeşme (tefa''ül: şedde, dönüşlü), karşılıklı iki lüleli çeşme (tefâ'ül: te + elif, işteş ve yapmacık), çarşı meydanındaki şadırvan (müfâ'ale: mim + elif + e, karşılıklı). Her çeşmede fâ'il esreli (i), mef'ûl üstünlüdür (a).",
+   "kural": {
+    "metin": "Her çeşmenin iki lülesi var. Üstteki mavi su esreli (i) akar: ism-i fâ'il, yani işi yapan. Alttaki altın su üstünlü (a) akar: ism-i mef'ûl, yani işin yapıldığı. Önce kapıyı (bâbı) tanı, sonra ikinci aslî harfin harekesine bak.",
+    "a": {
+     "etiket": "Esre (i) · mavi su",
+     "anlam": "İsm-i fâ'il, yapan: mükrim, müderris, mütekebbir, mütekâmil, muhâfız"
+    },
+    "b": {
+     "etiket": "Üstün (a) · altın su",
+     "anlam": "İsm-i mef'ûl, yapılan: münker, mükerrem, müteşebbes, mütedâvel, muhâtab"
+    },
+    "sayfa": "141-153"
+   },
+   "tuzaklar": [
+    {
+     "kelime": "mürekkeb",
+     "soru": "If'âl bâbının ism-i mef'ûlü mü?",
+     "cevap": "Hayır. Terkîb'den gelir; şedde + üstün: tef'îl bâbının ism-i mef'ûlü (mufa''al).",
+     "serit": 3,
+     "panel": 5,
+     "sayfa": "146",
+     "sinav": "2022-2023 yaz okulu"
+    },
+    {
+     "kelime": "mütekebbir",
+     "soru": "Tefâ'ül bâbının ism-i fâ'ili mi?",
+     "cevap": "Hayır. Elifsiz ve şeddeli: tekebbür → mütekebbir, tefa''ül bâbının ism-i fâ'ili.",
+     "serit": 4,
+     "panel": 4,
+     "sayfa": "148",
+     "sinav": "2020-2021 yaz okulu"
+    },
+    {
+     "kelime": "tahammül",
+     "soru": "İşteşlik anlamı var mı?",
+     "cevap": "Yok. Tefa''ül bâbındadır ve dönüşlüdür: tahmîl 'yüklemek' → tahammül 'yüklenmek'. İşteşlik tefâ'ül ve müfâ'alenin işidir.",
+     "serit": 4,
+     "panel": 2,
+     "sayfa": "148",
+     "sinav": "2020-2021 yaz okulu"
+    },
+    {
+     "kelime": "müderris / müderres",
+     "soru": "Tedrîs'in ism-i fâ'ili hangisi?",
+     "cevap": "Müderris (esre, ders veren). Müderres üstünlüdür, ism-i mef'ûldür.",
+     "serit": 3,
+     "panel": 4,
+     "sayfa": "146",
+     "sinav": "2024-2025 güz finali"
+    },
+    {
+     "kelime": "mütedâvel / mütedâvil",
+     "soru": "Tedâvül'ün ism-i mef'ûlü hangisi?",
+     "cevap": "Mütedâvel (üstün, elden ele dolaşan). Esreli mütedâvil fâ'il olurdu.",
+     "serit": 5,
+     "panel": 5,
+     "sayfa": "151"
+    }
+   ],
+   "ozet": {
+    "baslik": "Beş çeşme tek bakışta",
+    "sutunlar": [
+     "Çeşme (bâb)",
+     "Kalıp",
+     "Katılan anlam",
+     "Masdar örneği",
+     "İsm-i fâ'il (esre)",
+     "İsm-i mef'ûl (üstün)"
+    ],
+    "satirlar": [
+     [
+      "İf'âl",
+      "başa hemze, ikinci harften sonra elif",
+      "geçişli yapar; geçişliyi artırır",
+      "hurûc → ihrâc",
+      "mükrim",
+      "münker"
+     ],
+     [
+      "Tef'îl",
+      "başa te, ikinci harften sonra uzun î",
+      "geçişli yapar; saymak; sayıya geçişlilik",
+      "tedrîs, tekrîm",
+      "müderris",
+      "mükerrem, mürekkeb"
+     ],
+     [
+      "Tefa''ül",
+      "başa te, ikinci harf şeddeli",
+      "dönüşlülük; yapmacıklık",
+      "tahmîl → tahammül",
+      "mütekebbir",
+      "müteşebbes"
+     ],
+     [
+      "Tefâ'ül",
+      "başa te, ilk harften sonra elif",
+      "işteşlik; yapmacıklık; derece derece",
+      "te'âvün, tecâhül",
+      "mütekâmil",
+      "mütedâvel"
+     ],
+     [
+      "Müfâ'ale",
+      "başa mim, ilk harften sonra elif, sonda e/et",
+      "işteşlik (karşılıklı)",
+      "harb → muhârebe",
+      "muhâfız",
+      "muhâtab"
+     ]
+    ],
+    "a": 4,
+    "b": 5,
+    "sayfa": "141-153"
+   },
    "harita": {
     "gorsel": "assets/osmanlica-1/cizgi/u8-harita.webp",
     "duraklar": [
