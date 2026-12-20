@@ -50,7 +50,7 @@
    "seritler": [
     {
      "id": 1,
-     "baslik": "Avlu ve Doğu Eyvanı: Hariciler kapıdan çıkıyor",
+     "baslik": "Avlu ve Doğu Eyvanı: Hariciler Kapıdan Çıkıyor",
      "sayfalar": "36-41",
      "paneller": [
       {
@@ -233,7 +233,7 @@
     },
     {
      "id": 2,
-     "baslik": "Avludaki çınar: Harici fırkaları ve İbâdiyye",
+     "baslik": "Avludaki Çınar: Harici Fırkaları ve İbâdiyye",
      "sayfalar": "41-43",
      "paneller": [
       {
@@ -363,7 +363,7 @@
     },
     {
      "id": 3,
-     "baslik": "Batı Eyvanı: Mürcie hükmü erteliyor",
+     "baslik": "Batı Eyvanı: Mürcie Hükmü Erteliyor",
      "sayfalar": "43-46",
      "paneller": [
       {
@@ -532,7 +532,7 @@
     },
     {
      "id": 4,
-     "baslik": "Kuzey Eyvanı: Kaderiyye ipleri kesiyor",
+     "baslik": "Kuzey Eyvanı: Kaderiyye İpleri Kesiyor",
      "sayfalar": "46-47",
      "paneller": [
       {
@@ -645,7 +645,7 @@
     },
     {
      "id": 5,
-     "baslik": "Güney Eyvanı: Mu'tezile ve beş kandil",
+     "baslik": "Güney Eyvanı: Mu'tezile ve Beş Kandil",
      "sayfalar": "47-53",
      "paneller": [
       {
@@ -820,7 +820,7 @@
   },
   {
    "unite": 5,
-   "baslik": "Şiîlik I: Üç Kapılı Kervansaray (Şîa'nın doğuşu, Zeydiyye, İsmâiliyye)",
+   "baslik": "Şiîlik I: Üç Kapılı Kervansaray (Şîa'nın Doğuşu, Zeydiyye, İsmâiliyye)",
    "sayfalar": "79-101",
    "hafizaEvi": "Üç Kapılı Kervansaray: Selçuklu usulü taç kapılı bir bozkır kervansarayı. Taç kapı = Şîa'nın adı ve imâmet (tek büyük kandil, beş parmaklı tokmak); avlu = doğuş (beş taş, mühürsüz rulo, ucu bulunmayan yumak, Kerbela minyatürü, Radvâ dağındaki kandil); mahzen = ğulâtın yedi eğri aynası (HU-TE-HU-BE-RE-TE-İ) ve kökeni hakkındaki üç kutu; Yemen kapısı = Zeydiyye (kılıç, kahve, efdal-mefdûl fincanları, dört yanan kandil, ardına kadar açık kapı, boş ismet sandığı); perdeli kapı = İsmâiliyye (TA-BA-ME-SE levhaları, setr perdesi, ikiye bölünen nar, Alamut kalesi, çift dipli sandık, yedi basamak); kilitli on iki kemerli kapı = İmâmiyye (Ünite 6). Ünite 3'ün beş kandiline geri bağlanır: Zeydiyye beşinden dördünü yakar.",
    "kural": {
@@ -983,7 +983,7 @@
    "seritler": [
     {
      "id": 1,
-     "baslik": "Taç Kapı: Şîa ne demek, onu ayıran ne?",
+     "baslik": "Taç Kapı: Şîa Ne Demek, Onu Ayıran Ne?",
      "sayfalar": "79-81",
      "paneller": [
       {
@@ -1129,7 +1129,7 @@
     },
     {
      "id": 2,
-     "baslik": "Avlu: Kerbela'dan Keysâniyye'ye, Şîa nasıl doğdu?",
+     "baslik": "Avlu: Kerbela'dan Keysâniyye'ye, Şîa Nasıl Doğdu?",
      "sayfalar": "82-85",
      "paneller": [
       {
@@ -1300,7 +1300,7 @@
     },
     {
      "id": 3,
-     "baslik": "Mahzen: Ğulât fikirleri ve Şîa'nın kökeni",
+     "baslik": "Mahzen: Ğulât Fikirleri ve Şîa'nın Kökeni",
      "sayfalar": "85-87",
      "paneller": [
       {
@@ -1441,7 +1441,7 @@
     },
     {
      "id": 4,
-     "baslik": "Yemen Kapısı I: Zeyd b. Ali ve kılıçlı imam",
+     "baslik": "Yemen Kapısı I: Zeyd b. Ali ve Kılıçlı İmam",
      "sayfalar": "85-90",
      "paneller": [
       {
@@ -1582,7 +1582,7 @@
     },
     {
      "id": 5,
-     "baslik": "Yemen Kapısı II: Zeydiyye'nin dört kandili ve imamı",
+     "baslik": "Yemen Kapısı II: Zeydiyye'nin Dört Kandili ve İmamı",
      "sayfalar": "90-92",
      "paneller": [
       {
@@ -1728,7 +1728,7 @@
     },
     {
      "id": 6,
-     "baslik": "Perdeli Kapı I: İsmâiliyye'nin gizli imamları ve kaleleri",
+     "baslik": "Perdeli Kapı I: İsmâiliyye'nin Gizli İmamları ve Kaleleri",
      "sayfalar": "93-96",
      "paneller": [
       {
@@ -1889,7 +1889,7 @@
     },
     {
      "id": 7,
-     "baslik": "Perdeli Kapı II: Zâhir, bâtın ve yedi devir",
+     "baslik": "Perdeli Kapı II: Zâhir, Bâtın ve Yedi Devir",
      "sayfalar": "96-98",
      "paneller": [
       {
