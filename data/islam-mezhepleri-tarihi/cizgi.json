@@ -17,6 +17,131 @@
    "baslik": "İlk Mezhepler: Hariciler, Mürcie, Kaderiyye, Mu'tezile",
    "sayfalar": "36-55",
    "hafizaEvi": "Dört Eyvanlı Medrese: Selçuklu usulü, ortası açık avlulu bir medrese. Avlu meselenin doğduğu yer (tahkimin kırık terazisi, Harici fırkalarının çınarı); dört eyvan dört ilk mezhep: Doğu = Hariciler (kapıdan çıkan izler), Batı = Mürcie (mühürlü sandık), Kuzey = Kaderiyye (Karagöz perdesi), Güney = Mu'tezile (beş kandil). Yeni teknikler: kelime kökü kancası (hurûc = çıkmak, ircâ' = ertelemek, i'tizâl = ayrılmak), karşıtlık üçlüsü (büyük günah: küfür / ertele / arada), kısaltma (MA-MU-HA-VE adları, TAV-ME beş esası, Mihne'nin üç kilidi) ve 'boş yer' kancası (altıncı kandil yok: İmamet beş esastan değil).",
+   "kural": {
+    "metin": "Avludaki soru şudur: büyük günah işleyen kimdir? Doğu eyvanındaki çatlak testi Haricilerdir: büyük günah küfürdür, onlar kapıdan çıkar (hurûc). Batı eyvanındaki mühürlü sandık Mürcie'dir: hüküm ahirete, Allah'a ertelenir (ircâ'). Güneydeki eşik minderi Mu'tezile ikisinin arasıdır (fâsık); kuzeydeki kesik ip Kaderiyye, kulun fiilinde hür olduğunu söyler.",
+    "a": {
+     "etiket": "Çatlak Testi · Hariciler",
+     "anlam": "büyük günah = küfür; hurûc (çıkmak); tahkimden sonra; sert bedevi mizacı; bugün yalnız İbâdiyye"
+    },
+    "b": {
+     "etiket": "Mühürlü Sandık · Mürcie",
+     "anlam": "ircâ' (erteleme); hüküm Allah'a; tâatın kâfire faydası, günahın imana zararı yok; kuşatıcı; Horasan ve Mâverâünnehir"
+    },
+    "sayfa": "38-52"
+   },
+   "tuzaklar": [
+    {
+     "kelime": "Bahailik",
+     "soru": "Bahailik ilk dönem mezheplerinden mi?",
+     "cevap": "Hayır. İlk mezhepler dört eyvandadır: Hariciler, Mürcie, Kaderiyye, Mu'tezile. Bahailik ve Kâdıyânîlik bu medresede yoktur.",
+     "serit": 1,
+     "panel": 1,
+     "sayfa": "36",
+     "sinav": "2024, 2025 güz vizesi"
+    },
+    {
+     "kelime": "Eş'arî",
+     "soru": "Tahkimde Hz. Ali tarafının hakemi Amr b. el-Âs mı?",
+     "cevap": "Hayır, Ebû Mûsâ el-Eş'arî. Amr b. el-Âs Muâviye'nin hakemidir.",
+     "serit": 1,
+     "panel": 2,
+     "sayfa": "38",
+     "sinav": "2021 güz vizesi"
+    },
+    {
+     "kelime": "Tâat Cümlesi",
+     "soru": "'Tâatın kâfire faydası olmadığı gibi günahın da imana zararı yoktur' Haricilerin görüşü mü?",
+     "cevap": "Hayır, Mürcie'nin ilkesidir. Haricilere göre büyük günah işleyen kâfir olur.",
+     "serit": 3,
+     "panel": 2,
+     "sayfa": "45",
+     "sinav": "2021, 2022, 2024 güz vizesi"
+    },
+    {
+     "kelime": "Ebû Hanîfe",
+     "soru": "Ebû Hanîfe 'Mürciî' vasfını kabul etti mi?",
+     "cevap": "Hayır. İmanın amelden üstün olduğu görüşünde ilk Mürciîlerle aynıdır ama Mürciî sıfatını kabul etmedi.",
+     "serit": 3,
+     "panel": 5,
+     "sayfa": "45-46",
+     "sinav": "2025 güz vizesi"
+    },
+    {
+     "kelime": "İmamet",
+     "soru": "İmamet Mu'tezile'nin beş esasından biri mi?",
+     "cevap": "Hayır. Beş esas TAV-ME: Tevhid, Adl, Va'd ve vaîd, el-Menzile beyne'l-menzileteyn, Emir bi'l-ma'ruf nehy ani'l-münker. Altıncı kanca boş.",
+     "serit": 5,
+     "panel": 2,
+     "sayfa": "51-52",
+     "sinav": "2023, 2025 güz vizesi"
+    },
+    {
+     "kelime": "Silindi Mi",
+     "soru": "Mu'tezile hiçbir mezhebi etkilemeden silindi mi?",
+     "cevap": "Hayır. Yemen Zeydîliği ve kısmen İmâmiyye içinde sürdü, İbâdiyye de ondan etkilendi; Zemahşerî'nin el-Keşşâf'ı düşüncelerini taşıdı.",
+     "serit": 5,
+     "panel": 5,
+     "sayfa": "42, 49-50",
+     "sinav": "2021 güz vizesi"
+    }
+   ],
+   "ozet": {
+    "baslik": "Dört Eyvan Tek Bakışta",
+    "sutunlar": [
+     "Konu",
+     "Hariciler · Çatlak Testi",
+     "Mürcie · Mühürlü Sandık",
+     "Kaderiyye · Kesik İp",
+     "Mu'tezile · Beş Kandil"
+    ],
+    "satirlar": [
+     [
+      "Adın Kökü",
+      "hurûc; Harûriyye; Muhakkime",
+      "ircâ'",
+      "kader",
+      "i'tizâl"
+     ],
+     [
+      "Doğuş",
+      "tahkim (37/657) sonrası; Harûrâ",
+      "lanet kampanyasına tepki; 60-75 (680-694)",
+      "Emevî cebrine tepki",
+      "Hasan-ı Basrî'nin halkası"
+     ],
+     [
+      "Büyük Günah",
+      "küfür",
+      "hüküm Allah'a",
+      "—",
+      "el-Menzile beyne'l-menzileteyn; fâsık"
+     ],
+     [
+      "Önemli Kişi",
+      "Abdullah b. Vehb; Nâfi' b. Ezrak; Abdullah b. İbâd",
+      "Hasan b. Muhammed b. el-Hanefiyye",
+      "Ma'bed el-Cühenî; Geylân ed-Dımeşkî",
+      "Vâsıl b. Atâ; Amr b. Ubeyd"
+     ],
+     [
+      "Bugün ve Etkisi",
+      "İbâdiyye; Uman; Zengibar; Kuzey Afrika",
+      "Horasan; Mâverâünnehir; Türklerin İslamlaşması",
+      "Mu'tezile içinde eridi",
+      "Zeydiyye; el-Keşşâf; Basra ve Bağdat okulları"
+     ],
+     [
+      "Sınav Tuzağı",
+      "Harûriyye fırka değil bir addır",
+      "Ebû Hanîfe Mürciî vasfını kabul etmedi",
+      "ilk soran Ma'bed",
+      "İmamet beş esastan değil"
+     ]
+    ],
+    "a": 1,
+    "b": 2,
+    "sayfa": "36-53"
+   },
    "harita": {
     "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u3-harita.webp",
     "duraklar": [

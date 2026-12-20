@@ -17,6 +17,117 @@
    "baslik": "Ses Bilgisi: Ses Mahallesi",
    "sayfalar": "66-86",
    "hafizaEvi": "Ses Mahallesi: cumbalı ahşap konakları, çeşmesi, camisi, çarşısı ve istasyonu olan eski bir Türk mahallesi. Duraklar ünitenin sırasıdır: konak kapısı (ünlü ve ünsüzlerin kimliği), Uyum Sokağı (ses uyumları), çarşının Dar Geçidi (ünlü daralması ve düşmesi), İstasyon (birleşme, türeme, yuvarlaklaşma, ön damaksıllaşma), Davulcu Meydanı (ötümlüleşme, ötümsüzleşme, süreklileşme), İkizler Evi (göçüşme, ikizleşme, tekleşme, benzeşme). Her olay mahallede bir sahnedir: geçit daraltır, top düşer, vagon birleşir, Ramazan davulu güm güm eder.",
+   "kural": {
+    "metin": "Ses Mahallesi iki yakadır. Çarşı yakasında (Dar Geçit ve İstasyon) ünlüler değişir: daralır, düşer, birleşir, türer, yuvarlaklaşır, incelir. Meydan yakasında (Davulcu Meydanı ve İkizler Evi) ünsüzler değişir: ötümlüleşir, ötümsüzleşir, süreklileşir, yer değiştirir, ikizleşir, tekleşir, benzeşir. Örneğin eski ve yeni hâlini yan yana yaz: değişen ses ünlüyse geçide, ünsüzse davula git.",
+    "a": {
+     "etiket": "Dar Geçit · Ünlü Olayı",
+     "anlam": "ünlü daralması; ünlü düşmesi; ünlü birleşmesi; ünlü türemesi; ünlü yuvarlaklaşması; ön damaksıllaşma"
+    },
+    "b": {
+     "etiket": "Davul · Ünsüz Olayı",
+     "anlam": "ötümlüleşme; ötümsüzleşme; süreklileşme; göçüşme; ikizleşme; tekleşme; benzeşme"
+    },
+    "sayfa": "78-85"
+   },
+   "tuzaklar": [
+    {
+     "kelime": "Okuyorum",
+     "soru": "'Okuyorum' sözcüğünde ünlü daralması var mı?",
+     "cevap": "Hayır. Oku- zaten dar u ile biter. Daralma ancak -a/-e ile biten fiil + yor'da olur: ağlıyorsun, anlıyorum, bekliyor.",
+     "serit": 3,
+     "panel": 2,
+     "sayfa": "80",
+     "sinav": "2021, 2022, 2023 güz vizesi"
+    },
+    {
+     "kelime": "Yukarı ve Diş",
+     "soru": "'yokarı > yukarı / tiş > diş' örneklerinde sırasıyla ötümlüleşme ve ünlü daralması mı var?",
+     "cevap": "Hayır, sıra tersidir: yukarı'da ünlü daralması (o > u), diş'te ötümlüleşme (t > d). Önce değişen sesin ünlü mü ünsüz mü olduğuna bak.",
+     "serit": 5,
+     "panel": 2,
+     "sayfa": "79, 83",
+     "sinav": "2023, 2024 güz vizesi"
+    },
+    {
+     "kelime": "Aktar",
+     "soru": "'Aktar' süreklileşmeye örnek mi?",
+     "cevap": "Hayır, aykırılaşmadır. Süreklileşme süreksiz ünsüzün sürekliye dönmesidir: öpke > öfke, takı > dahi, beg > bey.",
+     "serit": 5,
+     "panel": 5,
+     "sayfa": "85",
+     "sinav": "2022, 2023, 2024, 2025 güz vizesi"
+    },
+    {
+     "kelime": "İnsanca",
+     "soru": "'İnsanca' sözcüğünde ünsüz benzeşmesi var mı?",
+     "cevap": "Hayır. n ötümlüdür, ekteki c'yi değiştirmez. Benzeşme örnekleri: pembe, tespit, kitapta.",
+     "serit": 6,
+     "panel": 4,
+     "sayfa": "84",
+     "sinav": "2025 güz vizesi"
+    },
+    {
+     "kelime": "Tamir",
+     "soru": "'Tamir' kalınlık-incelik uyumuna uyar mı?",
+     "cevap": "Hayır. Kalın a'dan sonra ince i gelir; uyum dışı sözcükler çoğunlukla alıntıdır. Anne, elma, kardeş ise Türkçe olduğu hâlde uyum dışıdır.",
+     "serit": 2,
+     "panel": 2,
+     "sayfa": "71-72",
+     "sinav": "2022 güz vizesi"
+    },
+    {
+     "kelime": "Peçete",
+     "soru": "'Peçete' sözcüğündeki ünsüzler sürekli mi?",
+     "cevap": "Hayır, hepsi süreksizdir (p, ç, t): kapı gibi çarpar. Sürekliler çeşme gibi akar: f, ğ, h, j, l, m, n, r, s, ş, v, y, z.",
+     "serit": 1,
+     "panel": 4,
+     "sayfa": "69",
+     "sinav": "2025 güz vizesi"
+    }
+   ],
+   "ozet": {
+    "baslik": "Ses Mahallesi Tek Bakışta",
+    "sutunlar": [
+     "Durak",
+     "Dar Geçit: Ünlü Olayı",
+     "Davul: Ünsüz Olayı"
+    ],
+    "satirlar": [
+     [
+      "Konak Kapısı: Kimlik",
+      "kalın-ince; düz-yuvarlak; geniş-dar",
+      "ötümlü-ötümsüz; sürekli-süreksiz"
+     ],
+     [
+      "Uyum Sokağı",
+      "kalınlık-incelik uyumu; dudak uyumu",
+      "ünsüz uyumu; sütçü; sabahtan"
+     ],
+     [
+      "Çarşının Dar Geçidi",
+      "bekliyor; ağlıyorsun; yukarı; sıcak; kavşak",
+      "—"
+     ],
+     [
+      "İstasyon",
+      "nasıl; cumartesi; azıcık; hamur; yeşer",
+      "—"
+     ],
+     [
+      "Davulcu Meydanı",
+      "—",
+      "gir; diş; kanadı; parmak; gitti; öfke"
+     ],
+     [
+      "İkizler Evi",
+      "—",
+      "kiprik; anne; edebiyat; pembe; tespit"
+     ]
+    ],
+    "a": 1,
+    "b": 2,
+    "sayfa": "66-85"
+   },
    "harita": {
     "gorsel": "assets/turk-dili-1/cizgi/u3-harita.webp",
     "duraklar": [

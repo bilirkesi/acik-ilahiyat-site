@@ -48,6 +48,7 @@
     }
     else if (parts[0] === "zayif") { needExamData(); need.add("interactive"); }
     else if (parts[0] === "son72") needExamData();
+    else if (parts[0] === "sontur") { needExamData(); need.add("cizgi"); }
     else if (parts[0] === "sikcikan") { needExamData(); need.add("interactive"); }
     else if (parts[0] === "course" && bySlug[parts[1]]) {
       if (parts[2] === "chapter") { need.add("interactive"); need.add("past_exams"); }
@@ -81,6 +82,7 @@
     else if (parts[0] === "analiz") { html = viewAnalysis(query); bind = () => {}; }
     else if (parts[0] === "zayif") { html = viewZayif(query); bind = bindZayif; }
     else if (parts[0] === "son72") html = viewSon72();
+    else if (parts[0] === "sontur") { html = viewSonTur(query); bind = bindSonTur; }
     else if (parts[0] === "plan") { html = viewPlan(); bind = bindPlan; }
     else if (parts[0] === "sikcikan") html = viewFrequent(query);
     else if (parts[0] === "puan") { html = viewGrades(); bind = bindGrades; }
