@@ -789,7 +789,10 @@
     const plan = activePlan();
     const slug = bySlug[query.ders] ? query.ders : "";
     const all = sonturUnits("");
-    const units = sonturUnits(slug);
+    // Ders seçilince ünite de seçilebilir (?unite=N); ünite yoksa dersin bütün çizgi roman üniteleri.
+    const courseUnits = slug ? sonturUnits(slug) : [];
+    const unite = courseUnits.some((x) => x.u.unite === +query.unite) ? +query.unite : 0;
+    const units = unite ? courseUnits.filter((x) => x.u.unite === unite) : sonturUnits(slug);
     const st = study.cizgi || {};
     const bank = questionBank();
     const mist = openMistakes().filter(([id]) => bank.has(id) && (!slug || courseOfId(id) === slug)).length;
@@ -803,7 +806,10 @@
     }
     const counts = {};
     all.forEach(({ c }) => (counts[c.slug] = (counts[c.slug] || 0) + 1));
-    const chips = courseFilterHtml("sontur", slug, counts);
+    const chips = courseFilterHtml("sontur", slug, counts) + (courseUnits.length > 1 ? `<div class="chip-row filter-row" aria-label="Ünite seç">
+      ${chipLink(`#/sontur?ders=${slug}`, !unite, `Tüm Üniteler · ${courseUnits.length}`)}
+      ${courseUnits.map((x) => chipLink(`#/sontur?ders=${slug}&unite=${x.u.unite}`, unite === x.u.unite, `Ünite ${x.u.unite} · ${esc(x.u.baslik.split(":")[0])}`)).join("")}
+    </div>` : "");
     const name = ({ c, u }) => `${esc(c.subject)} \u00b7 Ünite ${u.unite}`;
     const link = ({ c, u }, p) => `#/course/${c.slug}/cizgi/${u.unite}${p ? `?p=${p}` : ""}`;
     const rules = units.filter((x) => x.u.kural);
