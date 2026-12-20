@@ -3,7 +3,7 @@ type: Guide
 title: Türk Dili çizgi roman senaryoları
 course: turk-dili-1
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T08:56:02Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-20T09:52:27Z }
 ---
 
 # Türk Dili çizgi roman senaryoları
@@ -14,7 +14,7 @@ Senaryo kitapla karşılaştırıldı; her balon, kanca ve sorunun yanında kita
 
 Kitap s. 66-86. Ses Mahallesi: cumbalı ahşap konakları, çeşmesi, camisi, çarşısı ve istasyonu olan eski bir Türk mahallesi. Duraklar ünitenin sırasıdır: konak kapısı (ünlü ve ünsüzlerin kimliği), Uyum Sokağı (ses uyumları), çarşının Dar Geçidi (ünlü daralması ve düşmesi), İstasyon (birleşme, türeme, yuvarlaklaşma, ön damaksıllaşma), Davulcu Meydanı (ötümlüleşme, ötümsüzleşme, süreklileşme), İkizler Evi (göçüşme, ikizleşme, tekleşme, benzeşme). Her olay mahallede bir sahnedir: geçit daraltır, top düşer, vagon birleşir, Ramazan davulu güm güm eder.
 
-### Şerit 1: Konak kapısı: ünlülerin ve ünsüzlerin kimlik kartı
+### Şerit 1: Konak Kapısı: Ünlülerin ve Ünsüzlerin Kimlik Kartı
 
 Kitap s. 66-70.
 
@@ -29,7 +29,7 @@ Kitap s. 66-70.
 1. Aşağıdaki sözcüklerin hangisinde bütün ünsüzler titreşimsiz ünsüzlerdendir? Cevap: kapı (s. 68)
 2. Aşağıdakilerden hangisi ünlülerin sınıflandırılmasında kullanılan ölçütlerden biri değildir? Cevap: Süreklilik-süreksizlik (s. 66)
 
-### Şerit 2: Uyum Sokağı: ünlüler ve ünsüzler yan yana
+### Şerit 2: Uyum Sokağı: Ünlüler ve Ünsüzler Yan Yana
 
 Kitap s. 71-73.
 
@@ -44,7 +44,7 @@ Kitap s. 71-73.
 1. Aşağıdaki sözcüklerden hangisi kalınlık-incelik uyumuna aykırıdır? Cevap: tamir (s. 71)
 2. Türkçe kökenli sözlerde dudak uyumu vardır. Buna göre aşağıdakilerden hangisi Türkçe sözcüktür? Cevap: yalın (s. 72)
 
-### Şerit 3: Çarşının Dar Geçidi: ünlü daralması ve ünlü düşmesi (vizelerin bir numarası)
+### Şerit 3: Çarşının Dar Geçidi: Ünlü Daralması ve Ünlü Düşmesi (Vizelerin Bir Numarası)
 
 Kitap s. 78-80.
 
@@ -59,7 +59,7 @@ Kitap s. 78-80.
 1. Aşağıdaki sözcüklerin hangisinde ünlü daralması vardır? Cevap: bekliyor (s. 80)
 2. Aşağıdaki sözcüklerin hangisinde söz başında ünlü düşmesi vardır? Cevap: Sıcak (s. 79)
 
-### Şerit 4: İstasyon: birleşme, türeme, yuvarlaklaşma, incelme
+### Şerit 4: İstasyon: Birleşme, Türeme, Yuvarlaklaşma, İncelme
 
 Kitap s. 80-81.
 
@@ -74,7 +74,7 @@ Kitap s. 80-81.
 1. 'hamir > hamur' örneğinde görülen ses olayı hangisidir? Cevap: Ünlü yuvarlaklaşması (s. 81)
 2. 'yaşar > yeşer' örneğinde görülen ses olayı hangisidir? Cevap: Ön damaksıllaşma (s. 80)
 
-### Şerit 5: Davulcu Meydanı: ötümlüleşme, ötümsüzleşme, süreklileşme
+### Şerit 5: Davulcu Meydanı: Ötümlüleşme, Ötümsüzleşme, Süreklileşme
 
 Kitap s. 83-85.
 
@@ -89,7 +89,7 @@ Kitap s. 83-85.
 1. 'yokarı > yukarı / tiş > diş' örneklerinde görülen ses olayları sırasıyla hangi seçenekte doğru verilmiştir? Cevap: Ünlü daralması - ötümlüleşme (s. 79, 83)
 2. Süreklileşme, süreksiz ünsüzlerin akıcı ya da sızıcı sürekli ünsüzlere dönüşmesidir. Aşağıdakilerden hangisinde bu duruma örnek vardır? Cevap: öfke (s. 85)
 
-### Şerit 6: İkizler Evi: göçüşme, ikizleşme, tekleşme, benzeşme
+### Şerit 6: İkizler Evi: Göçüşme, İkizleşme, Tekleşme, Benzeşme
 
 Kitap s. 83-85.
 
@@ -108,7 +108,7 @@ Kitap s. 83-85.
 
 Kitap s. 124-160. Cümle Kalesi: Anadolu taş kalesi. Duraklar ünitenin sırasıdır: dış sur (sözcük öbekleri: tamlayan-tamlanan öbekleri, aitlik -ki, kısaltma öbekleri), kule iskeleti (cümlenin temel ve tamamlayıcı ögeleri), avlu nişleri (cümle dışı ögeler ve öğe dizilişi), ters merdiven (devrik cümle), kırmızı kapı (ek-eylem ve kipler, bağlı cümle, emir cümlesi), terk edilmiş iç kale (cümle türleri). Her konu bir taş, her kural bir mimari detaydır: duvar öbekle örülü, iskelet özne-yükleme dayanır, kapı bağlaçla kapanır.
 
-### Şerit 1: Sözün Duvarları: sözcük öbekleri
+### Şerit 1: Sözün Duvarları: Sözcük Öbekleri
 
 Kitap s. 124-132.
 
@@ -123,7 +123,7 @@ Kitap s. 124-132.
 1. Aşağıdaki cümlelerin hangisinde herhangi bir sözcük öbeği yoktur? Cevap: Selma, yarın gelecek dediler bana. (s. 125)
 2. Aşağıdaki cümlelerin hangisinde aitlik öbeği bulunmaktadır? Cevap: Sözlerindeki acı bana çocukluğumu anımsatıyordu. (s. 128)
 
-### Şerit 2: Cümlenin İskeleti: temel ve tamamlayıcı ögeler
+### Şerit 2: Cümlenin İskeleti: Temel ve Tamamlayıcı Ögeler
 
 Kitap s. 132-142.
 
@@ -139,7 +139,7 @@ Kitap s. 132-142.
 1. Aşağıdaki cümlelerin hangisi yalnızca özne ve yüklemden oluşmuştur? Cevap: Z Kuşağı, yani internet teknolojileri içine doğan kuşak, dikkat çekiyor. (s. 133, 142)
 2. Öğe dizilişi Nesne-Dolaylı tümleç-Zarf Tümleci- Yüklem biçiminde olan cümle aşağıdakilerden hangisidir? Cevap: Kardeşini ve seni çalıştığım iş yerine bugün öğleden sonra götürebilirim. (s. 138-141, 147)
 
-### Şerit 3: Kendini Araya Sokanlar: cümle dışı ögeler ve diziliş
+### Şerit 3: Kendini Araya Sokanlar: Cümle Dışı Ögeler ve Diziliş
 
 Kitap s. 142-143.
 
@@ -155,7 +155,7 @@ Kitap s. 142-143.
 1. Aşağıdaki cümlelerin hangisinde cümle dışı öge vardır? Cevap: Sevgili öğrencilerim, yeni dönemde de sizlerleyiz. (s. 142)
 2. Kitaplığın önünde duran çantasına okumakta olduğu dergiyi yerleştirdi. Bu cümlenin öğeleri ve öğe dizilişi aşağıdakilerden hangisidir? Cevap: Dolaylı tümleç – Nesne -Yüklem (s. 138-141, 147)
 
-### Şerit 4: Kelimeleri Sıraların Gerisine Bırakmak: devrik cümle
+### Şerit 4: Kelimeleri Sıraların Gerisine Bırakmak: Devrik Cümle
 
 Kitap s. 147-148.
 
@@ -171,7 +171,7 @@ Kitap s. 147-148.
 1. Aşağıdakilerden hangisi devrik olumlu bir ad cümlesidir? Cevap: Burada oturup onun dertlerini dinlemek çok zordu gerçekten. (s. 147-148)
 2. Yıllarca gizlemişti bu sırrı arkadaşlarından. Yukarıdaki cümlenin özellikleri aşağıdakilerin hangisinde doğru sıralanmıştır? Cevap: Basit cümle- fiil cümlesi-devrik cümle (s. 144, 146-148)
 
-### Şerit 5: Kırmızı Kapı: ek-eylem, bağlı cümle, emir
+### Şerit 5: Kırmızı Kapı: Ek-Eylem, Bağlı Cümle, Emir
 
 Kitap s. 146-150.
 
@@ -187,7 +187,7 @@ Kitap s. 146-150.
 1. Aşağıdakilerden hangisi yapı bakımından bağlı cümledir? Cevap: Sen bu cezayı çoktan hak etmişsin ancak yine de O, seni affediyor. (s. 146)
 2. “Stres sizi yönetmesin, siz stresi yönetin.” cümlesi aşağıdaki cümle türlerinden hangisine örnektir? Cevap: Emir cümlesi (s. 150)
 
-### Şerit 6: Terk Edilmiş Şato: cümle türleri
+### Şerit 6: Terk Edilmiş Şato: Cümle Türleri
 
 Kitap s. 143-152.
 

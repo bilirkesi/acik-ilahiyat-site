@@ -5,7 +5,7 @@ description: "Bu bölüm, inançlarını gizleyen ve İslam'ın temel inanç ve 
 course: islam-mezhepleri-tarihi
 chapter: 7
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T18:22:38Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-20T09:52:27Z }
 notebook: "https://notebooklm.google.com/notebook/ad4a99c9-cc96-4f29-92f5-ca8638bc42c2"
 ---
 
@@ -180,7 +180,7 @@ Bunun için ilkin Seleme b. Abdülvehhab, ardından Muhmmed b. Vehb, onun ardın
 - **2022-2023 final · Soru 10**: Aşağıdakilerden hangisi Yezidîlik’teki bayramlardan biri değildir?
 - **2022-2023 final · Soru 11**: Temel karakterestiği bakımından Hz. Ali’ye bir çeşit uluhiyet nispet eden fırka, İslam’ın temel inançları ve ibadetleri konusunda batınî yor
 - **2021-2022 final · Soru 10**: Aşağıdakilerden hangisi Dürziliğin inanç ve amelle ilgili görüşlerini yansıtan dört esastan biri değildir?
-- **2022-2023 final · Soru 9**: 2023 GÜZ DÖNEM SONU - B Dönem Sonu Sınavı Aşağıdakilerden hangisi Yezidîlik’teki bayramlardan biri değildir?
+- **2022-2023 final · Soru 9**: Aşağıdakilerden hangisi Yezidîlik’teki bayramlardan biri değildir?
 
 # Kaynaklar
 
