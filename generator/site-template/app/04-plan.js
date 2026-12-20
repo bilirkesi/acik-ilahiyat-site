@@ -346,15 +346,19 @@
   }
   function viewMistakes(query) {
     const slug = bySlug[query.ders] ? query.ders : "";
-    const all = openMistakes().filter(([id]) => bySlug[courseOfId(id)]);
+    const bank = reviewBank();
+    // Bankaya girmeyen kart (cevap anahtarı olmayan çıkmış soru) satırı, oturumu ve süzgeci olmayan
+    // bir hatadır: listeye girmezse başlık, ders çipleri, düğme ve satırlar hep aynı sayıyı gösterir.
+    const all = openMistakes().filter(([id]) => bySlug[courseOfId(id)] && bank.has(id));
     // Emin olup yanlış yaptıkların ("yanlış bildiklerin") en üstte.
     const sureWrong = (c) => (c.cf === 1 ? 1 : 0);
-    const bank = reviewBank();
     // ?unite=N (ders seçiliyken): yalnız o ünitenin soruları. Final deneme sorularının ünitesi yoktur.
-    const unite = slug && +query.unite > 0 ? +query.unite : 0;
+    // Dersin bölüm sayısı dışı bir ünite (bayat/paylaşılmış link) süzgeci yok sayılır.
+    const unite = slug && +query.unite > 0 && +query.unite <= (bySlug[slug].chapters || []).length ? +query.unite : 0;
     const unitOf = (id) => { const x = bank.get(id); return x && x.unit ? x.unit : 0; };
-    const list = all.filter(([id]) => (!slug || courseOfId(id) === slug) && (!unite || unitOf(id) === unite)).sort((a, b) => (sureWrong(b[1]) - sureWrong(a[1])) || (b[1].wrong - a[1].wrong) || (b[1].last - a[1].last));
-    const fixedWeek = Object.values(study.cards).filter((c) => c.ok && c.fixedAt && c.fixedAt > addDays(Date.now(), -7)).length;
+    const inScope = (id) => (!slug || courseOfId(id) === slug) && (!unite || unitOf(id) === unite);
+    const list = all.filter(([id]) => inScope(id)).sort((a, b) => (sureWrong(b[1]) - sureWrong(a[1])) || (b[1].wrong - a[1].wrong) || (b[1].last - a[1].last));
+    const fixedWeek = Object.entries(study.cards).filter(([id, c]) => c.ok && c.fixedAt && c.fixedAt > addDays(Date.now(), -7) && inScope(id)).length;
     const units = {};
     for (const [id] of all.filter(([i]) => slug && courseOfId(i) === slug)) { const x = bank.get(id); const u = x && x.unit ? x.unit : 0; units[u] = (units[u] || 0) + 1; }
     const weakest = !slug ? [] : Object.entries(units).filter(([u]) => +u).sort((a, b) => b[1] - a[1]).slice(0, 3);
@@ -381,7 +385,7 @@
     return `<p class="crumbs"><a href="#/calisma">Çalışma masan</a> / Hatalarım</p>
       <div class="quiz-head">
         <div><p class="eyebrow">Hatalarım</p><h1 style="margin:0">Yanlış çözdüğün sorular</h1></div>
-        <div class="muted" style="font-size:.9rem">${all.length} açık hata · son 7 günde ${fixedWeek} düzeltildi</div>
+        <div class="muted" style="font-size:.9rem">${list.length} açık hata · son 7 günde ${fixedWeek} düzeltildi</div>
       </div>
       <p class="muted">Bir soruyu yanlış cevapladığında buraya düşer, doğru cevapladığında listeden çıkar. Pasif okumak yerine yanlışlarını yeniden çözmek en hızlı kazanımdır.</p>
       ${all.length ? courseFilterHtml("hatalar", slug, countBy(all)) : ""}
@@ -389,7 +393,7 @@
       <div id="session" data-mode="hatalar" data-course="${esc(slug)}"${unite ? ` data-unite="${unite}"` : ""} hidden></div>
       ${list.length
         ? `<div class="btn-row" id="mistake-start"><button class="btn" type="button" data-start>Yanlışlarımı çöz (${list.length})</button></div><ol class="mistake-list">${rows}</ol>`
-        : `<div class="desk-card empty-state"><h3>${all.length ? "Bu derste açık hata yok" : "Henüz hata yok"}</h3><p class="muted">Sınav, ünite quiz'i ya da çıkmış vize çözdükçe, tuzak defterinde "Bilemedim" dedikçe yanlışların burada toplanır.</p><div class="btn-row"><a class="btn" href="#/sinavlar">Sınavlara git</a></div></div>`}`;
+        : `<div class="desk-card empty-state"><h3>${!slug ? "Henüz hata yok" : unite ? "Bu ünitede açık hata yok" : "Bu derste açık hata yok"}</h3><p class="muted">Sınav, ünite quiz'i ya da çıkmış vize çözdükçe, tuzak defterinde "Bilemedim" dedikçe yanlışların burada toplanır.</p><div class="btn-row"><a class="btn" href="#/sinavlar">Sınavlara git</a></div></div>`}`;
   }
 
   function bindMistakes() {

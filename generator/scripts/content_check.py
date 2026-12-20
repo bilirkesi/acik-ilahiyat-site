@@ -8,7 +8,9 @@ validated as data before build.py bundles it into site/, so a broken or half-wri
 build instead of reaching a learner's phone. build.py runs the same check first.
 
 Structure comes from the schema; rules a schema cannot express are below (`semantic_*`): a panel quiz
-answer index inside its options and chapter numbers that exist in the study plan.
+answer index inside its options, chapter numbers that exist in the study plan, and a strip question
+that cites at least one book page its own strip's panels show (the site's panel lookup joins on the
+same intersection).
 Option-level quiz rules (one correct option, duplicate options) stay in scripts/check_quiz_answers.py.
 
 The interactive panels live in site/interactive.js (JavaScript, not JSON); they are read with `node`
@@ -245,7 +247,7 @@ def style_cizgi(rel: str, data: dict) -> list[str]:
 
 
 def semantic_cizgi(root: Path, rel: str, data: dict) -> list[str]:
-    """Çizgi roman: cevap seçeneklerin içinde, panel/harita görseli ve şerit kaydı site/ altında var, harita durakları ve tuzaklar var olan şerit/panel, özet satırları sütun sayısında."""
+    """Çizgi roman: cevap seçeneklerin içinde, panel/harita görseli ve şerit kaydı site/ altında var, harita durakları ve tuzaklar var olan şerit/panel, özet satırları sütun sayısında, sorunun kitap sayfalarından en az biri o şeridin panellerinde."""
     out = []
     for u in data.get("uniteler") or []:
         h = u.get("harita")
@@ -269,13 +271,20 @@ def semantic_cizgi(root: Path, rel: str, data: dict) -> list[str]:
                 if isinstance(o.get(k), int) and not 0 < o[k] < n:
                     out.append(f"{rel}: ünite {u.get('unite')} özet: '{k}' sütunu yok")
         for s in u.get("seritler") or []:
-            for i, q in enumerate(s.get("sorular") or []):
-                if isinstance(q.get("cevap"), int) and not 0 <= q["cevap"] < len(q.get("secenekler") or []):
-                    out.append(f"{rel}: ünite {u.get('unite')} şerit {s.get('id')} soru {i + 1}: cevap seçeneklerin dışında")
+            panel_pages = set()
             for p in s.get("paneller") or []:
+                panel_pages |= cz_pages(p.get("sayfa"))
                 g = p.get("gorsel")
                 if isinstance(g, str) and not (root / "site" / g).exists():
                     out.append(f"{rel}: görsel yok: site/{g}")
+            for i, q in enumerate(s.get("sorular") or []):
+                if isinstance(q.get("cevap"), int) and not 0 <= q["cevap"] < len(q.get("secenekler") or []):
+                    out.append(f"{rel}: ünite {u.get('unite')} şerit {s.get('id')} soru {i + 1}: cevap seçeneklerin dışında")
+                # Site de aynı kesişimi arar (app.js `cites`): hiçbir cite edilen sayfa şeritte
+                # yoksa soruya giden derin bağlantı ile kancanın göstereceği panel anlamsızdır.
+                if panel_pages.isdisjoint(cz_pages(q.get("sayfa"))):
+                    out.append(f"{rel}: ünite {u.get('unite')} şerit {s.get('id')} soru {i + 1}: kitap s. "
+                               f"{q.get('sayfa')} bu şeridin panelleriyle kesişmiyor")
             z = s.get("ses")
             if isinstance(z, dict):
                 where = f"{rel}: ünite {u.get('unite')} şerit {s.get('id')} ses"

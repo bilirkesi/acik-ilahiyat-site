@@ -234,9 +234,13 @@
     if (!u) return;
     hydrateCizgiVideos();
     document.querySelectorAll("figure.cz-video").forEach(wireCizgiPlayer);
-    // ?p=s3p2 (Hatalarım'dan gelen bağlantı): o panele kaydır ve işaretle.
-    const pk = query && /^s\d+p\d+$/.test(query.p || "") && document.getElementById(query.p);
-    if (pk) { pk.classList.add("cz-now"); setTimeout(() => pk.scrollIntoView({ block: "center" }), 60); }
+    // ?p=s3p2 (Hatalarım'dan gelen bağlantı): o panele kaydır ve işaretle. Panel o ünitede yoksa
+    // (bayat/paylaşılmış link) şeridin ilk paneline düşülür; şeridin kendisi yoksa sessizce geçilir.
+    const pm = query && /^s(\d+)p(\d+)$/.exec(query.p || "");
+    if (pm) {
+      const pk = document.getElementById(query.p) || document.getElementById(`s${pm[1]}p1`);
+      if (pk) { pk.classList.add("cz-now"); setTimeout(() => pk.scrollIntoView({ block: "center" }), 60); }
+    }
     // Boş balon modu: balon metni bulanık; dokunulan balon açılır. Tercih study.czHide'da kalır.
     const hideBtn = app.querySelector("[data-cz-hide]");
     if (hideBtn) hideBtn.onclick = () => {
