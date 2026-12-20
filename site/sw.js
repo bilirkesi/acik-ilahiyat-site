@@ -4,7 +4,8 @@
  *   Liste ve her dosyanın içerik özeti (rev) build.py tarafından aşağıya yazılır; içerik değişince
  *   bu dosya da değişir ve tarayıcı yeni sürümü kurar.
  * - Ders görselleri (assets/<ders>/) kullanıcı "Çevrimdışı" sayfasından indirirse "pu-pack-<ders>"
- *   önbelleğine girer. Gezinirken görülen görseller sınırlı bir çalışma önbelleğinde tutulur.
+ *   önbelleğine girer (yalnız tam boy WebP; "-sm.webp" isteği ona düşer). Gezinirken görülen
+ *   görseller sınırlı bir çalışma önbelleğinde tutulur.
  * - Sesli dersler (audio/<ders>/) indirilirse "pu-pack-<ders>-ses" önbelleğinden aralıklı (206) yanıtla
  *   sunulur; Safari ses öğesine tam dosya değil Range yanıtı ister. İndirilmemiş ses ağdan gelir.
  * - Önbellek anahtarları sorgu dizesi olmadan tutulur (app.js?v=... ile app.js aynı kayıttır).
@@ -15,8 +16,8 @@
  *   düzeltme öncesi app.js'i çalıştıran bir sekme bile eski kodda kalmaz. Süren bir sınav/deneme
  *   oturumu varsa sayfa {busy:true} der, yenileme oturum bitince sayfanın kendisine bırakılır.
  */
-const VERSION = "271689223091";
-const SHELL = [["index.html", "1ba243896e"], ["boot.js", "7e6c2fdde7"], ["styles.css", "ea01fcf56c"], ["app.js", "bc76a506d6"], ["data.js", "633ce3589d"], ["interactive.js", "6923112333"], ["coursegraph.js", "b447899786"], ["graphx.js", "35c28a3cc9"], ["past_exams.js", "98ef5b8c5d"], ["unit_quizzes.js", "149476408d"], ["okuma.js", "5f734c4581"], ["cizgi.js", "c035a98c5b"], ["manifest.webmanifest", "058ed2a74f"], ["favicon.svg", "ea24055a8b"], ["fonts/eb-garamond-latin-ext-wght-italic.woff2", "fa866520f8"], ["fonts/eb-garamond-latin-ext-wght-normal.woff2", "f8d3fa06e2"], ["fonts/eb-garamond-latin-wght-italic.woff2", "c664773f7e"], ["fonts/eb-garamond-latin-wght-normal.woff2", "8860338416"], ["fonts/inter-latin-ext-wght-normal.woff2", "34b9c504ca"], ["fonts/inter-latin-wght-normal.woff2", "3100e775e8"], ["fonts/noto-naskh-arabic-arabic-wght-normal.woff2", "2a10d33e1f"], ["icons/apple-touch-icon.png", "8ef1b1ee84"], ["icons/icon-192.png", "399ab6a8d5"], ["icons/icon-512.png", "aa0c408645"], ["icons/icon-maskable-512.png", "4519727993"]];
+const VERSION = "533008997191";
+const SHELL = [["index.html", "47cd59287f"], ["boot.js", "7e6c2fdde7"], ["styles.css", "decc67c965"], ["app.js", "87882fa63b"], ["data.js", "42eda3e6b9"], ["interactive.js", "6923112333"], ["coursegraph.js", "b447899786"], ["graphx.js", "35c28a3cc9"], ["past_exams.js", "98ef5b8c5d"], ["unit_quizzes.js", "149476408d"], ["okuma.js", "5f734c4581"], ["cizgi.js", "d377070201"], ["manifest.webmanifest", "058ed2a74f"], ["favicon.svg", "ea24055a8b"], ["fonts/eb-garamond-latin-ext-wght-italic.woff2", "fa866520f8"], ["fonts/eb-garamond-latin-ext-wght-normal.woff2", "f8d3fa06e2"], ["fonts/eb-garamond-latin-wght-italic.woff2", "c664773f7e"], ["fonts/eb-garamond-latin-wght-normal.woff2", "8860338416"], ["fonts/inter-latin-ext-wght-normal.woff2", "34b9c504ca"], ["fonts/inter-latin-wght-normal.woff2", "3100e775e8"], ["fonts/noto-naskh-arabic-arabic-wght-normal.woff2", "2a10d33e1f"], ["icons/apple-touch-icon.png", "8ef1b1ee84"], ["icons/icon-192.png", "399ab6a8d5"], ["icons/icon-512.png", "aa0c408645"], ["icons/icon-maskable-512.png", "4519727993"]];
 const SHELL_PREFIX = "pu-shell-";
 const SHELL_CACHE = SHELL_PREFIX + VERSION;
 const PACK_PREFIX = "pu-pack-";
@@ -137,10 +138,18 @@ function offline() {
   });
 }
 
+// Ders paketinde yalnız tam boy WebP durur (build.py offline_packs). Tarayıcı küçük ekranda
+// 640px'lik "-sm.webp"yi isterse ağa gitmeden ya da çevrimdışı hata vermeden paketteki tam boy sunulur.
+const PACK_FALLBACK = /-sm\.webp$/;
+
 async function respond(req, url) {
   const key = url.origin + url.pathname;
   const hit = await match(key);
   if (hit) return hit;
+  if (PACK_FALLBACK.test(key)) {
+    const full = await match(key.replace(PACK_FALLBACK, ".webp"));
+    if (full) return full;
+  }
   try {
     const res = await fetch(req);
     if (res.ok && url.pathname.includes("/assets/")) remember(key, res.clone());
