@@ -35,6 +35,7 @@ Export (`data/` → site/bundle):
 
 Release (`site/` → host):
 - `verify_site.py` — artifact contract run by `.github/workflows/static.yml` before and after publishing (shell files, CSP, `pu-version` = `sw.js` `VERSION`, size limits, WebP listed in `data.js`); `--deploy` fails on a leaked `AGENTS.md`, `--url` polls the live version.
+- `smoke_live.py [BASE_URL] [--sitemap]` — post-publish content check: the live `app.js` carries the shipped fix markers (page-intersection panel lookup, bank-filtered counts, unit-filter empty state, stale `?p=` fallback, `UNREVIEWABLE`), `cizgi.js` the book-page fix, `data.js` `window.UNREVIEWABLE`, `index.html` CSP + `pu-version`, and (with `--sitemap`) every sitemap URL answers 200. `static.yml`'s last step runs it; `tests/test_smoke_live.py` keeps its markers in sync with the source, so tests never hit the network.
 - `vendor_katex.py` — downloads KaTeX 0.16.9 into `generator/site-template/vendor/katex/` against pinned SHA-256s; `--check` verifies offline. Bump `VERSION`, `BASE`, `FILES` together.
 
 Infographic QA/repair: `compare_nlm_infographics.py`, `fix_infographic_text.py`, `generate_nlm_infographics.py`, `ocr_infographics.ps1`, `recreate_*.py` (rebuild infographic HTML/PNG from a structure manifest).

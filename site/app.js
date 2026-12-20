@@ -2131,8 +2131,12 @@
   }
 
   // -- sayımlar --
-  const dueCards = (now) => Object.entries(study.cards).filter(([, c]) => c.due <= (now || Date.now()));
-  const openMistakes = () => Object.entries(study.cards).filter(([, c]) => c.ok === false);
+  // data.js'in her sayfada taşıdığı, cevap anahtarı olmayan çıkmış soru kimlikleri: bunlar hiçbir
+  // zaman gözden geçirilemez (recordAnswer yeni kart açmaz), oluşmuş kartları da (özellikten önce
+  // açıldıysa) hiçbir sayaç göstermez: dashboard, "tekrar bekleyen" ve Hatalarım aynı sayıyı verir.
+  const UNREVIEWABLE = new Set(window.UNREVIEWABLE || []);
+  const dueCards = (now) => Object.entries(study.cards).filter(([id, c]) => c.due <= (now || Date.now()) && !UNREVIEWABLE.has(id));
+  const openMistakes = () => Object.entries(study.cards).filter(([id, c]) => c.ok === false && !UNREVIEWABLE.has(id));
   const courseOfId = (id) => id.split(":")[1];
   const studyCourses = () => (Array.isArray(study.courses) && study.courses.length ? study.courses.filter((s) => bySlug[s]) : COURSES.map((c) => c.slug));
   const freshLeftToday = () => Math.max(0, study.newPerDay - ((study.days[todayKey()] || {}).fresh || 0));

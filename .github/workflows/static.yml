@@ -111,3 +111,8 @@ jobs:
       - name: Verify the live release
         if: steps.deployment.outcome == 'success' || steps.deployment_retry.outcome == 'success'
         run: python scripts/verify_site.py site --deploy --url "${{ steps.pages.outputs.base_url }}"
+      # Sürüm damgasından sonra içeriği de işaretlerle doğrular: onarılmış hata düzeltmeleri,
+      # çizgi sayfa alanı, UNREVIEWABLE ve sitemap adresleri canlıda yerinde mi?
+      - name: Smoke-test the live content
+        if: steps.deployment.outcome == 'success' || steps.deployment_retry.outcome == 'success'
+        run: python scripts/smoke_live.py "${{ steps.pages.outputs.base_url }}" --sitemap

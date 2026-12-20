@@ -472,6 +472,31 @@ def chat_summary(root, slugs):
     return {"questions": questions, "courses": courses}
 
 
+def unreviewable_ids(root, slugs):
+    """Cevap anahtarı olmayan çıkmış soru kimlikleri (p:slug:exam:n).
+
+    pastToQuiz'in isCorrect kuralını yansıtır (`o.isCorrect || (correct && key == correct)`).
+    Site bunları `window.UNREVIEWABLE` olarak alır: incelemeye alınamazlar (yeni kartları
+    recordAnswer'da açılmaz), oluşmuş kartları da hiçbir sayaç göstermez.
+    """
+    out = []
+    for slug in slugs:
+        path = root / "data" / slug / "past_exams.json"
+        if not path.exists():
+            continue
+        try:
+            sessions = json.loads(path.read_text(encoding="utf-8-sig"))
+        except (OSError, ValueError):
+            continue
+        for sess in sessions if isinstance(sessions, list) else []:
+            for i, q in enumerate(sess.get("questions") or []):
+                correct = q.get("correct")
+                if not any(o.get("isCorrect") or (correct and o.get("key") == correct)
+                           for o in q.get("options") or []):
+                    out.append(f"p:{slug}:{sess.get('exam_id')}:{q.get('n') or i + 1}")
+    return out
+
+
 def cizgi_part(files):
     """Paketteki çizgi roman payı [dosya, bayt]: çevrimdışı sayfası boyutu parça parça gösterir."""
     hits = [f for f in files if "/cizgi" in f[0]]
@@ -938,10 +963,12 @@ if __name__ == "__main__":
     if snaps:  # donmuş tahmin depoda kalmasın: site iki sayfada da gösterir
         uni["forecast"] = dict(uni.get("forecast") or {}, snapshots=dash(snaps))
     offline = offline_packs(site, data, image_variants(site, data))
+    unrev = unreviewable_ids(proj.root, [s for s in order if s in proj.courses])
     (site / "data.js").write_text("window.UNIVERSITY = " + json.dumps(uni, ensure_ascii=False) + ";\n"
                                   + "window.COURSES = " + json.dumps(data, ensure_ascii=False) + ";\n"
                                   + "window.CHAT_SUMMARY = "
                                   + json.dumps(chat_summary(proj.root, order), ensure_ascii=False) + ";\n"
+                                  + "window.UNREVIEWABLE = " + json.dumps(unrev, ensure_ascii=False) + ";\n"
                                   + "window.OFFLINE = " + json.dumps(offline, ensure_ascii=False)
                                   + ";\n", encoding="utf-8")
     write_okuma(proj.root, site, order)
