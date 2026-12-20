@@ -144,6 +144,106 @@ def semantic_chapters(label: str, items: list, n_chapters: int) -> list[str]:
     return [f"{label}: bölüm {bad} planda yok ({n_chapters} bölüm)"] if bad else []
 
 
+# Çizgi roman yazım kuralları (skills/cizgi-roman/SKILL.md adım 4): başlıklarda her sözcüğün ilk harfi
+# büyük, bağlaç ve soru eki küçük; özet a/b sütunlarında kısa terim ve "/" yok (çipler ";" ve "," ile,
+# vurgulayıcı ayrıca "/" ile bölüyor, "/" ikisini ayırır).
+CZ_SMALL = re.compile(r"^(ve|ile|veya|ki|da|de|b\.|m[ıiuü](s[ıiuü]n|d[ıiuü]r|y[ıiuü]m|y[ıiuü]z|s[ıiuü]n[ıiuü]z|l[ae]r)?)$")
+CZ_ARTICLE = re.compile(r"^(el|ed|er|es|en|et|ez|eş|eb|en|et)-", re.I)
+CZ_STRIP = "()[]\"'“”‘’«»,.;:?!"
+CZ_TERM_WORDS = 5
+
+
+def cz_title_errors(title: str) -> list[str]:
+    """Başlıkta yanlış harfle başlayan sözcükler. Küçük kalanlar: ve, ile, veya, ki, ya da, de/da,
+    b., mı/mi/mu/mü (ve -dır, -sın... ekli hâlleri). Başlığın ve ':' / '·' sonrasının ilk sözcüğü,
+    el-/ed- gibi Arapça harf-i tarifli adlar ve tek harfli işaretler ("(i)", "(a)") serbesttir."""
+    toks = title.split()
+    out, start = [], True
+    for i, t in enumerate(toks):
+        core = t.strip(CZ_STRIP)
+        if not core or not core[0].isalpha():
+            start = start or not core or t.endswith(":")
+            continue
+        w = "b." if core.lower() == "b" and t.rstrip(CZ_STRIP.replace(".", "")).endswith(".") else core.lower()
+        nxt = toks[i + 1].strip(CZ_STRIP).lower() if i + 1 < len(toks) else ""
+        small = bool(CZ_SMALL.match(w)) or (w == "ya" and nxt in ("da", "de"))
+        if small:
+            if core[0].isupper() and not start:
+                out.append(t)
+        elif core[0].islower() and not CZ_ARTICLE.match(core) and len(re.sub(r"\W", "", core)) > 1:
+            out.append(t)
+        start = t.endswith(":")
+    return out
+
+
+def cz_pages(s) -> set[int]:
+    """"137-141, 154-190" → sayfa kümesi."""
+    out: set[int] = set()
+    for a, b in re.findall(r"(\d+)(?:\s*-\s*(\d+))?", str(s or "")):
+        out.update(range(int(a), int(b or a) + 1))
+    return out
+
+
+def style_cizgi(rel: str, data: dict) -> list[str]:
+    """Başlık yazımı, ünite sayfa aralığı, tuzağın çözen panelle aynı sayfası ve kısa özet terimleri."""
+    out = []
+    for u in data.get("uniteler") or []:
+        where = f"{rel}: ünite {u.get('unite')}"
+        titles = [("ünite başlığı", u.get("baslik"))] + [(f"şerit {s.get('id')} başlığı", s.get("baslik")) for s in u.get("seritler") or []]
+        k, o = u.get("kural"), u.get("ozet")
+        if isinstance(k, dict):
+            titles += [(f"kural {x} etiketi", (k.get(x) or {}).get("etiket")) for x in ("a", "b")]
+        if isinstance(o, dict):
+            titles += [("özet başlığı", o.get("baslik"))] + [("özet sütunu", c) for c in o.get("sutunlar") or []]
+            titles += [("özet satır başlığı", r[0]) for r in o.get("satirlar") or [] if r]
+        for what, t in titles:
+            bad = cz_title_errors(t) if isinstance(t, str) else []
+            if bad:
+                out.append(f"{where} {what} '{t}': sözcük başı harfi yanlış: {' '.join(bad)}")
+
+        unit = cz_pages(u.get("sayfalar"))
+        pages = [("kural", k.get("sayfa"))] if isinstance(k, dict) else []
+        if isinstance(o, dict):
+            pages.append(("özet", o.get("sayfa")))
+        pages += [(f"tuzak {i + 1}", t.get("sayfa")) for i, t in enumerate(u.get("tuzaklar") or [])]
+        panel_pages = {}
+        for s in u.get("seritler") or []:
+            pages.append((f"şerit {s.get('id')}", s.get("sayfalar")))
+            for j, p in enumerate(s.get("paneller") or [], 1):
+                pages.append((f"şerit {s.get('id')} panel {j}", p.get("sayfa")))
+                panel_pages[(s.get("id"), j)] = cz_pages(p.get("sayfa"))
+                # çıkmış konu başka ünitenin sayfasını da gösterebilir (Atatürk Ü5: Kuvayı Milliye s. 89); yalnız sayfa şart
+                out += [f"{where} şerit {s.get('id')} panel {j} çıkmış: kitap sayfası yok" for c in p.get("cikmis") or [] if not cz_pages(c.get("sayfa"))]
+            pages += [(f"şerit {s.get('id')} soru {j}", q.get("sayfa")) for j, q in enumerate(s.get("sorular") or [], 1)]
+        for what, pg in pages:
+            got = cz_pages(pg)
+            if not got:
+                out.append(f"{where} {what}: kitap sayfası yok")
+            elif unit and not got <= unit:
+                out.append(f"{where} {what}: s. {pg} ünite aralığının ({u.get('sayfalar')}) dışında")
+
+        for i, t in enumerate(u.get("tuzaklar") or []):
+            pp = panel_pages.get((t.get("serit"), t.get("panel")))
+            if pp is not None and pp and not pp & cz_pages(t.get("sayfa")):
+                out.append(f"{where} tuzak {i + 1} '{t.get('kelime')}': s. {t.get('sayfa')}, bağlı panelin sayfası ({sorted(pp)}) ile örtüşmüyor")
+
+        if isinstance(o, dict):
+            n = len(o.get("sutunlar") or [])
+            for col in ("a", "b"):
+                c = o.get(col)
+                if not (isinstance(c, int) and 0 < c < n):
+                    continue
+                for r in o.get("satirlar") or []:
+                    cell = r[c] if c < len(r) else ""
+                    if "/" in cell:
+                        out.append(f"{where} özet '{r[0]}' {col} hücresinde '/': {cell}")
+                    for term in re.split(r"[;,]", cell):
+                        words = [w for w in term.split() if re.search(r"[^\W\d_]", w) and w != "b."]
+                        if len(words) > CZ_TERM_WORDS:
+                            out.append(f"{where} özet '{r[0]}' {col} hücresinde uzun terim ({len(words)} sözcük): {term.strip()}")
+    return out
+
+
 def semantic_cizgi(root: Path, rel: str, data: dict) -> list[str]:
     """Çizgi roman: cevap seçeneklerin içinde, panel/harita görseli ve şerit kaydı site/ altında var, harita durakları ve tuzaklar var olan şerit/panel, özet satırları sütun sayısında."""
     out = []
@@ -186,7 +286,7 @@ def semantic_cizgi(root: Path, rel: str, data: dict) -> list[str]:
                     out.append(f"{where}: panel başlangıç sayısı panel sayısına eşit değil")
                 if t != sorted(t) or (t and isinstance(z.get("sure"), (int, float)) and t[-1] >= z["sure"]):
                     out.append(f"{where}: panel başlangıçları artan ve süreden küçük olmalı")
-    return out
+    return out + style_cizgi(rel, data)
 
 
 def check_project(root: Path, interactive="auto") -> tuple[list[str], list[str]]:
