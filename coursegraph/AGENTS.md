@@ -31,7 +31,7 @@
 - Unknown course slug in `course_unit_cfg()` falls back to the islam-mezhepleri-tarihi config (backward compatibility).
 
 ## Work Guidance
-- After changing `data/*/`, `courses.json`, or `site/interactive.js`, regenerate with `py -3 -m coursegraph.watch --once` (graph, mind maps, `coursegraph.js`, `graphx.js`), then `py -3 scripts/export_past_exams_site.py` when unit labels changed, then `build.py`. The Pages deploy runs `watch --once` before `build.py`, so the live site never ships a stale graph; the Tests workflow warns when the committed index is stale (`watch --check`).
+- After changing `data/*/`, `courses.json`, or `site/interactive.js`, regenerate with `py -3 -m coursegraph.watch --once` (graph, mind maps, `coursegraph.js`, `graphx.js`), then `py -3 scripts/export_past_exams_site.py` when unit labels changed, then `build.py`. The Pages deploy runs `watch --once` before `build.py`, so the live site never ships a stale graph; the Tests workflow fails when the committed index is stale (`watch --check`), and `tests/test_indexer.py` pins the same rule in a local run.
 - Keep `fold`/`tokenize` behavior stable — `graph.py`, `mindmap.py`, `past_exams.py`, and `site/app.js` all depend on it.
 - When adding a course, add its unit titles/chapters/keywords to `COURSE_UNIT_CONFIGS` in `past_exams.py` before building.
 

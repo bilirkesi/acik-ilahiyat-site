@@ -1,4 +1,4 @@
-"""coursegraph.indexer birim testleri: fold, tokenize, GraphBuilder."""
+"""coursegraph.indexer birim testleri: fold, tokenize, GraphBuilder, commit'li index tazeliği."""
 from __future__ import annotations
 
 import json
@@ -9,8 +9,24 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from coursegraph.indexer import ROOT, TR_FOLD_MAP, GraphBuilder, fold, tokenize
+from coursegraph.indexer import ROOT, TR_FOLD_MAP, GraphBuilder, INDEX_DIR, fold, inputs_sha, tokenize
 from app_template import app_source
+
+
+class TestCommittedIndexFreshness(unittest.TestCase):
+    def test_committed_index_matches_its_inputs(self) -> None:
+        """data/*/ veya site/interactive.js değişince graf `watch --once` ile yeniden üretilmeli.
+
+        Bayat commit'li index ile CI'ın taze üretimi birbirinden ayrılır: yerel build ile canlı
+        yayın farklı `content_version` damgası taşır (coursegraph/AGENTS Work Guidance).
+        """
+        meta = json.loads((INDEX_DIR / "meta.json").read_text(encoding="utf-8-sig"))
+        self.assertEqual(
+            meta.get("inputs_sha"),
+            inputs_sha(),
+            "Graf bayat: py -3 -m coursegraph.watch --once çalıştırıp coursegraph/index/ ve "
+            "site/coursegraph.js'i commit et",
+        )
 
 
 class TestFold(unittest.TestCase):

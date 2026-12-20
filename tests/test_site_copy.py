@@ -195,6 +195,48 @@ console.log(JSON.stringify({
         })
 
 
+class TestUnreviewableCardsAreCountedNowhere(unittest.TestCase):
+    """Cevap anahtarı olmayan çıkmış soru kartı hiçbir sayaçta görünmez.
+
+    data.js `window.UNREVIEWABLE` kimliklerini build.py üretir (geçmişte "Bilemedim" ile açılmış
+    kartlar); app.js openMistakes/dueCards süzgeci onları başlık, karolar ve "tekrar bekleyen"
+    sayımlarından çıkarır. recordAnswer zaten yeni kart açmaz.
+    """
+
+    @staticmethod
+    def source_line(pattern: str) -> str:
+        m = re.search(pattern, template_source(), re.M)
+        assert m, f"kaynakta bulunamadı: {pattern}"
+        return m.group(0)
+
+    @unittest.skipUnless(shutil.which("node"), "node yok: sayaç davranışı koşulamıyor")
+    def test_counts_skip_unreviewable_ids(self) -> None:
+        src = "\n".join(self.source_line(p) for p in (
+            r"^  const UNREVIEWABLE = .*$",
+            r"^  const dueCards = .*$",
+            r"^  const openMistakes = .*$",
+        ))
+        script = """const window = { UNREVIEWABLE: ["p:osmanlica-1:20202021-yaz-a:4"] };
+const study = { cards: {
+  "p:osmanlica-1:20202021-yaz-a:4": { ok: false, due: 1, wrong: 1, last: 1 },
+  "p:a:s1:1": { ok: false, due: 2, wrong: 1, last: 2 },
+  "p:b:s2:1": { ok: true, due: 3, right: 1, last: 3 },
+} };
+""" + src + """
+console.log(JSON.stringify({
+  open: openMistakes().map(([id]) => id),
+  due: dueCards().map(([id]) => id),
+}));
+"""
+        run = subprocess.run(["node", "-e", script], capture_output=True, text=True, timeout=60)
+        self.assertEqual(run.returncode, 0, run.stderr)
+        # iptal sorusu kartı listede ve due'da yok; diğer açık hata ve vadesi gelen kart yerinde.
+        self.assertEqual(json.loads(run.stdout), {
+            "open": ["p:a:s1:1"],
+            "due": ["p:a:s1:1", "p:b:s2:1"],
+        })
+
+
 class TestBothContentPaths(unittest.TestCase):
     """NotebookLM'siz proje, sahip olmadığı defteri iddia etmemeli."""
 

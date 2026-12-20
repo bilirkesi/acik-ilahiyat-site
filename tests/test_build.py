@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import importlib.util
 import json
+import re
 import shutil
 import sys
 import tempfile
@@ -217,3 +218,48 @@ class TestAppParts(unittest.TestCase):
         if not built.exists():
             self.skipTest("site/app.js yok")
         self.assertEqual(built.read_text(encoding="utf-8"), self.source)
+
+
+class TestUnreviewableExport(unittest.TestCase):
+    """data.js `window.UNREVIEWABLE`: cevap anahtarı olmayan çıkmış sorular (pastToQuiz kuralıyla).
+
+    Bu kimlikler incelemeye alınamaz; app.js openMistakes/dueCards süzgeçleri onları hiçbir sayaçta
+    göstermez (davranış tests/test_site_copy.py'de pinlenir).
+    """
+
+    @staticmethod
+    def expected() -> list[str]:
+        out = []
+        for f in sorted((ROOT / "data").glob("*/past_exams.json")):
+            slug = f.parent.name
+            for sess in json.loads(f.read_text(encoding="utf-8-sig")):
+                for i, q in enumerate(sess.get("questions") or []):
+                    correct = q.get("correct")
+                    if not any(o.get("isCorrect") or (correct and o.get("key") == correct)
+                               for o in q.get("options") or []):
+                        out.append(f"p:{slug}:{sess.get('exam_id')}:{q.get('n') or i + 1}")
+        return out
+
+    def test_predicate_matches_the_apps_rule(self) -> None:
+        # pastToQuiz: isCorrect || (correct && key === correct); üç durum da aynı kararı vermeli:
+        # yalnız key eşleşmesi, yalnız isCorrect bayrağı → incelemeye alınır; hiçbiri → listede.
+        with tempfile.TemporaryDirectory() as tmp:
+            d = Path(tmp) / "data" / "ders"
+            d.mkdir(parents=True)
+            (d / "past_exams.json").write_text(json.dumps([
+                {"exam_id": "2026-guz-vize", "questions": [
+                    {"n": 1, "correct": "B", "options": [{"key": "A"}, {"key": "B"}]},
+                    {"n": 2, "correct": None, "options": [{"key": "A", "isCorrect": True}]},
+                    {"n": 3, "correct": None, "options": []},
+                ]},
+            ]), encoding="utf-8")
+            self.assertEqual(build_mod.unreviewable_ids(Path(tmp), ["ders"]),
+                             ["p:ders:2026-guz-vize:3"])
+
+    def test_built_data_js_ships_the_same_list(self) -> None:
+        built = ROOT / "site" / "data.js"
+        if not built.exists():
+            self.skipTest("site/data.js yok")
+        m = re.search(r"window\.UNREVIEWABLE = (\[.*?\]);", built.read_text(encoding="utf-8"))
+        self.assertIsNotNone(m, "data.js window.UNREVIEWABLE taşımıyor")
+        self.assertEqual(json.loads(m.group(1)), self.expected())
