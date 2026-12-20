@@ -1114,7 +1114,19 @@
        "sayfa": "196",
        "cikmis": "2023-2024 güz finali"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/ataturk-ilkeleri-1/cizgi-u6-s1.mp3",
+      "sure": 87.9,
+      "paneller": [
+       0.0,
+       18.87,
+       37.82,
+       55.01,
+       74.64
+      ],
+      "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
+     }
     },
     {
      "id": 2,
@@ -1247,7 +1259,19 @@
        "cevap": 1,
        "sayfa": "199"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/ataturk-ilkeleri-1/cizgi-u6-s2.mp3",
+      "sure": 92.5,
+      "paneller": [
+       0.0,
+       15.99,
+       36.14,
+       48.65,
+       71.76
+      ],
+      "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
+     }
     },
     {
      "id": 3,
@@ -1395,7 +1419,19 @@
        "sayfa": "201",
        "cikmis": "2023-2024 güz finali, 2021-2022 yaz okulu"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/ataturk-ilkeleri-1/cizgi-u6-s3.mp3",
+      "sure": 87.8,
+      "paneller": [
+       0.0,
+       19.35,
+       39.82,
+       54.69,
+       76.56
+      ],
+      "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
+     }
     },
     {
      "id": 4,
@@ -1531,7 +1567,19 @@
        "sayfa": "203",
        "cikmis": "2022-2023 güz finali, 2023-2024 yaz okulu"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/ataturk-ilkeleri-1/cizgi-u6-s4.mp3",
+      "sure": 91.5,
+      "paneller": [
+       0.0,
+       16.27,
+       30.3,
+       50.93,
+       72.72
+      ],
+      "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
+     }
     },
     {
      "id": 5,
@@ -1660,7 +1708,19 @@
        "sayfa": "206",
        "cikmis": "2022-2023 güz finali, 2022-2023, 2025-2026 yaz okulu"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/ataturk-ilkeleri-1/cizgi-u6-s5.mp3",
+      "sure": 94.1,
+      "paneller": [
+       0.0,
+       18.71,
+       35.3,
+       53.93,
+       70.84
+      ],
+      "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
+     }
     },
     {
      "id": 6,
@@ -1801,7 +1861,19 @@
        "sayfa": "209-210",
        "cikmis": "2024-2025 güz finali"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/ataturk-ilkeleri-1/cizgi-u6-s6.mp3",
+      "sure": 132.6,
+      "paneller": [
+       0.0,
+       19.47,
+       47.46,
+       75.21,
+       104.6
+      ],
+      "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
+     }
     }
    ]
   }
