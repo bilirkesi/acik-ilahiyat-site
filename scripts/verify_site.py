@@ -103,7 +103,8 @@ def check_page(html: str, where: str, problems: list[str]) -> str:
         default = directive(csp, "default-src")
         if default is None or "'self'" not in default:
             problems.append(f"{where}: CSP default-src 'self' değil")
-    inline = [s for s in page.scripts if not s.get("src")]
+    # application/ld+json bir veri bloğudur (yapılandırılmış veri): çalışmaz, CSP'ye takılmaz.
+    inline = [s for s in page.scripts if not s.get("src") and (s.get("type") or "").lower() != "application/ld+json"]
     if inline:
         problems.append(f"{where}: {len(inline)} satır içi <script> var; CSP onu engeller")
     version = version_of(page)

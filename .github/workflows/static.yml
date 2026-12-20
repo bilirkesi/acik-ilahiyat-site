@@ -35,6 +35,12 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        # Site haritasındaki lastmod her dersin data/<slug>/ son commit gününden gelir
+        # (build.py content_dates); sığ klonda hepsi yayın gününe düşerdi. blob:none yalnız
+        # geçmişin ağaçlarını indirir, eski dosya içeriklerini değil.
+        with:
+          fetch-depth: 0
+          filter: blob:none
       - name: Set up Python
         uses: actions/setup-python@v5
         with:

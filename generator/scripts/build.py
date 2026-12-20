@@ -604,21 +604,54 @@ SHELL_DIRS = ["fonts", "icons"]
 VENDOR_DIRS = ["vendor"]
 
 
-def write_sitemap(site, site_url, noindex, paths=()):
+def write_sitemap(site, site_url, noindex, paths=(), lastmod=None):
     """Uygulama #/ adreslerinde çalışır ve Google karma (#) sonrasını ayrı sayfa saymaz; bu yüzden
     site haritası kök adresi ve `write_static_pages` ile yazılan ders/bölüm sayfalarını (paths,
     site köküne göre `ders/<slug>/` biçiminde) listeler. Proje alt yolunda (github.io/<repo>/)
-    robots.txt okunmaz; tarama izni meta robots ile verilir."""
+    robots.txt okunmaz; tarama izni meta robots ile verilir. lastmod: yol -> YYYY-MM-DD
+    (`content_dates`); verilmeyen yol bugünün tarihini alır."""
     out = site / "sitemap.xml"
     if noindex or not site_url:
         out.unlink(missing_ok=True)
         return
     day = time.strftime("%Y-%m-%d", time.gmtime())
-    rows = "".join(f'  <url><loc>{html.escape(site_url + p)}</loc><lastmod>{day}</lastmod></url>\n'
+    lastmod = lastmod or {}
+    rows = "".join(f'  <url><loc>{html.escape(site_url + p)}</loc><lastmod>{lastmod.get(p, day)}</lastmod></url>\n'
                    for p in ["", *paths])
     out.write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
                    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                    + rows + '</urlset>\n', encoding="utf-8")
+
+
+def _git_day(root, *rels):
+    """Verilen yolların son değişiklik günü (YYYY-MM-DD). Commit edilmemiş değişiklik varsa ya da
+    git yoksa bugün: site haritası her derlemede tüm sayfalara yeni tarih basmasın, ama gerçek
+    içerik değişikliği de gecikmesin."""
+    today = time.strftime("%Y-%m-%d", time.gmtime())
+    try:
+        dirty = subprocess.run(["git", "status", "--porcelain", "--", *rels], cwd=root,
+                               capture_output=True, text=True, timeout=30)
+        if dirty.returncode or dirty.stdout.strip():
+            return today
+        r = subprocess.run(["git", "log", "-1", "--format=%cs", "--", *rels], cwd=root,
+                           capture_output=True, text=True, timeout=30)
+        return r.stdout.strip() or today
+    except (OSError, subprocess.SubprocessError):
+        return today
+
+
+def content_dates(root, paths):
+    """Site haritası lastmod değerleri: ders/bölüm sayfası `data/<slug>/` (ve sayfaları yazan
+    build.py) en son ne zaman değiştiyse o gün; kök adres bunların en yenisi."""
+    gen = "generator/scripts/build.py"
+    by_slug, out = {}, {}
+    for p in paths:
+        slug = p.split("/")[1]
+        if slug not in by_slug:
+            by_slug[slug] = _git_day(root, f"data/{slug}", gen)
+        out[p] = by_slug[slug]
+    out[""] = max([*out.values(), _git_day(root, "data/university.json", "generator/site-template/index.html", gen)])
+    return out
 
 
 STATIC_DIR = "ders"
@@ -679,10 +712,43 @@ def _desc(text, limit=155):
     return t if len(t) <= limit else t[:limit].rsplit(" ", 1)[0].rstrip(",;:") + "…"
 
 
-def _static_page(*, title, desc, canonical, depth, robots, csp, v, name, body):
+def json_ld(obj):
+    """Yapılandırılmış veri (schema.org JSON-LD) bloğu. Veri bloğudur, betik değildir: CSP
+    `script-src 'self'` onu engellemez, tarayıcı çalıştırmaz, arama motorları okur.
+    `</` kaçışı metnin bloğu erken kapatmasını önler."""
+    if not obj:
+        return ""
+    text = json.dumps(obj, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    return f'<script type="application/ld+json">{text}</script>\n'
+
+
+def course_code(c):
+    """`course` alanının başındaki ders kodu (ör. "TÜR201U - Türk Dili I" -> "TÜR201U")."""
+    m = re.match(r"\s*([A-ZÇĞİÖŞÜ]{2,5}\d{3}[A-Z]?)\b", c.get("course") or "")
+    return m.group(1) if m else ""
+
+
+def _chapter_lead(summary):
+    """Bölüm özetleri çoğunlukla "Bu bölümde ..." diye açılır; arama sonucunda bu kalıp yer
+    kaplamasın diye atılır ve cümle büyük harfle başlar."""
+    t = re.sub(r"^\s*Bu (?:bölüm|ünite)(?:de|nin amacı)[,:]?\s*", "", summary or "")
+    if t and t != summary:
+        t = ("İ" if t[0] == "i" else t[0].upper()) + t[1:]
+    return t
+
+
+def _static_page(*, title, desc, canonical, depth, robots, csp, v, name, body, site_url="", jsonld=None):
     up = "../" * depth
     canon = f'<link rel="canonical" href="{html.escape(canonical)}">\n' if canonical else ""
     og_url = f'<meta property="og:url" content="{html.escape(canonical)}">\n' if canonical else ""
+    if site_url:  # paylaşım önizlemesi: sitenin ortak görseli (og:image mutlak adres ister)
+        img = html.escape(site_url + "og-image.png")
+        og_url += (f'<meta property="og:image" content="{img}">\n'
+                   '<meta property="og:image:width" content="1200">\n'
+                   '<meta property="og:image:height" content="630">\n'
+                   '<meta name="twitter:card" content="summary_large_image">\n'
+                   f'<meta name="twitter:image" content="{img}">\n')
+    og_url += json_ld(jsonld)
     return f"""<!doctype html>
 <html lang="tr">
 <head>
@@ -732,8 +798,23 @@ def write_static_pages(site, site_url, uni, data, robots, v, csp_meta):
         cdir = root / slug
         cdir.mkdir(parents=True)
         crel = f"{STATIC_DIR}/{slug}/"
-        cdesc = _desc(f"{subject}: {len(chapters)} bölümlük ücretsiz çalışma notları, çıkmış sorular ve "
-                      f"deneme sınavları. " + " ".join(ch["title"] for ch in chapters), 160)
+        code = course_code(c)
+        label = f"{code} {subject}".strip()
+        curl = site_url + crel if site_url else ""
+        cdesc = _desc(f"AÖF İlahiyat {label}: {len(chapters)} bölümlük ücretsiz ders notları, bölüm özetleri, "
+                      f"çıkmış sorular ve deneme sınavları. Konular: " + ", ".join(ch["title"] for ch in chapters), 160)
+        publisher = {"@type": "Organization", "name": name, **({"url": site_url} if site_url else {})}
+        about = {"@type": "Course", "name": c.get("course") or subject, "inLanguage": "tr",
+                 **({"courseCode": code} if code else {})}
+        crumbs = [{"@type": "ListItem", "position": 1, "name": name, **({"item": site_url} if site_url else {})},
+                  {"@type": "ListItem", "position": 2, "name": subject, **({"item": curl} if curl else {})}]
+        cld = {"@context": "https://schema.org", "@graph": [
+            {"@type": "CollectionPage", "name": f"{subject} ders notları", "description": cdesc,
+             **({"url": curl, "@id": curl} if curl else {}), "inLanguage": "tr", "isAccessibleForFree": True,
+             "about": about, "publisher": publisher,
+             "hasPart": [{"@type": "LearningResource", "name": f"{i}. {ch['title']}",
+                          **({"url": f"{curl}{i}/"} if curl else {})} for i, ch in enumerate(chapters, 1)]},
+            {"@type": "BreadcrumbList", "itemListElement": crumbs}]}
         rows = "\n".join(
             f'<li><a href="{i}/">{i}. {html.escape(ch["title"])}</a>'
             + (f'<br><span class="muted small">{html.escape(_desc(ch.get("summary"), 220))}</span>' if ch.get("summary") else "")
@@ -744,9 +825,9 @@ def write_static_pages(site, site_url, uni, data, robots, v, csp_meta):
                 + f'<h2>Bölümler</h2>\n<ol class="static-chapters">\n{rows}\n</ol>\n'
                 f'<p><a class="btn" href="../../#/course/{slug}">Derse etkileşimli sürümde git</a></p>')
         (cdir / "index.html").write_text(_static_page(
-            title=f"{subject}: ücretsiz ders notları | {name}", desc=cdesc,
-            canonical=site_url + crel if site_url else "", depth=2, robots=robots, csp=csp_meta,
-            v=v, name=name, body=body), encoding="utf-8")
+            title=f"{subject}{f' ({code})' if code else ''} ders notları ve özetleri | {name}", desc=cdesc,
+            canonical=curl, depth=2, robots=robots, csp=csp_meta,
+            v=v, name=name, body=body, site_url=site_url, jsonld=cld), encoding="utf-8")
         paths.append(crel)
         for i, ch in enumerate(chapters, 1):
             (cdir / str(i)).mkdir()
@@ -770,10 +851,22 @@ def write_static_pages(site, site_url, uni, data, robots, v, csp_meta):
                     + f'<p><a class="btn" href="../../../#/course/{slug}/chapter/{i}">Bölümü etkileşimli sürümde aç</a></p>\n'
                     + (f'<h2>Çalışma notları</h2>\n<div class="notes">\n{md_to_html(notes)}\n</div>\n' if notes.strip() else "")
                     + (f'<p class="btn-row">{" ".join(nav)}</p>' if nav else ""))
+            url = site_url + rel if site_url else ""
+            desc = _desc(f"{label} {i}. bölüm ders notu ve özeti: "
+                         + (_chapter_lead(summary) or _desc(notes, 400) or ch["title"]))
+            ld = {"@context": "https://schema.org", "@graph": [
+                {"@type": "LearningResource", "name": f"{i}. {ch['title']}", "description": desc,
+                 **({"url": url, "@id": url} if url else {}), "inLanguage": "tr", "isAccessibleForFree": True,
+                 "learningResourceType": "Ders notu", "educationalLevel": "Ön lisans",
+                 **({"teaches": ch["objectives"]} if ch.get("objectives") else {}),
+                 "about": about, "publisher": publisher,
+                 **({"isPartOf": {"@id": curl}} if curl else {})},
+                {"@type": "BreadcrumbList", "itemListElement": crumbs + [
+                    {"@type": "ListItem", "position": 3, "name": f"{i}. {ch['title']}", **({"item": url} if url else {})}]}]}
             (cdir / str(i) / "index.html").write_text(_static_page(
-                title=f"{i}. {ch['title']} | {subject}", desc=_desc(ch.get("summary") or ch.get("notes") or ch["title"]),
-                canonical=site_url + rel if site_url else "", depth=3, robots=robots, csp=csp_meta,
-                v=v, name=name, body=body), encoding="utf-8")
+                title=f"{subject} {i}. bölüm: {ch['title']} | ders notu", desc=desc,
+                canonical=url, depth=3, robots=robots, csp=csp_meta,
+                v=v, name=name, body=body, site_url=site_url, jsonld=ld), encoding="utf-8")
             paths.append(rel)
     return paths
 
@@ -899,12 +992,18 @@ if __name__ == "__main__":
     gsv_tag = f'<meta name="google-site-verification" content="{html.escape(gsv)}">\n' if gsv else ""
     page = (TEMPLATE_DIR / "index.html").read_text(encoding="utf-8")
     csp_meta = "".join(re.findall(r'<meta http-equiv="Content-Security-Policy"[^>]*>\n', page))
+    home_ld = json_ld({"@context": "https://schema.org", "@type": "WebSite", "name": uni["name"],
+                       "description": desc, "inLanguage": "tr", **({"url": site_url} if site_url else {}),
+                       "hasPart": [{"@type": "CollectionPage", "name": f'{x.get("subject") or x["slug"]} ders notları',
+                                    **({"url": f'{site_url}{STATIC_DIR}/{x["slug"]}/'} if site_url else {})}
+                                   for x in data]})
     static_links = " · ".join(f'<a href="{STATIC_DIR}/{x["slug"]}/">{html.escape(x.get("subject") or x["slug"])}</a>'
                               for x in data)
     for k, val in {"{{NAME}}": html.escape(uni["name"]), "{{TAGLINE}}": html.escape(uni.get("tagline", "")),
                    "{{DESCRIPTION}}": html.escape(desc), "{{ISSUER}}": issuer,
                    "{{PRIMARY}}": primary, "{{SHORT}}": html.escape(short), "{{URL}}": html.escape(site_url),
-                   "{{ROBOTS}}": robots, "{{GSV}}": gsv_tag, "{{STATIC_LINKS}}": static_links}.items():
+                   "{{ROBOTS}}": robots, "{{GSV}}": gsv_tag, "{{STATIC_LINKS}}": static_links,
+                   "{{JSONLD}}": home_ld}.items():
         page = page.replace(k, val)
     if not site_url:  # adres bilinmiyorsa mutlak adres isteyen etiketleri at (görsel göreli kalır)
         page = re.sub(r'<link rel="canonical" href="">\n|<meta property="og:url" content="">\n', "", page)
@@ -917,7 +1016,7 @@ if __name__ == "__main__":
     (site / "manifest.webmanifest").write_text(manifest, encoding="utf-8")
     v = content_version(site, page)
     static_paths = write_static_pages(site, site_url, uni, data, robots, v, csp_meta)
-    write_sitemap(site, site_url, noindex, static_paths)
+    write_sitemap(site, site_url, noindex, static_paths, content_dates(proj.root, static_paths))
     (site / "index.html").write_text(page.replace("{{V}}", v), encoding="utf-8")
     shell = shell_manifest(site)
     sw = (TEMPLATE_DIR / "sw.js").read_text(encoding="utf-8").replace("{{V}}", v).replace("/*SHELL*/[]", json.dumps(shell))
