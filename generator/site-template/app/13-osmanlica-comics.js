@@ -793,9 +793,9 @@
     const courseUnits = slug ? sonturUnits(slug) : [];
     const unite = courseUnits.some((x) => x.u.unite === +query.unite) ? +query.unite : 0;
     const units = unite ? courseUnits.filter((x) => x.u.unite === unite) : sonturUnits(slug);
-    const st = study.cizgi || {};
     const bank = questionBank();
-    const mist = openMistakes().filter(([id]) => bank.has(id) && (!slug || courseOfId(id) === slug)).length;
+    const mist = openMistakes().filter(([id]) => bank.has(id) && (!slug || courseOfId(id) === slug) && (!unite || bank.get(id).unit === unite)).length;
+    const st = study.cizgi || {};
     const head = `<p class="crumbs"><a href="#/calisma">Çalışma masan</a> / Son Tur</p>
       <p class="eyebrow">Sınav sabahı</p><h1>Son Tur</h1>
       <p class="lead muted">${plan ? `${esc(plan.exam.name)} \u00b7 ${plan.days <= 0 ? "sınav bugün" : `${plan.days} gün kaldı`}. ` : ""}Yeni konu yok: her ünitenin tek kuralı, sınav tuzakları, tek bakışta özet ve açık hataların. Bir ders yaklaşık 10-15 dakika sürer; sınav sabahı o günün dersini seç.</p>`;
@@ -837,7 +837,7 @@
       ${traps.length ? step(2, "Tuzak Defteri", "Çıkmış sınavların tuzakları. Açtıkların çizgi roman sayfasında da açılmış görünür.") + trapHtml : ""}
       ${sums.length ? step(3, "Tek Bakışta", "Değerler gizli. Önce hatırla, sonra şeride dokun.") + sumHtml : ""}
       ${step(4, "Açık Hatalar", mist ? `${mist} soru hâlâ yanlış. Son olarak onları kapat.` : "Açık hatan yok.")}
-      <div class="btn-row">${mist ? `<a class="btn" href="#/hatalar${slug ? `?ders=${esc(slug)}` : ""}">Hatalarımı çöz</a>` : ""}<a class="btn ghost" href="#/son72">Son 72 saat</a></div>`;
+      <div class="btn-row">${mist ? `<a class="btn" href="#/hatalar${slug ? `?ders=${esc(slug)}${unite ? `&unite=${unite}` : ""}` : ""}">Hatalarımı çöz</a>` : ""}<a class="btn ghost" href="#/son72">Son 72 saat</a></div>`;
   }
   let sonturTick = null;
   function bindSonTur() {
