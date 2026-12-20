@@ -196,6 +196,24 @@ console.log(JSON.stringify({
         })
 
 
+class TestQueryStringInputsAreValidated(unittest.TestCase):
+    """Süzgeçli sayfalar URL değerlerini doğrular: bilinmeyen ?ders= yok sayılır, geçersiz ?unite=
+    uydurma çip/ölü bağlantı üretmez (B3 sınıfı hata başka sayfalara sıçramasın diye pimlenir)."""
+
+    def test_no_unguarded_ders_slug(self) -> None:
+        src = template_source()
+        self.assertNotIn('(query && query.ders) || ""', src,
+                         "?ders= bySlug ile doğrulanmalı: bilinmeyen ders tüm dersler gibi davranmalı")
+
+    def test_unite_filters_validate_their_input(self) -> None:
+        src = template_source()
+        # Hatalarım bölüm sınırıyla, Son Tur çizgi üniteleriyle doğrular; karışık testte ünite
+        # değeri gerçek checkbox'lara uymadığı için sessizce yok sayılır (ölü alan kaldırıldı).
+        self.assertIn("+query.unite <= (bySlug[slug].chapters || []).length", src)
+        self.assertIn("courseUnits.some((x) => x.u.unite === +query.unite)", src)
+        self.assertNotIn("units: query.unite ? [+query.unite] : []", src)
+
+
 class TestUnreviewableCardsAreCountedNowhere(unittest.TestCase):
     """Cevap anahtarı olmayan çıkmış soru kartı hiçbir sayaçta görünmez.
 

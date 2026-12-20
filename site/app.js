@@ -3342,7 +3342,6 @@
       mode: query.mod === "deneme" || query.mod === "alistirma" ? query.mod : saved.mode || "alistirma",
       courses: courses.length ? courses : COURSES.map((c) => c.slug),
       sources: saved.sources && saved.sources.length ? saved.sources : ["p", "f", "u"],
-      units: query.unite ? [+query.unite] : [],
       pool: MIX_POOLS.some(([k]) => k === query.havuz) ? query.havuz : (query.ders || query.unite ? "hepsi" : saved.pool || "hepsi"),
       count: MIX_COUNTS.includes(+query.n) ? +query.n : saved.count || 20,
       scope: !!(query.kapsam && activePlan()),
@@ -7172,7 +7171,8 @@
 
   function viewChat(query) {
     const q = String((query && query.q) || "").trim();
-    const slug = (query && query.ders) || "";
+    // Bilinmeyen ?ders= yok sayılır (tüm dersler): uydurma çip ya da yanıltıcı "cevap yok" olmasın.
+    const slug = query && bySlug[query.ders] ? query.ders : "";
     const courses = Object.keys(CHAT());
     if (!courses.length) {
       return `<p class="eyebrow">Soru &amp; Cevap</p><h1>Derslerine sor</h1>
@@ -7213,7 +7213,7 @@
     const input = document.getElementById("chat-q");
     const box = document.getElementById("chat-results");
     if (!input || !box) return;
-    const slug = (query && query.ders) || "";
+    const slug = query && bySlug[query.ders] ? query.ders : "";
     const paint = () => {
       const q = input.value.trim();
       const hits = q ? chatSearch(q, 5, slug) : [];

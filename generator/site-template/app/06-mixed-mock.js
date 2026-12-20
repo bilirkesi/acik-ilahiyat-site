@@ -22,7 +22,6 @@
       mode: query.mod === "deneme" || query.mod === "alistirma" ? query.mod : saved.mode || "alistirma",
       courses: courses.length ? courses : COURSES.map((c) => c.slug),
       sources: saved.sources && saved.sources.length ? saved.sources : ["p", "f", "u"],
-      units: query.unite ? [+query.unite] : [],
       pool: MIX_POOLS.some(([k]) => k === query.havuz) ? query.havuz : (query.ders || query.unite ? "hepsi" : saved.pool || "hepsi"),
       count: MIX_COUNTS.includes(+query.n) ? +query.n : saved.count || 20,
       scope: !!(query.kapsam && activePlan()),

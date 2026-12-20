@@ -16,6 +16,7 @@ from __future__ import annotations
 import argparse
 import re
 import sys
+import time
 import urllib.error
 import urllib.request
 
@@ -99,13 +100,7 @@ def check_sitemap(base: str) -> list[str]:
     return problems
 
 
-def main(argv: list[str]) -> int:
-    ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("base_url", nargs="?", default=DEFAULT_URL)
-    ap.add_argument("--sitemap", action="store_true", help="sitemap.xml adreslerinin de 200 döndüğünü kontrol et")
-    args = ap.parse_args(argv)
-    base = args.base_url.rstrip("/") + "/"
-
+def run_checks(base: str, sitemap: bool) -> list[str]:
     problems: list[str] = []
     try:
         index = fetch(base).decode("utf-8", "replace")
@@ -117,17 +112,39 @@ def main(argv: list[str]) -> int:
         problems.append(f"anasayfa okunamadı ({e})")
 
     problems += check_markers(base)
-    if args.sitemap:
+    if sitemap:
         problems += check_sitemap(base)
+    return problems
 
-    if problems:
-        sys.stdout.flush()
-        print("\nSMOKE FAIL:", file=sys.stderr)
-        for p in problems:
-            print(" -", p, file=sys.stderr)
-        return 1
-    print("\nSMOKE OK")
-    return 0
+
+def main(argv: list[str]) -> int:
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("base_url", nargs="?", default=DEFAULT_URL)
+    ap.add_argument("--sitemap", action="store_true", help="sitemap.xml adreslerinin de 200 döndüğünü kontrol et")
+    ap.add_argument("--wait", type=int, default=0, metavar="SN",
+                    help="işaretler eksikse bu süre boyunca yeniden dene (CDN yayılımı yarışı; CI 240 kullanır)")
+    ap.add_argument("--interval", type=int, default=20, metavar="SN", help="yeniden deneme aralığı (varsayılan 20)")
+    args = ap.parse_args(argv)
+    base = args.base_url.rstrip("/") + "/"
+
+    deadline = time.monotonic() + max(0, args.wait)
+    attempt = 1
+    while True:
+        problems = run_checks(base, args.sitemap)
+        if not problems:
+            print("\nSMOKE OK")
+            return 0
+        remaining = deadline - time.monotonic()
+        if remaining < args.interval:
+            sys.stdout.flush()
+            print("\nSMOKE FAIL:", file=sys.stderr)
+            for p in problems:
+                print(" -", p, file=sys.stderr)
+            return 1
+        print(f"deneme {attempt} eksik ({len(problems)} sorun); {args.interval}s sonra tekrar "
+              f"({int(remaining)}s kaldı)", file=sys.stderr)
+        time.sleep(args.interval)
+        attempt += 1
 
 
 if __name__ == "__main__":
