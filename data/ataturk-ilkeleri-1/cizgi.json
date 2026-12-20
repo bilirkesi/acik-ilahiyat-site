@@ -849,6 +849,961 @@
      "video": "assets/ataturk-ilkeleri-1/cizgi-video/u5-s5.mp4"
     }
    ]
+  },
+  {
+   "unite": 6,
+   "baslik": "Türkiye Cumhuriyeti'nin Kuruluş Belgesi: Lozan",
+   "sayfalar": "195-211",
+   "hafizaEvi": "Arşiv Konağı: Nuri Hoca'nın eski Osmanlı konağı. Masadaki terazi ünitenin kuralıdır (mavi mühür = Lozan'da karara bağlanan, turuncu kum saati = çözülemeyen ya da geçici). Duraklar ünite sırasıdır: Mudanya iskelesi (mütareke), telgrafhane (çift davet ve saltanatın kaldırılması), heyet odası (heyet, 14 madde, katılımcılar), konferans masası (birinci dönem ve kesinti), İzmir'den imza masasına (kesinti dönemi, ikinci dönem, imza), terazi (hükümler ve çözülemeyenler).",
+   "kural": {
+    "metin": "Nuri Hoca'nın terazisi Lozan'ı ikiye ayırır. Mavi mühürlü dosyalar Lozan'da karara bağlananlardır. Turuncu kum saatli dosyalar Lozan'da çözülemeyen ya da geçici kalanlardır. Yolculuk Mudanya'dan başlar: zaferin ilk diplomatik belgesi Mudanya, savaşı siyasi alanda bitiren Lozan'dır.",
+    "a": {
+     "etiket": "Mavi mühür · Lozan'da karara bağlanan",
+     "anlam": "Doğu Trakya ve Meriç; Karaağaç; Gökçeada ve Bozcaada; kapitülasyonlar ve Düyun-u Umumiye kaldırıldı; kabotaj; savaş tazminatı yok"
+    },
+    "b": {
+     "etiket": "Turuncu kum saati · çözülemeyen ya da geçici",
+     "anlam": "Musul; Boğazlar Komisyonu ve silahsız kıyılar (Montrö 1936); Fransa ile borç ödemesi; mübadelede établi; Hatay"
+    },
+    "sayfa": "207-210"
+   },
+   "tuzaklar": [
+    {
+     "kelime": "Çift davet",
+     "soru": "İstanbul Hükûmeti'nin de Lozan'a çağrılması Cumhuriyet'in ilanına mı yol açtı?",
+     "cevap": "Hayır. Saltanatın kaldırılmasına yol açtı: 1 Kasım 1922, Rıza Nur ve 78 arkadaşının önergesiyle, 16 Mart 1920'den geçerli.",
+     "serit": 2,
+     "panel": 4,
+     "sayfa": "198-199",
+     "sinav": "2025-2026 güz finali"
+    },
+    {
+     "kelime": "İlk diplomatik belge",
+     "soru": "Kurtuluş Savaşı'nın zaferini gösteren ilk diplomatik belge Lozan mı?",
+     "cevap": "Hayır, Mudanya Mütarekesi. TBMM Hükûmeti bununla İtilaf devletlerince resmen tanındı.",
+     "serit": 1,
+     "panel": 5,
+     "sayfa": "197",
+     "sinav": "2024-2025 güz finali"
+    },
+    {
+     "kelime": "Mudanya'nın önemi",
+     "soru": "Mudanya ile siyasi safha bitti ve Sevr yok sayıldı mı?",
+     "cevap": "Hayır. ASKERÎ safha bitti ve MONDROS yok sayıldı. Siyasi safhayı Lozan bitirdi.",
+     "serit": 1,
+     "panel": 4,
+     "sayfa": "197",
+     "sinav": "2023-2024, 2025-2026 güz finali"
+    },
+    {
+     "kelime": "Talimat",
+     "soru": "Osmanlı Bankası, heyete taviz verilmemesi istenen konular arasında mı?",
+     "cevap": "Hayır. Liste: güney ve doğu sınırı, Doğu Trakya'nın batı sınırı, adalar, kapitülasyonlar, azınlıklar, Düyun-u Umumiye, yabancı kurumlar.",
+     "serit": 3,
+     "panel": 2,
+     "sayfa": "200",
+     "sinav": "2022-2023, 2023-2024, 2025-2026 güz finali"
+    },
+    {
+     "kelime": "Musul",
+     "soru": "Musul Lozan'da Türkiye lehine çözüldü mü?",
+     "cevap": "Hayır, çözülemedi. Haliç Konferansı'nda uzlaşılamadı, Milletler Cemiyeti Irak'tan yana karar verdi; 1926 Ankara Antlaşması ile Irak'a bırakıldı.",
+     "serit": 6,
+     "panel": 4,
+     "sayfa": "209-210",
+     "sinav": "2024-2025 güz finali"
+    }
+   ],
+   "ozet": {
+    "baslik": "Lozan terazisi tek bakışta",
+    "sutunlar": [
+     "Konu",
+     "Mavi mühür: karara bağlanan",
+     "Turuncu kum saati: çözülemeyen ya da geçici"
+    ],
+    "satirlar": [
+     [
+      "Batı sınırı",
+      "Doğu Trakya; Meriç; Karaağaç",
+      "Batı Trakya (halk oylaması reddedildi)"
+     ],
+     [
+      "Adalar",
+      "Gökçeada; Bozcaada; Tavşan Adaları",
+      "—"
+     ],
+     [
+      "Güney sınırı",
+      "Ankara Antlaşması (1921) sınırı",
+      "Musul; Hatay"
+     ],
+     [
+      "Kapitülasyonlar",
+      "kapitülasyonlar kaldırıldı; kabotaj",
+      "adli danışmanlar beş yıl; gümrük tarifeleri 1929'a kadar"
+     ],
+     [
+      "Borçlar",
+      "Düyun-u Umumiye kaldırıldı; borçlar paylaştırıldı",
+      "Fransa ile borç ödemesi"
+     ],
+     [
+      "Boğazlar",
+      "işgal kalktı",
+      "Boğazlar Komisyonu; 15'er km silahsız kıyı; Montrö"
+     ],
+     [
+      "Nüfus",
+      "mübadele sözleşmesi (30 Ocak 1923)",
+      "établi anlaşmazlığı"
+     ],
+     [
+      "Tazminat",
+      "savaş tazminatı yok",
+      "—"
+     ]
+    ],
+    "a": 1,
+    "b": 2,
+    "sayfa": "207-210"
+   },
+   "seritler": [
+    {
+     "id": 1,
+     "baslik": "Mudanya iskelesi: Silahlar susuyor",
+     "sayfalar": "195-197",
+     "paneller": [
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u6-s1-p1.webp",
+       "sahne": "Nuri Hoca'nın eski Osmanlı konağındaki arşiv odası; masada pirinç bir terazi, bir kefesinde mavi mühürlü dosyalar, diğerinde turuncu kum saatli dosyalar. Defne defterini açmış, Nuri Hoca teraziyi gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Bu terazi Lozan'ın özeti. Mavi mühürlüler Lozan'da çözülenler, turuncu kum saatliler çözülemeyen ya da geçici kalanlar."
+        },
+        {
+         "kim": "Defne",
+         "metin": "O hâlde yolculuk Lozan'dan değil, Mudanya'dan başlıyor."
+        }
+       ],
+       "kanca": "Arşiv konağı = Ünite 6. Terazi: MAVİ MÜHÜR = Lozan'da çözüldü, TURUNCU KUM SAATİ = çözülemedi ya da geçici kaldı.",
+       "sayfa": "195"
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u6-s1-p2.webp",
+       "sahne": "Marmara kıyısında ahşap bir iskele ve yanında cumbalı, ahşap bir sahil evi; körfezde demirli bir vapur ve bir savaş gemisi. Defne ile Nuri Hoca iskelede, eve bakıyor; içeride yüzü seçilmeyen subayların siluetleri.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "3 Ekim 1922'de görüşmeler bu evde başladı. TBMM'yi Batı Cephesi Komutanı İsmet Paşa temsil etti."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Yunan heyeti masaya oturmadı; gelişmeleri bir gemiden izledi. Yunanistan'ı İngiltere temsil etti."
+        }
+       ],
+       "kanca": "Körfezdeki gemi = Yunan heyeti görüşmelere katılmadı, gemiden izledi; Yunanistan'ı İngiltere temsil etti. TBMM'nin temsilcisi: İsmet Paşa.",
+       "sayfa": "196",
+       "cikmis": [
+        {
+         "konu": "Yunan heyetinin gemiden izlediği antlaşma: Mudanya Mütarekesi",
+         "sinav": "2023-2024 güz finali",
+         "sayfa": "196"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u6-s1-p3.webp",
+       "sahne": "Sahil evinin içinde boş bir müzakere masası; masada bir harita üzerinde bir nehir çizgisi ve nehrin doğusunda üç küçük kale maketi; yanında bir kum saati ve on beş taneli bir tespih. Nuri Hoca maketleri gösteriyor, Defne not alıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Yunan askeri Doğu Trakya'yı on beş günde boşaltacak, bölge otuz günde Türk yönetimine geçecekti."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Ama barış imzalanana kadar Türk ordusu Doğu Trakya'ya geçemeyecekti; yalnız 8.000'i aşmayan jandarma gidecekti."
+        }
+       ],
+       "kanca": "Üç kale = Edirne, Kırklareli, Tekirdağ. SINAVDA tuzak madde: 'Türk ordusu Doğu Trakya'dan çekilmeyecek' YANLIŞ; doğrusu barışa kadar Türk ordusu Doğu Trakya'ya GEÇEMEZ, en çok 8.000 jandarma.",
+       "sayfa": "196",
+       "cikmis": [
+        {
+         "konu": "Mudanya Mütarekesi'nin maddelerinden biri olmayan",
+         "sinav": "2022-2023, 2025-2026 güz finali",
+         "sayfa": "196"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u6-s1-p4.webp",
+       "sahne": "İskelede kırık bir eski mühür ve yere bırakılmış paslı bir tüfek; arkada denize açılan vapur. Defne kırık mührü eline almış, Nuri Hoca iki parmağını kaldırmış.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Mudanya ile Millî Mücadele'nin askerî safhası bitti, Mondros Mütarekesi yok sayıldı."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "15 Mayıs 1919'da İzmir'in işgaliyle başlayan Türk-Yunan çatışması da sona erdi; Edirne dâhil Doğu Trakya savaşsız kurtuldu."
+        }
+       ],
+       "kanca": "Kırık mühür = MONDROS yok sayıldı (Sevr değil!). Paslı tüfek = ASKERÎ safha bitti (siyasi safha Lozan'la biter). SINAVDA tuzak: 'siyasi safha bitti, Sevr yok sayıldı'.",
+       "sayfa": "197",
+       "cikmis": [
+        {
+         "konu": "Mudanya Mütarekesi'nin önemi",
+         "sinav": "2023-2024, 2025-2026 güz finali",
+         "sayfa": "197"
+        },
+        {
+         "konu": "Doğu Trakya'yı savaşmadan kazandıran antlaşma",
+         "sinav": "2024-2025 yaz okulu",
+         "sayfa": "197"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u6-s1-p5.webp",
+       "sahne": "Arşiv odasında masaya mavi mühürlü ilk dosya konuyor; mühür parlıyor. Defne defterinde bir satırın üstünü çizip yanına bir şey yazıyor, Nuri Hoca gülümsüyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Mudanya ile TBMM Hükûmeti İtilaf devletlerince resmen tanındı."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Demek zaferi gösteren ilk diplomatik ve siyasi belge Lozan değil, Mudanya!"
+        }
+       ],
+       "kanca": "İlk mavi mühür = MUDANYA: TBMM resmen tanındı; Kurtuluş Savaşı'nın zaferini gösteren İLK diplomatik ve siyasi belge. Lozan ise savaşı siyasi alanda bitirir.",
+       "sayfa": "197",
+       "cikmis": [
+        {
+         "konu": "TBMM Hükûmeti'nin resmen tanınmasını sağlayan ilk diplomatik belge: Mudanya",
+         "sinav": "2024-2025 güz finali, 2021-2022 yaz okulu",
+         "sayfa": "197"
+        }
+       ]
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Mudanya Mütarekesi'nin önemi ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+       "secenekler": [
+        "Millî Mücadele'nin siyasi safhası başarıyla sonuçlanmış, Sevr Antlaşması yok sayılmıştır.",
+        "Türk-Yunan çatışması sona ermiştir.",
+        "Edirne dâhil Doğu Trakya savaş yapılmadan kurtarılmıştır.",
+        "TBMM Hükûmeti İtilaf devletlerince resmen tanınmıştır.",
+        "Kurtuluş Savaşı'nın zaferle sonuçlandığını gösteren ilk diplomatik belgedir."
+       ],
+       "cevap": 0,
+       "sayfa": "197",
+       "cikmis": "2023-2024, 2025-2026 güz finali"
+      },
+      {
+       "soru": "Yunan delege heyetinin görüşmelere doğrudan katılmayıp gelişmeleri bir gemiden izlediği ve Yunanistan'ı İngiltere'nin temsil ettiği antlaşma hangisidir?",
+       "secenekler": [
+        "Mondros Mütarekesi",
+        "Mudanya Mütarekesi",
+        "Ankara Antlaşması",
+        "Lozan Barış Antlaşması",
+        "Gümrü Antlaşması"
+       ],
+       "cevap": 1,
+       "sayfa": "196",
+       "cikmis": "2023-2024 güz finali"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "baslik": "Telgrafhane: İki davetiye, tek temsilci",
+     "sayfalar": "198-199",
+     "paneller": [
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u6-s2-p1.webp",
+       "sahne": "Konakta eski bir telgrafhane köşesi: pirinç telgraf makinesinden uzun bir kâğıt şerit akıyor; masada iki ayrı zarf. Nuri Hoca şeridi tutuyor, Defne zarflara bakıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "TBMM 20 Ekim 1922 notasıyla konferansın İzmir'de toplanmasını önerdi."
+        },
+        {
+         "kim": "Defne",
+         "metin": "İtilaf devletleri ise tarafsız İsviçre'nin Lozan şehrini ve 13 Kasım 1922'yi seçti."
+        }
+       ],
+       "kanca": "Telgraf şeridi = davet süreci: TBMM'nin teklifi İZMİR, İtilafın seçimi tarafsız LOZAN (13 Kasım 1922).",
+       "sayfa": "198"
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u6-s2-p2.webp",
+       "sahne": "Masada iki zarf yan yana: biri Ankara yönünü gösteren bir pusulayla, öteki İstanbul siluetli bir mühürle mühürlü. Defne iki zarfı iki eliyle havaya kaldırmış, şaşkın; Nuri Hoca kaşlarını çatmış.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "28 Ekim 1922 notasıyla iki hükûmeti birden mi çağırdılar?"
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Evet. Ankara'yı çağırmak TBMM'nin meşruluğunu pekiştirdi; İstanbul'u da çağırmak ise TBMM'de ikilik yaratma girişimi diye görüldü."
+        }
+       ],
+       "kanca": "İki zarf = 28 Ekim 1922 çift davet. Amaç: Türk milleti arasında İKİLİK yaratmak.",
+       "sayfa": "198",
+       "cikmis": [
+        {
+         "konu": "İtilafın İstanbul Hükûmeti'ni de çağırmasının amacı: ikilik yaratmak",
+         "sinav": "2021-2022, 2024-2025 güz finali",
+         "sayfa": "198"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u6-s2-p3.webp",
+       "sahne": "Konağın penceresinden Ankara'daki ilk Meclis binası uzaktan görünüyor; binanın önünde yüzleri seçilmeyen kalabalık. Odada Defne ile Nuri Hoca eski bir gazete sayfasını birlikte inceliyor; gazetede yazı yok, yalnızca bir bina çizimi var.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Türk milletinin tek temsilcisi kimdi? Meclis bu soruya kesin bir cevap vermek zorundaydı."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Yani iki başlı temsil olmayacaktı."
+        }
+       ],
+       "kanca": "Uzaktaki tek bina = tek temsilci TBMM. İki başlı temsil olmaz.",
+       "sayfa": "198"
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u6-s2-p4.webp",
+       "sahne": "Masada ortasından ikiye ayrılmış süslü bir belge: sol yarısı kırmızı kurdeleli, sağ yarısı yeşil kurdeleli; sol yarı bir kutuya kaldırılıyor. Defne kutuyu kapatıyor, Nuri Hoca sağ yarıyı tutuyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Dr. Rıza Nur ve 78 arkadaşının önergesiyle 1 Kasım 1922'de saltanat halifelikten ayrılıp kaldırıldı."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Hem de İstanbul'un işgal edildiği 16 Mart 1920'den geçerli olarak. Davetin sonucu Cumhuriyet değil, saltanatın kaldırılmasıymış!"
+        }
+       ],
+       "kanca": "İkiye ayrılan belge = SALTANAT ile HİLAFET ayrıldı; saltanat kalktı (1 Kasım 1922, 16 Mart 1920'den geçerli). SINAVDA tuzak: 'Cumhuriyet'in ilanı'.",
+       "sayfa": "198-199",
+       "cikmis": [
+        {
+         "konu": "İstanbul Hükûmeti'nin Lozan'a çağrılmasını engellemek için yapılan girişim: saltanatın kaldırılması",
+         "sinav": "2025-2026 güz finali",
+         "sayfa": "198-199"
+        },
+        {
+         "konu": "Rıza Nur ve 78 arkadaşının önergesiyle 1 Kasım 1922'de kaldırılan: saltanat",
+         "sinav": "2021-2022 güz finali",
+         "sayfa": "198-199"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u6-s2-p5.webp",
+       "sahne": "Dolmabahçe rıhtımına benzeyen bir rıhtımda uzaklaşan gri bir zırhlının silueti; rıhtımda boş bir sedir ve yere düşmüş bir yaprak takvim. Defne ile Nuri Hoca konağın penceresinden bu manzarayı gösteren eski bir tabloya bakıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Tevfik Paşa 4 Kasım'da sadrazamlıktan istifa etti. Vahdettin 17 Kasım'da Malaya zırhlısıyla Malta'ya gitti."
+        },
+        {
+         "kim": "Defne",
+         "metin": "18 Kasım 1922'de Abdülmecit Efendi'yi TBMM halife seçti. Artık Lozan'a tek heyet gidecekti."
+        }
+       ],
+       "kanca": "Uzaklaşan zırhlı = Malaya (17 Kasım 1922, Malta). 4 Kasım Tevfik Paşa istifa, 18 Kasım Abdülmecit halife. SINAVDA tuzak: 'Mehmet Reşat, ABD'ye sığındı'.",
+       "sayfa": "199"
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "TBMM Hükûmeti'nin, İstanbul Hükûmeti'nin Lozan Barış Konferansı'na temsilci göndermesini ve zafere ortak olmasını engellemek için yaptığı girişim hangisidir?",
+       "secenekler": [
+        "Cumhuriyet'in ilanı",
+        "Halifeliğin kaldırılması",
+        "Saltanatın kaldırılması",
+        "Ankara'nın başkent olması",
+        "Teşkilat-ı Esasiye'nin kabulü"
+       ],
+       "cevap": 2,
+       "sayfa": "198-199",
+       "cikmis": "2025-2026 güz finali"
+      },
+      {
+       "soru": "Saltanatın kaldırılmasından sonra TBMM tarafından halife seçilen kimdir?",
+       "secenekler": [
+        "Vahdettin",
+        "Abdülmecit Efendi",
+        "Tevfik Paşa",
+        "Mehmet Reşat",
+        "Ahmet İzzet Paşa"
+       ],
+       "cevap": 1,
+       "sayfa": "199"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "baslik": "Heyet odası: Bavuldaki on dört madde",
+     "sayfalar": "199-201",
+     "paneller": [
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u6-s3-p1.webp",
+       "sahne": "Konakta bir yolculuk odası: masada üç deri bavul yan yana, birinin üstünde bir başkanlık mührü; duvarda boş bir askılık. Nuri Hoca üç bavulu sayıyor, Defne dördüncü bir sandalyenin boş olduğunu gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Yusuf Kemal Bey istifa edince Hariciye Vekili İsmet Paşa oldu ve başdelege seçildi. Yardımcıları Dr. Rıza Nur ile Hasan Saka'ydı."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Rauf Bey heyette yoktu; ben o sandalyeyi boş bırakıyorum."
+        }
+       ],
+       "kanca": "Üç bavul = Türk heyeti: İSMET PAŞA (başdelege), Dr. Rıza Nur, Hasan Saka. Boş sandalye = Rauf (Orbay) heyette YOK.",
+       "sayfa": "199-200",
+       "cikmis": [
+        {
+         "konu": "Lozan'a giden Türk heyetinin başdelegesi: İsmet Paşa",
+         "sinav": "2025-2026 güz finali, 2021-2022, 2025-2026 yaz okulu",
+         "sayfa": "200"
+        },
+        {
+         "konu": "Heyette yer almayan: Rauf Orbay",
+         "sinav": "2025-2026 güz finali",
+         "sayfa": "200"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u6-s3-p2.webp",
+       "sahne": "Açık bir bavulun içinde düzgünce dizilmiş on dört mühürlü küçük zarf; bavulun kapağında içe dönük bir pusula. Defne zarfları parmağıyla sayıyor, Nuri Hoca bavulun kapağını tutuyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Heyete on dört maddelik bir direktif verildi; temel ilke Misak-ı Millî'ydi."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Güney ve doğu sınırı, Doğu Trakya'nın batı sınırı, adalar, kapitülasyonlar, azınlıklar, Düyun-u Umumiye ve yabancı kurumlarda taviz yok."
+        }
+       ],
+       "kanca": "On dört zarf = 14 maddelik direktif, esas MİSAK-I MİLLÎ. Taviz yok: sınırlar, adalar, kapitülasyonlar, azınlıklar, Düyun-u Umumiye, yabancı kurumlar. SINAVDA tuzak: 'Osmanlı Bankası', 'sınır aşan sular' listede YOK.",
+       "sayfa": "200",
+       "cikmis": [
+        {
+         "konu": "Lozan heyetine taviz verilmemesi talimatı verilen konulardan olmayan",
+         "sinav": "2022-2023, 2023-2024, 2025-2026 güz finali, 2022-2023 yaz okulu",
+         "sayfa": "200"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u6-s3-p3.webp",
+       "sahne": "Bavulun dibinde kırmızı kurdeleyle bağlı iki zarf ayrıca duruyor; yanında kapatılmış bir kapı tokmağı. Nuri Hoca iki zarfı kaldırıyor, Defne ciddi bir yüzle dinliyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "İki konuda kesinlikle taviz verilmeyecekti: Doğu Anadolu'da Ermenilere toprak verilmesi ve kapitülasyonlar."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Gerekirse görüşmeler kesilecekti. Kapı tokmağı bu yüzden burada."
+        }
+       ],
+       "kanca": "Kırmızı kurdeleli iki zarf = ASLA taviz yok: Ermenilere toprak ve KAPİTÜLASYONLAR; gerekirse görüşmeleri kes.",
+       "sayfa": "200"
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u6-s3-p4.webp",
+       "sahne": "Konakta uzun bir yemek masasının etrafına dizilmiş, farklı renklerde, yazısız ve bayraksız beş grup sandalye; masanın başında dört sandalye, yanında dört sandalye, köşede tek bir hafif sandalye. Defne grupları parmağıyla ayırıyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Katılımcılar beş gruptu. Çağrı yapanlar İngiltere, Fransa, İtalya ve Japonya."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Bütün görüşmelere katılanlar Türkiye, Yunanistan, Romanya ve Yugoslavya. Köşedeki hafif sandalye ise ABD'nin: yalnızca gözlemci."
+        }
+       ],
+       "kanca": "Beş grup sandalye: ÇAĞIRANLAR (İngiltere, Fransa, İtalya, Japonya), HEPSİNE KATILANLAR (Türkiye, Yunanistan, Romanya, Yugoslavya), GÖZLEMCİ ABD.",
+       "sayfa": "200-201",
+       "cikmis": [
+        {
+         "konu": "Lozan'a yalnızca gözlemci olarak katılan ülke: ABD",
+         "sinav": "2022-2023 güz finali, 2022-2023, 2025-2026 yaz okulu",
+         "sayfa": "200-201"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u6-s3-p5.webp",
+       "sahne": "Masanın ucunda iki ayrı küçük masa: birinin üstünde bir boğaz haritası ve iki fincan, ötekinin üstünde bir terazi ve ticaret defterleri. Nuri Hoca boğaz haritalı masayı, Defne ticaret defterli masayı gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Boğazlar konusu için Sovyet Rusya ve Bulgaristan çağrıldı."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Ticaret sözleşmelerine de Belçika ve Portekiz katıldı."
+        }
+       ],
+       "kanca": "Boğaz haritalı masa = SOVYET RUSYA ve BULGARİSTAN. Ticaret defterli masa = BELÇİKA ve PORTEKİZ.",
+       "sayfa": "200-201",
+       "cikmis": [
+        {
+         "konu": "Lozan'da yalnızca ticaret sözleşmelerine katılan devlet: Belçika",
+         "sinav": "2023-2024 güz finali, 2021-2022 yaz okulu",
+         "sayfa": "201"
+        }
+       ]
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Aşağıdakilerden hangisi Lozan Konferansı'na katılacak heyete taviz verilmemesi için talimat verilen konulardan biri değildir?",
+       "secenekler": [
+        "Kapitülasyonlar",
+        "Azınlıklar",
+        "Düyun-u Umumiye",
+        "Osmanlı Bankası",
+        "Adalar"
+       ],
+       "cevap": 3,
+       "sayfa": "200",
+       "cikmis": "2022-2023, 2023-2024, 2025-2026 güz finali, 2022-2023 yaz okulu"
+      },
+      {
+       "soru": "Aşağıdakilerden hangisi Lozan Barış Konferansı'nda sadece ticaret sözleşmelerine katılan devletlerden biridir?",
+       "secenekler": [
+        "Japonya",
+        "Romanya",
+        "Bulgaristan",
+        "Belçika",
+        "Sovyet Rusya"
+       ],
+       "cevap": 3,
+       "sayfa": "201",
+       "cikmis": "2023-2024 güz finali, 2021-2022 yaz okulu"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "baslik": "Konferans masası: Mondros değil, Mudanya",
+     "sayfalar": "200-203",
+     "paneller": [
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u6-s4-p1.webp",
+       "sahne": "Büyük, sade bir konferans salonu: yazısız, bayraksız ve dinî sembolsüz duvarlar, uzun bir masa ve boş sandalyeler; masanın üstünde bir hafta ileri çevrilmiş bir duvar takvimi. Defne takvimi gösteriyor, Nuri Hoca kapıda duruyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Konferans 13 Kasım'da toplanacaktı; neden bir hafta gecikti?"
+        },
+        {
+         "kim": "Nuri",
+         "metin": "İngiltere'de hükûmet değişti. Konferans 20 Kasım 1922'de açıldı; görüşme dili Fransızcaydı."
+        }
+       ],
+       "kanca": "Bir hafta ileri çevrilmiş takvim = gecikmenin nedeni İNGİLTERE'DE HÜKÛMET DEĞİŞİKLİĞİ. Açılış 20 Kasım 1922, dil Fransızca.",
+       "sayfa": "200-201",
+       "cikmis": [
+        {
+         "konu": "Lozan'ın bir hafta gecikmeli toplanmasının nedeni",
+         "sinav": "2023-2024 güz finali, 2024-2025 yaz okulu",
+         "sayfa": "200-201"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u6-s4-p2.webp",
+       "sahne": "Konferans masasında, arkadan görünen yüzü seçilmeyen bir Türk delegesinin silueti ayakta; karşısında yine arkadan görünen başka bir siluet. Masada iki kâğıt: biri yırtık ve solgun, öteki parlak ve sağlam. Defne ile Nuri Hoca salonun kenarından izliyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "İtilaf devletleri Mondros'u, Türkler Mudanya'yı esas almak istedi."
+        },
+        {
+         "kim": "Defne",
+         "metin": "İsmet Paşa Lord Curzon'a 'Ben buraya Mondros'tan değil, Mudanya'dan geldim' dedi."
+        }
+       ],
+       "kanca": "Solgun kâğıt = MONDROS (yenilgi), parlak kâğıt = MUDANYA (zafer). Sözün sahibi İSMET PAŞA, muhatabı Lord CURZON, yeri LOZAN.",
+       "sayfa": "201",
+       "cikmis": [
+        {
+         "konu": "'Mondros'tan değil, Mudanya'dan geldim' diyen: İsmet Paşa, Lozan'da",
+         "sinav": "2022-2023, 2025-2026 güz finali, 2021-2022, 2025-2026 yaz okulu",
+         "sayfa": "201"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u6-s4-p3.webp",
+       "sahne": "Salonun yan duvarında üç kapı; kapıların önünde üç farklı renkte, yazısız kürsü; Türk delegelerinin sandalyesi kürsülerden uzakta. Nuri Hoca üç kapıyı sayıyor, Defne boş Türk sandalyesine bakıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Üç komisyon kuruldu: arazi ve Boğazlar, azınlıklar ve hukuk, maliye ve iktisat. Başkanları Curzon, Garroni ve Barrère'di."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Türkiye birine başkanlık etmek istedi ama Curzon engelledi."
+        }
+       ],
+       "kanca": "Üç kapı = üç komisyon: ARAZİ-ASKERLİK-BOĞAZLAR (Curzon), AZINLIKLAR-HUKUK (Garroni), MALİYE-İKTİSAT (Barrère). Türkiye başkanlık alamadı.",
+       "sayfa": "201-202"
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u6-s4-p4.webp",
+       "sahne": "Masada dört ayrı dosya yığını; her yığının üstünde farklı bir nesne: bir petrol kandili ve küçük bir boğaz maketi, bir para kesesi, bir gemi çapası, bir nehir taşı. Defne yığınları tek tek gösteriyor, Nuri Hoca dinliyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "İngiltere ile Musul ve Boğazlar, Fransa ile borçlar ve kapitülasyonlar, İtalya ile adalar ve kabotaj tartışıldı."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Yunanistan ile de tazminat, Karaağaç sınırı ve ahali mübadelesi. Birinci dönemde sınırlar çözülemedi; ilerleme daha çok Boğazlar'daydı."
+        }
+       ],
+       "kanca": "Dört yığın: İNGİLTERE = Musul + Boğazlar (kandil + maket), FRANSA = borçlar + kapitülasyonlar (kese), İTALYA = adalar + kabotaj (çapa), YUNANİSTAN = tazminat + Karaağaç + mübadele (nehir taşı).",
+       "sayfa": "202"
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u6-s4-p5.webp",
+       "sahne": "Konferans masasında iki ağır dosya: biri para keseleriyle, öteki eski bir anahtarla bağlı; bir el bir dolma kalemi masaya geri bırakıyor; arkada kapanan bir kapı. Defne defterine bir satır yazıyor, Nuri Hoca kapıya bakıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Osmanlı borçları ve kapitülasyonlarda uzlaşılamadı. İsmet Paşa 'Memleketimi esarete mahkûm eden bir belgeye imza koyamam' dedi."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Görüşmeler 4 Şubat 1923'te kesildi, 23 Nisan'a kadar."
+        }
+       ],
+       "kanca": "Masaya geri bırakılan kalem = 4 ŞUBAT 1923 kesintisi. İki neden: OSMANLI BORÇLARI ve KAPİTÜLASYONLAR.",
+       "sayfa": "203",
+       "cikmis": [
+        {
+         "konu": "Lozan'ın 4 Şubat-23 Nisan 1923'te kesilmesine neden olan iki konu: borçlar ve kapitülasyonlar",
+         "sinav": "2022-2023 güz finali, 2023-2024 yaz okulu",
+         "sayfa": "203"
+        }
+       ]
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Lozan Barış Konferansı'nın bir hafta gecikmeli toplanmasının nedeni aşağıdakilerden hangisidir?",
+       "secenekler": [
+        "Yunanistan'ın konferansa katılmak istememesi",
+        "İngiltere'de hükûmet değişikliği yaşanması",
+        "İstanbul Hükûmeti'nin daveti reddetmesi",
+        "Sovyet heyetinin geç gelmesi",
+        "Konferans yerinin İzmir olarak değiştirilmesi"
+       ],
+       "cevap": 1,
+       "sayfa": "200-201",
+       "cikmis": "2023-2024 güz finali, 2024-2025 yaz okulu"
+      },
+      {
+       "soru": "Lozan görüşmelerinin 4 Şubat-23 Nisan 1923 tarihleri arasında kesintiye uğramasına neden olan iki konu hangi seçenekte birlikte verilmiştir?",
+       "secenekler": [
+        "Musul-Boğazlar",
+        "Adalar-Kabotaj",
+        "Osmanlı borçları-Kapitülasyonlar",
+        "Azınlıklar-Mübadele",
+        "Hatay-Karaağaç"
+       ],
+       "cevap": 2,
+       "sayfa": "203",
+       "cikmis": "2022-2023 güz finali, 2023-2024 yaz okulu"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "baslik": "İzmir'den imza masasına",
+     "sayfalar": "203-206",
+     "paneller": [
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u6-s5-p1.webp",
+       "sahne": "İzmir'de büyük bir kongre salonu: kürsü boş, sıralarda arkadan görünen çiftçi, tüccar, esnaf ve işçi kıyafetli yüzü seçilmeyen kalabalık; salonda yazısız bir pankart. Defne ile Nuri Hoca salonun arka sırasında.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Kesinti döneminde, 17 Şubat-4 Mart 1923'te İzmir'de Türkiye İktisat Kongresi toplandı."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Kazım Karabekir başkanlık etti, 1.135 üye katıldı ve Misak-ı İktisadi kabul edildi."
+        }
+       ],
+       "kanca": "İzmir kongre salonu = TÜRKİYE İKTİSAT KONGRESİ (17 Şubat-4 Mart 1923), başkan Kazım Karabekir, 1.135 üye, MİSAK-I İKTİSADİ. Lozan'daki ekonomik direnişin arka planı.",
+       "sayfa": "204",
+       "cikmis": [
+        {
+         "konu": "17 Şubat 1923'te toplanan kongrede alınan karar: Misak-ı İktisadi",
+         "sinav": "2023-2024, 2024-2025 güz finali",
+         "sayfa": "204"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u6-s5-p2.webp",
+       "sahne": "Ankara'da Meclis'in kapısında ahşap bir oy sandığı; yanında tek bir nisan çiçeği. Defne sandığı gösteriyor, Nuri Hoca başını sallıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Lozan'ın iki dönemi arasında Meclis'te gerginlik yaşandı; 1 Nisan 1923'te TBMM seçimlerin yenilenmesine karar verdi."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Barış masasına yeni bir Meclis hazırlanıyordu."
+        }
+       ],
+       "kanca": "Oy sandığı + nisan çiçeği = 1 NİSAN 1923 seçimlerin yenilenmesi kararı (iki dönem arası).",
+       "sayfa": "204"
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u6-s5-p3.webp",
+       "sahne": "Göl kıyısında bir otelin geniş terası; masada yeniden açılmış dosyalar ve bir bahar dalı. Defne ile Nuri Hoca terasın korkuluğuna dayanmış, göle bakıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "TBMM'nin 8 Mart tasarısına İtilaf devletleri 28 Mart'ta olumlu yanıt verdi. İkinci dönem 23 Nisan 1923'te Uşi'de başladı."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Fransa ve İtalya savaş tazminatı isteğinden vazgeçti."
+        }
+       ],
+       "kanca": "Bahar dalı = II. DÖNEM 23 Nisan 1923, Uşi. Fransa ve İtalya tazminattan vazgeçti.",
+       "sayfa": "205"
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u6-s5-p4.webp",
+       "sahne": "Masada bir nehir kıyısı maketi: nehrin doğu kıyısındaki küçük bir istasyon ve köy maketi bir tepsiye konup Türk tarafına itiliyor; yanında boş bir para kesesi. Nuri Hoca tepsiyi itiyor, Defne şaşırıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Yunanistan'dan tazminat istenmedi; Karaağaç savaş tazminatı sayıldı."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Ankara buna karşıydı; İsmet Paşa'nın kabulü Rauf Bey hükûmetiyle ilişkiyi kopma noktasına getirdi. Görüşmeler 17 Temmuz'da bitti."
+        }
+       ],
+       "kanca": "Tepsideki köy = KARAAĞAÇ, Yunanistan'dan tazminat yerine alındı. Ankara-İsmet Paşa gerginliği (Rauf Bey hükûmeti).",
+       "sayfa": "205-206"
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u6-s5-p5.webp",
+       "sahne": "Görkemli, sade bir sarayın salonu: yazısız, bayraksız; masada kalın, kırmızı kurdeleli bir antlaşma cildi ve yedi dolma kalem; masanın köşesinde kalemsiz tek bir sandalye. Defne ciltteki kurdeleyi düzeltiyor, Nuri Hoca boş sandalyeyi gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Antlaşma 24 Temmuz 1923'te Rumine Sarayı'nda imzalandı; 143 madde ve 17 ekten oluşur."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Türkiye, İngiltere, Fransa, İtalya, Japonya, Yunanistan, Romanya ve Yugoslavya imzaladı. Gözlemci ABD imzalamadı."
+        }
+       ],
+       "kanca": "Kırmızı kurdeleli cilt = LOZAN, 24 Temmuz 1923, Rumine Sarayı, 143 madde + 17 ek. Kalemsiz sandalye = ABD imzalamadı (gözlemci).",
+       "sayfa": "206",
+       "cikmis": [
+        {
+         "konu": "Lozan'ın taraflarından olmayan, yalnızca gözlemci ülke: ABD",
+         "sinav": "2022-2023 güz finali, 2022-2023, 2025-2026 yaz okulu",
+         "sayfa": "206"
+        }
+       ]
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "17 Şubat 1923'te Kazım Karabekir başkanlığında İzmir'de toplanan kongrede, ekonomik bağımsızlığın önemini vurgulayan hangi belge kabul edilmiştir?",
+       "secenekler": [
+        "Misak-ı Millî",
+        "Misak-ı İktisadi",
+        "Teşkilat-ı Esasiye",
+        "Amasya Genelgesi",
+        "Dokuz Umde"
+       ],
+       "cevap": 1,
+       "sayfa": "204",
+       "cikmis": "2023-2024, 2024-2025 güz finali"
+      },
+      {
+       "soru": "Lozan Barış Antlaşması'nın taraflarından biri olmayan, konferansa yalnızca gözlemci sıfatıyla katılan ülke hangisidir?",
+       "secenekler": [
+        "Japonya",
+        "Romanya",
+        "ABD",
+        "Yugoslavya",
+        "İtalya"
+       ],
+       "cevap": 2,
+       "sayfa": "206",
+       "cikmis": "2022-2023 güz finali, 2022-2023, 2025-2026 yaz okulu"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "baslik": "Terazi: Mavi mühürler, turuncu kum saatleri",
+     "sayfalar": "207-211",
+     "paneller": [
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u6-s6-p1.webp",
+       "sahne": "Arşiv odasında masaya serilmiş yazısız bir harita: batıda bir nehir çizgisi ve nehrin doğusundaki toprak mavi bir kumaşla örtülü, nehrin batısındaki toprak gri ve boş. Nuri Hoca nehri gösteriyor, Defne mavi kumaşa dokunuyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Doğu sınırı Lozan'da tartışılmadı; Moskova ve Kars antlaşmaları ile İran sınırında Kasr-ı Şirin geçerli kaldı."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Batıda Edirne dâhil Doğu Trakya bizde kaldı, Meriç sınır oldu; Batı Trakya için halk oylaması isteği ise reddedildi."
+        }
+       ],
+       "kanca": "Mavi kumaş = DOĞU TRAKYA ve MERİÇ sınırı. Gri toprak = BATI TRAKYA elden çıktı (halk oylaması reddedildi). Doğu sınırı değişmedi.",
+       "sayfa": "207"
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u6-s6-p2.webp",
+       "sahne": "Haritanın Ege kıyısında iki küçük ada maketi mavi mühürle Türk kıyısına yaklaştırılmış; daha güneyde bir grup ada maketi ayrı bir tepsiye konmuş. Güneyde bir sınır çizgisinin üstünde küçük bir kubbe maketi. Defne iki adayı gösteriyor, Nuri Hoca güneydeki tepsiyi.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Gökçeada, Bozcaada ve Tavşan Adaları Türkiye'ye iade edildi. Rodos, Oniki Ada ve Meis ise resmen İtalya'ya verildi."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Suriye sınırı 1921 Ankara Antlaşması'na göre çizildi. İskenderun Sancağı özel statüde kaldı; Süleyman Şah'ın Caber Kalesi'ndeki mezarı Türk toprağı sayıldı."
+        }
+       ],
+       "kanca": "İki mavi ada = GÖKÇEADA ve BOZCAADA (+ Tavşan Adaları) Türkiye'ye. Ayrı tepsi = RODOS, ONİKİ ADA ve MEİS İtalya'ya. Kubbe = Süleyman Şah türbesi. Hatay özel statü.",
+       "sayfa": "207-208",
+       "cikmis": [
+        {
+         "konu": "Lozan ile resmen İtalya'ya bırakılan adalar: Rodos, Oniki Ada ve Meis",
+         "sinav": "2022-2023 güz finali",
+         "sayfa": "207"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u6-s6-p3.webp",
+       "sahne": "Terazinin mavi kefesine üç dosya daha konuyor: birinin üstünde kırık bir zincir, birinin üstünde paramparça bir eski borç senedi, birinin üstünde bir gemi dümeni. Defne dosyaları kefeye koyuyor, Nuri Hoca sayıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Kapitülasyonlar tüm sonuçlarıyla kaldırıldı; yalnız adli danışmanlar beş yıl, gümrük tarifeleri 1929'a kadar sürdü. Kabotaj 1 Temmuz 1926'dan itibaren Türk vatandaşlarına verildi."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Düyun-u Umumiye kaldırıldı, borçlar ayrılan devletlere paylaştırıldı. Azınlıklar Türk vatandaşı sayıldı, savaş tazminatı ödenmedi."
+        }
+       ],
+       "kanca": "Kırık zincir = KAPİTÜLASYONLAR kaldırıldı. Yırtık senet = DÜYUN-U UMUMİYE kaldırıldı, borçlar paylaştırıldı. Dümen = KABOTAJ (1 Temmuz 1926). Hepsi mavi mühür.",
+       "sayfa": "208-209"
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u6-s6-p4.webp",
+       "sahne": "Terazinin turuncu kefesinde kum saatli üç dosya: birinin üstünde bir petrol kandili, birinin üstünde iki kıyısı boşaltılmış bir boğaz maketi, birinin üstünde iki ayrı kıyıdan birbirine uzanan iki küçük ev. Nuri Hoca kum saatlerinden birini çeviriyor, Defne dikkatle bakıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Musul dokuz ay Türk-İngiliz görüşmesine bırakıldı; Haliç Konferansı'nda uzlaşılamadı, Milletler Cemiyeti Irak'tan yana karar verdi, 1926 Ankara Antlaşması'yla Irak'a bırakıldı."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Boğazlar Türk başkanlı uluslararası bir komisyona, iki yakası 15'er km silahsız kaldı; tam egemenlik ancak 1936 Montrö ile. Mübadelede de 'établi' anlaşmazlığı çıktı."
+        }
+       ],
+       "kanca": "Turuncu kefe: KANDİL = MUSUL (çözülemedi: Haliç Konferansı 19 Mayıs-5 Haziran 1924, Milletler Cemiyeti, 1926 Ankara Antlaşması). BOĞAZ = komisyon + 15 km, MONTRÖ 1936. İki ev = MÜBADELE (établi). Fransa ile BORÇ ödemesi de bekledi.",
+       "sayfa": "208-210",
+       "cikmis": [
+        {
+         "konu": "Lozan'da çözüme kavuşturulamayan konu: Musul",
+         "sinav": "2024-2025 güz finali",
+         "sayfa": "209"
+        },
+        {
+         "konu": "Musul için Türk-İngiliz görüşmesi: Haliç Konferansı",
+         "sinav": "2024-2025 güz finali",
+         "sayfa": "209-210"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u6-s6-p5.webp",
+       "sahne": "Konak penceresinden İstanbul'un kubbeli ve minareli silueti; sokakta yüzleri seçilmeyen, uzaktan görünen askerî bir yürüyüş kolu ve onları karşılayan kalabalık. Odada Defne defterini kapatıyor, Nuri Hoca anahtar destesini masaya bırakıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Lozan ile I. Dünya Savaşı resmen bitti, Sevr tarihe gömüldü. Türkiye barışı görüşmeyle sağlayan tek mağlup devlet oldu; askerî alanda Mudanya, siyasi alanda Lozan."
+        },
+        {
+         "kim": "Defne",
+         "metin": "6 Ekim 1923'te Türk askeri İstanbul'a girdi. Atatürk Lozan'ı 'büyük bir suikastın çöküşünü anlatan bir belge' diye niteledi."
+        }
+       ],
+       "kanca": "İstanbul silueti = 6 EKİM 1923 Türk askeri İstanbul'da. Savaşı ASKERÎ alanda MUDANYA, SİYASİ alanda LOZAN bitirdi. 'Büyük bir suikastın çöküşü' = Atatürk'ün Lozan nitelemesi.",
+       "sayfa": "210-211",
+       "cikmis": [
+        {
+         "konu": "'Büyük bir suikastın çöküşünü anlatan bir belge' diye nitelenen: Lozan",
+         "sinav": "2022-2023, 2025-2026 güz finali, 2023-2024 yaz okulu",
+         "sayfa": "211"
+        }
+       ]
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Aşağıdakilerden hangisi Lozan Barış Antlaşması'nda çözüme kavuşturulamayan konulardan biridir?",
+       "secenekler": [
+        "Kapitülasyonlar",
+        "Düyun-u Umumiye",
+        "Musul",
+        "Doğu Trakya sınırı",
+        "Savaş tazminatı"
+       ],
+       "cevap": 2,
+       "sayfa": "209",
+       "cikmis": "2024-2025 güz finali"
+      },
+      {
+       "soru": "Lozan'da çözülemeyen Musul meselesi için Türk ve İngiliz heyetleri arasında 19 Mayıs-5 Haziran 1924 tarihlerinde yapılan görüşme hangisidir?",
+       "secenekler": [
+        "Mudanya Görüşmeleri",
+        "Haliç Konferansı",
+        "Londra Konferansı",
+        "Montrö Konferansı",
+        "Paris Konferansı"
+       ],
+       "cevap": 1,
+       "sayfa": "209-210",
+       "cikmis": "2024-2025 güz finali"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
