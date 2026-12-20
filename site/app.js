@@ -8692,7 +8692,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
   // ---- çizgi roman (#/course/<slug>/cizgi/<ünite>) ------------------------------
   // Senaryo tembel `cizgi.js` paketinde (window.CIZGI); panel görselleri yazısızdır, konuşma
   // balonları burada HTML olarak basılır: sesli okunur, aranır, düzeltilebilir. Her balon ve
-  // kanca kitap sayfasıyla gelir; şerit sonu soruları study.cizgi'de "slug:ünite:şerit:soru" → 1/0.
+  // kanca kitap sayfasıyla gelir; şerit sonu soruları study.cizgi'de "slug:ünite:şerit:soru" → 1/0; açılan tuzaklar "t:slug:ünite:sıra" → 1.
   const CIZGI = () => window.CIZGI || {};
   function cizgiUnit(c, n) {
     const d = CIZGI()[c.slug];
@@ -8733,6 +8733,57 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     const [best, second] = [scored[0] || [0], scored[1] || [0]];
     return best[0] >= (unit ? 1.5 : 2) && best[0] >= 1.4 * second[0] ? best[1] : null;
   }
+  function czWords(u, col) {
+    const o = u.ozet;
+    if (!o || typeof o[col] !== "number") return [];
+    return o.satirlar.flatMap((r) => String(r[o[col]] || "").split(/[,/;]/)).map((w) => w.trim()).filter((w) => w.length > 2);
+  }
+  function czHighlighter(u) {
+    const a = czWords(u, "a"), b = czWords(u, "b");
+    if (!a.length && !b.length) return esc;
+    const kind = new Map();
+    a.forEach((w) => kind.set(w.toLocaleLowerCase("tr"), "a"));
+    b.forEach((w) => kind.set(w.toLocaleLowerCase("tr"), "b"));
+    const alt = [...kind.keys()].sort((x, y) => y.length - x.length).map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|");
+    const re = new RegExp(`(?<![\\p{L}'])(${alt})(?![\\p{L}'])`, "giu");
+    return (text) => {
+      const t = String(text ?? "");
+      let out = "", at = 0;
+      for (const m of t.matchAll(re)) {
+        const k = kind.get(m[1].toLocaleLowerCase("tr"));
+        if (!k) continue;
+        out += esc(t.slice(at, m.index)) + `<mark class="cz-w${k}" title="${k === "a" ? "İsm-i fâ'il (esre)" : "İsm-i mef'ûl (üstün)"}">${esc(m[1])}</mark>`;
+        at = m.index + m[1].length;
+      }
+      return out + esc(t.slice(at));
+    };
+  }
+  function czKuralHtml(u) {
+    const k = u.kural;
+    if (!k) return "";
+    return `<section class="desk-card cz-kural"><h2>Tek kural</h2><p>${esc(k.metin)}</p>
+      <div class="cz-kural-row"><p class="cz-kural-a"><b>${esc(k.a.etiket)}</b><br>${esc(k.a.anlam)}</p><p class="cz-kural-b"><b>${esc(k.b.etiket)}</b><br>${esc(k.b.anlam)}</p></div>
+      <p class="muted small">Balon ve kancalarda bu kelimeler aynı renkle işaretli. Kitap s. ${esc(k.sayfa)}</p></section>`;
+  }
+  function czTuzakHtml(c, u, st) {
+    const t = u.tuzaklar;
+    if (!t || !t.length) return "";
+    const key = (i) => `t:${c.slug}:${u.unite}:${i}`;
+    const done = t.filter((x, i) => st[key(i)]).length;
+    return `<section class="desk-card cz-tuzak"><h2>Tuzak defteri</h2>
+      <p class="muted small">Defne'nin defterindeki sınav tuzakları. Önce cevabı kendin söyle, sonra aç. Her tuzağın çözüldüğü panel hikâyenin içinde. <span data-cz-tsc>${done}/${t.length} açıldı.</span></p>
+      <ol class="cz-tuzak-list">${t.map((x, i) => `<li><details data-cz-t="${esc(key(i))}"${st[key(i)] ? ' class="cz-t-done"' : ""}><summary><b>${esc(x.kelime)}</b>: ${esc(x.soru)}${x.sinav ? ` <span class="cz-tag">Çıkmış: ${esc(x.sinav)}</span>` : ""}</summary>
+        <p>${esc(x.cevap)} <a href="#s${x.serit}p${x.panel}" data-cz-jump="s${x.serit}p${x.panel}">Şerit ${x.serit}, panel ${x.panel}</a> <span class="muted small">· kitap s. ${esc(x.sayfa)}</span></p></details></li>`).join("")}</ol></section>`;
+  }
+  function czOzetHtml(u, hl) {
+    const o = u.ozet;
+    if (!o) return "";
+    const cls = (j) => (j === o.a ? ' class="cz-ca"' : j === o.b ? ' class="cz-cb"' : "");
+    return `<section class="desk-card cz-ozet" id="cz-ozet"><h2>${esc(o.baslik)}</h2>
+      <div class="table-scroll"><table class="cz-ozet-t"><thead><tr>${o.sutunlar.map((h, j) => `<th scope="col"${cls(j)}>${esc(h)}</th>`).join("")}</tr></thead>
+      <tbody>${o.satirlar.map((r) => `<tr>${r.map((v, j) => (j === 0 ? `<th scope="row">${esc(v)}</th>` : `<td${cls(j)} data-label="${esc(o.sutunlar[j] || "")}">${j === o.a || j === o.b ? hl(v) : esc(v)}</td>`)).join("")}</tr>`).join("")}</tbody></table></div>
+      ${o.sayfa ? `<p class="muted small">Kitap s. ${esc(o.sayfa)}</p>` : ""}</section>`;
+  }
   function viewCizgi(c, n) {
     const { d, u, us } = cizgiUnit(c, n);
     const crumbs = `<p class="crumbs"><a href="#/">Katalog</a> / <a href="#/course/${c.slug}">${esc(c.subject)}</a> / `;
@@ -8749,11 +8800,13 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     }
     const st = study.cizgi || {};
     const who = (k) => (/^defne/i.test(k) ? "defne" : "nuri");
+    // İki renkli su: özet tablosunun fâ'il (a) ve mef'ûl (b) sütunlarındaki kelimeler balon ve kancalarda renklenir.
+    const hl = czHighlighter(u);
     const strips = u.seritler.map((s) => {
       const panels = s.paneller.map((p, i) => `<figure class="cz-panel" id="s${s.id}p${i + 1}">
-          <div class="cz-bals">${p.balon.map((b) => `<p class="cz-bal cz-${who(b.kim)}"><b>${esc(b.kim)}:</b> ${esc(b.metin)}</p>`).join("")}</div>
+          <div class="cz-bals">${p.balon.map((b) => `<p class="cz-bal cz-${who(b.kim)}"><b>${esc(b.kim)}:</b> ${hl(b.metin)}</p>`).join("")}</div>
           <img src="${esc(p.gorsel)}" alt="${esc(p.sahne)}" width="768" height="1029" loading="lazy" decoding="async">
-          <figcaption><span class="cz-no">${i + 1}</span> <b>Hafıza kancası:</b> ${esc(p.kanca)} <span class="muted small">Kitap s. ${esc(p.sayfa)}</span>
+          <figcaption><span class="cz-no">${i + 1}</span> <b>Hafıza kancası:</b> ${hl(p.kanca)} <span class="muted small">Kitap s. ${esc(p.sayfa)}</span>
             ${(p.cikmis || []).map((x) => `<span class="cz-exam"><b>Sınavda çıktı</b> ${esc(x.sinav)}: ${esc(x.konu)} <span class="muted">(kitap s. ${esc(x.sayfa)})</span></span>`).join("")}</figcaption>
         </figure>`).join("");
       const qs = s.sorular.map((q, qi) => {
@@ -8784,8 +8837,10 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       ${u.harita ? `<figure class="cz-map"><div class="cz-map-box"><img src="${esc(u.harita.gorsel)}" alt="Hafıza yolu haritası: ${esc(u.hafizaEvi)}" width="768" height="1029" decoding="async">
         ${u.harita.duraklar.map((h) => { const s = u.seritler.find((x) => x.id === h.serit); return s ? `<a class="cz-pin" href="#s${s.id}" data-cz-jump="s${s.id}" style="left:${h.x}%;top:${h.y}%" title="Şerit ${s.id}: ${esc(s.baslik)}"><span>${s.id}</span></a>` : ""; }).join("")}</div>
         <figcaption class="muted small">Hafıza yolu: duraklar ünite sırasıdır. Bir durağa dokun, o şeride git.${u.harita.duraklar.length ? " " + u.harita.duraklar.map((h) => { const s = u.seritler.find((x) => x.id === h.serit); return s ? `<b>${s.id}</b> ${esc(s.baslik.split(":")[0])}` : ""; }).join(" · ") : ""}</figcaption></figure>` : ""}
+      ${czKuralHtml(u)}
+      ${czTuzakHtml(c, u, st)}
       <p class="muted small">${d.karakterler.map((k) => `<b>${esc(k.ad)}</b>: ${esc(k.tanim)}`).join(" ")} ${esc(d.not)}</p>
-      <nav class="chip-row filter-row" aria-label="Şeritler">${u.seritler.map((s) => `<a class="chip" href="#s${s.id}" data-cz-jump="s${s.id}">Şerit ${s.id}</a>`).join("")}</nav>
+      <nav class="chip-row filter-row" aria-label="Şeritler">${u.seritler.map((s) => `<a class="chip" href="#s${s.id}" data-cz-jump="s${s.id}">Şerit ${s.id}</a>`).join("")}${u.ozet ? `<a class="chip" href="#cz-ozet" data-cz-jump="cz-ozet">Tek bakışta</a>` : ""}</nav>
       <p class="muted small" data-cz-score>Şerit sonu soruları: ${solved}/${total} doğru.</p>
       <div class="btn-row"><button type="button" class="btn ghost small" data-cz-hide aria-pressed="${study.czHide ? "true" : "false"}">${study.czHide ? "Balonları göster" : "Balonları gizle"}</button>${u.seritler.some((s) => s.ses) ? `<button type="button" class="btn ghost small" data-cz-all>Üniteyi baştan dinle</button>` : ""}</div>
       <p class="muted small">Balonlar gizliyken önce konuşmayı kendin söyle, sonra balona dokunup kontrol et.</p>
@@ -8796,6 +8851,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
         <div class="btn-row"><button type="button" class="btn small" data-cz-game-go>Oyunu başlat</button><span class="muted small" data-cz-game-score></span></div>
       </section>
       ${strips}
+      ${czOzetHtml(u, hl)}
       <p class="muted small">Kaynak: ${esc(d.kaynak)}, s. ${esc(u.sayfalar)}.</p>
       <div class="btn-row"><a class="btn ghost" href="#/course/${c.slug}">Derse dön</a></div>`;
   }
@@ -8959,6 +9015,14 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
         if (synth.paused) synth.resume();
       };
       next();
+    }));
+    app.querySelectorAll("[data-cz-t]").forEach((dt) => dt.addEventListener("toggle", () => {
+      if (!dt.open) return;
+      const st = study.cizgi || (study.cizgi = {});
+      if (!st[dt.dataset.czT]) { st[dt.dataset.czT] = 1; saveStudy(); }
+      dt.classList.add("cz-t-done");
+      const box = dt.closest(".cz-tuzak"), sc = box && box.querySelector("[data-cz-tsc]");
+      if (sc) sc.textContent = `${box.querySelectorAll(".cz-t-done").length}/${box.querySelectorAll("[data-cz-t]").length} açıldı.`;
     }));
     app.querySelectorAll("[data-cz-q]").forEach((li) => li.querySelectorAll("[data-cz-o]").forEach((b) => (b.onclick = () => {
       const a = +li.dataset.czA, pick = +b.dataset.czO, ok = pick === a;
