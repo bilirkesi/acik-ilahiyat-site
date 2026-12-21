@@ -1,5 +1,7 @@
 # Açık İlahiyat: çizgi roman şeritlerini Gemini 3.1 Flash TTS ile iki sesli MP3'e çevirir, sonra kayıtları yazıya döküp metinle karşılaştırır.
-# Colab hücresinde çalıştır: os.environ["CZ_PROJECT"] = "<faturalı, Vertex AI açık proje>" (yoksa gcloud projesi),
+# Colab hücresinde çalıştır. Ücretsiz yol: AI Studio'dan alınan Gemini API anahtarını Colab'ın Gizli değişkenlerine (anahtar simgesi)
+# GEMINI_API_KEY adıyla ekle ve not defteri erişimini aç; betik onu bulursa Gemini API ücretsiz katmanını kullanır.
+# Anahtar yoksa Vertex AI'a döner: os.environ["CZ_PROJECT"] = "<faturalı, Vertex AI açık proje>" (yoksa gcloud projesi),
 # os.environ["CZ_SLUG"] = "<ders>" (varsayılan ataturk-ilkeleri-1), isteğe bağlı os.environ["CZ_UNIT"] = "<ünite>".
 # Her balon tek sesli ayrı istekle okunur: çok konuşmacılı istek Nuri'yi de kadın sesiyle okuyordu (PR #86).
 # Çıktı: Drive klasörü acik-ilahiyat-cizgi-ses-<ders> (CZ_FOLDER ile değişir; u<ünite>-s<şerit>.mp3 + ses.json) -> scripts/cizgi_ses_ekle.py
@@ -11,9 +13,20 @@ auth.authenticate_user()
 from google import genai
 from google.genai import types
 
-PID = os.environ.get("CZ_PROJECT") or subprocess.run(["gcloud", "config", "get-value", "project"], capture_output=True, text=True).stdout.strip()
-print("proje:", PID)
-client = genai.Client(vertexai=True, project=PID, location="global")
+KEY = os.environ.get("GEMINI_API_KEY")
+if not KEY:
+    try:
+        from google.colab import userdata
+        KEY = userdata.get("GEMINI_API_KEY")
+    except Exception:
+        KEY = None
+if KEY:
+    print("Gemini API anahtarı (AI Studio, ücretsiz katman)")
+    client = genai.Client(api_key=KEY)
+else:
+    PID = os.environ.get("CZ_PROJECT") or subprocess.run(["gcloud", "config", "get-value", "project"], capture_output=True, text=True).stdout.strip()
+    print("Vertex AI projesi (faturalı):", PID)
+    client = genai.Client(vertexai=True, project=PID, location="global")
 MODEL = "gemini-3.1-flash-tts-preview"
 VOICE = {"Defne": "Leda", "Nuri": "Charon"}
 STYLE = {"Defne": "Bu Türkçe cümleyi meraklı, canlı, sıcak bir genç kadın öğrenci gibi doğal biçimde seslendir:",
@@ -68,7 +81,10 @@ def tts1(who, line):
                 response_modalities=["AUDIO"], speech_config=sc))
             return r.candidates[0].content.parts[0].inline_data.data
         except Exception as e:
-            print("  tekrar:", str(e)[:120]); time.sleep(10 * (a + 1))
+            msg = str(e)
+            print("  tekrar:", msg[:120])
+            # Ücretsiz katmanın dakikalık sınırı dolunca bir dakika bekle; günlük sınır dolarsa ertesi gün CZ_UNIT ile kalan üniteden devam et.
+            time.sleep(60 if ("429" in msg or "RESOURCE_EXHAUSTED" in msg) else 10 * (a + 1))
     raise RuntimeError("TTS başarısız")
 
 def tts(lines):
