@@ -5,7 +5,7 @@ description: Bir AÖF ünitesini kitaba dayalı, çıkmış sorulara bağlı, ya
 
 # Çizgi roman (Açık İlahiyat sitesi)
 
-Bir AÖF ünitesini hafıza yolu üzerine kurulmuş kısa çizgi roman şeritlerine çevirir ve `#/course/<slug>/cizgi/<ünite>` sayfasına ekler. Site tarafı hazırdır: yeni ünite için `data/<slug>/cizgi.json` ve paneller eklenir. Örnekler: İnkılap Ü5 (PR #82), Türk Dili Ü3 "Ses Mahallesi" (#87), Ü5 "Cümle Kalesi"; Mezhepler Ü3 "Dört Eyvanlı Medrese" (#93), Ü5 "Üç Kapılı Kervansaray" (#120); Osmanlıca Ü1 "Harf Çarşısı" (#95), Ü8 "Beş Çeşmeli Su Yolu" (#124); Atatürk Ü6 Lozan "Arşiv Konağı" (#129, ses #130).
+Bir AÖF ünitesini hafıza yolu üzerine kurulmuş kısa çizgi roman şeritlerine çevirir ve `#/course/<slug>/cizgi/<ünite>` sayfasına ekler. Site tarafı hazırdır: yeni ünite için `data/<slug>/cizgi.json` ve paneller eklenir. Örnekler: İnkılap Ü5 (PR #82), Türk Dili Ü3 "Ses Mahallesi" (#87), Ü5 "Cümle Kalesi"; Mezhepler Ü3 "Dört Eyvanlı Medrese" (#93), Ü5 "Üç Kapılı Kervansaray" (#120), Ü10 "Üç Yollu Köprü" (#146); Osmanlıca Ü1 "Harf Çarşısı" (#95), Ü8 "Beş Çeşmeli Su Yolu" (#124); Atatürk Ü6 Lozan "Arşiv Konağı" (#129, ses #130).
 
 NotebookLM Comics'in güçlü yanları (tek görsel kural, tuzakları hikâyeye çevirmek, sondaki özet) sitede `kural`, `tuzaklar`, `ozet` alanlarıyla taşınır; Comics'in zayıf yanları sitede baştan kapalıdır.
 
