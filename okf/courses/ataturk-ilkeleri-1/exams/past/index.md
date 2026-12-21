@@ -14,13 +14,13 @@ Sorular PDF OCR'dan; cevap anahtarı PDF'in son sayfasındandır. Ünite etiketi
 * [2025-2026](20252026-guz-final-c.md) - 60 soru
 * [2025-2026](20252026-guz-final-b.md) - 60 soru
 * [2025-2026](20252026-guz-final-a.md) - 60 soru
-* [2025/2026](20252026-guz-vize-a.md) - 59 soru
+* [2025/2026](20252026-guz-vize-a.md) - 60 soru
 * [2024-2025](20242025-yaz-a.md) - 20 soru
 * [2024-2025](20242025-guz-final-a.md) - 60 soru
 * [2024/2025](20242025-guz-vize-a.md) - 60 soru
 * [2023-2024](20232024-yaz-a.md) - 20 soru
 * [2023-2024](20232024-guz-final-a.md) - 59 soru
-* [2023/2024](20232024-guz-vize-a.md) - 59 soru
+* [2023/2024](20232024-guz-vize-a.md) - 60 soru
 * [2022-2023](20222023-yaz-a.md) - 20 soru
 * [2022-2023](20222023-guz-final-b.md) - 60 soru
 * [2022-2023](20222023-guz-final-a.md) - 60 soru

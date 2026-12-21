@@ -18819,6 +18819,12 @@
     "correct": "B"
    },
    {
+    "n": 11,
+    "stem": "Bu soru iptal edilmiştir.",
+    "options": [],
+    "correct": null
+   },
+   {
     "n": 12,
     "stem": "İzmir'in Yunanistan'a katılmasını reddetmek için kurulmuş, ardından 17-19 Mart 1919 tarihleri arasında “Büyük İzmir Kongresi” toplanmıştır. Bu Cemiyet, İzmir’e Doğru Gazetesi ile sesini duyurmaya çalışmıştır. Böylece bütün Anadolu’da bir “redd-i ilhak” ruhu doğmuştur. Yukarıdaki parçada boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
     "options": [
@@ -29380,6 +29386,12 @@
      }
     ],
     "correct": "D"
+   },
+   {
+    "n": 56,
+    "stem": "Bu soru iptal edilmiştir.",
+    "options": [],
+    "correct": null
    },
    {
     "n": 57,

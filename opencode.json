@@ -9,6 +9,14 @@
         "environment": {
           "PYTHONUTF8": "1"
         }
+      },
+      "notebooklm": {
+        "type": "local",
+        "command": ["notebooklm-mcp"],
+        "cwd": ".",
+        "environment": {
+          "PYTHONUTF8": "1"
+        }
       }
     }
   }
