@@ -72,7 +72,8 @@ Rules for the bundle itself live in `okf/AGENTS.md`.
 - Language: reply to the user in Turkish; keep code identifiers, commit messages, and this doc hierarchy in English.
 - Prefer stdlib-only Python. Do not add a dependency (pytest, Pillow, …) unless the task cannot be done with the standard library.
 - Prefer editing existing files over creating new ones; make the fewest changes that address the request.
-- Commit and push without asking for approval (granted 2026-12-21); still report what was committed and pushed.
+- OKF and DOX passes are the owner's top priority: never mark a task done without them (mechanics live in the OKF Pass / DOX Pass sections).
+- Proceed with multi-step workflows without asking for approval at each step, and commit and push freely (standing approval granted 2026-12-21); still report what was done.
 ## Project
 - Name: Açık İlahiyat Üniversitesi — a free, static study site for the AÖF (Anadolu Üniversitesi) and İÜ İlahiyat associate-degree courses.
 - **Scope**: this repository publishes the İlahiyat courses (Türk Dili I, Atatürk İlkeleri ve İnkılap Tarihi I, İslam Mezhepleri Tarihi, Osmanlı Türkçesi I) and is self-contained: it carries its own `generator/`, `scripts/`, `coursegraph/`, `extensions/` and `tests/`. The Oracle/IFS training programme is published from a separate repository (`bilirkesi/acik-akademi`). The two repositories are independent: nothing is synchronised between them.
