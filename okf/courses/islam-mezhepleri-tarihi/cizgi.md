@@ -3,12 +3,12 @@ type: Guide
 title: İslam Mezhepleri Tarihi çizgi roman senaryoları
 course: islam-mezhepleri-tarihi
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-20T09:52:27Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-21T13:14:50Z }
 ---
 
 # İslam Mezhepleri Tarihi çizgi roman senaryoları
 
-Senaryo kitapla karşılaştırıldı; her balon ve kancanın yanında kitap sayfası var. Çıkmış konular 2021-2025 güz vizelerinden seçildi ve cevapları kitapla doğrulandı. Görseller Google Flow ile üretildi (Nano Banana 2.1); panellerde yazı yoktur. Defne ve Nuri Hoca kurgusal anlatıcılardır. Hz. Ali, sahabe, imamlar ve âlimler çizilmez, yalnızca adlarıyla anılır; Kur'an sayfası da çizilmez. Ünite 5 (final için) çıkmış vize, final ve yaz okulu sorularından seçildi; panelleri Nano Banana 3 ile üretildi. Hz. Hüseyin ve Kâbe de çizilmez; Kerbela yalnız insansız bir minyatürle anılır.
+Senaryo kitapla karşılaştırıldı; her balon ve kancanın yanında kitap sayfası var. Çıkmış konular 2021-2025 güz vizelerinden seçildi ve cevapları kitapla doğrulandı. Görseller Google Flow ile üretildi (Nano Banana 2.1); panellerde yazı yoktur. Defne ve Nuri Hoca kurgusal anlatıcılardır. Hz. Ali, sahabe, imamlar ve âlimler çizilmez, yalnızca adlarıyla anılır; Kur'an sayfası da çizilmez. Ünite 5 (final için) çıkmış vize, final ve yaz okulu sorularından seçildi; panelleri Nano Banana 3 ile üretildi. Hz. Hüseyin ve Kâbe de çizilmez; Kerbela yalnız insansız bir minyatürle anılır. Ünite 10 (Çağdaş İslâmî Akımlar) beş şerit ve 25 panel olarak eklendi: senaryo kitap s. 183-204 ile karşılaştırıldı, çıkmış sorular 2020-2026 güz finali ve yaz okulu oturumlarından seçildi ve cevapları kitapla doğrulandı.
 
 ## Ünite 3: İlk Mezhepler: Hariciler, Mürcie, Kaderiyye, Mu'tezile
 
@@ -198,4 +198,83 @@ Kitap s. 96-98.
 
 1. İsmâilî düşüncenin en önemli unsuru aşağıdakilerden hangisidir? Cevap: Kutsal kitap ve şer'î hükümlerin zâhir ve bâtını arasında ayrıma gidilmesi (s. 96)
 2. İlk İsmâilîlere göre yedinci ve son devri başlatacak olan Kâim-Mehdî kimdir? Cevap: Muhammed b. İsmail (s. 97)
+
+## Ünite 10: Çağdaş İslâmî Akımlar: Üç Yollu Köprü (İhya Hareketleri, Günümüz Akımları, Gelenekselcilik)
+
+Kitap s. 183-204. Üç Yollu Köprü: Anadolu usulü, üç gözlü taş bir Osmanlı köprüsü. Girişi İhya Hareketleri'dir: kemerdeki sekiz kollu pirinç şamdan temel meseleleri, yanındaki rahle ile usturlap eğitim ıslahını, üç halkalı zincir ittihad-ı İslâm'ın üç dayanağını (din bağı, hac, hilafet), korkuluktaki mühür ve boş meclis sandığı millete vekâletini anlatır. Köprünün düz zemini Sırât-ı Müstakîm'dir; üstünde Ahmed Han'ın dergi yığını ve matbaa kalıbı, yarım oyması (Luther), Efgânî'nin kenetli elleri, Abduh'un rahlesi durur. Uçta üç yol ayrılır: birinci yol Gelenekçilik (selef çeşmesi, Vehhâbîlik kılıcı, medrese maketi, dergâh kapısı), ikinci yol Islahatçılık (Nursî'nin kandili ve mikroskobu, İhvân'ın bayrağı, Mevdûdî'nin dört basamağı, Kutub'un kırık dividi), üçüncü yol Modernizm (açık kitap, pirinç süzgeç, kum saati). Üçüncü yolun kenarındaki bahçe Gelenekselcilik'tir (ezelî hikmet çeşmesi, beş saksı). Köprünün girişi, Ünite 3'ün Dört Eyvanlı Medresesi'nden gelen medrese geleneğini hatırlatır: gelenekçilik bugün de o taşa yaslanır.
+
+### Şerit 1: Köprünün Girişi: İhya'nın Temel Meseleleri
+
+Kitap s. 183-185.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: İhya'nın temel meseleleri sekizdir: ana kaynaklara dönüş, ictihat kapısını yeniden açmak, taklitçiliğe karşı çıkmak, seçmeci usuller, tasavvuf ve tarikat eleştirisi. Defne: Eğitim-öğretimin ıslahı, ittihad-ı İslâm, millete vekalet, reddiyeler, kadın hakları ve mucizelerin aklîleştirilmesi... Sekiz mesele de gerilemeye karşı çıkış. | Sekiz kollu şamdan = temel meseleler (a-h). SINAVDA: hadis ayıklaması bu listede DEĞİL; hilafet de değil - üç dayanakta var, meselelerde yok. | 183-184 |
+| 2 | Nuri: Eğitim-öğretimin ıslahı: medrese sistemi değiştirilmeli, günün ihtiyaçlarına göre dersler okutulmalı, felsefe ve pozitif bilimlere önem verilmeli. Defne: Örnekler: Aligarh Mektebi, el-Ezher müfredatının ıslahı, Zehrâ Medresesi. | Usturlap + medrese maketi = eğitimde ıslah: yeni müfredat, felsefe, pozitif bilimler. SINAVDA: Latin harfleri bu programda yok. | 183 |
+| 3 | Nuri: Efgânî'ye göre İttihad-ı İslâm'ın üç dayanağı var: din bağı, hac ve hilafet. Hac, Mekke ve Medine'de buluşup ortak meseleleri görüşmektir. Defne: Yani din kardeşliği, ortak ibadet ve hilafet ekseninde birlik. | Üç halka = din bağı, hac, hilafet (Efgânî'nin üç dayanağı). SINAVDA: hilafet üç dayanakta, temel meseleler listesinde değil. | 183-184 |
+| 4 | Nuri: Kur'an ve sünnet belli bir yönetim şekli koymaz; hilafet 'peygamber vekâleti' değil, 'millete vekalet' olarak anlaşılır. Defne: Karşılığı anayasa, vekiller meclisi, meşveret, şura ve biat; demokrasi, parlamento ve serbest seçimle bağ kurulur. | Boş meclis sandığı + mühür = millete vekalet: halk egemenliği, anayasa, meclis ↔ demokrasi, parlamento, seçim. | 184 |
+| 5 | Nuri: Müşterek yönler: İslâm'ın gelişmeye engel olmadığı, birlik ve beraberliğin elzem olduğu, sürekli çalışma ve güçlenme; tevhid temelinde saf inanç, eğitimde ıslah, taklitçiliğe savaş. Defne: Farklı yönler: Efgânî hürriyet ve inkılâp der, Abduh ıslahatçılığı seçer, Reşid Rıza selefî çizgiye kayar. | İki şerit = müşterek ve farklı yönler: ortakta buluşurlar; ayrıldıkları yer Efgânî'nin inkılâbı, Abduh'un ıslahı, Reşid Rıza'nın selefî çizgisidir. | 184-185 |
+
+1. Aşağıdakilerden hangisi İslâmcılığın temel meselelerinden biri değildir? Cevap: Hilafetin korunması (s. 183-184)
+2. İttihad-ı İslâm'ın, din bağı, hac ve hilafet olmak üzere üç dayanağı olduğunu söyleyen İslamcılığın önemli ismi aşağıdakilerden hangisidir? Cevap: Cemâleddin Efgânî (s. 183-184)
+
+### Şerit 2: Köprü Üstü: İlk İhyacılar ve Osmanlı İslâmcılığı
+
+Kitap s. 185-189.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Seyyid Ahmed Han, Tehzîbü'l-Ahlâk adlı aylık dergiyi çıkardı ve Aligarh Mektebi'ni kurdu. Defne: İkisi de onun: hem dergi hem mektep. | Dergi yığını = Tehzîbü'l-Ahlâk, matbaa kalıbı = Aligarh Mektebi; ikisi de Seyyid Ahmed Han'ın. SINAVDA: dergiyi Efgânî çıkarmadı. | 185 |
+| 2 | Nuri: Seyyid Ahmed Han, İslam'ın ve Müslümanların bir Luther'e ihtiyacı olduğunu söyledi. Defne: Protestan reformuna benzer bir hareketin İslam dünyasında gelişmesini arzuladı. | Yarım oyma = reform benzetmesi: İslam'ın bir Luther'e ihtiyacı (Seyyid Ahmed Han). SINAVDA: bu söz Abduh'un veya Efgânî'nin değil. | 186 |
+| 3 | Nuri: Cemâleddin Efgânî (1838-1897): İslâm birliği fikri programında çok önemli yer tutar; İslâmcılığın ilk ve asıl kuramcısı sayılır. Defne: Yönetim ümmetin katılımı ve meşveret usulüyle yürütülmeli; batının körü körüne taklidi Efgânî'ye göre asla çözüm değildir. | Kenetli iki el = Efgânî'nin İslâm birliği: başında halife, yönetimi meşveret ve ümmet katılımıyla. İslâmcılığın ilk ve asıl kuramcısı. | 186-187 |
+| 4 | Nuri: Muhammed Abduh (1849-1905) kültürel ve tabandan tavana ıslah hareketlerinin öncüsüdür; el-Ezher'de müfredat ıslahı projeleri geliştirdi. Defne: Mustafa Sabri Efendi (1869-1954) Damad Ferid hükümetinde şeyhülislâm oldu; anti-modernist muhafazakâr ekolün kurucu ismidir. | Rahle = Abduh (ıslah öncüsü, Ezher müfredatı), mühür = Mustafa Sabri (şeyhülislâm, anti-modernist ekol). İlk İhyacılar bu ikisiyle kapanır. | 187-188 |
+| 5 | Nuri: II. Meşrutiyet sonrasında, 14 Ağustos 1908'de Sırât-ı Müstakîm yayına başladı; Osmanlı'da İslamcılığın çıkışı bu olayla başlatılır. Defne: 1925-1950 arasında İslâmcı aydınlar iman, ibadet ve ahlâka yoğunlaştı; alternatif siyaset projesi üretmediler. | Düz ip = Sırât-ı Müstakîm (14 Ağustos 1908): Osmanlı'da İslamcılığın çıkışı. SINAVDA: çıkış olayı bu derginin yayına başlamasıdır; 31 Mart veya Abdülhamid'in indirilişi değil. 1960'lardan itibaren Bennâ, Kutub, Mevdûdî, Nasr ve Fazlurrahman eserleri Türkçe'ye çevrildi. | 188-189 |
+
+1. Osmanlı ülkesinde bir fikir akımı olarak İslamcılığın çıkışı hangi olayla başlatılmaktadır? Cevap: Sırât-ı Müstakîm dergisinin yayın hayatına başlaması (s. 188)
+2. İslam'ın ve müslümanların bir Luther'e ihtiyacı olduğunu söyleyerek Protestan reformuna benzer bir hareketin İslam dünyasında gelişmesini arzulayan düşünür aşağıdakilerden hangisidir? Cevap: Seyyid Ahmed Han (s. 186)
+
+### Şerit 3: Birinci Yol: Gelenekçilik, Selefîlik ve Medrese-Tarikat
+
+Kitap s. 189-194.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Günümüz İslâm dünyasında ana dinî akımlar üçtür: gelenekçilik, ıslahatçılık ve modernizm. Sınıflandırma geçişkendir. Defne: Birinci yol gelenekçiliktir: Selefîlik, sahâbe, tâbiîn ve tebe-i tâbiîn örüneğine uymak, haleflerin bid'atını reddetmektir. | Yol ayrımı = üç ana akım: gelenekçilik, ıslahatçılık, modernizm (sınıflandırma geçişken). Çeşme = Selefîlik: selefe uyan, bid'ati reddeden. | 189 |
+| 2 | Nuri: Muhammed b. Abdülvahhâb (1703-1792), Selefiyye inancını Vehhâbiyye adıyla yeniden seslendirdi; 1744'te İbn Suud ile ittifak kurdu. Defne: Selefîliğin siyasallaşması ve Suud hanedanı nezdinde bir devlet mezhebine dönüşmesi böyle başladı. | Kule = Dir'iye, kılıç = Vehhâbîlik: Selefiyye'yi Vehhâbiyye diye yeniden seslendiren Muhammed b. Abdülvahhâb. SINAVDA: İbn Kayyım, Şevkânî, İbnü'l-Vezîr tuzaktır. | 190-191 |
+| 3 | Nuri: Vehhâbîlik tarihi: Kerbela (1802), Hicaz (1803-1805), Mehmet Ali'nin müdahalesi (1812-1813), Dir'iye'nin düşüşü (1818) ve Necd İhvânı'nın dağıtımı (1924-1925). Defne: Bugün Cezayir ve Endonezya'da şiddet yanlısı örgütler Vehhâbîlik etkisini sürdürüyor. | Beş taş = Vehhâbîlik'in beş dönüm noktası: Kerbela, Hicaz, Mehmet Ali, Dir'iye, Necd İhvânı. Şiddet yanlısı örgütler bu etkinin bugünkü yüzü. | 191-192 |
+| 4 | Nuri: Medrese geleneğine yaslanan ilk oluşum Diyobendiye'dir; Cemaat-i Tebliğ de ona dayanır. Defne: Cemaat-i Tebliğ, 1926'da Delhi'nin güneybatısındaki Mevat'ta Mevlâna Muhammed İlyas Kandehlevî tarafından kuruldu. | Uzun zincir = Cemaat-i Tebliğ: kökeni Diyobendîlik, kurucusu İlyas Kandehlevî, yeri Mevat (1926). SINAVDA: Cemaat-i İslâmî bu yolun değil, ıslahatçılığın. | 192-193 |
+| 5 | Nuri: Tarikat geleneğine yaslananlar da var: Birelviye, Ahmed Rıza Han Birelvî'nin adıyla anılır. Defne: Diyobendî'de medrese, Birelviye'de tarikat geleneği baskındır; ikisi de gelenekçilik yolu. | Dergâh kapısı = tarikat geleneği: Birelviye ve Ahmed Rıza Han Birelvî. Birinci yolun iki taşı: medrese (Diyobendiye, Tebliğ) ve tarikat (Birelviye). | 193-194 |
+
+1. Selefiyye inancı, kim tarafından Vehhâbiyye adı altında yeniden seslendirilmiş; Selefîliğin siyasallaşması ve Suud hanedanı nezdinde bir devlet mezhebine dönüşmesi sağlanmıştır? Cevap: Muhammed b. Abdülvahhâb (v. 1206/1792) (s. 190-191)
+2. ------- kökeni Diyobendîliğe dayanan ve bugün küresel çapta faaliyetleri olan bir cemaattir. 1926'da Delhi'nin güneybatısındaki Mevat'ta Mevlâna Muhammed İlyas Kandehlevî tarafından kurulmuştur. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar? Cevap: Cemaat-i Tebliğ (s. 192-193)
+
+### Şerit 4: İkinci Yol: Kültürel ve Siyasal Islahatçılık
+
+Kitap s. 194-198.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Kültürel Islahatçılık: eğitim, basın-yayın, STK, vakıf ve öğrenci teşkilatlarıyla tabandan tavana ıslahat. Defne: Said Nursî (1873-1960) 'Yeni Said' döneminde siyasetten uzaklaştı; Nur Risaleleri'nde pozitif bilimlerden yararlandı. | Kandil + mikroskop = Kültürel Islahatçılık: manevî ihya ile pozitif bilimi birleştiren Said Nursî. SINAVDA: bu yol tavandan tabana değil, tabandan tavana. | 194-195 |
+| 2 | Nuri: Siyasal Islahatçılık: sendika, siyasi parti ve direniş örgütleriyle tavandan tabana iktidar talebi. Defne: Hasan el-Bennâ (1906-1949), 1928'de İsmailiye'de İhvân-ı Müslimîn'i kurdu: şiddete başvurmayan yasal mücadeleyle tam bağımsızlık. | Bayrak = İhvân-ı Müslimîn (Hasan el-Bennâ, 1928 İsmailiye): yasal mücadele, tam bağımsızlık, hilafetin yeniden tesisi. SINAVDA: kurucusu Efgânî veya Kutub değil. | 195-196 |
+| 3 | Nuri: Ebû'l-A'lâ Mevdûdî (1903-1979), 1941'de Lahor'da Cemaat-i İslâmî'yi kurdu: örnek bir İslâm devleti hedefi. Defne: Şiddeti tasvip etmeyen, dört aşamalı tedrici bir program benimsedi; 1956 Pakistan anayasasında etkili oldu. | Dört basamak = Mevdûdî'nin dört aşamalı tedrici programı: Cemaat-i İslâmî (1941, Lahor). SINAVDA: bu kuruluş ıslahatçılık tarafındadır, gelenekçilik değil. | 196 |
+| 4 | Nuri: Seyyid Kutub (1906-1966), Fî Zılâli'l-Kur'ân ve Yoldaki İşaretler kitaplarını yazdı; 1966'da idam edildi. Defne: Müslüman-câhilî toplum ayrımı ve uzlaşmasız 'Rabbanî yöntem' vurgusu cezaevinde daha da sertleşti. | Kırık divit = radikal kanat (Seyyid Kutub): uzlaşmasızlık, câhilî toplum ayrımı. Sonuç: Tekfir ve'l-Hicre ve Cihad gibi marjinal örgütler. | 196-197 |
+| 5 | Nuri: Üçüncü yolun adı modernizm: kaynakları aklın süzgecinden geçirir, çağın sorularına cevap arar. Defne: İki kolu var: metinselciler ve tarihselciler. İkisi de kitapla başlıyor ama farklı yerden okuyor. | Açık kapı = modernizm: akıl + metin. İki kol: metinselcilik ve tarihselcilik. SINAVDA: modernizm gelenekçiliğin değil, yeniliğin yoludur. | 198 |
+
+1. İhvân-ı Müslimîn teşkilatının kurucusu aşağıdakilerden hangisidir? Cevap: Hasan el-Bennâ (s. 195-196)
+2. Temel kaynak olarak Kur'an'a yapılan güçlü vurgu nedeniyle Kur'an İslâmcılığı, Kur'ân'a Dönüşçülük gibi isimlerle adlandırılan ve ayetleri 'güncelleştirme' yoluyla çözümü aranan çağdaş olaylara tatbik eden modernist ekol aşağıdakilerden hangisidir? Cevap: Metinselci Modernistler (s. 198)
+
+### Şerit 5: Üçüncü Yol: Modernizm ve Gelenekselcilik
+
+Kitap s. 198-200.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Metinselci Modernistler: Seyyid Ahmed Han, Muhammed Abduh, Muhammed Tevfik Sıdkî, Ahmed Subhî Mansur ve Ahmed Perviz. Defne: Kur'ân'a güçlü vurgu yaptıkları için 'Kur'an İslâmcılığı' ve 'Kur'ân'a Dönüşçülük' de denir; ayetleri güncelleştirerek çağdaş olaylara tatbik ederler. | Beş mürekkep şişesi = beş metinselci isim. SINAVDA: modernizmin ilk temsilcisi bu listedeki Seyyid Ahmed Han'dır; el-Bennâ değil. | 198 |
+| 2 | Nuri: Metinselciler Kur'an'ı tek ölçüt sayar: sünnet, icmâ ve kıyasın katkısını gereksiz görür, hadisleri 'akla yahut tabiata arz' yöntemiyle sınar. Defne: Eleştiri de burada: rivayetler dikkate alınmadan yorum yapıldığı söylenir. | Süzgeç = 'akla yahut tabiata arz': hadis, rivayet süzgeçten geçer. SINAVDA: modernistlere göre sahabenin icmâı tek ölçüt değildir. | 198-199 |
+| 3 | Nuri: Tarihselci Modernistler: Fazlurrahman, Câbirî, Arkoun ve Ebû Zeyd. Fazlurrahman (1919-1988) bu ekolün öncüsüdür. Defne: Onlara göre ibadetler dışındaki tekil ayet hükümleri tarihseldir; çağdaş yorumla yeniden üretilir. | Dört taş + kum saati = tarihselciler: hükümleri zamana yayarlar. SINAVDA: öncüleri Fazlurrahman; Guenon veya Nasr değil. | 199 |
+| 4 | Nuri: Gelenekselcilik: René Guénon, Frithjof Schuon, Martin Lings, William Chittick ve Seyyid Hüseyin Nasr. Defne: Ezelî hikmet derler: bütün dinlerin özünde ortak, ilahi bir gelenek ve değerler vardır. | Bahçe çeşmesi = gelenekselcilik, beş saksı = beş temsilci. Ezelî hikmet: dinlerin özündeki ortak gelenek. Modernizm karşıtı, tasavvuf kanalıyla manevî ihya. | 200 |
+| 5 | Nuri: Seyyid Hüseyin Nasr, çağdaş gelenekselci söylemin savunucusudur; Türkiye'de tanınmasını sağlayan odur. Defne: Ama 'dinlerin aşkın birliği' tezi, İslâm'ı en son ve tek gerçek din sayan geleneksel düşünceyle bağdaşmaz. | Üç yol + bahçe özeti: gelenekçilik geçmişe, modernizm ileriye bakar; ıslahatçılık köprüdür, gelenekselcilik bahçesi. SINAVDA: Nasr modernist değil, gelenekselcidir. | 200 |
+
+1. Tarihselci Modernizmin öncüsü aşağıdakilerden hangisidir? Cevap: Fazlurrahman (s. 199)
+2. Aşağıdakilerden hangisi çağdaş gelenekselci söylemin savunucusu olan düşünürlerden biridir? Cevap: Seyyid Hüseyin Nasr (s. 200)
 
