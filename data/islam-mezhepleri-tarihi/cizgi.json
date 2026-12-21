@@ -1,6 +1,6 @@
 {
- "kaynak": "İSLAM MEZHEPLERİ TARİHİ, Anadolu Üniversitesi AÖF ders kitabı: 3. Ünite İlk Mezhepler (s. 36-55) ve 5. Ünite Şiîlik I (s. 79-101)",
- "not": "Senaryo kitapla karşılaştırıldı; her balon ve kancanın yanında kitap sayfası var. Çıkmış konular 2021-2025 güz vizelerinden seçildi ve cevapları kitapla doğrulandı. Görseller Google Flow ile üretildi (Nano Banana 2.1); panellerde yazı yoktur. Defne ve Nuri Hoca kurgusal anlatıcılardır. Hz. Ali, sahabe, imamlar ve âlimler çizilmez, yalnızca adlarıyla anılır; Kur'an sayfası da çizilmez. Ünite 5 (final için) çıkmış vize, final ve yaz okulu sorularından seçildi; panelleri Nano Banana 3 ile üretildi. Hz. Hüseyin ve Kâbe de çizilmez; Kerbela yalnız insansız bir minyatürle anılır.",
+ "kaynak": "İSLAM MEZHEPLERİ TARİHİ, Anadolu Üniversitesi AÖF ders kitabı: 3. Ünite İlk Mezhepler (s. 36-55), 5. Ünite Şiîlik I (s. 79-101) ve 10. Ünite Çağdaş İslâmî Akımlar (s. 183-204)",
+ "not": "Senaryo kitapla karşılaştırıldı; her balon ve kancanın yanında kitap sayfası var. Çıkmış konular 2021-2025 güz vizelerinden seçildi ve cevapları kitapla doğrulandı. Görseller Google Flow ile üretildi (Nano Banana 2.1); panellerde yazı yoktur. Defne ve Nuri Hoca kurgusal anlatıcılardır. Hz. Ali, sahabe, imamlar ve âlimler çizilmez, yalnızca adlarıyla anılır; Kur'an sayfası da çizilmez. Ünite 5 (final için) çıkmış vize, final ve yaz okulu sorularından seçildi; panelleri Nano Banana 3 ile üretildi. Hz. Hüseyin ve Kâbe de çizilmez; Kerbela yalnız insansız bir minyatürle anılır. Ünite 10 (Çağdaş İslâmî Akımlar) beş şerit ve 25 panel olarak eklendi: senaryo kitap s. 183-204 ile karşılaştırıldı, çıkmış sorular 2020-2026 güz finali ve yaz okulu oturumlarından seçildi ve cevapları kitapla doğrulandı.",
  "karakterler": [
   {
    "ad": "Defne",
@@ -2144,6 +2144,843 @@
       ],
       "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
      }
+    }
+   ]
+  },
+  {
+   "unite": 10,
+   "baslik": "Çağdaş İslâmî Akımlar: Üç Yollu Köprü (İhya Hareketleri, Günümüz Akımları, Gelenekselcilik)",
+   "sayfalar": "183-204",
+   "hafizaEvi": "Üç Yollu Köprü: Anadolu usulü, üç gözlü taş bir Osmanlı köprüsü. Girişi İhya Hareketleri'dir: kemerdeki sekiz kollu pirinç şamdan temel meseleleri, yanındaki rahle ile usturlap eğitim ıslahını, üç halkalı zincir ittihad-ı İslâm'ın üç dayanağını (din bağı, hac, hilafet), korkuluktaki mühür ve boş meclis sandığı millete vekâletini anlatır. Köprünün düz zemini Sırât-ı Müstakîm'dir; üstünde Ahmed Han'ın dergi yığını ve matbaa kalıbı, yarım oyması (Luther), Efgânî'nin kenetli elleri, Abduh'un rahlesi durur. Uçta üç yol ayrılır: birinci yol Gelenekçilik (selef çeşmesi, Vehhâbîlik kılıcı, medrese maketi, dergâh kapısı), ikinci yol Islahatçılık (Nursî'nin kandili ve mikroskobu, İhvân'ın bayrağı, Mevdûdî'nin dört basamağı, Kutub'un kırık dividi), üçüncü yol Modernizm (açık kitap, pirinç süzgeç, kum saati). Üçüncü yolun kenarındaki bahçe Gelenekselcilik'tir (ezelî hikmet çeşmesi, beş saksı). Köprünün girişi, Ünite 3'ün Dört Eyvanlı Medresesi'nden gelen medrese geleneğini hatırlatır: gelenekçilik bugün de o taşa yaslanır.",
+   "kural": {
+    "metin": "Köprünün iki yakası aynı krize iki cevaptır. Sol yaka Gelenekçilik'tir: geçmişe döner, medrese ve tarikat geleneğine, selef örneğine yaslanır. Sağ yaka Modernizm'dir: ileriye açılır, aklı ve metni öne çıkarır, çağdaş yorum üretir. İkisini bağlayan köprünün kendisi Islahatçılık'tır: kaynaklara dönüş, kurumların ıslahı, birlik ve halk katılımı. Gelenekselcilik köprünün kenarındaki bahçedir: ezelî hikmet ve tasavvuf yolu.",
+    "a": {
+     "etiket": "Sol Yaka · Gelenekçilik",
+     "anlam": "Medrese ve tarikat geleneği; selef örneği; Vehhâbîlik; Cemaat-i Tebliğ; Birelviye; taklit"
+    },
+    "b": {
+     "etiket": "Sağ Yaka · Modernizm",
+     "anlam": "Akıl ve metin; çağdaş yorum; metinselcilik ve tarihselcilik; Ahmed Han'dan Fazlurrahman'a"
+    },
+    "sayfa": "189-200"
+   },
+   "tuzaklar": [
+    {
+     "kelime": "Hadis Ayıklaması",
+     "soru": "İhyacılığın temel meselelerinden biri zayıf hadisleri ayıklamak mıdır?",
+     "cevap": "Hayır. Temel meseleler: dinin ana kaynaklarına dönüş ve İslam'ı hayata hakim kılmak, ictihat kapısını yeniden açmak, taklitçiliğe karşı çıkmak, seçmeci usuller, tasavvuf ve tarikat eleştirisi, eğitim-öğretimin ıslahı, ittihad-ı İslâm, millete vekalet, reddiyeler, kadın hakları ve mucizelerin aklîleştirilmesi. Hadis ayıklaması bu listede yok.",
+     "serit": 1,
+     "panel": 1,
+     "sayfa": "183-184",
+     "sinav": "2023-2024 ve 2025-2026 güz finalleri"
+    },
+    {
+     "kelime": "Latin Harfleri",
+     "soru": "İhyacıların eğitim-öğretim alanındaki ıslah düşüncelerinde Latin harfleri de var mıdır?",
+     "cevap": "Hayır. Islah programı medrese sisteminin değiştirilmesi, günün ihtiyaçlarına göre müfredat, felsefe ve pozitif bilimlerin tahsili; örnekler Aligarh Mektebi, el-Ezher müfredatının ıslahı ve Zehrâ Medresesi'dir.",
+     "serit": 1,
+     "panel": 2,
+     "sayfa": "183",
+     "sinav": "2023-2024 güz finali"
+    },
+    {
+     "kelime": "Tehzîbü'l-Ahlâk",
+     "soru": "Tehzîbü'l-Ahlâk adlı aylık dergiyi Cemâleddin Efgânî mi çıkarmıştır?",
+     "cevap": "Hayır, Seyyid Ahmed Han. Aligarh Mektebi'ni de o kurdu; İslam'ın bir Luther'e ihtiyacı olduğunu söyleyen de odur.",
+     "serit": 2,
+     "panel": 1,
+     "sayfa": "185",
+     "sinav": "2024-2025 güz finali"
+    },
+    {
+     "kelime": "Sahabenin İcmâı",
+     "soru": "Modernistlere göre sahabenin icmâı bir delil olarak kabul edilmeli midir?",
+     "cevap": "Hayır. Modernistler Kur'an'ı tek ölçüt sayar; sünnet, icmâ ve kıyasın katkısını gereksiz görür, rivayetleri akla veya tabiata arz eder.",
+     "serit": 5,
+     "panel": 2,
+     "sayfa": "198-199",
+     "sinav": "2024-2025 güz finali"
+    },
+    {
+     "kelime": "İlk Temsilci",
+     "soru": "İslam modernizminin ilk temsilcisi Hasan el-Bennâ mıdır?",
+     "cevap": "Hayır, Seyyid Ahmed Han. el-Bennâ siyasal ıslahatçılığın, yani İhvân-ı Müslimîn'in kurucusudur; modernizmin ilk temsilcisi Ahmed Han'dır.",
+     "serit": 5,
+     "panel": 1,
+     "sayfa": "198",
+     "sinav": "2021-2022, 2022-2023 yaz okulları"
+    }
+   ],
+   "ozet": {
+    "baslik": "Üç Yol Tek Bakışta",
+    "sutunlar": [
+     "Konu",
+     "Gelenekçilik · Birinci Yol",
+     "Islahatçılık · İkinci Yol",
+     "Modernizm · Üçüncü Yol",
+     "Gelenekselcilik · Bahçe"
+    ],
+    "satirlar": [
+     [
+      "Kaynak",
+      "Selefin örneği; sahâbe",
+      "Kur'an ve sünnet; ictihat",
+      "Akıl ve metin",
+      "Ezelî hikmet; tasavvuf"
+     ],
+     [
+      "Yakası",
+      "Geçmişe dönüş",
+      "Köprü: iki yanı bağlar",
+      "İleriye açılma",
+      "Bahçe"
+     ],
+     [
+      "Yolu",
+      "Medrese ve tarikat geleneği",
+      "Tabandan tavana ıslah; tavandan tabana iktidar",
+      "Metni güncelleme; tarihsel okuma",
+      "Tasavvuf yolu"
+     ],
+     [
+      "Öncüleri",
+      "İbn Abdülvehhâb; Diyobendiye",
+      "Said Nursî; Hasan el-Bennâ",
+      "Seyyid Ahmed Han; Fazlurrahman",
+      "René Guénon; Seyyid Hüseyin Nasr"
+     ],
+     [
+      "Örgütleri",
+      "Cemaat-i Tebliğ; Birelviye",
+      "İhvân-ı Müslimîn; Cemaat-i İslâmî",
+      "Aligarh Mektebi",
+      "—"
+     ],
+     [
+      "Bugünkü Yüzü",
+      "Vehhâbîlik ve Suud devleti",
+      "İhvân, Cemaat-i İslâmî yaşar",
+      "Metinselci ve tarihselci",
+      "Nasr ile tanındı"
+     ],
+     [
+      "Sınav Tuzağı",
+      "Vehhâbîlik Selefilik'ten sonra",
+      "İhvân'ı Efgânî kurmadı",
+      "Sahabenin icmâı modernizmde değil",
+      "Nasr modernist değil"
+     ]
+    ],
+    "a": 1,
+    "b": 3,
+    "sayfa": "189-200"
+   },
+   "harita": {
+    "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u10-harita.webp",
+    "duraklar": [
+     {
+      "serit": 1,
+      "x": 50,
+      "y": 84
+     },
+     {
+      "serit": 2,
+      "x": 50,
+      "y": 63
+     },
+     {
+      "serit": 3,
+      "x": 24,
+      "y": 30
+     },
+     {
+      "serit": 4,
+      "x": 52,
+      "y": 24
+     },
+     {
+      "serit": 5,
+      "x": 78,
+      "y": 33
+     }
+    ]
+   },
+   "seritler": [
+    {
+     "id": 1,
+     "baslik": "Köprünün Girişi: İhya'nın Temel Meseleleri",
+     "sayfalar": "183-185",
+     "paneller": [
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u10-s1-p1.webp",
+       "sahne": "Köprünün taş kemerli girişinde, kemerin içinde duvara asılı tam sekiz kollu, sekiz mumlu büyük bir pirinç şamdan; Defne kolları tek tek sayıyor, Nuri Hoca en uç kolu gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "İhya'nın temel meseleleri sekizdir: ana kaynaklara dönüş, ictihat kapısını yeniden açmak, taklitçiliğe karşı çıkmak, seçmeci usuller, tasavvuf ve tarikat eleştirisi."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Eğitim-öğretimin ıslahı, ittihad-ı İslâm, millete vekalet, reddiyeler, kadın hakları ve mucizelerin aklîleştirilmesi... Sekiz mesele de gerilemeye karşı çıkış."
+        }
+       ],
+       "kanca": "Sekiz kollu şamdan = temel meseleler (a-h). SINAVDA: hadis ayıklaması bu listede DEĞİL; hilafet de değil — üç dayanakta var, meselelerde yok.",
+       "sayfa": "183-184",
+       "cikmis": [
+        {
+         "konu": "İslâmcılığın temel meselelerinden değildir: hilafetin korunması",
+         "sinav": "2025-2026 yaz okulu",
+         "sayfa": "183-184"
+        },
+        {
+         "konu": "İhyacılığın temel meselelerinde hadis ayıklaması yer almaz",
+         "sinav": "2023-2024 ve 2025-2026 güz finalleri",
+         "sayfa": "183-184"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u10-s1-p2.webp",
+       "sahne": "Köprünün girişindeki taş rahlede sayfaları bomboş açık bir kitap, yanında pirinç bir usturlap ve küçük bir taş medrese maketi; Nuri Hoca usturlabın kadranını çeviriyor, Defne deftere not alıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Eğitim-öğretimin ıslahı: medrese sistemi değiştirilmeli, günün ihtiyaçlarına göre dersler okutulmalı, felsefe ve pozitif bilimlere önem verilmeli."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Örnekler: Aligarh Mektebi, el-Ezher müfredatının ıslahı, Zehrâ Medresesi."
+        }
+       ],
+       "kanca": "Usturlap + medrese maketi = eğitimde ıslah: yeni müfredat, felsefe, pozitif bilimler. SINAVDA: Latin harfleri bu programda yok.",
+       "sayfa": "183",
+       "cikmis": [
+        {
+         "konu": "İhyacıların eğitim-öğretim ıslahında Latin harfleri yer almaz",
+         "sinav": "2023-2024 güz finali",
+         "sayfa": "183"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u10-s1-p3.webp",
+       "sahne": "Kemerin taş yüzeyinde asılı üç halkalı kalın bir zincir; bir halkada tespih, bir halkada yol sandığı ve seccade, üçüncüsünde pirinç bir mühür duruyor; Nuri Hoca halkaları gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Efgânî'ye göre İttihad-ı İslâm'ın üç dayanağı var: din bağı, hac ve hilafet. Hac, Mekke ve Medine'de buluşup ortak meseleleri görüşmektir."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Yani din kardeşliği, ortak ibadet ve hilafet ekseninde birlik."
+        }
+       ],
+       "kanca": "Üç halka = din bağı, hac, hilafet (Efgânî'nin üç dayanağı). SINAVDA: hilafet üç dayanakta, temel meseleler listesinde değil.",
+       "sayfa": "183-184",
+       "cikmis": [
+        {
+         "konu": "İttihad-ı İslâm'ın üç dayanağı: din bağı, hac, hilafet",
+         "sinav": "2021-2022 güz finali",
+         "sayfa": "184"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u10-s1-p4.webp",
+       "sahne": "Köprünün taş korkuluğunda oyulmuş pirinç bir mühür ve yanında kapağı açık, boş bir sandık; Nuri Hoca mührü gösteriyor, Defne boş sandığa bakıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Kur'an ve sünnet belli bir yönetim şekli koymaz; hilafet 'peygamber vekâleti' değil, 'millete vekalet' olarak anlaşılır."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Karşılığı anayasa, vekiller meclisi, meşveret, şura ve biat; demokrasi, parlamento ve serbest seçimle bağ kurulur."
+        }
+       ],
+       "kanca": "Boş meclis sandığı + mühür = millete vekalet: halk egemenliği, anayasa, meclis ↔ demokrasi, parlamento, seçim.",
+       "sayfa": "184"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u10-s1-p5.webp",
+       "sahne": "Köprünün giriş eyvanında yan yana asılı iki yazısız, düz renkli bez şerit (biri koyu mavi, biri amber); Nuri Hoca ikisini iki yana ayırıyor, Defne ikisini elinde birleştiriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Müşterek yönler: İslâm'ın gelişmeye engel olmadığı, birlik ve beraberliğin elzem olduğu, sürekli çalışma ve güçlenme; tevhid temelinde saf inanç, eğitimde ıslah, taklitçiliğe savaş."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Farklı yönler: Efgânî hürriyet ve inkılâp der, Abduh ıslahatçılığı seçer, Reşid Rıza selefî çizgiye kayar."
+        }
+       ],
+       "kanca": "İki şerit = müşterek ve farklı yönler: ortakta buluşurlar; ayrıldıkları yer Efgânî'nin inkılâbı, Abduh'un ıslahı, Reşid Rıza'nın selefî çizgisidir.",
+       "sayfa": "184-185"
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Aşağıdakilerden hangisi İslâmcılığın temel meselelerinden biri değildir?",
+       "secenekler": [
+        "Eğitimde ıslah",
+        "Bilimde ilerleme",
+        "Halkın yönetime katılması",
+        "Hilafetin korunması",
+        "Müslümanların birliği"
+       ],
+       "cevap": 3,
+       "sayfa": "183-184",
+       "cikmis": "2025-2026 yaz okulu"
+      },
+      {
+       "soru": "İttihad-ı İslâm'ın, din bağı, hac ve hilafet olmak üzere üç dayanağı olduğunu söyleyen İslamcılığın önemli ismi aşağıdakilerden hangisidir?",
+       "secenekler": [
+        "Muhammed Abduh",
+        "Cemâleddin Efgânî",
+        "Seyyid Ahmed Han",
+        "Mustafa Sabri Efendi",
+        "Mehmet Akif Ersoy"
+       ],
+       "cevap": 1,
+       "sayfa": "183-184",
+       "cikmis": "2021-2022 güz finali"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "baslik": "Köprü Üstü: İlk İhyacılar ve Osmanlı İslâmcılığı",
+     "sayfalar": "185-189",
+     "paneller": [
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u10-s2-p1.webp",
+       "sahne": "Köprünün üstündeki taş nişte boş kapaklı, yan yana duran dergi yığını ve yanında küçük bir taş matbaa kalıbı; Defne dergilerden birini eline alıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Seyyid Ahmed Han, Tehzîbü'l-Ahlâk adlı aylık dergiyi çıkardı ve Aligarh Mektebi'ni kurdu."
+        },
+        {
+         "kim": "Defne",
+         "metin": "İkisi de onun: hem dergi hem mektep."
+        }
+       ],
+       "kanca": "Dergi yığını = Tehzîbü'l-Ahlâk, matbaa kalıbı = Aligarh Mektebi; ikisi de Seyyid Ahmed Han'ın. SINAVDA: dergiyi Efgânî çıkarmadı.",
+       "sayfa": "185",
+       "cikmis": [
+        {
+         "konu": "Tehzîbü'l-Ahlâk'ı çıkaran ve Aligarh Mektebi'ni kuran: Seyyid Ahmed Han",
+         "sinav": "2024-2025 güz finali",
+         "sayfa": "185"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u10-s2-p2.webp",
+       "sahne": "Köprünün taş yüzeyinde yarım bırakılmış bir oyma: eski kalıp yarıda kesilmiş, yanında çekiç ve keski duruyor; Nuri Hoca keskiyi, Defne yarım oymayı gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Seyyid Ahmed Han, İslam'ın ve Müslümanların bir Luther'e ihtiyacı olduğunu söyledi."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Protestan reformuna benzer bir hareketin İslam dünyasında gelişmesini arzuladı."
+        }
+       ],
+       "kanca": "Yarım oyma = reform benzetmesi: İslam'ın bir Luther'e ihtiyacı (Seyyid Ahmed Han). SINAVDA: bu söz Abduh'un veya Efgânî'nin değil.",
+       "sayfa": "186",
+       "cikmis": [
+        {
+         "konu": "İslâm'ın bir Luther'e ihtiyacı olduğunu söyleyen: Seyyid Ahmed Han",
+         "sinav": "2021-2022 güz finali",
+         "sayfa": "186"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u10-s2-p3.webp",
+       "sahne": "Köprünün orta kemerinin taş yüzeyinde birbirine kenetlenmiş iki el kabartması; Nuri Hoca kenetli elleri gösteriyor, Defne yanındaki boş mindere oturuyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Cemâleddin Efgânî (1838-1897): İslâm birliği fikri programında çok önemli yer tutar; İslâmcılığın ilk ve asıl kuramcısı sayılır."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Yönetim ümmetin katılımı ve meşveret usulüyle yürütülmeli; batının körü körüne taklidi Efgânî'ye göre asla çözüm değildir."
+        }
+       ],
+       "kanca": "Kenetli iki el = Efgânî'nin İslâm birliği: başında halife, yönetimi meşveret ve ümmet katılımıyla. İslâmcılığın ilk ve asıl kuramcısı.",
+       "sayfa": "186-187"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u10-s2-p4.webp",
+       "sahne": "Köprünün üstünde, iki tarafı raflı küçük bir taş oda: bir rafta yeni dizilmiş kitaplar, önünde bir rahle; yanında duvarda asılı pirinç bir mühür; Nuri Hoca rahleyi, Defne mührü gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Muhammed Abduh (1849-1905) kültürel ve tabandan tavana ıslah hareketlerinin öncüsüdür; el-Ezher'de müfredat ıslahı projeleri geliştirdi."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Mustafa Sabri Efendi (1869-1954) Damad Ferid hükümetinde şeyhülislâm oldu; anti-modernist muhafazakâr ekolün kurucu ismidir."
+        }
+       ],
+       "kanca": "Rahle = Abduh (ıslah öncüsü, Ezher müfredatı), mühür = Mustafa Sabri (şeyhülislâm, anti-modernist ekol). İlk İhyacılar bu ikisiyle kapanır.",
+       "sayfa": "187-188"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u10-s2-p5.webp",
+       "sahne": "Köprünün ortasında, iki korkuluğun arasında gerilen düz bir ip; ipin başında küçük bir taş masa, masada sayfaları bomboş açık duran bir dergi ve yanında yanmakta olan tek bir kandil; Defne dergiyi açıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "II. Meşrutiyet sonrasında, 14 Ağustos 1908'de Sırât-ı Müstakîm yayına başladı; Osmanlı'da İslamcılığın çıkışı bu olayla başlatılır."
+        },
+        {
+         "kim": "Defne",
+         "metin": "1925-1950 arasında İslâmcı aydınlar iman, ibadet ve ahlâka yoğunlaştı; alternatif siyaset projesi üretmediler."
+        }
+       ],
+       "kanca": "Düz ip = Sırât-ı Müstakîm (14 Ağustos 1908): Osmanlı'da İslamcılığın çıkışı. SINAVDA: çıkış olayı bu derginin yayına başlamasıdır; 31 Mart veya Abdülhamid'in indirilişi değil. 1960'lardan itibaren Bennâ, Kutub, Mevdûdî, Nasr ve Fazlurrahman eserleri Türkçe'ye çevrildi.",
+       "sayfa": "188-189",
+       "cikmis": [
+        {
+         "konu": "Osmanlı'da İslamcılığın çıkışı: Sırât-ı Müstakîm'in yayına başlaması",
+         "sinav": "2022-2023, 2023-2024, 2024-2025 güz finalleri, 2025-2026 yaz okulu",
+         "sayfa": "188"
+        }
+       ]
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Osmanlı ülkesinde bir fikir akımı olarak İslamcılığın çıkışı hangi olayla başlatılmaktadır?",
+       "secenekler": [
+        "Sırât-ı Müstakîm dergisinin yayın hayatına başlaması",
+        "II. Abdülhamid'in tahttan indirilişi",
+        "93 Osmanlı - Rus Harbi",
+        "31 Mart Vak'ası",
+        "Tanzimat'ın ilanı"
+       ],
+       "cevap": 0,
+       "sayfa": "188",
+       "cikmis": "2022-2023, 2023-2024, 2024-2025 güz finalleri, 2025-2026 yaz okulu"
+      },
+      {
+       "soru": "İslam'ın ve müslümanların bir Luther'e ihtiyacı olduğunu söyleyerek Protestan reformuna benzer bir hareketin İslam dünyasında gelişmesini arzulayan düşünür aşağıdakilerden hangisidir?",
+       "secenekler": [
+        "Ahmed Rıza Han Birelvî",
+        "Muhammed Abduh",
+        "Seyyid Ahmed Han",
+        "Cemâleddin Efgânî",
+        "Şeyhulislam Mustafa Sabri"
+       ],
+       "cevap": 2,
+       "sayfa": "186",
+       "cikmis": "2021-2022 güz finali"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "baslik": "Birinci Yol: Gelenekçilik, Selefîlik ve Medrese-Tarikat",
+     "sayfalar": "189-194",
+     "paneller": [
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u10-s3-p1.webp",
+       "sahne": "Köprünün ucunda taş bir yol ayrımı: tek yol üç yola bölünüyor; birinci yolun başında küçük bir taş çeşme akıyor, çeşmenin başında Defne ve Nuri Hoca duruyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Günümüz İslâm dünyasında ana dinî akımlar üçtür: gelenekçilik, ıslahatçılık ve modernizm. Sınıflandırma geçişkendir."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Birinci yol gelenekçiliktir: Selefîlik, sahâbe, tâbiîn ve tebe-i tâbiîn örüneğine uymak, haleflerin bid'atını reddetmektir."
+        }
+       ],
+       "kanca": "Yol ayrımı = üç ana akım: gelenekçilik, ıslahatçılık, modernizm (sınıflandırma geçişken). Çeşme = Selefîlik: selefe uyan, bid'ati reddeden.",
+       "sayfa": "189"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u10-s3-p2.webp",
+       "sahne": "Birinci yolun kenarında, çöl taşından örülmüş küçük bir kule maketi ve yanında duvara dayanmış bir kılıç; Nuri Hoca kuleyi, Defne kılıcı gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Muhammed b. Abdülvahhâb (1703-1792), Selefiyye inancını Vehhâbiyye adıyla yeniden seslendirdi; 1744'te İbn Suud ile ittifak kurdu."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Selefîliğin siyasallaşması ve Suud hanedanı nezdinde bir devlet mezhebine dönüşmesi böyle başladı."
+        }
+       ],
+       "kanca": "Kule = Dir'iye, kılıç = Vehhâbîlik: Selefiyye'yi Vehhâbiyye diye yeniden seslendiren Muhammed b. Abdülvahhâb. SINAVDA: İbn Kayyım, Şevkânî, İbnü'l-Vezîr tuzaktır.",
+       "sayfa": "190-191",
+       "cikmis": [
+        {
+         "konu": "Selefiyye'yi Vehhâbiyye adıyla yeniden seslendiren: Muhammed b. Abdülvahhâb",
+         "sinav": "2020-2021 yaz okulu",
+         "sayfa": "190-191"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u10-s3-p3.webp",
+       "sahne": "Yol kenarında yan yana beş küçük tarih taşı; taşların önünde bir minyatür tablo: boş çadırlar ve kırık bir su testisi, insan figürü yok. Defne taşları sayıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Vehhâbîlik tarihi: Kerbela (1802), Hicaz (1803-1805), Mehmet Ali'nin müdahalesi (1812-1813), Dir'iye'nin düşüşü (1818) ve Necd İhvânı'nın dağıtımı (1924-1925)."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Bugün Cezayir ve Endonezya'da şiddet yanlısı örgütler Vehhâbîlik etkisini sürdürüyor."
+        }
+       ],
+       "kanca": "Beş taş = Vehhâbîlik'in beş dönüm noktası: Kerbela, Hicaz, Mehmet Ali, Dir'iye, Necd İhvânı. Şiddet yanlısı örgütler bu etkinin bugünkü yüzü.",
+       "sayfa": "191-192"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u10-s3-p4.webp",
+       "sahne": "Birinci yolun üzerinde, avlulu küçük bir taş medrese maketi ve avludan dışarı uzanan, birçok halkadan oluşan uzun bir zincir; Nuri Hoca medreseyi, Defne zinciri takip ediyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Medrese geleneğine yaslanan ilk oluşum Diyobendiye'dir; Cemaat-i Tebliğ de ona dayanır."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Cemaat-i Tebliğ, 1926'da Delhi'nin güneybatısındaki Mevat'ta Mevlâna Muhammed İlyas Kandehlevî tarafından kuruldu."
+        }
+       ],
+       "kanca": "Uzun zincir = Cemaat-i Tebliğ: kökeni Diyobendîlik, kurucusu İlyas Kandehlevî, yeri Mevat (1926). SINAVDA: Cemaat-i İslâmî bu yolun değil, ıslahatçılığın.",
+       "sayfa": "192-193",
+       "cikmis": [
+        {
+         "konu": "Cemaat-i Tebliğ'i 1926'da Mevat'ta İlyas Kandehlevî kurdu",
+         "sinav": "2020-2021 yaz okulu, 2022-2023 güz finalleri",
+         "sayfa": "192"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u10-s3-p5.webp",
+       "sahne": "Birinci yolun sonunda, taş bir dergâh kapısı; kapının yanında bir asa ve bir tespih asılı, kapının eşiğinde iki çift nalın duruyor; Nuri Hoca kapıyı gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Tarikat geleneğine yaslananlar da var: Birelviye, Ahmed Rıza Han Birelvî'nin adıyla anılır."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Diyobendî'de medrese, Birelviye'de tarikat geleneği baskındır; ikisi de gelenekçilik yolu."
+        }
+       ],
+       "kanca": "Dergâh kapısı = tarikat geleneği: Birelviye ve Ahmed Rıza Han Birelvî. Birinci yolun iki taşı: medrese (Diyobendiye, Tebliğ) ve tarikat (Birelviye).",
+       "sayfa": "193-194"
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Selefiyye inancı, kim tarafından Vehhâbiyye adı altında yeniden seslendirilmiş; Selefîliğin siyasallaşması ve Suud hanedanı nezdinde bir devlet mezhebine dönüşmesi sağlanmıştır?",
+       "secenekler": [
+        "İbnü'l-Vezîr (v. 840/1436)",
+        "Şevkânî (v. 1250/1834)",
+        "İbn Kayyım el-Cevziyye (v. 751/1350)",
+        "Ahmed b. Hanbel (v. 241/855)",
+        "Muhammed b. Abdülvahhâb (v. 1206/1792)"
+       ],
+       "cevap": 4,
+       "sayfa": "190-191",
+       "cikmis": "2020-2021 yaz okulu"
+      },
+      {
+       "soru": "------- kökeni Diyobendîliğe dayanan ve bugün küresel çapta faaliyetleri olan bir cemaattir. 1926'da Delhi'nin güneybatısındaki Mevat'ta Mevlâna Muhammed İlyas Kandehlevî tarafından kurulmuştur. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+       "secenekler": [
+        "Taliban",
+        "Cemaat-i İslami",
+        "Cemaat-i Tebliğ",
+        "Cemaat-i İzâle",
+        "Birelviyye"
+       ],
+       "cevap": 2,
+       "sayfa": "192-193",
+       "cikmis": "2020-2021 yaz okulu, 2022-2023 güz finalleri"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "baslik": "İkinci Yol: Kültürel ve Siyasal Islahatçılık",
+     "sayfalar": "194-198",
+     "paneller": [
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u10-s4-p1.webp",
+       "sahne": "İkinci yolun başında, taş bir kitaplığın önünde tek bir yanan kandil ve yanında pirinç bir mikroskop; Defne kandili, Nuri Hoca mikroskopu gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Kültürel Islahatçılık: eğitim, basın-yayın, STK, vakıf ve öğrenci teşkilatlarıyla tabandan tavana ıslahat."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Said Nursî (1873-1960) 'Yeni Said' döneminde siyasetten uzaklaştı; Nur Risaleleri'nde pozitif bilimlerden yararlandı."
+        }
+       ],
+       "kanca": "Kandil + mikroskop = Kültürel Islahatçılık: manevî ihya ile pozitif bilimi birleştiren Said Nursî. SINAVDA: bu yol tavandan tabana değil, tabandan tavana.",
+       "sayfa": "194-195"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u10-s4-p2.webp",
+       "sahne": "İkinci yolun üzerinde, taş bir direkte asılı düz renkli, yazısız bir bayrak ve direğin altında sayfaları bomboş açık duran bir kitap; Defne bayrağı, Nuri Hoca kitabı gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Siyasal Islahatçılık: sendika, siyasi parti ve direniş örgütleriyle tavandan tabana iktidar talebi."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Hasan el-Bennâ (1906-1949), 1928'de İsmailiye'de İhvân-ı Müslimîn'i kurdu: şiddete başvurmayan yasal mücadeleyle tam bağımsızlık."
+        }
+       ],
+       "kanca": "Bayrak = İhvân-ı Müslimîn (Hasan el-Bennâ, 1928 İsmailiye): yasal mücadele, tam bağımsızlık, hilafetin yeniden tesisi. SINAVDA: kurucusu Efgânî veya Kutub değil.",
+       "sayfa": "195-196",
+       "cikmis": [
+        {
+         "konu": "İhvân-ı Müslimîn'i kuran: Hasan el-Bennâ",
+         "sinav": "2025-2026 güz finali",
+         "sayfa": "195-196"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u10-s4-p3.webp",
+       "sahne": "İkinci yolun üzerinde, dört basamaklı kısa bir taş merdiven; en üst basamak boş ve ışık alıyor; Nuri Hoca basamakları tek tek gösteriyor, Defne not alıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Ebû'l-A'lâ Mevdûdî (1903-1979), 1941'de Lahor'da Cemaat-i İslâmî'yi kurdu: örnek bir İslâm devleti hedefi."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Şiddeti tasvip etmeyen, dört aşamalı tedrici bir program benimsedi; 1956 Pakistan anayasasında etkili oldu."
+        }
+       ],
+       "kanca": "Dört basamak = Mevdûdî'nin dört aşamalı tedrici programı: Cemaat-i İslâmî (1941, Lahor). SINAVDA: bu kuruluş ıslahatçılık tarafındadır, gelenekçilik değil.",
+       "sayfa": "196"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u10-s4-p4.webp",
+       "sahne": "Merdivenin yanında, taş bir masa üzerinde ucu kırık bir divit ve yanında iki kapalı kitap; masanın altında boş bir sandalye; Defne kırık diviti eline alıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Seyyid Kutub (1906-1966), Fî Zılâli'l-Kur'ân ve Yoldaki İşaretler kitaplarını yazdı; 1966'da idam edildi."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Müslüman-câhilî toplum ayrımı ve uzlaşmasız 'Rabbanî yöntem' vurgusu cezaevinde daha da sertleşti."
+        }
+       ],
+       "kanca": "Kırık divit = radikal kanat (Seyyid Kutub): uzlaşmasızlık, câhilî toplum ayrımı. Sonuç: Tekfir ve'l-Hicre ve Cihad gibi marjinal örgütler.",
+       "sayfa": "196-197"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u10-s4-p5.webp",
+       "sahne": "İkinci yolun bittiği yerde, üçüncü yolun başında açılan taş bir kapı; kapının eşiğinde açık bir kitap ve yanında bir kum saati duruyor; Defne kapının ötesine bakıyor, Nuri Hoca kitabı gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Üçüncü yolun adı modernizm: kaynakları aklın süzgecinden geçirir, çağın sorularına cevap arar."
+        },
+        {
+         "kim": "Defne",
+         "metin": "İki kolu var: metinselciler ve tarihselciler. İkisi de kitapla başlıyor ama farklı yerden okuyor."
+        }
+       ],
+       "kanca": "Açık kapı = modernizm: akıl + metin. İki kol: metinselcilik ve tarihselcilik. SINAVDA: modernizm gelenekçiliğin değil, yeniliğin yoludur.",
+       "sayfa": "198"
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "İhvân-ı Müslimîn teşkilatının kurucusu aşağıdakilerden hangisidir?",
+       "secenekler": [
+        "Üsame bin Ladin",
+        "Cemâleddin Efgânî",
+        "Seyyid Kutub",
+        "Hasan el-Bennâ",
+        "Mevdûdî"
+       ],
+       "cevap": 3,
+       "sayfa": "195-196",
+       "cikmis": "2025-2026 güz finali"
+      },
+      {
+       "soru": "Temel kaynak olarak Kur'an'a yapılan güçlü vurgu nedeniyle Kur'an İslâmcılığı, Kur'ân'a Dönüşçülük gibi isimlerle adlandırılan ve ayetleri 'güncelleştirme' yoluyla çözümü aranan çağdaş olaylara tatbik eden modernist ekol aşağıdakilerden hangisidir?",
+       "secenekler": [
+        "Kültürel Islahatçılar",
+        "Tarihselci Modernistler",
+        "Gelenekselciler",
+        "Metinselci Modernistler",
+        "Siyasal Islahatçılar"
+       ],
+       "cevap": 3,
+       "sayfa": "198",
+       "cikmis": "2025-2026 güz finali"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "baslik": "Üçüncü Yol: Modernizm ve Gelenekselcilik",
+     "sayfalar": "198-200",
+     "paneller": [
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u10-s5-p1.webp",
+       "sahne": "Üçüncü yolun başında, taş bir sehpanın üzerinde sayfası açık bir kitap ve kitabın yanında yan yana duran beş küçük mürekkep şişesi; Defne şişeleri sayıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Metinselci Modernistler: Seyyid Ahmed Han, Muhammed Abduh, Muhammed Tevfik Sıdkî, Ahmed Subhî Mansur ve Ahmed Perviz."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Kur'ân'a güçlü vurgu yaptıkları için 'Kur'an İslâmcılığı' ve 'Kur'ân'a Dönüşçülük' de denir; ayetleri güncelleştirerek çağdaş olaylara tatbik ederler."
+        }
+       ],
+       "kanca": "Beş mürekkep şişesi = beş metinselci isim. SINAVDA: modernizmin ilk temsilcisi bu listedeki Seyyid Ahmed Han'dır; el-Bennâ değil.",
+       "sayfa": "198",
+       "cikmis": [
+        {
+         "konu": "Metinselci Modernistler: Ahmed Han, Abduh, Tevfik Sıdkî, Mansur, Perviz",
+         "sinav": "2025-2026 güz finali",
+         "sayfa": "198"
+        },
+        {
+         "konu": "İslâm modernizminin ilk temsilcisi: Seyyid Ahmed Han",
+         "sinav": "2021-2022, 2022-2023 yaz okulları",
+         "sayfa": "198"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u10-s5-p2.webp",
+       "sahne": "Açık kitabın sayfasının üzerinde, delikli pirinç bir süzgeç duruyor; süzgeçten geçen ince bir kum akıyor, kitabın yanında küçük bir kum saati var; Nuri Hoca süzgeci kaldırıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Metinselciler Kur'an'ı tek ölçüt sayar: sünnet, icmâ ve kıyasın katkısını gereksiz görür, hadisleri 'akla yahut tabiata arz' yöntemiyle sınar."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Eleştiri de burada: rivayetler dikkate alınmadan yorum yapıldığı söylenir."
+        }
+       ],
+       "kanca": "Süzgeç = 'akla yahut tabiata arz': hadis, rivayet süzgeçten geçer. SINAVDA: modernistlere göre sahabenin icmâı tek ölçüt değildir.",
+       "sayfa": "198-199",
+       "cikmis": [
+        {
+         "konu": "Modernizm sünnet, icmâ ve kıyası tek ölçüt saymaz",
+         "sinav": "2024-2025 güz finali",
+         "sayfa": "198-199"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u10-s5-p3.webp",
+       "sahne": "Açık kitabın yanında duran büyük bir kum saatinin altında yan yana dizilmiş dört küçük taş; Nuri Hoca saati çeviriyor, Defne taşları sayıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Tarihselci Modernistler: Fazlurrahman, Câbirî, Arkoun ve Ebû Zeyd. Fazlurrahman (1919-1988) bu ekolün öncüsüdür."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Onlara göre ibadetler dışındaki tekil ayet hükümleri tarihseldir; çağdaş yorumla yeniden üretilir."
+        }
+       ],
+       "kanca": "Dört taş + kum saati = tarihselciler: hükümleri zamana yayarlar. SINAVDA: öncüleri Fazlurrahman; Guenon veya Nasr değil.",
+       "sayfa": "199",
+       "cikmis": [
+        {
+         "konu": "Tarihselci Modernizmin öncüsü: Fazlurrahman",
+         "sinav": "2022-2023, 2023-2024 güz finalleri, 2024-2025 yaz okulu",
+         "sayfa": "199"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u10-s5-p4.webp",
+       "sahne": "Üçüncü yolun kenarında küçük, duvarlı bir bahçe; bahçenin içinde tek bir taş çeşme ve çeşmenin çevresinde yan yana beş saksı; Defne saksıları suluyor, Nuri Hoca çeşmeyi gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Gelenekselcilik: René Guénon, Frithjof Schuon, Martin Lings, William Chittick ve Seyyid Hüseyin Nasr."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Ezelî hikmet derler: bütün dinlerin özünde ortak, ilahi bir gelenek ve değerler vardır."
+        }
+       ],
+       "kanca": "Bahçe çeşmesi = gelenekselcilik, beş saksı = beş temsilci. Ezelî hikmet: dinlerin özündeki ortak gelenek. Modernizm karşıtı, tasavvuf kanalıyla manevî ihya.",
+       "sayfa": "200"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u10-s5-p5.webp",
+       "sahne": "Bahçenin kapısından, köprünün ucuna geri dönülmüş: üç yol ve bahçe aşağıda görünüyor; Defne ve Nuri Hoca köprünün ucunda durup yola bakıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Seyyid Hüseyin Nasr, çağdaş gelenekselci söylemin savunucusudur; Türkiye'de tanınmasını sağlayan odur."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Ama 'dinlerin aşkın birliği' tezi, İslâm'ı en son ve tek gerçek din sayan geleneksel düşünceyle bağdaşmaz."
+        }
+       ],
+       "kanca": "Üç yol + bahçe özeti: gelenekçilik geçmişe, modernizm ileriye bakar; ıslahatçılık köprüdür, gelenekselcilik bahçesi. SINAVDA: Nasr modernist değil, gelenekselcidir.",
+       "sayfa": "200",
+       "cikmis": [
+        {
+         "konu": "Çağdaş gelenekselci söylemin savunucusu: Seyyid Hüseyin Nasr",
+         "sinav": "2021-2022, 2022-2023 yaz okulları",
+         "sayfa": "200"
+        }
+       ]
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Tarihselci Modernizmin öncüsü aşağıdakilerden hangisidir?",
+       "secenekler": [
+        "René Guénon",
+        "Fazlurrahman",
+        "Seyyid Ahmed Han",
+        "Seyyid Hüseyin Nasr",
+        "Muhammed Abduh"
+       ],
+       "cevap": 1,
+       "sayfa": "199",
+       "cikmis": "2022-2023, 2023-2024 güz finalleri, 2024-2025 yaz okulu"
+      },
+      {
+       "soru": "Aşağıdakilerden hangisi çağdaş gelenekselci söylemin savunucusu olan düşünürlerden biridir?",
+       "secenekler": [
+        "Fazlurrahman",
+        "Ahmed Perviz",
+        "Seyyid Hüseyin Nasr",
+        "Ahmed Subhî Mansur",
+        "Muhammed Tevfik Sıdkî"
+       ],
+       "cevap": 2,
+       "sayfa": "200",
+       "cikmis": "2021-2022, 2022-2023 yaz okulları"
+      }
+     ]
     }
    ]
   }
