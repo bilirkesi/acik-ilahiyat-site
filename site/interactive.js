@@ -2866,7 +2866,7 @@ window.INTERACTIVE = {
           },
           {
             "term": "Hatay Meselesi",
-            "def": "Atatürk'ün şahsi meselem dediği süreç; 1938'de Bağımsız Hatay Devleti, 23 Haziran 1939'da anavatana katılım."
+            "def": "Atatürk'ün şahsi meselem dediği süreç; 1938'de Bağımsız Hatay Devleti, 29 Haziran 1939'da anavatana katılma kararı."
           }
         ],
         "timeline": [
@@ -2893,7 +2893,7 @@ window.INTERACTIVE = {
           {
             "year": "1939",
             "name": "Hatay Anavatana",
-            "desc": "23 Haziran 1939'da Hatay Millet Meclisi anavatana katılma kararı aldı."
+            "desc": "29 Haziran 1939'da Hatay Millet Meclisi anavatana katılma kararı aldı."
           }
         ],
         "matrix": {
@@ -2979,11 +2979,11 @@ window.INTERACTIVE = {
             "q": "Hatay'ın anavatana katılma kararı hangi tarihte alınmıştır?",
             "options": [
               "2 Eylül 1938",
-              "23 Haziran 1939",
+              "29 Haziran 1939",
               "20 Temmuz 1936"
             ],
             "answer": 1,
-            "why": "Hatay Millet Meclisi 23 Haziran 1939'da anavatana katılma kararı almıştır."
+            "why": "Hatay Millet Meclisi 29 Haziran 1939'da anavatana katılma kararı almıştır."
           }
         ]
       }

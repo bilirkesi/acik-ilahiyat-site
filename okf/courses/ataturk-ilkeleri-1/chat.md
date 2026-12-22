@@ -5,7 +5,7 @@ description: Atatürk İlkeleri ve İnkılap Tarihi dersinin kaynaklarından ür
 course: ataturk-ilkeleri-1
 question_count: 80
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-22T17:13:23Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-22T20:05:37Z }
 resource: /courses/ataturk-ilkeleri-1/chat.md
 ---
 
@@ -469,7 +469,7 @@ Kitap ve Ünite 8 Konu Anlatımı 2 kaynaklarında ifade edildiği gibi, Türkiy
 
 ### Hatay (İskenderun Sancağı) Meselesi Atatürk Dönemi'nde nasıl gelişmiş ve Hatay Devleti ne zaman kurulmuştur?
 
-Kitap ve Ünite 8 Konu Anlatımı 2 video dersine göre Fransa, 1936'da Suriye üzerindeki mandasını kaldırırken Hatay'ı Suriye'ye devretmiş, Türkiye bu duruma sert tepki göstererek konuyu Milletler Cemiyeti'ne taşımıştır [1]. Atatürk'ün 'Hatay benim şahsi davamdır' kararlılığı ve diplomasisi sonucunda 2 Eylül 1938'de Hatay Devleti kurulmuş ve Cumhurbaşkanlığına Tayfur Sökmen seçilmiştir [1]. Hatay Millet Meclisi 23 Haziran 1939'da Türkiye'ye katılma kararı almış ve 7 Temmuz 1939'da 3711 sayılı kanunla süreç tamamlanmıştır [1]. Kaynaklarda Hatay Millet Meclisi ilk oylamasına katılan milletvekillerinin tamamının isim listesi kapsanmamaktadır.
+Kitap ve Ünite 8 Konu Anlatımı 2 video dersine göre Fransa, 1936'da Suriye üzerindeki mandasını kaldırırken Hatay'ı Suriye'ye devretmiş, Türkiye bu duruma sert tepki göstererek konuyu Milletler Cemiyeti'ne taşımıştır [1]. Atatürk'ün 'Hatay benim şahsi davamdır' kararlılığı ve diplomasisi sonucunda 2 Eylül 1938'de Hatay Devleti kurulmuş ve Cumhurbaşkanlığına Tayfur Sökmen seçilmiştir [1]. Fransa 23 Haziran 1939 antlaşmasıyla katılımı kabul etmiş, Hatay Millet Meclisi 29 Haziran 1939'da Türkiye'ye katılma kararı almış ve 7 Temmuz 1939'da 3711 sayılı kanunla süreç tamamlanmıştır [1]. Kaynaklarda Hatay Millet Meclisi ilk oylamasına katılan milletvekillerinin tamamının isim listesi kapsanmamaktadır.
 
 **Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 
