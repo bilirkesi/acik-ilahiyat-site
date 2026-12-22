@@ -136,7 +136,7 @@
 
   function gameStripHtml(c, n) {
     if (gamePool(c, n).length < 3) return "";
-    return `<div class="g-strip" data-noprint><span>Bu ünitenin kavramlarıyla oyna:</span>${Object.keys(GAME_KINDS).map((k) => `<a class="btn ghost sm-mini" href="#/oyunlar/${c.slug}/${n}/${k}">${GAME_KINDS[k].name}</a>`).join("")}<a class="btn ghost sm-mini" href="#/silinen?ders=${c.slug}&unite=${n}">Silinen Sayfa</a>${c.kokler && c.kokler.kaliplar.some((k) => k.bolum === n) ? `<a class="btn ghost sm-mini" href="#/kok">Kök Ailesi</a>` : ""}</div>`;
+    return `<div class="g-strip" data-noprint><span>Bu ünitenin kavramlarıyla oyna:</span>${Object.keys(GAME_KINDS).map((k) => `<a class="btn ghost sm-mini" href="#/oyunlar/${c.slug}/${n}/${k}">${GAME_KINDS[k].name}</a>`).join("")}<a class="btn ghost sm-mini" href="#/silinen?ders=${c.slug}&unite=${n}">Silinen Sayfa</a><a class="btn ghost sm-mini" href="#/anlat?ders=${c.slug}&unite=${n}">Nuri Hoca'ya Anlat</a>${c.kokler && c.kokler.kaliplar.some((k) => k.bolum === n) ? `<a class="btn ghost sm-mini" href="#/kok">Kök Ailesi</a>` : ""}</div>`;
   }
 
   function gameShell(c, u, kind, body) {
@@ -1286,4 +1286,140 @@
     const qs = preQuiz(c.slug, n), picks = preGuess.get(`${c.slug}:${n}`);
     if (!picks) return "";
     return `<details class="q" data-noprint><summary>Önce Yanıl tahminlerinin cevaplarını aç</summary><ul class="rev-missed">${qs.map((q, i) => `<li><p>${txt(q.q)}</p><p><b>${txt(q.options[q.answer])}</b> <span class="muted">${picks[i] === q.answer ? "(tahminin doğruydu)" : `(tahminin: ${txt(q.options[picks[i]])})`}</span></p><p class="small">${txt(q.why || "")}</p></li>`).join("")}</ul></details>`;
+  }
+
+  // ---- #/anlat (Nuri Hoca'ya Anlat): konuyu kendi cümlenle yaz, eksik kavramları gör ---------
+  // Kavramlar bölüm panelinin `concepts` listesidir. Yalnız kavramın adı aranır; anlatılanın doğruluğu
+  // ölçülmez ve sayfa bunu söyler. Yazılan metin saklanmaz, hiçbir yere gönderilmez.
+  const TELL_MIN = 4;
+  // "Tef'îl" ile "tefil" aynı sayılır; "-i", "-yı" tamlama ekleri kavramın parçası değildir.
+  const tellWords = (s) => tokenize(String(s).replace(/['’‘`]/g, "").replace(/-y?[ıiuüIİUÜ](?=[\s)]|$)/g, " "));
+  // Kısa kelimede yalnız kendisi ya da çekim eki kabul edilir: "nas" kavramı "nasıl" ile sayılmaz.
+  const TELL_SUFFIX = /^(([yns]?[aeiou](n|m|ni|na|ne|nda|nde|ndan|nden)?)|(l[ae]r.*)|([dt][ae]n?))$/;
+  function tellHit(word, said) {
+    if (word.length > 3) { const stem = word.slice(0, 5); return said.some((w) => w.startsWith(stem)); }
+    return said.some((w) => w === word || (word.length === 3 && w.startsWith(word) && TELL_SUFFIX.test(w.slice(3))));
+  }
+  // [{ t, d, ways: [[kelime]] }]: ways, kavramı saydıran adlardır. "Şedde (…)" gibi ayraç içi ikinci ad da
+  // sayılır; aynı ad iki kavramda geçiyorsa ("Dil (Ergin)", "Dil (Bangoğlu)") ayraç içi de aranır.
+  function tellTerms(slug, n) {
+    const list = ((((INTERACTIVE()[slug] || {}).chapters || {})[n] || {}).concepts || []).filter((k) => k.term && k.def).map((k) => {
+      const m = /^(.*?)\s*\((.*)\)\s*$/.exec(k.term) || [0, k.term.replace(/\([^)]*\)/g, " "), ""];
+      return { t: k.term, d: k.def, main: tellWords(m[1]), par: /^\s*-/.test(m[2]) ? [] : tellWords(m[2]) };
+    });
+    const count = (key, x) => list.filter((y) => y[key].join(" ") === x[key].join(" ")).length;
+    return list.map((x) => ({ t: x.t, d: x.d, ways: x.par.length && count("main", x) > 1 ? [x.main.concat(x.par)]
+      : x.par.length && count("par", x) === 1 && x.par.join("").length > 3 ? [x.main, x.par] : [x.main] })).filter((x) => x.ways[0].length);
+  }
+  function tellCheck(terms, text) {
+    const said = tellWords(text);
+    return terms.map((x) => ({ ...x, hit: x.ways.some((w) => w.every((k) => tellHit(k, said))) }));
+  }
+  const tellChapters = (c) => c.chapters.map((ch, i) => i + 1).filter((n) => tellTerms(c.slug, n).length >= TELL_MIN);
+  function tellPick(query) {
+    const list = COURSES.filter((c) => tellChapters(c).length);
+    const c = list.find((x) => x.slug === query.ders) || list[0], ns = c ? tellChapters(c) : [];
+    return { list, c, ns, n: ns.includes(+query.unite) ? +query.unite : ns[0] };
+  }
+  function viewTell(query) {
+    const { list, c, ns, n } = tellPick(query);
+    const head = `<p class="crumbs"><a href="#/sinavlar">Sınavlar</a> / Nuri Hoca'ya Anlat</p><p class="eyebrow">Hafıza</p><h1>Nuri Hoca'ya Anlat</h1>`;
+    if (!c) return `${head}<p class="muted">Bölüm kavramları yüklenemedi. İnternete bağlanınca sayfayı yenile.</p>`;
+    return `${head}<p class="lead muted">Bölümü kitaba bakmadan, kendi cümlelerinle anlat. Anlatabildiğin şeyi öğrenmişsindir; eksik kalan kavramları hoca sana söyler.</p>
+      <div class="chip-row filter-row">${list.map((x) => chipLink(`#/anlat?ders=${x.slug}`, x === c, esc(x.subject))).join("")}</div>
+      <div class="chip-row filter-row">${ns.map((k) => chipLink(`#/anlat?ders=${c.slug}&unite=${k}`, k === n, `${k}. bölüm`)).join("")}</div>
+      <h2>${esc(c.chapters[n - 1].title)}</h2>
+      <div id="anlat-root"></div>`;
+  }
+  function bindTell(query) {
+    const root = document.getElementById("anlat-root");
+    if (!root) return;
+    const { c, n } = tellPick(query), terms = tellTerms(c.slug, n);
+    let counted = false;
+    const write = (text) => {
+      sessionBegin(); // yeni sürüm gelirse sayfa yazının ortasında yenilenmesin
+      root.innerHTML = `<div class="q"><label class="rev-k" for="anlat-in">Nuri Hoca: “Bana bu bölümü anlat bakalım.”</label>
+        <textarea class="tl-in" id="anlat-in" rows="9" maxlength="5000" placeholder="Bu bölümde…"></textarea>
+        <p class="hf-fb" role="status"></p>
+        <p class="muted small">Bölümde ${terms.length} anahtar kavram var. Yazdığın metin bu sayfadan çıkmaz ve saklanmaz.</p>
+        <div class="btn-row"><button class="btn" type="button" id="anlat-ok">Anlattım, bak hocam</button></div></div>`;
+      const box = root.querySelector("#anlat-in");
+      box.value = text;
+      if (text) box.focus();
+      root.querySelector("#anlat-ok").onclick = () => {
+        if (box.value.trim()) return show(box.value);
+        root.querySelector(".hf-fb").textContent = "Önce birkaç cümle yaz; hatırladığın kadarı yeter.";
+        box.focus();
+      };
+    };
+    const show = (text) => {
+      sessionEnd();
+      if (!counted) { counted = true; countGame(); }
+      const res = tellCheck(terms, text), hit = res.filter((x) => x.hit), miss = res.filter((x) => !x.hit);
+      root.innerHTML = `<div class="result pass game-result" id="anlat-at" tabindex="-1"><p class="eyebrow">Nuri Hoca dinledi</p><h2>${hit.length}/${res.length} kavramı andın</h2>
+          <div class="btn-row">${miss.length ? `<button class="btn ghost on-dark" type="button" id="anlat-more">Anlatmaya devam et</button>` : ""}<button class="btn ghost on-dark" type="button" id="anlat-new">Baştan anlat</button><a class="btn ghost on-dark" href="#/course/${c.slug}/chapter/${n}">Bölümü aç</a></div></div>
+        <p class="muted small">Site yalnız kavramın adını arar; doğru anlatıp anlatmadığını ölçemez. Onu aşağıdaki tanımlarla kendin karşılaştır.</p>
+        ${miss.length ? `<h3>“Şunları duymadım”</h3><p class="muted small">Önce ne olduğunu kendin söyle, sonra aç.</p>${miss.map(tellItem).join("")}` : `<p><b>Nuri Hoca:</b> “Aferin, hepsini andın.”</p>`}
+        ${hit.length ? `<h3>Andıkların</h3>${hit.map(tellItem).join("")}` : ""}
+        <h3>Senin anlatımın</h3><p class="hook anlat-text">${txtPlain(text.trim())}</p>`;
+      const more = root.querySelector("#anlat-more");
+      if (more) more.onclick = () => write(text);
+      root.querySelector("#anlat-new").onclick = () => { write(""); root.querySelector("#anlat-in").focus(); };
+      root.querySelector("#anlat-at").focus({ preventScroll: true });
+      root.scrollIntoView({ block: "start" });
+    };
+    write("");
+  }
+  const tellItem = (x) => `<details class="kok-fam"><summary><b>${txtPlain(x.t)}</b></summary><p>${txt(x.d)}</p></details>`;
+
+  // ---- #/ezan (Ezan Arası 5 Soru): günün beş vaktine bağlı kısa tekrar -------------------------
+  // Site vakit hesaplamaz ve konum istemez: hangi vaktin arasında olduğunu öğrenci seçer.
+  // Biten vakit günün kaydına ez0..ez4 = 1 yazılır; yedek birleşince iki cihazın vakitleri toplanır.
+  const EZAN = ["Sabah", "Öğle", "İkindi", "Akşam", "Yatsı"], EZAN_N = 5;
+  const ezanDay = (key) => EZAN.map((v, i) => !!(study.days[key] || {})["ez" + i]);
+  // Sıra: vadesi gelen kartlar, açık hatalar, plan kapsamındaki yeni sorular, sonra kalanlar. Bugün cevaplanan
+  // soru en sona kalır: yanlış yapılan kart hemen vadeye girer, yoksa her vakitte aynı beş soru dönerdi.
+  function ezanPick() {
+    const plan = activePlan(), slugs = new Set(studyCourses()), all = new Map([...questionBank()].filter(([, x]) => slugs.has(x.slug)));
+    const scope = plan ? new Map([...all].filter(([id, x]) => inPlanScope(plan, x, id))) : all;
+    const ids = (list) => list.filter(([id]) => all.has(id)).map(([id]) => id);
+    const today = new Set(study.log.filter(([t]) => t >= dayStart(Date.now())).map(([, id]) => id));
+    const list = [...new Set([...ids(dueCards().sort(dueOrder)), ...ids(openMistakes()), ...freshCandidates(EZAN_N, scope), ...freshCandidates(EZAN_N, all), ...shuffle([...all.keys()])])];
+    return list.filter((id) => !today.has(id)).concat(list.filter((id) => today.has(id))).slice(0, EZAN_N);
+  }
+  function ezanRowHtml() {
+    const done = ezanDay(todayKey()), n = done.filter(Boolean).length;
+    const week = Array.from({ length: 7 }, (_, i) => ezanDay(dayKey(addDays(Date.now(), -i))).filter(Boolean).length);
+    return `<div class="btn-row">${EZAN.map((v, i) => `<button class="btn${done[i] ? " ghost" : ""}" type="button" data-ezan="${i}">${done[i] ? "✓ " : ""}${v}${done[i] ? `<span class="sr-only"> tamamlandı</span>` : ""}</button>`).join("")}</div>
+      <p class="muted small">Bugün ${n}/${EZAN.length} vakit${n === EZAN.length ? ". Beş vaktin beşi de tamam!" : ""} · Son 7 günde ${week.reduce((a, b) => a + b, 0)}/${7 * EZAN.length}</p>`;
+  }
+  function viewEzan() {
+    const head = `<p class="crumbs"><a href="#/calisma">Çalışma</a> / Ezan Arası</p><p class="eyebrow">Alışkanlık</p><h1>Ezan Arası 5 Soru</h1>`;
+    if (!questionBank().size) return `${head}<p class="muted">Soru arşivi yüklenemedi. İnternete bağlanınca sayfayı yenile.</p>`;
+    return `${head}<p class="lead muted">Her vakit namazından sonra yalnız 5 soru. Zaten var olan bir alışkanlığa bağlanan tekrar unutulmaz; gün sonunda 25 soru eder.</p>
+      <div id="ezan-row">${ezanRowHtml()}</div>
+      <p class="muted small">Vaktini seç, sorular başlasın. Site ezan saatini hesaplamaz ve konumunu istemez. Önce tekrarı gelenler, sonra yanlışların, sonra yeni sorular gelir.</p>
+      <div id="session" data-mode="ezan" data-course="" hidden></div>`;
+  }
+  function bindEzan() {
+    const row = document.getElementById("ezan-row"), s = document.getElementById("session");
+    if (!row || !s) return;
+    const paint = () => {
+      row.innerHTML = ezanRowHtml();
+      row.querySelectorAll("[data-ezan]").forEach((b) => (b.onclick = () => {
+        s.dataset.vakit = b.dataset.ezan;
+        s.dataset.ids = ezanPick().join(",");
+        s.hidden = false;
+        row.hidden = true; // oturum bitmeden başka vakit başlatılmaz
+        runSession(s);
+        s.scrollIntoView({ block: "start" });
+      }));
+    };
+    s.addEventListener("session-done", () => {
+      dayRec(todayKey())["ez" + s.dataset.vakit] = 1;
+      saveStudy();
+      paint();
+      row.hidden = false;
+    });
+    paint();
   }
