@@ -9461,7 +9461,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     const strips = u.seritler.map((s) => {
       const panels = s.paneller.map((p, i) => `<figure class="cz-panel" id="s${s.id}p${i + 1}">
           ${czBalsHtml(p, hl)}
-          <img src="${esc(p.gorsel)}" alt="${esc(p.sahne)}" width="768" height="1029" loading="lazy" decoding="async">
+          ${p.klip ? `<div class="cz-klip">` : ""}<img src="${esc(p.gorsel)}" alt="${esc(p.sahne)}" width="768" height="1029" loading="lazy" decoding="async">${p.klip ? `<button type="button" class="btn small" data-cz-klip="${esc(p.klip)}">Canlandır</button></div>` : ""}
           <figcaption><span class="cz-no">${i + 1}</span> <b>Hafıza kancası:</b> ${hl(p.kanca)} <span class="muted small">Kitap s. ${esc(p.sayfa)}</span>
             ${(p.cikmis || []).map((x) => `<span class="cz-exam"><b>Sınavda çıktı</b> ${esc(x.sinav)}: ${esc(x.konu)} <span class="muted">(kitap s. ${esc(x.sayfa)})</span></span>`).join("")}</figcaption>
         </figure>`).join("");
@@ -9534,6 +9534,20 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       hideBtn.setAttribute("aria-pressed", study.czHide ? "true" : "false");
     };
     app.querySelectorAll(".cz-bal").forEach((x) => (x.onclick = () => { if (x.closest(".cz-hide")) x.classList.toggle("cz-open"); }));
+    // Panel klibi: sessizdir, yalnız dokununca iner ve oynar; bitince son karede durur.
+    app.querySelectorAll("[data-cz-klip]").forEach((b) => (b.onclick = () => {
+      let v = b.parentElement.querySelector("video");
+      if (!v) {
+        v = document.createElement("video");
+        v.muted = true; v.playsInline = true; v.src = b.dataset.czKlip;
+        v.setAttribute("aria-hidden", "true");
+        v.onpause = () => { b.textContent = v.ended ? "Yeniden oynat" : "Devam et"; b.hidden = false; };
+        v.onerror = () => { v.remove(); b.textContent = "Klip açılamadı, yeniden dene"; b.hidden = false; };
+        b.before(v);
+      }
+      b.hidden = true;
+      v.play().catch(() => { b.hidden = false; });
+    }));
     const allBtn = app.querySelector("[data-cz-all]");
     if (allBtn) allBtn.onclick = () => { const f = app.querySelector("[data-cz-say]"); if (f) f.click(); };
     // Panel oyunu: balonsuz panel + aynı ünitenin 4 kancası; puan yalnızca bu sayfada tutulur.
