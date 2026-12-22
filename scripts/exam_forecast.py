@@ -14,6 +14,9 @@ Alt komutlar (hepsi repo kökünden çalışır):
   backtest [--write]         geçmiş yılları tek tek saklayıp önceki yıllardan tahmin eder; yıl ağırlığı
                              (yarı ömür) seçeneklerini karşılaştırır. --write en iyisini university.json
                              "forecast.halfLife" olarak yazar (#/sikcikan ünite payları buna göre ağırlıklanır).
+  golden [--write]           Altın Sınav (#/altin): ders başına, geçmiş finallerde en çok tekrar eden 20 soru.
+                             Seçim kuralı her final yılı gizlenerek sınanır ve rastgele 20 soruyla karşılaştırılır;
+                             --write data/forecasts/golden.json'a yazar. Rastgeleyi geçemeyen ders sitede çıkmaz.
 
 Sayım kuralları site/app.js'teki pastFreq() ile aynıdır: soru kökünün ilk 90 karakteri + doğru cevap ile
 tekilleştirme, yıl = akademik yılın ilk yılı, "sık çıkan cevap" = en az iki farklı yılda doğru cevap olan,
@@ -584,6 +587,109 @@ def cmd_backtest(args, root: Path = ROOT) -> int:
     return 0
 
 
+# ---- altın sınav --------------------------------------------------------------------------------
+GOLDEN_SIZE = 20
+GOLDEN_HALF_LIFE = 2  # yıl; yalnız bu listenin sırasını etkiler (forecast.halfLife'tan bağımsız)
+
+
+def golden_rows(sessions: list[dict]) -> list[dict]:
+    """Tekilleştirilmiş soru satırları (kök + doğru cevap). Metin cevabı olmayan (görsel, iptal) soru girmez.
+    `id` sorunun en son sorulduğu kitapçıktaki site kimliğidir (app.js pastToQuiz `p:<slug>:<sınav>:<n>`)."""
+    rows: dict[str, dict] = {}
+    for exam in sorted(sessions, key=lambda e: (year_of(e), e.get("exam_id") or "")):
+        y = year_of(exam)
+        for i, q in enumerate(exam.get("questions") or []):
+            ans = norm(correct_text(q))
+            if not y or not ans:
+                continue
+            key = stem_key(q) + "|" + ans
+            r = rows.setdefault(key, {"key": key, "ans": "" if vague_answer(ans) else ans, "years": set(), "asked": 0})
+            r["years"].add(y)
+            r["asked"] += 1
+            r["unit"] = int(q.get("unit") or 0)
+            if r.get("at") != y:  # aynı yılın ilk kitapçığı (A grubu)
+                r["at"], r["ref"] = y, (exam.get("exam_id"), q.get("n") or i + 1)
+    return list(rows.values())
+
+
+def golden_pick(sessions: list[dict], size: int = GOLDEN_SIZE, half_life=GOLDEN_HALF_LIFE) -> list[dict]:
+    """Puan = sorunun sorulduğu yıllar + cevabının doğru cevap olduğu yıllar (yakın yıl ağır basar).
+    Sorular ünitelere geçmişteki paylarıyla bölünür; aynı cevap listede bir kez geçer."""
+    rows = golden_rows(sessions)
+    if not rows:
+        return []
+    latest = max(int(y) for r in rows for y in r["years"])
+    by_answer: dict[str, set] = {}
+    for r in rows:
+        if r["ans"]:
+            by_answer.setdefault(r["ans"], set()).update(r["years"])
+    total = lambda years: sum(year_weight(y, latest, half_life) for y in years)  # noqa: E731
+    rows.sort(key=lambda r: (-(total(r["years"]) + total(by_answer.get(r["ans"], ()))), r["key"]))
+    weight: dict[int, float] = {}
+    for r in rows:
+        weight[r["unit"]] = weight.get(r["unit"], 0.0) + max(year_weight(y, latest, half_life) for y in r["years"])
+    seen, units = set(), {}
+    for r in rows:
+        if r["ans"] and r["ans"] in seen:
+            continue
+        seen.add(r["ans"])
+        units.setdefault(r["unit"], []).append(r)
+    take = {u: 0 for u in units}
+    for _ in range(min(size, sum(map(len, units.values())))):  # Sainte-Laguë bölüştürme
+        u = max((u for u in units if take[u] < len(units[u])), key=lambda u: (weight[u] / (take[u] + 0.5), -u))
+        take[u] += 1
+    return [r for u in sorted(units) for r in units[u][:take[u]]]
+
+
+def golden_backtest(sessions: list[dict], size: int = GOLDEN_SIZE) -> dict:
+    """Her final yılını gizle, yalnız önceki yıllardan seç: o yılın sorularının kaçı listede (aynı soru ya da
+    aynı cevap) karşılanıyor? `random` aynı havuzdan rastgele seçimin tam beklenen değeridir."""
+    tests = []
+    for y in sorted({year_of(e) for e in sessions if year_of(e)}):
+        past = [e for e in sessions if year_of(e) and year_of(e) < y]
+        pool = golden_rows(past)
+        if len(pool) <= size:  # seçim yapılacak kadar soru yok
+            continue
+        target = golden_rows([e for e in sessions if year_of(e) == y])
+        same = lambda r, t: r["key"] == t["key"] or (r["ans"] and r["ans"] == t["ans"])  # noqa: E731
+        pick = golden_pick(past, size)
+        hit = sum(any(same(r, t) for r in pick) for t in target)
+        miss = lambda m: math.comb(len(pool) - m, size) / math.comb(len(pool), size)  # noqa: E731
+        rnd = sum(1 - miss(sum(1 for r in pool if same(r, t))) for t in target)
+        tests.append({"year": y, "questions": len(target), "hit": hit, "random": round(rnd, 1)})
+    return {"tests": tests, "hit": sum(t["hit"] for t in tests), "random": round(sum(t["random"] for t in tests), 1)}
+
+
+def golden(root: Path = ROOT) -> dict:
+    courses = {}
+    for slug in course_slugs(root):
+        sessions = [e for e in annotated_sessions(slug) if session_kind(e) == "final"]
+        years = sorted({year_of(e) for e in sessions if year_of(e)})
+        pick = golden_pick(sessions)
+        if len(pick) < GOLDEN_SIZE:
+            continue
+        courses[slug] = {
+            "years": years, "sessions": len(sessions),
+            "questions": [{"id": f"p:{slug}:{r['ref'][0]}:{r['ref'][1]}", "unit": r["unit"],
+                           "years": sorted(r["years"]), "asked": r["asked"]} for r in pick],
+            "backtest": golden_backtest(sessions)}
+    return {"size": GOLDEN_SIZE, "halfLife": GOLDEN_HALF_LIFE, "courses": courses}
+
+
+def cmd_golden(args, root: Path = ROOT) -> int:
+    res = golden(root)
+    names = course_names(root)
+    for slug, c in res["courses"].items():
+        b = c["backtest"]
+        print(f"{names.get(slug, slug)}: altın {b['hit']}, rastgele {b['random']}"
+              f" -> {'yayımlanır' if b['hit'] > b['random'] else 'YAYIMLANMAZ'}")
+        for t in b["tests"]:
+            print(f"  {t['year']}: {t['questions']} sorudan altın {t['hit']}, rastgele {t['random']}")
+    if args.write:
+        write_json(root / FORECASTS / "golden.json", res)
+    return 0
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -592,8 +698,10 @@ def main(argv=None) -> int:
     p.add_argument("--group"); p.add_argument("--source"); p.add_argument("--force", action="store_true")
     p = sub.add_parser("compare"); p.add_argument("exam")
     p = sub.add_parser("backtest"); p.add_argument("--write", action="store_true")
+    p = sub.add_parser("golden"); p.add_argument("--write", action="store_true")
     args = ap.parse_args(argv)
-    return {"snapshot": cmd_snapshot, "add": cmd_add, "compare": cmd_compare, "backtest": cmd_backtest}[args.cmd](args)
+    return {"snapshot": cmd_snapshot, "add": cmd_add, "compare": cmd_compare, "backtest": cmd_backtest,
+            "golden": cmd_golden}[args.cmd](args)
 
 
 if __name__ == "__main__":

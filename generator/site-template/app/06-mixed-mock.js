@@ -263,12 +263,13 @@
       root.innerHTML = `<div class="hud session-hud">
           <div class="hud-item"><span class="hud-k">Soru</span><span class="hud-v">${idx + 1}/${ids.length}</span></div>
           <div class="hud-item"><span class="hud-k">Doğru</span><span class="hud-v">${right}</span></div>
+          ${o.stakes ? `<div class="hud-item"><span class="hud-k">Puan</span><span class="hud-v">${signed(stakeTally(answers).total)}</span></div>` : ""}
           <div class="hud-item"><span class="hud-k">Bugün</span><span class="hud-v">${(study.days[todayKey()] || { n: 0 }).n}/${study.goal}</span></div>
           <div class="hud-bar" aria-hidden="true"><i style="width:${(idx / ids.length) * 100}%"></i></div>
         </div>
         <div class="q game-q" data-q="${idx}">
           <p class="review-src"><span class="chip">${esc(bySlug[x.slug].subject)}</span> <span>${esc(x.label)}</span></p>
-          ${questionHTML(x.q, idx)}
+          ${questionHTML(x.q, idx, o.stakes ? { conf: "force", stakes: true } : null)}
           <div class="btn-row game-actions" id="px-actions">
             <button class="btn" type="button" id="px-check">Kontrol et</button>
             <button class="btn ghost" type="button" id="px-skip">Boş bırak</button>
@@ -289,8 +290,10 @@
       root.querySelector("#px-check").onclick = () => {
         const picked = pickedOf(root, idx);
         if (!picked.length) { root.querySelector("#px-check").textContent = "Önce bir seçenek işaretle"; return; }
+        const cfIn = root.querySelector(`[name=conf${idx}]:checked`);
+        if (o.stakes && !cfIn) { root.querySelector("#px-check").textContent = "Önce ne kadar emin olduğunu seç"; return; }
         const ok = grade(x.q, idx, root);
-        answers[idx] = { ok, picked };
+        answers[idx] = { ok, picked, cf: cfIn ? +cfIn.value : null };
         // Sıra önemli: showFeedback "Emin misin?" seçimini pendingConf'e yazar,
         // recordAnswer onu aynı soru için okur. Önce kaydedilirse güven skoru kaybolur.
         after(ok);
@@ -303,12 +306,13 @@
       const d = answers.filter((a) => a.ok === true).length, y = answers.filter((a) => a.ok === false).length;
       const b = ids.length - d - y;
       root.innerHTML = `<div class="result ${d / ids.length >= CONFIG.passMark ? "pass" : "fail"} game-result">
-          <p class="eyebrow">Alıştırma bitti</p>
-          <h2>${d}/${ids.length} doğru · ${pct(d / ids.length)}</h2>
+          <p class="eyebrow">${o.stakes ? "Eminlik Terazisi bitti" : "Alıştırma bitti"}</p>
+          <h2>${o.stakes ? `${signed(stakeTally(answers).total)} puan · ` : ""}${d}/${ids.length} doğru${o.stakes ? "" : ` · ${pct(d / ids.length)}`}</h2>
           <ul class="game-stats"><li><b>${y}</b> yanlış</li><li><b>${b}</b> boş</li><li><b>${fmtMs(Date.now() - t0)}</b> süre</li></ul>
           ${o.challenge ? challengeCompareHtml(o.challenge, "alistirma", { d, n: ids.length }) : ""}
           <div class="btn-row"><button class="btn ghost on-dark" type="button" id="mx-again">Yeni test</button><a class="btn ghost on-dark" href="#/analiz">Analiz</a>${y ? `<a class="btn ghost on-dark" href="#/hatalar">Hatalarım</a>` : ""}</div>
         </div>
+        ${o.stakes ? stakeResultHtml(answers) : ""}
         ${challengeShareHtml(!!o.challenge)}
         <h2>Ünitelere göre</h2>${unitBreakdownHtml(ids, answers)}`;
       bindChallengeShare(root, ids, "alistirma", { d });
@@ -318,6 +322,65 @@
     show();
   }
 
+  // ---- #/terazi: eminlik terazisi -------------------------------------------------------------------
+  // 10 soruluk alıştırma; her cevaptan önce eminlik seçmek zorunludur, puan CONF_LEVELS tablosundan gelir.
+  const STAKE_N = 10;
+  function stakeTally(answers) {
+    const by = {};
+    let total = 0;
+    for (const l of CONF_LEVELS) by[l.k] = [0, 0];
+    for (const a of answers) {
+      const l = a.ok === true || a.ok === false ? confLevel(a.cf) : null;
+      if (!l) continue;
+      by[l.k][0]++;
+      if (a.ok) by[l.k][1]++;
+      total += a.ok ? l.ok : l.no;
+    }
+    return { by, total };
+  }
+  function stakeResultHtml(answers) {
+    const { by } = stakeTally(answers);
+    const sureWrong = by.s[0] - by.s[1];
+    const verdict = sureWrong
+      ? `Emin olup yanıldığın <b>${sureWrong}</b> soru var. Bunlar bildiğini sandığın konular; yarınki <a href="#/tekrar">tekrarın</a> başında karşına gelecek.`
+      : by.g[0] + by.u[0] && !by.s[0] ? "Hiç \"Eminim\" demedin. Doğru bildiklerine de güvenmeyi dene; emin olup bilmek daha çok puan getirir."
+        : by.s[0] ? "Emin olduklarının hepsi doğru: neyi bildiğini iyi biliyorsun." : "";
+    return `<h2>Ne kadar isabetli emin oldun?</h2>
+      <div class="table-wrap"><table class="transcript unit-table"><thead><tr><th>Seçimin</th><th>Cevap</th><th>Doğru</th><th>Puan</th></tr></thead><tbody>
+      ${CONF_LEVELS.map((l) => { const [n, k] = by[l.k]; return `<tr><td>${l.t}</td><td>${n}</td><td>${k}</td><td>${signed(k * l.ok + (n - k) * l.no)}</td></tr>`; }).join("")}
+      </tbody></table></div>${verdict ? `<p>${verdict}</p>` : ""}`;
+  }
+  function stakePool(slug) {
+    const plan = activePlan();
+    const bank = questionBank();
+    return mixPool({ courses: slug ? [slug] : COURSES.map((c) => c.slug), sources: ["p", "f", "u"], units: [], pool: "hepsi", scope: !!plan })
+      .filter((id) => (bank.get(id).q.answerOptions || []).some((a) => a.isCorrect));
+  }
+  function viewStakes(query) {
+    const slug = bySlug[query.ders] ? query.ders : "";
+    const plan = activePlan();
+    const n = Math.min(STAKE_N, stakePool(slug).length);
+    return `<p class="crumbs"><a href="#/sinavlar">Sınavlar</a> / Eminlik Terazisi</p><p class="eyebrow">Kendini tanı</p><h1>Eminlik Terazisi</h1>
+      <p class="lead muted">${STAKE_N} soru. Her cevaptan önce ne kadar emin olduğunu seçersin; puanın yalnız doğruya değil, kendini ne kadar iyi tanıdığına da bakar.</p>
+      <div class="chip-row filter-row">${chipLink("#/terazi", !slug, "Tümü")}${COURSES.map((c) => chipLink(`#/terazi?ders=${c.slug}`, c.slug === slug, esc(c.subject))).join("")}</div>
+      <div id="stake-intro" class="desk-card">
+        <div class="table-wrap"><table class="transcript unit-table"><thead><tr><th>Seçimin</th><th>Doğruysa</th><th>Yanlışsa</th><th>Ne zaman seçmeli?</th></tr></thead><tbody>
+          ${CONF_LEVELS.map((l) => `<tr><td><b>${l.t}</b></td><td>${signed(l.ok)}</td><td>${signed(l.no)}</td><td>${l.v === 1 ? "Beşte dörtten fazla ihtimalle doğruysa" : l.v ? "Bir fikrin var ama tam emin değilsen" : "Bilmeden işaretlediysen"}</td></tr>`).join("")}
+        </tbody></table></div>
+        <p class="muted small">Puan yalnız bu tur içindir, sınav notunu etkilemez. Emin olup yanıldığın sorular ertesi gün tekrarın başına alınır.${plan ? ` Sorular sınav planındaki ${plan.scope === "vize" ? "vize" : "final"} kapsamından gelir.` : ""}</p>
+        ${n ? `<div class="btn-row"><button class="btn" type="button" id="stake-go">${n} soruyla başla</button></div>` : `<p class="muted">Bu seçimde soru yok. Bağlantın yoksa internete bağlanınca sayfayı yenile.</p>`}
+      </div>
+      <div id="stake-root"></div>`;
+  }
+  function bindStakes(query) {
+    const go = document.getElementById("stake-go");
+    if (!go) return;
+    go.onclick = () => {
+      document.getElementById("stake-intro").hidden = true;
+      runPractice(document.getElementById("stake-root"), stratifiedPick(stakePool(bySlug[query.ders] ? query.ders : ""), STAKE_N), { stakes: true });
+    };
+  }
+
   function runMock(root, ids, o) {
     const bank = questionBank();
     const answers = ids.map(() => ({ picked: [] }));
@@ -325,7 +388,7 @@
     let idx = 0;
     const t0 = Date.now();
     const limit = Math.round(o.minutes || ids.length * MOCK_MIN_PER_Q) * 60000;
-    // o.conf: deneme vizesinde Eminim/Tahmin satırı açık kalır ("force" ayarı kapalıyken de gösterir).
+    // o.conf: deneme vizesinde Eminim/Kararsızım/Attım satırı açık kalır ("force" ayarı kapalıyken de gösterir).
     const confOpt = o.conf ? { conf: o.conf } : { conf: false };
     let timer = null, finished = false;
     sessionBegin();
@@ -433,7 +496,8 @@
       const dur = Math.min(limit, Date.now() - t0);
       study.mocks = (study.mocks || []).concat([Object.assign({ t: Date.now(), n: ids.length, d, y, b, net, score, dur, courses: o.courses }, o.kind ? { kind: o.kind } : {})]).slice(-100);
       saveStudy();
-      const prev = (study.mocks || []).slice(-2, -1)[0];
+      // Altın Sınav hep aynı sorulardır: yalnız aynı dersin önceki Altın Sınavıyla karşılaştırılır.
+      const prev = (study.mocks || []).slice(0, -1).filter((m) => o.kind !== "altin" || (m.kind === "altin" && (m.courses || [])[0] === o.courses[0])).pop();
       root.classList.remove("mock");
       root.innerHTML = `<div class="result ${score >= 50 ? "pass" : "fail"} game-result">
           <p class="eyebrow">${timeUp ? "Süre doldu · " : ""}${esc(o.title || "Deneme sınavı")} sonucu</p>
@@ -587,7 +651,7 @@
         <fieldset><legend>Seçenekler</legend>
           <label class="chk-inline"><input type="checkbox" name="fresh" checked> Önce hiç çözmediğim sorular gelsin</label>
           <label class="chk-inline"><input type="checkbox" name="freq" checked> Ünite içinde yıllarca tekrar sorulan konulara ağırlık ver</label>
-          <label class="chk-inline"><input type="checkbox" name="conf"${study.confOff ? "" : " checked"}> Her soruda Eminim / Tahmin işaretleyeyim (sonunda tahminlerimin puana etkisini gör)</label>
+          <label class="chk-inline"><input type="checkbox" name="conf"${study.confOff ? "" : " checked"}> Her soruda Eminim / Kararsızım / Attım işaretleyeyim (sonunda attıklarımın puana etkisini gör)</label>
         </fieldset>
         <div id="vize-dist" class="vize-dist"></div>
         <p class="mix-info" id="vize-info" aria-live="polite"></p>
@@ -659,19 +723,19 @@
     });
   }
 
-  // Ders ders puan + tahmini nota yazma + Eminim/Tahmin özeti.
+  // Ders ders puan + tahmini nota yazma + Eminim/Kararsızım/Attım özeti.
   function vizeResultHtml(ids, answers, scope, opts) {
     const bank = questionBank();
     const freqN = ids.filter((id) => { const x = bank.get(id); return x && isFrequentQ(x); }).length;
     const per = new Map();
-    const cal = { s: [0, 0, 0], g: [0, 0, 0] }; // [cevap, doğru, yanlış]
+    const cal = { s: [0, 0, 0], u: [0, 0, 0], g: [0, 0, 0] }; // [cevap, doğru, yanlış]
     ids.forEach((id, i) => {
       const x = bank.get(id), a = answers[i];
       if (!per.has(x.slug)) per.set(x.slug, { d: 0, y: 0, b: 0, n: 0 });
       const r = per.get(x.slug);
       r.n++;
       if (a.ok === true) r.d++; else if (a.ok === false) r.y++; else r.b++;
-      if (a.ok !== undefined && a.cf != null) { const row = cal[a.cf ? "s" : "g"]; row[0]++; row[a.ok ? 1 : 2]++; }
+      if (a.ok !== undefined && a.cf != null) { const row = cal[confLevel(a.cf).k]; row[0]++; row[a.ok ? 1 : 2]++; }
     });
     const grades = study.grades || (study.grades = {});
     const sc = examScopeName(scope);
@@ -686,12 +750,13 @@
     saveStudy();
     const pc = (a, b) => (b ? `%${Math.round((a / b) * 100)}` : "-");
     const gNet = cal.g[1] - cal.g[2] / 4;
-    const confHtml2 = cal.s[0] + cal.g[0] ? `<section class="desk-card vize-conf"><h3>Eminim / Tahmin</h3>
+    const confHtml2 = cal.s[0] + cal.u[0] + cal.g[0] ? `<section class="desk-card vize-conf"><h3>Eminim / Kararsızım / Attım</h3>
         <ul class="game-stats">
           <li><b>${cal.s[1]}/${cal.s[0]}</b> eminim dediğin doğru (${pc(cal.s[1], cal.s[0])})</li>
-          <li><b>${cal.g[1]}/${cal.g[0]}</b> tahminin tuttu (${pc(cal.g[1], cal.g[0])})</li>
+          <li><b>${cal.u[1]}/${cal.u[0]}</b> kararsız olduğun doğru (${pc(cal.u[1], cal.u[0])})</li>
+          <li><b>${cal.g[1]}/${cal.g[0]}</b> attığın tuttu (${pc(cal.g[1], cal.g[0])})</li>
         </ul>
-        <p>${cal.g[0] ? `Tahminlerin nete <b>${gNet >= 0 ? "+" : ""}${gNet.toFixed(2).replace(".", ",")}</b> kattı. ${gNet > 0 ? "Şıkları eleyerek tahmin etmek işine yarıyor; emin olmadığın soruyu boş bırakmak zorunda değilsin." : gNet < 0 ? "Tahminler puan kaybettirdi: hiçbir şıkkı eleyemediğin soruyu boş bırakmak daha iyi olabilir." : "Tahminler puanı değiştirmedi."} ` : ""}${cal.s[2] ? `Emin olup yanlış yaptığın <b>${cal.s[2]}</b> soru, yanlış bildiğin konulardır; <a href="#/hatalar">Hatalarım</a>'da öne çıkar.` : cal.s[0] ? "Emin olduğun soruların hepsi doğru." : ""}</p>
+        <p>${cal.g[0] ? `Attıkların nete <b>${gNet >= 0 ? "+" : ""}${gNet.toFixed(2).replace(".", ",")}</b> kattı. ${gNet > 0 ? "Şıkları eleyerek işaretlemek işine yarıyor; emin olmadığın soruyu boş bırakmak zorunda değilsin." : gNet < 0 ? "Attıkların puan kaybettirdi: hiçbir şıkkı eleyemediğin soruyu boş bırakmak daha iyi olabilir." : "Attıkların puanı değiştirmedi."} ` : ""}${cal.s[2] ? `Emin olup yanlış yaptığın <b>${cal.s[2]}</b> soru, yanlış bildiğin konulardır; <a href="#/hatalar">Hatalarım</a>'da öne çıkar.` : cal.s[0] ? "Emin olduğun soruların hepsi doğru." : ""}</p>
       </section>` : "";
     return `<h2>Ders ders</h2>
       <div class="table-wrap"><table class="transcript unit-table"><thead><tr><th>Ders</th><th>D</th><th>Y</th><th>B</th><th>Net</th><th>Puan</th><th>${scope === "final" ? "Sonuç" : "Geçmek için final"}</th></tr></thead><tbody>${rows}</tbody></table></div>
@@ -700,6 +765,55 @@
         ? `<p class="muted small">Soruların <b>${freqN}/${ids.length}</b> tanesi çıkmış sınavlarda birden çok yıl tekrar eden konulardan seçildi.</p>`
         : `<p class="muted small">Bu havuzda çıkmış sınavlarda birden çok yıl tekrar eden soru az olduğu için bu denemede ağırlık devreye girmedi.</p>`) : ""}
       ${confHtml2}`;
+  }
+
+  // ---- #/altin: altın sınav ----------------------------------------------------------------------
+  // Liste scripts/exam_forecast.py golden'dan gelir (data/forecasts/golden.json → forecast.golden): sınanan kural ile
+  // yayımlanan liste aynı kalsın diye burada yeniden hesaplanmaz. Bankada olmayan kimlik atlanır.
+  const GOLDEN = (U.forecast || {}).golden || {};
+  const goldenCourses = () => COURSES.filter((c) => GOLDEN[c.slug]);
+  const goldenIds = (slug) => { const bank = questionBank(); return GOLDEN[slug].q.map(([id]) => id).filter((id) => bank.has(id)); };
+  const yearSpan = (g) => { const f = g.years[0], l = +g.years[g.years.length - 1] + 1; return `${f}-${l}`; };
+  function viewGolden(query) {
+    const list = goldenCourses();
+    const head = `<p class="crumbs"><a href="#/sinavlar">Sınavlar</a> / Altın Sınav</p><p class="eyebrow">En çok tekrar edenler</p><h1>Altın Sınav</h1>`;
+    if (!list.length) return `${head}<p class="muted">Altın Sınav listesi henüz hazır değil.</p>`;
+    const c = bySlug[query.ders] && GOLDEN[query.ders] ? bySlug[query.ders] : list[0];
+    const g = GOLDEN[c.slug], n = goldenIds(c.slug).length;
+    const comma = (x) => String(x).replace(".", ",");
+    return `${head}
+      <p class="lead muted">Geçmiş finallerde ve yaz okulu sınavlarında yıllar içinde en çok tekrar eden soru ve cevaplardan, üniteler dengelenerek seçilmiş ${n || GOLDEN[c.slug].q.length} soru.</p>
+      <div class="chip-row filter-row">${list.map((x) => chipLink(`#/altin?ders=${x.slug}`, x.slug === c.slug, esc(x.subject))).join("")}</div>
+      <div id="gold-intro" class="desk-card">
+        <h2 style="margin-top:0">${esc(c.subject)}</h2>
+        <p>${yearSpan(g)} arası <b>${g.years.length} yılın</b> ${g.sessions} sınav kitapçığından süzüldü.</p>
+        <p><b>Bu liste işe yarıyor mu?</b> Aynı yöntemi, her sınav yılını gizleyip yalnız önceki yıllara bakarak denedik. ${esc(g.last.year)}-${+g.last.year + 1} sınavlarındaki ${g.last.questions} farklı sorudan <b>${g.last.hit}</b> tanesi listedeki bir soruyla ya da cevapla aynıydı; rastgele 20 soru ortalama ${comma(g.last.random)} tane tuttururdu. Denenen bütün yıllarda toplam: bu yöntem <b>${g.hit}</b>, rastgele ${comma(g.random)}.</p>
+        <p class="muted small">Bunlar geçmişte en çok tekrar edenlerdir, sınavda çıkacak sorular değildir. Sınavın büyük kısmı bu listenin dışından gelir; listeyi konu çalışmasının yerine değil, başlangıç ya da son kontrol olarak kullan.</p>
+        ${n ? `<div class="btn-row"><button class="btn" type="button" id="gold-go">Altın Sınavı başlat</button></div><p class="muted small">${n} soru, ${Math.round(n * MOCK_MIN_PER_Q)} dakika. 4 yanlış 1 doğruyu götürür. Sorular her seferinde aynıdır; bir hafta sonra yeniden çözüp farkı görebilirsin.</p>` : `<p class="muted">Soru arşivi yüklenemedi. İnternete bağlanınca sayfayı yenile.</p>`}
+      </div>
+      <div id="gold-root"></div>`;
+  }
+  function goldenResultHtml(slug, ids, answers) {
+    const g = GOLDEN[slug], info = new Map(g.q.map(([id, y, k]) => [id, [y, k]]));
+    const asked = ids.reduce((a, id) => a + info.get(id)[1], 0);
+    const multi = ids.filter((id) => info.get(id)[0] > 1).length;
+    const missed = ids.filter((id, i) => answers[i].ok !== true && info.get(id)[0] > 1).length;
+    return `<section class="desk-card"><h2 style="margin-top:0">Bu ${ids.length} soru neyi temsil ediyor?</h2>
+      <p>${yearSpan(g)} arası <b>${g.years.length} yılın</b> sınavlarında bu sorular kitapçıklarda toplam <b>${asked}</b> kez yer aldı; ${multi} tanesi birden çok yılda aynen soruldu.${missed ? ` Birden çok yılda sorulanlardan <b>${missed}</b> tanesini kaçırdın: önce onlara dön.` : ""}</p></section>`;
+  }
+  function bindGolden(query) {
+    const go = document.getElementById("gold-go");
+    if (!go) return;
+    go.onclick = () => {
+      const slug = GOLDEN[query.ders] && bySlug[query.ders] ? query.ders : goldenCourses()[0].slug;
+      document.getElementById("gold-intro").hidden = true;
+      const root = document.getElementById("gold-root");
+      runMock(root, goldenIds(slug), {
+        mode: "deneme", kind: "altin", title: "Altın Sınav", courses: [slug], conf: !study.confOff,
+        extraResult: (ids, answers) => goldenResultHtml(slug, ids, answers),
+      });
+      root.scrollIntoView({ block: "start" });
+    };
   }
 
   // ---- #/meydan: arkadaşına meydan oku ---------------------------------------------------------

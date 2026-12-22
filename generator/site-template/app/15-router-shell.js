@@ -40,7 +40,7 @@
     else if (parts[0] === "okuma") need.add("okuma");
     else if (parts[0] === "oyunlar") { need.add("interactive"); if (parts[1]) needExamData(); }
     else if (parts[0] === "transcript" || parts[0] === "certificate" || parts[0] === "calisma") { /* data.js yeterli */ }
-    else if (["tekrar", "hatalar", "karisik", "analiz", "plan", "puan", "meydan", "deneme", "karne"].includes(parts[0])) {
+    else if (["tekrar", "hatalar", "karisik", "analiz", "plan", "puan", "meydan", "deneme", "karne", "altin", "terazi", "ters"].includes(parts[0])) {
       needExamData();
       // Hatalarım her hatayı ilgili çizgi roman paneline bağlar (czPanelFor).
       // Şerit soruları da soru bankasında: tekrar ve hata listesi cizgi paketini ister.
@@ -88,6 +88,9 @@
     else if (parts[0] === "puan") { html = viewGrades(); bind = bindGrades; }
     else if (parts[0] === "karne") { html = viewKarne(); bind = bindKarne; }
     else if (parts[0] === "deneme") { html = viewVize(); bind = bindVize; }
+    else if (parts[0] === "altin") { html = viewGolden(query); bind = () => bindGolden(query); }
+    else if (parts[0] === "terazi") { html = viewStakes(query); bind = () => bindStakes(query); }
+    else if (parts[0] === "ters") { html = viewReverse(query); bind = bindReverse; }
     else if (parts[0] === "meydan") { html = viewChallenge(query); bind = bindChallenge; }
     else if (parts[0] === "eklenti") html = viewExtension();
     else if (parts[0] === "kaynaklar") html = viewSources();
@@ -150,7 +153,7 @@
       document.querySelectorAll(".nav a").forEach((a) => {
         const href = a.getAttribute("href");
         const key = parts[0] || "";
-        const on = href === "#/" + key || (href === "#/calisma" && ["tekrar", "hatalar", "analiz", "plan", "kavram", "notlarim", "harfler"].includes(key)) || (href === "#/sinavlar" && ["karisik", "sikcikan", "puan", "meydan", "deneme", "karne"].includes(key));
+        const on = href === "#/" + key || (href === "#/calisma" && ["tekrar", "hatalar", "analiz", "plan", "kavram", "notlarim", "harfler"].includes(key)) || (href === "#/sinavlar" && ["karisik", "sikcikan", "puan", "meydan", "deneme", "karne", "altin", "terazi", "ters"].includes(key));
         a.classList.toggle("active", on);
         if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
       });

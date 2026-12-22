@@ -464,7 +464,7 @@
     // "Emin misin?" sayaçları büyük olan, girilen notlar bu cihazda yoksa yedekten gelir.
     if (b.calib && typeof b.calib === "object") {
       const cal = study.calib || (study.calib = {});
-      for (const k of ["s", "g"]) if (Array.isArray(b.calib[k]) && (!cal[k] || b.calib[k][0] > cal[k][0])) cal[k] = b.calib[k].slice(0, 2);
+      for (const k of ["s", "u", "g"]) if (Array.isArray(b.calib[k]) && (!cal[k] || b.calib[k][0] > cal[k][0])) cal[k] = b.calib[k].slice(0, 2);
     }
     if (b.grades && typeof b.grades === "object") study.grades = Object.assign({}, b.grades, study.grades || {});
     // Vize karnesi: her sınavda ve derste en son değiştirilen kayıt kalır.

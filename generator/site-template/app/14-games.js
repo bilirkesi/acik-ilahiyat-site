@@ -731,3 +731,109 @@
     }
   }
 
+  // ---- #/ters: ters sınav -----------------------------------------------------------------------
+  // Doğru cevap verilir, dört soru kökünden hangisine ait olduğu bulunur. Yalnız tek eşleşmesi savunulabilen sorular
+  // girer: olumsuz kökler ("değildir", "yanlıştır"), öncüllü ve görselli sorular, konu söylemeyen cevaplar elenir.
+  // Çeldirici kök, cevabı kendi yanlış şıklarında taşıyorsa kesin yanlıştır ve önce o seçilir; birden çok doğrusu
+  // olabilen kök ("…biridir", "hangi cümlede…", "…örnektir") ancak bu kanıtla çeldirici olur. Farklı bir beceri olduğu için soru kartlarını değiştirmez.
+  const REV_N = 10, REV_OPTS = 4;
+  const REV_SKIP = /degil|yanlis|haric|disinda|yoktur|dogru|yukarida|oncul|[a-z]{2,}m[ae]z|m[ae]mis/;
+  const REV_LOOSE = /\bbiri(dir|sidir|ni|nde)?\b|hangi(si|leri)nde\b|ornek|cumle|sozcuk/;
+  const revCache = {};
+  function revPool(slug) {
+    const bank = questionBank();
+    const c = revCache[slug];
+    if (c && c.bank === bank) return c.list;
+    const seen = new Set(), list = [];
+    for (const [id, x] of bank) {
+      if (x.slug !== slug || x.q.type !== "multiple_choice" || id.startsWith("z")) continue;
+      const stem = String(x.q.question || x.q.stem || "").replace(/\s+/g, " ").trim();
+      const s = norm(stem), ansText = correctText(x.q).trim(), ans = norm(ansText);
+      if (stem.length < 40 || stem.length > 220 || REV_SKIP.test(s) || /\bI{1,3}\b|\bIV\b|!\[/.test(stem)) continue;
+      if (x.q.image || (x.q.stemParts || []).some((p) => p && (p.image || p.src)) || /<img/i.test(stemHtml(x.q))) continue;
+      if (vagueAnswer(ans) || s.includes(ans) || seen.has(s.slice(0, 90))) continue;
+      seen.add(s.slice(0, 90));
+      list.push({ id, unit: x.unit, stem, ansText, ans, href: x.href, loose: REV_LOOSE.test(s),
+        wrong: new Set((x.q.answerOptions || []).filter((o) => !o.isCorrect).map((o) => norm(o.text))) });
+    }
+    revCache[slug] = { bank, list };
+    return list;
+  }
+  const revAlike = (a, b) => a === b || a.includes(b) || b.includes(a) || (a.split(" ")[0].length > 4 && a.split(" ")[0] === b.split(" ")[0]);
+  function revOptions(list, t) {
+    const ok = list.filter((x) => x.id !== t.id && !revAlike(x.ans, t.ans) && (!x.loose || x.wrong.has(t.ans)));
+    // Aynı ünite ve benzer uzunlukta cevap (kavram-kavram, cümle-cümle) ayırt etmeyi zorlaştırır.
+    const long = (a) => a.split(" ").length > 4;
+    const rank = (x) => (x.wrong.has(t.ans) ? 4 : 0) + (x.unit === t.unit ? 2 : 0) + (long(x.ans) === long(t.ans) ? 1 : 0);
+    const used = new Set(), out = [];
+    for (const x of shuffle(ok).sort((a, b) => rank(b) - rank(a))) {
+      if (used.has(x.ans)) continue;
+      used.add(x.ans);
+      out.push(x);
+      if (out.length === REV_OPTS - 1) break;
+    }
+    return out.length === REV_OPTS - 1 ? shuffle([t].concat(out)) : null;
+  }
+  const revCourses = () => COURSES.filter((c) => revPool(c.slug).length >= REV_N);
+  function viewReverse(query) {
+    const list = revCourses();
+    const head = `<p class="crumbs"><a href="#/sinavlar">Sınavlar</a> / Ters Sınav</p><p class="eyebrow">Ters köşe</p><h1>Ters Sınav</h1>`;
+    if (!list.length) return `${head}<p class="muted">Soru arşivi yüklenemedi. İnternete bağlanınca sayfayı yenile.</p>`;
+    const c = list.find((x) => x.slug === query.ders) || list[0];
+    return `${head}
+      <p class="lead muted">Cevap ortada, soru kayıp. ${REV_N} turda, verilen cevabın dört sorudan hangisine ait olduğunu bul. Yanılırsan seçtiğin sorunun gerçek cevabını da görürsün.</p>
+      <div class="chip-row filter-row">${list.map((x) => chipLink(`#/ters?ders=${x.slug}`, x.slug === c.slug, esc(x.subject))).join("")}</div>
+      <div id="rev-root" data-course="${esc(c.slug)}"></div>`;
+  }
+  function bindReverse() {
+    const root = document.getElementById("rev-root");
+    if (root) runReverse(root);
+  }
+  function runReverse(root) {
+    const list = revPool(root.dataset.course);
+    const rounds = [];
+    for (const t of shuffle(list.slice())) {
+      const opts = revOptions(list, t);
+      if (opts) rounds.push({ t, opts });
+      if (rounds.length === REV_N) break;
+    }
+    const missed = [];
+    let i = 0, ok = 0;
+    const ask = () => {
+      if (i >= rounds.length) return finish();
+      const { t, opts } = rounds[i];
+      root.innerHTML = `<div class="hud session-hud"><div class="hud-item"><span class="hud-k">Tur</span><span class="hud-v">${i + 1}/${rounds.length}</span></div>
+          <div class="hud-item"><span class="hud-k">Doğru</span><span class="hud-v">${ok}</span></div>
+          <div class="hud-bar" aria-hidden="true"><i style="width:${(i / rounds.length) * 100}%"></i></div></div>
+        <div class="q rev-card"><p class="rev-k">Cevap</p><p class="rev-ans">${txt(t.ansText)}</p>
+          <p class="rev-k" id="rev-ask">Bu cevap hangi sorunun?</p>
+          <div class="rev-opts" role="group" aria-labelledby="rev-ask">${opts.map((x, j) => `<button class="rev-opt" type="button" data-j="${j}"><b>${j + 1}</b><span>${txt(x.stem)}</span></button>`).join("")}</div>
+          <p class="hf-fb" role="status"></p>
+          <div class="btn-row" hidden data-rev-row><button class="btn" type="button" data-rev-next>${i + 1 < rounds.length ? "Sonraki" : "Sonucu gör"}</button><a class="btn ghost" href="${esc(t.href)}">Çözüme bak</a></div></div>`;
+      typeset(root);
+      const btns = [...root.querySelectorAll(".rev-opt")];
+      btns.forEach((b) => (b.onclick = () => {
+        const x = opts[+b.dataset.j], good = x === t;
+        btns.forEach((y) => { y.disabled = true; if (opts[+y.dataset.j] === t) y.classList.add("correct"); });
+        if (good) ok++;
+        else { b.classList.add("wrong"); missed.push({ t, x }); }
+        root.querySelector(".hf-fb").innerHTML = good ? "<b>Doğru.</b>" : `<b>Bu değil.</b> Seçtiğin sorunun cevabı: <b>${txt(x.ansText)}</b>`;
+        root.querySelector("[data-rev-row]").hidden = false;
+        root.querySelector("[data-rev-next]").onclick = () => { i++; ask(); };
+        root.querySelector("[data-rev-next]").focus();
+      }));
+    };
+    const finish = () => {
+      const key = dayKey(Date.now()), wasActive = isActive(key), day = dayRec(key);
+      day.game = (day.game || 0) + 1;
+      saveStudy();
+      afterActivity(wasActive, key);
+      root.innerHTML = `<div class="result ${ok / rounds.length >= 0.6 ? "pass" : "fail"} game-result"><p class="eyebrow">Ters Sınav bitti</p><h2>${ok}/${rounds.length} doğru</h2>
+          <div class="btn-row"><button class="btn ghost on-dark" type="button" data-rev-again>Yeni tur</button><a class="btn ghost on-dark" href="#/sinavlar">Sınavlar</a></div></div>
+        ${missed.length ? `<h2>Karıştırdıkların</h2><ul class="rev-missed">${missed.map(({ t, x }) => `<li><p><b>${txt(t.ansText)}</b>: <a href="${esc(t.href)}">${txt(t.stem)}</a></p><p class="muted"><b>${txt(x.ansText)}</b>: <a href="${esc(x.href)}">${txt(x.stem)}</a></p></li>`).join("")}</ul>` : ""}`;
+      typeset(root);
+      root.querySelector("[data-rev-again]").onclick = () => runReverse(root);
+    };
+    ask();
+  }
+

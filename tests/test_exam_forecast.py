@@ -34,6 +34,40 @@ class TestNormalize(unittest.TestCase):
         self.assertFalse(ef.vague_answer("imamet"))
 
 
+def final(year, qs, group="a"):
+    return {"exam_id": f"{year}{year + 1}-guz-final-{group}", "exam": "final", "year": f"{year}-{year + 1}", "questions": qs}
+
+
+class TestGolden(unittest.TestCase):
+    """Altın Sınav: tekrar + yakın yıl + ünite payı; yıl gizlenerek rastgele seçimle karşılaştırılır."""
+
+    def test_repeated_and_recent_first_one_question_per_answer(self) -> None:
+        sessions = [final(2023, [q("Tekrar eden", "Hulûl", 1), q("Bir kez eski", "Rec'at", 1)]),
+                    final(2024, [q("Tekrar eden", "Hulûl", 1), q("Başka kök", "Hulûl", 1), q("Bir kez yeni", "Takiyye", 1)])]
+        pick = ef.golden_pick(sessions, size=2)
+        self.assertEqual([r["ans"] for r in pick], ["hulul", "takiyye"])
+        self.assertEqual((sorted(pick[0]["years"]), pick[0]["asked"]), (["2023", "2024"], 2))
+        self.assertEqual(pick[0]["ref"], ("20242025-guz-final-a", 1))  # en son sorulduğu kitapçık
+
+    def test_units_keep_their_share(self) -> None:
+        qs = [q(f"Soru {i}", f"cevap{i}", 1 if i < 6 else 2) for i in range(8)]
+        units = [r["unit"] for r in ef.golden_pick([final(2024, qs)], size=4)]
+        self.assertEqual(units, [1, 1, 1, 2])
+
+    def test_backtest_uses_only_earlier_years(self) -> None:
+        filler = [q(f"Dolgu {i}", f"dolgu{i}", 1) for i in range(8)]
+        rep = q("Tekrar", "Hulûl", 1)
+        b = ef.golden_backtest([final(2021, [rep]), final(2022, [rep] + filler), final(2023, [rep]), final(2024, [rep, q("Yeni", "Görülmemiş", 1)])], size=3)
+        self.assertEqual([(t["year"], t["questions"], t["hit"]) for t in b["tests"]], [("2023", 1, 1), ("2024", 2, 1)])
+        self.assertEqual(b["tests"][0]["random"], 0.3)  # 9 sorudan 3'ü: tam beklenen değer 1/3
+
+    def test_committed_list_is_current(self) -> None:
+        stored = json.loads((ROOT / "data" / "forecasts" / "golden.json").read_text(encoding="utf-8"))
+        self.assertEqual(stored, ef.golden(), "py -3 scripts/exam_forecast.py golden --write çalıştır")
+        for slug, c in stored["courses"].items():
+            self.assertEqual(len({x["id"] for x in c["questions"]}), 20, slug)
+
+
 class TestPredictEvaluate(unittest.TestCase):
     def setUp(self) -> None:
         self.hist = [session(2023, [q("Soru bir", "İmâmet", 1), q("Soru iki", "Tahkim", 2)]),

@@ -1,0 +1,922 @@
+{
+  "size": 20,
+  "halfLife": 2,
+  "courses": {
+    "islam-mezhepleri-tarihi": {
+      "years": [
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "sessions": 19,
+      "questions": [
+        {
+          "id": "p:islam-mezhepleri-tarihi:20252026-yaz-a:1",
+          "unit": 1,
+          "years": [
+            "2022",
+            "2025"
+          ],
+          "asked": 6
+        },
+        {
+          "id": "p:islam-mezhepleri-tarihi:20252026-guz-final-a:15",
+          "unit": 2,
+          "years": [
+            "2025"
+          ],
+          "asked": 4
+        },
+        {
+          "id": "p:islam-mezhepleri-tarihi:20252026-yaz-a:8",
+          "unit": 3,
+          "years": [
+            "2021",
+            "2022",
+            "2023",
+            "2024",
+            "2025"
+          ],
+          "asked": 10
+        },
+        {
+          "id": "p:islam-mezhepleri-tarihi:20252026-guz-final-a:2",
+          "unit": 3,
+          "years": [
+            "2022",
+            "2023",
+            "2025"
+          ],
+          "asked": 6
+        },
+        {
+          "id": "p:islam-mezhepleri-tarihi:20242025-yaz-a:5",
+          "unit": 3,
+          "years": [
+            "2023",
+            "2024"
+          ],
+          "asked": 2
+        },
+        {
+          "id": "p:islam-mezhepleri-tarihi:20252026-yaz-a:12",
+          "unit": 4,
+          "years": [
+            "2022",
+            "2023",
+            "2024",
+            "2025"
+          ],
+          "asked": 7
+        },
+        {
+          "id": "p:islam-mezhepleri-tarihi:20252026-yaz-a:5",
+          "unit": 4,
+          "years": [
+            "2024",
+            "2025"
+          ],
+          "asked": 5
+        },
+        {
+          "id": "p:islam-mezhepleri-tarihi:20252026-guz-final-a:9",
+          "unit": 5,
+          "years": [
+            "2021",
+            "2023",
+            "2025"
+          ],
+          "asked": 7
+        },
+        {
+          "id": "p:islam-mezhepleri-tarihi:20242025-yaz-a:7",
+          "unit": 5,
+          "years": [
+            "2021",
+            "2023",
+            "2024"
+          ],
+          "asked": 3
+        },
+        {
+          "id": "p:islam-mezhepleri-tarihi:20252026-yaz-a:9",
+          "unit": 6,
+          "years": [
+            "2023",
+            "2024",
+            "2025"
+          ],
+          "asked": 6
+        },
+        {
+          "id": "p:islam-mezhepleri-tarihi:20252026-yaz-a:10",
+          "unit": 6,
+          "years": [
+            "2024",
+            "2025"
+          ],
+          "asked": 5
+        },
+        {
+          "id": "p:islam-mezhepleri-tarihi:20252026-yaz-a:16",
+          "unit": 7,
+          "years": [
+            "2024",
+            "2025"
+          ],
+          "asked": 5
+        },
+        {
+          "id": "p:islam-mezhepleri-tarihi:20242025-yaz-a:15",
+          "unit": 7,
+          "years": [
+            "2023",
+            "2024"
+          ],
+          "asked": 2
+        },
+        {
+          "id": "p:islam-mezhepleri-tarihi:20242025-yaz-a:14",
+          "unit": 8,
+          "years": [
+            "2023",
+            "2024"
+          ],
+          "asked": 2
+        },
+        {
+          "id": "p:islam-mezhepleri-tarihi:20252026-yaz-a:14",
+          "unit": 8,
+          "years": [
+            "2025"
+          ],
+          "asked": 4
+        },
+        {
+          "id": "p:islam-mezhepleri-tarihi:20252026-yaz-a:17",
+          "unit": 9,
+          "years": [
+            "2020",
+            "2021",
+            "2022",
+            "2025"
+          ],
+          "asked": 9
+        },
+        {
+          "id": "p:islam-mezhepleri-tarihi:20252026-guz-final-a:17",
+          "unit": 9,
+          "years": [
+            "2024",
+            "2025"
+          ],
+          "asked": 5
+        },
+        {
+          "id": "p:islam-mezhepleri-tarihi:20252026-guz-final-a:1",
+          "unit": 10,
+          "years": [
+            "2021",
+            "2022",
+            "2023",
+            "2024",
+            "2025"
+          ],
+          "asked": 8
+        },
+        {
+          "id": "p:islam-mezhepleri-tarihi:20252026-yaz-a:20",
+          "unit": 10,
+          "years": [
+            "2022",
+            "2023",
+            "2024",
+            "2025"
+          ],
+          "asked": 8
+        },
+        {
+          "id": "p:islam-mezhepleri-tarihi:20242025-yaz-a:19",
+          "unit": 10,
+          "years": [
+            "2022",
+            "2023",
+            "2024"
+          ],
+          "asked": 4
+        }
+      ],
+      "backtest": {
+        "tests": [
+          {
+            "year": "2022",
+            "questions": 39,
+            "hit": 11,
+            "random": 7.6
+          },
+          {
+            "year": "2023",
+            "questions": 40,
+            "hit": 7,
+            "random": 6.6
+          },
+          {
+            "year": "2024",
+            "questions": 39,
+            "hit": 11,
+            "random": 4.8
+          },
+          {
+            "year": "2025",
+            "questions": 40,
+            "hit": 7,
+            "random": 4.0
+          }
+        ],
+        "hit": 36,
+        "random": 23.0
+      }
+    },
+    "turk-dili-1": {
+      "years": [
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "sessions": 19,
+      "questions": [
+        {
+          "id": "p:turk-dili-1:20252026-guz-final-a:15",
+          "unit": 1,
+          "years": [
+            "2024",
+            "2025"
+          ],
+          "asked": 5
+        },
+        {
+          "id": "p:turk-dili-1:20252026-guz-final-a:16",
+          "unit": 1,
+          "years": [
+            "2024",
+            "2025"
+          ],
+          "asked": 5
+        },
+        {
+          "id": "p:turk-dili-1:20252026-guz-final-a:35",
+          "unit": 1,
+          "years": [
+            "2023",
+            "2025"
+          ],
+          "asked": 5
+        },
+        {
+          "id": "p:turk-dili-1:20252026-guz-final-a:14",
+          "unit": 2,
+          "years": [
+            "2025"
+          ],
+          "asked": 4
+        },
+        {
+          "id": "p:turk-dili-1:20252026-guz-final-a:38",
+          "unit": 2,
+          "years": [
+            "2023",
+            "2025"
+          ],
+          "asked": 5
+        },
+        {
+          "id": "p:turk-dili-1:20252026-guz-final-a:49",
+          "unit": 2,
+          "years": [
+            "2023",
+            "2025"
+          ],
+          "asked": 5
+        },
+        {
+          "id": "p:turk-dili-1:20252026-guz-final-a:55",
+          "unit": 3,
+          "years": [
+            "2024",
+            "2025"
+          ],
+          "asked": 5
+        },
+        {
+          "id": "p:turk-dili-1:20242025-guz-final-a:4",
+          "unit": 3,
+          "years": [
+            "2022",
+            "2023",
+            "2024"
+          ],
+          "asked": 4
+        },
+        {
+          "id": "p:turk-dili-1:20242025-guz-final-a:24",
+          "unit": 3,
+          "years": [
+            "2022",
+            "2023",
+            "2024"
+          ],
+          "asked": 4
+        },
+        {
+          "id": "p:turk-dili-1:20252026-guz-final-a:44",
+          "unit": 4,
+          "years": [
+            "2023",
+            "2024",
+            "2025"
+          ],
+          "asked": 6
+        },
+        {
+          "id": "p:turk-dili-1:20252026-guz-final-a:50",
+          "unit": 4,
+          "years": [
+            "2022",
+            "2024",
+            "2025"
+          ],
+          "asked": 7
+        },
+        {
+          "id": "p:turk-dili-1:20242025-guz-final-a:29",
+          "unit": 4,
+          "years": [
+            "2022",
+            "2023",
+            "2024"
+          ],
+          "asked": 5
+        },
+        {
+          "id": "p:turk-dili-1:20252026-guz-final-a:45",
+          "unit": 5,
+          "years": [
+            "2022",
+            "2023",
+            "2025"
+          ],
+          "asked": 7
+        },
+        {
+          "id": "p:turk-dili-1:20252026-guz-final-a:10",
+          "unit": 5,
+          "years": [
+            "2023",
+            "2025"
+          ],
+          "asked": 5
+        },
+        {
+          "id": "p:turk-dili-1:20252026-guz-final-a:12",
+          "unit": 6,
+          "years": [
+            "2023",
+            "2024",
+            "2025"
+          ],
+          "asked": 6
+        },
+        {
+          "id": "p:turk-dili-1:20252026-guz-final-a:53",
+          "unit": 6,
+          "years": [
+            "2023",
+            "2025"
+          ],
+          "asked": 6
+        },
+        {
+          "id": "p:turk-dili-1:20252026-guz-final-a:56",
+          "unit": 6,
+          "years": [
+            "2024",
+            "2025"
+          ],
+          "asked": 5
+        },
+        {
+          "id": "p:turk-dili-1:20252026-yaz-a:3",
+          "unit": 7,
+          "years": [
+            "2025"
+          ],
+          "asked": 4
+        },
+        {
+          "id": "p:turk-dili-1:20252026-guz-final-a:21",
+          "unit": 7,
+          "years": [
+            "2025"
+          ],
+          "asked": 4
+        },
+        {
+          "id": "p:turk-dili-1:20252026-yaz-a:20",
+          "unit": 8,
+          "years": [
+            "2025"
+          ],
+          "asked": 4
+        }
+      ],
+      "backtest": {
+        "tests": [
+          {
+            "year": "2022",
+            "questions": 77,
+            "hit": 5,
+            "random": 2.9
+          },
+          {
+            "year": "2023",
+            "questions": 72,
+            "hit": 3,
+            "random": 2.8
+          },
+          {
+            "year": "2024",
+            "questions": 71,
+            "hit": 6,
+            "random": 3.2
+          },
+          {
+            "year": "2025",
+            "questions": 80,
+            "hit": 5,
+            "random": 3.4
+          }
+        ],
+        "hit": 19,
+        "random": 12.3
+      }
+    },
+    "ataturk-ilkeleri-1": {
+      "years": [
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "sessions": 18,
+      "questions": [
+        {
+          "id": "p:ataturk-ilkeleri-1:20242025-yaz-a:16",
+          "unit": 1,
+          "years": [
+            "2022",
+            "2024"
+          ],
+          "asked": 3
+        },
+        {
+          "id": "p:ataturk-ilkeleri-1:20252026-guz-final-a:22",
+          "unit": 1,
+          "years": [
+            "2025"
+          ],
+          "asked": 4
+        },
+        {
+          "id": "p:ataturk-ilkeleri-1:20252026-guz-final-a:37",
+          "unit": 2,
+          "years": [
+            "2025"
+          ],
+          "asked": 4
+        },
+        {
+          "id": "p:ataturk-ilkeleri-1:20252026-guz-final-a:49",
+          "unit": 2,
+          "years": [
+            "2025"
+          ],
+          "asked": 4
+        },
+        {
+          "id": "p:ataturk-ilkeleri-1:20252026-guz-final-a:4",
+          "unit": 3,
+          "years": [
+            "2022",
+            "2025"
+          ],
+          "asked": 6
+        },
+        {
+          "id": "p:ataturk-ilkeleri-1:20252026-guz-final-a:21",
+          "unit": 3,
+          "years": [
+            "2021",
+            "2025"
+          ],
+          "asked": 6
+        },
+        {
+          "id": "p:ataturk-ilkeleri-1:20252026-guz-final-a:17",
+          "unit": 4,
+          "years": [
+            "2023",
+            "2024",
+            "2025"
+          ],
+          "asked": 6
+        },
+        {
+          "id": "p:ataturk-ilkeleri-1:20252026-guz-final-a:11",
+          "unit": 4,
+          "years": [
+            "2023",
+            "2025"
+          ],
+          "asked": 5
+        },
+        {
+          "id": "p:ataturk-ilkeleri-1:20242025-guz-final-a:8",
+          "unit": 4,
+          "years": [
+            "2022",
+            "2024"
+          ],
+          "asked": 4
+        },
+        {
+          "id": "p:ataturk-ilkeleri-1:20252026-yaz-a:13",
+          "unit": 5,
+          "years": [
+            "2025"
+          ],
+          "asked": 4
+        },
+        {
+          "id": "p:ataturk-ilkeleri-1:20242025-guz-final-a:44",
+          "unit": 5,
+          "years": [
+            "2021",
+            "2022",
+            "2023",
+            "2024"
+          ],
+          "asked": 6
+        },
+        {
+          "id": "p:ataturk-ilkeleri-1:20252026-yaz-a:9",
+          "unit": 6,
+          "years": [
+            "2021",
+            "2023",
+            "2025"
+          ],
+          "asked": 7
+        },
+        {
+          "id": "p:ataturk-ilkeleri-1:20252026-guz-final-a:6",
+          "unit": 6,
+          "years": [
+            "2023",
+            "2025"
+          ],
+          "asked": 5
+        },
+        {
+          "id": "p:ataturk-ilkeleri-1:20252026-guz-final-a:7",
+          "unit": 6,
+          "years": [
+            "2022",
+            "2025"
+          ],
+          "asked": 7
+        },
+        {
+          "id": "p:ataturk-ilkeleri-1:20242025-guz-final-a:25",
+          "unit": 6,
+          "years": [
+            "2022",
+            "2023",
+            "2024"
+          ],
+          "asked": 5
+        },
+        {
+          "id": "p:ataturk-ilkeleri-1:20252026-guz-final-a:48",
+          "unit": 7,
+          "years": [
+            "2023",
+            "2024",
+            "2025"
+          ],
+          "asked": 6
+        },
+        {
+          "id": "p:ataturk-ilkeleri-1:20252026-yaz-a:15",
+          "unit": 7,
+          "years": [
+            "2023",
+            "2025"
+          ],
+          "asked": 4
+        },
+        {
+          "id": "p:ataturk-ilkeleri-1:20252026-guz-final-a:30",
+          "unit": 7,
+          "years": [
+            "2025"
+          ],
+          "asked": 4
+        },
+        {
+          "id": "p:ataturk-ilkeleri-1:20242025-yaz-a:12",
+          "unit": 8,
+          "years": [
+            "2022",
+            "2023",
+            "2024"
+          ],
+          "asked": 4
+        },
+        {
+          "id": "p:ataturk-ilkeleri-1:20242025-guz-final-a:26",
+          "unit": 8,
+          "years": [
+            "2021",
+            "2022",
+            "2023",
+            "2024"
+          ],
+          "asked": 6
+        }
+      ],
+      "backtest": {
+        "tests": [
+          {
+            "year": "2022",
+            "questions": 64,
+            "hit": 5,
+            "random": 8.2
+          },
+          {
+            "year": "2023",
+            "questions": 79,
+            "hit": 8,
+            "random": 6.1
+          },
+          {
+            "year": "2024",
+            "questions": 80,
+            "hit": 8,
+            "random": 7.1
+          },
+          {
+            "year": "2025",
+            "questions": 80,
+            "hit": 9,
+            "random": 5.3
+          }
+        ],
+        "hit": 30,
+        "random": 26.7
+      }
+    },
+    "osmanlica-1": {
+      "years": [
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "sessions": 19,
+      "questions": [
+        {
+          "id": "p:osmanlica-1:20252026-guz-final-a:2",
+          "unit": 1,
+          "years": [
+            "2025"
+          ],
+          "asked": 4
+        },
+        {
+          "id": "p:osmanlica-1:20242025-guz-final-a:8",
+          "unit": 1,
+          "years": [
+            "2024"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "p:osmanlica-1:20242025-yaz-a:4",
+          "unit": 1,
+          "years": [
+            "2024"
+          ],
+          "asked": 1
+        },
+        {
+          "id": "p:osmanlica-1:20242025-yaz-a:3",
+          "unit": 2,
+          "years": [
+            "2023",
+            "2024"
+          ],
+          "asked": 2
+        },
+        {
+          "id": "p:osmanlica-1:20252026-yaz-a:1",
+          "unit": 2,
+          "years": [
+            "2025"
+          ],
+          "asked": 4
+        },
+        {
+          "id": "p:osmanlica-1:20252026-yaz-a:5",
+          "unit": 3,
+          "years": [
+            "2024",
+            "2025"
+          ],
+          "asked": 5
+        },
+        {
+          "id": "p:osmanlica-1:20252026-yaz-a:7",
+          "unit": 3,
+          "years": [
+            "2024",
+            "2025"
+          ],
+          "asked": 5
+        },
+        {
+          "id": "p:osmanlica-1:20252026-yaz-a:4",
+          "unit": 4,
+          "years": [
+            "2024",
+            "2025"
+          ],
+          "asked": 5
+        },
+        {
+          "id": "p:osmanlica-1:20232024-guz-final-a:18",
+          "unit": 4,
+          "years": [
+            "2022",
+            "2023"
+          ],
+          "asked": 2
+        },
+        {
+          "id": "p:osmanlica-1:20252026-yaz-a:10",
+          "unit": 5,
+          "years": [
+            "2023",
+            "2024",
+            "2025"
+          ],
+          "asked": 6
+        },
+        {
+          "id": "p:osmanlica-1:20252026-yaz-a:11",
+          "unit": 5,
+          "years": [
+            "2024",
+            "2025"
+          ],
+          "asked": 6
+        },
+        {
+          "id": "p:osmanlica-1:20252026-guz-final-a:9",
+          "unit": 5,
+          "years": [
+            "2025"
+          ],
+          "asked": 4
+        },
+        {
+          "id": "p:osmanlica-1:20252026-yaz-a:12",
+          "unit": 6,
+          "years": [
+            "2023",
+            "2024",
+            "2025"
+          ],
+          "asked": 6
+        },
+        {
+          "id": "p:osmanlica-1:20252026-yaz-a:14",
+          "unit": 6,
+          "years": [
+            "2024",
+            "2025"
+          ],
+          "asked": 6
+        },
+        {
+          "id": "p:osmanlica-1:20252026-yaz-a:9",
+          "unit": 6,
+          "years": [
+            "2024",
+            "2025"
+          ],
+          "asked": 5
+        },
+        {
+          "id": "p:osmanlica-1:20252026-guz-final-a:8",
+          "unit": 6,
+          "years": [
+            "2023",
+            "2025"
+          ],
+          "asked": 5
+        },
+        {
+          "id": "p:osmanlica-1:20222023-guz-final-a:18",
+          "unit": 7,
+          "years": [
+            "2020",
+            "2021",
+            "2022"
+          ],
+          "asked": 4
+        },
+        {
+          "id": "p:osmanlica-1:20252026-guz-final-a:20",
+          "unit": 8,
+          "years": [
+            "2021",
+            "2023",
+            "2024",
+            "2025"
+          ],
+          "asked": 13
+        },
+        {
+          "id": "p:osmanlica-1:20252026-yaz-a:16",
+          "unit": 8,
+          "years": [
+            "2021",
+            "2023",
+            "2024",
+            "2025"
+          ],
+          "asked": 8
+        },
+        {
+          "id": "p:osmanlica-1:20252026-guz-final-a:18",
+          "unit": 8,
+          "years": [
+            "2023",
+            "2024",
+            "2025"
+          ],
+          "asked": 6
+        }
+      ],
+      "backtest": {
+        "tests": [
+          {
+            "year": "2022",
+            "questions": 21,
+            "hit": 5,
+            "random": 3.8
+          },
+          {
+            "year": "2023",
+            "questions": 18,
+            "hit": 1,
+            "random": 2.6
+          },
+          {
+            "year": "2024",
+            "questions": 25,
+            "hit": 6,
+            "random": 2.8
+          },
+          {
+            "year": "2025",
+            "questions": 24,
+            "hit": 8,
+            "random": 3.8
+          }
+        ],
+        "hit": 20,
+        "random": 13.0
+      }
+    }
+  }
+}

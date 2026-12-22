@@ -637,16 +637,17 @@
   }
   const accClass = (p) => (p >= 0.8 ? "a4" : p >= 0.65 ? "a3" : p >= 0.5 ? "a2" : "a1");
 
-  // "Emin misin?" isabeti: eminim / tahmin cevaplarının doğruluğu ve hâlâ açık "yanlış bildiklerin".
+  // "Emin misin?" isabeti: eminim / kararsızım / attım cevaplarının doğruluğu ve hâlâ açık "yanlış bildiklerin".
   function calibHtml(cards) {
     const cal = study.calib || {};
-    const [sn, sk] = cal.s || [0, 0], [gn, gk] = cal.g || [0, 0];
-    if (!sn && !gn) return study.confOff ? "" : `<h2>Emin misin?</h2><p class="muted">Soruyu kontrol etmeden önce "Eminim" ya da "Tahmin" seçersen burada neyi bildiğini sandığını ve gerçekte bildiğini karşılaştırırız.</p>`;
+    const [sn, sk] = cal.s || [0, 0], [un, uk] = cal.u || [0, 0], [gn, gk] = cal.g || [0, 0];
+    if (!sn && !un && !gn) return study.confOff ? "" : `<h2>Emin misin?</h2><p class="muted">Soruyu kontrol etmeden önce "Eminim", "Kararsızım" ya da "Attım" seçersen burada neyi bildiğini sandığını ve gerçekte bildiğini karşılaştırırız.</p>`;
     const sure = cards.filter(([, c]) => c.ok === false && c.cf === 1).length;
     return `<h2>Emin misin?</h2>
       <div class="kpi-grid">
         <div class="desk-card kpi"><span class="desk-k">"Eminim" dediklerin</span><b>${sn ? pct(sk / sn) : "-"}</b><span class="muted small">${sn} cevabın ${sk} tanesi doğru</span></div>
-        <div class="desk-card kpi"><span class="desk-k">"Tahmin" dediklerin</span><b>${gn ? pct(gk / gn) : "-"}</b><span class="muted small">${gn} cevabın ${gk} tanesi doğru</span></div>
+        <div class="desk-card kpi"><span class="desk-k">"Kararsızım" dediklerin</span><b>${un ? pct(uk / un) : "-"}</b><span class="muted small">${un} cevabın ${uk} tanesi doğru</span></div>
+        <div class="desk-card kpi"><span class="desk-k">"Attım" dediklerin</span><b>${gn ? pct(gk / gn) : "-"}</b><span class="muted small">${gn} cevabın ${gk} tanesi doğru</span></div>
         <a class="desk-card kpi" href="#/hatalar"><span class="desk-k">Yanlış bildiklerin</span><b>${sure}</b><span class="muted small">emin olup yanlış yaptığın, henüz düzeltilmemiş soru</span></a>
       </div>
       <p class="muted small">${sn >= 10 && sk / sn < 0.8 ? "Emin olduğun cevapların beşte birinden fazlası yanlış: bazı konuları bildiğini sanıyorsun. Hatalarım'daki \"Emin olduğun hata\" sorularına öncelik ver." : "Emin olup yanılmak en verimli öğrenme anlarından biridir: doğrusunu okuyunca kalıcı düzelir."}</p>`;
@@ -682,7 +683,7 @@
     const rows = CGX().k.filter((k) => bySlug[k.s] && (!slug || k.s === slug) && inScope(k)).map((k) => ({ k, st: conceptStats(k) }));
     const head = `<p class="crumbs"><a href="#/calisma">Çalışma masan</a> / Zayıf kavramlar</p>
       <p class="eyebrow">Zayıf kavram haritası</p><h1>Hangi kavramda zayıfsın?</h1>
-      <p class="lead muted">Her bölüm kavramı, onu soran quiz ve çıkmış sınav sorularına bağlı. Bu soruların sonuçları, Eminim/Tahmin işaretlerin ve kavram kartlarındaki unutmaların birleşip kavram başına bir zayıflık puanı oluşturur. ${plan && !all ? `${plan.scope === "vize" ? "Vize" : "Final"} planının kapsamı gösteriliyor. <a href="#/zayif?tum=1${slug ? `&ders=${slug}` : ""}">Tüm bölümleri göster</a>.` : plan ? `<a href="#/zayif${slug ? `?ders=${slug}` : ""}">Yalnızca plan kapsamı</a>.` : ""}</p>`;
+      <p class="lead muted">Her bölüm kavramı, onu soran quiz ve çıkmış sınav sorularına bağlı. Bu soruların sonuçları, Eminim/Kararsızım/Attım işaretlerin ve kavram kartlarındaki unutmaların birleşip kavram başına bir zayıflık puanı oluşturur. ${plan && !all ? `${plan.scope === "vize" ? "Vize" : "Final"} planının kapsamı gösteriliyor. <a href="#/zayif?tum=1${slug ? `&ders=${slug}` : ""}">Tüm bölümleri göster</a>.` : plan ? `<a href="#/zayif${slug ? `?ders=${slug}` : ""}">Yalnızca plan kapsamı</a>.` : ""}</p>`;
     if (!CGX().k.length) return `${head}<p class="muted">Kavram haritası yüklenemedi. İnternete bağlanınca sayfayı yenile.</p>`;
     const counts = {};
     rows.forEach((r) => (counts[r.k.s] = (counts[r.k.s] || 0) + 1));
