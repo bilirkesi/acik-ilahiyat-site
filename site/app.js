@@ -802,7 +802,7 @@
   // "Emin misin?" satırı: cevabı kontrol etmeden önce isteğe bağlı Eminim / Kararsızım / Attım seçimi. Emin olup
   // yanlış yapılan sorular ("yanlış bildiklerin") Hatalarım'da öne çıkar, tahminle doğrular erken tekrar edilir.
   // Deneme sınavında ve sonuç listesinde gösterilmez (opts.conf === false).
-  // Puanlar (Eminlik Bahsi, #/bahis) güvene dayalı puanlamadır (certainty-based marking): emin olma olasılığın
+  // Puanlar (Eminlik Terazisi, #/terazi) güvene dayalı puanlamadır (certainty-based marking): emin olma olasılığın
   // %80'in altındaysa "Eminim", %67'nin altındaysa "Kararsızım" demek puan kaybettirir; dürüst seçim kazandırır.
   // Değer kartta cf olarak durur: 1 eminim, 0.5 kararsızım, 0 attım.
   const CONF_LEVELS = [
@@ -1535,7 +1535,7 @@
         <a class="exam-card" href="#/karne"><span class="exam-badge">Sınavdan sonra</span><h3>Vize karnem</h3><p>Vizede işaretlediğin cevapları gir; doğru, yanlış ve puanın çıksın, puan not hesaplayıcıya yazılsın.</p></a>
         <a class="exam-card" href="#/deneme"><span class="exam-badge">Sınav provası</span><h3>Deneme vizesi</h3><p>Her dersten 20 soru, ders başına 30 dakika, ünitelere çıkmış sınavlardaki gibi dağılmış. Sonunda tahmini notun not hesaplayıcıya yazılır.</p></a>
         ${goldenCourses().length ? `<a class="exam-card" href="#/altin"><span class="exam-badge">En çok tekrar edenler</span><h3>Altın Sınav</h3><p>Geçmiş finallerde yıllar içinde en çok tekrar eden 20 soru, ders ders. Zamanın azsa buradan başla.</p></a>` : ""}
-        <a class="exam-card" href="#/bahis"><span class="exam-badge">Kendini tanı</span><h3>Eminlik Bahsi</h3><p>Her cevaptan önce ne kadar emin olduğunu seç. Dürüst olan kazanır; bildiğini sandığın yanlışlar ortaya çıkar.</p></a>
+        <a class="exam-card" href="#/terazi"><span class="exam-badge">Kendini tanı</span><h3>Eminlik Terazisi</h3><p>Her cevaptan önce ne kadar emin olduğunu seç. Dürüst olan kazanır; bildiğini sandığın yanlışlar ortaya çıkar.</p></a>
         <a class="exam-card" href="#/ters"><span class="exam-badge">Ters köşe</span><h3>Ters Sınav</h3><p>Cevap ortada, soru kayıp: bu cevabın hangi soruya ait olduğunu bul. Benzer konuları ayırt etmeyi çalıştırır.</p></a>
         <a class="exam-card" href="#/karisik?mod=deneme"><span class="exam-badge">AÖF formatı</span><h3>Deneme sınavı</h3><p>Seçtiğin derslerden 20 soru, 30 dakika. Sonunda net ve puan; 4 yanlış 1 doğruyu götürür.</p></a>
         <a class="exam-card" href="#/karisik?mod=alistirma"><span class="exam-badge">Karışık</span><h3>Karışık test</h3><p>Ders, kaynak ve ünite seçerek kendi testini oluştur; yanlışlarından ya da hiç çözmediklerinden.</p></a>
@@ -2380,7 +2380,7 @@
         ${marksDeskHtml()}
         ${backupReminderHtml()}
       </div>
-      <div class="btn-row desk-links"><a class="btn ghost" href="#/karisik">Karışık test</a><a class="btn ghost" href="#/deneme">Deneme vizesi</a><a class="btn ghost" href="#/karisik?mod=deneme">Deneme sınavı</a>${goldenCourses().length ? `<a class="btn ghost" href="#/altin">Altın Sınav</a>` : ""}<a class="btn ghost" href="#/bahis">Eminlik Bahsi</a><a class="btn ghost" href="#/ters">Ters Sınav</a><a class="btn ghost" href="#/analiz">Gelişim analizi</a><a class="btn ghost" href="#/zayif">Zayıf kavramlar</a><a class="btn ghost" href="#/sikcikan">Sık çıkan konular</a><a class="btn ghost" href="#/puan">Not hesaplayıcı</a><a class="btn ghost" href="#/oyunlar">Bulmaca ve kelime oyunları</a>${harfCourse() ? `<a class="btn ghost" href="#/harfler">Osmanlıca harf atölyesi</a>` : ""}</div>
+      <div class="btn-row desk-links"><a class="btn ghost" href="#/karisik">Karışık test</a><a class="btn ghost" href="#/deneme">Deneme vizesi</a><a class="btn ghost" href="#/karisik?mod=deneme">Deneme sınavı</a>${goldenCourses().length ? `<a class="btn ghost" href="#/altin">Altın Sınav</a>` : ""}<a class="btn ghost" href="#/terazi">Eminlik Terazisi</a><a class="btn ghost" href="#/ters">Ters Sınav</a><a class="btn ghost" href="#/analiz">Gelişim analizi</a><a class="btn ghost" href="#/zayif">Zayıf kavramlar</a><a class="btn ghost" href="#/sikcikan">Sık çıkan konular</a><a class="btn ghost" href="#/puan">Not hesaplayıcı</a><a class="btn ghost" href="#/oyunlar">Bulmaca ve kelime oyunları</a>${harfCourse() ? `<a class="btn ghost" href="#/harfler">Osmanlıca harf atölyesi</a>` : ""}</div>
       ${resumeVideoHtml()}
       <h2>Bu hafta</h2>
       <div class="week-grid">
@@ -3649,7 +3649,7 @@
       const d = answers.filter((a) => a.ok === true).length, y = answers.filter((a) => a.ok === false).length;
       const b = ids.length - d - y;
       root.innerHTML = `<div class="result ${d / ids.length >= CONFIG.passMark ? "pass" : "fail"} game-result">
-          <p class="eyebrow">${o.stakes ? "Eminlik Bahsi bitti" : "Alıştırma bitti"}</p>
+          <p class="eyebrow">${o.stakes ? "Eminlik Terazisi bitti" : "Alıştırma bitti"}</p>
           <h2>${o.stakes ? `${signed(stakeTally(answers).total)} puan · ` : ""}${d}/${ids.length} doğru${o.stakes ? "" : ` · ${pct(d / ids.length)}`}</h2>
           <ul class="game-stats"><li><b>${y}</b> yanlış</li><li><b>${b}</b> boş</li><li><b>${fmtMs(Date.now() - t0)}</b> süre</li></ul>
           ${o.challenge ? challengeCompareHtml(o.challenge, "alistirma", { d, n: ids.length }) : ""}
@@ -3665,7 +3665,7 @@
     show();
   }
 
-  // ---- #/bahis: eminlik bahsi -------------------------------------------------------------------
+  // ---- #/terazi: eminlik terazisi -------------------------------------------------------------------
   // 10 soruluk alıştırma; her cevaptan önce eminlik seçmek zorunludur, puan CONF_LEVELS tablosundan gelir.
   const STAKE_N = 10;
   function stakeTally(answers) {
@@ -3703,9 +3703,9 @@
     const slug = bySlug[query.ders] ? query.ders : "";
     const plan = activePlan();
     const n = Math.min(STAKE_N, stakePool(slug).length);
-    return `<p class="crumbs"><a href="#/sinavlar">Sınavlar</a> / Eminlik Bahsi</p><p class="eyebrow">Kendini tanı</p><h1>Eminlik Bahsi</h1>
+    return `<p class="crumbs"><a href="#/sinavlar">Sınavlar</a> / Eminlik Terazisi</p><p class="eyebrow">Kendini tanı</p><h1>Eminlik Terazisi</h1>
       <p class="lead muted">${STAKE_N} soru. Her cevaptan önce ne kadar emin olduğunu seçersin; puanın yalnız doğruya değil, kendini ne kadar iyi tanıdığına da bakar.</p>
-      <div class="chip-row filter-row">${chipLink("#/bahis", !slug, "Tümü")}${COURSES.map((c) => chipLink(`#/bahis?ders=${c.slug}`, c.slug === slug, esc(c.subject))).join("")}</div>
+      <div class="chip-row filter-row">${chipLink("#/terazi", !slug, "Tümü")}${COURSES.map((c) => chipLink(`#/terazi?ders=${c.slug}`, c.slug === slug, esc(c.subject))).join("")}</div>
       <div id="stake-intro" class="desk-card">
         <div class="table-wrap"><table class="transcript unit-table"><thead><tr><th>Seçimin</th><th>Doğruysa</th><th>Yanlışsa</th><th>Ne zaman seçmeli?</th></tr></thead><tbody>
           ${CONF_LEVELS.map((l) => `<tr><td><b>${l.t}</b></td><td>${signed(l.ok)}</td><td>${signed(l.no)}</td><td>${l.v === 1 ? "Beşte dörtten fazla ihtimalle doğruysa" : l.v ? "Bir fikrin var ama tam emin değilsen" : "Bilmeden işaretlediysen"}</td></tr>`).join("")}
@@ -10807,7 +10807,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     else if (parts[0] === "okuma") need.add("okuma");
     else if (parts[0] === "oyunlar") { need.add("interactive"); if (parts[1]) needExamData(); }
     else if (parts[0] === "transcript" || parts[0] === "certificate" || parts[0] === "calisma") { /* data.js yeterli */ }
-    else if (["tekrar", "hatalar", "karisik", "analiz", "plan", "puan", "meydan", "deneme", "karne", "altin", "bahis", "ters"].includes(parts[0])) {
+    else if (["tekrar", "hatalar", "karisik", "analiz", "plan", "puan", "meydan", "deneme", "karne", "altin", "terazi", "ters"].includes(parts[0])) {
       needExamData();
       // Hatalarım her hatayı ilgili çizgi roman paneline bağlar (czPanelFor).
       // Şerit soruları da soru bankasında: tekrar ve hata listesi cizgi paketini ister.
@@ -10856,7 +10856,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     else if (parts[0] === "karne") { html = viewKarne(); bind = bindKarne; }
     else if (parts[0] === "deneme") { html = viewVize(); bind = bindVize; }
     else if (parts[0] === "altin") { html = viewGolden(query); bind = () => bindGolden(query); }
-    else if (parts[0] === "bahis") { html = viewStakes(query); bind = () => bindStakes(query); }
+    else if (parts[0] === "terazi") { html = viewStakes(query); bind = () => bindStakes(query); }
     else if (parts[0] === "ters") { html = viewReverse(query); bind = bindReverse; }
     else if (parts[0] === "meydan") { html = viewChallenge(query); bind = bindChallenge; }
     else if (parts[0] === "eklenti") html = viewExtension();
@@ -10920,7 +10920,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       document.querySelectorAll(".nav a").forEach((a) => {
         const href = a.getAttribute("href");
         const key = parts[0] || "";
-        const on = href === "#/" + key || (href === "#/calisma" && ["tekrar", "hatalar", "analiz", "plan", "kavram", "notlarim", "harfler"].includes(key)) || (href === "#/sinavlar" && ["karisik", "sikcikan", "puan", "meydan", "deneme", "karne", "altin", "bahis", "ters"].includes(key));
+        const on = href === "#/" + key || (href === "#/calisma" && ["tekrar", "hatalar", "analiz", "plan", "kavram", "notlarim", "harfler"].includes(key)) || (href === "#/sinavlar" && ["karisik", "sikcikan", "puan", "meydan", "deneme", "karne", "altin", "terazi", "ters"].includes(key));
         a.classList.toggle("active", on);
         if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
       });

@@ -7,7 +7,7 @@
   // "Emin misin?" satırı: cevabı kontrol etmeden önce isteğe bağlı Eminim / Kararsızım / Attım seçimi. Emin olup
   // yanlış yapılan sorular ("yanlış bildiklerin") Hatalarım'da öne çıkar, tahminle doğrular erken tekrar edilir.
   // Deneme sınavında ve sonuç listesinde gösterilmez (opts.conf === false).
-  // Puanlar (Eminlik Bahsi, #/bahis) güvene dayalı puanlamadır (certainty-based marking): emin olma olasılığın
+  // Puanlar (Eminlik Terazisi, #/terazi) güvene dayalı puanlamadır (certainty-based marking): emin olma olasılığın
   // %80'in altındaysa "Eminim", %67'nin altındaysa "Kararsızım" demek puan kaybettirir; dürüst seçim kazandırır.
   // Değer kartta cf olarak durur: 1 eminim, 0.5 kararsızım, 0 attım.
   const CONF_LEVELS = [
@@ -740,7 +740,7 @@
         <a class="exam-card" href="#/karne"><span class="exam-badge">Sınavdan sonra</span><h3>Vize karnem</h3><p>Vizede işaretlediğin cevapları gir; doğru, yanlış ve puanın çıksın, puan not hesaplayıcıya yazılsın.</p></a>
         <a class="exam-card" href="#/deneme"><span class="exam-badge">Sınav provası</span><h3>Deneme vizesi</h3><p>Her dersten 20 soru, ders başına 30 dakika, ünitelere çıkmış sınavlardaki gibi dağılmış. Sonunda tahmini notun not hesaplayıcıya yazılır.</p></a>
         ${goldenCourses().length ? `<a class="exam-card" href="#/altin"><span class="exam-badge">En çok tekrar edenler</span><h3>Altın Sınav</h3><p>Geçmiş finallerde yıllar içinde en çok tekrar eden 20 soru, ders ders. Zamanın azsa buradan başla.</p></a>` : ""}
-        <a class="exam-card" href="#/bahis"><span class="exam-badge">Kendini tanı</span><h3>Eminlik Bahsi</h3><p>Her cevaptan önce ne kadar emin olduğunu seç. Dürüst olan kazanır; bildiğini sandığın yanlışlar ortaya çıkar.</p></a>
+        <a class="exam-card" href="#/terazi"><span class="exam-badge">Kendini tanı</span><h3>Eminlik Terazisi</h3><p>Her cevaptan önce ne kadar emin olduğunu seç. Dürüst olan kazanır; bildiğini sandığın yanlışlar ortaya çıkar.</p></a>
         <a class="exam-card" href="#/ters"><span class="exam-badge">Ters köşe</span><h3>Ters Sınav</h3><p>Cevap ortada, soru kayıp: bu cevabın hangi soruya ait olduğunu bul. Benzer konuları ayırt etmeyi çalıştırır.</p></a>
         <a class="exam-card" href="#/karisik?mod=deneme"><span class="exam-badge">AÖF formatı</span><h3>Deneme sınavı</h3><p>Seçtiğin derslerden 20 soru, 30 dakika. Sonunda net ve puan; 4 yanlış 1 doğruyu götürür.</p></a>
         <a class="exam-card" href="#/karisik?mod=alistirma"><span class="exam-badge">Karışık</span><h3>Karışık test</h3><p>Ders, kaynak ve ünite seçerek kendi testini oluştur; yanlışlarından ya da hiç çözmediklerinden.</p></a>

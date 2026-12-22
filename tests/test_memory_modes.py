@@ -1,4 +1,4 @@
-"""Altın Sınav (#/altin), Eminlik Bahsi (#/bahis) ve Ters Sınav (#/ters) kuralları.
+"""Altın Sınav (#/altin), Eminlik Terazisi (#/terazi) ve Ters Sınav (#/ters) kuralları.
 
 Altın Sınav'ın seçim kuralı test_exam_forecast.py'dedir; burada yayımlanan liste ve tarayıcı tarafı sınanır.
 """
@@ -147,7 +147,7 @@ class TestRoutes(unittest.TestCase):
     def test_new_pages_are_wired_and_load_the_question_bundles(self) -> None:
         need = next(x for x in APP.splitlines() if '"karisik", "analiz"' in x and "includes(parts[0])" in x)
         nav = next(x for x in APP.splitlines() if 'href === "#/sinavlar" &&' in x)
-        for key in ("altin", "bahis", "ters"):
+        for key in ("altin", "terazi", "ters"):
             self.assertIn(f'parts[0] === "{key}"', APP)
             self.assertIn(f'"{key}"', need)
             self.assertIn(f'"{key}"', nav)

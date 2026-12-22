@@ -306,7 +306,7 @@
       const d = answers.filter((a) => a.ok === true).length, y = answers.filter((a) => a.ok === false).length;
       const b = ids.length - d - y;
       root.innerHTML = `<div class="result ${d / ids.length >= CONFIG.passMark ? "pass" : "fail"} game-result">
-          <p class="eyebrow">${o.stakes ? "Eminlik Bahsi bitti" : "Alıştırma bitti"}</p>
+          <p class="eyebrow">${o.stakes ? "Eminlik Terazisi bitti" : "Alıştırma bitti"}</p>
           <h2>${o.stakes ? `${signed(stakeTally(answers).total)} puan · ` : ""}${d}/${ids.length} doğru${o.stakes ? "" : ` · ${pct(d / ids.length)}`}</h2>
           <ul class="game-stats"><li><b>${y}</b> yanlış</li><li><b>${b}</b> boş</li><li><b>${fmtMs(Date.now() - t0)}</b> süre</li></ul>
           ${o.challenge ? challengeCompareHtml(o.challenge, "alistirma", { d, n: ids.length }) : ""}
@@ -322,7 +322,7 @@
     show();
   }
 
-  // ---- #/bahis: eminlik bahsi -------------------------------------------------------------------
+  // ---- #/terazi: eminlik terazisi -------------------------------------------------------------------
   // 10 soruluk alıştırma; her cevaptan önce eminlik seçmek zorunludur, puan CONF_LEVELS tablosundan gelir.
   const STAKE_N = 10;
   function stakeTally(answers) {
@@ -360,9 +360,9 @@
     const slug = bySlug[query.ders] ? query.ders : "";
     const plan = activePlan();
     const n = Math.min(STAKE_N, stakePool(slug).length);
-    return `<p class="crumbs"><a href="#/sinavlar">Sınavlar</a> / Eminlik Bahsi</p><p class="eyebrow">Kendini tanı</p><h1>Eminlik Bahsi</h1>
+    return `<p class="crumbs"><a href="#/sinavlar">Sınavlar</a> / Eminlik Terazisi</p><p class="eyebrow">Kendini tanı</p><h1>Eminlik Terazisi</h1>
       <p class="lead muted">${STAKE_N} soru. Her cevaptan önce ne kadar emin olduğunu seçersin; puanın yalnız doğruya değil, kendini ne kadar iyi tanıdığına da bakar.</p>
-      <div class="chip-row filter-row">${chipLink("#/bahis", !slug, "Tümü")}${COURSES.map((c) => chipLink(`#/bahis?ders=${c.slug}`, c.slug === slug, esc(c.subject))).join("")}</div>
+      <div class="chip-row filter-row">${chipLink("#/terazi", !slug, "Tümü")}${COURSES.map((c) => chipLink(`#/terazi?ders=${c.slug}`, c.slug === slug, esc(c.subject))).join("")}</div>
       <div id="stake-intro" class="desk-card">
         <div class="table-wrap"><table class="transcript unit-table"><thead><tr><th>Seçimin</th><th>Doğruysa</th><th>Yanlışsa</th><th>Ne zaman seçmeli?</th></tr></thead><tbody>
           ${CONF_LEVELS.map((l) => `<tr><td><b>${l.t}</b></td><td>${signed(l.ok)}</td><td>${signed(l.no)}</td><td>${l.v === 1 ? "Beşte dörtten fazla ihtimalle doğruysa" : l.v ? "Bir fikrin var ama tam emin değilsen" : "Bilmeden işaretlediysen"}</td></tr>`).join("")}
