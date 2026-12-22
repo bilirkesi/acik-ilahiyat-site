@@ -345,6 +345,7 @@
       ${aofFiguresHtml(ch, n, "figure")}
       ${bookUnitFiguresHtml(c, n, "figure")}
       ${chVids.length ? `<h2 id="videolar">Bu bölümün videoları</h2>${videoPlayerHtml(c, chVids, { chapter: n })}${allVids.length > chVids.length ? `<p class="muted small" data-noprint><a href="#/course/${c.slug}/videolar">Dersin tüm videoları (${allVids.length})</a></p>` : ""}` : ""}
+      ${preTopHtml(c, n)}
       <div class="two-col">
         <div>
           ${chapterReportHtml(c, n)}
@@ -362,6 +363,7 @@
           ${nb ? `<div class="btn-row">${nb}</div>` : ""}
         </aside>
       </div>
+      ${preEndHtml(c, n)}
       <div class="ch-read-row" data-noprint>${chapterReadHtml(c, n)}</div>
       ${gameStripHtml(c, n)}
       <div class="pager">${prev}${next}</div>`;

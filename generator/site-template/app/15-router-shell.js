@@ -39,6 +39,7 @@
     else if (parts[0] === "tarih") { need.add("interactive"); need.add("cizgi"); }
     else if (parts[0] === "tur") need.add("cizgi");
     else if (parts[0] === "silinen") need.add("interactive");
+    else if (parts[0] === "once") need.add("interactive");
     else if (parts[0] === "harfler") { if (query.mod === "sozluk" && okCourse()) need.add("okuma"); }
     else if (parts[0] === "okuma") need.add("okuma");
     else if (parts[0] === "oyunlar") { need.add("interactive"); if (parts[1]) needExamData(); }
@@ -100,6 +101,8 @@
     else if (parts[0] === "tarih") { html = viewTimeline(query); bind = bindTimeline; }
     else if (parts[0] === "tur") { html = viewTour(query); bind = () => bindTour(query); }
     else if (parts[0] === "silinen") { html = viewErase(query); bind = () => bindErase(query); }
+      else if (parts[0] === "once") { html = viewPre(query); bind = () => bindPre(query); }
+      else if (parts[0] === "kok") { html = viewRoots(); bind = bindRoots; }
     else if (parts[0] === "meydan") { html = viewChallenge(query); bind = bindChallenge; }
     else if (parts[0] === "eklenti") html = viewExtension();
     else if (parts[0] === "kaynaklar") html = viewSources();
@@ -162,7 +165,7 @@
       document.querySelectorAll(".nav a").forEach((a) => {
         const href = a.getAttribute("href");
         const key = parts[0] || "";
-        const on = href === "#/" + key || (href === "#/calisma" && ["tekrar", "hatalar", "analiz", "plan", "kavram", "notlarim", "harfler"].includes(key)) || (href === "#/sinavlar" && ["karisik", "sikcikan", "puan", "meydan", "deneme", "karne", "altin", "madalya", "terazi", "ters", "otopsi", "ikizler", "tarih", "tur", "silinen"].includes(key));
+        const on = href === "#/" + key || (href === "#/calisma" && ["tekrar", "hatalar", "analiz", "plan", "kavram", "notlarim", "harfler"].includes(key)) || (href === "#/sinavlar" && ["karisik", "sikcikan", "puan", "meydan", "deneme", "karne", "altin", "madalya", "terazi", "ters", "otopsi", "ikizler", "tarih", "tur", "silinen", "once", "kok"].includes(key));
         a.classList.toggle("active", on);
         if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
       });

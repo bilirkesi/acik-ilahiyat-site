@@ -136,7 +136,7 @@
 
   function gameStripHtml(c, n) {
     if (gamePool(c, n).length < 3) return "";
-    return `<div class="g-strip" data-noprint><span>Bu ünitenin kavramlarıyla oyna:</span>${Object.keys(GAME_KINDS).map((k) => `<a class="btn ghost sm-mini" href="#/oyunlar/${c.slug}/${n}/${k}">${GAME_KINDS[k].name}</a>`).join("")}<a class="btn ghost sm-mini" href="#/silinen?ders=${c.slug}&unite=${n}">Silinen Sayfa</a></div>`;
+    return `<div class="g-strip" data-noprint><span>Bu ünitenin kavramlarıyla oyna:</span>${Object.keys(GAME_KINDS).map((k) => `<a class="btn ghost sm-mini" href="#/oyunlar/${c.slug}/${n}/${k}">${GAME_KINDS[k].name}</a>`).join("")}<a class="btn ghost sm-mini" href="#/silinen?ders=${c.slug}&unite=${n}">Silinen Sayfa</a>${c.kokler && c.kokler.kaliplar.some((k) => k.bolum === n) ? `<a class="btn ghost sm-mini" href="#/kok">Kök Ailesi</a>` : ""}</div>`;
   }
 
   function gameShell(c, u, kind, body) {
@@ -872,6 +872,7 @@
   }
   // Ortak tur: steps = [{ kicker, stem, href, opts: [html], right, note(j) , done(ok) }]
   function runSteps(root, steps, o) {
+    const say = o.plain ? txtPlain : txt; // plain: aynı yazım birden çok okunuyorsa dokununca seslendirilmez
     const missed = [];
     let i = 0, ok = 0;
     const ask = () => {
@@ -880,8 +881,8 @@
       root.innerHTML = `<div class="hud session-hud"><div class="hud-item"><span class="hud-k">Adım</span><span class="hud-v">${i + 1}/${steps.length}</span></div>
           <div class="hud-item"><span class="hud-k">Doğru</span><span class="hud-v">${ok}</span></div>
           <div class="hud-bar" aria-hidden="true"><i style="width:${(i / steps.length) * 100}%"></i></div></div>
-        <div class="q rev-card"><p class="rev-k">${s.kicker}</p><p class="rev-ans rev-stem" id="step-ask">${txt(s.stem)}</p>
-          <div class="rev-opts${s.opts.length === 2 ? " duel" : ""}" role="group" aria-labelledby="step-ask">${s.opts.map((h, j) => `<button class="rev-opt" type="button" data-j="${j}"><b>${s.opts.length === 2 ? j + 1 : LETTERS[j]}</b><span>${txt(h)}</span></button>`).join("")}</div>
+        <div class="q rev-card"><p class="rev-k">${s.kicker}</p><p class="rev-ans rev-stem" id="step-ask">${say(s.stem)}</p>
+          <div class="rev-opts${s.opts.length === 2 ? " duel" : ""}" role="group" aria-labelledby="step-ask">${s.opts.map((h, j) => `<button class="rev-opt" type="button" data-j="${j}"><b>${s.opts.length === 2 ? j + 1 : LETTERS[j]}</b><span>${say(h)}</span></button>`).join("")}</div>
           <p class="hf-fb" role="status"></p>
           <div class="btn-row" hidden data-rev-row><button class="btn" type="button" data-rev-next>${i + 1 < steps.length ? "Sonraki" : "Sonucu gör"}</button><a class="btn ghost" href="${esc(s.href)}">Çözüme bak</a></div></div>`;
       typeset(root);
@@ -892,7 +893,7 @@
         if (good) ok++;
         else { b.classList.add("wrong"); missed.push({ s, j }); }
         if (s.done) s.done(good);
-        root.querySelector(".hf-fb").innerHTML = good ? "<b>Doğru.</b>" : `<b>Bu değil.</b> Doğrusu: <b>${txt(s.opts[s.right])}</b>`;
+        root.querySelector(".hf-fb").innerHTML = good ? "<b>Doğru.</b>" : `<b>Bu değil.</b> Doğrusu: <b>${say(s.opts[s.right])}</b>`;
         root.querySelector("[data-rev-row]").hidden = false;
         root.querySelector("[data-rev-next]").onclick = () => { i++; ask(); };
         root.querySelector("[data-rev-next]").focus();
@@ -902,7 +903,7 @@
       countGame();
       root.innerHTML = `<div class="result ${ok / steps.length >= 0.6 ? "pass" : "fail"} game-result"><p class="eyebrow">${o.name} bitti</p><h2>${ok}/${steps.length} doğru</h2>
           <div class="btn-row"><button class="btn ghost on-dark" type="button" data-rev-again>Yeni tur</button><a class="btn ghost on-dark" href="#/sinavlar">Sınavlar</a></div></div>
-        ${missed.length ? `<h2>Karıştırdıkların</h2><ul class="rev-missed">${missed.map(({ s, j }) => `<li><p><a href="${esc(s.href)}">${txt(s.stem)}</a></p><p><b>${txt(s.opts[s.right])}</b> <span class="muted">(sen: ${txt(s.opts[j])})</span></p></li>`).join("")}</ul>` : ""}`;
+        ${missed.length ? `<h2>Karıştırdıkların</h2><ul class="rev-missed">${missed.map(({ s, j }) => `<li><p><a href="${esc(s.href)}">${say(s.stem)}</a></p><p><b>${say(s.opts[s.right])}</b> <span class="muted">(sen: ${say(s.opts[j])})</span></p></li>`).join("")}</ul>` : ""}`;
       typeset(root);
       root.querySelector("[data-rev-again]").onclick = o.again;
     };
@@ -1188,4 +1189,101 @@
       top();
     };
     read(0);
+  }
+
+  // ---- #/kok (Kök Ailesi): bir kökten türeyen kelimeler (data/<slug>/kokler.json) -----------
+  // Turda 4 aile, her birinden 3 kelime: kelimenin kalıbı, kalıptan kelime, yine kalıp sorulur.
+  const ROOT_FAMS = 4;
+  const rootCourse = () => COURSES.find((c) => c.kokler);
+  const rootWord = (u) => `${u.tr} ${u.ar}`;
+  function rootSteps(d) {
+    const by = Object.fromEntries(d.kaliplar.map((k) => [k.ad, k])), name = (k) => `${k.ad} ${k.ar}`;
+    return shuffle(d.aileler.slice()).slice(0, ROOT_FAMS).flatMap((a) => shuffle(a.uyeler.slice()).slice(0, 3).map((u, i) => {
+      const k = by[u.kalip], word = i === 1;
+      // Çeldiriciler önce aynı aileden gelir: kök aynı kalınca ayırt eden yalnız kalıptır.
+      const kin = shuffle(a.uyeler.filter((x) => x !== u)).slice(0, 3);
+      const wrong = word ? kin.map(rootWord)
+        : kin.map((x) => by[x.kalip]).concat(shuffle(d.kaliplar.filter((x) => x !== k && !kin.some((y) => y.kalip === x.ad)))).slice(0, 3).map(name);
+      const right = word ? rootWord(u) : name(k), opts = shuffle([right, ...wrong]);
+      return {
+        kicker: `${word ? "Kelimeyi türet" : "Kalıbı bul"} · kök ${txtPlain(a.kok)} (${esc(a.okunus)})`,
+        stem: word ? `“${a.anlam}” kökünü ${name(k)} kalıbına dök (${k.islev}). Hangi kelime çıkar?` : `${rootWord(u)}: ${u.anlam}. Bu kelimenin kalıbı hangisi?`,
+        href: `#/course/${rootCourse().slug}/chapter/${k.bolum}`, opts, right: opts.indexOf(right),
+      };
+    }));
+  }
+  function viewRoots() {
+    const c = rootCourse();
+    const head = `<p class="crumbs"><a href="#/sinavlar">Sınavlar</a> / Kök Ailesi</p><p class="eyebrow">Osmanlı Türkçesi</p><h1>Kök Ailesi</h1>`;
+    if (!c) return `${head}<p class="muted">Kök listesi yüklenemedi. İnternete bağlanınca sayfayı yenile.</p>`;
+    return `${head}<p class="lead muted">Aynı üç harften bir aile dolusu kelime çıkar: kâtib, mektûb, mekteb. Kalıbı tanırsan ilk kez gördüğün kelimenin de anlamını çıkarırsın.</p>
+      <div id="kok-root"></div>
+      <h2>Aileler</h2><p class="muted small">Önce turu çöz, sonra buradan bak.</p>
+      ${c.kokler.aileler.map((a) => `<details class="kok-fam"><summary><b>${txtPlain(a.kok)}</b> ${esc(a.okunus)} · ${esc(a.anlam)} (${a.uyeler.length})</summary><ul>${a.uyeler.map((u) => `<li>${txtPlain(rootWord(u))}: ${esc(u.anlam)} <span class="muted small">${esc(u.kalip)}</span></li>`).join("")}</ul></details>`).join("")}`;
+  }
+  function bindRoots() {
+    const root = document.getElementById("kok-root");
+    if (!root) return;
+    const start = () => runSteps(root, rootSteps(rootCourse().kokler), { name: "Kök Ailesi", again: start, plain: true });
+    start();
+  }
+
+  // ---- #/once (Önce Yanıl): bölümü okumadan 3 tahmin -----------------------------------------
+  // Sorular bölüm panelinin kendi testidir. Tahmin karta, istatistiğe ve yedeğe yazılmaz: okunmamış
+  // bölümün yanlışı hata değildir. Sayfa kapanana kadar bellekte durur; cevap bölümün sonunda açılır.
+  const PRE_N = 3, preGuess = new Map();
+  const preQuiz = (slug, n) => (((((INTERACTIVE()[slug] || {}).chapters || {})[n] || {}).quiz) || []).slice(0, PRE_N);
+  const preChapters = (c) => c.chapters.map((ch, i) => i + 1).filter((n) => preQuiz(c.slug, n).length === PRE_N);
+  function prePick(query) {
+    const list = COURSES.filter((c) => preChapters(c).length);
+    const c = list.find((x) => x.slug === query.ders) || list[0], ns = c ? preChapters(c) : [], read = c ? readSet(c.slug) : new Set();
+    return { list, c, ns, n: ns.includes(+query.unite) ? +query.unite : ns.find((k) => !read.has(k)) || ns[0] };
+  }
+  function viewPre(query) {
+    const { list, c, ns, n } = prePick(query);
+    const head = `<p class="crumbs"><a href="#/sinavlar">Sınavlar</a> / Önce Yanıl</p><p class="eyebrow">Okumadan önce</p><h1>Önce Yanıl</h1>`;
+    if (!c) return `${head}<p class="muted">Bölüm soruları yüklenemedi. İnternete bağlanınca sayfayı yenile.</p>`;
+    return `${head}<p class="lead muted">Bölümü okumadan üç soruya tahmin ver. Bilmemen normal: yanlış tahmin bile okurken dikkatini doğru yere çeker. Cevaplar bölümün sonunda açılır.</p>
+      <div class="chip-row filter-row">${list.map((x) => chipLink(`#/once?ders=${x.slug}`, x === c, esc(x.subject))).join("")}</div>
+      <div class="chip-row filter-row">${ns.map((k) => chipLink(`#/once?ders=${c.slug}&unite=${k}`, k === n, `${k}. bölüm`)).join("")}</div>
+      <h2>${esc(c.chapters[n - 1].title)}</h2>
+      ${readSet(c.slug).has(n) ? `<p class="muted small">Bu bölümü okumuşsun. Önce Yanıl, okumadığın bölümde daha çok işe yarar.</p>` : ""}
+      <div id="once-root"></div>`;
+  }
+  function bindPre(query) {
+    const root = document.getElementById("once-root");
+    if (!root) return;
+    const { c, n } = prePick(query), qs = preQuiz(c.slug, n), picks = [];
+    const ask = () => {
+      const i = picks.length, q = qs[i];
+      root.innerHTML = `<div class="q rev-card"><p class="rev-k" id="once-at" tabindex="-1">Tahmin ${i + 1}/${qs.length}</p><p class="rev-ans rev-stem" id="once-ask">${txt(q.q)}</p>
+        <div class="rev-opts" role="group" aria-labelledby="once-ask">${q.options.map((o, j) => `<button class="rev-opt" type="button" data-j="${j}"><b>${LETTERS[j]}</b><span>${txtPlain(o)}</span></button>`).join("")}</div></div>`;
+      typeset(root);
+      root.querySelectorAll(".rev-opt").forEach((b) => (b.onclick = () => {
+        picks.push(+b.dataset.j);
+        if (picks.length < qs.length) ask(); else done();
+        root.querySelector("#once-at").focus();
+      }));
+    };
+    const done = () => {
+      countGame();
+      preGuess.set(`${c.slug}:${n}`, picks);
+      root.innerHTML = `<div class="q"><p class="rev-k" id="once-at" tabindex="-1">Üç tahmin tamam</p><h3>Şimdi oku ve bunların cevabını ara</h3>${preListHtml(qs, picks)}
+        <div class="btn-row"><a class="btn" href="#/course/${c.slug}/chapter/${n}">Bölümü oku</a></div></div>`;
+      typeset(root);
+    };
+    ask();
+  }
+  const preListHtml = (qs, picks) => `<ul class="rev-missed">${qs.map((q, i) => `<li><p>${txt(q.q)}</p><p class="muted small">Tahminin: ${txt(q.options[picks[i]])}</p></li>`).join("")}</ul>`;
+  // Bölüm sayfasının başı: tahmin verildiyse aranacak sorular, verilmediyse ve bölüm okunmadıysa davet.
+  function preTopHtml(c, n) {
+    const qs = preQuiz(c.slug, n), picks = preGuess.get(`${c.slug}:${n}`);
+    if (qs.length < PRE_N) return "";
+    if (picks) return `<section class="hook" data-noprint><h2>Okurken bunların cevabını ara</h2>${preListHtml(qs, picks)}</section>`;
+    return readSet(c.slug).has(n) ? "" : `<div class="g-strip" data-noprint><span>Okumadan önce üç tahmin ver, dikkatin toplansın:</span><a class="btn ghost sm-mini" href="#/once?ders=${c.slug}&unite=${n}">Önce Yanıl</a></div>`;
+  }
+  function preEndHtml(c, n) {
+    const qs = preQuiz(c.slug, n), picks = preGuess.get(`${c.slug}:${n}`);
+    if (!picks) return "";
+    return `<details class="q" data-noprint><summary>Önce Yanıl tahminlerinin cevaplarını aç</summary><ul class="rev-missed">${qs.map((q, i) => `<li><p>${txt(q.q)}</p><p><b>${txt(q.options[q.answer])}</b> <span class="muted">${picks[i] === q.answer ? "(tahminin doğruydu)" : `(tahminin: ${txt(q.options[picks[i]])})`}</span></p><p class="small">${txt(q.why || "")}</p></li>`).join("")}</ul></details>`;
   }
