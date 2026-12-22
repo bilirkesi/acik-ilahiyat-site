@@ -15,7 +15,7 @@
     v: 1, cards: {}, days: {}, frozen: [], goal: 20, newPerDay: 10, courses: null, goalDone: "",
     log: [], mocks: [], videos: {}, vrate: 1, listen: {}, lrate: 1, arate: 1, plan: null,
     kcards: {}, kdir: "kavram", games: {}, marks: {}, harf: null, gloss: {},
-    calib: { s: [0, 0], g: [0, 0] }, grades: {}, mix: null, nick: "", remind: null, confOff: false, aud: {}, okuma: {}, karne: {}, cizgi: {},
+    calib: { s: [0, 0], u: [0, 0], g: [0, 0] }, grades: {}, mix: null, nick: "", remind: null, confOff: false, aud: {}, okuma: {}, karne: {}, cizgi: {},
   };
   function loadStudy() {
     let s = {};
@@ -269,8 +269,10 @@
   // g verilmezse doğru=İyi(3), yanlış=Tekrar(1) sayılır. kind: "exam" | "review" | "fresh"
   // Son kontrol edilen sorunun "Emin misin?" seçimi (showFeedback yazar, recordAnswer aynı soru için tüketir).
   let pendingConf = null;
-  // Kartta cf: son cevaptaki güven (1 eminim, 0 tahmin), sw: emin olup yanlış yapma sayısı.
-  // study.calib = { s: [cevap, doğru], g: [cevap, doğru] } eminim / tahmin cevaplarının isabeti.
+  // Kartta cf: son cevaptaki güven (1 eminim, 0.5 kararsızım, 0 attım), sw: emin olup yanlış yapma sayısı,
+  // sd: emin olunan yanlışın zamanı. sd'li kart ertesi gün tekrar kuyruğunun başındadır: aynı gün düzeltilse bile
+  // yarına gelir, sd ancak sonraki bir günde doğru cevaplanınca silinir.
+  // study.calib = { s, u, g } eminim / kararsızım / attım cevaplarının isabeti, her biri [cevap, doğru].
   function recordAnswer(id, ok, g, kind) {
     if (!id || ok === null || ok === undefined) return;
     const conf = pendingConf && pendingConf.id === id ? pendingConf.v : null;
@@ -289,10 +291,16 @@
     else {
       card.cf = conf;
       if (conf === 1 && !ok) card.sw = (card.sw || 0) + 1;
-      const cal = study.calib || (study.calib = { s: [0, 0], g: [0, 0] });
-      const row = cal[conf ? "s" : "g"];
+      const cal = study.calib || (study.calib = {});
+      const k = confLevel(conf).k;
+      const row = cal[k] || (cal[k] = [0, 0]);
       row[0]++;
       if (ok) row[1]++;
+    }
+    if (!ok && (conf === 1 || card.sd)) card.sd = now;
+    else if (ok && card.sd) {
+      if (dayStart(now) > dayStart(card.sd)) delete card.sd;
+      else { card.ivl = 1; card.due = addDays(dayStart(now), 1); }
     }
     // Cevap anahtarı olmayan çıkmış soru bankada değildir; satırı, oturumu ve süzgeci olmayan bir
     // "kart" hiçbir yerde gözden geçirilemez. Yeni kart bu yüzden oluşmaz; varsa (geçmişte
@@ -337,6 +345,8 @@
   const UNREVIEWABLE = new Set(window.UNREVIEWABLE || []);
   const dueCards = (now) => Object.entries(study.cards).filter(([id, c]) => c.due <= (now || Date.now()) && !UNREVIEWABLE.has(id));
   const openMistakes = () => Object.entries(study.cards).filter(([id, c]) => c.ok === false && !UNREVIEWABLE.has(id));
+  // Tekrar sırası: önce emin olunan yanlışlar (sd), sonra vadesi en eski olan.
+  const dueOrder = (a, b) => (b[1].sd ? 1 : 0) - (a[1].sd ? 1 : 0) || a[1].due - b[1].due;
   const courseOfId = (id) => id.split(":")[1];
   const studyCourses = () => (Array.isArray(study.courses) && study.courses.length ? study.courses.filter((s) => bySlug[s]) : COURSES.map((c) => c.slug));
   const freshLeftToday = () => Math.max(0, study.newPerDay - ((study.days[todayKey()] || {}).fresh || 0));
@@ -511,7 +521,7 @@
         ${marksDeskHtml()}
         ${backupReminderHtml()}
       </div>
-      <div class="btn-row desk-links"><a class="btn ghost" href="#/karisik">Karışık test</a><a class="btn ghost" href="#/deneme">Deneme vizesi</a><a class="btn ghost" href="#/karisik?mod=deneme">Deneme sınavı</a><a class="btn ghost" href="#/analiz">Gelişim analizi</a><a class="btn ghost" href="#/zayif">Zayıf kavramlar</a><a class="btn ghost" href="#/sikcikan">Sık çıkan konular</a><a class="btn ghost" href="#/puan">Not hesaplayıcı</a><a class="btn ghost" href="#/oyunlar">Bulmaca ve kelime oyunları</a>${harfCourse() ? `<a class="btn ghost" href="#/harfler">Osmanlıca harf atölyesi</a>` : ""}</div>
+      <div class="btn-row desk-links"><a class="btn ghost" href="#/karisik">Karışık test</a><a class="btn ghost" href="#/deneme">Deneme vizesi</a><a class="btn ghost" href="#/karisik?mod=deneme">Deneme sınavı</a>${goldenCourses().length ? `<a class="btn ghost" href="#/altin">Altın Sınav</a>` : ""}<a class="btn ghost" href="#/bahis">Eminlik Bahsi</a><a class="btn ghost" href="#/ters">Ters Sınav</a><a class="btn ghost" href="#/analiz">Gelişim analizi</a><a class="btn ghost" href="#/zayif">Zayıf kavramlar</a><a class="btn ghost" href="#/sikcikan">Sık çıkan konular</a><a class="btn ghost" href="#/puan">Not hesaplayıcı</a><a class="btn ghost" href="#/oyunlar">Bulmaca ve kelime oyunları</a>${harfCourse() ? `<a class="btn ghost" href="#/harfler">Osmanlıca harf atölyesi</a>` : ""}</div>
       ${resumeVideoHtml()}
       <h2>Bu hafta</h2>
       <div class="week-grid">

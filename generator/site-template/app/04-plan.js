@@ -328,12 +328,13 @@
     const due = dueCards().filter(([id]) => bySlug[courseOfId(id)]);
     const mine = due.filter(([id]) => !slug || courseOfId(id) === slug);
     const fresh = freshLeftToday();
+    const sureN = mine.filter(([, c]) => c.sd).length;
     return `<p class="crumbs"><a href="#/calisma">Çalışma masan</a> / Aralıklı tekrar</p>
       <div class="quiz-head">
         <div><p class="eyebrow">Aralıklı tekrar</p><h1 style="margin:0">Bugünün tekrarları</h1></div>
         <div class="muted" style="font-size:.9rem">${mine.length} bekleyen kart · ${fresh} yeni kart hakkı</div>
       </div>
-      <p class="muted">Soruyu çöz, sonra ne kadar kolay geldiğini işaretle. Zorlandığın kart yakında, kolay bildiğin kart haftalar sonra yeniden gelir. Kısayol: 1-4 tuşları.</p>
+      <p class="muted">Soruyu çöz, sonra ne kadar kolay geldiğini işaretle. Zorlandığın kart yakında, kolay bildiğin kart haftalar sonra yeniden gelir. Kısayol: 1-4 tuşları.${sureN ? ` <b>Emin olup yanıldığın ${sureN} soru en başta.</b>` : ""}</p>
       ${due.length ? courseFilterHtml("tekrar", slug, countBy(due)) : ""}
       <div id="session" data-mode="tekrar" data-course="${esc(slug)}"></div>`;
   }
@@ -435,7 +436,7 @@
     const inScope = (id) => bank.has(id) && (!slug || courseOfId(id) === slug) && (!unite || bank.get(id).unit === unite);
     let queue, freshIds = new Set();
     if (mode === "tekrar") {
-      const due = dueCards(Date.now() + 20 * 60000).filter(([id]) => inScope(id)).sort((a, b) => a[1].due - b[1].due).map(([id]) => id);
+      const due = dueCards(Date.now() + 20 * 60000).filter(([id]) => inScope(id)).sort(dueOrder).map(([id]) => id);
       // Yeni kart yalnız sorulardan gelir; tuzak kartı defterde açılınca girer.
       const qb = questionBank();
       const fresh = freshCandidates(freshLeftToday(), slug ? new Map([...qb].filter(([, x]) => x.slug === slug)) : qb);
@@ -491,7 +492,7 @@
       if (q.type === "trap") return trapCard(id, x, c, card);
       root.innerHTML = `${hudHtml()}
         <div class="q game-q review-q" data-q="0">
-          <p class="review-src"><span class="chip">${esc(c.subject)}</span> <span>${esc(x.label)}</span>${isFresh ? ` <span class="badge none">Yeni kart</span>` : card.ok === false ? ` <span class="badge fail">Hata</span>` : ""}</p>
+          <p class="review-src"><span class="chip">${esc(c.subject)}</span> <span>${esc(x.label)}</span>${isFresh ? ` <span class="badge none">Yeni kart</span>` : card.sd ? ` <span class="badge fail">Emin olduğun hata</span>` : card.ok === false ? ` <span class="badge fail">Hata</span>` : ""}</p>
           ${questionHTML(q, 0)}
           <div class="btn-row game-actions" id="rv-actions">
             <button class="btn" type="button" id="rv-check">Kontrol et</button>
@@ -532,9 +533,9 @@
           next();
         };
         actions.querySelectorAll("[data-g]").forEach((b) => (b.onclick = () => rate(+b.dataset.g)));
-        // Tahminle doğru bulunduysa "Zor" önerilir.
+        // Atarak doğru bulunduysa "Zor" önerilir.
         const guessed = ok && pendingConf && pendingConf.id === id && pendingConf.v === 0;
-        if (guessed) actions.querySelector(".rate-q").textContent = "Tahminle buldun; Zor işaretlemeni öneririz.";
+        if (guessed) actions.querySelector(".rate-q").textContent = "Atarak buldun; Zor işaretlemeni öneririz.";
         (actions.querySelector(guessed ? '[data-g="2"]' : '[data-g="3"]') || actions.querySelector('[data-g="1"]')).focus();
         setKeys((e) => {
           const g = +e.key;

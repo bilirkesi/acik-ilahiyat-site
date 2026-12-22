@@ -379,7 +379,7 @@ def forecast_snapshots(root):
     if not folder.is_dir():
         return {}
     for path in sorted(folder.glob("*.json")):
-        if path.name.endswith("-sonuc.json") or path.name == "backtest.json":
+        if path.name.endswith("-sonuc.json") or path.name in ("backtest.json", "golden.json"):
             continue
         try:
             snap = json.loads(path.read_text(encoding="utf-8-sig"))
@@ -397,6 +397,24 @@ def forecast_snapshots(root):
             out[(snap.get("exam") or {}).get("id") or path.stem] = {
                 "exam": snap.get("exam") or {}, "createdAt": snap.get("createdAt"),
                 "commit": snap.get("commit"), "method": snap.get("method"), "courses": courses}
+    return out
+
+
+def golden_exam(root):
+    """data/forecasts/golden.json → `forecast.golden` (#/altin). Geriye dönük testte rastgele seçimi geçemeyen
+    ders yayımlanmaz. Soru satırı: [site kimliği, farklı yıl sayısı, kaç kez soruldu]."""
+    try:
+        data = json.loads((Path(root) / "data" / "forecasts" / "golden.json").read_text(encoding="utf-8-sig"))
+    except (OSError, ValueError):
+        return {}
+    out = {}
+    for slug, c in (data.get("courses") or {}).items():
+        b = c.get("backtest") or {}
+        if not b.get("tests") or b["hit"] <= b["random"]:
+            continue
+        out[slug] = {"q": [[q["id"], len(q["years"]), q["asked"]] for q in c["questions"]],
+                     "years": c["years"], "sessions": c["sessions"],
+                     "hit": b["hit"], "random": b["random"], "last": b["tests"][-1]}
     return out
 
 
@@ -962,6 +980,9 @@ if __name__ == "__main__":
     snaps = forecast_snapshots(proj.root)
     if snaps:  # donmuş tahmin depoda kalmasın: site iki sayfada da gösterir
         uni["forecast"] = dict(uni.get("forecast") or {}, snapshots=dash(snaps))
+    gold = golden_exam(proj.root)
+    if gold:
+        uni["forecast"] = dict(uni.get("forecast") or {}, golden=gold)
     offline = offline_packs(site, data, image_variants(site, data))
     unrev = unreviewable_ids(proj.root, [s for s in order if s in proj.courses])
     (site / "data.js").write_text("window.UNIVERSITY = " + json.dumps(uni, ensure_ascii=False) + ";\n"

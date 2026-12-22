@@ -799,15 +799,24 @@
   const TR_FOLD = CG_FOLD;  // tek Türkçe katlama tablosu (CG_FOLD)
   const norm = (s) => String(s || "").replace(/[çÇğĞıİIöÖşŞüÜâÂîÎûÛ]/g, (ch) => TR_FOLD[ch]).toLowerCase().replace(/\$/g, "").replace(/[^a-z0-9.%-]+/g, " ").trim();
 
-  // "Emin misin?" satırı: cevabı kontrol etmeden önce isteğe bağlı Eminim / Tahmin seçimi. Emin olup
+  // "Emin misin?" satırı: cevabı kontrol etmeden önce isteğe bağlı Eminim / Kararsızım / Attım seçimi. Emin olup
   // yanlış yapılan sorular ("yanlış bildiklerin") Hatalarım'da öne çıkar, tahminle doğrular erken tekrar edilir.
   // Deneme sınavında ve sonuç listesinde gösterilmez (opts.conf === false).
+  // Puanlar (Eminlik Bahsi, #/bahis) güvene dayalı puanlamadır (certainty-based marking): emin olma olasılığın
+  // %80'in altındaysa "Eminim", %67'nin altındaysa "Kararsızım" demek puan kaybettirir; dürüst seçim kazandırır.
+  // Değer kartta cf olarak durur: 1 eminim, 0.5 kararsızım, 0 attım.
+  const CONF_LEVELS = [
+    { v: 1, k: "s", t: "Eminim", ok: 3, no: -6 },
+    { v: 0.5, k: "u", t: "Kararsızım", ok: 2, no: -2 },
+    { v: 0, k: "g", t: "Attım", ok: 1, no: 0 },
+  ];
+  const confLevel = (v) => CONF_LEVELS.find((l) => l.v === v);
+  const signed = (n) => (n > 0 ? "+" + n : n < 0 ? "\u2212" + -n : "0");
   function confHtml(q, i, opts) {
     if ((opts && opts.conf === false) || (study.confOff && !(opts && opts.conf === "force")) || !q._qid) return "";
     if (!Array.isArray(q.answerOptions) || !q.answerOptions.some((o) => o.isCorrect)) return "";
     return `<div class="conf-row" data-conf><span>Cevabından emin misin?</span>
-      <label class="conf-opt"><input type="radio" name="conf${i}" value="1"><span>Eminim</span></label>
-      <label class="conf-opt"><input type="radio" name="conf${i}" value="0"><span>Tahmin</span></label></div>`;
+      ${CONF_LEVELS.map((l) => `<label class="conf-opt"><input type="radio" name="conf${i}" value="${l.v}"><span>${l.t}${opts && opts.stakes ? ` <small>${signed(l.ok)} / ${signed(l.no)}</small>` : ""}</span></label>`).join("")}</div>`;
   }
   function topicOpenHtml(q, slug, bare) {
     if (!q) return "";
@@ -949,8 +958,8 @@
       box.appendChild(d);
       typeset(d);
     }
-    if (conf === 1 && ok === false) box.insertAdjacentHTML("beforeend", `<p class="conf-note hc"><b>Emin olduğun bir yanlış.</b> Bunlar en değerli hatalar: doğrusunu şimdi dikkatle okursan kalıcı düzelir. Soru Hatalarım'da en üste alındı.</p>`);
-    else if (conf === 0 && ok === true) box.insertAdjacentHTML("beforeend", `<p class="conf-note"><b>Tahminle doğru.</b> Bu soru bilinmiş sayılmaz; tekrar listesine erken gelecek.</p>`);
+    if (conf === 1 && ok === false) box.insertAdjacentHTML("beforeend", `<p class="conf-note hc"><b>Emin olduğun bir yanlış.</b> Bunlar en değerli hatalar: doğrusunu şimdi dikkatle okursan kalıcı düzelir. Soru Hatalarım'da en üste alındı, yarınki tekrarın da ilk sorularından olacak.</p>`);
+    else if (conf === 0 && ok === true) box.insertAdjacentHTML("beforeend", `<p class="conf-note"><b>Atarak doğru.</b> Bu soru bilinmiş sayılmaz; tekrar listesine erken gelecek.</p>`);
     box.insertAdjacentHTML("beforeend", bookFlagHtml(q._qid));
     if (Array.isArray(q.chapterMeta) && q.chapterMeta.length) {
       const wrap = document.createElement("div");
@@ -1525,6 +1534,9 @@
       <div class="exam-cards">
         <a class="exam-card" href="#/karne"><span class="exam-badge">Sınavdan sonra</span><h3>Vize karnem</h3><p>Vizede işaretlediğin cevapları gir; doğru, yanlış ve puanın çıksın, puan not hesaplayıcıya yazılsın.</p></a>
         <a class="exam-card" href="#/deneme"><span class="exam-badge">Sınav provası</span><h3>Deneme vizesi</h3><p>Her dersten 20 soru, ders başına 30 dakika, ünitelere çıkmış sınavlardaki gibi dağılmış. Sonunda tahmini notun not hesaplayıcıya yazılır.</p></a>
+        ${goldenCourses().length ? `<a class="exam-card" href="#/altin"><span class="exam-badge">En çok tekrar edenler</span><h3>Altın Sınav</h3><p>Geçmiş finallerde yıllar içinde en çok tekrar eden 20 soru, ders ders. Zamanın azsa buradan başla.</p></a>` : ""}
+        <a class="exam-card" href="#/bahis"><span class="exam-badge">Kendini tanı</span><h3>Eminlik Bahsi</h3><p>Her cevaptan önce ne kadar emin olduğunu seç. Dürüst olan kazanır; bildiğini sandığın yanlışlar ortaya çıkar.</p></a>
+        <a class="exam-card" href="#/ters"><span class="exam-badge">Ters köşe</span><h3>Ters Sınav</h3><p>Cevap ortada, soru kayıp: bu cevabın hangi soruya ait olduğunu bul. Benzer konuları ayırt etmeyi çalıştırır.</p></a>
         <a class="exam-card" href="#/karisik?mod=deneme"><span class="exam-badge">AÖF formatı</span><h3>Deneme sınavı</h3><p>Seçtiğin derslerden 20 soru, 30 dakika. Sonunda net ve puan; 4 yanlış 1 doğruyu götürür.</p></a>
         <a class="exam-card" href="#/karisik?mod=alistirma"><span class="exam-badge">Karışık</span><h3>Karışık test</h3><p>Ders, kaynak ve ünite seçerek kendi testini oluştur; yanlışlarından ya da hiç çözmediklerinden.</p></a>
         <a class="exam-card" href="#/analiz"><span class="exam-badge">Analiz</span><h3>Gelişim paneli</h3><p>Ünite ünite doğruluk, en zayıf 10 konu ve deneme puanlarının gelişimi.</p></a>
@@ -1862,7 +1874,7 @@
     v: 1, cards: {}, days: {}, frozen: [], goal: 20, newPerDay: 10, courses: null, goalDone: "",
     log: [], mocks: [], videos: {}, vrate: 1, listen: {}, lrate: 1, arate: 1, plan: null,
     kcards: {}, kdir: "kavram", games: {}, marks: {}, harf: null, gloss: {},
-    calib: { s: [0, 0], g: [0, 0] }, grades: {}, mix: null, nick: "", remind: null, confOff: false, aud: {}, okuma: {}, karne: {}, cizgi: {},
+    calib: { s: [0, 0], u: [0, 0], g: [0, 0] }, grades: {}, mix: null, nick: "", remind: null, confOff: false, aud: {}, okuma: {}, karne: {}, cizgi: {},
   };
   function loadStudy() {
     let s = {};
@@ -2116,8 +2128,10 @@
   // g verilmezse doğru=İyi(3), yanlış=Tekrar(1) sayılır. kind: "exam" | "review" | "fresh"
   // Son kontrol edilen sorunun "Emin misin?" seçimi (showFeedback yazar, recordAnswer aynı soru için tüketir).
   let pendingConf = null;
-  // Kartta cf: son cevaptaki güven (1 eminim, 0 tahmin), sw: emin olup yanlış yapma sayısı.
-  // study.calib = { s: [cevap, doğru], g: [cevap, doğru] } eminim / tahmin cevaplarının isabeti.
+  // Kartta cf: son cevaptaki güven (1 eminim, 0.5 kararsızım, 0 attım), sw: emin olup yanlış yapma sayısı,
+  // sd: emin olunan yanlışın zamanı. sd'li kart ertesi gün tekrar kuyruğunun başındadır: aynı gün düzeltilse bile
+  // yarına gelir, sd ancak sonraki bir günde doğru cevaplanınca silinir.
+  // study.calib = { s, u, g } eminim / kararsızım / attım cevaplarının isabeti, her biri [cevap, doğru].
   function recordAnswer(id, ok, g, kind) {
     if (!id || ok === null || ok === undefined) return;
     const conf = pendingConf && pendingConf.id === id ? pendingConf.v : null;
@@ -2136,10 +2150,16 @@
     else {
       card.cf = conf;
       if (conf === 1 && !ok) card.sw = (card.sw || 0) + 1;
-      const cal = study.calib || (study.calib = { s: [0, 0], g: [0, 0] });
-      const row = cal[conf ? "s" : "g"];
+      const cal = study.calib || (study.calib = {});
+      const k = confLevel(conf).k;
+      const row = cal[k] || (cal[k] = [0, 0]);
       row[0]++;
       if (ok) row[1]++;
+    }
+    if (!ok && (conf === 1 || card.sd)) card.sd = now;
+    else if (ok && card.sd) {
+      if (dayStart(now) > dayStart(card.sd)) delete card.sd;
+      else { card.ivl = 1; card.due = addDays(dayStart(now), 1); }
     }
     // Cevap anahtarı olmayan çıkmış soru bankada değildir; satırı, oturumu ve süzgeci olmayan bir
     // "kart" hiçbir yerde gözden geçirilemez. Yeni kart bu yüzden oluşmaz; varsa (geçmişte
@@ -2184,6 +2204,8 @@
   const UNREVIEWABLE = new Set(window.UNREVIEWABLE || []);
   const dueCards = (now) => Object.entries(study.cards).filter(([id, c]) => c.due <= (now || Date.now()) && !UNREVIEWABLE.has(id));
   const openMistakes = () => Object.entries(study.cards).filter(([id, c]) => c.ok === false && !UNREVIEWABLE.has(id));
+  // Tekrar sırası: önce emin olunan yanlışlar (sd), sonra vadesi en eski olan.
+  const dueOrder = (a, b) => (b[1].sd ? 1 : 0) - (a[1].sd ? 1 : 0) || a[1].due - b[1].due;
   const courseOfId = (id) => id.split(":")[1];
   const studyCourses = () => (Array.isArray(study.courses) && study.courses.length ? study.courses.filter((s) => bySlug[s]) : COURSES.map((c) => c.slug));
   const freshLeftToday = () => Math.max(0, study.newPerDay - ((study.days[todayKey()] || {}).fresh || 0));
@@ -2358,7 +2380,7 @@
         ${marksDeskHtml()}
         ${backupReminderHtml()}
       </div>
-      <div class="btn-row desk-links"><a class="btn ghost" href="#/karisik">Karışık test</a><a class="btn ghost" href="#/deneme">Deneme vizesi</a><a class="btn ghost" href="#/karisik?mod=deneme">Deneme sınavı</a><a class="btn ghost" href="#/analiz">Gelişim analizi</a><a class="btn ghost" href="#/zayif">Zayıf kavramlar</a><a class="btn ghost" href="#/sikcikan">Sık çıkan konular</a><a class="btn ghost" href="#/puan">Not hesaplayıcı</a><a class="btn ghost" href="#/oyunlar">Bulmaca ve kelime oyunları</a>${harfCourse() ? `<a class="btn ghost" href="#/harfler">Osmanlıca harf atölyesi</a>` : ""}</div>
+      <div class="btn-row desk-links"><a class="btn ghost" href="#/karisik">Karışık test</a><a class="btn ghost" href="#/deneme">Deneme vizesi</a><a class="btn ghost" href="#/karisik?mod=deneme">Deneme sınavı</a>${goldenCourses().length ? `<a class="btn ghost" href="#/altin">Altın Sınav</a>` : ""}<a class="btn ghost" href="#/bahis">Eminlik Bahsi</a><a class="btn ghost" href="#/ters">Ters Sınav</a><a class="btn ghost" href="#/analiz">Gelişim analizi</a><a class="btn ghost" href="#/zayif">Zayıf kavramlar</a><a class="btn ghost" href="#/sikcikan">Sık çıkan konular</a><a class="btn ghost" href="#/puan">Not hesaplayıcı</a><a class="btn ghost" href="#/oyunlar">Bulmaca ve kelime oyunları</a>${harfCourse() ? `<a class="btn ghost" href="#/harfler">Osmanlıca harf atölyesi</a>` : ""}</div>
       ${resumeVideoHtml()}
       <h2>Bu hafta</h2>
       <div class="week-grid">
@@ -2774,12 +2796,13 @@
     const due = dueCards().filter(([id]) => bySlug[courseOfId(id)]);
     const mine = due.filter(([id]) => !slug || courseOfId(id) === slug);
     const fresh = freshLeftToday();
+    const sureN = mine.filter(([, c]) => c.sd).length;
     return `<p class="crumbs"><a href="#/calisma">Çalışma masan</a> / Aralıklı tekrar</p>
       <div class="quiz-head">
         <div><p class="eyebrow">Aralıklı tekrar</p><h1 style="margin:0">Bugünün tekrarları</h1></div>
         <div class="muted" style="font-size:.9rem">${mine.length} bekleyen kart · ${fresh} yeni kart hakkı</div>
       </div>
-      <p class="muted">Soruyu çöz, sonra ne kadar kolay geldiğini işaretle. Zorlandığın kart yakında, kolay bildiğin kart haftalar sonra yeniden gelir. Kısayol: 1-4 tuşları.</p>
+      <p class="muted">Soruyu çöz, sonra ne kadar kolay geldiğini işaretle. Zorlandığın kart yakında, kolay bildiğin kart haftalar sonra yeniden gelir. Kısayol: 1-4 tuşları.${sureN ? ` <b>Emin olup yanıldığın ${sureN} soru en başta.</b>` : ""}</p>
       ${due.length ? courseFilterHtml("tekrar", slug, countBy(due)) : ""}
       <div id="session" data-mode="tekrar" data-course="${esc(slug)}"></div>`;
   }
@@ -2881,7 +2904,7 @@
     const inScope = (id) => bank.has(id) && (!slug || courseOfId(id) === slug) && (!unite || bank.get(id).unit === unite);
     let queue, freshIds = new Set();
     if (mode === "tekrar") {
-      const due = dueCards(Date.now() + 20 * 60000).filter(([id]) => inScope(id)).sort((a, b) => a[1].due - b[1].due).map(([id]) => id);
+      const due = dueCards(Date.now() + 20 * 60000).filter(([id]) => inScope(id)).sort(dueOrder).map(([id]) => id);
       // Yeni kart yalnız sorulardan gelir; tuzak kartı defterde açılınca girer.
       const qb = questionBank();
       const fresh = freshCandidates(freshLeftToday(), slug ? new Map([...qb].filter(([, x]) => x.slug === slug)) : qb);
@@ -2937,7 +2960,7 @@
       if (q.type === "trap") return trapCard(id, x, c, card);
       root.innerHTML = `${hudHtml()}
         <div class="q game-q review-q" data-q="0">
-          <p class="review-src"><span class="chip">${esc(c.subject)}</span> <span>${esc(x.label)}</span>${isFresh ? ` <span class="badge none">Yeni kart</span>` : card.ok === false ? ` <span class="badge fail">Hata</span>` : ""}</p>
+          <p class="review-src"><span class="chip">${esc(c.subject)}</span> <span>${esc(x.label)}</span>${isFresh ? ` <span class="badge none">Yeni kart</span>` : card.sd ? ` <span class="badge fail">Emin olduğun hata</span>` : card.ok === false ? ` <span class="badge fail">Hata</span>` : ""}</p>
           ${questionHTML(q, 0)}
           <div class="btn-row game-actions" id="rv-actions">
             <button class="btn" type="button" id="rv-check">Kontrol et</button>
@@ -2978,9 +3001,9 @@
           next();
         };
         actions.querySelectorAll("[data-g]").forEach((b) => (b.onclick = () => rate(+b.dataset.g)));
-        // Tahminle doğru bulunduysa "Zor" önerilir.
+        // Atarak doğru bulunduysa "Zor" önerilir.
         const guessed = ok && pendingConf && pendingConf.id === id && pendingConf.v === 0;
-        if (guessed) actions.querySelector(".rate-q").textContent = "Tahminle buldun; Zor işaretlemeni öneririz.";
+        if (guessed) actions.querySelector(".rate-q").textContent = "Atarak buldun; Zor işaretlemeni öneririz.";
         (actions.querySelector(guessed ? '[data-g="2"]' : '[data-g="3"]') || actions.querySelector('[data-g="1"]')).focus();
         setKeys((e) => {
           const g = +e.key;
@@ -3583,12 +3606,13 @@
       root.innerHTML = `<div class="hud session-hud">
           <div class="hud-item"><span class="hud-k">Soru</span><span class="hud-v">${idx + 1}/${ids.length}</span></div>
           <div class="hud-item"><span class="hud-k">Doğru</span><span class="hud-v">${right}</span></div>
+          ${o.stakes ? `<div class="hud-item"><span class="hud-k">Puan</span><span class="hud-v">${signed(stakeTally(answers).total)}</span></div>` : ""}
           <div class="hud-item"><span class="hud-k">Bugün</span><span class="hud-v">${(study.days[todayKey()] || { n: 0 }).n}/${study.goal}</span></div>
           <div class="hud-bar" aria-hidden="true"><i style="width:${(idx / ids.length) * 100}%"></i></div>
         </div>
         <div class="q game-q" data-q="${idx}">
           <p class="review-src"><span class="chip">${esc(bySlug[x.slug].subject)}</span> <span>${esc(x.label)}</span></p>
-          ${questionHTML(x.q, idx)}
+          ${questionHTML(x.q, idx, o.stakes ? { conf: "force", stakes: true } : null)}
           <div class="btn-row game-actions" id="px-actions">
             <button class="btn" type="button" id="px-check">Kontrol et</button>
             <button class="btn ghost" type="button" id="px-skip">Boş bırak</button>
@@ -3609,8 +3633,10 @@
       root.querySelector("#px-check").onclick = () => {
         const picked = pickedOf(root, idx);
         if (!picked.length) { root.querySelector("#px-check").textContent = "Önce bir seçenek işaretle"; return; }
+        const cfIn = root.querySelector(`[name=conf${idx}]:checked`);
+        if (o.stakes && !cfIn) { root.querySelector("#px-check").textContent = "Önce ne kadar emin olduğunu seç"; return; }
         const ok = grade(x.q, idx, root);
-        answers[idx] = { ok, picked };
+        answers[idx] = { ok, picked, cf: cfIn ? +cfIn.value : null };
         // Sıra önemli: showFeedback "Emin misin?" seçimini pendingConf'e yazar,
         // recordAnswer onu aynı soru için okur. Önce kaydedilirse güven skoru kaybolur.
         after(ok);
@@ -3623,12 +3649,13 @@
       const d = answers.filter((a) => a.ok === true).length, y = answers.filter((a) => a.ok === false).length;
       const b = ids.length - d - y;
       root.innerHTML = `<div class="result ${d / ids.length >= CONFIG.passMark ? "pass" : "fail"} game-result">
-          <p class="eyebrow">Alıştırma bitti</p>
-          <h2>${d}/${ids.length} doğru · ${pct(d / ids.length)}</h2>
+          <p class="eyebrow">${o.stakes ? "Eminlik Bahsi bitti" : "Alıştırma bitti"}</p>
+          <h2>${o.stakes ? `${signed(stakeTally(answers).total)} puan · ` : ""}${d}/${ids.length} doğru${o.stakes ? "" : ` · ${pct(d / ids.length)}`}</h2>
           <ul class="game-stats"><li><b>${y}</b> yanlış</li><li><b>${b}</b> boş</li><li><b>${fmtMs(Date.now() - t0)}</b> süre</li></ul>
           ${o.challenge ? challengeCompareHtml(o.challenge, "alistirma", { d, n: ids.length }) : ""}
           <div class="btn-row"><button class="btn ghost on-dark" type="button" id="mx-again">Yeni test</button><a class="btn ghost on-dark" href="#/analiz">Analiz</a>${y ? `<a class="btn ghost on-dark" href="#/hatalar">Hatalarım</a>` : ""}</div>
         </div>
+        ${o.stakes ? stakeResultHtml(answers) : ""}
         ${challengeShareHtml(!!o.challenge)}
         <h2>Ünitelere göre</h2>${unitBreakdownHtml(ids, answers)}`;
       bindChallengeShare(root, ids, "alistirma", { d });
@@ -3638,6 +3665,65 @@
     show();
   }
 
+  // ---- #/bahis: eminlik bahsi -------------------------------------------------------------------
+  // 10 soruluk alıştırma; her cevaptan önce eminlik seçmek zorunludur, puan CONF_LEVELS tablosundan gelir.
+  const STAKE_N = 10;
+  function stakeTally(answers) {
+    const by = {};
+    let total = 0;
+    for (const l of CONF_LEVELS) by[l.k] = [0, 0];
+    for (const a of answers) {
+      const l = a.ok === true || a.ok === false ? confLevel(a.cf) : null;
+      if (!l) continue;
+      by[l.k][0]++;
+      if (a.ok) by[l.k][1]++;
+      total += a.ok ? l.ok : l.no;
+    }
+    return { by, total };
+  }
+  function stakeResultHtml(answers) {
+    const { by } = stakeTally(answers);
+    const sureWrong = by.s[0] - by.s[1];
+    const verdict = sureWrong
+      ? `Emin olup yanıldığın <b>${sureWrong}</b> soru var. Bunlar bildiğini sandığın konular; yarınki <a href="#/tekrar">tekrarın</a> başında karşına gelecek.`
+      : by.g[0] + by.u[0] && !by.s[0] ? "Hiç \"Eminim\" demedin. Doğru bildiklerine de güvenmeyi dene; emin olup bilmek daha çok puan getirir."
+        : by.s[0] ? "Emin olduklarının hepsi doğru: neyi bildiğini iyi biliyorsun." : "";
+    return `<h2>Ne kadar isabetli emin oldun?</h2>
+      <div class="table-wrap"><table class="transcript unit-table"><thead><tr><th>Seçimin</th><th>Cevap</th><th>Doğru</th><th>Puan</th></tr></thead><tbody>
+      ${CONF_LEVELS.map((l) => { const [n, k] = by[l.k]; return `<tr><td>${l.t}</td><td>${n}</td><td>${k}</td><td>${signed(k * l.ok + (n - k) * l.no)}</td></tr>`; }).join("")}
+      </tbody></table></div>${verdict ? `<p>${verdict}</p>` : ""}`;
+  }
+  function stakePool(slug) {
+    const plan = activePlan();
+    const bank = questionBank();
+    return mixPool({ courses: slug ? [slug] : COURSES.map((c) => c.slug), sources: ["p", "f", "u"], units: [], pool: "hepsi", scope: !!plan })
+      .filter((id) => (bank.get(id).q.answerOptions || []).some((a) => a.isCorrect));
+  }
+  function viewStakes(query) {
+    const slug = bySlug[query.ders] ? query.ders : "";
+    const plan = activePlan();
+    const n = Math.min(STAKE_N, stakePool(slug).length);
+    return `<p class="crumbs"><a href="#/sinavlar">Sınavlar</a> / Eminlik Bahsi</p><p class="eyebrow">Kendini tanı</p><h1>Eminlik Bahsi</h1>
+      <p class="lead muted">${STAKE_N} soru. Her cevaptan önce ne kadar emin olduğunu seçersin; puanın yalnız doğruya değil, kendini ne kadar iyi tanıdığına da bakar.</p>
+      <div class="chip-row filter-row">${chipLink("#/bahis", !slug, "Tümü")}${COURSES.map((c) => chipLink(`#/bahis?ders=${c.slug}`, c.slug === slug, esc(c.subject))).join("")}</div>
+      <div id="stake-intro" class="desk-card">
+        <div class="table-wrap"><table class="transcript unit-table"><thead><tr><th>Seçimin</th><th>Doğruysa</th><th>Yanlışsa</th><th>Ne zaman seçmeli?</th></tr></thead><tbody>
+          ${CONF_LEVELS.map((l) => `<tr><td><b>${l.t}</b></td><td>${signed(l.ok)}</td><td>${signed(l.no)}</td><td>${l.v === 1 ? "Beşte dörtten fazla ihtimalle doğruysa" : l.v ? "Bir fikrin var ama tam emin değilsen" : "Bilmeden işaretlediysen"}</td></tr>`).join("")}
+        </tbody></table></div>
+        <p class="muted small">Puan yalnız bu tur içindir, sınav notunu etkilemez. Emin olup yanıldığın sorular ertesi gün tekrarın başına alınır.${plan ? ` Sorular sınav planındaki ${plan.scope === "vize" ? "vize" : "final"} kapsamından gelir.` : ""}</p>
+        ${n ? `<div class="btn-row"><button class="btn" type="button" id="stake-go">${n} soruyla başla</button></div>` : `<p class="muted">Bu seçimde soru yok. Bağlantın yoksa internete bağlanınca sayfayı yenile.</p>`}
+      </div>
+      <div id="stake-root"></div>`;
+  }
+  function bindStakes(query) {
+    const go = document.getElementById("stake-go");
+    if (!go) return;
+    go.onclick = () => {
+      document.getElementById("stake-intro").hidden = true;
+      runPractice(document.getElementById("stake-root"), stratifiedPick(stakePool(bySlug[query.ders] ? query.ders : ""), STAKE_N), { stakes: true });
+    };
+  }
+
   function runMock(root, ids, o) {
     const bank = questionBank();
     const answers = ids.map(() => ({ picked: [] }));
@@ -3645,7 +3731,7 @@
     let idx = 0;
     const t0 = Date.now();
     const limit = Math.round(o.minutes || ids.length * MOCK_MIN_PER_Q) * 60000;
-    // o.conf: deneme vizesinde Eminim/Tahmin satırı açık kalır ("force" ayarı kapalıyken de gösterir).
+    // o.conf: deneme vizesinde Eminim/Kararsızım/Attım satırı açık kalır ("force" ayarı kapalıyken de gösterir).
     const confOpt = o.conf ? { conf: o.conf } : { conf: false };
     let timer = null, finished = false;
     sessionBegin();
@@ -3753,7 +3839,8 @@
       const dur = Math.min(limit, Date.now() - t0);
       study.mocks = (study.mocks || []).concat([Object.assign({ t: Date.now(), n: ids.length, d, y, b, net, score, dur, courses: o.courses }, o.kind ? { kind: o.kind } : {})]).slice(-100);
       saveStudy();
-      const prev = (study.mocks || []).slice(-2, -1)[0];
+      // Altın Sınav hep aynı sorulardır: yalnız aynı dersin önceki Altın Sınavıyla karşılaştırılır.
+      const prev = (study.mocks || []).slice(0, -1).filter((m) => o.kind !== "altin" || (m.kind === "altin" && (m.courses || [])[0] === o.courses[0])).pop();
       root.classList.remove("mock");
       root.innerHTML = `<div class="result ${score >= 50 ? "pass" : "fail"} game-result">
           <p class="eyebrow">${timeUp ? "Süre doldu · " : ""}${esc(o.title || "Deneme sınavı")} sonucu</p>
@@ -3907,7 +3994,7 @@
         <fieldset><legend>Seçenekler</legend>
           <label class="chk-inline"><input type="checkbox" name="fresh" checked> Önce hiç çözmediğim sorular gelsin</label>
           <label class="chk-inline"><input type="checkbox" name="freq" checked> Ünite içinde yıllarca tekrar sorulan konulara ağırlık ver</label>
-          <label class="chk-inline"><input type="checkbox" name="conf"${study.confOff ? "" : " checked"}> Her soruda Eminim / Tahmin işaretleyeyim (sonunda tahminlerimin puana etkisini gör)</label>
+          <label class="chk-inline"><input type="checkbox" name="conf"${study.confOff ? "" : " checked"}> Her soruda Eminim / Kararsızım / Attım işaretleyeyim (sonunda attıklarımın puana etkisini gör)</label>
         </fieldset>
         <div id="vize-dist" class="vize-dist"></div>
         <p class="mix-info" id="vize-info" aria-live="polite"></p>
@@ -3979,19 +4066,19 @@
     });
   }
 
-  // Ders ders puan + tahmini nota yazma + Eminim/Tahmin özeti.
+  // Ders ders puan + tahmini nota yazma + Eminim/Kararsızım/Attım özeti.
   function vizeResultHtml(ids, answers, scope, opts) {
     const bank = questionBank();
     const freqN = ids.filter((id) => { const x = bank.get(id); return x && isFrequentQ(x); }).length;
     const per = new Map();
-    const cal = { s: [0, 0, 0], g: [0, 0, 0] }; // [cevap, doğru, yanlış]
+    const cal = { s: [0, 0, 0], u: [0, 0, 0], g: [0, 0, 0] }; // [cevap, doğru, yanlış]
     ids.forEach((id, i) => {
       const x = bank.get(id), a = answers[i];
       if (!per.has(x.slug)) per.set(x.slug, { d: 0, y: 0, b: 0, n: 0 });
       const r = per.get(x.slug);
       r.n++;
       if (a.ok === true) r.d++; else if (a.ok === false) r.y++; else r.b++;
-      if (a.ok !== undefined && a.cf != null) { const row = cal[a.cf ? "s" : "g"]; row[0]++; row[a.ok ? 1 : 2]++; }
+      if (a.ok !== undefined && a.cf != null) { const row = cal[confLevel(a.cf).k]; row[0]++; row[a.ok ? 1 : 2]++; }
     });
     const grades = study.grades || (study.grades = {});
     const sc = examScopeName(scope);
@@ -4006,12 +4093,13 @@
     saveStudy();
     const pc = (a, b) => (b ? `%${Math.round((a / b) * 100)}` : "-");
     const gNet = cal.g[1] - cal.g[2] / 4;
-    const confHtml2 = cal.s[0] + cal.g[0] ? `<section class="desk-card vize-conf"><h3>Eminim / Tahmin</h3>
+    const confHtml2 = cal.s[0] + cal.u[0] + cal.g[0] ? `<section class="desk-card vize-conf"><h3>Eminim / Kararsızım / Attım</h3>
         <ul class="game-stats">
           <li><b>${cal.s[1]}/${cal.s[0]}</b> eminim dediğin doğru (${pc(cal.s[1], cal.s[0])})</li>
-          <li><b>${cal.g[1]}/${cal.g[0]}</b> tahminin tuttu (${pc(cal.g[1], cal.g[0])})</li>
+          <li><b>${cal.u[1]}/${cal.u[0]}</b> kararsız olduğun doğru (${pc(cal.u[1], cal.u[0])})</li>
+          <li><b>${cal.g[1]}/${cal.g[0]}</b> attığın tuttu (${pc(cal.g[1], cal.g[0])})</li>
         </ul>
-        <p>${cal.g[0] ? `Tahminlerin nete <b>${gNet >= 0 ? "+" : ""}${gNet.toFixed(2).replace(".", ",")}</b> kattı. ${gNet > 0 ? "Şıkları eleyerek tahmin etmek işine yarıyor; emin olmadığın soruyu boş bırakmak zorunda değilsin." : gNet < 0 ? "Tahminler puan kaybettirdi: hiçbir şıkkı eleyemediğin soruyu boş bırakmak daha iyi olabilir." : "Tahminler puanı değiştirmedi."} ` : ""}${cal.s[2] ? `Emin olup yanlış yaptığın <b>${cal.s[2]}</b> soru, yanlış bildiğin konulardır; <a href="#/hatalar">Hatalarım</a>'da öne çıkar.` : cal.s[0] ? "Emin olduğun soruların hepsi doğru." : ""}</p>
+        <p>${cal.g[0] ? `Attıkların nete <b>${gNet >= 0 ? "+" : ""}${gNet.toFixed(2).replace(".", ",")}</b> kattı. ${gNet > 0 ? "Şıkları eleyerek işaretlemek işine yarıyor; emin olmadığın soruyu boş bırakmak zorunda değilsin." : gNet < 0 ? "Attıkların puan kaybettirdi: hiçbir şıkkı eleyemediğin soruyu boş bırakmak daha iyi olabilir." : "Attıkların puanı değiştirmedi."} ` : ""}${cal.s[2] ? `Emin olup yanlış yaptığın <b>${cal.s[2]}</b> soru, yanlış bildiğin konulardır; <a href="#/hatalar">Hatalarım</a>'da öne çıkar.` : cal.s[0] ? "Emin olduğun soruların hepsi doğru." : ""}</p>
       </section>` : "";
     return `<h2>Ders ders</h2>
       <div class="table-wrap"><table class="transcript unit-table"><thead><tr><th>Ders</th><th>D</th><th>Y</th><th>B</th><th>Net</th><th>Puan</th><th>${scope === "final" ? "Sonuç" : "Geçmek için final"}</th></tr></thead><tbody>${rows}</tbody></table></div>
@@ -4020,6 +4108,55 @@
         ? `<p class="muted small">Soruların <b>${freqN}/${ids.length}</b> tanesi çıkmış sınavlarda birden çok yıl tekrar eden konulardan seçildi.</p>`
         : `<p class="muted small">Bu havuzda çıkmış sınavlarda birden çok yıl tekrar eden soru az olduğu için bu denemede ağırlık devreye girmedi.</p>`) : ""}
       ${confHtml2}`;
+  }
+
+  // ---- #/altin: altın sınav ----------------------------------------------------------------------
+  // Liste scripts/exam_forecast.py golden'dan gelir (data/forecasts/golden.json → forecast.golden): sınanan kural ile
+  // yayımlanan liste aynı kalsın diye burada yeniden hesaplanmaz. Bankada olmayan kimlik atlanır.
+  const GOLDEN = (U.forecast || {}).golden || {};
+  const goldenCourses = () => COURSES.filter((c) => GOLDEN[c.slug]);
+  const goldenIds = (slug) => { const bank = questionBank(); return GOLDEN[slug].q.map(([id]) => id).filter((id) => bank.has(id)); };
+  const yearSpan = (g) => { const f = g.years[0], l = +g.years[g.years.length - 1] + 1; return `${f}-${l}`; };
+  function viewGolden(query) {
+    const list = goldenCourses();
+    const head = `<p class="crumbs"><a href="#/sinavlar">Sınavlar</a> / Altın Sınav</p><p class="eyebrow">En çok tekrar edenler</p><h1>Altın Sınav</h1>`;
+    if (!list.length) return `${head}<p class="muted">Altın Sınav listesi henüz hazır değil.</p>`;
+    const c = bySlug[query.ders] && GOLDEN[query.ders] ? bySlug[query.ders] : list[0];
+    const g = GOLDEN[c.slug], n = goldenIds(c.slug).length;
+    const comma = (x) => String(x).replace(".", ",");
+    return `${head}
+      <p class="lead muted">Geçmiş finallerde ve yaz okulu sınavlarında yıllar içinde en çok tekrar eden soru ve cevaplardan, üniteler dengelenerek seçilmiş ${n || GOLDEN[c.slug].q.length} soru.</p>
+      <div class="chip-row filter-row">${list.map((x) => chipLink(`#/altin?ders=${x.slug}`, x.slug === c.slug, esc(x.subject))).join("")}</div>
+      <div id="gold-intro" class="desk-card">
+        <h2 style="margin-top:0">${esc(c.subject)}</h2>
+        <p>${yearSpan(g)} arası <b>${g.years.length} yılın</b> ${g.sessions} sınav kitapçığından süzüldü.</p>
+        <p><b>Bu liste işe yarıyor mu?</b> Aynı yöntemi, her sınav yılını gizleyip yalnız önceki yıllara bakarak denedik. ${esc(g.last.year)}-${+g.last.year + 1} sınavlarındaki ${g.last.questions} farklı sorudan <b>${g.last.hit}</b> tanesi listedeki bir soruyla ya da cevapla aynıydı; rastgele 20 soru ortalama ${comma(g.last.random)} tane tuttururdu. Denenen bütün yıllarda toplam: bu yöntem <b>${g.hit}</b>, rastgele ${comma(g.random)}.</p>
+        <p class="muted small">Bunlar geçmişte en çok tekrar edenlerdir, sınavda çıkacak sorular değildir. Sınavın büyük kısmı bu listenin dışından gelir; listeyi konu çalışmasının yerine değil, başlangıç ya da son kontrol olarak kullan.</p>
+        ${n ? `<div class="btn-row"><button class="btn" type="button" id="gold-go">Altın Sınavı başlat</button></div><p class="muted small">${n} soru, ${Math.round(n * MOCK_MIN_PER_Q)} dakika. 4 yanlış 1 doğruyu götürür. Sorular her seferinde aynıdır; bir hafta sonra yeniden çözüp farkı görebilirsin.</p>` : `<p class="muted">Soru arşivi yüklenemedi. İnternete bağlanınca sayfayı yenile.</p>`}
+      </div>
+      <div id="gold-root"></div>`;
+  }
+  function goldenResultHtml(slug, ids, answers) {
+    const g = GOLDEN[slug], info = new Map(g.q.map(([id, y, k]) => [id, [y, k]]));
+    const asked = ids.reduce((a, id) => a + info.get(id)[1], 0);
+    const multi = ids.filter((id) => info.get(id)[0] > 1).length;
+    const missed = ids.filter((id, i) => answers[i].ok !== true && info.get(id)[0] > 1).length;
+    return `<section class="desk-card"><h2 style="margin-top:0">Bu ${ids.length} soru neyi temsil ediyor?</h2>
+      <p>${yearSpan(g)} arası <b>${g.years.length} yılın</b> sınavlarında bu sorular kitapçıklarda toplam <b>${asked}</b> kez yer aldı; ${multi} tanesi birden çok yılda aynen soruldu.${missed ? ` Birden çok yılda sorulanlardan <b>${missed}</b> tanesini kaçırdın: önce onlara dön.` : ""}</p></section>`;
+  }
+  function bindGolden(query) {
+    const go = document.getElementById("gold-go");
+    if (!go) return;
+    go.onclick = () => {
+      const slug = GOLDEN[query.ders] && bySlug[query.ders] ? query.ders : goldenCourses()[0].slug;
+      document.getElementById("gold-intro").hidden = true;
+      const root = document.getElementById("gold-root");
+      runMock(root, goldenIds(slug), {
+        mode: "deneme", kind: "altin", title: "Altın Sınav", courses: [slug], conf: !study.confOff,
+        extraResult: (ids, answers) => goldenResultHtml(slug, ids, answers),
+      });
+      root.scrollIntoView({ block: "start" });
+    };
   }
 
   // ---- #/meydan: arkadaşına meydan oku ---------------------------------------------------------
@@ -4769,16 +4906,17 @@
   }
   const accClass = (p) => (p >= 0.8 ? "a4" : p >= 0.65 ? "a3" : p >= 0.5 ? "a2" : "a1");
 
-  // "Emin misin?" isabeti: eminim / tahmin cevaplarının doğruluğu ve hâlâ açık "yanlış bildiklerin".
+  // "Emin misin?" isabeti: eminim / kararsızım / attım cevaplarının doğruluğu ve hâlâ açık "yanlış bildiklerin".
   function calibHtml(cards) {
     const cal = study.calib || {};
-    const [sn, sk] = cal.s || [0, 0], [gn, gk] = cal.g || [0, 0];
-    if (!sn && !gn) return study.confOff ? "" : `<h2>Emin misin?</h2><p class="muted">Soruyu kontrol etmeden önce "Eminim" ya da "Tahmin" seçersen burada neyi bildiğini sandığını ve gerçekte bildiğini karşılaştırırız.</p>`;
+    const [sn, sk] = cal.s || [0, 0], [un, uk] = cal.u || [0, 0], [gn, gk] = cal.g || [0, 0];
+    if (!sn && !un && !gn) return study.confOff ? "" : `<h2>Emin misin?</h2><p class="muted">Soruyu kontrol etmeden önce "Eminim", "Kararsızım" ya da "Attım" seçersen burada neyi bildiğini sandığını ve gerçekte bildiğini karşılaştırırız.</p>`;
     const sure = cards.filter(([, c]) => c.ok === false && c.cf === 1).length;
     return `<h2>Emin misin?</h2>
       <div class="kpi-grid">
         <div class="desk-card kpi"><span class="desk-k">"Eminim" dediklerin</span><b>${sn ? pct(sk / sn) : "-"}</b><span class="muted small">${sn} cevabın ${sk} tanesi doğru</span></div>
-        <div class="desk-card kpi"><span class="desk-k">"Tahmin" dediklerin</span><b>${gn ? pct(gk / gn) : "-"}</b><span class="muted small">${gn} cevabın ${gk} tanesi doğru</span></div>
+        <div class="desk-card kpi"><span class="desk-k">"Kararsızım" dediklerin</span><b>${un ? pct(uk / un) : "-"}</b><span class="muted small">${un} cevabın ${uk} tanesi doğru</span></div>
+        <div class="desk-card kpi"><span class="desk-k">"Attım" dediklerin</span><b>${gn ? pct(gk / gn) : "-"}</b><span class="muted small">${gn} cevabın ${gk} tanesi doğru</span></div>
         <a class="desk-card kpi" href="#/hatalar"><span class="desk-k">Yanlış bildiklerin</span><b>${sure}</b><span class="muted small">emin olup yanlış yaptığın, henüz düzeltilmemiş soru</span></a>
       </div>
       <p class="muted small">${sn >= 10 && sk / sn < 0.8 ? "Emin olduğun cevapların beşte birinden fazlası yanlış: bazı konuları bildiğini sanıyorsun. Hatalarım'daki \"Emin olduğun hata\" sorularına öncelik ver." : "Emin olup yanılmak en verimli öğrenme anlarından biridir: doğrusunu okuyunca kalıcı düzelir."}</p>`;
@@ -4814,7 +4952,7 @@
     const rows = CGX().k.filter((k) => bySlug[k.s] && (!slug || k.s === slug) && inScope(k)).map((k) => ({ k, st: conceptStats(k) }));
     const head = `<p class="crumbs"><a href="#/calisma">Çalışma masan</a> / Zayıf kavramlar</p>
       <p class="eyebrow">Zayıf kavram haritası</p><h1>Hangi kavramda zayıfsın?</h1>
-      <p class="lead muted">Her bölüm kavramı, onu soran quiz ve çıkmış sınav sorularına bağlı. Bu soruların sonuçları, Eminim/Tahmin işaretlerin ve kavram kartlarındaki unutmaların birleşip kavram başına bir zayıflık puanı oluşturur. ${plan && !all ? `${plan.scope === "vize" ? "Vize" : "Final"} planının kapsamı gösteriliyor. <a href="#/zayif?tum=1${slug ? `&ders=${slug}` : ""}">Tüm bölümleri göster</a>.` : plan ? `<a href="#/zayif${slug ? `?ders=${slug}` : ""}">Yalnızca plan kapsamı</a>.` : ""}</p>`;
+      <p class="lead muted">Her bölüm kavramı, onu soran quiz ve çıkmış sınav sorularına bağlı. Bu soruların sonuçları, Eminim/Kararsızım/Attım işaretlerin ve kavram kartlarındaki unutmaların birleşip kavram başına bir zayıflık puanı oluşturur. ${plan && !all ? `${plan.scope === "vize" ? "Vize" : "Final"} planının kapsamı gösteriliyor. <a href="#/zayif?tum=1${slug ? `&ders=${slug}` : ""}">Tüm bölümleri göster</a>.` : plan ? `<a href="#/zayif${slug ? `?ders=${slug}` : ""}">Yalnızca plan kapsamı</a>.` : ""}</p>`;
     if (!CGX().k.length) return `${head}<p class="muted">Kavram haritası yüklenemedi. İnternete bağlanınca sayfayı yenile.</p>`;
     const counts = {};
     rows.forEach((r) => (counts[r.k.s] = (counts[r.k.s] || 0) + 1));
@@ -7877,7 +8015,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     // "Emin misin?" sayaçları büyük olan, girilen notlar bu cihazda yoksa yedekten gelir.
     if (b.calib && typeof b.calib === "object") {
       const cal = study.calib || (study.calib = {});
-      for (const k of ["s", "g"]) if (Array.isArray(b.calib[k]) && (!cal[k] || b.calib[k][0] > cal[k][0])) cal[k] = b.calib[k].slice(0, 2);
+      for (const k of ["s", "u", "g"]) if (Array.isArray(b.calib[k]) && (!cal[k] || b.calib[k][0] > cal[k][0])) cal[k] = b.calib[k].slice(0, 2);
     }
     if (b.grades && typeof b.grades === "object") study.grades = Object.assign({}, b.grades, study.grades || {});
     // Vize karnesi: her sınavda ve derste en son değiştirilen kayıt kalır.
@@ -10521,6 +10659,112 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     }
   }
 
+  // ---- #/ters: ters sınav -----------------------------------------------------------------------
+  // Doğru cevap verilir, dört soru kökünden hangisine ait olduğu bulunur. Yalnız tek eşleşmesi savunulabilen sorular
+  // girer: olumsuz kökler ("değildir", "yanlıştır"), öncüllü ve görselli sorular, konu söylemeyen cevaplar elenir.
+  // Çeldirici kök, cevabı kendi yanlış şıklarında taşıyorsa kesin yanlıştır ve önce o seçilir; birden çok doğrusu
+  // olabilen kök ("…biridir", "hangi cümlede…", "…örnektir") ancak bu kanıtla çeldirici olur. Farklı bir beceri olduğu için soru kartlarını değiştirmez.
+  const REV_N = 10, REV_OPTS = 4;
+  const REV_SKIP = /degil|yanlis|haric|disinda|yoktur|dogru|yukarida|oncul|[a-z]{2,}m[ae]z|m[ae]mis/;
+  const REV_LOOSE = /\bbiri(dir|sidir|ni|nde)?\b|hangi(si|leri)nde\b|ornek|cumle|sozcuk/;
+  const revCache = {};
+  function revPool(slug) {
+    const bank = questionBank();
+    const c = revCache[slug];
+    if (c && c.bank === bank) return c.list;
+    const seen = new Set(), list = [];
+    for (const [id, x] of bank) {
+      if (x.slug !== slug || x.q.type !== "multiple_choice" || id.startsWith("z")) continue;
+      const stem = String(x.q.question || x.q.stem || "").replace(/\s+/g, " ").trim();
+      const s = norm(stem), ansText = correctText(x.q).trim(), ans = norm(ansText);
+      if (stem.length < 40 || stem.length > 220 || REV_SKIP.test(s) || /\bI{1,3}\b|\bIV\b|!\[/.test(stem)) continue;
+      if (x.q.image || (x.q.stemParts || []).some((p) => p && (p.image || p.src)) || /<img/i.test(stemHtml(x.q))) continue;
+      if (vagueAnswer(ans) || s.includes(ans) || seen.has(s.slice(0, 90))) continue;
+      seen.add(s.slice(0, 90));
+      list.push({ id, unit: x.unit, stem, ansText, ans, href: x.href, loose: REV_LOOSE.test(s),
+        wrong: new Set((x.q.answerOptions || []).filter((o) => !o.isCorrect).map((o) => norm(o.text))) });
+    }
+    revCache[slug] = { bank, list };
+    return list;
+  }
+  const revAlike = (a, b) => a === b || a.includes(b) || b.includes(a) || (a.split(" ")[0].length > 4 && a.split(" ")[0] === b.split(" ")[0]);
+  function revOptions(list, t) {
+    const ok = list.filter((x) => x.id !== t.id && !revAlike(x.ans, t.ans) && (!x.loose || x.wrong.has(t.ans)));
+    // Aynı ünite ve benzer uzunlukta cevap (kavram-kavram, cümle-cümle) ayırt etmeyi zorlaştırır.
+    const long = (a) => a.split(" ").length > 4;
+    const rank = (x) => (x.wrong.has(t.ans) ? 4 : 0) + (x.unit === t.unit ? 2 : 0) + (long(x.ans) === long(t.ans) ? 1 : 0);
+    const used = new Set(), out = [];
+    for (const x of shuffle(ok).sort((a, b) => rank(b) - rank(a))) {
+      if (used.has(x.ans)) continue;
+      used.add(x.ans);
+      out.push(x);
+      if (out.length === REV_OPTS - 1) break;
+    }
+    return out.length === REV_OPTS - 1 ? shuffle([t].concat(out)) : null;
+  }
+  const revCourses = () => COURSES.filter((c) => revPool(c.slug).length >= REV_N);
+  function viewReverse(query) {
+    const list = revCourses();
+    const head = `<p class="crumbs"><a href="#/sinavlar">Sınavlar</a> / Ters Sınav</p><p class="eyebrow">Ters köşe</p><h1>Ters Sınav</h1>`;
+    if (!list.length) return `${head}<p class="muted">Soru arşivi yüklenemedi. İnternete bağlanınca sayfayı yenile.</p>`;
+    const c = list.find((x) => x.slug === query.ders) || list[0];
+    return `${head}
+      <p class="lead muted">Cevap ortada, soru kayıp. ${REV_N} turda, verilen cevabın dört sorudan hangisine ait olduğunu bul. Yanılırsan seçtiğin sorunun gerçek cevabını da görürsün.</p>
+      <div class="chip-row filter-row">${list.map((x) => chipLink(`#/ters?ders=${x.slug}`, x.slug === c.slug, esc(x.subject))).join("")}</div>
+      <div id="rev-root" data-course="${esc(c.slug)}"></div>`;
+  }
+  function bindReverse() {
+    const root = document.getElementById("rev-root");
+    if (root) runReverse(root);
+  }
+  function runReverse(root) {
+    const list = revPool(root.dataset.course);
+    const rounds = [];
+    for (const t of shuffle(list.slice())) {
+      const opts = revOptions(list, t);
+      if (opts) rounds.push({ t, opts });
+      if (rounds.length === REV_N) break;
+    }
+    const missed = [];
+    let i = 0, ok = 0;
+    const ask = () => {
+      if (i >= rounds.length) return finish();
+      const { t, opts } = rounds[i];
+      root.innerHTML = `<div class="hud session-hud"><div class="hud-item"><span class="hud-k">Tur</span><span class="hud-v">${i + 1}/${rounds.length}</span></div>
+          <div class="hud-item"><span class="hud-k">Doğru</span><span class="hud-v">${ok}</span></div>
+          <div class="hud-bar" aria-hidden="true"><i style="width:${(i / rounds.length) * 100}%"></i></div></div>
+        <div class="q rev-card"><p class="rev-k">Cevap</p><p class="rev-ans">${txt(t.ansText)}</p>
+          <p class="rev-k" id="rev-ask">Bu cevap hangi sorunun?</p>
+          <div class="rev-opts" role="group" aria-labelledby="rev-ask">${opts.map((x, j) => `<button class="rev-opt" type="button" data-j="${j}"><b>${j + 1}</b><span>${txt(x.stem)}</span></button>`).join("")}</div>
+          <p class="hf-fb" role="status"></p>
+          <div class="btn-row" hidden data-rev-row><button class="btn" type="button" data-rev-next>${i + 1 < rounds.length ? "Sonraki" : "Sonucu gör"}</button><a class="btn ghost" href="${esc(t.href)}">Çözüme bak</a></div></div>`;
+      typeset(root);
+      const btns = [...root.querySelectorAll(".rev-opt")];
+      btns.forEach((b) => (b.onclick = () => {
+        const x = opts[+b.dataset.j], good = x === t;
+        btns.forEach((y) => { y.disabled = true; if (opts[+y.dataset.j] === t) y.classList.add("correct"); });
+        if (good) ok++;
+        else { b.classList.add("wrong"); missed.push({ t, x }); }
+        root.querySelector(".hf-fb").innerHTML = good ? "<b>Doğru.</b>" : `<b>Bu değil.</b> Seçtiğin sorunun cevabı: <b>${txt(x.ansText)}</b>`;
+        root.querySelector("[data-rev-row]").hidden = false;
+        root.querySelector("[data-rev-next]").onclick = () => { i++; ask(); };
+        root.querySelector("[data-rev-next]").focus();
+      }));
+    };
+    const finish = () => {
+      const key = dayKey(Date.now()), wasActive = isActive(key), day = dayRec(key);
+      day.game = (day.game || 0) + 1;
+      saveStudy();
+      afterActivity(wasActive, key);
+      root.innerHTML = `<div class="result ${ok / rounds.length >= 0.6 ? "pass" : "fail"} game-result"><p class="eyebrow">Ters Sınav bitti</p><h2>${ok}/${rounds.length} doğru</h2>
+          <div class="btn-row"><button class="btn ghost on-dark" type="button" data-rev-again>Yeni tur</button><a class="btn ghost on-dark" href="#/sinavlar">Sınavlar</a></div></div>
+        ${missed.length ? `<h2>Karıştırdıkların</h2><ul class="rev-missed">${missed.map(({ t, x }) => `<li><p><b>${txt(t.ansText)}</b>: <a href="${esc(t.href)}">${txt(t.stem)}</a></p><p class="muted"><b>${txt(x.ansText)}</b>: <a href="${esc(x.href)}">${txt(x.stem)}</a></p></li>`).join("")}</ul>` : ""}`;
+      typeset(root);
+      root.querySelector("[data-rev-again]").onclick = () => runReverse(root);
+    };
+    ask();
+  }
+
   // ---- yönlendirici ---------------------------------------------------------------
   function parseLoc() {
     // "##/..." biçimindeki eski kalıcı linkler de açılsın diye baştaki tüm # işaretleri atılır.
@@ -10563,7 +10807,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     else if (parts[0] === "okuma") need.add("okuma");
     else if (parts[0] === "oyunlar") { need.add("interactive"); if (parts[1]) needExamData(); }
     else if (parts[0] === "transcript" || parts[0] === "certificate" || parts[0] === "calisma") { /* data.js yeterli */ }
-    else if (["tekrar", "hatalar", "karisik", "analiz", "plan", "puan", "meydan", "deneme", "karne"].includes(parts[0])) {
+    else if (["tekrar", "hatalar", "karisik", "analiz", "plan", "puan", "meydan", "deneme", "karne", "altin", "bahis", "ters"].includes(parts[0])) {
       needExamData();
       // Hatalarım her hatayı ilgili çizgi roman paneline bağlar (czPanelFor).
       // Şerit soruları da soru bankasında: tekrar ve hata listesi cizgi paketini ister.
@@ -10611,6 +10855,9 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     else if (parts[0] === "puan") { html = viewGrades(); bind = bindGrades; }
     else if (parts[0] === "karne") { html = viewKarne(); bind = bindKarne; }
     else if (parts[0] === "deneme") { html = viewVize(); bind = bindVize; }
+    else if (parts[0] === "altin") { html = viewGolden(query); bind = () => bindGolden(query); }
+    else if (parts[0] === "bahis") { html = viewStakes(query); bind = () => bindStakes(query); }
+    else if (parts[0] === "ters") { html = viewReverse(query); bind = bindReverse; }
     else if (parts[0] === "meydan") { html = viewChallenge(query); bind = bindChallenge; }
     else if (parts[0] === "eklenti") html = viewExtension();
     else if (parts[0] === "kaynaklar") html = viewSources();
@@ -10673,7 +10920,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       document.querySelectorAll(".nav a").forEach((a) => {
         const href = a.getAttribute("href");
         const key = parts[0] || "";
-        const on = href === "#/" + key || (href === "#/calisma" && ["tekrar", "hatalar", "analiz", "plan", "kavram", "notlarim", "harfler"].includes(key)) || (href === "#/sinavlar" && ["karisik", "sikcikan", "puan", "meydan", "deneme", "karne"].includes(key));
+        const on = href === "#/" + key || (href === "#/calisma" && ["tekrar", "hatalar", "analiz", "plan", "kavram", "notlarim", "harfler"].includes(key)) || (href === "#/sinavlar" && ["karisik", "sikcikan", "puan", "meydan", "deneme", "karne", "altin", "bahis", "ters"].includes(key));
         a.classList.toggle("active", on);
         if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
       });
