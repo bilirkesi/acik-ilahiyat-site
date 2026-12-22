@@ -157,6 +157,7 @@
         row.querySelector("[data-cz-trs]").textContent = czTrapStatus(id);
       }));
   }
+  const czBalsHtml = (p, fmt) => `<div class="cz-bals">${p.balon.map((b) => `<p class="cz-bal cz-${/^defne/i.test(b.kim) ? "defne" : "nuri"}"><b>${esc(b.kim)}:</b> ${fmt(b.metin)}</p>`).join("")}</div>`;
   function viewCizgi(c, n) {
     const { d, u, us } = cizgiUnit(c, n);
     const crumbs = `<p class="crumbs"><a href="#/">Katalog</a> / <a href="#/course/${c.slug}">${esc(c.subject)}</a> / `;
@@ -173,12 +174,11 @@
         <p><a class="btn ghost" href="#/sontur?ders=${c.slug}">Son Tur: kurallar, tuzaklar ve özetler bir arada</a></p>`;
     }
     const st = study.cizgi || {};
-    const who = (k) => (/^defne/i.test(k) ? "defne" : "nuri");
     // İki renkli su: özet tablosunun fâ'il (a) ve mef'ûl (b) sütunlarındaki kelimeler balon ve kancalarda renklenir.
     const hl = czHighlighter(u);
     const strips = u.seritler.map((s) => {
       const panels = s.paneller.map((p, i) => `<figure class="cz-panel" id="s${s.id}p${i + 1}">
-          <div class="cz-bals">${p.balon.map((b) => `<p class="cz-bal cz-${who(b.kim)}"><b>${esc(b.kim)}:</b> ${hl(b.metin)}</p>`).join("")}</div>
+          ${czBalsHtml(p, hl)}
           <img src="${esc(p.gorsel)}" alt="${esc(p.sahne)}" width="768" height="1029" loading="lazy" decoding="async">
           <figcaption><span class="cz-no">${i + 1}</span> <b>Hafıza kancası:</b> ${hl(p.kanca)} <span class="muted small">Kitap s. ${esc(p.sayfa)}</span>
             ${(p.cikmis || []).map((x) => `<span class="cz-exam"><b>Sınavda çıktı</b> ${esc(x.sinav)}: ${esc(x.konu)} <span class="muted">(kitap s. ${esc(x.sayfa)})</span></span>`).join("")}</figcaption>
@@ -216,7 +216,7 @@
       <p class="muted small">${d.karakterler.map((k) => `<b>${esc(k.ad)}</b>: ${esc(k.tanim)}`).join(" ")} ${esc(d.not)}</p>
       <nav class="chip-row filter-row" aria-label="Şeritler">${u.seritler.map((s) => `<a class="chip" href="#s${s.id}" data-cz-jump="s${s.id}">Şerit ${s.id}</a>`).join("")}${u.ozet ? `<a class="chip" href="#cz-ozet" data-cz-jump="cz-ozet">Tek Bakışta</a>` : ""}</nav>
       <p class="muted small" data-cz-score>Şerit sonu soruları: ${solved}/${total} doğru.</p>
-      <div class="btn-row"><button type="button" class="btn ghost small" data-cz-hide aria-pressed="${study.czHide ? "true" : "false"}">${study.czHide ? "Balonları göster" : "Balonları gizle"}</button>${u.seritler.some((s) => s.ses) ? `<button type="button" class="btn ghost small" data-cz-all>Üniteyi baştan dinle</button>` : ""}</div>
+      <div class="btn-row"><button type="button" class="btn ghost small" data-cz-hide aria-pressed="${study.czHide ? "true" : "false"}">${study.czHide ? "Balonları göster" : "Balonları gizle"}</button>${u.seritler.some((s) => s.ses) ? `<button type="button" class="btn ghost small" data-cz-all>Üniteyi baştan dinle</button>` : ""}<a class="btn ghost small" href="#/tur?ders=${c.slug}&unite=${u.unite}">Hafıza Evi Turu</a></div>
       <p class="muted small">Balonlar gizliyken önce konuşmayı kendin söyle, sonra balona dokunup kontrol et.</p>
       <section class="desk-card cz-game">
         <h2>Hangi kanca?</h2>

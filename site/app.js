@@ -1542,6 +1542,8 @@
         <a class="exam-card" href="#/otopsi"><span class="exam-badge">Bir sorudan çok bilgi</span><h3>Şık Otopsisi</h3><p>Soruyu çöz, sonra yanlış şıkların hangi soruların cevabı olduğunu bul. Şıklar aynı kalır, soru değişir.</p></a>
         <a class="exam-card" href="#/ikizler"><span class="exam-badge">Karışanlar</span><h3>İkizler Ringi</h3><p>Sınavda birbirinin çeldiricisi olmuş iki kavram karşı karşıya: soru hangisini anlatıyor?</p></a>
         <a class="exam-card" href="#/tarih"><span class="exam-badge">Hafıza</span><h3>Tarih Kancası</h3><p>Atatürk İlkeleri olayları karışık gelir, sıraya dizersin. Sonra her tarihi çizgi roman sahnesine ya da kendi kancana bağlarsın.</p></a>
+        ${COURSES.some((c) => (c.cizgi || []).length) ? `<a class="exam-card" href="#/tur"><span class="exam-badge">Hafıza</span><h3>Hafıza Evi Turu</h3><p>Çizgi romanın odalarını yazısız gez. Her durakta ne olduğunu hatırla, panel sonra açılsın.</p></a>` : ""}
+        <a class="exam-card" href="#/silinen"><span class="exam-badge">Hafıza</span><h3>Silinen Sayfa</h3><p>Bölüm özeti her okuyuşta biraz daha silinir. Beşinci turda yalnız başlıklar kalır, metni sen yazarsın.</p></a>
         <a class="exam-card" href="#/karisik?mod=deneme"><span class="exam-badge">AÖF formatı</span><h3>Deneme sınavı</h3><p>Seçtiğin derslerden 20 soru, 30 dakika. Sonunda net ve puan; 4 yanlış 1 doğruyu götürür.</p></a>
         <a class="exam-card" href="#/karisik?mod=alistirma"><span class="exam-badge">Karışık</span><h3>Karışık test</h3><p>Ders, kaynak ve ünite seçerek kendi testini oluştur; yanlışlarından ya da hiç çözmediklerinden.</p></a>
         <a class="exam-card" href="#/analiz"><span class="exam-badge">Analiz</span><h3>Gelişim paneli</h3><p>Ünite ünite doğruluk, en zayıf 10 konu ve deneme puanlarının gelişimi.</p></a>
@@ -9354,6 +9356,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
         row.querySelector("[data-cz-trs]").textContent = czTrapStatus(id);
       }));
   }
+  const czBalsHtml = (p, fmt) => `<div class="cz-bals">${p.balon.map((b) => `<p class="cz-bal cz-${/^defne/i.test(b.kim) ? "defne" : "nuri"}"><b>${esc(b.kim)}:</b> ${fmt(b.metin)}</p>`).join("")}</div>`;
   function viewCizgi(c, n) {
     const { d, u, us } = cizgiUnit(c, n);
     const crumbs = `<p class="crumbs"><a href="#/">Katalog</a> / <a href="#/course/${c.slug}">${esc(c.subject)}</a> / `;
@@ -9370,12 +9373,11 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
         <p><a class="btn ghost" href="#/sontur?ders=${c.slug}">Son Tur: kurallar, tuzaklar ve özetler bir arada</a></p>`;
     }
     const st = study.cizgi || {};
-    const who = (k) => (/^defne/i.test(k) ? "defne" : "nuri");
     // İki renkli su: özet tablosunun fâ'il (a) ve mef'ûl (b) sütunlarındaki kelimeler balon ve kancalarda renklenir.
     const hl = czHighlighter(u);
     const strips = u.seritler.map((s) => {
       const panels = s.paneller.map((p, i) => `<figure class="cz-panel" id="s${s.id}p${i + 1}">
-          <div class="cz-bals">${p.balon.map((b) => `<p class="cz-bal cz-${who(b.kim)}"><b>${esc(b.kim)}:</b> ${hl(b.metin)}</p>`).join("")}</div>
+          ${czBalsHtml(p, hl)}
           <img src="${esc(p.gorsel)}" alt="${esc(p.sahne)}" width="768" height="1029" loading="lazy" decoding="async">
           <figcaption><span class="cz-no">${i + 1}</span> <b>Hafıza kancası:</b> ${hl(p.kanca)} <span class="muted small">Kitap s. ${esc(p.sayfa)}</span>
             ${(p.cikmis || []).map((x) => `<span class="cz-exam"><b>Sınavda çıktı</b> ${esc(x.sinav)}: ${esc(x.konu)} <span class="muted">(kitap s. ${esc(x.sayfa)})</span></span>`).join("")}</figcaption>
@@ -9413,7 +9415,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       <p class="muted small">${d.karakterler.map((k) => `<b>${esc(k.ad)}</b>: ${esc(k.tanim)}`).join(" ")} ${esc(d.not)}</p>
       <nav class="chip-row filter-row" aria-label="Şeritler">${u.seritler.map((s) => `<a class="chip" href="#s${s.id}" data-cz-jump="s${s.id}">Şerit ${s.id}</a>`).join("")}${u.ozet ? `<a class="chip" href="#cz-ozet" data-cz-jump="cz-ozet">Tek Bakışta</a>` : ""}</nav>
       <p class="muted small" data-cz-score>Şerit sonu soruları: ${solved}/${total} doğru.</p>
-      <div class="btn-row"><button type="button" class="btn ghost small" data-cz-hide aria-pressed="${study.czHide ? "true" : "false"}">${study.czHide ? "Balonları göster" : "Balonları gizle"}</button>${u.seritler.some((s) => s.ses) ? `<button type="button" class="btn ghost small" data-cz-all>Üniteyi baştan dinle</button>` : ""}</div>
+      <div class="btn-row"><button type="button" class="btn ghost small" data-cz-hide aria-pressed="${study.czHide ? "true" : "false"}">${study.czHide ? "Balonları göster" : "Balonları gizle"}</button>${u.seritler.some((s) => s.ses) ? `<button type="button" class="btn ghost small" data-cz-all>Üniteyi baştan dinle</button>` : ""}<a class="btn ghost small" href="#/tur?ders=${c.slug}&unite=${u.unite}">Hafıza Evi Turu</a></div>
       <p class="muted small">Balonlar gizliyken önce konuşmayı kendin söyle, sonra balona dokunup kontrol et.</p>
       <section class="desk-card cz-game">
         <h2>Hangi kanca?</h2>
@@ -10220,7 +10222,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
 
   function gameStripHtml(c, n) {
     if (gamePool(c, n).length < 3) return "";
-    return `<div class="g-strip" data-noprint><span>Bu ünitenin kavramlarıyla oyna:</span>${Object.keys(GAME_KINDS).map((k) => `<a class="btn ghost sm-mini" href="#/oyunlar/${c.slug}/${n}/${k}">${GAME_KINDS[k].name}</a>`).join("")}</div>`;
+    return `<div class="g-strip" data-noprint><span>Bu ünitenin kavramlarıyla oyna:</span>${Object.keys(GAME_KINDS).map((k) => `<a class="btn ghost sm-mini" href="#/oyunlar/${c.slug}/${n}/${k}">${GAME_KINDS[k].name}</a>`).join("")}<a class="btn ghost sm-mini" href="#/silinen?ders=${c.slug}&unite=${n}">Silinen Sayfa</a></div>`;
   }
 
   function gameShell(c, u, kind, body) {
@@ -11133,6 +11135,146 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     };
   }
 
+  // ---- #/tur: hafıza evi turu ----------------------------------------------------------------------
+  // Çizgi romanın odaları (şerit) sırayla gezilir: panel yazısız gelir, balon ve kanca hatırladıktan sonra açılır.
+  function tourStops(u, room) {
+    return u.seritler.filter((s) => !room || +s.id === room).flatMap((s) => s.paneller.map((p, i) => ({ s, p, i, at: `s${s.id}p${i + 1}` })));
+  }
+  const roomName = (s) => s.baslik.split(":")[0];
+  function tourPick(query) {
+    const list = COURSES.filter((c) => ((CIZGI()[c.slug] || {}).uniteler || []).length);
+    const c = list.find((x) => x.slug === query.ders) || list[0];
+    if (!c) return { list };
+    const us = CIZGI()[c.slug].uniteler, u = us.find((x) => x.unite === +query.unite) || us[0];
+    const room = query.oda === "0" ? 0 : +(u.seritler.find((s) => +s.id === +query.oda) || u.seritler[0]).id;
+    return { list, c, us, u, room };
+  }
+  function viewTour(query) {
+    const { list, c, us, u, room } = tourPick(query);
+    const head = `<p class="crumbs"><a href="#/sinavlar">Sınavlar</a> / Hafıza Evi Turu</p><p class="eyebrow">Hafıza</p><h1>Hafıza Evi Turu</h1>`;
+    if (!c) return `${head}<p class="muted">Çizgi roman paketi yüklenemedi. İnternete bağlanınca sayfayı yenile.</p>`;
+    const at = (n, o) => `#/tur?ders=${c.slug}&unite=${n}&oda=${o}`;
+    return `${head}<p class="lead muted">Odaları sırayla gez. Her durakta sahne yazısız gelir: burada ne olduğunu ve neyi hatırlattığını söyle, sonra aç.</p>
+      <div class="chip-row filter-row">${list.map((x) => chipLink(`#/tur?ders=${x.slug}`, x === c, esc(x.subject))).join("")}</div>
+      <div class="chip-row filter-row">${us.map((x) => chipLink(at(x.unite, x.seritler[0].id), x === u, `Ünite ${x.unite}`)).join("")}</div>
+      <div class="chip-row filter-row">${u.seritler.map((s) => chipLink(at(u.unite, s.id), +s.id === room, `${s.id}. ${esc(roomName(s))}`)).join("")}${chipLink(at(u.unite, 0), !room, "Bütün ev")}</div>
+      <p class="muted small">Bu üniteyi henüz okumadıysan önce <a href="#/course/${c.slug}/cizgi/${u.unite}">çizgi romanını oku</a>.</p>
+      <div id="tur-root"></div>`;
+  }
+  function bindTour(query) {
+    const root = document.getElementById("tur-root");
+    if (!root) return;
+    const { c, us, u, room } = tourPick(query), hl = czHighlighter(u);
+    const href = (x) => `#/course/${c.slug}/cizgi/${u.unite}?p=${x.at}`;
+    const walk = (stops) => {
+      const missed = [];
+      let i = 0;
+      const stop = () => {
+        const x = stops[i], next = stops[i + 1];
+        root.innerHTML = `<div class="q"><p class="rev-k" id="tur-at" tabindex="-1">${esc(roomName(x.s))} · Durak ${i + 1}/${stops.length}</p>
+          <img class="cz-game-img" src="${esc(x.p.gorsel)}" alt="${esc(x.p.sahne)}" width="768" height="1029" decoding="async">
+          <div id="tur-open" aria-live="polite"><p><b>Burada ne oluyor, sana neyi hatırlatıyor?</b></p>
+          <div class="btn-row"><button class="btn" type="button" id="tur-show">Söyledim, aç</button></div></div></div>`;
+        if (next) new Image().src = next.p.gorsel;
+        root.querySelector("#tur-show").onclick = () => {
+          root.querySelector("#tur-open").innerHTML = `${czBalsHtml(x.p, hl)}<p class="hook"><b>Hafıza kancası:</b> ${hl(x.p.kanca)} <span class="muted small">Kitap s. ${esc(x.p.sayfa)}</span></p>
+            <div class="btn-row" role="group" aria-label="Hatırladın mı?"><button class="btn" type="button" data-ok="1">Hatırladım</button><button class="btn ghost" type="button" data-ok="0">Hatırlamadım</button></div>`;
+          root.querySelectorAll("[data-ok]").forEach((b) => (b.onclick = () => {
+            if (b.dataset.ok === "0") missed.push(x);
+            i++;
+            if (next) { stop(); root.querySelector("#tur-at").focus({ preventScroll: true }); root.scrollIntoView({ block: "start" }); } else finish();
+          }));
+          root.querySelector("[data-ok]").focus({ preventScroll: true });
+        };
+      };
+      const finish = () => {
+        countGame();
+        const ok = stops.length - missed.length, k = u.seritler.findIndex((s) => +s.id === room), after = room ? u.seritler[k + 1] : null;
+        root.innerHTML = `<div class="result ${ok / stops.length >= 0.6 ? "pass" : "fail"} game-result" tabindex="-1"><p class="eyebrow">Tur bitti</p><h2>${ok}/${stops.length} durak aklında</h2>
+            <div class="btn-row">${missed.length ? `<button class="btn ghost on-dark" type="button" id="tur-missed">Takıldıklarını yeniden gez</button>` : ""}${after ? `<a class="btn ghost on-dark" href="#/tur?ders=${c.slug}&unite=${u.unite}&oda=${after.id}">Sonraki oda: ${esc(roomName(after))}</a>` : ""}<button class="btn ghost on-dark" type="button" id="tur-again">Baştan gez</button></div></div>
+          ${missed.length ? `<h2>Takıldığın duraklar</h2><ul class="ok-list">${missed.map((x) => `<li><a href="${esc(href(x))}"><b>${esc(roomName(x.s))}, panel ${x.i + 1}</b><span>${esc(x.p.kanca)}</span></a></li>`).join("")}</ul>` : ""}`;
+        if (missed.length) root.querySelector("#tur-missed").onclick = () => walk(missed);
+        root.querySelector("#tur-again").onclick = () => walk(tourStops(u, room));
+        root.querySelector(".result").focus();
+      };
+      stop();
+    };
+    walk(tourStops(u, room));
+  }
+
+  // ---- #/silinen: silinen sayfa --------------------------------------------------------------------
+  // Metin bölüm panelinin "Ana çıkarımlar"ıdır. Her turda biraz daha silinir; silinen kelime sonraki turda da siliktir.
+  // Son turda yalnız başlıklar kalır, öğrenci metni yazar; yazdığı metin saklanmaz.
+  const ERASE_SHARE = [0, 0.25, 0.5, 0.75, 1];
+  const eraseText = (slug, n) => ((((INTERACTIVE()[slug] || {}).chapters || {})[String(n)] || {}).takeaways || []).filter((x) => x.t && x.d);
+  // [öndeki noktalama, kelime, sondaki noktalama]; noktalama yerinde kalır.
+  const eraseWords = (d) => String(d).split(/\s+/).filter(Boolean).map((w) => /^([^\p{L}\p{N}]*)(.*?)([^\p{L}\p{N}\p{M}]*)$/u.exec(w).slice(1));
+  // Silinme sırası: önce anlam taşıyan uzun kelimeler, en son "ve", "ile" gibi kısalar.
+  function eraseOrder(words) {
+    const ids = shuffle(words.map((w, i) => i).filter((i) => words[i][1]));
+    return ids.filter((i) => words[i][1].length > 3).concat(ids.filter((i) => words[i][1].length <= 3));
+  }
+  // Ekler farklı olabilir ("Ankara'da", "Ankara"): ilk 5 harf karşılaştırılır. Arap harfli kelimede norm() boş kalır.
+  const eraseStem = (w) => (norm(String(w).replace(/['’].*$/, "")) || String(w)).slice(0, 5);
+  const eraseKey = (w) => w.length > 3 || /[\d\u0600-\u06ff]/.test(w);
+  function eraseCheck(d, mine) {
+    const said = new Set(eraseWords(mine).map((w) => eraseStem(w[1])));
+    return eraseWords(d).map(([a, w, b]) => ({ a, w, b, key: eraseKey(w), hit: eraseKey(w) && said.has(eraseStem(w)) }));
+  }
+  function erasePick(query) {
+    const list = COURSES.filter((c) => c.chapters.some((ch, i) => eraseText(c.slug, i + 1).length));
+    const c = list.find((x) => x.slug === query.ders) || list[0];
+    const ns = c ? c.chapters.map((ch, i) => i + 1).filter((k) => eraseText(c.slug, k).length) : [];
+    return { list, c, ns, n: ns.includes(+query.unite) ? +query.unite : ns[0] };
+  }
+  function viewErase(query) {
+    const { list, c, ns, n } = erasePick(query);
+    const head = `<p class="crumbs"><a href="#/sinavlar">Sınavlar</a> / Silinen Sayfa</p><p class="eyebrow">Hafıza</p><h1>Silinen Sayfa</h1>`;
+    if (!c) return `${head}<p class="muted">Bölüm özetleri yüklenemedi. İnternete bağlanınca sayfayı yenile.</p>`;
+    return `${head}<p class="lead muted">Özeti oku; her turda biraz daha silinir. Boşlukları aklından tamamla. Beşinci turda yalnız başlıklar kalır ve metni sen yazarsın.</p>
+      <div class="chip-row filter-row">${list.map((x) => chipLink(`#/silinen?ders=${x.slug}`, x === c, esc(x.subject))).join("")}</div>
+      <div class="chip-row filter-row">${ns.map((k) => chipLink(`#/silinen?ders=${c.slug}&unite=${k}`, k === n, `${k}. bölüm`)).join("")}</div>
+      <h2><a href="#/course/${c.slug}/chapter/${n}">${esc(c.chapters[n - 1].title)}</a></h2>
+      <div id="sil-root"></div>`;
+  }
+  function bindErase(query) {
+    const root = document.getElementById("sil-root");
+    if (!root) return;
+    const { c, n } = erasePick(query), last = ERASE_SHARE.length - 1;
+    const items = eraseText(c.slug, n).map((x) => { const words = eraseWords(x.d); return { ...x, words, order: eraseOrder(words) }; });
+    const top = () => { root.querySelector("#sil-at").focus({ preventScroll: true }); root.scrollIntoView({ block: "start" }); };
+    const bar = (r) => `<p class="rev-k" id="sil-at" tabindex="-1">Tur ${r + 1}/${last + 1}</p>`;
+    const read = (r) => {
+      root.innerHTML = `<div class="q">${bar(r)}${items.map((x) => {
+        const gone = new Set(x.order.slice(0, Math.round(x.order.length * ERASE_SHARE[r])));
+        return `<h3>${txtPlain(x.t)}</h3><p class="sil-text">${x.words.map(([a, w, b], i) => esc(a) + (gone.has(i) ? `<button type="button" class="sil-gap" data-w="${esc(w)}" style="min-width:${Math.min(w.length, 14)}ch" aria-label="Silinen kelimeyi göster"></button>` : txtPlain(w)) + esc(b)).join(" ")}</p>`;
+      }).join("")}
+        ${r ? `<p class="muted small">Takılırsan boşluğa dokun, kelime görünür.</p>` : ""}
+        <div class="btn-row"><button class="btn" type="button" id="sil-next">${r + 1 === last ? "Hepsini sil, ben yazacağım" : "Okudum, biraz sil"}</button></div></div>`;
+      root.querySelectorAll(".sil-gap").forEach((b) => (b.onclick = () => { b.outerHTML = `<mark class="sil-seen">${txtPlain(b.dataset.w)}</mark>`; }));
+      root.querySelector("#sil-next").onclick = () => { if (r + 1 === last) write(); else read(r + 1); top(); };
+    };
+    const write = () => {
+      sessionBegin(); // yeni sürüm gelirse sayfa yazının ortasında yenilenmesin
+      root.innerHTML = `<div class="q">${bar(last)}<p class="muted">Kendi cümlelerinle yaz; kelimesi kelimesine aynı olması gerekmez.</p>
+        ${items.map((x, i) => `<h3 id="sil-h${i}">${txtPlain(x.t)}</h3><textarea class="tl-in" rows="3" maxlength="1000" aria-labelledby="sil-h${i}"></textarea>`).join("")}
+        <div class="btn-row"><button class="btn" type="button" id="sil-check">Metinle karşılaştır</button></div></div>`;
+      root.querySelector("#sil-check").onclick = () => done([...root.querySelectorAll("textarea")].map((t) => t.value));
+    };
+    const done = (mine) => {
+      sessionEnd();
+      countGame();
+      const res = items.map((x, i) => eraseCheck(x.d, mine[i])), keys = res.flat().filter((w) => w.key), hit = keys.filter((w) => w.hit).length;
+      root.innerHTML = `<div class="result pass game-result" id="sil-at" tabindex="-1"><p class="eyebrow">Sayfa tamamlandı</p><h2>${hit}/${keys.length} kelime metinle ortak</h2>
+          <div class="btn-row"><button class="btn ghost on-dark" type="button" id="sil-again">Baştan başla</button><a class="btn ghost on-dark" href="#/sinavlar">Sınavlar</a></div></div>
+        <p class="muted small">Sayı yalnız ortak kelimeleri gösterir, not değildir. Asıl ölçü anlam: aşağıda kendi yazdığını metinle karşılaştır. İşaretli kelimeler sende de var.</p>
+        ${items.map((x, i) => `<h3>${txtPlain(x.t)}</h3><p class="sil-text">${res[i].map((w) => esc(w.a) + (w.hit ? `<mark class="sil-seen">${txtPlain(w.w)}</mark>` : txtPlain(w.w)) + esc(w.b)).join(" ")}</p>
+          <p class="hook"><b>Sen:</b> ${mine[i].trim() ? txtPlain(mine[i].trim()) : "boş bıraktın"}</p>`).join("")}`;
+      root.querySelector("#sil-again").onclick = () => { read(0); top(); };
+      top();
+    };
+    read(0);
+  }
   // ---- yönlendirici ---------------------------------------------------------------
   function parseLoc() {
     // "##/..." biçimindeki eski kalıcı linkler de açılsın diye baştaki tüm # işaretleri atılır.
@@ -11172,6 +11314,8 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     else if (parts[0] === "kavram") need.add("interactive");
     else if (parts[0] === "notlarim") { if (hookIds().length) { needExamData(); need.add("interactive"); } }
     else if (parts[0] === "tarih") { need.add("interactive"); need.add("cizgi"); }
+    else if (parts[0] === "tur") need.add("cizgi");
+    else if (parts[0] === "silinen") need.add("interactive");
     else if (parts[0] === "harfler") { if (query.mod === "sozluk" && okCourse()) need.add("okuma"); }
     else if (parts[0] === "okuma") need.add("okuma");
     else if (parts[0] === "oyunlar") { need.add("interactive"); if (parts[1]) needExamData(); }
@@ -11231,6 +11375,8 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     else if (parts[0] === "otopsi") { html = viewAutopsy(query); bind = bindAutopsy; }
     else if (parts[0] === "ikizler") { html = viewTwins(query); bind = bindTwins; }
     else if (parts[0] === "tarih") { html = viewTimeline(query); bind = bindTimeline; }
+    else if (parts[0] === "tur") { html = viewTour(query); bind = () => bindTour(query); }
+    else if (parts[0] === "silinen") { html = viewErase(query); bind = () => bindErase(query); }
     else if (parts[0] === "meydan") { html = viewChallenge(query); bind = bindChallenge; }
     else if (parts[0] === "eklenti") html = viewExtension();
     else if (parts[0] === "kaynaklar") html = viewSources();
@@ -11293,7 +11439,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       document.querySelectorAll(".nav a").forEach((a) => {
         const href = a.getAttribute("href");
         const key = parts[0] || "";
-        const on = href === "#/" + key || (href === "#/calisma" && ["tekrar", "hatalar", "analiz", "plan", "kavram", "notlarim", "harfler"].includes(key)) || (href === "#/sinavlar" && ["karisik", "sikcikan", "puan", "meydan", "deneme", "karne", "altin", "madalya", "terazi", "ters", "otopsi", "ikizler", "tarih"].includes(key));
+        const on = href === "#/" + key || (href === "#/calisma" && ["tekrar", "hatalar", "analiz", "plan", "kavram", "notlarim", "harfler"].includes(key)) || (href === "#/sinavlar" && ["karisik", "sikcikan", "puan", "meydan", "deneme", "karne", "altin", "madalya", "terazi", "ters", "otopsi", "ikizler", "tarih", "tur", "silinen"].includes(key));
         a.classList.toggle("active", on);
         if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
       });

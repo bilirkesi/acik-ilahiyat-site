@@ -1316,6 +1316,9 @@ main:focus, main:focus-visible { outline: none; }
 .mk-item .hook-box a { display: none; }
 .tl-result { display: grid; gap: 1.1rem; padding-left: 1.4rem; }
 .tl-result p { margin: .25rem 0; }
+.sil-text { font: 1.05rem/2 var(--serif); }
+.sil-gap { display: inline-block; height: 1.5em; padding: 0; vertical-align: middle; border: 0; border-bottom: 2px solid var(--muted); border-radius: 4px 4px 0 0; background: var(--surface-2); cursor: pointer; }
+.sil-seen { padding: 0 .15em; border-radius: 3px; color: inherit; background: var(--ok-bg-2); }
 .rev-stem { font-size: 1.12rem; font-weight: 500; }
 @media (min-width: 560px) { .rev-opts.duel { grid-template-columns: 1fr 1fr; } }
 .medal { display: inline-block; padding: .15rem .5rem; border-radius: 999px; border: 1px solid currentColor; font-size: .78rem; font-weight: 600; text-decoration: none; color: var(--muted); }
