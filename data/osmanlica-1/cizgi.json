@@ -9,6 +9,14 @@
   {
    "ad": "Nuri Hoca",
    "tanim": "kurgusal yaşlı arşivci; beyaz kısa bıyık, yuvarlak gözlük, gri yelek, belinde büyük pirinç anahtar destesi."
+  },
+  {
+   "ad": "Kerem",
+   "tanim": "yirmili yaşlarda kurgusal bir üniversite öğrencisi; kısa koyu kahve saç, lacivert kapüşonlu üst, koyu pantolon, elinde kahverengi defter."
+  },
+  {
+   "ad": "Kâtip Efendi",
+   "tanim": "kurgusal, neşeli yaşlı Osmanlı kâtibi; beyaz sarık, beyaz sakal, yuvarlak gözlük, bordo işlemeli yelek, krem entari, elinde tüy kalem."
   }
  ],
  "uniteler": [
@@ -2003,6 +2011,320 @@
       ],
       "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
      }
+    },
+    {
+     "id": 7,
+     "baslik": "Dokuz Kapılı Dolap: Kerem ile Kâtip Efendi",
+     "sayfalar": "141, 145",
+     "not": "Tekrar hikâyesi: üç kısa şeritte ünitenin tamamı",
+     "paneller": [
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u8-s7-p1.webp",
+       "sahne": "Kemerli pencereli bir Osmanlı kütüphanesi. Kerem, dokuz oymalı kapısı olan dev bir ahşap dolabın önünde şaşkın, elleri başında; dolabın beş kapısı aralık ve içinden ışık sızıyor, dördü kapalı. Kâtip Efendi gülümseyerek dolabı gösteriyor.",
+       "balon": [
+        {
+         "kim": "Kerem",
+         "metin": "Kâtip Efendi, imdat! Karşıma dokuz kapılı bir dolap çıktı. Ben bu bâbların hepsini nasıl ezberleyeceğim?"
+        },
+        {
+         "kim": "Kâtip",
+         "metin": "Telaş etme evlâdım. Mücerred masdar semâîdir, işitilerek öğrenilir. Mezîdünfih kıyâsîdir: kapıyı tanırsan anlamını tahmin edersin."
+        }
+       ],
+       "kanca": "Dokuz kapılı dolap = dokuz mezîdünfih bâbı. Aralık duran beş kapı bu ünitenin bâblarıdır: if'âl, tef'îl, tefa''ül, tefâ'ül, müfâ'ale. Semâî = işitilir, kıyâsî = kuralı vardır.",
+       "sayfa": "141"
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u8-s7-p2.webp",
+       "sahne": "Kerem elindeki büyük pirinç anahtarı dolabın kendisine uymayan küçük bir kapısına zorla sokmaya çalışıyor, anahtar girmiyor. Kâtip Efendi elini kaldırmış onu durduruyor, öbür eliyle yandaki büyük aralık kapıyı gösteriyor.",
+       "balon": [
+        {
+         "kim": "Kerem",
+         "metin": "Madem kuralı var, harb حرب kelimesini tefâ'ül kapısından geçireyim: tehârüb!"
+        },
+        {
+         "kim": "Kâtip",
+         "metin": "Dur evlâdım! Her kelime her kapıdan geçmez. Harb, müfâ'ale kapısından geçer: muhârebe محاربه. Hangi kapıdan geçtiğini lügat söyler."
+        }
+       ],
+       "kanca": "Uymayan anahtar = kıyâsîlik genel değildir. Harb → muhârebe (müfâ'ale). Tuzak: tehârüb diye bir kullanım yoktur.",
+       "sayfa": "141"
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u8-s7-p3.webp",
+       "sahne": "Masada pirinç bir terazi. Bir kefede küçük sade tahta küp, öbür kefede daha büyük, altın yaldızlı bir küp. Kâtip Efendi yaldızlı küpü gösteriyor, Kerem masaya eğilmiş gözleri parlayarak bakıyor.",
+       "balon": [
+        {
+         "kim": "Kâtip",
+         "metin": "İlk iki kapı, if'âl ile tef'îl, kardeştir: ikisi de geçişli yapar. Hurûc خروج 'çıkma', if'âl kapısından ihrâc اخراج 'dışarı çıkarma' olarak döner."
+        },
+        {
+         "kim": "Kerem",
+         "metin": "Sade küp girdi, yaldızlı küp çıktı!"
+        }
+       ],
+       "kanca": "Sade küp = geçişsiz masdar, yaldızlı küp = geçişli masdar. İf'âl: başa hemze, ikinci aslî harften sonra elif. Tef'îl: başa te, ikinci aslî harften sonra uzun î.",
+       "sayfa": "141, 145"
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u8-s7-p4.webp",
+       "sahne": "Kerem elinde büyüteçle masadaki iki yaldızlı küpü karşılaştırıyor; küplerin birinde küçük bir tellal davulu, öbüründe küçük boş bir rahle duruyor. Kâtip Efendi tüy kalemini kaldırmış açıklıyor.",
+       "balon": [
+        {
+         "kim": "Kerem",
+         "metin": "İlm علم kökü iki kapıdan da geçmiş: i'lâm اعلام ve ta'lîm تعليم. İkisi de geçişliyse fark ne?"
+        },
+        {
+         "kim": "Kâtip",
+         "metin": "Anlam farkı! İ'lâm 'bildirmek', ta'lîm 'öğretmek'. Tef'îl sayıya da geçer: vahdet 'birlik', tevhîd توحيد 'birlemek'."
+        }
+       ],
+       "kanca": "Tellal davulu = i'lâm (bildirmek, if'âl); rahle = ta'lîm (öğretmek, tef'îl). Tuzak: i'lâm geçişsiz değildir, geçişlidir.",
+       "sayfa": "141, 145"
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "İlm (علم) kökünden if'âl bâbında türeyen ve 'bildirmek' anlamına gelen masdar hangisidir?",
+       "secenekler": [
+        "ta'lîm",
+        "i'lâm",
+        "mu'allim",
+        "ifhâm",
+        "tefhîm"
+       ],
+       "cevap": 1,
+       "sayfa": "141"
+      },
+      {
+       "soru": "Mezîdünfih masdarlar için aşağıdakilerden hangisi doğrudur?",
+       "secenekler": [
+        "Semâîdir, yalnız işitilerek öğrenilir",
+        "Yalnızca üç aslî harften oluşur",
+        "Kıyâsîdir ama her kelime her bâbdan geçmez",
+        "Osmanlı Türkçesinde beş bâbı vardır",
+        "Hepsi kelimeyi geçişsiz yapar"
+       ],
+       "cevap": 2,
+       "sayfa": "141"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "baslik": "Ayna ve El Ele Verenler: Kerem ile Kâtip Efendi",
+     "sayfalar": "148-152",
+     "paneller": [
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u8-s8-p1.webp",
+       "sahne": "Mermer şadırvanlı bir Osmanlı avlusu. Kerem taş sedirde oturmuş, elindeki küçük el aynasında kendi yüzüne düşünceli düşünceli bakıyor. Kâtip Efendi yanında, tüy kalemi elinde, keyifle onu izliyor.",
+       "balon": [
+        {
+         "kim": "Kerem",
+         "metin": "Aynaya bakıp kendi kendime düşünüyorum. Fikr فكر kelimesi tefa''ül kapısından geçince tefekkür تفكر mü olur?"
+        },
+        {
+         "kim": "Kâtip",
+         "metin": "Aynen öyle! Başa te gelir, ikinci aslî harf şeddelenir; iş, yapana döner. Tefa''ül dönüşlüdür."
+        }
+       ],
+       "kanca": "Ayna = dönüşlülük: iş yapanın kendisine döner. Tefa''ül = te + şeddeli ikinci harf. Fikr → tefekkür, şükr → teşekkür.",
+       "sayfa": "148-149"
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u8-s8-p2.webp",
+       "sahne": "Aynı avlu. Kerem sırtına tek başına koca bir kitap yığını yüklenmiş, iki büklüm, alnında ter; çevresinde yardım eden kimse yok. Kâtip Efendi parmağını kaldırmış gülümseyerek uyarıyor.",
+       "balon": [
+        {
+         "kim": "Kerem",
+         "metin": "Kitapları sırtıma yüklendim: tahammül تحمل. Başında te var, demek ki işteş!"
+        },
+        {
+         "kim": "Kâtip",
+         "metin": "Hayır evlâdım, yükü bir tek sen taşıyorsun. Tahammül 'yüklenmek'tir; tefa''ül bâbındandır, dönüşlüdür. Te harfi seni yanıltmasın."
+        }
+       ],
+       "kanca": "Yükü tek kişi taşıyor = tahammül, işteş değil. Tahmîl 'yüklemek' → tahammül 'yüklenmek'. SINAVDA 'işteşlik anlamı yoktur' = tahammül.",
+       "sayfa": "148",
+       "cikmis": [
+        {
+         "konu": "İşteşlik anlamı olmayan kelime: tahammül",
+         "sinav": "2020-2021 yaz okulu",
+         "sayfa": "148"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u8-s8-p3.webp",
+       "sahne": "Aynı avlu. Kerem ile sırtı dönük bir esnaf, büyük kitap sandığını iki ucundan karşılıklı tutmuş birlikte taşıyor. Kâtip Efendi sandığın arkasında, elinde tüy kalemi, memnun.",
+       "balon": [
+        {
+         "kim": "Kerem",
+         "metin": "Sandığı iki kişi taşıyınca iş kolaylaştı. Şimdi işteş oldu mu?"
+        },
+        {
+         "kim": "Kâtip",
+         "metin": "Oldu! Avn عون 'yardım' demektir. Tefâ'ülde te'âvün تعاون, müfâ'alede mu'âvenet معاونت: ikisi de 'yardımlaşmak'."
+        }
+       ],
+       "kanca": "Sandığın iki ucu = işteşlik. Tefâ'ül: te + ilk harften sonra elif (te'âvün). Müfâ'ale: mim + elif + sonda e/et (mu'âvenet, muhâtabe).",
+       "sayfa": "150, 152"
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u8-s8-p4.webp",
+       "sahne": "Avluya bakan revakta bir sedir. Kerem battaniyeye sarınmış, alnında ıslak bez, hasta numarası yapıyor ama bir gözünü açmış gizlice bakıyor. Kâtip Efendi elleri belinde, kahkahasını tutamıyor.",
+       "balon": [
+        {
+         "kim": "Kâtip",
+         "metin": "Hasta değilsin, hasta görünüyorsun: temâruz تمارض. Kökü maraz, yani hastalık."
+        },
+        {
+         "kim": "Kerem",
+         "metin": "Yakalandım! Demek tefâ'ül bazen yapmacıklık da bildiriyor; tecâhül تجاهل 'bilmezlikten gelme' gibi."
+        }
+       ],
+       "kanca": "Açık kalan göz = yapmacıklık. Tefâ'ül olmayan bir hâli varmış gibi gösterir: temâruz, tecâhül, tegāfül.",
+       "sayfa": "150-151"
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Aşağıdaki mezîdünfih masdarlardan hangisinin çatısında işteşlik vardır?",
+       "secenekler": [
+        "tasnîf تصنيف",
+        "iblâğ ابلاغ",
+        "muhâtabe مخاطبه",
+        "temellük تملك",
+        "tenbîh تنبيه"
+       ],
+       "cevap": 2,
+       "sayfa": "152-153"
+      },
+      {
+       "soru": "Temâruz (تمارض) kelimesinde tefâ'ül bâbının kattığı anlam hangisidir?",
+       "secenekler": [
+        "geçişlilik",
+        "sayma",
+        "derece derece olma",
+        "yapmacıklık",
+        "edilgenlik"
+       ],
+       "cevap": 3,
+       "sayfa": "150-151"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "baslik": "Esre mi Üstün mü: Kerem ile Kâtip Efendi",
+     "sayfalar": "142-146",
+     "paneller": [
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u8-s9-p1.webp",
+       "sahne": "Kütüphanede ahşap masa başı. Kâtip Efendi pirinç saplı büyük bir büyüteci boş bir parşömenin üzerine tutuyor. Masanın öbür yanında ayakta duran Kerem başını kaşıyor, komik biçimde şaşkın. Masaya sıcak kandil ışığı düşüyor.",
+       "balon": [
+        {
+         "kim": "Kerem",
+         "metin": "Kâğıtta مكرم yazıyor. Bu 'ağırlayan' mı, 'ikram olunmuş' mu? Harfleri aynı!"
+        },
+        {
+         "kim": "Kâtip",
+         "metin": "İşin sırrı burada. İkinci aslî harfe bak: esreli okunursa ism-i fâ'il, işi yapan; üstünlü okunursa ism-i mef'ûl, işin yapıldığı."
+        }
+       ],
+       "kanca": "Büyüteç = ikinci aslî harf. Esre (i) yapan, üstün (a, e) yapılan. Aynı yazılan مكرم iki türlü okunur: mükrim, mükerrem.",
+       "sayfa": "143, 146"
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u8-s9-p2.webp",
+       "sahne": "Kütüphanede sedir köşesi. Kerem elinde bakır tepsiyle Türk kahvesi ve lokum sunuyor, gururla gülümsüyor. Kâtip Efendi sedirde oturmuş, elini fincana uzatıyor.",
+       "balon": [
+        {
+         "kim": "Kâtip",
+         "metin": "Adın sana yol göstersin: kerem كرم, ikrâm اكرام, sonra ikram eden, yani mükrim مُكْرِم."
+        },
+        {
+         "kim": "Kerem",
+         "metin": "Tepsi bende, ikram eden benim. Mükrim, ikinci harf esreli!"
+        }
+       ],
+       "kanca": "Tepsiyi tutan = mükrim. Zincir: kerem → ikrâm → mükrim. İf'âl bâbının ism-i fâ'ili müf'il, ikinci harf esreli.",
+       "sayfa": "142-144"
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u8-s9-p3.webp",
+       "sahne": "Aynı oda. Kâtip Efendi başköşede işlemeli minderde ağırlanıyor, önünde kahve ve lokum, elini göğsüne koymuş teşekkür ediyor. Kerem saygıyla hafifçe eğilmiş, arkasına yastık yerleştiriyor.",
+       "balon": [
+        {
+         "kim": "Kerem",
+         "metin": "Peki başköşede ikram gören siz ne oluyorsunuz?"
+        },
+        {
+         "kim": "Kâtip",
+         "metin": "Tekrîm تكريم 'hürmet göstermek' demektir. İkram olunmuş kişi mükerrem مُكَرَّم olur: ikinci aslî harf şeddeli ve üstünlü."
+        }
+       ],
+       "kanca": "Başköşede oturan = mükerrem. Tef'îl bâbının ism-i mef'ûlü müfa''al. SINAVDA tuzak şıklar: mükerrim, mekrûm, mütekerrim, mütekerrem.",
+       "sayfa": "146",
+       "cikmis": [
+        {
+         "konu": "Tekrîm masdarının ism-i mef'ûlü: mükerrem",
+         "sinav": "2025-2026 güz finali",
+         "sayfa": "146"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u8-s9-p4.webp",
+       "sahne": "Kütüphane masası, pencereden altın akşam ışığı. Kâtip Efendi büyük pirinç mührü kaldırmış, masadaki açık ve boş deftere basmak üzere, gururla gülüyor. Kerem başparmağını kaldırmış, kendinden emin.",
+       "balon": [
+        {
+         "kim": "Kerem",
+         "metin": "Önce ekleme harflerden kapıyı bulurum, sonra ikinci aslî harfe bakarım: müderris مُدَرِّس ders veren, mürekkeb مُرَكَّب karışmış."
+        },
+        {
+         "kim": "Kâtip",
+         "metin": "İşte benim öğrencim! Bu mührü hak ettin."
+        }
+       ],
+       "kanca": "Mühür = iki adım: önce bâb, sonra hareke. Esre: mükrim, müderris, musaddık. Üstün: mükerrem, mürekkeb.",
+       "sayfa": "146",
+       "cikmis": [
+        {
+         "konu": "Tasdîk masdarının ism-i fâ'ili: musaddık",
+         "sinav": "2025-2026 güz finali",
+         "sayfa": "146"
+        }
+       ]
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Tasdîk (تصديق) masdarının ism-i fâ'ili aşağıdakilerden hangisidir?",
+       "secenekler": [
+        "tasadduk",
+        "musadaka",
+        "musaddak",
+        "mesadık",
+        "musaddık"
+       ],
+       "cevap": 4,
+       "sayfa": "146",
+       "cikmis": "2025-2026 güz finali"
+      },
+      {
+       "soru": "مكرم kelimesi 'ağırlayan' anlamında kullanılırsa nasıl okunur ve ne olur?",
+       "secenekler": [
+        "mükrim, if'âl bâbının ism-i fâ'ili",
+        "mükerrem, tef'îl bâbının ism-i mef'ûlü",
+        "mükrim, tef'îl bâbının ism-i mef'ûlü",
+        "mükerrem, if'âl bâbının ism-i fâ'ili",
+        "mükrim, tefa''ül bâbının ism-i fâ'ili"
+       ],
+       "cevap": 0,
+       "sayfa": "143"
+      }
+     ]
     }
    ]
   }

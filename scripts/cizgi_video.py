@@ -204,7 +204,7 @@ def balloon(draw: ImageDraw.ImageDraw, box: tuple[int, int, int, int], name: str
     draw.line([(tail_x - 22, y1 - 2), (tail_x, y1 + 34), (tail_x + 22, y1 - 2)], fill=INK, width=5)
     draw.line([(tail_x - 22, y1 - 2), (tail_x + 22, y1 - 2)], fill=PAPER, width=7)
     draw.text((x0 + 30, y0 + 14), name, font=font(SANS_B, 27),
-              fill=GOLD if name.lower().startswith("defne") else INK)
+              fill=GOLD if name.lower().startswith(("defne", "kerem")) else INK)
     y = y0 + 50
     for line in wrap(text, f_text, x1 - x0 - 60):
         draw_rich(draw, (x0 + 30, y), line, f_text, INK)
@@ -219,7 +219,7 @@ def balloon_plan(bals: list[dict], top: int, min_card: int = 700) -> tuple[Image
         f_text = font(SANS, size)
         boxes, y = [], top
         for b in bals:
-            right = not b["kim"].lower().startswith("defne")
+            right = not b["kim"].lower().startswith(("defne", "kerem"))
             x0, x1 = (120, W - 56) if right else (56, W - 120)
             n = len(wrap(b["metin"], f_text, x1 - x0 - 60))
             h = 50 + n * (size + 9) + 16

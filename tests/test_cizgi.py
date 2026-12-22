@@ -94,7 +94,7 @@ class TestEveryCourseCizgi(unittest.TestCase):
                             self.assertEqual(p["gorsel"], f"assets/{slug}/cizgi/u{u['unite']}-s{s['id']}-p{i}.webp")
                             self.assertRegex(p["sayfa"], r"\d")
                             for b in p["balon"]:
-                                self.assertIn(b["kim"], ("Defne", "Nuri"))
+                                self.assertIn(b["kim"], {k["ad"].split()[0] for k in d["karakterler"]})
                         for q in s["sorular"]:
                             self.assertEqual(len(q["secenekler"]), 5)
                             self.assertRegex(q["sayfa"], r"\d")

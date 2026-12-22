@@ -157,7 +157,7 @@
         row.querySelector("[data-cz-trs]").textContent = czTrapStatus(id);
       }));
   }
-  const czBalsHtml = (p, fmt) => `<div class="cz-bals">${p.balon.map((b) => `<p class="cz-bal cz-${/^defne/i.test(b.kim) ? "defne" : "nuri"}"><b>${esc(b.kim)}:</b> ${fmt(b.metin)}</p>`).join("")}</div>`;
+  const czBalsHtml = (p, fmt) => `<div class="cz-bals">${p.balon.map((b) => `<p class="cz-bal cz-${/^(defne|kerem)/i.test(b.kim) ? "defne" : "nuri"}"><b>${esc(b.kim)}:</b> ${fmt(b.metin)}</p>`).join("")}</div>`;
   // Hareke oyunu (u.hareke): iki karelik çizgi roman. İlk karede kelime harekesiz durur, okur anlamına bakıp
   // esre ya da üstün seçer; ikinci karede doğru çeşme (mavi/altın su) ve harekeli yazılış açılır. İlk kare hep
   // şeridin ilk panelidir: fâ'il ve mef'ûl panellerindeki suyun rengi cevabı söylerdi. Bir tur her bâbdan bir esreli, bir
@@ -288,7 +288,7 @@
         <figcaption class="muted small">Hafıza yolu: duraklar ünite sırasıdır. Bir durağa dokun, o şeride git.${u.harita.duraklar.length ? " " + u.harita.duraklar.map((h) => { const s = u.seritler.find((x) => x.id === h.serit); return s ? `<b>${s.id}</b> ${esc(s.baslik.split(":")[0])}` : ""; }).join(" · ") : ""}</figcaption></figure>` : ""}
       ${czKuralHtml(u)}
       ${czTuzakHtml(c, u, st)}
-      <p class="muted small">${d.karakterler.map((k) => `<b>${esc(k.ad)}</b>: ${esc(k.tanim)}`).join(" ")} ${esc(d.not)}</p>
+      <p class="muted small">${d.karakterler.filter((k) => u.seritler.some((s) => s.paneller.some((p) => p.balon.some((b) => k.ad.startsWith(b.kim))))).map((k) => `<b>${esc(k.ad)}</b>: ${esc(k.tanim)}`).join(" ")} ${esc(d.not)}</p>
       <nav class="chip-row filter-row" aria-label="Şeritler">${u.seritler.map((s) => `<a class="chip" href="#s${s.id}" data-cz-jump="s${s.id}">Şerit ${s.id}</a>`).join("")}${u.ozet ? `<a class="chip" href="#cz-ozet" data-cz-jump="cz-ozet">Tek Bakışta</a>` : ""}${u.hareke ? `<a class="chip" href="#cz-hareke" data-cz-jump="cz-hareke">Hareke Oyunu</a>` : ""}</nav>
       <p class="muted small" data-cz-score>Şerit sonu soruları: ${solved}/${total} doğru.</p>
       <div class="btn-row"><button type="button" class="btn ghost small" data-cz-hide aria-pressed="${study.czHide ? "true" : "false"}">${study.czHide ? "Balonları göster" : "Balonları gizle"}</button>${u.seritler.some((s) => s.ses) ? `<button type="button" class="btn ghost small" data-cz-all>Üniteyi baştan dinle</button>` : ""}<a class="btn ghost small" href="#/tur?ders=${c.slug}&unite=${u.unite}">Hafıza Evi Turu</a></div>

@@ -28,9 +28,11 @@ else:
     print("Vertex AI projesi (faturalı):", PID)
     client = genai.Client(vertexai=True, project=PID, location="global")
 MODEL = "gemini-3.1-flash-tts-preview"
-VOICE = {"Defne": "Leda", "Nuri": "Charon"}
+VOICE = {"Defne": "Leda", "Nuri": "Charon", "Kerem": "Puck", "Kâtip": "Algieba"}
 STYLE = {"Defne": "Bu Türkçe cümleyi meraklı, canlı, sıcak bir genç kadın öğrenci gibi doğal biçimde seslendir:",
-         "Nuri": "Bu Türkçe cümleyi sakin, bilge, gülümseyerek anlatan yaşlı bir erkek arşivci gibi doğal biçimde seslendir:"}
+         "Nuri": "Bu Türkçe cümleyi sakin, bilge, gülümseyerek anlatan yaşlı bir erkek arşivci gibi doğal biçimde seslendir:",
+         "Kerem": "Bu Türkçe cümleyi meraklı, neşeli bir genç erkek öğrenci gibi doğal biçimde seslendir:",
+         "Kâtip": "Bu Türkçe cümleyi neşeli, babacan, yaşlı bir Osmanlı kâtibi gibi doğal biçimde seslendir:"}
 SLUG = os.environ.get("CZ_SLUG", "ataturk-ilkeleri-1")
 UNIT = os.environ.get("CZ_UNIT")
 src = json.load(urllib.request.urlopen(f"https://raw.githubusercontent.com/bilirkesi/acik-ilahiyat-site/main/data/{SLUG}/cizgi.json"))
