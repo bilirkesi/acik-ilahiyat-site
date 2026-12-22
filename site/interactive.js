@@ -1217,7 +1217,7 @@ window.INTERACTIVE = {
           },
           {
             "t": "Şark Meselesi Dış Baskının Eksenidir",
-            "d": "Rusyanın Panslavizmi, İngiltere ve Fransanın paylaşımcı politikaları Osmanlı toprak bütünlüğünü asıl tehdit eden dış dinamiktir."
+            "d": "Rusya'nın Panslavizmi, İngiltere ve Fransa'nın paylaşımcı politikaları Osmanlı toprak bütünlüğünü asıl tehdit eden dış dinamiktir."
           },
           {
             "t": "Islahatlardan İnkılap",
@@ -1239,23 +1239,23 @@ window.INTERACTIVE = {
           },
           {
             "term": "Celali İsyanları",
-            "def": "17. yüzyıldan itibaren vergi baskısı ve toprak kaybından doğan, Anadoluyu yüzyıllar boyunca felç eden büyük halk ayaklanmaları."
+            "def": "17. yüzyıldan itibaren vergi baskısı ve toprak kaybından doğan, Anadolu'yu yüzyıllar boyunca felç eden büyük halk ayaklanmaları."
           },
           {
             "term": "Şark Meselesi",
-            "def": "Büyük devletlerin Osmanlıyı zayıflatıp topraklarını paylaşma mücadelesidir; Doğu Sorunu adıyla da anılır."
+            "def": "Büyük devletlerin Osmanlı'yı zayıflatıp topraklarını paylaşma mücadelesidir; Doğu Sorunu adıyla da anılır."
           },
           {
             "term": "Panslavizm",
-            "def": "Rusyanın Balkanlardaki Slav ve Ortodoks halkları kışkırtarak nüfuzunu genişletme politikası; Osmanlıya karşı kullanılmıştır."
+            "def": "Rusya'nın Balkanlar'daki Slav ve Ortodoks halkları kışkırtarak nüfuzunu genişletme politikası; Osmanlı'ya karşı kullanılmıştır."
           },
           {
             "term": "Tanzimat Fermanı",
-            "def": "1839da ilan edildi; kanun gücünün üstünlüğünü, can-mal-namus güvenliğini ve adil vergiyi devlet garantisi altına aldı."
+            "def": "1839'da ilan edildi; kanun gücünün üstünlüğünü, can-mal-namus güvenliğini ve adil vergiyi devlet garantisi altına aldı."
           },
           {
             "term": "Islahat Fermanı",
-            "def": "1856da Kırım Savaşı sonrası ilan edildi; gayrimüslimlere geniş haklar tanıyarak dış müdahaleleri önlemeyi amaçladı."
+            "def": "1856'da Kırım Savaşı sonrası ilan edildi; gayrimüslimlere geniş haklar tanıyarak dış müdahaleleri önlemeyi amaçladı."
           }
         ],
         "timeline": [
@@ -1267,12 +1267,12 @@ window.INTERACTIVE = {
           {
             "year": "17. yy",
             "name": "Ekonomik ve Sosyal Çöküş",
-            "desc": "Tımar iltizama döndü, enflasyon yükseldi; Celali ve Suhte isyanları Anadoluyu uzun yıllar felç etti."
+            "desc": "Tımar iltizama döndü, enflasyon yükseldi; Celali ve Suhte isyanları Anadolu'yu uzun yıllar felç etti."
           },
           {
             "year": "1839",
             "name": "Tanzimat Fermanı",
-            "desc": "Gülhanede okundu; hukuki devlet anlayışının ilk adımı olarak kanun gücünün üstünlüğü kabul edildi."
+            "desc": "Gülhane'de okundu; hukuki devlet anlayışının ilk adımı olarak kanun gücünün üstünlüğü kabul edildi."
           },
           {
             "year": "1856",
@@ -1287,7 +1287,7 @@ window.INTERACTIVE = {
         ],
         "matrix": {
           "rowTerm": "Güç",
-          "hint": "Büyük devletlerin Osmanlıya karşı hedefleri ve araçları. Mobilde tabloyu yana kaydırın.",
+          "hint": "Büyük devletlerin Osmanlı'ya karşı hedefleri ve araçları. Mobilde tabloyu yana kaydırın.",
           "axes": [
             "Temel Hedef",
             "Araç ve Eylem"
@@ -1296,15 +1296,15 @@ window.INTERACTIVE = {
             {
               "label": "Rusya",
               "cells": [
-                "Sıcak denizlere inme ve Boğazları kontrol",
-                "Panslavizm; Berlin 1878 ile Ermeni Meselesinin uluslararasılaştırılması"
+                "Sıcak denizlere inme ve Boğazlar'ı kontrol",
+                "Panslavizm; Berlin 1878 ile Ermeni Meselesi'nin uluslararasılaştırılması"
               ]
             },
             {
               "label": "İngiltere",
               "cells": [
                 "Hindistan yolu ve Ortadoğu ticareti",
-                "1908e dek toprak bütünlüğü savunusu, sonra Reval ile Rusya ile paylaşım"
+                "1908'e dek toprak bütünlüğü savunusu, sonra Reval ile Rusya ile paylaşım"
               ]
             },
             {
@@ -1317,15 +1317,15 @@ window.INTERACTIVE = {
             {
               "label": "Almanya",
               "cells": [
-                "Ortadoğuda siyasi ve iktisadi nüfuz",
+                "Ortadoğu'da siyasi ve iktisadi nüfuz",
                 "Bağdat Demiryolu; denge unsuru olarak Osmanlı dostluğu"
               ]
             },
             {
               "label": "Avusturya",
               "cells": [
-                "Balkanlarda Adriyatik ve Makedonyaya yayılma",
-                "1908de Bosna-Hersekin ilhakı; savaşın tohumları"
+                "Balkanlar'da Adriyatik ve Makedonya'ya yayılma",
+                "1908'de Bosna-Hersek'in ilhakı; savaşın tohumları"
               ]
             }
           ]
@@ -1337,21 +1337,21 @@ window.INTERACTIVE = {
             "branches": [
               {
                 "label": "Âsafnâme",
-                "d": "Lütfi Paşanın eseri; devlet kurumlarındaki çözülmeleri ilk teşhis eden rapordur."
+                "d": "Lütfi Paşa'nın eseri; devlet kurumlarındaki çözülmeleri ilk teşhis eden rapordur."
               },
               {
                 "label": "Koçi Bey Raporu",
-                "d": "IV. Murada sunuldu; rüşvet, iltimas ve tımar bozulmasını cesaretle dile getirdi."
+                "d": "IV. Murad'a sunuldu; rüşvet, iltimas ve tımar bozulmasını cesaretle dile getirdi."
               },
               {
                 "label": "Mîzânü'l-Hak",
-                "d": "Kâtip Çelebinin eseri; medrese ilminin düşüşünü eleştirdi ve rasyonel çözüm aradı."
+                "d": "Kâtip Çelebi'nin eseri; medrese ilminin düşüşünü eleştirdi ve rasyonel çözüm aradı."
               }
             ]
           },
           {
             "label": "Islahat ve Anayasal Dönüşüm",
-            "desc": "19. yüzyılda sorunun Cedidde, yani yeni ve Batılı tarzda düzenlendiğinde görüldüğü kurumsallaşma evresidir.",
+            "desc": "19. yüzyılda sorunun Cedid'de, yani yeni ve Batılı tarzda düzenlendiğinde görüldüğü kurumsallaşma evresidir.",
             "branches": [
               {
                 "label": "Tanzimat (1839)",
@@ -1383,12 +1383,12 @@ window.INTERACTIVE = {
             {
               "side": "ic",
               "t": "Islahatçı Düşünce",
-              "d": "Risalelerle başlayan teşhis ve çözüm arayışı zamanla Cedidde karar kıldı."
+              "d": "Risalelerle başlayan teşhis ve çözüm arayışı zamanla Cedid'de karar kıldı."
             },
             {
               "side": "dis",
               "t": "Ticaret Yollarının Kayması",
-              "d": "Coğrafi Keşiflerle Atlantige kayan ticaret ve Avrupaya akan gümüş Akdenizi ve Osmanlıyı yalnızlaştırdı."
+              "d": "Coğrafi Keşiflerle Atlantik'e kayan ticaret ve Avrupa'ya akan gümüş Akdeniz'i ve Osmanlı'yı yalnızlaştırdı."
             },
             {
               "side": "dis",
@@ -1404,7 +1404,7 @@ window.INTERACTIVE = {
         },
         "quiz": [
           {
-            "q": "Coğrafi Keşiflerle gelen bol gümüşün Osmanlıda yol açtığı temel sorun nedir?",
+            "q": "Coğrafi Keşiflerle gelen bol gümüşün Osmanlı'da yol açtığı temel sorun nedir?",
             "options": [
               "Tımar sisteminin güçlenmesi",
               "Enflasyon ve gıda fiyatlarının artması",
@@ -1414,17 +1414,17 @@ window.INTERACTIVE = {
             "why": "Bol gümüş girişi ve tağşiş politikası pahalılığa ve toplumsal sarsıntıya yol açmıştır."
           },
           {
-            "q": "Rusyanın Balkanlardaki Slav ve Ortodoks halklarını kışkırtma politikası hangisidir?",
+            "q": "Rusya'nın Balkanlar'daki Slav ve Ortodoks halklarını kışkırtma politikası hangisidir?",
             "options": [
               "Panslavizm",
               "Manda yönetimi",
               "İltizam usulü"
             ],
             "answer": 0,
-            "why": "Rusya Panslavizm ile Balkanlarda nüfuzunu genişletmeyi ve Boğazlara ulaşmayı hedeflemiştir."
+            "why": "Rusya Panslavizm ile Balkanlar'da nüfuzunu genişletmeyi ve Boğazlar'a ulaşmayı hedeflemiştir."
           },
           {
-            "q": "Kâtip Çelebinin medreselerin ıslahı ve devletin durumu için yazdığı eser hangisidir?",
+            "q": "Kâtip Çelebi'nin medreselerin ıslahı ve devletin durumu için yazdığı eser hangisidir?",
             "options": [
               "Âsafnâme",
               "Mîzânü'l-Hak",
@@ -1447,49 +1447,49 @@ window.INTERACTIVE = {
         "takeaways": [
           {
             "t": "Rejim Krizi",
-            "d": "31 Mart Vakası II. Abdülhamidi tahttan indirdi, Bâb-ı Âli Baskını ise İttihat ve Terakkinin fiili tek parti iktidarını kurdu."
+            "d": "31 Mart Vakası II. Abdülhamid'i tahttan indirdi, Bâb-ı Âli Baskını ise İttihat ve Terakki'nin fiili tek parti iktidarını kurdu."
           },
           {
             "t": "Gönüllü Subaylar Destanı",
-            "d": "Karadan ve denizden yardım gidemeyince Mustafa Kemal, Enver, Ali Fethi, Nuri ve Halil gizlice Libyaya geçip yerel halkı örgütledi."
+            "d": "Karadan ve denizden yardım gidemeyince Mustafa Kemal, Enver, Ali Fethi, Nuri ve Halil gizlice Libya'ya geçip yerel halkı örgütledi."
           },
           {
-            "t": "Rumelinin Kaybı",
-            "d": "Ordunun terhis edilmesi ve siyasete karışması I. Balkan Savaşını bozguna çevirdi; batı sınırı Midye-Enez hattına geriledi."
+            "t": "Rumeli'nin Kaybı",
+            "d": "Ordunun terhis edilmesi ve siyasete karışması I. Balkan Savaşı'nı bozguna çevirdi; batı sınırı Midye-Enez hattına geriledi."
           },
           {
-            "t": "Edirnenin Geri Alınması",
-            "d": "Balkan devletlerinin birbirine düşmesinden yararlanan Enver Bey, Edirne ve Kırklareliyi kurtararak Meriç sınırını belirledi."
+            "t": "Edirne'nin Geri Alınması",
+            "d": "Balkan devletlerinin birbirine düşmesinden yararlanan Enver Bey, Edirne ve Kırklareli'yi kurtararak Meriç sınırını belirledi."
           }
         ],
         "concepts": [
           {
             "term": "II. Meşrutiyet",
-            "def": "23 Temmuz 1908de ilan edilen anayasal yönetim; özgürlük coşkusunun ardından siyasi belirsizlikler ve dış kayıplarla sarsıldı."
+            "def": "23 Temmuz 1908'de ilan edilen anayasal yönetim; özgürlük coşkusunun ardından siyasi belirsizlikler ve dış kayıplarla sarsıldı."
           },
           {
             "term": "31 Mart Vakası",
-            "def": "13 Nisan 1909da şeriat talebiyle çıkan ayaklanma; Hareket Ordusu tarafından bastırıldı ve II. Abdülhamid tahttan indirildi."
+            "def": "13 Nisan 1909'da şeriat talebiyle çıkan ayaklanma; Hareket Ordusu tarafından bastırıldı ve II. Abdülhamid tahttan indirildi."
           },
           {
             "term": "Hareket Ordusu",
-            "def": "Selanikten gelen; komutanı Mahmut Şevket Paşa, kurmay başkanı Mustafa Kemal olan ve isyanı bastıran ordu."
+            "def": "Selanik'ten gelen; komutanı Mahmut Şevket Paşa, kurmay başkanı Mustafa Kemal olan ve isyanı bastıran ordu."
           },
           {
             "term": "Bâb-ı Âli Baskını",
-            "def": "23 Ocak 1913te Enver Bey liderliğinde sadrazam hükümetinin silah zoruyla devrildiği darbe; tek parti yönetimi kuruldu."
+            "def": "23 Ocak 1913'te Enver Bey liderliğinde sadrazam hükümetinin silah zoruyla devrildiği darbe; tek parti yönetimi kuruldu."
           },
           {
             "term": "Gönüllü Subaylar",
-            "def": "Trablusgarpta tüccar veya gazeteci kılığıyla gizlice gidip kabileleri örgütleyen Mustafa Kemal, Enver, Ali Fethi, Nuri ve Halil."
+            "def": "Trablusgarp'ta tüccar veya gazeteci kılığıyla gizlice gidip kabileleri örgütleyen Mustafa Kemal, Enver, Ali Fethi, Nuri ve Halil."
           },
           {
             "term": "Uşi Antlaşması",
-            "def": "18 Ekim 1912; Trablusgarp ve Bingazi İtalyaya bırakıldı, Rodos ve On İki Ada geçici olarak verildi ve geri alınamadı."
+            "def": "18 Ekim 1912; Trablusgarp ve Bingazi İtalya'ya bırakıldı, Rodos ve On İki Ada geçici olarak verildi ve geri alınamadı."
           },
           {
             "term": "Balkan İttifakı",
-            "def": "Rusya teşvikiyle Bulgaristan, Sırbistan, Yunanistan ve Karadağın kurduğu; Ekim 1912de Osmanlıya saldıran ittifaktır."
+            "def": "Rusya teşvikiyle Bulgaristan, Sırbistan, Yunanistan ve Karadağ'ın kurduğu; Ekim 1912'de Osmanlı'ya saldıran ittifaktır."
           },
           {
             "term": "Midye-Enez Hattı",
@@ -1505,22 +1505,22 @@ window.INTERACTIVE = {
           {
             "year": "1909",
             "name": "31 Mart Vakası",
-            "desc": "Geri ayaklanma Hareket Ordusu ile bastırıldı; II. Abdülhamid tahttan indirildi, idare Bâb-ı Âliye kaydı."
+            "desc": "Geri ayaklanma Hareket Ordusu ile bastırıldı; II. Abdülhamid tahttan indirildi, idare Bâb-ı Âli'ye kaydı."
           },
           {
             "year": "1911",
             "name": "Trablusgarp Savaşı",
-            "desc": "28 Eylül ültimatomla İtalya Libyaya saldırdı; gönüllü subaylar gayrinizami direnişi örgütledi."
+            "desc": "28 Eylül ültimatomuyla İtalya Libya'ya saldırdı; gönüllü subaylar gayrinizami direnişi örgütledi."
           },
           {
             "year": "1912",
             "name": "Uşi ve I. Balkan Savaşı",
-            "desc": "18 Ekim Uşi ile Afrika kaybedildi; Ekimde Balkan İttifakı saldırdı, batı sınırı Midye-Enez hattına geriledi."
+            "desc": "18 Ekim Uşi ile Afrika kaybedildi; ekimde Balkan İttifakı saldırdı, batı sınırı Midye-Enez hattına geriledi."
           },
           {
             "year": "1913",
             "name": "Bâb-ı Âli ve II. Balkan",
-            "desc": "23 Ocak baskınıyla tek parti iktidarı kuruldu; Temmuzda Edirne ve Kırklareli geri alındı."
+            "desc": "23 Ocak baskınıyla tek parti iktidarı kuruldu; temmuzda Edirne ve Kırklareli geri alındı."
           }
         ],
         "matrix": {
@@ -1535,21 +1535,21 @@ window.INTERACTIVE = {
               "label": "31 Mart Vakası",
               "cells": [
                 "13 Nisan 1909",
-                "Hareket Ordusu bastırdı; taht değişti, idare Saraydan Bâb-ı Âli ve bürokrasiye kaydı."
+                "Hareket Ordusu bastırdı; taht değişti, idare Saray'dan Bâb-ı Âli ve bürokrasiye kaydı."
               ]
             },
             {
               "label": "Bâb-ı Âli Baskını",
               "cells": [
                 "23 Ocak 1913",
-                "İttihat ve Terakkinin fiili tek parti yönetimi kuruldu."
+                "İttihat ve Terakki'nin fiili tek parti yönetimi kuruldu."
               ]
             },
             {
               "label": "Uşi Antlaşması",
               "cells": [
                 "18 Ekim 1912",
-                "Trablusgarp ve Bingazi İtalyaya bırakıldı, Rodos ve On İki Ada verildi."
+                "Trablusgarp ve Bingazi İtalya'ya bırakıldı, Rodos ve On İki Ada verildi."
               ]
             },
             {
@@ -1586,7 +1586,7 @@ window.INTERACTIVE = {
               },
               {
                 "k": "Sonuç",
-                "v": "Uşi Antlaşması ile Kuzey Africadaki son topraklar kaybedildi."
+                "v": "Uşi Antlaşması ile Kuzey Afrika'daki son topraklar kaybedildi."
               }
             ]
           },
@@ -1603,18 +1603,18 @@ window.INTERACTIVE = {
               },
               {
                 "k": "Lojistik",
-                "v": "Anadoluya yakın ama 75.000 asker terhis edilmiş, ikmal yetersiz."
+                "v": "Anadolu'ya yakın ama 75.000 asker terhis edilmiş, ikmal yetersiz."
               },
               {
                 "k": "Sonuç",
-                "v": "Midye-Enez hattı; II. Balkanda Edirne ve Kırklareli geri alındı."
+                "v": "Midye-Enez hattı; II. Balkan'da Edirne ve Kırklareli geri alındı."
               }
             ]
           }
         },
         "quiz": [
           {
-            "q": "31 Mart Vakası sonrası II. Abdülhamidin tahttan indirilmesiyle idare merkezi nereye kaymıştır?",
+            "q": "31 Mart Vakası sonrası II. Abdülhamid'in tahttan indirilmesiyle idare merkezi nereye kaymıştır?",
             "options": [
               "Yıldız Sarayı",
               "Bâb-ı Âli ve İttihatçı bürokrasi",
@@ -1624,14 +1624,14 @@ window.INTERACTIVE = {
             "why": "Sarayın yetkisi azaldı; yönetim Bâb-ı Âli ve İttihat Terakki bürokrasisine kaydı."
           },
           {
-            "q": "Trablusgarp Savaşında Mustafa Kemal hangi takma adla bölgeye girip direnişi örgütlemiştir?",
+            "q": "Trablusgarp Savaşı'nda Mustafa Kemal hangi takma adla bölgeye girip direnişi örgütlemiştir?",
             "options": [
               "Naci Bey",
               "Şerif Bey",
               "Enver Bey"
             ],
             "answer": 1,
-            "why": "Mustafa Kemal Şerif Bey takma adıyla gizlice Libyaya geçmiş, gayrinizami harbi başlatmıştır."
+            "why": "Mustafa Kemal Şerif Bey takma adıyla gizlice Libya'ya geçmiş, gayrinizami harbi başlatmıştır."
           },
           {
             "q": "I. Balkan Savaşı sonunda batıyı belirleyen hat hangisidir?",
@@ -1657,7 +1657,7 @@ window.INTERACTIVE = {
         },
         "takeaways": [
           {
-            "t": "Mondrosun Ağır Faturası",
+            "t": "Mondros'un Ağır Faturası",
             "d": "7. ve 24. maddeler her stratejik noktayı ve altı vilayeti işgale açtı; asıl hedef doğuda bağımsız bir Ermenistan idi."
           },
           {
@@ -1676,15 +1676,15 @@ window.INTERACTIVE = {
         "concepts": [
           {
             "term": "Mondros Mütarekesi",
-            "def": "30 Ekim 1918de imzalanıp 31 Ekimde yürürlüğe giren ateşkes; Osmanlı'nın egemenliğini fiilen ortadan kaldırdı."
+            "def": "30 Ekim 1918'de imzalanıp 31 Ekim'de yürürlüğe giren ateşkes; Osmanlı'nın egemenliğini fiilen ortadan kaldırdı."
           },
           {
             "term": "7. Madde",
-            "def": "İtilaf Devletlerine güvenlik gerekçesiyle her stratejik noktayı işgal yetkisi verdi; Anadoluyu açık işgal sahasına çevirdi."
+            "def": "İtilaf Devletleri'ne güvenlik gerekçesiyle her stratejik noktayı işgal yetkisi verdi; Anadolu'yu açık işgal sahasına çevirdi."
           },
           {
             "term": "24. Madde",
-            "def": "Doğu Anadoludaki altı vilayette karışıklık çıkarsa işgal yetkisi; temel amaç bağımsız bir Ermenistan devleti kurmaktı."
+            "def": "Doğu Anadolu'daki altı vilayette karışıklık çıkarsa işgal yetkisi; temel amaç bağımsız bir Ermenistan devleti kurmaktı."
           },
           {
             "term": "Müdafaa-i Hukuk Cemiyetleri",
@@ -1692,7 +1692,7 @@ window.INTERACTIVE = {
           },
           {
             "term": "Zararlı Cemiyetler",
-            "def": "İşgalcilere boyun eğmeyi veya mandacılığı savunan cemiyetler; orn. İngiliz Muhipleri, Teâli-i İslam, Wilson Prensipleri."
+            "def": "İşgalcilere boyun eğmeyi veya mandacılığı savunan cemiyetler; örn. İngiliz Muhipleri, Teâli-i İslam, Wilson Prensipleri."
           },
           {
             "term": "Azınlık Cemiyetleri",
@@ -1700,38 +1700,38 @@ window.INTERACTIVE = {
           },
           {
             "term": "Kuva-yı Milliye",
-            "def": "Ordu terhis edilince halkın kendi imkanlarıyla kurduğu milis güçleri; ilk direnişler Ödemiş ve Ayvalık çevresinde çıktı."
+            "def": "Ordu terhis edilince halkın kendi imkânlarıyla kurduğu milis güçleri; ilk direnişler Ödemiş ve Ayvalık çevresinde çıktı."
           },
           {
             "term": "Havza Genelgesi",
-            "def": "28 Mayıs 1919daki ilk eylem çağrısı; yurtta miting, protesto telgrafı ve silahların teslim edilmemesini istedi."
+            "def": "28 Mayıs 1919'daki ilk eylem çağrısı; yurtta miting, protesto telgrafı ve silahların teslim edilmemesini istedi."
           }
         ],
         "timeline": [
           {
             "year": "1918",
             "name": "Mondros Mütarekesi",
-            "desc": "30 Ekimde imzalandı; ordular terhis edildi, işgallerin hukuki zemini hazırlandı."
+            "desc": "30 Ekim'de imzalandı; ordular terhis edildi, işgallerin hukuki zemini hazırlandı."
           },
           {
             "year": "1918",
             "name": "İstanbul Önünde 61 Parça Filo",
-            "desc": "13 Kasımda müttefik donanması demirledi; Mustafa Kemal Geldikleri gibi giderler dedi."
+            "desc": "13 Kasım'da müttefik donanması demirledi; Mustafa Kemal “Geldikleri gibi giderler” dedi."
           },
           {
             "year": "1919",
-            "name": "İzmirin İşgali",
-            "desc": "15 Mayista Yunan işgali şok yarattı; Anadolu genelinde protesto mitingleri başladı."
+            "name": "İzmir'in İşgali",
+            "desc": "15 Mayıs'ta Yunan işgali şok yarattı; Anadolu genelinde protesto mitingleri başladı."
           },
           {
             "year": "1919",
-            "name": "Samsuna Çıkış",
-            "desc": "19 Mayista 9. Ordu Müfettişi Mustafa Kemal Paşa Samsuna ayak bastı; hazırlık safhası başladı."
+            "name": "Samsun'a Çıkış",
+            "desc": "19 Mayıs'ta 9. Ordu Müfettişi Mustafa Kemal Paşa Samsun'a ayak bastı; hazırlık safhası başladı."
           },
           {
             "year": "1919",
             "name": "Havza Genelgesi",
-            "desc": "28 Mayista yayımlandı; uykudaki milli bilinci uyandırdı ve miting dalgasını başlattı."
+            "desc": "28 Mayıs'ta yayımlandı; uykudaki milli bilinci uyandırdı ve miting dalgasını başlattı."
           }
         ],
         "matrix": {
@@ -1746,21 +1746,21 @@ window.INTERACTIVE = {
               "label": "İngilizler",
               "cells": [
                 "Musul, Urfa, Çanakkale, İstanbul önleri",
-                "61 parçalık filo 13 Kasım 1918de İstanbula demirledi."
+                "61 parçalık filo 13 Kasım 1918'de İstanbul'a demirledi."
               ]
             },
             {
               "label": "Fransızlar",
               "cells": [
                 "Çukurova, Suriye",
-                "Ermeni çeteleriyle işbirliğine karşı Güneyde halk direnişi doğdu."
+                "Ermeni çeteleriyle işbirliğine karşı güneyde halk direnişi doğdu."
               ]
             },
             {
               "label": "İtalyanlar",
               "cells": [
                 "Antalya, Konya",
-                "Trablusgarp sonrası Ege ve Akdenizde pay alma girişimidir."
+                "Trablusgarp sonrası Ege ve Akdeniz'de pay alma girişimidir."
               ]
             },
             {
@@ -1787,7 +1787,7 @@ window.INTERACTIVE = {
               },
               {
                 "label": "Trabzon Muhafaza-i Hukuk-ı Milliye",
-                "d": "Karadenizde işgallere ve Ermeni tehdidine karşı halk savunmasını örgütledi."
+                "d": "Karadeniz'de işgallere ve Ermeni tehdidine karşı halk savunmasını örgütledi."
               }
             ]
           },
@@ -1811,11 +1811,11 @@ window.INTERACTIVE = {
           },
           {
             "label": "Azınlık Cemiyetleri",
-            "desc": "İtilaf Devletlerinin desteğiyle Osmanlı topraklarında bağımsız devlet kurmayı veya sınırlarını genişletmeyi amaçladı.",
+            "desc": "İtilaf Devletleri'nin desteğiyle Osmanlı topraklarında bağımsız devlet kurmayı veya sınırlarını genişletmeyi amaçladı.",
             "branches": [
               {
                 "label": "Rum Cemiyetleri",
-                "d": "Mavri Mira, Etniki Eterya ve Pontus Rum cemiyetleri Karadeniz ve Egede ayrılık hedefledi."
+                "d": "Mavri Mira, Etniki Eterya ve Pontus Rum cemiyetleri Karadeniz ve Ege'de ayrılık hedefledi."
               },
               {
                 "label": "Ermeni Cemiyetleri",
@@ -1842,16 +1842,16 @@ window.INTERACTIVE = {
               },
               {
                 "k": "Sonuç",
-                "v": "Milli iradenin Anadoluya kaymasına ve yeni meclisin açılmasına zemin hazırladı."
+                "v": "Milli iradenin Anadolu'ya kaymasına ve yeni meclisin açılmasına zemin hazırladı."
               }
             ]
           },
           "right": {
-            "title": "ANADOLUDA MİLLİ DİRENİŞ",
+            "title": "ANADOLU'DA MİLLİ DİRENİŞ",
             "points": [
               {
                 "k": "Tutum",
-                "v": "İşgalleri tanımadı, kurtuluşu Anadoluda aradı."
+                "v": "İşgalleri tanımadı, kurtuluşu Anadolu'da aradı."
               },
               {
                 "k": "Yetki",
@@ -1859,18 +1859,18 @@ window.INTERACTIVE = {
               },
               {
                 "k": "Yöntem",
-                "v": "Miting ve protesto, silahların Anadoluya kaçırılması, milis direnişi."
+                "v": "Miting ve protesto, silahların Anadolu'ya kaçırılması, milis direnişi."
               },
               {
                 "k": "Sonuç",
-                "v": "Havza ve Amasya ile başlayan süreç ulusal bilince ve Milli Mücadeleye dönüştü."
+                "v": "Havza ve Amasya ile başlayan süreç ulusal bilince ve Milli Mücadele'ye dönüştü."
               }
             ]
           }
         },
         "quiz": [
           {
-            "q": "Mondros Mütarekesinin hangi maddesi her stratejik noktanın işgaline yetki veriyordu?",
+            "q": "Mondros Mütarekesi'nin hangi maddesi her stratejik noktanın işgaline yetki veriyordu?",
             "options": [
               "7. Madde",
               "24. Madde",
@@ -1880,7 +1880,7 @@ window.INTERACTIVE = {
             "why": "7. Madde güvenlik gerekçesiyle her noktanın işgalini; 24. Madde ise altı vilayeti konu alır."
           },
           {
-            "q": "Mustafa Kemal Paşanın mitingler düzenlenmesini isteyen ilk belgesi hangisidir?",
+            "q": "Mustafa Kemal Paşa'nın mitingler düzenlenmesini isteyen ilk belgesi hangisidir?",
             "options": [
               "Amasya Genelgesi",
               "Havza Genelgesi",
@@ -1890,7 +1890,7 @@ window.INTERACTIVE = {
             "why": "28 Mayıs 1919 tarihli Havza Genelgesi milli uyanışı başlatan ilk eylem çağrısıdır."
           },
           {
-            "q": "Aşağıdakilerden hangisi Kuva-yı Milliyenin faydalarından biri değildir?",
+            "q": "Aşağıdakilerden hangisi Kuva-yı Milliye'nin faydalarından biri değildir?",
             "options": [
               "Düşman ilerleyişini yavaşlatması",
               "Düzenli orduya zaman kazandırması",
@@ -1922,7 +1922,7 @@ window.INTERACTIVE = {
           },
           {
             "t": "Egemenliğin Ankara'ya İntikali",
-            "d": "Misak-ı Milli ve 16 Mart 1920 İstanbul işgali, Ankarada yeni bir meclisin toplanmasını meşrulaştırdı."
+            "d": "Misak-ı Milli ve 16 Mart 1920 İstanbul işgali, Ankara'da yeni bir meclisin toplanmasını meşrulaştırdı."
           },
           {
             "t": "Kurucu Meclis",
@@ -1936,7 +1936,7 @@ window.INTERACTIVE = {
           },
           {
             "term": "Erzurum Kongresi",
-            "def": "23 Temmuz - 7 Ağustos 1919; manda ve himaye reddedildi, Misak-ı Millinin temelleri atıldı ve Heyet-i Temsiliye kuruldu."
+            "def": "23 Temmuz - 7 Ağustos 1919; manda ve himaye reddedildi, Misak-ı Milli'nin temelleri atıldı ve Heyet-i Temsiliye kuruldu."
           },
           {
             "term": "Sivas Kongresi",
@@ -1948,19 +1948,19 @@ window.INTERACTIVE = {
           },
           {
             "term": "Misak-ı Milli",
-            "def": "28 Ocak 1920de Son Osmanlı Meclis-i Mebusanınca kabul edilen; vatanın sınırlarını ve tam bağımsızlığı ilan eden kararlardır."
+            "def": "28 Ocak 1920'de Son Osmanlı Meclis-i Mebusanı'nca kabul edilen; vatanın sınırlarını ve tam bağımsızlığı ilan eden kararlardır."
           },
           {
             "term": "Meclis Hükümeti",
-            "def": "I. TBMMnin benimsediği, yasama, yürütme ve yargı yetkisini mecliste toplayan Güçler Birliği esasına dayalı sistemdir."
+            "def": "I. TBMM'nin benimsediği, yasama, yürütme ve yargı yetkisini mecliste toplayan Güçler Birliği esasına dayalı sistemdir."
           },
           {
             "term": "Hıyanet-i Vataniye Kanunu",
-            "def": "29 Nisan 1920de kabul edilen; devlet güvenliğini ve meclisin otoritesini korumaya yönelik ilk temel kanundur."
+            "def": "29 Nisan 1920'de kabul edilen; devlet güvenliğini ve meclisin otoritesini korumaya yönelik ilk temel kanundur."
           },
           {
             "term": "İstiklal Mahkemeleri",
-            "def": "18 Eylül 1920de kurulan; yargı yetkisini meclisin bizzat kullandığı, ayaklanma ve ihanetleri engelleyen olağanüstü mahkemelerdir."
+            "def": "18 Eylül 1920'de kurulan; yargı yetkisini meclisin bizzat kullandığı, ayaklanma ve ihanetleri engelleyen olağanüstü mahkemelerdir."
           }
         ],
         "timeline": [
@@ -1972,7 +1972,7 @@ window.INTERACTIVE = {
           {
             "year": "Tem-Ağu 1919",
             "name": "Erzurum Kongresi",
-            "desc": "Manda ve himaye reddedildi, Misak-ı Millinin temelleri atıldı ve Heyet-i Temsiliye seçildi."
+            "desc": "Manda ve himaye reddedildi, Misak-ı Milli'nin temelleri atıldı ve Heyet-i Temsiliye seçildi."
           },
           {
             "year": "Eyl 1919",
@@ -1982,17 +1982,17 @@ window.INTERACTIVE = {
           {
             "year": "Oca 1920",
             "name": "Misak-ı Milli",
-            "desc": "28 Ocakta kabul edildi; 16 Mart 1920de İstanbul işgal edilip mebuslar sürgüne gönderildi."
+            "desc": "28 Ocak'ta kabul edildi; 16 Mart 1920'de İstanbul işgal edilip mebuslar sürgüne gönderildi."
           },
           {
             "year": "Nis 1920",
             "name": "I. TBMM'nin Açılışı",
-            "desc": "23 Nisanda Ankarada açıldı; Mustafa Kemal 110 oyla meclis başkanı seçildi."
+            "desc": "23 Nisan'da Ankara'da açıldı; Mustafa Kemal 110 oyla meclis başkanı seçildi."
           }
         ],
         "matrix": {
           "rowTerm": "Kuruluş",
-          "hint": "Amasyadan TBMMye karar basamakları. Mobilde tabloyu yana kaydırın.",
+          "hint": "Amasya'dan TBMM'ye karar basamakları. Mobilde tabloyu yana kaydırın.",
           "axes": [
             "Tarih",
             "Yer",
@@ -2036,11 +2036,11 @@ window.INTERACTIVE = {
         "tree": [
           {
             "label": "I. Müdafaa-i Hukuk Grubu",
-            "desc": "10 Mayıs 1921de Mustafa Kemal Paşa tarafından kurulan çoğunluk grubu; kararları hızlı alma amacı taşıyordu.",
+            "desc": "10 Mayıs 1921'de Mustafa Kemal Paşa tarafından kurulan çoğunluk grubu; kararları hızlı alma amacı taşıyordu.",
             "branches": [
               {
                 "label": "II. Müdafaa-i Hukuk Grubu",
-                "d": "Temmuz 1922de kurulan muhalefet; meclis üstünlüğünü ve şahsi yönetimin sınırlandırılmasını savundu."
+                "d": "Temmuz 1922'de kurulan muhalefet; meclis üstünlüğünü ve şahsi yönetimin sınırlandırılmasını savundu."
               }
             ]
           },
@@ -2061,7 +2061,7 @@ window.INTERACTIVE = {
           },
           {
             "label": "Tesanüt ve Islahat Grupları",
-            "desc": "Tesanüt eski İttihatçıların dayanışma grubudur; Islahat muhafazakar ve kademeli yeniliği savunur.",
+            "desc": "Tesanüt eski İttihatçıların dayanışma grubudur; Islahat muhafazakâr ve kademeli yeniliği savunur.",
             "branches": []
           }
         ],
@@ -2083,7 +2083,7 @@ window.INTERACTIVE = {
               },
               {
                 "k": "Örgütlenme",
-                "v": "Yerel direniş odaklarını Ankarada merkezileştirdi."
+                "v": "Yerel direniş odaklarını Ankara'da merkezileştirdi."
               }
             ]
           },
@@ -2104,14 +2104,14 @@ window.INTERACTIVE = {
               },
               {
                 "k": "Örgütlenme",
-                "v": "4 Mayıs 1920de meclis içinden seçilen 11 kişilik İcra Vekilleri Heyeti."
+                "v": "4 Mayıs 1920'de meclis içinden seçilen 11 kişilik İcra Vekilleri Heyeti."
               }
             ]
           }
         },
         "quiz": [
           {
-            "q": "Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır ifadesi hangi belgededir?",
+            "q": "“Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır” ifadesi hangi belgededir?",
             "options": [
               "Amasya Genelgesi",
               "Erzurum Bildirisi",
@@ -2128,10 +2128,10 @@ window.INTERACTIVE = {
               "Amasya Bildirisi"
             ],
             "answer": 1,
-            "why": "Erzurum Kongresinde milli iradeyi temsil edecek Heyet-i Temsiliye seçilmiştir."
+            "why": "Erzurum Kongresi'nde milli iradeyi temsil edecek Heyet-i Temsiliye seçilmiştir."
           },
           {
-            "q": "I. TBMMnin benimsediği hükümet sistemi hangisidir?",
+            "q": "I. TBMM'nin benimsediği hükümet sistemi hangisidir?",
             "options": [
               "Parlamenter monarşi",
               "Başkanlık sistemi",
@@ -2154,38 +2154,38 @@ window.INTERACTIVE = {
         },
         "takeaways": [
           {
-            "t": "Kuva-yı Milliyeden Düzenli Orduya",
-            "d": "Gediz Taarruzunun başarısızlığı milisle zafer kazanılamayacağını kanıtladı; Batı Cephesi ikiye bölünüp düzenli orduya geçildi."
+            "t": "Kuva-yı Milliye'den Düzenli Orduya",
+            "d": "Gediz Taarruzu'nun başarısızlığı milisle zafer kazanılamayacağını kanıtladı; Batı Cephesi ikiye bölünüp düzenli orduya geçildi."
           },
           {
             "t": "Üç Cephe Dengesi",
-            "d": "Doğuda Gümrü, Güneyde Ankara Antlaşması ile güvenlik sağlandı; kaynaklar ana tiyatro olan Batı Cephesine aktarıldı."
+            "d": "Doğuda Gümrü, güneyde Ankara Antlaşması ile güvenlik sağlandı; kaynaklar ana tiyatro olan Batı Cephesi'ne aktarıldı."
           },
           {
             "t": "Sakarya Dönüm Noktası",
             "d": "22 gün süren muharebede sath-ı müdafaa stratejisi kazanıldı; Mustafa Kemal Gazi unvanı ve mareşallik rütbesini aldı."
           },
           {
-            "t": "Topyekün Seferberlik",
-            "d": "Tekâlif-i Milliye ile her evden giysi, ticaretin %40ına ve hayvanların %20sine el konularak ordu beslendi."
+            "t": "Topyekûn Seferberlik",
+            "d": "Tekâlif-i Milliye ile her evden giysi, ticaretin %40'ına ve hayvanların %20'sine el konularak ordu beslendi."
           }
         ],
         "concepts": [
           {
             "term": "Kuva-yı Milliye",
-            "def": "Halkın kendi imkanlarıyla kurduğu düzensiz milis birlikleri; disiplin eksikliği ve keyfi uygulamalar nedeniyle yerini düzenli orduya bıraktı."
+            "def": "Halkın kendi imkânlarıyla kurduğu düzensiz milis birlikleri; disiplin eksikliği ve keyfi uygulamalar nedeniyle yerini düzenli orduya bıraktı."
           },
           {
             "term": "Gediz Taarruzu",
-            "def": "24 Ekim 1920de Kuva-yı Milliye ile başlatılan başarısız taarruz; düzenli orduya geçişin en somut gerekçesi olmuştur."
+            "def": "24 Ekim 1920'de Kuva-yı Milliye ile başlatılan başarısız taarruz; düzenli orduya geçişin en somut gerekçesi olmuştur."
           },
           {
             "term": "Tekâlif-i Milliye",
-            "def": "7-8 Ağustos 1921de yayımlanan topyekün seferberlik emirleri; giysi, gıda, taşıt ve hayvanların belirli oranlarına el konuldu."
+            "def": "7-8 Ağustos 1921'de yayımlanan topyekûn seferberlik emirleri; giysi, gıda, taşıt ve hayvanların belirli oranlarına el konuldu."
           },
           {
             "term": "Gümrü Antlaşması",
-            "def": "3 Aralık 1920; Ermenistanla imzalandı. TBMMnin uluslararası alanda imzaladığı ilk resmi antlaşmadır."
+            "def": "3 Aralık 1920; Ermenistan'la imzalandı. TBMM'nin uluslararası alanda imzaladığı ilk resmi antlaşmadır."
           },
           {
             "term": "Ankara Antlaşması",
@@ -2193,11 +2193,11 @@ window.INTERACTIVE = {
           },
           {
             "term": "Sakarya Meydan Muharebesi",
-            "def": "23 Ağustos - 13 Eylül 1921; 22 gün süren savaşta Yunan taarruzu kırıldı, 1683ten beri süren geri çekiliş son buldu."
+            "def": "23 Ağustos - 13 Eylül 1921; 22 gün süren savaşta Yunan taarruzu kırıldı, 1683'ten beri süren geri çekiliş son buldu."
           },
           {
             "term": "Başkomutanlık",
-            "def": "Kütahya-Eskişehir yenilgisinden sonra Mustafa Kemal Paşaya 3 aylığına devredilen yetki; taarruzun hazırlığını sağladı."
+            "def": "Kütahya-Eskişehir yenilgisinden sonra Mustafa Kemal Paşa'ya 3 aylığına devredilen yetki; taarruzun hazırlığını sağladı."
           },
           {
             "term": "Mudanya Mütarekesi",
@@ -2213,12 +2213,12 @@ window.INTERACTIVE = {
           {
             "year": "Mar-Nis 1921",
             "name": "II. İnönü Muharebesi",
-            "desc": "İsmet Paşa savunmayı başardı; milletin makûs talihinin de yendiği telgrafla duyuruldu."
+            "desc": "İsmet Paşa savunmayı başardı; milletin makûs talihinin de yenildiği telgrafla duyuruldu."
           },
           {
             "year": "Tem 1921",
             "name": "Kütahya-Eskişehir",
-            "desc": "Üstün taarruz karşısında ordumuz Sakaryanın doğusuna çekildi; Başkomutanlık yetkisi devralındı."
+            "desc": "Üstün taarruz karşısında ordumuz Sakarya'nın doğusuna çekildi; Başkomutanlık yetkisi devralındı."
           },
           {
             "year": "Ağu-Eyl 1921",
@@ -2228,12 +2228,12 @@ window.INTERACTIVE = {
           {
             "year": "Ağu 1922",
             "name": "Büyük Taarruz",
-            "desc": "26-30 Ağustos'ta Dumlupınarda Yunan ordusu imha edildi, 9 Eylülde İzmire girildi."
+            "desc": "26-30 Ağustos'ta Dumlupınar'da Yunan ordusu imha edildi, 9 Eylül'de İzmir'e girildi."
           }
         ],
         "matrix": {
           "rowTerm": "Cephe",
-          "hint": "Üç cephenin askeri yapımı ve kapatan antlaşmalar. Mobilde tabloyu yana kaydırın.",
+          "hint": "Üç cephenin askeri yapısı ve kapatan antlaşmalar. Mobilde tabloyu yana kaydırın.",
           "axes": [
             "Doğu Cephesi",
             "Güney Cephesi",
@@ -2253,7 +2253,7 @@ window.INTERACTIVE = {
               "cells": [
                 "15. Kolordu (düzenli)",
                 "Kuva-yı Milliye halk direnişi",
-                "Kuva-yı Milliyeden düzenli orduya"
+                "Kuva-yı Milliye'den düzenli orduya"
               ]
             },
             {
@@ -2295,7 +2295,7 @@ window.INTERACTIVE = {
             "branches": [
               {
                 "label": "Batı Cephesi",
-                "d": "İsmet Paşa komutasında Kuzey Cephesi; İnönü zaferlerinden Büyük Taarruza uzanan ana tiyatrodur."
+                "d": "İsmet Paşa komutasında Kuzey Cephesi; İnönü zaferlerinden Büyük Taarruz'a uzanan ana tiyatrodur."
               },
               {
                 "label": "Güney Cephesi",
@@ -2303,7 +2303,7 @@ window.INTERACTIVE = {
               },
               {
                 "label": "Doğu Cephesi",
-                "d": "Kâzım Karabekirin 15. Kolordusu Gümrü zaferiyle doğuyu güvene aldı, birlikler Batıya kaydırıldı."
+                "d": "Kâzım Karabekir'in 15. Kolordusu Gümrü zaferiyle doğuyu güvene aldı, birlikler batıya kaydırıldı."
               }
             ]
           }
@@ -2326,7 +2326,7 @@ window.INTERACTIVE = {
               },
               {
                 "k": "İşlev",
-                "v": "Düşmanı durdurmak, halkı korumak ve TBMMe zaman kazandırmak."
+                "v": "Düşmanı durdurmak, halkı korumak ve TBMM'ye zaman kazandırmak."
               }
             ]
           },
@@ -2347,41 +2347,41 @@ window.INTERACTIVE = {
               },
               {
                 "k": "Sonuç",
-                "v": "İnönüden Büyük Taarruza zafer ve Mudanya ile barış."
+                "v": "İnönü'den Büyük Taarruz'a zafer ve Mudanya ile barış."
               }
             ]
           }
         },
         "quiz": [
           {
-            "q": "Kuva-yı Milliyeden düzenli orduya geçişi kanıtlayan başarısızlık hangisidir?",
+            "q": "Kuva-yı Milliye'den düzenli orduya geçişi kanıtlayan başarısızlık hangisidir?",
             "options": [
               "I. İnönü Muharebesi",
               "Gediz Taarruzu",
               "Kütahya-Eskişehir Muharebeleri"
             ],
             "answer": 1,
-            "why": "24 Ekim 1920 Gediz Taarruzunun başarısızlığı üzerine düzenli orduya geçilmiştir."
+            "why": "24 Ekim 1920 Gediz Taarruzu'nun başarısızlığı üzerine düzenli orduya geçilmiştir."
           },
           {
-            "q": "TBMMnin uluslararası alanda imzaladığı ilk resmi antlaşma hangisidir?",
+            "q": "TBMM'nin uluslararası alanda imzaladığı ilk resmi antlaşma hangisidir?",
             "options": [
               "Ankara Antlaşması",
               "Moskova Antlaşması",
               "Gümrü Antlaşması"
             ],
             "answer": 2,
-            "why": "3 Aralık 1920de Ermenistanla imzalanan Gümrü Antlaşması TBMMnin ilk resmi antlaşmasıdır."
+            "why": "3 Aralık 1920'de Ermenistan'la imzalanan Gümrü Antlaşması TBMM'nin ilk resmi antlaşmasıdır."
           },
           {
-            "q": "Sakarya Meydan Muharebesi sonrası Mustafa Kemal Paşaya verilen unvan ve rütbeler hangileridir?",
+            "q": "Sakarya Meydan Muharebesi sonrası Mustafa Kemal Paşa'ya verilen unvan ve rütbeler hangileridir?",
             "options": [
               "Halaskar ve general",
               "Gazi ve mareşal",
               "Reis ve başkomutan"
             ],
             "answer": 1,
-            "why": "Sakarya zaferi sonrası Mustafa Kemal Paşaya Gazi unvanı ve mareşallik rütbesi verilmiştir."
+            "why": "Sakarya zaferi sonrası Mustafa Kemal Paşa'ya Gazi unvanı ve mareşallik rütbesi verilmiştir."
           }
         ]
       },
@@ -2399,11 +2399,11 @@ window.INTERACTIVE = {
         "takeaways": [
           {
             "t": "Saltanatın Kaldırılması Oyunu Bozdu",
-            "d": "İtilaf Devletlerinin iki hükümeti de davet ederek Türk tarafını bölmek istemesi üzerine 1 Kasım 1922de saltanat kaldırıldı."
+            "d": "İtilaf Devletleri'nin iki hükümeti de davet ederek Türk tarafını bölmek istemesi üzerine 1 Kasım 1922'de saltanat kaldırıldı."
           },
           {
-            "t": "İsmet Paşanın Duruşu",
-            "d": "Ben buraya Mondrosdan değil, Mudanyadan geldim sözü, masaya eşit ve muzaffer devlet olarak oturmayı ifade eder."
+            "t": "İsmet Paşa'nın Duruşu",
+            "d": "“Ben buraya Mondros'tan değil, Mudanya'dan geldim” sözü, masaya eşit ve muzaffer devlet olarak oturmayı ifade eder."
           },
           {
             "t": "Kapitülasyonların Tam Kaldırılması",
@@ -2411,41 +2411,41 @@ window.INTERACTIVE = {
           },
           {
             "t": "Lozan Tapu Senedidir",
-            "d": "143 madde ve 17 ekle 24 Temmuz 1923te imzalanan antlaşma, Cumhuriyetin uluslararası hukuktaki kurucu belgesidir."
+            "d": "143 madde ve 17 ekle 24 Temmuz 1923'te imzalanan antlaşma, Cumhuriyetin uluslararası hukuktaki kurucu belgesidir."
           }
         ],
         "concepts": [
           {
             "term": "Saltanatın Kaldırılması",
-            "def": "1 Kasım 1922de kabul edilen kanun; İstanbul Hükümeti hukuken sona erdi ve Lozanda temsil yetkisi TBMMe geçti."
+            "def": "1 Kasım 1922'de kabul edilen kanun; İstanbul Hükümeti hukuken sona erdi ve Lozan'da temsil yetkisi TBMM'ye geçti."
           },
           {
             "term": "Kapitülasyonlar",
-            "def": "Osmanlıda yabancılara tanınan imtiyazlar; Lozanda adli, mali ve idari tümü kayıtsız şartsız kaldırıldı."
+            "def": "Osmanlı'da yabancılara tanınan imtiyazlar; Lozan'da adli, mali ve idari tümü kayıtsız şartsız kaldırıldı."
           },
           {
             "term": "Karaağaç",
-            "def": "Yunanistanın ödemesi gereken savaş tazminatı yerine Doğu Trakya sınırındaki bu bölge Türkiyeye devredildi."
+            "def": "Yunanistan'ın ödemesi gereken savaş tazminatı yerine Doğu Trakya sınırındaki bu bölge Türkiye'ye devredildi."
           },
           {
             "term": "Düyun-u Umumiye",
-            "def": "Osmanlı borçlarının toplandığı idare; Lozan sonrasi kaldırıldı, borçlar bölünüp Türkiyenin payı kâğıt para üzerinden taksitlendirildi."
+            "def": "Osmanlı borçlarının toplandığı idare; Lozan sonrası kaldırıldı, borçlar bölünüp Türkiye'nin payı kâğıt para üzerinden taksitlendirildi."
           },
           {
             "term": "Nüfus Mübadelesi",
-            "def": "İstanbul Rumlari ve Batı Trakya Türkleri dışında Türkiyedeki Rumlarla Yunanistandaki Türklerin zorunlu nüfus değişimi kararlaştırıldı."
+            "def": "İstanbul Rumları ve Batı Trakya Türkleri dışında Türkiye'deki Rumlarla Yunanistan'daki Türklerin zorunlu nüfus değişimi kararlaştırıldı."
           },
           {
             "term": "Boğazlar Komisyonu",
-            "def": "Lozanda başkanı Türk olan uluslararası bir komisyon kuruldu; 1936 Montrö ile tam Türk egemenliğine devredildi."
+            "def": "Lozan'da başkanı Türk olan uluslararası bir komisyon kuruldu; 1936 Montrö ile tam Türk egemenliğine devredildi."
           },
           {
             "term": "Musul Meselesi",
-            "def": "Lozanda çözülemeyen tek konu; Türkiye ile İngiltere arasında ikili görüşmelere bırakıldı, 1926da çözüldü."
+            "def": "Lozan'da çözülemeyen tek konu; Türkiye ile İngiltere arasında ikili görüşmelere bırakıldı, 1926'da çözüldü."
           },
           {
             "term": "Patrikhane",
-            "def": "Fanari Rum Patrikhanesinin yetkileri sınırlandı; Rumların Türkiye içinde dini bir merkeze bağlılık sorunu ele alındı."
+            "def": "Fener Rum Patrikhanesi'nin yetkileri sınırlandı; Rumların Türkiye içinde dini bir merkeze bağlılık sorunu ele alındı."
           }
         ],
         "timeline": [
@@ -2457,22 +2457,22 @@ window.INTERACTIVE = {
           {
             "year": "Kas 1922",
             "name": "Saltanatın Kaldırılması",
-            "desc": "1 Kasimda saltanat kaldırıldı; Vahdettin ülkeyi terk etti, temsil yetkisi TBMMe geçti."
+            "desc": "1 Kasım'da saltanat kaldırıldı; Vahdettin ülkeyi terk etti, temsil yetkisi TBMM'ye geçti."
           },
           {
             "year": "Kas 1922",
             "name": "I. Dönem Başladı",
-            "desc": "20 Kasımda I. Dönem görüşmeleri başladı; Lord Curzon Sevrin hafifletilmesini dayatmaya çalıştı."
+            "desc": "20 Kasım'da I. Dönem görüşmeleri başladı; Lord Curzon Sevr'in hafifletilmesini dayatmaya çalıştı."
           },
           {
             "year": "Şub 1923",
             "name": "Kesinti",
-            "desc": "4 Şubatta görüşmeler kesildi; arada İzmir İktisat Kongresi ile ekonomik bağımsızlık ilan edildi."
+            "desc": "4 Şubat'ta görüşmeler kesildi; arada İzmir İktisat Kongresi ile ekonomik bağımsızlık ilan edildi."
           },
           {
             "year": "Tem 1923",
             "name": "İmza",
-            "desc": "24 Temmuz 1923te Rumine Sarayında Lozan Barış Antlaşması imzalandı."
+            "desc": "24 Temmuz 1923'te Rumine Sarayı'nda Lozan Barış Antlaşması imzalandı."
           }
         ],
         "factors": {
@@ -2495,12 +2495,12 @@ window.INTERACTIVE = {
             {
               "side": "dis",
               "t": "İtilaf Devletleri Arasındaki Ayrılık",
-              "d": "İngiltere, Fransa ve İtalya arasındaki çatışma Türkiyenin manevra alanını genişletti."
+              "d": "İngiltere, Fransa ve İtalya arasındaki çatışma Türkiye'nin manevra alanını genişletti."
             },
             {
               "side": "dis",
               "t": "İzmir İktisat Kongresi",
-              "d": "Kesinti döneminde ekonomik bağımsızlık ilanı, Türkiyenin yeni savaşı göze alabileceğini gösterdi."
+              "d": "Kesinti döneminde ekonomik bağımsızlık ilanı, Türkiye'nin yeni savaşı göze alabileceğini gösterdi."
             }
           ]
         },
@@ -2514,15 +2514,15 @@ window.INTERACTIVE = {
               },
               {
                 "k": "Baskı",
-                "v": "Lord Curzon Mondros mantığıyla Sevrin hafifletilmesini dayatmaya çalıştı."
+                "v": "Lord Curzon Mondros mantığıyla Sevr'in hafifletilmesini dayatmaya çalıştı."
               },
               {
                 "k": "Türk Duruşu",
-                "v": "Mondrosdan değil Mudanyadan geldik; bağımsızlık talebi tavizsiz."
+                "v": "Mondros'tan değil Mudanya'dan geldik; bağımsızlık talebi tavizsiz."
               },
               {
                 "k": "Sonuç",
-                "v": "4 Şubatta tıkanma; görüşmeler kesintiye uğradı."
+                "v": "4 Şubat'ta tıkanma; görüşmeler kesintiye uğradı."
               }
             ]
           },
@@ -2539,45 +2539,45 @@ window.INTERACTIVE = {
               },
               {
                 "k": "Türk Duruşu",
-                "v": "Kapitülasyonların tam kaldırılması ve Karaağaçın tazminat olarak alınması."
+                "v": "Kapitülasyonların tam kaldırılması ve Karaağaç'ın tazminat olarak alınması."
               },
               {
                 "k": "Sonuç",
-                "v": "24 Temmuzda 143 maddelik antlaşma imzalandı."
+                "v": "24 Temmuz'da 143 maddelik antlaşma imzalandı."
               }
             ]
           }
         },
         "quiz": [
           {
-            "q": "Lozan davetinin iki hükümeti birden kapsaması üzerine Türkiyenin aldığı karar nedir?",
+            "q": "Lozan davetinin iki hükümeti birden kapsaması üzerine Türkiye'nin aldığı karar nedir?",
             "options": [
               "Konferansa katılmamak",
               "Saltanatı kaldırmak",
               "Heyeti geri çekmek"
             ],
             "answer": 1,
-            "why": "1 Kasım 1922de saltanat kaldırılarak İstanbul Hükümeti hukuken sona erdi ve temsil yetkisi TBMMe geçti."
+            "why": "1 Kasım 1922'de saltanat kaldırılarak İstanbul Hükümeti hukuken sona erdi ve temsil yetkisi TBMM'ye geçti."
           },
           {
-            "q": "Lozanda çözülemeyen ve ikili görüşmelere bırakılan tek konu hangisidir?",
+            "q": "Lozan'da çözülemeyen ve ikili görüşmelere bırakılan tek konu hangisidir?",
             "options": [
               "Kapitülasyonlar",
               "Boğazlar",
               "Musul Meselesi"
             ],
             "answer": 2,
-            "why": "Musul Meselesi Lozanda çözülememiş, 1926 Ankara Antlaşması ile sonuçlandırılmıştır."
+            "why": "Musul Meselesi Lozan'da çözülememiş, 1926 Ankara Antlaşması ile sonuçlandırılmıştır."
           },
           {
-            "q": "Lozan Barış Antlaşmasının imza tarihi ve sayısı nedir?",
+            "q": "Lozan Barış Antlaşması'nın imza tarihi ve sayısı nedir?",
             "options": [
               "24 Temmuz 1923, 143 madde",
               "11 Ekim 1922, 100 madde",
               "23 Nisan 1920, 24 madde"
             ],
             "answer": 0,
-            "why": "24 Temmuz 1923te 143 madde ve 17 ek protokolle imzalanmıştır."
+            "why": "24 Temmuz 1923'te 143 madde ve 17 ek protokolle imzalanmıştır."
           }
         ]
       },
@@ -2594,7 +2594,7 @@ window.INTERACTIVE = {
         },
         "takeaways": [
           {
-            "t": "Çift Başsızlığa Son",
+            "t": "Çift Başlılığa Son",
             "d": "29 Ekim 1923 Cumhuriyet ve 3 Mart 1924 Halifeliğin Kaldırılması ile egemenlik kayıtsız şartsız millete geçti."
           },
           {
@@ -2613,52 +2613,52 @@ window.INTERACTIVE = {
         "concepts": [
           {
             "term": "Cumhuriyet Halk Fırkası",
-            "def": "1923te Mustafa Kemal liderliğinde kurulan tek parti; 1930da CHP adını aldı; devrimlerin taşıyıcısıdır."
+            "def": "1923'te Mustafa Kemal liderliğinde kurulan tek parti; 1930'da CHP adını aldı; devrimlerin taşıyıcısıdır."
           },
           {
             "term": "Terakkiperver Cumhuriyet Fırkası",
-            "def": "17 Kasım 1924te Karabekir, Cebesoy, Orbay, Bele ve Adıvar tarafından kurulan ilk muhalefet partisi; liberal ve adem-i merkeziyetçi."
+            "def": "17 Kasım 1924'te Karabekir, Cebesoy, Orbay, Bele ve Adıvar tarafından kurulan ilk muhalefet partisi; liberal ve adem-i merkeziyetçi."
           },
           {
             "term": "Serbest Cumhuriyet Fırkası",
-            "def": "1930da Ali Fethi Okyar tarafından Mustafa Kemalin teşvikiyle kurulan ikinci çok partili deneme."
+            "def": "1930'da Ali Fethi Okyar tarafından Mustafa Kemal'in teşvikiyle kurulan ikinci çok partili deneme."
           },
           {
             "term": "Takrir-i Sükûn Kanunu",
-            "def": "1925te çıkarıldı; rejim karşıtı hareketlerle mücadele için hükümete olağanüstü yetkiler verdi."
+            "def": "1925'te çıkarıldı; rejim karşıtı hareketlerle mücadele için hükümete olağanüstü yetkiler verdi."
           },
           {
             "term": "İstiklal Mahkemeleri",
-            "def": "Şeyh Sait isyanı sonrasi yeniden kuruldu; ihanet ve ayaklanmalara karşı olağanüstü yargı organıdır."
+            "def": "Şeyh Sait isyanı sonrası yeniden kuruldu; ihanet ve ayaklanmalara karşı olağanüstü yargı organıdır."
           },
           {
             "term": "İzmir Suikastı Girişimi",
-            "def": "1926da Mustafa Kemal Paşaya yapılmak istenen suikast; eski İttihatçı ve muhalif çevrelerin yargılanmasına yol açtı."
+            "def": "1926'da Mustafa Kemal Paşa'ya yapılmak istenen suikast; eski İttihatçı ve muhalif çevrelerin yargılanmasına yol açtı."
           },
           {
             "term": "Menemen Olayı",
-            "def": "1930da Asteğmen Kubilayın şehit edilmesi; toplumun çok partili hayata henüz hazır olmadığını gösterdi."
+            "def": "1930'da Asteğmen Kubilay'ın şehit edilmesi; toplumun çok partili hayata henüz hazır olmadığını gösterdi."
           },
           {
             "term": "Fırka Faciası",
-            "def": "SCFnin hızlı yükselişinin ardından rejim karşıtı odakların toplanma merkezine dönüştüğünün görülmesi üzerine feshi."
+            "def": "SCF'nin hızlı yükselişinin ardından rejim karşıtı odakların toplanma merkezine dönüştüğünün görülmesi üzerine feshi."
           }
         ],
         "timeline": [
           {
             "year": "1923",
             "name": "Cumhuriyetin İlanı",
-            "desc": "29 Ekimde devlet hanedanlıktan ulusal devlete dönüştürüldü; rejim temeli atıldı."
+            "desc": "29 Ekim'de devlet hanedanlıktan ulusal devlete dönüştürüldü; rejim temeli atıldı."
           },
           {
             "year": "1924",
             "name": "Halifelik ve TCF",
-            "desc": "3 Martta halifelik kaldırıldı; 17 Kasım 1924te Terakkiperver Cumhuriyet Fırkası kuruldu."
+            "desc": "3 Mart'ta halifelik kaldırıldı; 17 Kasım 1924'te Terakkiperver Cumhuriyet Fırkası kuruldu."
           },
           {
             "year": "1925",
             "name": "Şeyh Sait ve TCF",
-            "desc": "İşyan bastırıldı; Takrir-i Sükûn çıktı, İstiklal Mahkemeleri kuruldu, TCF 5 Haziranda kapandı."
+            "desc": "İsyan bastırıldı; Takrir-i Sükûn çıktı, İstiklal Mahkemeleri kuruldu, TCF 5 Haziran'da kapandı."
           },
           {
             "year": "1926",
@@ -2673,11 +2673,11 @@ window.INTERACTIVE = {
         ],
         "matrix": {
           "rowTerm": "Parti",
-          "hint": "Partilerin kurulus, ideoloji ve kapanis özeti. Mobilde tabloyu yana kaydirin.",
+          "hint": "Partilerin kuruluş, ideoloji ve kapanış özeti. Mobilde tabloyu yana kaydırın.",
           "axes": [
-            "Kurulus",
-            "Ideoloji",
-            "Kapanis Nedeni"
+            "Kuruluş",
+            "İdeoloji",
+            "Kapanış Nedeni"
           ],
           "rows": [
             {
@@ -2685,15 +2685,15 @@ window.INTERACTIVE = {
               "cells": [
                 "1923, Mustafa Kemal",
                 "Milliyetçilik, devrimcilik, halkçılık",
-                "1930da CHP adını aldı; 1946ya dek tek parti"
+                "1930'da CHP adını aldı; 1946'ya dek tek parti"
               ]
             },
             {
               "label": "TCF",
               "cells": [
                 "17 Kasım 1924",
-                "Muhafazakar demokrasi, liberalizm, dindar saygı",
-                "Şeyh Sait isyanı bahanesiyle 5 Haziran 1925te kapandı"
+                "Muhafazakâr demokrasi, liberalizm, dindar saygı",
+                "Şeyh Sait isyanı bahanesiyle 5 Haziran 1925'te kapandı"
               ]
             },
             {
@@ -2701,7 +2701,7 @@ window.INTERACTIVE = {
               "cells": [
                 "Ağustos 1930, Fethi Okyar",
                 "Ekonomik bağımsızlık, muhalefet denetimi",
-                "Fırka Faciası; 17 Kasım 1930da feshedildi"
+                "Fırka Faciası; 17 Kasım 1930'da feshedildi"
               ]
             }
           ]
@@ -2716,14 +2716,14 @@ window.INTERACTIVE = {
                 "d": "Halifelik, saltanat, harf ve medeni kanun değişiklikleri partinin programıdır."
               },
               {
-                "label": "Ordu-Siyaset Ayrılımı",
+                "label": "Ordu-Siyaset Ayrımı",
                 "d": "Askerler meclisten ayrıldı; muhalefet ordu dışından doğdu."
               }
             ]
           },
           {
             "label": "Terakkiperver Cumhuriyet Fırkası",
-            "desc": "1924te kurulan ilk muhalefet; tüzüğünde dine saygı ve adem-i merkeziyetçilik vurgusu vardı.",
+            "desc": "1924'te kurulan ilk muhalefet; tüzüğünde dine saygı ve adem-i merkeziyetçilik vurgusu vardı.",
             "branches": [
               {
                 "label": "Kurucular",
@@ -2731,13 +2731,13 @@ window.INTERACTIVE = {
               },
               {
                 "label": "Kapanma",
-                "d": "Şeyh Sait isyanı sonrası Takrir-i Sükûn döneminde 5 Haziran 1925te kapandı."
+                "d": "Şeyh Sait isyanı sonrası Takrir-i Sükûn döneminde 5 Haziran 1925'te kapandı."
               }
             ]
           },
           {
             "label": "Serbest Cumhuriyet Fırkası",
-            "desc": "1930da Ali Fethi Okyar liderliğinde; ekonomik kaygilar ve parti teşvikleriyle kuruldu.",
+            "desc": "1930'da Ali Fethi Okyar liderliğinde; ekonomik kaygılar ve parti teşvikleriyle kuruldu.",
             "branches": [
               {
                 "label": "Yükseliş",
@@ -2745,7 +2745,7 @@ window.INTERACTIVE = {
               },
               {
                 "label": "Feshi",
-                "d": "Fethi Okyar, Gazi ile karşı karşıya gelmemek adına 17 Kasım 1930da feshetti."
+                "d": "Fethi Okyar, Gazi ile karşı karşıya gelmemek adına 17 Kasım 1930'da feshetti."
               }
             ]
           }
@@ -2765,7 +2765,7 @@ window.INTERACTIVE = {
             {
               "side": "ic",
               "t": "İktisadi Bunalım",
-              "d": "1929 Dünya Ekonomik Bunalımı, SCFnin kuruluş gerekçelerinden biri oldu."
+              "d": "1929 Dünya Ekonomik Bunalımı, SCF'nin kuruluş gerekçelerinden biri oldu."
             },
             {
               "side": "dis",
@@ -2793,7 +2793,7 @@ window.INTERACTIVE = {
               "Menemen Olayı"
             ],
             "answer": 1,
-            "why": "Şeyh Sait İsyanı sonrası 1925te çıkarılmıştır."
+            "why": "Şeyh Sait İsyanı sonrası 1925'te çıkarılmıştır."
           },
           {
             "q": "Ordu ile siyasetin ayrılması ilkesi ilk muhalefet partisini nasıl etkilemiştir?",
@@ -2820,41 +2820,41 @@ window.INTERACTIVE = {
         "takeaways": [
           {
             "t": "İki Evre: Pürüzlerin Temizlenmesi ve Aktif Diplomasi",
-            "d": "1923-1932 Lozanın kalan sorunlarını temizlerken, 1932-1938 kolektif güvenlik ve bölgesel paktlar dönemidir."
+            "d": "1923-1932 Lozan'ın kalan sorunlarını temizlerken, 1932-1938 kolektif güvenlik ve bölgesel paktlar dönemidir."
           },
           {
             "t": "Musul Kaybı, Petrol Geliri",
-            "d": "1926 Ankara Antlaşması ile Musul Irakta bırakıldı; karşılıkta Irak petrol gelirlerinin %10u 25 yıl Türkiyeye verildi."
+            "d": "1926 Ankara Antlaşması ile Musul Irak'ta bırakıldı; karşılıkta Irak petrol gelirlerinin %10'u 25 yıl Türkiye'ye verildi."
           },
           {
             "t": "Montrö ile Tam Egemenlik",
-            "d": "20 Temmuz 1936 Montrö Sözleşmesi ile Boğazların tüm yönetimi ve askerlendirme hakkı Türkiyeye devredildi."
+            "d": "20 Temmuz 1936 Montrö Sözleşmesi ile Boğazlar'ın tüm yönetimi ve askerlendirme hakkı Türkiye'ye devredildi."
           },
           {
             "t": "Hatay ve Barış Paktları",
-            "d": "Balkan Antantı ve Sadabat Paktı sınırları güvenceye aldı; Hatay 1939da anavatana katıldı."
+            "d": "Balkan Antantı ve Sadabat Paktı sınırları güvenceye aldı; Hatay 1939'da anavatana katıldı."
           }
         ],
         "concepts": [
           {
             "term": "Milletler Cemiyeti Üyeliği",
-            "def": "18 Temmuz 1932de 43 üye oy birliğiyle kabul etti; Türkiye davet edilirse katılır ilkesiyle girdi."
+            "def": "18 Temmuz 1932'de 43 üye oy birliğiyle kabul etti; Türkiye davet edilirse katılır ilkesiyle girdi."
           },
           {
             "term": "Balkan Antantı",
-            "def": "9 Şubat 1934te Türkiye, Yunanistan, Romanya ve Yugoslavya arasında Atinada imzalandı; Batı sınırları güvenceye alındı."
+            "def": "9 Şubat 1934'te Türkiye, Yunanistan, Romanya ve Yugoslavya arasında Atina'da imzalandı; Batı sınırları güvenceye alındı."
           },
           {
             "term": "Sadabat Paktı",
-            "def": "8 Temmuz 1937de Türkiye, İran, Irak ve Afganistan arasında Tahrandaki Sadabat Sarayında kuruldu; doğu sınırlarını korumayı amaçladı."
+            "def": "8 Temmuz 1937'de Türkiye, İran, Irak ve Afganistan arasında Tahran'daki Sadabat Sarayı'nda kuruldu; doğu sınırlarını korumayı amaçladı."
           },
           {
             "term": "Montrö Boğazlar Sözleşmesi",
-            "def": "20 Temmuz 1936; Uluslararası Boğazlar Komisyonu kaldırıldı, Boğazların tam egemenliği Türkiyeye geçti."
+            "def": "20 Temmuz 1936; Uluslararası Boğazlar Komisyonu kaldırıldı, Boğazlar'ın tam egemenliği Türkiye'ye geçti."
           },
           {
             "term": "Nüfus Mübadelesi (Etabli)",
-            "def": "İstanbul Rumlari ve Batı Trakya Türklerinin etabli sayılması tartışması; 1930 Ankara Sözleşmesi ile çözüldü."
+            "def": "İstanbul Rumları ve Batı Trakya Türklerinin etabli sayılması tartışması; 1930 Ankara Sözleşmesi ile çözüldü."
           },
           {
             "term": "Yabancı Okullar",
@@ -2862,18 +2862,18 @@ window.INTERACTIVE = {
           },
           {
             "term": "Kellogg-Briand Paktı",
-            "def": "1929da savaşı kanun dışı sayan pakta Türkiye de katıldı; barışçı çizginin göstergesi oldu."
+            "def": "1929'da savaşı kanun dışı sayan pakta Türkiye de katıldı; barışçı çizginin göstergesi oldu."
           },
           {
             "term": "Hatay Meselesi",
-            "def": "Atatürkün şahsi meselem dediği süreç; 1938de Bağımsız Hatay Devleti, 23 Haziran 1939da anavatana katılım."
+            "def": "Atatürk'ün şahsi meselem dediği süreç; 1938'de Bağımsız Hatay Devleti, 23 Haziran 1939'da anavatana katılım."
           }
         ],
         "timeline": [
           {
             "year": "1926",
             "name": "Ankara Antlaşması (Musul)",
-            "desc": "Musul Irakta bırakıldı; Irak petrol gelirlerinin %10u 25 yıl Türkiyeye verildi."
+            "desc": "Musul Irak'ta bırakıldı; Irak petrol gelirlerinin %10'u 25 yıl Türkiye'ye verildi."
           },
           {
             "year": "1930",
@@ -2883,17 +2883,17 @@ window.INTERACTIVE = {
           {
             "year": "1932",
             "name": "Milletler Cemiyeti",
-            "desc": "18 Temmuzda üye olundu; Musul kararı nedeniyle mesafeli duruş sona erdi."
+            "desc": "18 Temmuz'da üye olundu; Musul kararı nedeniyle mesafeli duruş sona erdi."
           },
           {
             "year": "1936",
             "name": "Montrö Sözleşmesi",
-            "desc": "20 Temmuzda imzalandı; Boğazlarda tam Türk egemenliği sağlandı."
+            "desc": "20 Temmuz'da imzalandı; Boğazlar'da tam Türk egemenliği sağlandı."
           },
           {
             "year": "1939",
             "name": "Hatay Anavatana",
-            "desc": "23 Haziran 1939da Hatay Millet Meclisi anavatana katılma kararı aldı."
+            "desc": "23 Haziran 1939'da Hatay Millet Meclisi anavatana katılma kararı aldı."
           }
         ],
         "matrix": {
@@ -2907,7 +2907,7 @@ window.INTERACTIVE = {
             {
               "label": "1923-1932",
               "cells": [
-                "Lozanın kalan sorunları, egemenlik tescili",
+                "Lozan'ın kalan sorunları, egemenlik tescili",
                 "Musul, yabancı okullar, etabli mübadelesi, ABD ile normalleşme"
               ]
             },
@@ -2923,7 +2923,7 @@ window.INTERACTIVE = {
         "tree": [
           {
             "label": "Barış ve Güvenlik Paktları",
-            "desc": "Sınır güvenliğini ve kolektif savunmayı esas alan, Türkiyenin öncülük veya katıldığı antlaşmalar.",
+            "desc": "Sınır güvenliğini ve kolektif savunmayı esas alan, Türkiye'nin öncülük veya katıldığı antlaşmalar.",
             "branches": [
               {
                 "label": "Balkan Antantı (1934)",
@@ -2941,11 +2941,11 @@ window.INTERACTIVE = {
           },
           {
             "label": "Egemenlik Mimarisi",
-            "desc": "Lozandan devralınan kısıtlamaları kaldıran ve tam bağımsızlığı pekiştiren adımlar.",
+            "desc": "Lozan'dan devralınan kısıtlamaları kaldıran ve tam bağımsızlığı pekiştiren adımlar.",
             "branches": [
               {
                 "label": "Montrö (1936)",
-                "d": "Boğazlarda tam egemenlik; komisyon yönetimi sona erdi."
+                "d": "Boğazlar'da tam egemenlik; komisyon yönetimi sona erdi."
               },
               {
                 "label": "Hatay (1938-39)",
@@ -2956,34 +2956,34 @@ window.INTERACTIVE = {
         ],
         "quiz": [
           {
-            "q": "Boğazlarda tam Türk egemenliğini sağlayan antlaşma hangisidir?",
+            "q": "Boğazlar'da tam Türk egemenliğini sağlayan antlaşma hangisidir?",
             "options": [
               "Lozan Boğazlar Kararı",
               "Montrö Boğazlar Sözleşmesi",
               "Ankara Sözleşmesi"
             ],
             "answer": 1,
-            "why": "20 Temmuz 1936 Montrö Sözleşmesi ile Boğazların tüm yönetimi Türkiyeye devredildi."
+            "why": "20 Temmuz 1936 Montrö Sözleşmesi ile Boğazlar'ın tüm yönetimi Türkiye'ye devredildi."
           },
           {
-            "q": "Türkiye Milletler Cemiyetine hangi yıl üye olmuştur?",
+            "q": "Türkiye Milletler Cemiyeti'ne hangi yıl üye olmuştur?",
             "options": [
               "1926",
               "1932",
               "1934"
             ],
             "answer": 1,
-            "why": "18 Temmuz 1932de davet üzerine 43 üyinin oy birliğiyle cemiyete girilmiştir."
+            "why": "18 Temmuz 1932'de davet üzerine 43 üyenin oy birliğiyle cemiyete girilmiştir."
           },
           {
-            "q": "Hatayın anavatana katılma kararı hangi tarihte alınmıştır?",
+            "q": "Hatay'ın anavatana katılma kararı hangi tarihte alınmıştır?",
             "options": [
               "2 Eylül 1938",
               "23 Haziran 1939",
               "20 Temmuz 1936"
             ],
             "answer": 1,
-            "why": "Hatay Millet Meclisi 23 Haziran 1939da anavatana katılma kararı almıştır."
+            "why": "Hatay Millet Meclisi 23 Haziran 1939'da anavatana katılma kararı almıştır."
           }
         ]
       }
