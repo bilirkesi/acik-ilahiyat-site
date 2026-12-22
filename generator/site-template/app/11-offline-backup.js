@@ -596,7 +596,7 @@
     kdir: (v) => v === "kavram" || v === "tanim",
     vrate: (v) => isNum(v) && v >= 0.25 && v <= 4, lrate: (v) => isNum(v) && v >= 0.25 && v <= 4, arate: (v) => isNum(v) && v >= 0.25 && v <= 4,
     nick: (v) => typeof v === "string" && v.length <= 60, confOff: (v) => typeof v === "boolean",
-    mix: (v) => v === null || (typeof v === "object" && !Array.isArray(v)), remind: (v) => v === null || (typeof v === "object" && !Array.isArray(v)),
+    mix: (v) => v === null || (typeof v === "object" && !Array.isArray(v)), remind: (v) => v === null || (typeof v === "string" && /^([01]\d|2[0-3]):[0-5]\d$/.test(v)),
   };
   // Dışa açık: test ve geri yükleme aynı temizliği kullanır. Hata metni ya da temiz yedek döner.
   function cleanBackup(text) {

@@ -99,7 +99,7 @@ class TestCleanBackup(unittest.TestCase):
                                        "due": 5, "t": 4, "seen": 6}]},
             "calib": {"s": [4, 3], "g": [2, 1]}, "grades": {"turk-dili-1": {"vize": 60}}, "nick": "N",
             "okuma": {"p1": [0, 2]}, "karne": {"2026-guz-vize": {"turk-dili-1": {"g": "A", "a": "AB-", "k": "", "t": 1}}},
-            "harf": {"L": {"ب": [3, 2]}, "W": [5, 4]}, "confOff": True, "vrate": 1.25,
+            "harf": {"L": {"ب": [3, 2]}, "W": [5, 4]}, "confOff": True, "vrate": 1.25, "remind": "21:15",
         }
         backup = {"app": KEY, "savedAt": "2026-12-07T09:00:00.000Z", "name": "Ali",
                   "progress": {"turk-dili-1": {"best": 80, "attempts": 2, "passed": True,
@@ -110,6 +110,12 @@ class TestCleanBackup(unittest.TestCase):
         self.assertEqual(data["progress"], backup["progress"])
         self.assertEqual(data["name"], "Ali")
         self.assertEqual(data["study"], study)
+
+    def test_reminder_time_must_be_a_clock_time(self) -> None:
+        for value, kept in (("00:00", True), ("23:59", True), (None, True), ("24:00", False), ("12:60", False),
+                            ("9:30", False), ("20:30\n", False), ('20:30"><b>', False), ({"t": "20:30"}, False), (2030, False)):
+            data = self.run_clean(json.dumps({"app": KEY, "progress": {}, "study": {"remind": value}}))["data"]
+            self.assertEqual("remind" in data["study"], kept, value)
 
     def test_foreign_or_broken_backup_is_refused(self) -> None:
         self.assertIn("bu siteye ait değil", self.run_clean(json.dumps({**POC, "app": "baska.v1"}))["error"])
