@@ -35,9 +35,13 @@ class DataJsonEncodingTest(unittest.TestCase):
                 self.assertNotEqual(path.read_bytes()[:3], b"\xef\xbb\xbf", f"{path.name}: leading BOM")
 
     def test_exam_extractors_write_plain_utf8(self):
+        # Reading an existing file with a BOM (read_text(encoding="utf-8-sig"))
+        # is fine; only writing one back with a BOM is a bug.
         for name in ("extract_ataturk_exams.py", "extract_turk_dili_exams.py"):
             src = (ROOT / "scripts" / name).read_text(encoding="utf-8")
-            self.assertNotIn('encoding="utf-8-sig"', src, f"{name}: writes past_exams.json with a BOM")
+            for i, line in enumerate(src.splitlines(), 1):
+                if 'encoding="utf-8-sig"' in line and "read_text" not in line:
+                    self.fail(f"{name}:{i}: writes past_exams.json with a BOM")
 
 
 if __name__ == "__main__":

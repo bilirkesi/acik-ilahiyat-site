@@ -15,7 +15,7 @@ One module per contract; the test names and docstrings carry the details.
 - `test_golden_units.py` — 30 book-verified question-unit pairs (unique stems, three text courses); measures `classify_unit()` keyword accuracy against the book answer, not the manual pin, and fails when the count drops below `MIN_CORRECT` (13/30 on 2026-12-22).
 - `test_past_exams.py` — unit configs and classification (`TestFinalScopeUnits`, `TestTurkDiliVizeUnits`, `TestClassifyUnit`, `TestManualUnitPins`, `TestOrderLabelsFollowBook`, `TestBookUnitPinsAcrossCourses`: no duplicate stem carries two units, book pins stay `manual`), `TestScanImagesExist`, repeated questions keep one answer, Osmanlı extractor keeps sessions/annotations (`merge_exams`, `carry_annotations`, `prune_images`), `TestTextExtractorsKeepHandWrittenData` (Atatürk/Türk Dili extractors keep unparsed sessions, hand-written fields, session fields and hand-inserted questions).
 - `test_exam_page_header.py` — `strip_page_header` and no stored stem starting with a PDF page header.
-- `test_coursegraph_extras.py` — `sitekeys.hash_str` = `app.js` `hashStr`, term matching, `order_units`, the book-check unit map, `vize_chapters` scope, graph layers/flags, `site/graphx.js` in `SHELL_FILES`.
+- `test_coursegraph_extras.py` — `sitekeys.hash_str` = `app.js` `hashStr`, term matching, `order_units` and `_apply_order` (pins are anchors, vize only), the book-check unit map, `vize_chapters` scope, graph layers/flags, `site/graphx.js` in `SHELL_FILES`.
 - `test_exam_forecast.py` — `scripts/exam_forecast.py`: rules equal to `app.js`, shares, half-life, scorecard metrics, plain-text input, `university.json` edits limited to `forecast`, the frozen `2026-guz-vize` snapshot and its pinned scope.
 - `test_graph.py` — `CourseGraph` query layer on a fixture graph.
 - `test_mcp_server.py` — MCP JSON-RPC over stdio (`initialize`, `tools/list`, `tools/call`, `-32602`, `-32700`).
@@ -36,7 +36,8 @@ One module per contract; the test names and docstrings carry the details.
 - `test_okuma.py` — `data/osmanlica-1/okuma.json` shape and the `okuma.js` bundle.
 - `test_cizgi.py` — `cizgi.json` schema, book pages, textless WebP panels, audio windows, the question→panel page-intersection lookup (app.js `pageSet` compared with `content_check.cz_pages` in node; a stale `?p=` link falls back to the strip's first panel), `cizgi.js` bundle, `scripts/cizgi_video.py` helpers (Pillow-free stub).
 - `test_chat.py` — chat corpus generation/parse, export, OKF page, and the `#/soru` retrieval thresholds read from `app.js`.
-- `test_check_chat_corpus.py` — `scripts/check_chat_corpus.py` errors and warnings; repo corpora stay error-free.
+- `test_reports.py` — `scripts/unit_report.py --strict` (cancelled questions are information, conflicts and unitless questions fail, the repo passes) and `scripts/content_coverage.py` gaps.
+- `test_check_chat_corpus.py` — `scripts/check_chat_corpus.py` errors and warnings, abbreviation-safe sentence count; repo corpora stay error-free.
 - `test_study_app.py` — `scripts/build_study_app.py`: one self-contained HTML, embedded data, deck fallback, `</script>` safety, four question types, `qid` stability, review schedule, backup, per-course progress key migration; `pipeline.parse_cards`.
 - `test_extension.py` — `extensions/notebooklm-study-app/`: minimal MV3 manifest, no remote code, `app-shell.js` up to date, `core.js` in node matches the builder (`questionId` = `_qid`).
 - `test_link_skill.py` — `generator/scripts/link_skill.py`.

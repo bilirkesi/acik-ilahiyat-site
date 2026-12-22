@@ -47,9 +47,10 @@ Windows OCR: `ocr_infographics.ps1` (above) is tracked; on the owner PC: `ocr_pd
 
 Validation:
 - `check_quiz_answers.py` — all quiz JSON plus `site/unit_quizzes.js`; types from `generator/scripts/quiz_types.py`.
-- `check_chat_corpus.py` — every `chat.json`: errors exit 1 (missing fields, bad `[n]`, repeats, placeholders); long answers and caption-only sources warn (`--strict` makes the latter an error); `--slug`, `--quiet`.
+- `check_chat_corpus.py` — every `chat.json`: errors exit 1 (missing fields, bad `[n]`, repeats, placeholders); answers outside 2-5 sentences (abbreviations such as `Hz.`, `b.`, `II.` do not end a sentence) and caption-only sources warn (`--strict` makes the latter an error); `--slug`, `--quiet`.
 - `audit_sources.py` — per chapter, the `grounding.tiers` rank of its sources; flags chapters without the textbook (`--strict`).
-- `unit_report.py [slug…] [--sessions] [--json] [--strict]` — past-exam unit distribution by unit and label source (`manual`/`keywords`/`order`), plus same-stem different-unit conflicts; `--strict` exits 1 on a conflict or a unitless question (empty/`[Osmanlıca]` image placeholders are skipped).
+- `unit_report.py [slug…] [--sessions] [--json] [--strict]` — past-exam unit distribution by unit and label source (`manual`/`keywords`/`order`), plus same-stem different-unit conflicts; `--strict` exits 1 on a conflict or a unitless question and is a CI gate (`tests.yml`). Empty/`[Osmanlıca]` image placeholders are skipped in the conflict check; cancelled questions ("Bu soru iptal edilmiştir.", no options, no key) are listed as information and never fail it.
+- `content_coverage.py [slug…] [--gaps] [--json] [--strict]` — items per chapter (chat, flashcards, audio) and per unit (unit quiz, past questions, comic strips) with a list of empty cells; comics are optional and never a gap. Not a CI gate while known gaps exist (root Known Gaps).
 
 ## Local Contracts
 - Export scripts keep module-level, reassignable `ROOT` and `SLUGS` (tests monkeypatch them); `SLUGS` comes from `courses.json` via `course_slugs()`.

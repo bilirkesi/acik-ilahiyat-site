@@ -65,6 +65,12 @@ class TestTheCorpusChecks(unittest.TestCase):
         self.assertTrue(any("cumle" in w for w in res["warnings"]), res["warnings"])
         self.assertTrue(any("bolum 1" in w for w in res["warnings"]), res["warnings"])
 
+    def test_abbreviations_do_not_end_a_sentence(self) -> None:
+        text = ("Hz. Ali, Abdullah b. Abbas'ı 7. yy. başında gönderdi [1]. II. Ordu ve III. Selim (ö. 1808) anıldı [1, 2]. "
+                "İleri! Neden?")
+        self.assertEqual(check.sentences(text), 4)
+        self.assertEqual(check.sentences("Savaş 1922'de bitti. Sonra barış geldi."), 2)
+
     TIERS = [{"label": "ders kitabi", "titles": ["Kitap", "ders kitabı"]},
              {"label": "video", "types": ["youtube"]}]
 

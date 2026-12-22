@@ -10,7 +10,7 @@ term: guz
 question_count: 60
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T22:10:47Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-22T17:13:23Z }
 resource: /courses/turk-dili-1/exams/past/20232024-guz-final-a.md
 ---
 
@@ -74,9 +74,9 @@ E) Oğuz Türkçesi *
 
 ## 4. I. İlk yazılı belgelerin ait olduğu dil olan Sümerce, Hititçe vd. pek çok antik dilin dil bilgisi yazılmıştır. II. Tarihteki hiç bir dil modern dillerden geri değildir. III. Bazı dillerin dil bilgisi karmaşık, bazı dillerin ise daha basittir. IV. Bütün diller, bugün itibarıyla, her türlü ileri teknoloji araçlarından çok daha gelişmiştir. Yukarıdaki özellikler bilimsel bakımdan dilin aşağıdaki hangi özelliğini açıklamaktadır?
 
-*Ünite:* Türkçenin Güncel Sorunları
+*Ünite:* Dil ve Kültür
 
-*İlgili bölümler:* 8. bölüm (Güncel Dil Sorunları ve Türkçenin Kullanımı)
+*İlgili bölümler:* 1. bölüm (Dil, Kültür ve Dünya Dilleri)
 
 *Anahtar kelimeler:* Sümerce, Hititçe, Tarihteki, Bazı, Bütün, Yukarıdaki
 
@@ -88,7 +88,7 @@ C) Dilde nedensizlik ilkesi esastır.
 D) İlkel dil, gelişmiş dil ayrımı yoktur. *
 E) Dilin temeli sestir.
 
-**Çözüm:** Doğru cevap D) İlkel dil, gelişmiş dil ayrımı yoktur.; konu ünitesi Türkçenin Güncel Sorunları; ilgili ders bölümleri 8. bölüm.
+**Çözüm:** Doğru cevap D) İlkel dil, gelişmiş dil ayrımı yoktur.; konu ünitesi Dil ve Kültür; ilgili ders bölümleri 1. bölüm.
 
 ## 5. I. Dil zamana, coğrafyaya ve toplumsal katmanlara bağlı olarak sürekli değişir ve gelişir. II. Kimi değişkeler kaybolurken kimi yeni değişkeler ortaya çıkar. III. Cinsiyete, yaş gruplarına, mesleklere ve toplumsal katmanlara bağlı olarak dil de değişir. IV. Dilin yaş gruplarının yanı sıra okullara değin farklılaştığı biliniyor. Yukarıdaki özellikler bilimsel bakımdan dilin aşağıdaki hangi özelliğini açıklamaktadır?
 
@@ -110,9 +110,9 @@ E) İlkel dil, gelişmiş dil ayrımı yoktur.
 
 ## 6. Söz dizimi bakımından Türkçeyle benzerlik gösteren diller aşağıdakilerin hangisinde birlikte ve doğru verilmiştir?
 
-*Ünite:* Diller Arası Etkileşim ve Türkçe
+*Ünite:* Dil ve Kültür
 
-*İlgili bölümler:* 7. bölüm (Diller Arası Etkileşim ve Türkçenin Yaygınlığı)
+*İlgili bölümler:* 1. bölüm (Dil, Kültür ve Dünya Dilleri)
 
 *Anahtar kelimeler:* Türkçeyle
 
@@ -124,7 +124,7 @@ C) Arapça, Fransızca
 D) İngilizce, İspanyolca
 E) Japonca ve Latince *
 
-**Çözüm:** Doğru cevap E) Japonca ve Latince; konu ünitesi Diller Arası Etkileşim ve Türkçe; ilgili ders bölümleri 7. bölüm.
+**Çözüm:** Doğru cevap E) Japonca ve Latince; konu ünitesi Dil ve Kültür; ilgili ders bölümleri 1. bölüm.
 
 ## 7. Köktürk ve Uygur Türkçesinin olduğu dönem aşağıdakilerden hangisidir?
 

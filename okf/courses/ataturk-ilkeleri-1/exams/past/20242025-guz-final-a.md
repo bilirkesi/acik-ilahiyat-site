@@ -10,7 +10,7 @@ term: guz
 question_count: 60
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T22:10:47Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-22T17:13:23Z }
 resource: /courses/ataturk-ilkeleri-1/exams/past/20242025-guz-final-a.md
 ---
 
@@ -38,9 +38,9 @@ E) Maraş’ın Fransızların kontrolünden çıkması
 
 ## 2. İtilaf Devletleri'nin kendi aralarında yaptıkları gizli anlaşmalara göre, Fransızlara bırakılan Musul, Urfa, Antep ve Maraş bölgelerini Fransızlardan önce işgale başlayan devlet aşağıdakilerden hangisidir?
 
-*Ünite:* Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu
+*Ünite:* İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar
 
-*İlgili bölümler:* 3. bölüm (Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu)
+*İlgili bölümler:* 2. bölüm (İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar)
 
 *Anahtar kelimeler:* Devletleri'nin, Fransızlara, Musul, Urfa, Antep, Maraş, Fransızlardan
 
@@ -52,13 +52,13 @@ C) İtalyanlar
 D) Almanlar
 E) Ruslar
 
-**Çözüm:** Doğru cevap B) İngilizler; konu ünitesi Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu; ilgili ders bölümleri 3. bölüm.
+**Çözüm:** Doğru cevap B) İngilizler; konu ünitesi İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar; ilgili ders bölümleri 2. bölüm.
 
 ## 3. Aşağıdakilerden hangisi Osmanlı Devleti' nin I. Dünya Savaşı'nda müttefiklerine yardım etmek için asker gönderdiği cephelerden biridir?
 
-*Ünite:* Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu
+*Ünite:* İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar
 
-*İlgili bölümler:* 1. bölüm (Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu)
+*İlgili bölümler:* 2. bölüm (İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar)
 
 *Anahtar kelimeler:* Osmanlı Devleti, Dünya Savaşı'nda
 
@@ -70,7 +70,7 @@ C) Çanakkale Cephesi
 D) Makedonya Cephesi *
 E) Kafkasya Cephesi
 
-**Çözüm:** Doğru cevap D) Makedonya Cephesi; konu ünitesi Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu; ilgili ders bölümleri 1. bölüm.
+**Çözüm:** Doğru cevap D) Makedonya Cephesi; konu ünitesi İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar; ilgili ders bölümleri 2. bölüm.
 
 ## 4. 17 Şubat 1923 tarihinde Mustafa Kemal Paşa'nın önderliğinde ve Kazım (Karabekir) Paşa'nın başkanlığında toplanan iktisat kongresinde alınan, ekonomik bağımsızlığın önemini vurgulayan ve Batılı devletlere Türkiye'nin tam bağımsızlık konusunda kararlı tutumunu gösteren kararlara ne ad verilir?
 
@@ -110,9 +110,9 @@ E) Genel Deniz Seferleri Antlaşması
 
 ## 6. Yunanlılar, Kütahya-Eskişehir Muharebeleri başarılarından elde ettikleri moral ve İngilizlerin de teşvikiyle Anadolu’da ilerlemelerine devam etmek ve Millî Hükûmeti zor duruma sokmak istemişlerdir. Ayrıca İngiliz Başbakanı Lloyd George’un İngiltere Parlamentosunda “Türk ordu - sunu yenmiş bulunan Yunanistan’ın Sevr Antlaş - ması esaslarıyla yetinmeyeceği” şeklindeki kışkırtıcı söylemleri de Yunanistan’ı taarruz konusunda cesa retlendirmiştir. Kesintisiz 22 gün 22 gece devam eden kanlı muharebenin sonunda Yunanlılar Türkler karşısında yenilgiye uğramıştır. Yukarıdaki parçada sözü edilen Milli Mücadele muharebesi aşağıdakilerden hangisidir?
 
-*Ünite:* Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler
+*Ünite:* Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri
 
-*İlgili bölümler:* 5. bölüm (Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler)
+*İlgili bölümler:* 4. bölüm (Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri)
 
 *Anahtar kelimeler:* Yunanlılar, Kütahya-Eskişehir Muharebeleri, Anadolu’da, Millî Hükûmeti, Ayrıca, Başbakanı Lloyd George’un, Parlamentosunda, Türk
 
@@ -124,13 +124,13 @@ C) Sakarya Meydan Muharebesi *
 D) II. İnönü Muharebesi
 E) Başkomutanlık Meydan Muharebesi
 
-**Çözüm:** Doğru cevap C) Sakarya Meydan Muharebesi; konu ünitesi Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap C) Sakarya Meydan Muharebesi; konu ünitesi Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri; ilgili ders bölümleri 4. bölüm.
 
 ## 7. “Dünya Savaşı bize bir ders verdi ve tecrübe ka - zandırdı. Saltanat ve halifelik İstanbul’da kalacaksa da gerçek hükümetin, milli hükümetin merkezi Anadolu’da olacak; yani, İstanbul’dan daha iyi korunan yurdun orta yerinde bulunacaktır.” Mustafa Kemal Paşa'nın 1921 yılında Amerikalı bir gazeteciye verdiği yukarıdaki demeçte ifade ettiği konu aşağıdakilerden hangisidir?
 
-*Ünite:* Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri
+*Ünite:* İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar
 
-*İlgili bölümler:* 4. bölüm (Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri)
+*İlgili bölümler:* 2. bölüm (İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar)
 
 *Anahtar kelimeler:* Dünya Savaşı, Saltanat, Anadolu’da, Mustafa Kemal Paşa'nın, Amerikalı
 
@@ -142,13 +142,13 @@ C) Kayseri'nin demir yolu ağının merkezi haline getirilmesi
 D) Ankara'nın başkent olması *
 E) İstanbul'un başkent olarak geçerliliğini koruması
 
-**Çözüm:** Doğru cevap D) Ankara'nın başkent olması; konu ünitesi Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri; ilgili ders bölümleri 4. bölüm.
+**Çözüm:** Doğru cevap D) Ankara'nın başkent olması; konu ünitesi İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar; ilgili ders bölümleri 2. bölüm.
 
 ## 8.  Millî Mücadele’nin askerî safhası nın başarı ile sonuçlandırılması  Mondros Mütarekesi'nin yok sayılması  15 Mayıs 1919’da Yunan ordusunun İzmir’i işgali ile başlayan Türk-Yunan çatışmasına son verilmesi  Misak-ı Millî sınırları içerisinde yer alan Edirne dâhil Doğu Trakya 'nın savaş yapılmadan ve Yunan kuvvetlerince tahrip edilmeden kurtarılması Yukarıdaki kazanımlar Milli Mücadele'de aşağıdakilerden hangisi ile sağlanmıştır?
 
-*Ünite:* Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu
+*Ünite:* Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri
 
-*İlgili bölümler:* 3. bölüm (Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu)
+*İlgili bölümler:* 4. bölüm (Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri)
 
 *Anahtar kelimeler:* Millî Mücadele’nin, Mondros Mütarekesi'nin, Mayıs, Yunan, Türk-Yunan, Misak-ı Millî, Edirne, Doğu Trakya
 
@@ -160,7 +160,7 @@ C) Paris Antlaşması
 D) Mudanya Mütarekesi *
 E) Sevr Antlaşması
 
-**Çözüm:** Doğru cevap D) Mudanya Mütarekesi; konu ünitesi Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu; ilgili ders bölümleri 3. bölüm.
+**Çözüm:** Doğru cevap D) Mudanya Mütarekesi; konu ünitesi Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri; ilgili ders bölümleri 4. bölüm.
 
 ## 9. İtilaf Devletleri Lozan Konferansı'na TBMM Hükümeti'nin yanında İstanbul Hükümeti'ni de çağ ırmakla aşağıdakilerden hangisini amaçlamıştır?
 
@@ -414,9 +414,9 @@ E) Osmanlıcılık
 
 ## 23. I. Dünya Savaşı 'nda Osmanlı Devleti 'nin, Kafkas Cephesi'nde mücadele ettiği ülke aşağıdakilerden hangisidir?
 
-*Ünite:* Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu
+*Ünite:* İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar
 
-*İlgili bölümler:* 1. bölüm (Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu)
+*İlgili bölümler:* 2. bölüm (İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar)
 
 *Anahtar kelimeler:* Dünya Savaşı, Osmanlı Devleti, Kafkas Cephesi'nde
 
@@ -428,7 +428,7 @@ C) Fransa
 D) İtalya
 E) Yunanistan
 
-**Çözüm:** Doğru cevap A) Rusya; konu ünitesi Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu; ilgili ders bölümleri 1. bölüm.
+**Çözüm:** Doğru cevap A) Rusya; konu ünitesi İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar; ilgili ders bölümleri 2. bölüm.
 
 ## 24. TBMM Hükûmeti'nin daha Cumhuriyet ilan edilmeden ve rejim sorunu çözülmeden önce, yeni Türk Devleti'nin ekonomik politikasını belirlemek ve izlenecek ekonomik modeli belirlemek amacıyla topladığı kongre aşağıdakilerden hangisidir?
 
@@ -576,9 +576,9 @@ E) Sanayi açıdan gelişmiş bir şehir olması
 
 ## 32. Başta İngilizler olmak üzere İtilaf Devletleri Mebusan Meclisini, Türklerle imzalayacakları kalıcı barışı onaylayacak hukuki bir zemin olarak gördüklerinden tepki göstermemişlerdir. Ancak Türk milleti ve Kuvayı Milliye’nin birlikte vermiş olduğu kararlı mücadeleden rahatsız olan ve prestij kaybettiğini düşünen İtilaf devletleri, Meclisin almış olduğu Misak-ı Millî kararları karşısında Londra’da bir araya gelmiş ve özellikle de Lloyd George’nin yoğun çabaları sonunda ------- karar vermişlerdir. Yukarıdaki parçada boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
 
-*Ünite:* Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu
+*Ünite:* Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri
 
-*İlgili bölümler:* 3. bölüm (Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu)
+*İlgili bölümler:* 4. bölüm (Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri)
 
 *Anahtar kelimeler:* Başta, Devletleri Mebusan Meclisini, Türklerle, Ancak Türk, Kuvayı Milliye’nin, Meclisin, Misak-ı Millî, Londra’da
 
@@ -590,7 +590,7 @@ C) Heyet-i Temsiliyenin dağıtılmasına
 D) İstanbul'un işgaline *
 E) Mebusan Meclisinin desteklenmesine
 
-**Çözüm:** Doğru cevap D) İstanbul'un işgaline; konu ünitesi Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu; ilgili ders bölümleri 3. bölüm.
+**Çözüm:** Doğru cevap D) İstanbul'un işgaline; konu ünitesi Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri; ilgili ders bölümleri 4. bölüm.
 
 ## 33. Millî Mücadele’de gösterdikleri büyük kahramanlığa istinaden TBMM tarafından 12/06/1984 tarih ve 3019 sayılı Kanun ile “Şanlı” ünvanı verilen il aşağıdakilerden hangisidir?
 
@@ -752,9 +752,9 @@ E) Türkçülük
 
 ## 42. Misak-ı Millî’nin Osmanlı Mebusan Meclisinde kabul edilmesinden hemen sonra yaşanan gelişme aşağıdakilerden hangisidir?
 
-*Ünite:* Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi
+*Ünite:* Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri
 
-*İlgili bölümler:* 6. bölüm (Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi)
+*İlgili bölümler:* 4. bölüm (Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri)
 
 *Anahtar kelimeler:* Misak-ı Millî’nin Osmanlı Mebusan Meclisinde
 
@@ -766,7 +766,7 @@ C) Sevr Barış Antlaşması’nın imzalanması
 D) Kongrelerin toplanması
 E) TBMM’nin açılması
 
-**Çözüm:** Doğru cevap A) İtilaf Devletleri'nin İstanbul’u işgal etmesi; konu ünitesi Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi; ilgili ders bölümleri 6. bölüm.
+**Çözüm:** Doğru cevap A) İtilaf Devletleri'nin İstanbul’u işgal etmesi; konu ünitesi Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri; ilgili ders bölümleri 4. bölüm.
 
 ## 43. Aşağıdakilerden hangisi Lozan Barış Antlaşması’nda çözüme kavuşturulamayan konulardan biridir?
 
@@ -1002,9 +1002,9 @@ E) Meclis başkanı Bakanlar Kurulunun da doğal başkanıdır.
 
 ## 56. Aşağıdakilerden hangisi I. Dünya Savaşı'nda Türk ordusunun savaştığı memleket cephelerinden biri değildir?
 
-*Ünite:* Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu
+*Ünite:* İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar
 
-*İlgili bölümler:* 1. bölüm (Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu)
+*İlgili bölümler:* 2. bölüm (İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar)
 
 *Anahtar kelimeler:* Dünya Savaşı'nda Türk
 
@@ -1016,13 +1016,13 @@ C) Irak Cephesi
 D) Kafkas (Doğu) Cephesi
 E) Çanakkale Cephesi
 
-**Çözüm:** Doğru cevap B) Galiçya Cephesi; konu ünitesi Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu; ilgili ders bölümleri 1. bölüm.
+**Çözüm:** Doğru cevap B) Galiçya Cephesi; konu ünitesi İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar; ilgili ders bölümleri 2. bölüm.
 
 ## 57. I. TBMM Hükûmeti’nin imzaladığı ilk siyasi antlaşmadır. II. Bu antlaşmayla Doğu Cephesi kesin şeklini almıştır. III. Erivan Hükûmeti TBMM’nin kesinlikle reddettiği Sevr Antlaşması’nı hükümsüz sayacaktır. IV. Ermenistan’da yaşayan Müslüman halkın her türlü hakkı korunacaktır. V. TBMM Hükûmeti gerekli hâllerde Ermenistan topraklarında askerî faaliyetlerde bulunabilecektir. Ermenistan ile yapılan 3 Aralık 1920 tarihli Gümrü Antlaşması ile ilgili yukarıdaki ifadelerden hangisi/hangileri yanlıştır?
 
-*Ünite:* Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi
+*Ünite:* Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri
 
-*İlgili bölümler:* 6. bölüm (Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi)
+*İlgili bölümler:* 4. bölüm (Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri)
 
 *Anahtar kelimeler:* TBMM Hükûmeti’nin, Doğu Cephesi, Erivan Hükûmeti TBMM’nin, Sevr Antlaşması’nı, Ermenistan’da, TBMM Hükûmeti, Ermenistan, Aralık
 
@@ -1034,7 +1034,7 @@ C) Yalnız IV
 D) I, II ve V
 E) II, III, ve V
 
-**Çözüm:** Doğru cevap A) Yalnız II; konu ünitesi Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi; ilgili ders bölümleri 6. bölüm.
+**Çözüm:** Doğru cevap A) Yalnız II; konu ünitesi Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri; ilgili ders bölümleri 4. bölüm.
 
 ## 58. Aşağıdakilerden hangisi Lozan'a gidecek heyete taviz verilmemesi konusunda verilen talimatlardan biri değildir?
 

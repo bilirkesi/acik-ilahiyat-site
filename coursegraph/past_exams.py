@@ -737,8 +737,13 @@ def load_past_exams(slug: str) -> list[dict]:
 # kelime sınıflandırıcısı bu sırayı çoğunlukla tutturur; tutturduğu kitapçıkta sıradan sapan ve
 # sınıflandırılamayan sorular sıraya en az maliyetle uyan üniteye taşınır (unit_source="order").
 # Birden çok kitapçığın birleştiği 40-60 soruluk dosyalarda sıra yoktur; onlara dokunulmaz.
+# Final ve yaz okulu kitapçıkları da sırayı tutmaz: elle etiketlere karşı ölçümde (2026-12-22)
+# sıra kuralının taşıdığı 111 etiketin 84'ü yanlıştı (vizede 88'de 34). O oturumlarda
+# sınıflandırılamayan soru ünitesiz kalır ve `unit_report.py --strict` onu gösterir.
+# Elle verilen ünite (manual) sabit noktadır: değişmez, komşu soruların ünitesini sınırlar.
 ORDER_MAX_QUESTIONS = 25
 ORDER_MIN_MONOTONE = 0.75
+ORDER_EXAMS = ("vize",)
 
 
 def _monotone_share(units: list[int | None]) -> float:
@@ -753,13 +758,16 @@ def order_units(rows: list[dict], max_unit: int) -> list[int | None]:
     """Sıra kısıtıyla (ünite numarası soru sırasıyla azalmaz) en az maliyetli ünite dizisi.
 
     Maliyet: sınıflandırılmış soruda 1 - skor(u)/en_iyi_skor, sınıflandırılamayanda 0. Eşitlikte
-    sınıflandırıcının kendi seçimi, o da yoksa küçük ünite tercih edilir.
+    sınıflandırıcının kendi seçimi, o da yoksa küçük ünite tercih edilir. `manual` satır yalnız
+    kendi ünitesini alabilir; elle verilen üniteler azalan sırada olmamalıdır (`_apply_order` denetler).
     """
     n = len(rows)
     units = list(range(1, max_unit + 1))
     INF = float("inf")
 
     def cost(r: dict, u: int) -> float:
+        if r.get("unit_source") == "manual":
+            return 0.0 if u == r["unit"] else INF
         sc = r.get("unit_scores") or {}
         if not sc or not r.get("unit"):
             return 0.0
@@ -785,10 +793,11 @@ def order_units(rows: list[dict], max_unit: int) -> list[int | None]:
     return out
 
 
-def _apply_order(rows: list[dict], slug: str) -> None:
-    if not rows or len(rows) > ORDER_MAX_QUESTIONS:
+def _apply_order(rows: list[dict], slug: str, exam: str = "vize") -> None:
+    if exam not in ORDER_EXAMS or not rows or len(rows) > ORDER_MAX_QUESTIONS:
         return
-    if any(r.get("unit_source") == "manual" for r in rows):
+    pins = [r["unit"] for r in rows if r.get("unit_source") == "manual"]
+    if any(b < a for a, b in zip(pins, pins[1:])):  # kitapçık sırayı tutmuyor
         return
     if _monotone_share([r.get("unit") for r in rows]) < ORDER_MIN_MONOTONE:
         return
@@ -836,7 +845,7 @@ def annotate_questions(slug: str) -> list[dict]:
                     "keywords": kws,
                 }
             )
-        _apply_order(rows, slug)
+        _apply_order(rows, slug, exam.get("exam") or "vize")
         out.append({**exam, "questions": rows})
     return out
 

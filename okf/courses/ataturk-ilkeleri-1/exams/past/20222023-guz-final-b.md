@@ -10,7 +10,7 @@ term: guz
 question_count: 60
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-22T08:12:44Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-22T17:13:23Z }
 resource: /courses/ataturk-ilkeleri-1/exams/past/20222023-guz-final-b.md
 ---
 
@@ -74,9 +74,9 @@ E) Uşi Antlaşması
 
 ## 4. Aşağıdakilerden hangisi I. Dünya Savaşı’ndan sonra revizyonist politika takip eden devletlerden biri değildir?
 
-*Ünite:* Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu
+*Ünite:* İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar
 
-*İlgili bölümler:* 1. bölüm (Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu)
+*İlgili bölümler:* 2. bölüm (İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar)
 
 *Anahtar kelimeler:* Dünya Savaşı’ndan
 
@@ -88,7 +88,7 @@ C) İtalya
 D) Japonya
 E) Bulgaristan
 
-**Çözüm:** Doğru cevap B) Fransa; konu ünitesi Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu; ilgili ders bölümleri 1. bölüm.
+**Çözüm:** Doğru cevap B) Fransa; konu ünitesi İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar; ilgili ders bölümleri 2. bölüm.
 
 ## 5. Ankara Hükümeti’nin Lozan Barış Konferansı’nın ikinci döneminde özellikle Musul konusunda ABD’nin desteğini almak için yaptığı girişim aşağıdakilerden hangisidir?
 
@@ -272,9 +272,9 @@ E) Balfour Deklarasyonu *
 
 ## 15. -------, 10 Ağustos 1920’de Osmanlı Devleti ile İngiltere, Fransa, İtalya, Japonya, Ermenistan, Belçika, Yunanistan, Polonya, Romanya, Sırp-Hırvat-Slovenya ve Çekoslovakya arasında imzalanmıştır. Toplam 433 maddeden oluşan antlaşma ile Türkler için büyük güçlerin denetimi altında olan İstanbul ve küçülmüş bir Anadolu öngörülmüştür. Yukarıdaki parçada boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
 
-*Ünite:* Atatürk Dönemi Türk Dış Politikası (1923-1938)
+*Ünite:* Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri
 
-*İlgili bölümler:* 8. bölüm (Atatürk Dönemi Türk Dış Politikası (1923-1938))
+*İlgili bölümler:* 4. bölüm (Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri)
 
 *Anahtar kelimeler:* Ağustos, Osmanlı Devleti, Fransa, Japonya, Ermenistan, Belçika, Yunanistan, Polonya
 
@@ -286,7 +286,7 @@ C) Trianon Antlaşması
 D) Nöyyi Antlaşması
 E) Mondros Ateşkes Antlaşması
 
-**Çözüm:** Doğru cevap B) Sevr Antlaşması; konu ünitesi Atatürk Dönemi Türk Dış Politikası (1923-1938); ilgili ders bölümleri 8. bölüm.
+**Çözüm:** Doğru cevap B) Sevr Antlaşması; konu ünitesi Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri; ilgili ders bölümleri 4. bölüm.
 
 ## 16. Sovyet Rusya Moskova Antlaşması’nı 20 Mart’ta, TBMM Hükûmeti ise 21 Temmuz 1921’de onaylamıştır. Moskova Antlaşması TBMM için büyük bir diplomatik başarı olmuştur. Ankara ilk kez büyük bir devletle eşit şartlarda bir antlaşma yapmış ve bu devlete ------- kabul ettirmiştir. Yukarıdaki parçada boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
 
@@ -308,9 +308,9 @@ E) Kars'ın Türkiye'ye verilmesini
 
 ## 17. “Bu antlaşma, Türk ulusuna karşı, yüzyıllardan beri hazırlanmış ve Sevr Antlaşmas 'ıyla tamamlandığı sanılmış, büyük bir suikastın çöküşünü anlatan bir belgedir.” Türkiye Cumhuriyeti'nin kurucusu Gazi Mustafa Kemal Atatürk'ün yukarıdaki sözleri ile önemini vurguladığı antlaşma aşağıdakilerin hangisidir?
 
-*Ünite:* Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi
+*Ünite:* Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri
 
-*İlgili bölümler:* 6. bölüm (Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi)
+*İlgili bölümler:* 4. bölüm (Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri)
 
 *Anahtar kelimeler:* Türk, Sevr Antlaşmas, Türkiye Cumhuriyeti'nin, Gazi Mustafa Kemal Atatürk'ün
 
@@ -322,7 +322,7 @@ C) Lozan Barış Antlaşması *
 D) Moskova Antlaşması
 E) Mudanya Mütarekesi
 
-**Çözüm:** Doğru cevap C) Lozan Barış Antlaşması; konu ünitesi Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi; ilgili ders bölümleri 6. bölüm.
+**Çözüm:** Doğru cevap C) Lozan Barış Antlaşması; konu ünitesi Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri; ilgili ders bölümleri 4. bölüm.
 
 ## 18. üç ayrı dönem görev yapmış , 1927 yılından itibaren faaliyetlerini bitirmiş tir. Ancak kanun yürürlükte kalmış, nihayet 4 Mayıs 1949 yılında yürürlükten kaldırılmıştır. Yukarıdaki parçada boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
 
@@ -558,9 +558,9 @@ E) Midilli ve Ahikerya Adaları
 
 ## 31. 1916 yılında İngiliz-Fransız ve Ruslar arasındaki paylaşımı kabul etmesi karşılığında İtalya'ya Mersin hariç Antalya, Konya, Aydın ve İzmir'in verilmesini öngören fakat Rusya'daki yeni yönetim tarafından onalanmadığı için yürürlüğe giremeyen gizli paylaşım planı aşağıdakilerden hangisidir?
 
-*Ünite:* Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu
+*Ünite:* İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar
 
-*İlgili bölümler:* 3. bölüm (Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu)
+*İlgili bölümler:* 2. bölüm (İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar)
 
 *Anahtar kelimeler:* Fransız, Ruslar, Mersin, Antalya, Konya, Aydın, Rusya'daki
 
@@ -572,7 +572,7 @@ C) Sykes-Picot Antlaşması
 D) Londra Sözleşmesi
 E) İstanbul Antlaşması
 
-**Çözüm:** Doğru cevap A) St. Jean de Maurienne Antlaşması; konu ünitesi Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu; ilgili ders bölümleri 3. bölüm.
+**Çözüm:** Doğru cevap A) St. Jean de Maurienne Antlaşması; konu ünitesi İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar; ilgili ders bölümleri 2. bölüm.
 
 ## 32. Mondros Mütarekesi hükümlerinin en ağır şekilde uygulandığı, İngilizler ve Fransızlar için sadece Osmanlı Devleti'ni kontrol altında tutacak bir yer değil aynı zamanda bütün Anadolu’yu, Güney Rusya’yı ve Kafkasya’yı idare edebilecek eşsiz bir merkez olan şehir aşağıdakilerden hangisidir?
 
@@ -594,9 +594,9 @@ E) Trabzon
 
 ## 33.  Millî Mücadele’nin askerî safhası nın başarı ile sonuçlandırılması  Mondros Mütarekesi'nin yok sayılması  15 Mayıs 1919’da Yunan ordusunun İzmir’i işgali ile başlayan Türk-Yunan çatışmasına son verilmesi  Misak-ı Millî sınırları içerisinde yer alan Edirne dâhil Doğu Trakya 'nın savaş yapılmadan ve Yunan kuvvetlerince tahrip edilmeden kurtarılması Milli Mücadele'de yukarıdaki kazanımlar aşağıdakilerin hangisi ile sağlanmıştır?
 
-*Ünite:* Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu
+*Ünite:* Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri
 
-*İlgili bölümler:* 3. bölüm (Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu)
+*İlgili bölümler:* 4. bölüm (Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri)
 
 *Anahtar kelimeler:* Millî Mücadele’nin, Mondros Mütarekesi'nin, Mayıs, Yunan, Türk-Yunan, Misak-ı Millî, Edirne, Doğu Trakya
 
@@ -608,7 +608,7 @@ C) Mudanya Mütarekesi *
 D) İstanbul Antlaşması
 E) Sevr Antlaşması
 
-**Çözüm:** Doğru cevap C) Mudanya Mütarekesi; konu ünitesi Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu; ilgili ders bölümleri 3. bölüm.
+**Çözüm:** Doğru cevap C) Mudanya Mütarekesi; konu ünitesi Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri; ilgili ders bölümleri 4. bölüm.
 
 ## 34. Aşağıdakilerden hangisi Ankara'nın Türkiye Cumhuriyeti'nin başkenti olarak seçilmesindeki en önemli etkenlerden biridir?
 
@@ -648,9 +648,9 @@ E) Zeki Velidi Togan
 
 ## 36. Aşağıdakilerden hangisi 10 Ağustos 1920’de imzalanan Sevr Antlaşması ile Osmanlı Devleti'ne yüklenen yükümlülüklerden biri değildir?
 
-*Ünite:* Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi
+*Ünite:* Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri
 
-*İlgili bölümler:* 6. bölüm (Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi)
+*İlgili bölümler:* 4. bölüm (Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri)
 
 *Anahtar kelimeler:* Ağustos, Sevr Antlaşması, Osmanlı Devleti'ne
 
@@ -662,7 +662,7 @@ C) Suriye, Irak ve Türkiye arasında özerk bir Kürt devleti kurul acak ve bu 
 D) Azınlıkların hakları gözetildiği sürece İstanbul Türlerde kalacak aksi durumda geri alınacaktır.
 E) Azınlıklar Türklerle beraber eğitim alacak kendi okullarını açamayacaklardır. *
 
-**Çözüm:** Doğru cevap E) Azınlıklar Türklerle beraber eğitim alacak kendi okullarını açamayacaklardır.; konu ünitesi Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi; ilgili ders bölümleri 6. bölüm.
+**Çözüm:** Doğru cevap E) Azınlıklar Türklerle beraber eğitim alacak kendi okullarını açamayacaklardır.; konu ünitesi Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri; ilgili ders bölümleri 4. bölüm.
 
 ## 37. Aşağıdakilerden hangisi 20 Ocak 1921’de kabul edilen Teşkilat-ı Esasiye Kanunu’nun maddelerinden biri değildir?
 
@@ -934,9 +934,9 @@ E) Türk Ocakları
 
 ## 52. “Dünya Savaşı bize bir ders verdi ve tecrübe ka - zandırdı. Saltanat ve halifelik İstanbul’da kalacaksa da gerçek hükümetin, milli hükümetin merkezi Anadolu’da olacak; yani, İstanbul’dan daha iyi korunan yurdun orta yerinde bulunacaktır.” Mustafa Kemal Paşa'nın 1921 yılında Amerikalı bir gazeteciye verdiği yukarıdaki demeçte ifade ettiği konu aşağıdakilerden hangisidir?
 
-*Ünite:* Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri
+*Ünite:* İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar
 
-*İlgili bölümler:* 4. bölüm (Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri)
+*İlgili bölümler:* 2. bölüm (İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar)
 
 *Anahtar kelimeler:* Dünya Savaşı, Saltanat, Anadolu’da, Mustafa Kemal Paşa'nın, Amerikalı
 
@@ -948,7 +948,7 @@ C) Ankara'nın başkent olması *
 D) İstanbul'un başkent olarak geçerliliğini koruması
 E) Tarım yatırımlarının bütününün Anadolu'ya yapılması
 
-**Çözüm:** Doğru cevap C) Ankara'nın başkent olması; konu ünitesi Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri; ilgili ders bölümleri 4. bölüm.
+**Çözüm:** Doğru cevap C) Ankara'nın başkent olması; konu ünitesi İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar; ilgili ders bölümleri 2. bölüm.
 
 ## 53. Aşağıdakilerden hangisi Mudanya Mütarekesi’nde yer alan maddelerinden biri değildir?
 
@@ -970,9 +970,9 @@ E) Doğu Trakya 'nın (Edirne, Kırklareli ve Tekirdağ) Yunan askerlerince 15 g
 
 ## 54. 9-16 Mayıs 1916'da gerçekleştirilen uzlaşmaya göre, Bağdat-Basra arasındaki Dicle-Fırat nehirleri bölgesinin İngiltere'ye, Beyrut dahil Suriye'nin bütün kıyı bölgesi, Adana ve Mersin'in Fransa'ya bırakıldığı gizli antlaşma aşağıdakilerden hangisidir?
 
-*Ünite:* Atatürk Dönemi Türk Dış Politikası (1923-1938)
+*Ünite:* İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar
 
-*İlgili bölümler:* 8. bölüm (Atatürk Dönemi Türk Dış Politikası (1923-1938))
+*İlgili bölümler:* 2. bölüm (İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar)
 
 *Anahtar kelimeler:* Mayıs, Bağdat-Basra, Dicle-Fırat, Beyrut, Suriye'nin, Adana, Mersin'in Fransa'ya
 
@@ -984,7 +984,7 @@ C) Sykes-Picot Antlaşması *
 D) Petrograt Protokolü
 E) Londra Sözleşmesi
 
-**Çözüm:** Doğru cevap C) Sykes-Picot Antlaşması; konu ünitesi Atatürk Dönemi Türk Dış Politikası (1923-1938); ilgili ders bölümleri 8. bölüm.
+**Çözüm:** Doğru cevap C) Sykes-Picot Antlaşması; konu ünitesi İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar; ilgili ders bölümleri 2. bölüm.
 
 ## 55. Mondros Mütarekesi'nden sonra, mütarekede işgaline dair bir hüküm bulunmadığı halde hiçbir kanuni dayanağı olma dan İngilizler tarafından ilk işgal edilen Türk toprağı aşağıdakilerden hangisidir?
 
@@ -1024,9 +1024,9 @@ E) Milli Umdeler Beyannamesi *
 
 ## 57. 1913'te Türk Yurdu dergisinde neşredilen "Türkleşmek, İslâmlaşmak, Muâsırlaşmak" adlı çalışmanın sahibi olan Osmanlı aydını aşağıdakilerden hangisidir?
 
-*Ünite:* Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler
+*Ünite:* Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu
 
-*İlgili bölümler:* 7. bölüm (Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler)
+*İlgili bölümler:* 1. bölüm (Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu)
 
 *Anahtar kelimeler:* Türk Yurdu, Türkleşmek, Muâsırlaşmak, Osmanlı
 
@@ -1038,7 +1038,7 @@ C) Ahmet Mithat Efendi
 D) Yusuf Akçura
 E) Ziya Gökalp *
 
-**Çözüm:** Doğru cevap E) Ziya Gökalp; konu ünitesi Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler; ilgili ders bölümleri 7. bölüm.
+**Çözüm:** Doğru cevap E) Ziya Gökalp; konu ünitesi Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu; ilgili ders bölümleri 1. bölüm.
 
 ## 58. Aşağıdakilerden hangisi Sevr Antlaşması'na karşı gösterilen tepkilerden biri değildir?
 
