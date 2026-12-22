@@ -158,6 +158,81 @@
       }));
   }
   const czBalsHtml = (p, fmt) => `<div class="cz-bals">${p.balon.map((b) => `<p class="cz-bal cz-${/^defne/i.test(b.kim) ? "defne" : "nuri"}"><b>${esc(b.kim)}:</b> ${fmt(b.metin)}</p>`).join("")}</div>`;
+  // Hareke oyunu (u.hareke): iki karelik çizgi roman. İlk karede kelime harekesiz durur, okur anlamına bakıp
+  // esre ya da üstün seçer; ikinci karede doğru çeşme (mavi/altın su) ve harekeli yazılış açılır. İlk kare hep
+  // şeridin ilk panelidir: fâ'il ve mef'ûl panellerindeki suyun rengi cevabı söylerdi. Bir tur her bâbdan bir esreli, bir
+  // üstünlü kelimedir; yanlış bilinen kelime turun sonunda yeniden sorulur, puanı ilk cevap verir.
+  const czBab = (u, w) => u.seritler.find((s) => s.id === w.serit).baslik.replace(/^[^:]*:\s*|\s*\(.*$/g, "");  // "Birinci Çeşme: İf'âl (…)" → "İf'âl"
+  const czHarekeRound = (u) => shuffle([...new Set(u.hareke.map((w) => w.serit))]
+    .flatMap((s) => ["a", "b"].map((k) => shuffle(u.hareke.filter((w) => w.serit === s && w.su === k))[0])));
+  // Aynı harflerle yazılan öbür kelime (مكرم: mükrim, mükerrem): harekeyi yalnız anlam ayırır.
+  const czTwin = (u, w) => u.hareke.find((x) => x.su !== w.su && otaBare(x.ar) === otaBare(w.ar));
+  function czHarekeSay(u, w, ok) {
+    const twin = czTwin(u, w), harf = [...otaBare(w.ar)].slice(-2)[0], esre = w.su === "a";
+    return [
+      { kim: "Defne", metin: `${ok ? "Buldum" : "Şimdi gördüm"}: ${w.ar}, ${w.okunus}!` },
+      { kim: "Nuri", metin: `${ok ? "Doğru." : "Bu su değil."} “${w.anlam}”: ${esre ? "işi yapan, ism-i fâ'il" : "işin yapıldığı, ism-i mef'ûl"}. İkinci aslî harf ${harf} ${esre ? "esreli" : "üstünlü"} okunur.${/\u0651\u0650/.test(w.ar) ? " Şeddeli harfte esre, burada olduğu gibi şeddenin hemen altına konabilir; üstün sanma." : ""}${w.not ? " " + w.not : ""}` },
+      ...(twin ? [{ kim: "Nuri", metin: `Dikkat, aynı harfler ${twin.ar} diye de okunur: ${twin.okunus}, “${twin.anlam}” (${czBab(u, twin)}). İkisini anlam ayırır.` }] : []),
+    ];
+  }
+  function czHarekeHtml(u) {
+    if (!u.hareke) return "";
+    return `<section class="desk-card cz-game" id="cz-hareke">
+        <h2>Hareke Oyunu: Mavi Su mu, Altın Su mu?</h2>
+        <p class="muted small">Osmanlıcada kısa ünlü yazılmaz. Nuri Hoca harekesiz bir kelime gösterir; anlamına bakıp suyunu seç. Bilemediğin kelime turun sonunda geri gelir.</p>
+        <div data-cz-hk></div>
+        <div class="btn-row"><button type="button" class="btn small" data-cz-hk-go>Oyunu başlat</button><span class="muted small" data-cz-hk-score></span></div>
+      </section>`;
+  }
+  function bindCzHareke(u) {
+    const box = app.querySelector("[data-cz-hk]"), go = app.querySelector("[data-cz-hk-go]"), sc = app.querySelector("[data-cz-hk-score]");
+    if (!box) return;
+    const pan = (w, k) => u.seritler.find((s) => s.id === w.serit).paneller[k - 1];
+    // Okunuş kelimeden gelir, okunus.json'dan değil: orada bir yazılışın tek okunuşu var.
+    const say = "speechSynthesis" in window;
+    const word = (w) => `<span class="ota${say ? " say" : ""} cz-hk-w" lang="ota" dir="rtl"${say ? ` data-say="${esc(w.okunus)}" role="button" tabindex="0" title="Dinle: ${esc(w.okunus)}"` : ""}>${esc(w.ar)}</span>`;
+    const fig = (p, balon, cap, cls) => `<figure class="cz-panel${cls || ""}">${czBalsHtml({ balon }, txtPlain)}
+        <img src="${esc(p.gorsel)}" alt="${esc(p.sahne)}" width="768" height="1029" decoding="async"><figcaption>${cap}</figcaption></figure>`;
+    let queue = [], total = 0, first = 0, asked = 0, missed = [];
+    const ask = () => {
+      const w = queue.shift(), again = asked >= total;
+      asked++;
+      const score = () => { sc.textContent = again ? "Bilemediğin kelimeler" : `Kelime ${asked}/${total} · ${first} doğru`; };
+      score();
+      go.hidden = true;
+      box.innerHTML = `<div class="cz-hk-row">${fig(pan(w, 1), [{ kim: "Nuri", metin: `${otaBare(w.ar)} yazmışlar, harekesi yok. Anlamı “${w.anlam}”.` }, { kim: "Defne", metin: "Hangi sudan içmiş bu kelime?" }],
+          `<span class="ota cz-hk-w" lang="ota" dir="rtl">${esc(otaBare(w.ar))}</span> “${esc(w.anlam)}” <span class="muted small">${esc(czBab(u, w))} bâbı</span>`)}
+          <div role="status" class="cz-hk-ans"></div></div>
+        <div class="cz-hk-pick" role="group" aria-label="Kelimenin harekesi">${["a", "b"].map((k) => `<button type="button" class="btn ghost cz-hk-${k}" data-cz-su="${k}">${esc(u.kural[k].etiket)}</button>`).join("")}</div>`;
+      const btns = [...box.querySelectorAll("[data-cz-su]")];
+      btns.forEach((b) => (b.onclick = () => {
+        const ok = b.dataset.czSu === w.su, r = pan(w, w.panel), id = `s${w.serit}p${w.panel}`;
+        btns.forEach((x) => { x.disabled = true; if (x.dataset.czSu === w.su) x.classList.add("right"); });
+        if (!ok) { b.classList.add("wrong"); queue.push(w); }
+        if (!again) { if (ok) first++; else missed.push(w); }
+        score();
+        box.querySelector(".cz-hk-ans").innerHTML = fig(r, czHarekeSay(u, w, ok),
+          `${word(w)} <b>${esc(w.okunus)}</b> · ${esc(u.kural[w.su].etiket)} <span class="muted small">Kitap s. ${esc(r.sayfa)} · <a href="#${id}" data-cz-hk-see>panele git</a></span>`, " cz-hk-in");
+        box.querySelector("[data-cz-hk-see]").onclick = (e) => { e.preventDefault(); document.getElementById(id).scrollIntoView({ behavior: "smooth", block: "center" }); };
+        go.hidden = false;
+        go.textContent = queue.length ? "Sonraki kelime" : "Turu bitir";
+        go.focus({ preventScroll: true });
+        box.querySelector(".cz-hk-ans").scrollIntoView({ block: "nearest" });
+      }));
+      if (asked > 1) { btns[0].focus({ preventScroll: true }); box.scrollIntoView({ block: "start" }); }
+    };
+    const finish = () => {
+      countGame();
+      box.innerHTML = `<p role="status"><b>${first}/${total} kelimeyi ilk seferde bildin.</b></p>${missed.length ? `<p>Suyunu karıştırdıkların:</p><ul class="cz-hk-miss">${missed.map((w) => `<li>${word(w)} <b>${esc(w.okunus)}</b>, ${esc(w.anlam)}: ${esc(u.kural[w.su].etiket)}</li>`).join("")}</ul>` : ""}`;
+      sc.textContent = "";
+      go.textContent = "Yeni tur";
+      total = 0;
+    };
+    go.onclick = () => {
+      if (!total) { queue = czHarekeRound(u); total = queue.length; first = asked = 0; missed = []; }
+      if (queue.length) ask(); else finish();
+    };
+  }
   function viewCizgi(c, n) {
     const { d, u, us } = cizgiUnit(c, n);
     const crumbs = `<p class="crumbs"><a href="#/">Katalog</a> / <a href="#/course/${c.slug}">${esc(c.subject)}</a> / `;
@@ -214,7 +289,7 @@
       ${czKuralHtml(u)}
       ${czTuzakHtml(c, u, st)}
       <p class="muted small">${d.karakterler.map((k) => `<b>${esc(k.ad)}</b>: ${esc(k.tanim)}`).join(" ")} ${esc(d.not)}</p>
-      <nav class="chip-row filter-row" aria-label="Şeritler">${u.seritler.map((s) => `<a class="chip" href="#s${s.id}" data-cz-jump="s${s.id}">Şerit ${s.id}</a>`).join("")}${u.ozet ? `<a class="chip" href="#cz-ozet" data-cz-jump="cz-ozet">Tek Bakışta</a>` : ""}</nav>
+      <nav class="chip-row filter-row" aria-label="Şeritler">${u.seritler.map((s) => `<a class="chip" href="#s${s.id}" data-cz-jump="s${s.id}">Şerit ${s.id}</a>`).join("")}${u.ozet ? `<a class="chip" href="#cz-ozet" data-cz-jump="cz-ozet">Tek Bakışta</a>` : ""}${u.hareke ? `<a class="chip" href="#cz-hareke" data-cz-jump="cz-hareke">Hareke Oyunu</a>` : ""}</nav>
       <p class="muted small" data-cz-score>Şerit sonu soruları: ${solved}/${total} doğru.</p>
       <div class="btn-row"><button type="button" class="btn ghost small" data-cz-hide aria-pressed="${study.czHide ? "true" : "false"}">${study.czHide ? "Balonları göster" : "Balonları gizle"}</button>${u.seritler.some((s) => s.ses) ? `<button type="button" class="btn ghost small" data-cz-all>Üniteyi baştan dinle</button>` : ""}<a class="btn ghost small" href="#/tur?ders=${c.slug}&unite=${u.unite}">Hafıza Evi Turu</a></div>
       <p class="muted small">Balonlar gizliyken önce konuşmayı kendin söyle, sonra balona dokunup kontrol et.</p>
@@ -224,6 +299,7 @@
         <div data-cz-game></div>
         <div class="btn-row"><button type="button" class="btn small" data-cz-game-go>Oyunu başlat</button><span class="muted small" data-cz-game-score></span></div>
       </section>
+      ${czHarekeHtml(u)}
       ${strips}
       ${czOzetHtml(u)}
       <p class="muted small">Kaynak: ${esc(d.kaynak)}, s. ${esc(u.sayfalar)}.</p>
@@ -284,6 +360,7 @@
       delete gBox.dataset.done;
     };
     if (gGo) { if (pool.length < 4) gGo.closest(".cz-game").hidden = true; else gGo.onclick = gRound; }
+    bindCzHareke(u);
     app.querySelectorAll("[data-cz-jump]").forEach((a) => (a.onclick = (e) => {
       e.preventDefault();
       const t = document.getElementById(a.dataset.czJump);

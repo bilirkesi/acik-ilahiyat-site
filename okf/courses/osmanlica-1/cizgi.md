@@ -3,7 +3,7 @@ type: Guide
 title: Osmanlı Türkçesi I çizgi roman senaryoları
 course: osmanlica-1
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-20T17:40:44Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-22T20:36:54Z }
 ---
 
 # Osmanlı Türkçesi I çizgi roman senaryoları
@@ -71,6 +71,49 @@ Kitap s. 7, 13.
 ## Ünite 8: Beş Çeşmeli Su Yolu: Mezîdünfih Masdarlar (I)
 
 Kitap s. 141-153. Beş Çeşmeli Su Yolu: tepede bir maksem (su taksim binası) ve yalın kaynak havuzu (mücerred masdar). Havuzdan beş kanal, her kanalın ağzında bir kapı (bâb) ve sonunda bir çeşme var; su kapıdan geçince harf ve anlam kazanır. Sıra kitabın sırasıdır: önünde ve ortasında sütun olan çeşme (if'âl: hemze + elif, geçişli), sıbyan mektebinin uzun lüleli çeşmesi (tef'îl: te + uzun î, öğreten), ikiz lüleli ayna yalaklı çeşme (tefa''ül: şedde, dönüşlü), karşılıklı iki lüleli çeşme (tefâ'ül: te + elif, işteş ve yapmacık), çarşı meydanındaki şadırvan (müfâ'ale: mim + elif + e, karşılıklı). Her çeşmede fâ'il esreli (i), mef'ûl üstünlüdür (a).
+
+### Hareke oyunu kelimeleri
+
+| Yazılış | Okunuş | Anlam | Hareke | Sayfa |
+|---|---|---|---|---|
+| مُكْرِم | mükrim | ağırlayan | Esre (i) · Mavi Su | 142-143 |
+| مُحْضِر | muhzır | hazır eden | Esre (i) · Mavi Su | 142-143 |
+| مُخْرِج | muhric | çıkaran | Esre (i) · Mavi Su | 142-143 |
+| مُفْرِط | müfrit | aşırı giden | Esre (i) · Mavi Su | 142-143 |
+| مُنْكَر | münker | inkâr edilmiş | Üstün (a) · Altın Su | 143 |
+| مُحْكَم | muhkem | sağlamlaştırılmış | Üstün (a) · Altın Su | 143 |
+| مُلْحَق | mülhak | ilâve olunmuş | Üstün (a) · Altın Su | 143 |
+| مُجْبَر | mücber | zorlanmış | Üstün (a) · Altın Su | 143 |
+| مُعَلِّم | mu'allim | öğreten | Esre (i) · Mavi Su | 146 |
+| مُدَرِّس | müderris | ders veren | Esre (i) · Mavi Su | 146 |
+| مُدَقِّق | müdakkık | dikkatle araştıran | Esre (i) · Mavi Su | 146 |
+| مُصَدِّق | musaddık | doğrulayan | Esre (i) · Mavi Su | 146 |
+| مُرَكَّب | mürekkeb | karışmış | Üstün (a) · Altın Su | 146 |
+| مُكَرَّم | mükerrem | ikram olunmuş | Üstün (a) · Altın Su | 146 |
+| مُثَلَّث | müselles | üçlü, üçgen | Üstün (a) · Altın Su | 146 |
+| مُشَرَّف | müşerref | şereflenmiş, şerefli | Üstün (a) · Altın Su | 146 |
+| مُتَعَدِّد | müte'addid | çoğalan, birçok | Esre (i) · Mavi Su | 148 |
+| مُتَحَصِّل | mütehassıl | meydana gelen | Esre (i) · Mavi Su | 148 |
+| مُتَكَبِّر | mütekebbir | kibirli | Esre (i) · Mavi Su | 148 |
+| مُتَعَرِّض | müte'arrız | saldıran, taarruz eden | Esre (i) · Mavi Su | 148 |
+| مُتَعَهِّد | müte'ahhid | taahhüd eden | Esre (i) · Mavi Su | 148 |
+| مُتَرَدَّد | müteredded | tereddüt edilen | Üstün (a) · Altın Su | 148 |
+| مُتَجَسَّس | mütecesses | gizlice araştırılan | Üstün (a) · Altın Su | 148 |
+| مُتَشَبَّث | müteşebbes | teşebbüs olunan | Üstün (a) · Altın Su | 148 |
+| مُتَعَرَّض | müte'arrez | sataşılan, saldırılan | Üstün (a) · Altın Su | 148 |
+| مُتَعَجَّب | müte'acceb | şaşılan | Üstün (a) · Altın Su | 148 |
+| مُتَكَامِل | mütekâmil | olgunlaşmış | Esre (i) · Mavi Su | 150-151 |
+| مُتَجَاهِل | mütecâhil | bilmezlikten gelen | Esre (i) · Mavi Su | 150-151 |
+| مُتَمَايِل | mütemâyil | bir tarafa meyleden, yönelen | Esre (i) · Mavi Su | 150-151 |
+| مُتَنَاقِص | mütenâkıs | noksanlaşan, azalan | Esre (i) · Mavi Su | 150-151 |
+| مُتَعَارَف | müte'âref | meşhur, ünlü | Üstün (a) · Altın Su | 151 |
+| مُتَدَاوَل | mütedâvel | elden ele gezdirilen | Üstün (a) · Altın Su | 151 |
+| مُحَافِظ | muhâfız | koruyan | Esre (i) · Mavi Su | 152 |
+| مُخَابِر | muhâbir | haber veren | Esre (i) · Mavi Su | 152 |
+| مُقَابِل | mukābil | karşılık olan | Esre (i) · Mavi Su | 152 |
+| مُخَاطَب | muhâtab | kendisine hitab edilen | Üstün (a) · Altın Su | 152-153 |
+| مُشَاهَد | müşâhed | görülen, görülmüş | Üstün (a) · Altın Su | 152-153 |
+| مُبَارَك | mübârek | bereketlenmiş, uğurlu | Üstün (a) · Altın Su | 152-153 |
 
 ### Şerit 1: Maksem: Masdar, Bâb ve Mezîdünfih
 

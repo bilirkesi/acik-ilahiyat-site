@@ -759,6 +759,13 @@ def main() -> int:
             c_lines = [f"# {meta.get('subject', slug)} çizgi roman senaryoları\n", f"{cizgi.get('not', '')}\n"]
             for u in cizgi.get("uniteler", []):
                 c_lines.append(f"## Ünite {u['unite']}: {u['baslik']}\n\nKitap s. {u['sayfalar']}. {u['hafizaEvi']}\n")
+                if u.get("hareke"):
+                    panels = {st["id"]: st["paneller"] for st in u["seritler"]}
+                    c_lines += ["### Hareke oyunu kelimeleri\n", "| Yazılış | Okunuş | Anlam | Hareke | Sayfa |", "|---|---|---|---|---|"]
+                    for w in u["hareke"]:
+                        page = panels[w["serit"]][w["panel"] - 1]["sayfa"]
+                        c_lines.append("| " + " | ".join(md_escape_cell(x) for x in (w["ar"], w["okunus"], w["anlam"], u["kural"][w["su"]]["etiket"], page)) + " |")
+                    c_lines.append("")
                 for st in u["seritler"]:
                     c_lines.append(f"### Şerit {st['id']}: {st['baslik']}\n\nKitap s. {st['sayfalar']}.\n")
                     c_lines += ["| # | Balon | Hafıza kancası | Sayfa |", "|---|---|---|---|"]

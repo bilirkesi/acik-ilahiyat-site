@@ -163,6 +163,60 @@ class TestCizgiStyleRules(unittest.TestCase):
         self.assertEqual(content_check.CZ_TERM_WORDS, 5)
 
 
+class TestHarekeGame(unittest.TestCase):
+    """Hareke oyunu (u.hareke): kelimeler kitabın bâb listelerinden, hareke suyla aynı, ilk kare cevabı söylemez."""
+
+    def setUp(self) -> None:
+        d = json.loads((ROOT / "data" / "osmanlica-1" / "cizgi.json").read_text(encoding="utf-8"))
+        self.u = next(x for x in d["uniteler"] if x["unite"] == 8)
+
+    def test_gate_catches_a_wrong_vowel_panel_repeat_and_missing_water(self) -> None:
+        self.assertEqual(content_check.semantic_hareke("u8", self.u), [])
+        w = self.u["hareke"]
+        w[0]["su"] = "b"
+        w[1]["panel"] = 9
+        w.append(dict(w[2]))
+        self.u["hareke"] = [x for x in w if not (x["serit"] == 6 and x["su"] == "b")]
+        errs = content_check.semantic_hareke("u8", self.u)
+        for what in ("'mükrim': ikinci aslî harfin", "'muhzır': şerit 2 panel 9 yok", "'muhric': iki kez", "şerit 6 iki sudan"):
+            self.assertTrue(any(what in e for e in errs), (what, errs))
+
+    def test_words_come_from_the_unit_comic(self) -> None:
+        """Panel metni kitaptan denetlendi; panelde geçmeyen tek kelime müte'arrez, kitap s. 148 listesinde."""
+        text = {(s["id"], i): p["kanca"] + " ".join(b["metin"] for b in p["balon"])
+                for s in self.u["seritler"] for i, p in enumerate(s["paneller"], 1)}
+        out = [w["okunus"] for w in self.u["hareke"] if w["okunus"] not in text[(w["serit"], w["panel"])]]
+        self.assertEqual(out, ["müte'arrez"])
+
+    @unittest.skipUnless(shutil.which("node"), "node yok")
+    def test_round_and_answers(self) -> None:
+        i = APP.index("  const czBab = ")
+        js = APP[i:APP.index("  function czHarekeHtml", i)]
+        run = subprocess.run(["node", "-"], capture_output=True, text=True, encoding="utf-8", timeout=60, input=f"""
+            const shuffle = (a) => a, otaBare = (s) => s.replace(/[\\u064B-\\u0652\\u0670]/g, "");
+            const u = {json.dumps(self.u, ensure_ascii=False)};
+            {js}
+            const by = (o) => u.hareke.find((w) => w.okunus === o);
+            console.log(JSON.stringify({{
+              round: czHarekeRound(u).map((w) => [w.serit, w.su]), bab: czBab(u, by("mükrim")),
+              twins: u.hareke.filter((w) => czTwin(u, w)).map((w) => w.okunus),
+              say: czHarekeSay(u, by("mükrim"), true), wrong: czHarekeSay(u, by("münker"), false),
+              sedde: ["müderris", "mükerrem", "mükrim"].map((o) => /şeddenin/.test(czHarekeSay(u, by(o), true)[1].metin)) }}));""")
+        self.assertEqual(run.returncode, 0, run.stderr)
+        r = json.loads(run.stdout)
+        self.assertEqual(r["round"], [[s, k] for s in range(2, 7) for k in "ab"])
+        self.assertEqual(r["bab"], "İf'âl")
+        self.assertEqual(r["twins"], ["mükrim", "mükerrem", "müte'arrız", "müte'arrez"])
+        self.assertIn("harf ر esreli", r["say"][1]["metin"])
+        self.assertIn("mükerrem, “ikram olunmuş” (Tef'îl)", r["say"][2]["metin"])
+        self.assertIn("harf ك üstünlü", r["wrong"][1]["metin"])
+        self.assertEqual(r["sedde"], [True, False, False])  # şedde + esre üstüne benzer, yalnız orada uyarılır
+
+    def test_first_frame_does_not_show_the_water(self) -> None:
+        self.assertIn("fig(pan(w, 1),", APP)
+        self.assertTrue(all(w["panel"] > 1 for w in self.u["hareke"]))
+
+
 class TestCizgiBundle(unittest.TestCase):
     def test_player_prefers_recording_then_device_voice(self) -> None:
         i = APP.index("function bindCizgi")

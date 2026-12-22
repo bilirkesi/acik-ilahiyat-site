@@ -246,6 +246,30 @@ def style_cizgi(rel: str, data: dict) -> list[str]:
     return out
 
 
+def semantic_hareke(where: str, u: dict) -> list[str]:
+    """Hareke oyunu: sondan ikinci harf (ikinci aslî harf) `su`nun harekesini taşır (a esre, b üstün), kelime var
+    olan bir panele bağlıdır ve oyundaki her şeritte iki sudan da kelime vardır (tur her birinden birer tane alır)."""
+    out, seen, waters = [], set(), {}
+    words = u.get("hareke") or []
+    if words and not isinstance(u.get("kural"), dict):
+        out.append(f"{where} hareke: düğmeler `kural` etiketlerini kullanır, kural yok")
+    pc = {s.get("id"): len(s.get("paneller") or []) for s in u.get("seritler") or []}
+    for w in words:
+        name = f"{where} hareke '{w.get('okunus')}'"
+        letters = re.findall(r"[^\u064B-\u0652][\u064B-\u0652]*", w.get("ar") or "")  # harf + harekeleri
+        marks = [m for m in (letters[-2][1:] if len(letters) > 3 else "") if m in "\u064E\u064F\u0650"]
+        if marks != ["\u0650" if w.get("su") == "a" else "\u064E"]:
+            out.append(f"{name}: ikinci aslî harfin harekesi su '{w.get('su')}' ile uyuşmuyor")
+        if not 1 <= (w.get("panel") or 0) <= pc.get(w.get("serit"), 0):
+            out.append(f"{name}: şerit {w.get('serit')} panel {w.get('panel')} yok")
+        if w.get("okunus") in seen:
+            out.append(f"{name}: iki kez yazılmış")
+        seen.add(w.get("okunus"))
+        waters.setdefault(w.get("serit"), set()).add(w.get("su"))
+    out += [f"{where} hareke: şerit {s} iki sudan da kelime istiyor" for s, x in waters.items() if x != {"a", "b"}]
+    return out
+
+
 def semantic_cizgi(root: Path, rel: str, data: dict) -> list[str]:
     """Çizgi roman: cevap seçeneklerin içinde, panel/harita görseli ve şerit kaydı site/ altında var, harita durakları ve tuzaklar var olan şerit/panel, özet satırları sütun sayısında, sorunun kitap sayfalarından en az biri o şeridin panellerinde."""
     out = []
@@ -262,6 +286,7 @@ def semantic_cizgi(root: Path, rel: str, data: dict) -> list[str]:
         for i, t in enumerate(u.get("tuzaklar") or []):
             if not 1 <= (t.get("panel") or 0) <= pc.get(t.get("serit"), 0):
                 out.append(f"{rel}: ünite {u.get('unite')} tuzak {i + 1}: şerit {t.get('serit')} panel {t.get('panel')} yok")
+        out += semantic_hareke(f"{rel}: ünite {u.get('unite')}", u)
         o = u.get("ozet")
         if isinstance(o, dict):
             n = len(o.get("sutunlar") or [])
