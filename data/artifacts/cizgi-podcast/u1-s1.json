@@ -1,0 +1,117 @@
+{
+  "serit": "u1-s1",
+  "baslik": "Çarşı kapısı: Osmanlı Türkçesi ve alfabe",
+  "format": "podcast",
+  "stil": "casual",
+  "sure_hedefi_sn": 120,
+  "sesler": {
+    "Nuri": {
+      "model": "edge-tts tr-TR-AhmetNeural",
+      "ayar": "rate -6%, pitch -25Hz",
+      "not": "olgun erkek, F0 ~129 Hz"
+    },
+    "Defne": {
+      "model": "edge-tts tr-TR-EmelNeural",
+      "ayar": "varsayılan",
+      "not": "genç kadın, F0 ~239 Hz"
+    }
+  },
+  "replikler": [
+    {
+      "kim": "Defne",
+      "metin": "Nuri Hocam, bir şey soracağım. Osmanlıca ayrı bir dil mi? Yani biz şimdi başka bir dil mi öğreniyoruz?"
+    },
+    {
+      "kim": "Nuri",
+      "metin": "Yok canım, hiç öyle değil. Osmanlıca dediğimiz şey, Osmanlı döneminde yazılan ve konuşulan Türkçe. Ayrı bir dil değil."
+    },
+    {
+      "kim": "Defne",
+      "metin": "Aa, ben hep öyle sanıyordum. Peki bu çarşıdaki üç kemer ne oluyor?"
+    },
+    {
+      "kim": "Nuri",
+      "metin": "Üç dönem. Bak, birincisi sade ve eski: Eski Anadolu Türkçesi. On üçüncü yüzyıldan İstanbul'un fethine kadar."
+    },
+    {
+      "kim": "Defne",
+      "metin": "Yani fetih bir sınır mı?"
+    },
+    {
+      "kim": "Nuri",
+      "metin": "Aynen öyle. Fetihten sonra iş değişiyor. Klasik Osmanlı Türkçesi başlıyor; on beşinci yüzyılın ortasından on dokuzuncu yüzyıla kadar sürüyor."
+    },
+    {
+      "kim": "Defne",
+      "metin": "Orta kemer, en süslü olan. Peki en yenisi?"
+    },
+    {
+      "kim": "Nuri",
+      "metin": "Tanzimat'la birlikte yine sadeleşiyoruz: Yeni Osmanlı Türkçesi. Tanzimat'tan bin dokuz yüz sekize kadar."
+    },
+    {
+      "kim": "Defne",
+      "metin": "Bin dokuz yüz sekizden sonrası?"
+    },
+    {
+      "kim": "Nuri",
+      "metin": "O artık Yeni Türkiye Türkçesi. Yani bu çarşının dışında kalıyor."
+    },
+    {
+      "kim": "Defne",
+      "metin": "Tamam, dönemleri anladım. Şimdi alfabeye geçelim mi?"
+    },
+    {
+      "kim": "Nuri",
+      "metin": "Geçelim. Çarşıda yirmi sekiz dükkân var, hepsi aynı işi yapıyor: yirmi sekiz harfli Arap alfabesi."
+    },
+    {
+      "kim": "Defne",
+      "metin": "Ama üç dükkânı ben baştan fark ettim, halıları var. Onlar da mı Arapça?"
+    },
+    {
+      "kim": "Nuri",
+      "metin": "Yok, onları İranlılar sonradan getirmiş: pe, çe, je. Hani pabuççu, çinici ve jâle."
+    },
+    {
+      "kim": "Defne",
+      "metin": "Jâle? O ne demek?"
+    },
+    {
+      "kim": "Nuri",
+      "metin": "Çiy damlası. Ve şunu unutma: Arap alfabesinde olmayan harf diye sorarlarsa, cevap bu üçünden biri."
+    },
+    {
+      "kim": "Defne",
+      "metin": "Not aldım. Peki şu demirci ocağı ne işe yarıyor?"
+    },
+    {
+      "kim": "Nuri",
+      "metin": "Orası Türklerin eklemeleri. Genizden gelen ñ için kâf-ı nûnî, ince sesli kelimelerdeki yumuşak g için kâf-ı fârisî."
+    },
+    {
+      "kim": "Defne",
+      "metin": "Bir de iki harfin birleştiği bir şey vardı, değil mi?"
+    },
+    {
+      "kim": "Nuri",
+      "metin": "Evet, lâm ile elif birleşir, lâmelif olur. Hemze, yuvarlak te ve hâ-i resmiye de yardımcı işaretler."
+    },
+    {
+      "kim": "Defne",
+      "metin": "Süper. Yani özet: üç kemer üç dönem, yirmi sekiz dükkân Arap alfabesi, halılı üç dükkân İran'dan, demirci ocağı da Türklerden."
+    },
+    {
+      "kim": "Nuri",
+      "metin": "Aynen. Hadi, bir sonraki şeritte çarşının içine giriyoruz."
+    }
+  ],
+  "kaynak": {
+    "serit_dosyasi": "data/osmanlica-1/cizgi.json → uniteler[0].seritler[0]",
+    "video": "site/assets/osmanlica-1/cizgi-video/u1-s1.mp4",
+    "ilham": "Local-NotebookLM (PDF → LLM podcast senaryosu → TTS → ses)",
+    "tts": "piper 0.8.7, tr_TR-dfki-medium; Defne %12 tizleştirilmiş",
+    "render": "artifacts/cizgi-video/podcast-trial/ (mp3 1:48, mp4 1:49)"
+  },
+  "not": "v7: doğal sohbet dili; sesler v6 ile aynı (Ahmet + Emel)."
+}

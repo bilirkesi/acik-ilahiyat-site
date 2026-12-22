@@ -3,7 +3,7 @@ type: Guide
 title: Türk Dili çizgi roman senaryoları
 course: turk-dili-1
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-20T09:52:27Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-22T10:43:03Z }
 ---
 
 # Türk Dili çizgi roman senaryoları
@@ -103,6 +103,100 @@ Kitap s. 83-85.
 
 1. 'kirpik > kiprik' örneğinde görülen ses olayı aşağıdakilerden hangisidir? Cevap: göçüşme (s. 83)
 2. Aşağıdaki sözcüklerin hangisinde 'ünsüz tekleşmesi'ne örnek vardır? Cevap: edebiyat (s. 85)
+
+## Ünite 4: Biçim Bilgisi ve Sözcük Türleri: Ekler Çarşısı
+
+Kitap s. 94-121. Ekler Çarşısı: kemerli bir bedesten. Tespihçi dükkânı (biçim birim, kök ve taban), marangoz atölyesi (yapım ekleri), terzi odası (çekim ekleri), eylemsi kahvesi, sözcük türleri tezgâhları ve hurdacılar çarşısı (sözcük yapımı yolları). Her dükkân bir iştir: tespihçi boncukları biçim birime dizer, marangoz tahtadan yeni bir eşya oyar, terzi aynı kumaşa yeni etiket diker, kahveci eylemsileri demler, hurdacı kırpıp birleştirir. Duraklar ünitenin sırasıdır.
+
+### Şerit 1: Tespihçi Dükkânı: Biçim Birim, Kök ve Taban
+
+Kitap s. 95-98.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Biçim birim, ses ve yapı yönünden anlamlı en küçük ögedir. Şu boncuklar gibi: her biri tek başına bir anlam taşır. Defne: Yani sözcük bağımsız biçim birim, ekler bağımlı; ekler tek başına sözlükte yok. | Biçim birim = bağımsız (kök) + bağımlı (ek). Tespih: her boncuk bir biçim birim. | 95-96 |
+| 2 | Nuri: Kök anlamı taşıyan en küçük parça. Göz kök, gözlük gövde; ekin getirildiği her yalın biçim ise tabandır. Defne: Demek taban kök de olabilir, türemiş de: gözlükçülük'te taban gözlükçü. | Zincir: göz (kök) > gözlük (gövde) > gözlükçü > gözlükçülük. Taban her basamakta bir önceki gövdedir. | 96 |
+| 3 | Defne: Sınavda 'görüştürülmemek'in tabanını soruyor. Son eki atınca 'görüştürülme' kalıyor; kök değil! Nuri: Doğru: taban son ekin atıldığı biçimdir; kök aramaya kalkma. | Taban sorusunda son eki at, kalanı yaz: görüştürülmemek > görüştürülme. | 96 |
+| 4 | Defne: Ev-ler-imiz-den: kök hiç değişmiyor; çokluk, iyelik, ayrılma hep ekle geliyor. Nuri: İşte Türkçenin sondan eklemeli, bitişken yapısı bu. | Kök hiç değişmiyorsa dil sondan eklemeli ve bitişkendir. | 95 |
+| 5 | Nuri: İşlek ek her sözcüğe gelebilir. Yalnız bir sözcükte yaşayana tek örnek derler. Defne: Altmış ve yetmiş'teki -mIş de artık işlemiyor: fosil biçim birim. | İşlek ek (her sözcüğe) / tek örnek (yalnız bir sözcükte) / fosil (altmış, yetmiş'teki -mIş). | 97-98 |
+
+1. "Görüştürülmemek" sözcüğünün tabanı aşağıdakilerden hangisidir? Cevap: görüştürülme (s. 96)
+2. Ekin getirildiği yalın ya da türemiş biçim birime ne ad verilir? Cevap: taban (s. 96)
+
+### Şerit 2: Marangoz Atölyesi: Yapım Ekleri
+
+Kitap s. 96-101.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Yapım eki köke gelince yeni bir sözcük, yeni bir kavram doğar: düz tahta kaşık olur. Defne: Yani yapım eki sözlüğe yeni bir madde ekler, çekim eki eklemez. | Yapım eki = yeni sözcük. Çekim eki = aynı sözcüğün yeni biçimi. | 97 |
+| 2 | Defne: Kitapçılarımızdan: -çı yapım eki; -lar, -ımız, -dan çekim. Soru yapım ekini soruyor. Nuri: Doğru; sınavda önce yapım eklerini ayır, çekimleri sonra say. | Kitap-çı-lar-ımız-dan: yapım eki yalnız -çı. | 96, 101 |
+| 3 | Nuri: Bir sözcükte birden çok yapım ve çok çekim eki olabilir: yaşanmışlıklarımız. Defne: Yaşa-n-mış-lık-lar-ımız: üç yapım, iki çekim eki! | Yaşanmışlıklarımız: -n, -mış, -lık yapım; -lar, -ımız çekim. Yapım ekini soran soruda çekimleri ele. | 96, 101 |
+| 4 | Nuri: Eylemden eylem yaparsan çatı değişir: duvarları boyadı, duvarlar boyandı. Defne: Etken, edilgen, dönüşlü, işteş, ettirgen: hepsi yapım ekiyle kuruluyor. | Çatı da yapım ekidir: etken/edilgen, dönüşlü, işteş, ettirgen. | 99-100 |
+| 5 | Defne: Kütük > kaşık > kaşıklık > kaşıklıkçı: her adımda taban bir önceki gövde oluyor. Nuri: Ve her basamak yeni bir sözlük maddesi; çekim ekiyle karıştırma. | Her yapım eki tabanı bir basamak büyütür ve sözcüğün türünü de değiştirebilir. | 96-97 |
+
+1. Aşağıdakilerden hangisi "kitapçılarımızdan" sözcüğünde bulunan yapım ekidir? Cevap: -çı (s. 101)
+2. Aşağıdaki eklerden hangisi çekim ekidir? Cevap: -lar (s. 101)
+
+### Şerit 3: Terzi Odası: Ad ve Eylem Çekim Ekleri
+
+Kitap s. 101-104.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Çekim eki kumaşı değiştirmez, yalnız etiketini: durum, iyelik, çoğul, soru ve aitlik. Defne: Demek ad çekim ekleri bu beşi; ek eylem de bunlara girmiyor. | Ad çekim ekleri: durum, iyelik, çoğul, soru, aitlik (s. 101). | 101-102 |
+| 2 | Defne: 'Osmanlılar' aile, 'dünyalar kadar' abartma, 'geceleri' zaman demek; hepsinde çoğul eki var. Nuri: Çoğul eki her zaman çokluk değildir; öteki ad çekim eklerinden önce gelir. | Çoğul ekinin üç yan anlamı: aile (Osmanlılar), abartma (dünyalar kadar), zaman (geceleri). | 102 |
+| 3 | Nuri: İyelik ekiyle durum eki arasına zamir n'si girer: ev-i-n-e, araba-sı-n-da. Defne: Görünmez düğme gibi: 'evine' derken araya giren n. | 3. kişi iyelik + durum eki arasında zamir n'si: ev-i-n-e. | 102 |
+| 4 | Nuri: Eylem çekiminin dört tarzı var: bildirme, öykü, rivayet, şart. Hepsi i- eyleminin çekimiyle kurulur. Defne: geldi, gelmişti, gelmiş, gelse: dört tarz! | Tarz dört tanedir: bildirme, öykü, rivayet, şart (s. 104). | 103-104 |
+| 5 | Nuri: Çekim eki kendi işi dışında yeni bir anlam kazanırsa kalıplaşma olur: 'söyler misin' artık soru değil, rica. Defne: mi eki soru ekiydi; burada rica eki olmuş. | Kalıplaşma: çekim ekinin işlevi dışında kalıplaşması. Vizede 15 soru. | 107-109, 115 |
+
+1. Çekim ekleri kimi zaman kendi işlevlerinin dışında yeni anlamlar kazanır; buna "kalıplaşma" denir. Aşağıdaki cümlelerin hangisinde altı çizili sözcük bu tanıma örnektir? Cevap: Sınav çıktılarını alması gerektiğini arkadaşına söyler misin? (s. 115)
+2. "Evine" sözcüğünde iyelik ekiyle durum eki arasına giren n'ye ne ad verilir? Cevap: zamir n'si (s. 102)
+
+### Şerit 4: Eylemsi Kahvesi: Eylemsiler ve Yan Cümle
+
+Kitap s. 104-106.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Eylemsi eylemden türer ama artık ad, sıfat ya da bağlaç gibi çalışır: isim-fiil, sıfat-fiil, zarf-fiil. Defne: Yani eylem gibi çekilmiyor ama yan cümle kurabiliyor. | Eylemsiler yan cümle kurar; 'kurulamaz' diyen kaynak yanlış (kitap s. 104). | 104-106 |
+| 2 | Defne: İsim-fiil: dinlenmek, koşmak. Sıfat-fiil: gelen, görülecek. Zarf-fiil: koşarak, gidince. Nuri: Bir cümlede üçü bir arada olabilir; sınavın en sevdiği yer. | İsim-fiil -mek/-me/-iş; sıfat-fiil -en/-dik/-miş/-ecek; zarf-fiil -arak/-ince/-ip/-ken. | 104-106 |
+| 3 | Defne: 'Koşarak gelen öğrenciler dinlenmek için bahçeye çıktı': koşarak zarf-fiil, gelen sıfat-fiil, dinlenmek isim-fiil. Nuri: Sıralamayı sorarsa aynen böyle yaz: zarf, sıfat, isim. | Koşarak (zarf-fiil) gelen (sıfat-fiil) dinlenmek (isim-fiil). | 104-106 |
+| 4 | Defne: Farklı olanı sordu: 'gidince' zarf-fiil, öbürleri sıfat-fiil! Nuri: Evet; -ince, -ip, -ken hep zarf-fiil yapar, cümleyi tamamlar. | Tür farkı sorusu: 'gidince' zarf-fiil; 'sinmiş, görünmez, unutulan, görülecek' sıfat-fiil. | 106 |
+| 5 | Nuri: Cümlede yan cümle varsa önce eylemsiyi bul; hangi görevde duruyorsa türü odur. Defne: Kip ve zaman eki yoksa, yan cümle kuruyorsa: eylemsi. | Eylemsi kontrolü: kip-zaman eki yok, yan cümle var. | 104-106 |
+
+1. "Koşarak gelen öğrenciler dinlenmek için bahçeye çıktı." cümlesindeki eylemsilerin türü hangisinde sırasıyla doğru verilmiştir? Cevap: koşarak: zarf-fiil, gelen: sıfat-fiil, dinlenmek: isim-fiil (s. 106)
+2. Aşağıdaki eylemsilerden hangisinin türü diğerlerinden farklıdır? Cevap: Sen gidince buralardan, artık hiçbir şeyin tadı kalmadı. (s. 106)
+
+### Şerit 5: Sözcük Türleri Tezgâhları: Sıfat, Zamir, Zarf, Edat
+
+Kitap s. 107-115.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Tür, sözcüğün cümledeki işine göre belirlenir: 'hızlı tren' sıfat, 'hızlı koştu' zarf. Defne: Hızlı - bugün - oldukça - yavaş: sıfat, zarf, zarf, zarf. | 'Hızlı tren bugün oldukça yavaş ilerledi' = sıfat - zarf - zarf - zarf. | 109-111 |
+| 2 | Nuri: Zamir adın yerini tutar; Türkçeye başka dillerden kopyası olmayan tek sözcük türüdür. Defne: Soru anlamını da zamir kurabilir: 'bu kitapların hangisini okudun?' | Zamir = adın yedeği ve tek kopyasız tür; 'hangisi' soru zamiri (vizede 13 soru). | 113 |
+| 3 | Nuri: Edat tek başına anlamsızdır, bağlaç iki sözü bağlar: 'için' edat, 'ama' bağlaç. Defne: Ünlem de tek başına duygu: 'ey', 'of'. | Edat (için, gibi, kadar) tek başına anlamsız; bağlaç (ama, fakat, çünkü) bağlar; ünlem duygu bildirir. | 111-113 |
+| 4 | Defne: Sayı, işaret, soru, belgisiz: sıfatın türleri böyle ayrılıyor. Nuri: Ama adın yerini tutuyorsa sıfat değil zamirdir: 'bu elma' sıfat, 'bu, elma' zamir. | Sıfat adı niteler, zamir adın yerini tutar: 'bu elma' / 'bu, elma'. | 111-113 |
+| 5 | Defne: Özet: tür cümlede belli olur, sözcüğün işi türü belirler. Nuri: Sınavda önce soruyu oku: yapım eki mi, tür mü, eylemsi mi soruyor? | Tür sorusunda sözcüğü cümledeki işine göre oku. | 109-115 |
+
+1. "Hızlı tren bugün oldukça yavaş ilerledi." cümlesindeki "hızlı - bugün - oldukça - yavaş" sözcüklerinin türleri hangisinde sırasıyla doğru verilmiştir? Cevap: sıfat - zarf - zarf - zarf (s. 111)
+2. Aşağıdaki cümlelerden hangisinde soru anlamı zamirle sağlanmıştır? Cevap: Sen bu kitapların hangisini okudun? (s. 113)
+
+### Şerit 6: Hurdacılar Çarşısı: Sözcük Yapımı Yolları
+
+Kitap s. 107-115.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Sözcük yalnız ekle türemez; kırpma, karma, kısaltma, örnekseme ve genelleşme de var. Defne: Kilo, arge, selpak: hepsi bu dükkânda yapılmış. | Ek dışı yollar: örnekseme, kırpma, karma, kısaltma, kalıplaşma, genelleşme, kasıtlı yaratma, ters türetme, derleme, tarama, kopyalama, yerlileştirme. | 107-109, 115 |
+| 2 | Nuri: Yabancı sözcüğün yapısına benzetip Türkçe kök ve ekle türetmek: örnekseme. Okul, tümce, Belleten. Defne: Arge ise örnekseme değil; o kısaltma. | Örnekseme: okul, tümce, Belleten. Arge kısaltmadır; 'örnekseme değildir' sorusu vizede çıktı. | 107-108 |
+| 3 | Defne: Selpak artık marka değil, hepsi selpak: genelleşme. Nuri: Neskafe, jilet, sanayağı da öyle; marka adı tür adı olmuş. | Genelleşme: selpak, neskafe, jilet, sanayağı (marka adı > tür adı). | 109 |
+| 4 | Nuri: Kırpma sözcüğün başından ya da sonundan parça atar: otobüsten kısalmış 'kilo' gibi. Karma iki parçayı birleştirir: ordonat. Defne: Kalıplaşma ise ekin işlevi dışında donması: imambayıldı! | Kırpma (kilo), karma (ordonat), kalıplaşma (imambayıldı), kasıtlı yaratma (uygar), ters türetme (bayılmak > bay-). | 109, 115 |
+| 5 | Nuri: Halk etimolojisi, yani yerlileştirme: İstanbul'un 'İslam' ve 'bol'dan geldiğini söylemek gibi. Defne: Kitap bunu örnek veriyor; doğru etimoloji değil, yerlileştirme. | Yerlileştirme (halk etimolojisi): İstanbul'un 'İslam' + 'bol' açıklaması kitapta aynen var (s. 111). | 111 |
+
+1. Aşağıdakilerden hangisi "örnekseme" yoluyla üretilmiş bir sözcük değildir? Cevap: Arge (s. 108)
+2. Aşağıdakilerden hangisi "genelleşme" yoluyla üretilmiş bir sözcüktür? Cevap: selpak (s. 109)
 
 ## Ünite 5: Cümle Bilgisi: Cümle Kalesi
 

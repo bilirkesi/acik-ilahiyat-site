@@ -1146,6 +1146,895 @@
    ]
   },
   {
+   "unite": 4,
+   "baslik": "Biçim Bilgisi ve Sözcük Türleri: Ekler Çarşısı",
+   "sayfalar": "94-121",
+   "hafizaEvi": "Ekler Çarşısı: kemerli bir bedesten. Tespihçi dükkânı (biçim birim, kök ve taban), marangoz atölyesi (yapım ekleri), terzi odası (çekim ekleri), eylemsi kahvesi, sözcük türleri tezgâhları ve hurdacılar çarşısı (sözcük yapımı yolları). Her dükkân bir iştir: tespihçi boncukları biçim birime dizer, marangoz tahtadan yeni bir eşya oyar, terzi aynı kumaşa yeni etiket diker, kahveci eylemsileri demler, hurdacı kırpıp birleştirir. Duraklar ünitenin sırasıdır.",
+   "harita": {
+    "gorsel": "assets/turk-dili-1/cizgi/u4-harita.webp",
+    "duraklar": [
+     {
+      "serit": 1,
+      "x": 62,
+      "y": 85
+     },
+     {
+      "serit": 2,
+      "x": 30,
+      "y": 70
+     },
+     {
+      "serit": 3,
+      "x": 66,
+      "y": 55
+     },
+     {
+      "serit": 4,
+      "x": 32,
+      "y": 42
+     },
+     {
+      "serit": 5,
+      "x": 68,
+      "y": 28
+     },
+     {
+      "serit": 6,
+      "x": 30,
+      "y": 21
+     }
+    ]
+   },
+   "seritler": [
+    {
+     "id": 1,
+     "baslik": "Tespihçi Dükkânı: Biçim Birim, Kök ve Taban",
+     "sayfalar": "95-98",
+     "paneller": [
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u4-s1-p1.webp",
+       "sahne": "Bedesten girişindeki tespihçi dükkânı; tezgâhta uzun bir tespih, arka rafta sedef kakmalı kutular. Defne boncukları tek tek sayıyor, Nuri Hoca tespihi yukarı kaldırıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Biçim birim, ses ve yapı yönünden anlamlı en küçük ögedir. Şu boncuklar gibi: her biri tek başına bir anlam taşır."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Yani sözcük bağımsız biçim birim, ekler bağımlı; ekler tek başına sözlükte yok."
+        }
+       ],
+       "kanca": "Biçim birim = bağımsız (kök) + bağımlı (ek). Tespih: her boncuk bir biçim birim.",
+       "sayfa": "95-96",
+       "cikmis": [
+        {
+         "konu": "'Ev-ler-imiz-den' örneği: çokluk, iyelik, ayrılma ayrı biçim birimler",
+         "sinav": "2026-2027 güz vizesi (dört kitapçık)",
+         "sayfa": "95-96"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u4-s1-p2.webp",
+       "sahne": "Aynı ceviz kütüğünden oyulmuş, gittikçe büyüyen dört tespih tanesi; Nuri Hoca bunları sırayla ipe geçiriyor, Defne ipi tutuyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Kök anlamı taşıyan en küçük parça. Göz kök, gözlük gövde; ekin getirildiği her yalın biçim ise tabandır."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Demek taban kök de olabilir, türemiş de: gözlükçülük'te taban gözlükçü."
+        }
+       ],
+       "kanca": "Zincir: göz (kök) > gözlük (gövde) > gözlükçü > gözlükçülük. Taban her basamakta bir önceki gövdedir.",
+       "sayfa": "96"
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u4-s1-p3.webp",
+       "sahne": "Dükkânın arkasında açık eski bir defter; Defne parmağıyla uzun bir satırı gösteriyor, Nuri Hoca elindeki küçük makasla satırın sonunu kesiyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Sınavda 'görüştürülmemek'in tabanını soruyor. Son eki atınca 'görüştürülme' kalıyor; kök değil!"
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Doğru: taban son ekin atıldığı biçimdir; kök aramaya kalkma."
+        }
+       ],
+       "kanca": "Taban sorusunda son eki at, kalanı yaz: görüştürülmemek > görüştürülme.",
+       "sayfa": "96",
+       "cikmis": [
+        {
+         "konu": "'Görüştürülmemek' sözcüğünün tabanı",
+         "sinav": "2021-2022 yaz okulu",
+         "sayfa": "96"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u4-s1-p4.webp",
+       "sahne": "Defne boynunda dört ayrı renkte boncuk dizisi; her boncukta tek bir ek yazacak boş yer var, Nuri Hoca diziyi işaret ediyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Ev-ler-imiz-den: kök hiç değişmiyor; çokluk, iyelik, ayrılma hep ekle geliyor."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "İşte Türkçenin sondan eklemeli, bitişken yapısı bu."
+        }
+       ],
+       "kanca": "Kök hiç değişmiyorsa dil sondan eklemeli ve bitişkendir.",
+       "sayfa": "95",
+       "cikmis": [
+        {
+         "konu": "'Ev-ler-imiz-den' sözcüğünün gösterdiği yapı: sondan eklemeli, bitişken",
+         "sinav": "2026-2027 güz vizesi (dört kitapçık)",
+         "sayfa": "95"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u4-s1-p5.webp",
+       "sahne": "Tespihçi, parlak bir boncukla tek bir özel boncuğu yan yana tartıyor; arka rafta tozlu, eski bir tespih duruyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "İşlek ek her sözcüğe gelebilir. Yalnız bir sözcükte yaşayana tek örnek derler."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Altmış ve yetmiş'teki -mIş de artık işlemiyor: fosil biçim birim."
+        }
+       ],
+       "kanca": "İşlek ek (her sözcüğe) / tek örnek (yalnız bir sözcükte) / fosil (altmış, yetmiş'teki -mIş).",
+       "sayfa": "97-98"
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "\"Görüştürülmemek\" sözcüğünün tabanı aşağıdakilerden hangisidir?",
+       "secenekler": [
+        "gör",
+        "görüş",
+        "görüştür",
+        "görüştürül",
+        "görüştürülme"
+       ],
+       "cevap": 4,
+       "sayfa": "96",
+       "cikmis": "2021-2022 yaz okulu"
+      },
+      {
+       "soru": "Ekin getirildiği yalın ya da türemiş biçim birime ne ad verilir?",
+       "secenekler": [
+        "kök",
+        "gövde",
+        "taban",
+        "işlek ek",
+        "fosil biçim birim"
+       ],
+       "cevap": 2,
+       "sayfa": "96"
+      }
+     ],
+     "ses": {
+      "dosya": "audio/turk-dili-1/cizgi-u4-s1.mp3",
+      "sure": 71.5,
+      "paneller": [
+       0.0,
+       17.17,
+       32.88,
+       46.55,
+       57.85
+      ],
+      "kaynak": "Edge TTS (Defne: tr-TR-EmelNeural, Nuri: tr-TR-AhmetNeural)"
+     }
+    },
+    {
+     "id": 2,
+     "baslik": "Marangoz Atölyesi: Yapım Ekleri",
+     "sayfalar": "96-101",
+     "paneller": [
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u4-s2-p1.webp",
+       "sahne": "Marangoz atölyesi: tezgâhta düz bir tahta parçası, yanında oyulmuş bir kaşık; Nuri Hoca kaşığı oyuyor, Defne talaşları topluyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Yapım eki köke gelince yeni bir sözcük, yeni bir kavram doğar: düz tahta kaşık olur."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Yani yapım eki sözlüğe yeni bir madde ekler, çekim eki eklemez."
+        }
+       ],
+       "kanca": "Yapım eki = yeni sözcük. Çekim eki = aynı sözcüğün yeni biçimi.",
+       "sayfa": "97"
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u4-s2-p2.webp",
+       "sahne": "Defne elinde bir kitap tutuyor; Nuri Hoca kitabın sırtındaki eski kütüphane etiketini gösteriyor, raflarda sıra sıra kitaplar var.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Kitapçılarımızdan: -çı yapım eki; -lar, -ımız, -dan çekim. Soru yapım ekini soruyor."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Doğru; sınavda önce yapım eklerini ayır, çekimleri sonra say."
+        }
+       ],
+       "kanca": "Kitap-çı-lar-ımız-dan: yapım eki yalnız -çı.",
+       "sayfa": "96, 101",
+       "cikmis": [
+        {
+         "konu": "'Kitapçılarımızdan' sözcüğündeki yapım eki",
+         "sinav": "2026-2027 güz vizesi (dört kitapçık)",
+         "sayfa": "101"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u4-s2-p3.webp",
+       "sahne": "Atölyede dört kademeli raf; her kademede bir öncekinden türemiş daha büyük bir oyma duruyor, Defne en üste uzanıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Bir sözcükte birden çok yapım ve çok çekim eki olabilir: yaşanmışlıklarımız."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Yaşa-n-mış-lık-lar-ımız: üç yapım, iki çekim eki!"
+        }
+       ],
+       "kanca": "Yaşanmışlıklarımız: -n, -mış, -lık yapım; -lar, -ımız çekim. Yapım ekini soran soruda çekimleri ele.",
+       "sayfa": "96, 101"
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u4-s2-p4.webp",
+       "sahne": "Tezgâhta iki resim yan yana: birinde elinde fırça tutan işçi duvarı boyuyor, ötekinde boyanmış duvar; Nuri Hoca iki resmi karşılaştırıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Eylemden eylem yaparsan çatı değişir: duvarları boyadı, duvarlar boyandı."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Etken, edilgen, dönüşlü, işteş, ettirgen: hepsi yapım ekiyle kuruluyor."
+        }
+       ],
+       "kanca": "Çatı da yapım ekidir: etken/edilgen, dönüşlü, işteş, ettirgen.",
+       "sayfa": "99-100"
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u4-s2-p5.webp",
+       "sahne": "Vitrinde aynı ağaçtan yapılmış dört nesne sırayla: kütük, kaşık, kaşıklık, üstünde oyma bir tabela olan dükkân maketi.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Kütük > kaşık > kaşıklık > kaşıklıkçı: her adımda taban bir önceki gövde oluyor."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Ve her basamak yeni bir sözlük maddesi; çekim ekiyle karıştırma."
+        }
+       ],
+       "kanca": "Her yapım eki tabanı bir basamak büyütür ve sözcüğün türünü de değiştirebilir.",
+       "sayfa": "96-97"
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Aşağıdakilerden hangisi \"kitapçılarımızdan\" sözcüğünde bulunan yapım ekidir?",
+       "secenekler": [
+        "-ımız",
+        "-dan",
+        "-lar",
+        "-çı",
+        "-ız"
+       ],
+       "cevap": 3,
+       "sayfa": "101",
+       "cikmis": "2026-2027 güz vizesi"
+      },
+      {
+       "soru": "Aşağıdaki eklerden hangisi çekim ekidir?",
+       "secenekler": [
+        "-çı",
+        "-lık",
+        "-lar",
+        "-CI (meslek eki)",
+        "-lIk (ad yapan eki)"
+       ],
+       "cevap": 2,
+       "sayfa": "101"
+      }
+     ],
+     "ses": {
+      "dosya": "audio/turk-dili-1/cizgi-u4-s2.mp3",
+      "sure": 62.3,
+      "paneller": [
+       0.0,
+       12.69,
+       26.12,
+       37.41,
+       50.55
+      ],
+      "kaynak": "Edge TTS (Defne: tr-TR-EmelNeural, Nuri: tr-TR-AhmetNeural)"
+     }
+    },
+    {
+     "id": 3,
+     "baslik": "Terzi Odası: Ad ve Eylem Çekim Ekleri",
+     "sayfalar": "101-104",
+     "paneller": [
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u4-s3-p1.webp",
+       "sahne": "Terzi dükkânı: askıda tek bir kaftan, önünde üç ayrı etiket; Nuri Hoca iğneyle etiket dikiyor, Defne kumaşı tutuyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Çekim eki kumaşı değiştirmez, yalnız etiketini: durum, iyelik, çoğul, soru ve aitlik."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Demek ad çekim ekleri bu beşi; ek eylem de bunlara girmiyor."
+        }
+       ],
+       "kanca": "Ad çekim ekleri: durum, iyelik, çoğul, soru, aitlik (s. 101).",
+       "sayfa": "101-102"
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u4-s3-p2.webp",
+       "sahne": "Tezgâhta üç kumaş topu: birinde aile silueti deseni, birinde dağ gibi yükselen top, birinde yıldızlı gece deseni; Defne üçünü yan yana koyuyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "'Osmanlılar' aile, 'dünyalar kadar' abartma, 'geceleri' zaman demek; hepsinde çoğul eki var."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Çoğul eki her zaman çokluk değildir; öteki ad çekim eklerinden önce gelir."
+        }
+       ],
+       "kanca": "Çoğul ekinin üç yan anlamı: aile (Osmanlılar), abartma (dünyalar kadar), zaman (geceleri).",
+       "sayfa": "102"
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u4-s3-p3.webp",
+       "sahne": "Terzi, kaftanın iki düğmesi arasına gizli bir düğme dikiyor; Defne yakından, şaşkın bakıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "İyelik ekiyle durum eki arasına zamir n'si girer: ev-i-n-e, araba-sı-n-da."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Görünmez düğme gibi: 'evine' derken araya giren n."
+        }
+       ],
+       "kanca": "3. kişi iyelik + durum eki arasında zamir n'si: ev-i-n-e.",
+       "sayfa": "102"
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u4-s3-p4.webp",
+       "sahne": "Dükkânın arkasında ahşap bir çıkrık; Nuri Hoca çıkrığı çeviriyor, ipek ip dört ayrı renkte sarılıyor, Defne ipleri sayıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Eylem çekiminin dört tarzı var: bildirme, öykü, rivayet, şart. Hepsi i- eyleminin çekimiyle kurulur."
+        },
+        {
+         "kim": "Defne",
+         "metin": "geldi, gelmişti, gelmiş, gelse: dört tarz!"
+        }
+       ],
+       "kanca": "Tarz dört tanedir: bildirme, öykü, rivayet, şart (s. 104).",
+       "sayfa": "103-104"
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u4-s3-p5.webp",
+       "sahne": "Terzi, kaftanın bir düğmesini artık ilik olarak değil süs olarak kullanıyor; Defne düğmeyi gösterip gülüyor, Nuri Hoca anlatıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Çekim eki kendi işi dışında yeni bir anlam kazanırsa kalıplaşma olur: 'söyler misin' artık soru değil, rica."
+        },
+        {
+         "kim": "Defne",
+         "metin": "mi eki soru ekiydi; burada rica eki olmuş."
+        }
+       ],
+       "kanca": "Kalıplaşma: çekim ekinin işlevi dışında kalıplaşması. Vizede 15 soru.",
+       "sayfa": "107-109, 115",
+       "cikmis": [
+        {
+         "konu": "'Söyler misin?' cümlesinde kalıplaşma",
+         "sinav": "2026-2027 güz vizesi (dört kitapçık)",
+         "sayfa": "115"
+        }
+       ]
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Çekim ekleri kimi zaman kendi işlevlerinin dışında yeni anlamlar kazanır; buna \"kalıplaşma\" denir. Aşağıdaki cümlelerin hangisinde altı çizili sözcük bu tanıma örnektir?",
+       "secenekler": [
+        "Sınav çıktılarını alması gerektiğini arkadaşına söyler misin?",
+        "Kardeşimin arkadaşı bu yıl ODTÜ'den mezun olacakmış.",
+        "Pazardan bana da iki kilo elma alıver.",
+        "Her koşulda çalışmasını sürdürebiliyordu.",
+        "Yarın ben de seninle birlikte okula geleceğim."
+       ],
+       "cevap": 0,
+       "sayfa": "115",
+       "cikmis": "2026-2027 güz vizesi"
+      },
+      {
+       "soru": "\"Evine\" sözcüğünde iyelik ekiyle durum eki arasına giren n'ye ne ad verilir?",
+       "secenekler": [
+        "iyelik eki",
+        "durum eki",
+        "zamir n'si",
+        "çoğul eki",
+        "yapım eki"
+       ],
+       "cevap": 2,
+       "sayfa": "102"
+      }
+     ],
+     "ses": {
+      "dosya": "audio/turk-dili-1/cizgi-u4-s3.mp3",
+      "sure": 65.8,
+      "paneller": [
+       0.0,
+       12.93,
+       26.33,
+       37.63,
+       52.83
+      ],
+      "kaynak": "Edge TTS (Defne: tr-TR-EmelNeural, Nuri: tr-TR-AhmetNeural)"
+     }
+    },
+    {
+     "id": 4,
+     "baslik": "Eylemsi Kahvesi: Eylemsiler ve Yan Cümle",
+     "sayfalar": "104-106",
+     "paneller": [
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u4-s4-p1.webp",
+       "sahne": "Kahve ocağında yan yana üç bakır cezve, her birinde ayrı köpük; Nuri Hoca cezveleri sırayla gösteriyor, Defne fincanları diziyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Eylemsi eylemden türer ama artık ad, sıfat ya da bağlaç gibi çalışır: isim-fiil, sıfat-fiil, zarf-fiil."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Yani eylem gibi çekilmiyor ama yan cümle kurabiliyor."
+        }
+       ],
+       "kanca": "Eylemsiler yan cümle kurar; 'kurulamaz' diyen kaynak yanlış (kitap s. 104).",
+       "sayfa": "104-106"
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u4-s4-p2.webp",
+       "sahne": "Ocağın rafında üç ayrı fincan: birinin altında kitap, birinin altında katlanmış kâğıt, birinin altında çay bardağı; Defne rafı düzenliyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "İsim-fiil: dinlenmek, koşmak. Sıfat-fiil: gelen, görülecek. Zarf-fiil: koşarak, gidince."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Bir cümlede üçü bir arada olabilir; sınavın en sevdiği yer."
+        }
+       ],
+       "kanca": "İsim-fiil -mek/-me/-iş; sıfat-fiil -en/-dik/-miş/-ecek; zarf-fiil -arak/-ince/-ip/-ken.",
+       "sayfa": "104-106"
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u4-s4-p3.webp",
+       "sahne": "Defne üç fincanı bir tepsiye sırayla diziyor; Nuri Hoca tepsideki sırayı parmağıyla gösteriyor, arka planda bahçeye açılan bir kapı.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "'Koşarak gelen öğrenciler dinlenmek için bahçeye çıktı': koşarak zarf-fiil, gelen sıfat-fiil, dinlenmek isim-fiil."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Sıralamayı sorarsa aynen böyle yaz: zarf, sıfat, isim."
+        }
+       ],
+       "kanca": "Koşarak (zarf-fiil) gelen (sıfat-fiil) dinlenmek (isim-fiil).",
+       "sayfa": "104-106",
+       "cikmis": [
+        {
+         "konu": "Eylemsilerin türü sırasıyla: koşarak / gelen / dinlenmek",
+         "sinav": "2026-2027 güz vizesi (dört kitapçık)",
+         "sayfa": "106"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u4-s4-p4.webp",
+       "sahne": "Kahvenin penceresinden giden bir konuk; Defne arkasından bakıyor, Nuri Hoca gülümseyip fincanı kaldırıyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Farklı olanı sordu: 'gidince' zarf-fiil, öbürleri sıfat-fiil!"
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Evet; -ince, -ip, -ken hep zarf-fiil yapar, cümleyi tamamlar."
+        }
+       ],
+       "kanca": "Tür farkı sorusu: 'gidince' zarf-fiil; 'sinmiş, görünmez, unutulan, görülecek' sıfat-fiil.",
+       "sayfa": "106",
+       "cikmis": [
+        {
+         "konu": "Türü diğerlerinden farklı eylemsi: 'gidince'",
+         "sinav": "2026-2027 güz vizesi (dört kitapçık)",
+         "sayfa": "106"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u4-s4-p5.webp",
+       "sahne": "Nuri Hoca ocaktan son cezveyi indiriyor; Defne defterine yazıyor, masada üç boş fincan duruyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Cümlede yan cümle varsa önce eylemsiyi bul; hangi görevde duruyorsa türü odur."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Kip ve zaman eki yoksa, yan cümle kuruyorsa: eylemsi."
+        }
+       ],
+       "kanca": "Eylemsi kontrolü: kip-zaman eki yok, yan cümle var.",
+       "sayfa": "104-106"
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "\"Koşarak gelen öğrenciler dinlenmek için bahçeye çıktı.\" cümlesindeki eylemsilerin türü hangisinde sırasıyla doğru verilmiştir?",
+       "secenekler": [
+        "koşarak: isim-fiil, gelen: zarf-fiil, dinlenmek: sıfat-fiil",
+        "koşarak: sıfat-fiil, gelen: isim-fiil, dinlenmek: zarf-fiil",
+        "koşarak: zarf-fiil, gelen: sıfat-fiil, dinlenmek: isim-fiil",
+        "koşarak: zarf-fiil, gelen: isim-fiil, dinlenmek: sıfat-fiil",
+        "koşarak: isim-fiil, gelen: isim-fiil, dinlenmek: sıfat-fiil"
+       ],
+       "cevap": 2,
+       "sayfa": "106",
+       "cikmis": "2026-2027 güz vizesi"
+      },
+      {
+       "soru": "Aşağıdaki eylemsilerden hangisinin türü diğerlerinden farklıdır?",
+       "secenekler": [
+        "Yemeğin üzerine sinmiş kokusu geldi burnuma.",
+        "Daha görülecek yerler var, durma yürüyelim, dedi.",
+        "Sanki görünmez bir el onu kötülüklerden koruyordu.",
+        "Sen gidince buralardan, artık hiçbir şeyin tadı kalmadı.",
+        "Unutulan eşyalar için bir kayıp bürosu olmalı."
+       ],
+       "cevap": 3,
+       "sayfa": "106",
+       "cikmis": "2026-2027 güz vizesi"
+      }
+     ],
+     "ses": {
+      "dosya": "audio/turk-dili-1/cizgi-u4-s4.mp3",
+      "sure": 65.7,
+      "paneller": [
+       0.0,
+       13.6,
+       28.95,
+       42.57,
+       53.62
+      ],
+      "kaynak": "Edge TTS (Defne: tr-TR-EmelNeural, Nuri: tr-TR-AhmetNeural)"
+     }
+    },
+    {
+     "id": 5,
+     "baslik": "Sözcük Türleri Tezgâhları: Sıfat, Zamir, Zarf, Edat",
+     "sayfalar": "107-115",
+     "paneller": [
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u4-s5-p1.webp",
+       "sahne": "Bedesten meydanında yan yana tezgâhlar: birinde meyve kasaları, birinde kumaş, birinde aynalar; Defne tezgâhlar arasında yürüyor, Nuri Hoca yanında.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Tür, sözcüğün cümledeki işine göre belirlenir: 'hızlı tren' sıfat, 'hızlı koştu' zarf."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Hızlı - bugün - oldukça - yavaş: sıfat, zarf, zarf, zarf."
+        }
+       ],
+       "kanca": "'Hızlı tren bugün oldukça yavaş ilerledi' = sıfat - zarf - zarf - zarf.",
+       "sayfa": "109-111",
+       "cikmis": [
+        {
+         "konu": "Sözcüklerin türü sırasıyla: hızlı / bugün / oldukça / yavaş",
+         "sinav": "2026-2027 güz vizesi (dört kitapçık)",
+         "sayfa": "111"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u4-s5-p2.webp",
+       "sahne": "Aynalı bir dükkân: aynada Defne'nin yansıması, karşısında gerçek Defne; Nuri Hoca aynayı gösteriyor, tezgâhta birkaç kitap var.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Zamir adın yerini tutar; Türkçeye başka dillerden kopyası olmayan tek sözcük türüdür."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Soru anlamını da zamir kurabilir: 'bu kitapların hangisini okudun?'"
+        }
+       ],
+       "kanca": "Zamir = adın yedeği ve tek kopyasız tür; 'hangisi' soru zamiri (vizede 13 soru).",
+       "sayfa": "113",
+       "cikmis": [
+        {
+         "konu": "Soru anlamının zamirle sağlandığı cümle: 'hangisini'",
+         "sinav": "2021-2022 güz vizesi",
+         "sayfa": "113"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u4-s5-p3.webp",
+       "sahne": "Bir semerci tezgâhı: Nuri Hoca iki semeri bir iple birbirine bağlıyor, üçüncüyü tek başına bırakıyor; Defne bakıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Edat tek başına anlamsızdır, bağlaç iki sözü bağlar: 'için' edat, 'ama' bağlaç."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Ünlem de tek başına duygu: 'ey', 'of'."
+        }
+       ],
+       "kanca": "Edat (için, gibi, kadar) tek başına anlamsız; bağlaç (ama, fakat, çünkü) bağlar; ünlem duygu bildirir.",
+       "sayfa": "111-113"
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u4-s5-p4.webp",
+       "sahne": "Manav tezgâhında üç kasa elma; bir kasada iki elma, birinde tek parlak elma, birinde boş bir kasa; Defne kasaları işaret ediyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Sayı, işaret, soru, belgisiz: sıfatın türleri böyle ayrılıyor."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Ama adın yerini tutuyorsa sıfat değil zamirdir: 'bu elma' sıfat, 'bu, elma' zamir."
+        }
+       ],
+       "kanca": "Sıfat adı niteler, zamir adın yerini tutar: 'bu elma' / 'bu, elma'.",
+       "sayfa": "111-113"
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u4-s5-p5.webp",
+       "sahne": "Akşamüstü çarşı kapısı; Defne ve Nuri Hoca kemerin altında yürüyor, arkalarında kapanan tezgâhlar.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Özet: tür cümlede belli olur, sözcüğün işi türü belirler."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Sınavda önce soruyu oku: yapım eki mi, tür mü, eylemsi mi soruyor?"
+        }
+       ],
+       "kanca": "Tür sorusunda sözcüğü cümledeki işine göre oku.",
+       "sayfa": "109-115"
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "\"Hızlı tren bugün oldukça yavaş ilerledi.\" cümlesindeki \"hızlı - bugün - oldukça - yavaş\" sözcüklerinin türleri hangisinde sırasıyla doğru verilmiştir?",
+       "secenekler": [
+        "zarf - ad - sıfat - zarf",
+        "sıfat - zamir - zarf - ad",
+        "sıfat - ad - bağlaç - sıfat",
+        "ad - zarf - edat - zarf",
+        "sıfat - zarf - zarf - zarf"
+       ],
+       "cevap": 4,
+       "sayfa": "111",
+       "cikmis": "2026-2027 güz vizesi"
+      },
+      {
+       "soru": "Aşağıdaki cümlelerden hangisinde soru anlamı zamirle sağlanmıştır?",
+       "secenekler": [
+        "Seni, ne zaman almaya gelelim?",
+        "Kerem'in niçin gittiğini biliyor musun?",
+        "Son sınavdaki sorular çok mu zordu?",
+        "Sen bu kitapların hangisini okudun?",
+        "Çocuklar parayı nerede harcamışlar?"
+       ],
+       "cevap": 3,
+       "sayfa": "113",
+       "cikmis": "2021-2022 güz vizesi"
+      }
+     ],
+     "ses": {
+      "dosya": "audio/turk-dili-1/cizgi-u4-s5.mp3",
+      "sure": 61.2,
+      "paneller": [
+       0.0,
+       12.69,
+       25.47,
+       36.71,
+       49.74
+      ],
+      "kaynak": "Edge TTS (Defne: tr-TR-EmelNeural, Nuri: tr-TR-AhmetNeural)"
+     }
+    },
+    {
+     "id": 6,
+     "baslik": "Hurdacılar Çarşısı: Sözcük Yapımı Yolları",
+     "sayfalar": "107-115",
+     "paneller": [
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u4-s6-p1.webp",
+       "sahne": "Hurdacı dükkânı: yerde eski teneke parçaları, tezgâhta yeni yapılmış küçük bir fener; Nuri Hoca parça kesiyor, Defne etiket yazıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Sözcük yalnız ekle türemez; kırpma, karma, kısaltma, örnekseme ve genelleşme de var."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Kilo, arge, selpak: hepsi bu dükkânda yapılmış."
+        }
+       ],
+       "kanca": "Ek dışı yollar: örnekseme, kırpma, karma, kısaltma, kalıplaşma, genelleşme, kasıtlı yaratma, ters türetme, derleme, tarama, kopyalama, yerlileştirme.",
+       "sayfa": "107-109, 115"
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u4-s6-p2.webp",
+       "sahne": "Bir ölçü aleti tezgâhı: Nuri Hoca yabancı bir ölçü aletini Türk usulü bir aletin yapısına benzeterek yeni bir alet kuruyor; Defne ölçüyü tutuyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Yabancı sözcüğün yapısına benzetip Türkçe kök ve ekle türetmek: örnekseme. Okul, tümce, Belleten."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Arge ise örnekseme değil; o kısaltma."
+        }
+       ],
+       "kanca": "Örnekseme: okul, tümce, Belleten. Arge kısaltmadır; 'örnekseme değildir' sorusu vizede çıktı.",
+       "sayfa": "107-108",
+       "cikmis": [
+        {
+         "konu": "'Örnekseme yoluyla üretilmemiştir' sorusu: Arge",
+         "sinav": "2025-2026 güz vizesi",
+         "sayfa": "108"
+        },
+        {
+         "konu": "Örnekseme yoluyla üretilmiş sözcük: okul, imge, tümce",
+         "sinav": "2021-2022 güz ve yaz okulu",
+         "sayfa": "108"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u4-s6-p3.webp",
+       "sahne": "Bir bakkal dükkânı: rafta aynı üründen farklı markalar; Defne tezgâhta bir kutu istiyor, bakkal eliyle bütün rafı gösteriyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Selpak artık marka değil, hepsi selpak: genelleşme."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Neskafe, jilet, sanayağı da öyle; marka adı tür adı olmuş."
+        }
+       ],
+       "kanca": "Genelleşme: selpak, neskafe, jilet, sanayağı (marka adı > tür adı).",
+       "sayfa": "109",
+       "cikmis": [
+        {
+         "konu": "Genelleşme yoluyla üretilmiş sözcük: selpak",
+         "sinav": "2022-2023 güz vizesi",
+         "sayfa": "109"
+        },
+        {
+         "konu": "Genelleşme: neskafe, sanayağı, jilet",
+         "sinav": "2021-2022 güz ve yaz okulu",
+         "sayfa": "109"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u4-s6-p4.webp",
+       "sahne": "Bir oyuncakçı tezgâhı: Nuri Hoca uzun bir tahta çubuğun ortasından iki parmak boyu kesip atıyor; Defne kalan kısa parçayı havaya kaldırıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Kırpma sözcüğün başından ya da sonundan parça atar: otobüsten kısalmış 'kilo' gibi. Karma iki parçayı birleştirir: ordonat."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Kalıplaşma ise ekin işlevi dışında donması: imambayıldı!"
+        }
+       ],
+       "kanca": "Kırpma (kilo), karma (ordonat), kalıplaşma (imambayıldı), kasıtlı yaratma (uygar), ters türetme (bayılmak > bay-).",
+       "sayfa": "109, 115"
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u4-s6-p5.webp",
+       "sahne": "Çarşının çıkışında eski bir taş kemer üstünde oyma bir şehir levhası; Defne ve Nuri Hoca altında duruyor, arkalarında iki yakalı deniz.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Halk etimolojisi, yani yerlileştirme: İstanbul'un 'İslam' ve 'bol'dan geldiğini söylemek gibi."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Kitap bunu örnek veriyor; doğru etimoloji değil, yerlileştirme."
+        }
+       ],
+       "kanca": "Yerlileştirme (halk etimolojisi): İstanbul'un 'İslam' + 'bol' açıklaması kitapta aynen var (s. 111).",
+       "sayfa": "111"
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Aşağıdakilerden hangisi \"örnekseme\" yoluyla üretilmiş bir sözcük değildir?",
+       "secenekler": [
+        "Genel",
+        "Boyut",
+        "Belleten",
+        "Arge",
+        "Okul"
+       ],
+       "cevap": 3,
+       "sayfa": "108",
+       "cikmis": "2025-2026 güz vizesi"
+      },
+      {
+       "soru": "Aşağıdakilerden hangisi \"genelleşme\" yoluyla üretilmiş bir sözcüktür?",
+       "secenekler": [
+        "uydu",
+        "arge",
+        "ahtapot",
+        "patates",
+        "selpak"
+       ],
+       "cevap": 4,
+       "sayfa": "109",
+       "cikmis": "2022-2023 güz vizesi"
+      }
+     ],
+     "ses": {
+      "dosya": "audio/turk-dili-1/cizgi-u4-s6.mp3",
+      "sure": 66.6,
+      "paneller": [
+       0.0,
+       12.4,
+       26.24,
+       37.19,
+       53.02
+      ],
+      "kaynak": "Edge TTS (Defne: tr-TR-EmelNeural, Nuri: tr-TR-AhmetNeural)"
+     }
+    }
+   ]
+  },
+  {
    "unite": 5,
    "baslik": "Cümle Bilgisi: Cümle Kalesi",
    "sayfalar": "124-160",

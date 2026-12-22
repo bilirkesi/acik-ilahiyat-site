@@ -22,7 +22,7 @@ def main(slug: str, src: Path) -> None:
     out_dir = ROOT / "site" / "audio" / slug
     out_dir.mkdir(parents=True, exist_ok=True)
     voices = ", ".join(f"{k}: {v}" for k, v in meta.get("voices", {}).items())
-    kaynak = f"Gemini 3.1 Flash TTS ({voices})" if voices else "Gemini 3.1 Flash TTS"
+    kaynak = meta.get("kaynak") or (f"Gemini 3.1 Flash TTS ({voices})" if voices else "Gemini 3.1 Flash TTS")
     n = 0
     for u in data["uniteler"]:
         for s in u["seritler"]:

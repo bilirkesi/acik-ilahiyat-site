@@ -1,0 +1,559 @@
+{
+ "unite": 5,
+ "baslik": "Cümle Bilgisi ve Cümle Türleri: Cümle Konağı",
+ "sayfalar": "122-157",
+ "hafizaEvi": "Cümle Konağı: taşlık avlusu, kilim odası, divanhanesi, sofra odası, merdiveni ve damı olan iki katlı bir konak. Taşlıkta sözcük öbekleri ve ad tamlamaları kurulur, kilim odasında öteki öbekler ve eylemsiler dokunur, divanhanede yüklemle özne karşı karşıya oturur, sofra odası tamamlayıcı ögeleri ağırlar, merdivende cümleler yapılarına ve yüklem türlerine göre basamaklara ayrılır, damdan cümlelerin dizilişi ve anlamı seyredilir. Duraklar ünitenin sırasıdır.",
+ "harita": {
+  "gorsel": "assets/turk-dili-1/cizgi/u5-harita.webp",
+  "duraklar": [
+   {"serit": 1, "x": 74, "y": 86},
+   {"serit": 2, "x": 32, "y": 72},
+   {"serit": 3, "x": 64, "y": 58},
+   {"serit": 4, "x": 30, "y": 44},
+   {"serit": 5, "x": 62, "y": 30},
+   {"serit": 6, "x": 34, "y": 14}
+  ]
+ },
+ "seritler": [
+  {
+   "id": 1,
+   "baslik": "Taşlık: söz dizimi, sözcük öbeği ve ad tamlamaları",
+   "sayfalar": "123-126",
+   "paneller": [
+    {
+     "gorsel": "assets/turk-dili-1/cizgi/u5-s1-p1.webp",
+     "sahne": "Konağın taşlık avlusu; kemerli girişte bir taş sütun, yerde mermer döşeme. Nuri Hoca açık bir defteri gösteriyor, Defne kemerin altında dinliyor.",
+     "balon": [
+      {"kim": "Nuri", "metin": "Cümle bilgisi, yani söz dizimi; sözcüklerin cümle içindeki görevini, birbirleriyle ilişkisini, sıralanışını ve cümle türlerini inceler."},
+      {"kim": "Defne", "metin": "İki inceleme birimi var: yargı taşımayan sözcük öbekleri ve yargı taşıyan cümle."}
+     ],
+     "kanca": "Söz dizimi (sentaks) = syn + taxis. Yargısız sözcük öbeği, yargılı cümle.",
+     "sayfa": "123"
+    },
+    {
+     "gorsel": "assets/turk-dili-1/cizgi/u5-s1-p2.webp",
+     "sahne": "Avluda ahşap sandalyeler yan yana dizilmiş; Defne bir sandalyeyi çekip öbeği bozmaya çalışıyor, Nuri Hoca sırtına dokunup öbeği birlikte taşıtıyor.",
+     "balon": [
+      {"kim": "Nuri", "metin": "Sözcük öbeği yargısızdır; yardımcı öge önce, asıl öge sonra gelir."},
+      {"kim": "Defne", "metin": "Sırasını değiştirince dağılıyorsa öbek değil; birlikte hareket edenler öbektir!"}
+     ],
+     "kanca": "Öbek sınavı: öge dizilişini değiştir; sözcükler birlikte taşınıyorsa sözcük öbeğidir.",
+     "sayfa": "124"
+    },
+    {
+     "gorsel": "assets/turk-dili-1/cizgi/u5-s1-p3.webp",
+     "sahne": "Avluda saksıda bir limon ağacı, yanında konak kapısının pirinç kolu. Nuri Hoca limon ağacını, Defne kapının kolunu gösteriyor.",
+     "balon": [
+      {"kim": "Nuri", "metin": "Kapının kolu: tamlayan da tamlanan da ekli; bu bir belirtili ad tamlamasıdır."},
+      {"kim": "Defne", "metin": "Limon ağacı'nda yalnız tamlanan iyelik eki alıyor; tamlayan ek almıyor, araya sözcük de giremez."}
+     ],
+     "kanca": "Belirtili ad tamlaması: tamlayan -ın/-in, tamlanan -ı/-i. Belirtisiz: tamlayan eksiz, tamlanan iyelikli ve süreklidir (limon ağacı).",
+     "sayfa": "125-126",
+     "cikmis": [
+      {"konu": "'Şımarık' sözcüğünün belirtili isim tamlaması içinde kullanıldığı cümle: Sınıfın şımarık kızları", "sinav": "2025-2026 güz vizesi (dört kitapçık)", "sayfa": "125-126"}
+     ]
+    },
+    {
+     "gorsel": "assets/turk-dili-1/cizgi/u5-s1-p4.webp",
+     "sahne": "Avludaki taş tezgâhta toprak bir sürahi ve altın bir yüzük; yanında mavi boyalı bir kavanoz. Defne sürahiyi kaldırıyor, Nuri Hoca kavanozu işaret ediyor.",
+     "balon": [
+      {"kim": "Nuri", "metin": "Taş sürahi, altın yüzük: ne tamlayan ekli ne tamlanan; takısız ad tamlaması."},
+      {"kim": "Defne", "metin": "Peki 'mavi taş sürahi'? Mavi sıfatı da eklenince sıfat tamlaması karışıyor işin içine."}
+     ],
+     "kanca": "Takısız ad tamlaması: taş sürahi (neyden?). Sıfat tamlaması: mavi sürahi (nasıl?).",
+     "sayfa": "126"
+    },
+    {
+     "gorsel": "assets/turk-dili-1/cizgi/u5-s1-p5.webp",
+     "sahne": "Avluda bir kara tahta; üzerinde tebeşirle 'sınıfın şımarık kızları' yazılı. Defne sıfatı çerçeveliyor, Nuri Hoca tamlayan ile tamlananı birbirine bağlıyor.",
+     "balon": [
+      {"kim": "Defne", "metin": "Sınavda soruyor: 'Sınıfın şımarık kızları'nda tamlayan 'sınıfın', tamlanan 'kızları', arada 'şımarık' sıfatı var."},
+      {"kim": "Nuri", "metin": "Belirtili tamlamada araya sıfat girebilir; belirtisizde giremez. Asıl ekler yine tamlayanla tamlananda."}
+     ],
+     "kanca": "'Sınıfın şımarık kızları' belirtili ad tamlamasıdır; 'şımarık' tamlananı niteleyen sıfattır.",
+     "sayfa": "125-126",
+     "cikmis": [
+      {"konu": "'Şımarık' sözcüğünün belirtili isim tamlamasında kullanımı", "sinav": "2025-2026 güz vizesi (dört kitapçık); 2022-2023 güz vizesi", "sayfa": "125-126"}
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Aşağıdaki cümlelerin hangisinde \"şımarık\" sözcüğü belirtili isim tamlamasının içinde kullanılmıştır?",
+     "secenekler": [
+      "Hep böyle şımarıklar yaparak kendini göstermeye çalışırdı.",
+      "Şımarık sözcüğünün kökü şımar- fiilinden mi türemiş?",
+      "Karşıma geçmiş utanmadan şımarık şımarık gülüyordu.",
+      "Sınıfın şımarık kızları yine dersi kaynatma peşindeydi.",
+      "Bu şımarık davranışları yüzünden yakında yanında kimse kalmayacak."
+     ],
+     "cevap": 3,
+     "sayfa": "125-126",
+     "cikmis": "2025-2026 güz vizesi (dört kitapçık)"
+    },
+    {
+     "soru": "Aşağıdakilerden hangisi belirtisiz ad tamlamasıdır?",
+     "secenekler": [
+      "kapının kolu",
+      "limon ağacı",
+      "taş sürahi",
+      "mavi taş sürahi",
+      "sınıfın şımarık kızları"
+     ],
+     "cevap": 1,
+     "sayfa": "125-126"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "baslik": "Kilim Odası: öteki sözcük öbekleri ve eylemsi öbekleri",
+   "sayfalar": "127-131",
+   "paneller": [
+    {
+     "gorsel": "assets/turk-dili-1/cizgi/u5-s2-p1.webp",
+     "sahne": "Kilim odası; duvarda büyük bir yün kilim, köşede üzerinde 'hanımeli' yazılı bir saksı, karşısında da duvar levhası olarak 'Nuri Hoca' yazan ahşap bir tabela. Nuri Hoca iki kartı yan yana tutuyor.",
+     "balon": [
+      {"kim": "Nuri", "metin": "Ahmet Bey bir unvan öbeğidir: adla unvan ayrı yazılır, vurgu ad üzerindedir."},
+      {"kim": "Defne", "metin": "Hanımeli ise birleşik sözcük: vurgu ikisini de kapsar. Demek ayrım vurguda."}
+     ],
+     "kanca": "Unvan öbeği (Ali Bey): ayrı yazılır, vurgu adda. Birleşik sözcük (hanımeli): tek sözcük gibi, vurgu bütünde.",
+     "sayfa": "127-128"
+    },
+    {
+     "gorsel": "assets/turk-dili-1/cizgi/u5-s2-p2.webp",
+     "sahne": "Kilim odasında tezgâha serilmiş dört küçük kilim örneği; birinde ev ile adamı ayıran bir düğüm, birinde iki düğümü bağlayan ip, birinde üç boncuk, birinde yavaş yavaş ilerleyen ikiz desen. Defne desenlere bakıyor.",
+     "balon": [
+      {"kim": "Defne", "metin": "Edat öbeği 'ev gibi', bağlama öbeği 'sen ve ben', sayı öbeği 'üç kitap'."},
+      {"kim": "Nuri", "metin": "Tekrar öbeği de ikilemeyle kurulur: 'yavaş yavaş'. İlişkiyi son öge bağlar."}
+     ],
+     "kanca": "Edat, bağlama, sayı ve tekrar (ikileme) öbeklerinde tamlayan-tamlanan ilişkisi yoktur.",
+     "sayfa": "128-129"
+    },
+    {
+     "gorsel": "assets/turk-dili-1/cizgi/u5-s2-p3.webp",
+     "sahne": "Kilim odasının ocağında çaydanlık; Nuri Hoca elinde 'dinlenmek' ve 'gelen' yazılı iki kart tutuyor, Defne çayları koyuyor.",
+     "balon": [
+      {"kim": "Nuri", "metin": "İsim-fiil öbeği -mAk, -mA, -Iş ile kurulur; zarf dışında bütün ögeleri oluşturabilir."},
+      {"kim": "Defne", "metin": "Sıfat-fiil öbeği ise bütün ögeleri oluşturabiliyor: 'gelen misafir'."}
+     ],
+     "kanca": "İsim-fiil: -mAk / -mA / -Iş (zarf olamaz). Sıfat-fiil: -An, -mIş, -DIk... (her öge olabilir).",
+     "sayfa": "128, 130-131"
+    },
+    {
+     "gorsel": "assets/turk-dili-1/cizgi/u5-s2-p4.webp",
+     "sahne": "Kilim odasının kapısından merdivene çıkan bir çocuk; Defne peşinden bakıyor, yanındaki levhada 'koşarak, gelince, yapmadan' yazılı üç kart var.",
+     "balon": [
+      {"kim": "Defne", "metin": "Zarf-fiil öbeği -ArAk, -Ip, -IncA, -mAdAn gibi eklerle kurulur; cümlede zarf tümleci olur."},
+      {"kim": "Nuri", "metin": "'Koşarak geldi'de koşarak 'nasıl geldi?' sorusuna cevap verir."}
+     ],
+     "kanca": "Zarf-fiil öbeği: -ArAk, -Ip, -IncA, -mAdAn... → cümlede zarf tümleci.",
+     "sayfa": "130-131",
+     "cikmis": [
+      {"konu": "Türü diğerlerinden farklı eylemsi: 'gidince' (zarf-fiil)", "sinav": "2026-2027 güz vizesi (dört kitapçık)", "sayfa": "130-131"}
+     ]
+    },
+    {
+     "gorsel": "assets/turk-dili-1/cizgi/u5-s2-p5.webp",
+     "sahne": "Kilim odasında Nuri Hoca elindeki iki tahta bloku birbirine geçirip tek parça gibi gösteriyor; Defne 'devam etti' fiilini halı desenine işaretle gösteriyor.",
+     "balon": [
+      {"kim": "Nuri", "metin": "Yemek ye-, devam et- gibi birleşik eylemler tek öge gibi davranır; yüklemse birleşik eylem öbeğidir."},
+      {"kim": "Defne", "metin": "Sınavda da soruyor: 'Hiçbir şey olmamış gibi yemeğine devam etti.'"}
+     ],
+     "kanca": "Birleşik eylem öbeği: yardımcı eylem + asıl eylem (devam et-, yapıver-); tek yüklem sayılır.",
+     "sayfa": "128",
+     "cikmis": [
+      {"konu": "Yüklemi birleşik eylem öbeği olan cümle: 'Yemeğine devam etti.'", "sinav": "2022-2023 güz vizesi", "sayfa": "128"}
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Aşağıdaki cümlelerden hangisinin yüklemi birleşik eylem öbeğinden oluşmaktadır?",
+     "secenekler": [
+      "Düşmemek için bir ağaca yaslandım.",
+      "Yerinden çıkmasın diye elimi kalbime bastırdım.",
+      "Hiçbir şey olmamış gibi yemeğine devam etti.",
+      "Mark Twain Kurulu'na bir Türk yazarın aday gösterilmesi istenmişti.",
+      "Masanın üstüne birkaç renkli biblo yerleştirdim."
+     ],
+     "cevap": 2,
+     "sayfa": "128",
+     "cikmis": "2022-2023 güz vizesi"
+    },
+    {
+     "soru": "Aşağıdaki sözcüklerden hangisi zarf-fiil öbeği kurar?",
+     "secenekler": [
+      "dinlenmek",
+      "gelen",
+      "koşarak",
+      "taş sürahi",
+      "yavaş yavaş"
+     ],
+     "cevap": 2,
+     "sayfa": "130-131"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "baslik": "Divanhane: temel ögeler — yüklem ve özne",
+   "sayfalar": "132-137",
+   "paneller": [
+    {
+     "gorsel": "assets/turk-dili-1/cizgi/u5-s3-p1.webp",
+     "sahne": "Konağın baş odası divanhane; uzun sedir üzerinde üç yastık, sedirin başında oturan Nuri Hoca ile karşısında ayakta duran Defne. Yerde özne, tümleç ve yüklem için üç kırmızı halı işareti var.",
+     "balon": [
+      {"kim": "Nuri", "metin": "Cümlenin temel ögeleri yüklem ve öznedir. Türkçede öge sırası: özne, tümleç, yüklem."},
+      {"kim": "Defne", "metin": "Birden fazla özne, nesne, tümleç olabilir; ama yüklem tektir. Yüklem sayısı kadar cümle var."}
+     ],
+     "kanca": "Temel ögeler: yüklem + özne. Kural sıra: özne–tümleç–yüklem; her cümlenin bir yüklemi vardır.",
+     "sayfa": "132-133"
+    },
+    {
+     "gorsel": "assets/turk-dili-1/cizgi/u5-s3-p2.webp",
+     "sahne": "Divanhane duvarında altı küçük aynalı niş; her birinde farklı bir yansıma: Nuri Hoca'nın kendisi, gizli bir el, boş bir iskemle, çocuk, mantık terazisi, uzaktan işaret eden bir gölge. Defne aynalara sırayla bakıyor.",
+     "balon": [
+      {"kim": "Defne", "metin": "Özne türleri: gerçek, gizli, sözde, gramerce, mantıkça, örtülü."},
+      {"kim": "Nuri", "metin": "'Tarafından, yüzünden' ile verilen örtülü özne, çözümlemede zarf tümleci sayılır."}
+     ],
+     "kanca": "Altı özne türü: gerçek, gizli, sözde, gramerce, mantıkça, örtülü. Örtülü özne ('...tarafından') çözümlemede zarf tümlecidir.",
+     "sayfa": "136"
+    },
+    {
+     "gorsel": "assets/turk-dili-1/cizgi/u5-s3-p3.webp",
+     "sahne": "Divanhanenin penceresinden sonbahar bahçesi ve göç eden bir kuş sürüsü; Nuri Hoca pencereyi işaret ediyor, Defne defterine 'kuşlar göçtü' notunu düşüyor.",
+     "balon": [
+      {"kim": "Nuri", "metin": "Organ, bitki, hayvan, zaman adları ve cansız varlıkların çoğulu özne olunca yüklem tekil kalır: bütün kuşlar göçtü."},
+      {"kim": "Defne", "metin": "Belirsizlik zamiri ya da topluluk ismi özne, var/yok/gerek/lazım yüklem olunca da yüklem tekil olur."}
+     ],
+     "kanca": "Çoğul özne her zaman çoğul yüklem almaz: kuşlar göçtü. Belirsizlik zamiri, topluluk ismi ve var/yok/gerek/lazım yüklemi tekil çeker.",
+     "sayfa": "136-137"
+    },
+    {
+     "gorsel": "assets/turk-dili-1/cizgi/u5-s3-p4.webp",
+     "sahne": "Divanhane kapısı; rüzgârda kendiliğinden çarpan cam kanat, yerde kırılan bir bardak. Nuri Hoca camı gösteriyor, Defne elindeki çekici arkasında saklıyor.",
+     "balon": [
+      {"kim": "Nuri", "metin": "Geçişli eylem edilgen çatıya girince nesne bulunmaz; işten etkilenen sözde özne olur."},
+      {"kim": "Defne", "metin": "'Cam kırıldı'da cam sözde öznedir, işi yapan belli değil."}
+     ],
+     "kanca": "Edilgen çatıda nesne aranmaz; işten etkilenen öge sözde öznedir (Cam kırıldı).",
+     "sayfa": "134-135"
+    },
+    {
+     "gorsel": "assets/turk-dili-1/cizgi/u5-s3-p5.webp",
+     "sahne": "Divanhane boş; yalnız bir masanın üstünde 'Çalışmak gerek' yazılı bir levha ve yanında yalnız bir sandalye. Defne boş odaya bakıyor, Nuri Hoca kapıda duruyor.",
+     "balon": [
+      {"kim": "Defne", "metin": "Gereklilik kipinin teklik üçüncü kişisiyle kurulan cümlelerde özne yok: 'Gelmeli.'"},
+      {"kim": "Nuri", "metin": "'-mAk gerek / -mAk lazım' kalıbında da özne bulunmaz: 'Çalışmak gerek.'"}
+     ],
+     "kanca": "Öznesiz cümle: gereklilik kipi 3. tekil ('Gelmeli.') ve '-mAk gerek/lazım' kalıbı.",
+     "sayfa": "134-135"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Aşağıdaki cümlelerin hangisi yalnızca özne ve yüklemden oluşmuştur?",
+     "secenekler": [
+      "Umudumuzu yitirirsek yaşamda kalma, direnme gücümüzü de yitiririz.",
+      "Sabah tam kapıdan çıkacağım sırada ayağımı burktum.",
+      "Son günlerde bir kez daha okudum Don Kişot'u.",
+      "Z Kuşağı, yani internet teknolojileri içine doğan kuşak, dikkat çekiyor.",
+      "Konuşurken elimizin, kolumuzun sürekli hareket ettiğine dikkat ettiniz mi?"
+     ],
+     "cevap": 3,
+     "sayfa": "132-133",
+     "cikmis": "2024-2025 güz vizesi"
+    },
+    {
+     "soru": "Aşağıdaki cümlelerden hangisinde işten etkilenen öge sözde öznedir?",
+     "secenekler": [
+      "Defne mektubu yazdı.",
+      "Mektup Defne tarafından yazıldı.",
+      "Defne mektubu masaya bıraktı.",
+      "Defne uyudu.",
+      "Kapıda bir gölge belirdi."
+     ],
+     "cevap": 1,
+     "sayfa": "134-135"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "baslik": "Sofra Odası: tamamlayıcı ögeler — nesne, yer tamlayıcısı, zarf tümleci",
+   "sayfalar": "138-142",
+   "paneller": [
+    {
+     "gorsel": "assets/turk-dili-1/cizgi/u5-s4-p1.webp",
+     "sahne": "Konağın sofra odası; sedir üzerinde açık bir kitap ve bir tepsi. Nuri Hoca kitabı gösterip 'neyi?' diye soruyor, Defne bir tabak alıp 'ne?' diye cevaplıyor.",
+     "balon": [
+      {"kim": "Nuri", "metin": "Yükleme sorulan 'neyi, kimi?' belirtili nesneyi verir: kitabı okudum."},
+      {"kim": "Defne", "metin": "Özne bulunduktan sonra 'ne?' diye sorulunca belirtisiz nesne çıkar: kitap okudum."}
+     ],
+     "kanca": "Belirtili nesne: neyi/kimi. Belirtisiz nesne: özneden sonra ne?",
+     "sayfa": "141"
+    },
+    {
+     "gorsel": "assets/turk-dili-1/cizgi/u5-s4-p2.webp",
+     "sahne": "Sofra odasının penceresinden komşu konağın avlusu; Defne elinde bir tepsi, Nuri Hoca kapıyı ve saati gösteriyor. Yerde bir kum saati var.",
+     "balon": [
+      {"kim": "Defne", "metin": "Yer tamlayıcısı 'kime, kimde, kimden, nereye, nerede, nereden' sorularına cevap verir; -e, -de, -den ekleri taşır."},
+      {"kim": "Nuri", "metin": "Zarf tümleci ise nasıl, ne zaman, ne kadar, niçin sorularına cevap verir: 'uzun zamandır' gibi."}
+     ],
+     "kanca": "Yer tamlayıcısı: kime/kimde/kimden/nereye/nerede/nereden. Zarf tümleci: nasıl, ne zaman, ne kadar, neden, niçin.",
+     "sayfa": "138-140"
+    },
+    {
+     "gorsel": "assets/turk-dili-1/cizgi/u5-s4-p3.webp",
+     "sahne": "Sofra odasında bir anne oğluna kahvaltı hazırlarken iki tabak uzatıyor; arka planda kalkmış bir çocuk. Defne iki tabağı işaret ediyor, Nuri Hoca yemeğin yanına soru işareti koyuyor.",
+     "balon": [
+      {"kim": "Defne", "metin": "Bir cümlede birden çok nesne olabilir: 'Annesi ona kalkmasını, kahvaltısını etmesini söylerdi.'"},
+      {"kim": "Nuri", "metin": "Ögeleri bulmak için önce yüklem, sonra özneye sor: kimi? kimi?"}
+     ],
+     "kanca": "Önce yüklem, sonra özne; nesneyi soruyla ayır. Birden çok nesne aynı yükleme bağlanır.",
+     "sayfa": "141",
+     "cikmis": [
+      {"konu": "Birden çok nesne kullanılan cümle: 'Annesi ona kalkmasını, kahvaltısını etmesini söylerdi.'", "sinav": "2025-2026 güz vizesi (dört kitapçık); 2023-2024 güz vizesi", "sayfa": "141"}
+     ]
+    },
+    {
+     "gorsel": "assets/turk-dili-1/cizgi/u5-s4-p4.webp",
+     "sahne": "Sofra odasında Nuri Hoca tahtaya bir cümleyi ögelerine ayırıyor; bir bölme yanlış çizilmiş, Defne kırmızı tebeşirle düzeltiyor.",
+     "balon": [
+      {"kim": "Nuri", "metin": "'Hamit Bey, etraftan gelen sesleri duymaya çalışarak köşedeki koltuğunda oturuyordu.' Burada öge sınırı yanlış çizilmiş."},
+      {"kim": "Defne", "metin": "'Duymaya çalışarak' zarf tümleci, 'köşedeki koltuğunda' yer tamlayıcısı; karıştırılmamalı."}
+     ],
+     "kanca": "Ögeye ayırırken soru sırasına sadık kal: yüklem → özne → nesne → yer tamlayıcısı → zarf tümleci.",
+     "sayfa": "141",
+     "cikmis": [
+      {"konu": "Ögelere ayırmada yanlışlık yapılan cümle", "sinav": "2021-2022 güz vizesi", "sayfa": "141"}
+     ]
+    },
+    {
+     "gorsel": "assets/turk-dili-1/cizgi/u5-s4-p5.webp",
+     "sahne": "Sofra odasının kapı eşiği; içeride kurulu sofra, dışarıda birinin el salladığı görünüyor. Defne kapıyı gösteriyor, Nuri Hoca masadaki ögeleri çerçeveliyor.",
+     "balon": [
+      {"kim": "Defne", "metin": "Cümle dışı ögeler yüklemi tamamlamaz; açıklama ve bağlama işleviyle cümleye yardım eder."},
+      {"kim": "Nuri", "metin": "'Yani, açıkçası, ne yazık ki' gibi sözler yükleme sorulmaz, öge sayılmaz."}
+     ],
+     "kanca": "Cümle dışı ögeler: açıklama + bağlama; yükleme sorulmaz, öge sayılmaz.",
+     "sayfa": "150"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Aşağıdaki cümlelerden hangisi sırasıyla nesne, zarf tümleci ve yüklemden oluşmuştur?",
+     "secenekler": [
+      "Onun konuşmalarından her zaman büyük keyif almışımdır.",
+      "Senin Ankara'dan Eskişehir'e taşınacağını hiç kimse bilmiyordu sanırım.",
+      "O, yalnız evimin değil; yüreğimin de vazgeçilmeziydi.",
+      "Bu ünlü yazarın kitaplarını uzun zamandır okuyamamıştım.",
+      "Karşımda oturmuş bilmiş bilmiş konuşuyordu."
+     ],
+     "cevap": 3,
+     "sayfa": "138-141",
+     "cikmis": "2025-2026 yaz okulu"
+    },
+    {
+     "soru": "Aşağıdaki cümlelerin hangisinde birden çok nesne kullanılmıştır?",
+     "secenekler": [
+      "Estetik kaygıdan yoksun eserlerin kalıcı olmakta zorlandığı söylenir.",
+      "İnsanlığa büyük bir sofra kuruvermişti sanki zaman.",
+      "Genç sanatçılar toplumsal sorunları da düşünmelidirler.",
+      "Ben mutfaktayken kapının sessizce açıldığını duydum.",
+      "Annesi ona erkenden kalkmasını, kahvaltısını etmesini söylerdi hep."
+     ],
+     "cevap": 4,
+     "sayfa": "141",
+     "cikmis": "2025-2026 güz vizesi (dört kitapçık)"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "baslik": "Merdiven: yapısına ve yükleminin türüne göre cümleler",
+   "sayfalar": "143-146",
+   "paneller": [
+    {
+     "gorsel": "assets/turk-dili-1/cizgi/u5-s5-p1.webp",
+     "sahne": "Konağın taş merdiveni; ilk basamakta tek bir bayrak direği gibi yükselen bir direk, yanındaki küçük bir koşucu figürüyle süslenmiş. Defne merdivene bakıyor, Nuri Hoca ilk basamağı işaret ediyor.",
+     "balon": [
+      {"kim": "Nuri", "metin": "Basit cümle tek yargılı, tek yüklemlidir."},
+      {"kim": "Defne", "metin": "İçinde 'koşarak' gibi zarf-fiil öbeği olsa da tek yargı var; kitap girişik cümleyi birleşik saymıyor!"}
+     ],
+     "kanca": "Eylemsi öbeği taşısa da tek yüklemi, tek yargısı olan cümle basittir.",
+     "sayfa": "143"
+    },
+    {
+     "gorsel": "assets/turk-dili-1/cizgi/u5-s5-p2.webp",
+     "sahne": "Merdivenin ikinci basamağında ahşap bir pencere kasası: bir kanadı açık, ötekine bir şart kolu takılmış; yanında 'ki' heceli bir kilim asılı. Defne kolu çeviriyor, Nuri Hoca pencereyi gösteriyor.",
+     "balon": [
+      {"kim": "Nuri", "metin": "Birleşik cümle, temel cümleyle onu şart, sebep, dilek, açıklama anlamıyla tamamlayan yan cümleden oluşur."},
+      {"kim": "Defne", "metin": "Türleri şartlı, iç içe ve ki'li. Ki'li'de temel cümle önce gelir; bu 'yardımcı öge önce' kuralına aykırı."}
+     ],
+     "kanca": "Birleşik cümle: şartlı (-sa/-se), iç içe (nesne görevli cümle), ki'li (temel cümle önde!).",
+     "sayfa": "143-144"
+    },
+    {
+     "gorsel": "assets/turk-dili-1/cizgi/u5-s5-p3.webp",
+     "sahne": "Merdivenin üçüncü basamağında yan yana dizilmiş iki ayrı basamak taşı bir ip ve bir zincirle bağlanmış; ip düğümlü, zincir halkalı. Defne ikisini karşılaştırıyor.",
+     "balon": [
+      {"kim": "Defne", "metin": "Sıralı cümleler virgül ya da noktalı virgülle bağlanır; temel-yan cümle bağı yoktur."},
+      {"kim": "Nuri", "metin": "Öge ortaklığı varsa bağımlı, yoksa bağımsız sıralı. Bağlama edatıyla bağlananlar ise bağlı cümledir."}
+     ],
+     "kanca": "Virgül/noktalı virgül → sıralı (ortak öge varsa bağımlı). 've, ama, çünkü' gibi bağlama edatı → bağlı.",
+     "sayfa": "144-145"
+    },
+    {
+     "gorsel": "assets/turk-dili-1/cizgi/u5-s5-p4.webp",
+     "sahne": "Merdivenin dördüncü basamağında duran bir tablo: bir yanda taş bir heykel, öte yanda koşan bir çocuk. Defne tabloyu ikiye ayırıyor, Nuri Hoca iki yüzü ayrı ayrı gösteriyor.",
+     "balon": [
+      {"kim": "Nuri", "metin": "Ad cümlesinde yüklem ek eylemle çekimlenen ad ya da ad soylu öbektir; genellikle özne ve yüklemden oluşur."},
+      {"kim": "Defne", "metin": "Ad cümleleri genellikle nesne almaz: durum ya da nitelik bildirir, etki yoktur."}
+     ],
+     "kanca": "Ad cümlesi: ek eylemli ad/ad soylu yüklem, nesne almaz. Eylem cümlesi: çekimli eylem yüklem.",
+     "sayfa": "146"
+    },
+    {
+     "gorsel": "assets/turk-dili-1/cizgi/u5-s5-p5.webp",
+     "sahne": "Merdivenin beşinci basamağında dört ayrı renkte etiket asılı: yapı, yüklem türü, diziliş, anlam. Defne etiketleri sırayla okuyor, Nuri Hoca elinde 'Yıllarca gizlemişti bu sırrı arkadaşlarından' yazılı kartı tutuyor.",
+     "balon": [
+      {"kim": "Defne", "metin": "'Yıllarca gizlemişti bu sırrı arkadaşlarından.' Yapısı basit, yüklemi fiil, dizilişi devrik."},
+      {"kim": "Nuri", "metin": "Bir cümlede dört sınıflandırmayı birlikte sorarlar: yapı, yüklem türü, diziliş, anlam."}
+     ],
+     "kanca": "Dört etiket birden: basit/birleşik · fiil/ad · kurallı/devrik · olumlu/olumsuz.",
+     "sayfa": "143-146",
+     "cikmis": [
+      {"konu": "'Yıllarca gizlemişti bu sırrı arkadaşlarından.' özellikleri: basit-fiil-devrik", "sinav": "2025-2026 güz vizesi (dört kitapçık)", "sayfa": "143-146"}
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "\"Yıllarca gizlemişti bu sırrı arkadaşlarından.\" Yukarıdaki cümlenin özellikleri aşağıdakilerin hangisinde doğru sıralanmıştır?",
+     "secenekler": [
+      "Basit cümle- isim cümlesi- kurallı cümle",
+      "Birleşik cümle- fiil cümlesi- devrik cümle",
+      "Basit cümle- fiil cümlesi- devrik cümle",
+      "Bağlı cümle- isim cümlesi- devrik cümle",
+      "Sıralı cümle- fiil cümlesi- devrik cümle"
+     ],
+     "cevap": 2,
+     "sayfa": "143-146",
+     "cikmis": "2025-2026 güz vizesi (dört kitapçık)"
+    },
+    {
+     "soru": "Batı dünyasının romancıları veya şairleri üzerine yazılmış olan kitaplar saymakla bitmez. Bu cümlenin özellikleri aşağıdakilerin hangisinde doğru sıralanmıştır?",
+     "secenekler": [
+      "Basit- olumsuz- kurallı- fiil cümlesi",
+      "Basit- olumlu- kurallı- isim cümlesi",
+      "Sıralı- olumsuz- kurallı- isim cümlesi",
+      "Basit- olumlu- eksiltili- isim cümlesi",
+      "Birleşik- olumlu- kurallı- fiil cümlesi"
+     ],
+     "cevap": 0,
+     "sayfa": "143-146",
+     "cikmis": "2024-2025 güz vizesi"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "baslik": "Dam: öge dizilişine ve anlamına göre cümleler",
+   "sayfalar": "147-151",
+   "paneller": [
+    {
+     "gorsel": "assets/turk-dili-1/cizgi/u5-s6-p1.webp",
+     "sahne": "Konağın damı; kiremitlerin üstünde bir kuş sırası: önde kartal, ortada bir tümleç torbası, en sonda yüklem yumurtası. Defne sırayı bozup yumurtayı öne alıyor, Nuri Hoca gülüyor.",
+     "balon": [
+      {"kim": "Nuri", "metin": "Kurallı cümlede sıra özne–tümleç–yüklemdir; devrik cümlede yüklem başa ya da ortaya alınır."},
+      {"kim": "Defne", "metin": "'Yıllarca gizlemişti bu sırrı arkadaşlarından' yüklem başta: devrik. Eksiltilide yüklem söylenmez, tamamlanır."}
+     ],
+     "kanca": "Kurallı: yüklem sonda. Devrik: yüklem önde/ortada. Eksiltili: yüklem düşmüş, sezdirilir.",
+     "sayfa": "147-148"
+    },
+    {
+     "gorsel": "assets/turk-dili-1/cizgi/u5-s6-p2.webp",
+     "sahne": "Damda bir çamaşır ipi; ipe asılı beş küçük bez: gülen yüz, üzgün yüz, soru işareti, ünlem, emir kolu işareti. Defne bezleri sayıyor, Nuri Hoca rüzgârı izliyor.",
+     "balon": [
+      {"kim": "Defne", "metin": "Anlamına göre cümleler: olumlu, olumsuz, soru, ünlem ve emir."},
+      {"kim": "Nuri", "metin": "Emir cümlesi istek ya da komut bildirir: 'Stres sizi yönetmesin, siz stresi yönetin.'"}
+     ],
+     "kanca": "Anlamına göre: olumlu, olumsuz, soru, ünlem, emir.",
+     "sayfa": "149-150",
+     "cikmis": [
+      {"konu": "'Stres sizi yönetmesin, siz stresi yönetin.' cümlesi: emir cümlesi", "sinav": "2020-2021 yaz okulu", "sayfa": "149-150"}
+     ]
+    },
+    {
+     "gorsel": "assets/turk-dili-1/cizgi/u5-s6-p3.webp",
+     "sahne": "Damın korkuluğunda bir dizi kitap sayfası asılı; Nuri Hoca bir sayfayı işaret ediyor, Defne elinde dört renkli kalemle cümleleri işaretliyor.",
+     "balon": [
+      {"kim": "Nuri", "metin": "Parçada 'hangisi yoktur?' diye sorarlar; her cümleyi yapı, yüklem türü, diziliş ve anlamıyla etiketle."},
+      {"kim": "Defne", "metin": "Nietzsche parçasında devrik, bağlı, ad ve basit cümle var; emir cümlesi yok."}
+     ],
+     "kanca": "Parçada yok sorusu: cümleleri dört eksende etiketle, etiketlenmeyen türü seç.",
+     "sayfa": "143-150",
+     "cikmis": [
+      {"konu": "Nietzsche parçasında bulunmayan cümle türü: emir cümlesi", "sinav": "2025-2026 güz vizesi (dört kitapçık); 2023-2024 güz vizesi", "sayfa": "143-150"}
+     ]
+    },
+    {
+     "gorsel": "assets/turk-dili-1/cizgi/u5-s6-p4.webp",
+     "sahne": "Damın üstünde yere serili bir kilim; üzerinde 'çok zordu gerçekten' yazılı bir kumaş parçası rüzgârda uçuyor. Defne kumaşın peşinden koşuyor, Nuri Hoca ipi tutuyor.",
+     "balon": [
+      {"kim": "Defne", "metin": "'Burada oturup onun dertlerini dinlemek çok zordu gerçekten.'"},
+      {"kim": "Nuri", "metin": "Yüklem 'zordu': ek eylemli ad soylu yüklem öne alınmış, anlam olumlu. Devrik olumlu ad cümlesi."}
+     ],
+     "kanca": "Devrik + olumlu + ad cümlesi: yüklem ek eylemli ad/ad soylu ve cümlenin sonunda değil.",
+     "sayfa": "146-148",
+     "cikmis": [
+      {"konu": "'Burada oturup onun dertlerini dinlemek çok zordu gerçekten.' devrik olumlu ad cümlesi", "sinav": "2025-2026 güz vizesi (dört kitapçık); 2023-2024 güz vizesi", "sayfa": "146-148"}
+     ]
+    },
+    {
+     "gorsel": "assets/turk-dili-1/cizgi/u5-s6-p5.webp",
+     "sahne": "Damdan ufka bakan ikili; Defne'nin elindeki kâğıtta 'Sanki bir parçam genişliyor, farklı bir biçimde soluk alıyordu' yazılı, Nuri Hoca iki virgülle cümleyi ikiye ayırıyor.",
+     "balon": [
+      {"kim": "Defne", "metin": "'Sanki bir parçam genişliyor, farklı bir biçimde soluk alıyordu.' Yapısı sıralı, olumlu, yüklemi fiil, dizilişi kurallı."},
+      {"kim": "Nuri", "metin": "Yanlış olanı seçen şık 'ad cümlesidir' der; ama yüklemler çekimli fiildir."}
+     ],
+     "kanca": "Sıralı + olumlu + fiil + kurallı; 'yüklemin türüne göre ad cümlesidir' diyen şık yanlıştır.",
+     "sayfa": "143-148",
+     "cikmis": [
+      {"konu": "'Sanki bir parçam genişliyor...' cümlesinin yanlış özelliği: ad cümlesi olması", "sinav": "2021-2022 yaz okulu", "sayfa": "143-148"}
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Aşağıdakilerden hangisi devrik olumlu bir ad cümlesidir?",
+     "secenekler": [
+      "Bu mahalleden geçerken dikkatli olman gerektiğini sana söylemedi mi hiç?",
+      "Burada oturup onun dertlerini dinlemek çok zordu gerçekten.",
+      "Yangını uzaktan gören herkes yardıma koştu.",
+      "Bahçedeki ağaçları hemen sulamalısınız, dedi.",
+      "Polis, suçluları yaklamak için yeni bir operasyon başlatmış."
+     ],
+     "cevap": 1,
+     "sayfa": "146-148",
+     "cikmis": "2025-2026 güz vizesi (dört kitapçık)"
+    },
+    {
+     "soru": "\"Stres sizi yönetmesin, siz stresi yönetin.\" cümlesi aşağıdaki cümle türlerinden hangisine örnektir?",
+     "secenekler": [
+      "Ünlem cümlesi",
+      "Soru cümlesi",
+      "Bağlı cümle",
+      "Emir cümlesi",
+      "Devrik cümle"
+     ],
+     "cevap": 3,
+     "sayfa": "149-150",
+     "cikmis": "2020-2021 yaz okulu"
+    }
+   ]
+  }
+ ]
+}
