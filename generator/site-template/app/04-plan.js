@@ -493,6 +493,7 @@
       root.innerHTML = `${hudHtml()}
         <div class="q game-q review-q" data-q="0">
           <p class="review-src"><span class="chip">${esc(c.subject)}</span> <span>${esc(x.label)}</span>${medalHtml(x)}${isFresh ? ` <span class="badge none">Yeni kart</span>` : card.sd ? ` <span class="badge fail">Emin olduğun hata</span>` : card.ok === false ? ` <span class="badge fail">Hata</span>` : ""}</p>
+          ${hookHint(id, (q.answerOptions || []).filter((o) => o.isCorrect).map((o) => o.text).concat(q.bestAnswer))}
           ${questionHTML(q, 0)}
           <div class="btn-row game-actions" id="rv-actions">
             <button class="btn" type="button" id="rv-check">Kontrol et</button>

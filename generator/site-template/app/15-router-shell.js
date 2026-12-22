@@ -35,7 +35,8 @@
     else if (parts[0] === "ara") need.add("coursegraph");
     else if (parts[0] === "soru") need.add("chat");
     else if (parts[0] === "kavram") need.add("interactive");
-    else if (parts[0] === "notlarim") { /* data.js yeterli */ }
+    else if (parts[0] === "notlarim") { if (hookIds().length) { needExamData(); need.add("interactive"); } }
+    else if (parts[0] === "tarih") { need.add("interactive"); need.add("cizgi"); }
     else if (parts[0] === "harfler") { if (query.mod === "sozluk" && okCourse()) need.add("okuma"); }
     else if (parts[0] === "okuma") need.add("okuma");
     else if (parts[0] === "oyunlar") { need.add("interactive"); if (parts[1]) needExamData(); }
@@ -94,6 +95,7 @@
     else if (parts[0] === "ters") { html = viewReverse(query); bind = bindReverse; }
     else if (parts[0] === "otopsi") { html = viewAutopsy(query); bind = bindAutopsy; }
     else if (parts[0] === "ikizler") { html = viewTwins(query); bind = bindTwins; }
+    else if (parts[0] === "tarih") { html = viewTimeline(query); bind = bindTimeline; }
     else if (parts[0] === "meydan") { html = viewChallenge(query); bind = bindChallenge; }
     else if (parts[0] === "eklenti") html = viewExtension();
     else if (parts[0] === "kaynaklar") html = viewSources();
@@ -156,7 +158,7 @@
       document.querySelectorAll(".nav a").forEach((a) => {
         const href = a.getAttribute("href");
         const key = parts[0] || "";
-        const on = href === "#/" + key || (href === "#/calisma" && ["tekrar", "hatalar", "analiz", "plan", "kavram", "notlarim", "harfler"].includes(key)) || (href === "#/sinavlar" && ["karisik", "sikcikan", "puan", "meydan", "deneme", "karne", "altin", "madalya", "terazi", "ters", "otopsi", "ikizler"].includes(key));
+        const on = href === "#/" + key || (href === "#/calisma" && ["tekrar", "hatalar", "analiz", "plan", "kavram", "notlarim", "harfler"].includes(key)) || (href === "#/sinavlar" && ["karisik", "sikcikan", "puan", "meydan", "deneme", "karne", "altin", "madalya", "terazi", "ters", "otopsi", "ikizler", "tarih"].includes(key));
         a.classList.toggle("active", on);
         if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
       });

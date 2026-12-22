@@ -1308,6 +1308,14 @@ main:focus, main:focus-visible { outline: none; }
 .rev-opt.wrong { border-color: var(--bad); box-shadow: inset 4px 0 0 var(--bad); }
 .rev-missed { padding-left: 1.1rem; }
 .rev-missed p { margin: .2rem 0; }
+.rev-opt[aria-pressed] b { min-width: 1.2em; }
+.rev-opt[aria-pressed="true"] { border-color: var(--gold); }
+.rev-opt small { display: block; }
+.hook { margin: .6rem 0; padding-left: .7rem; border-left: 3px solid var(--gold); overflow-wrap: anywhere; }
+.hook-box { margin-top: .8rem; }
+.mk-item .hook-box a { display: none; }
+.tl-result { display: grid; gap: 1.1rem; padding-left: 1.4rem; }
+.tl-result p { margin: .25rem 0; }
 .rev-stem { font-size: 1.12rem; font-weight: 500; }
 @media (min-width: 560px) { .rev-opts.duel { grid-template-columns: 1fr 1fr; } }
 .medal { display: inline-block; padding: .15rem .5rem; border-radius: 999px; border: 1px solid currentColor; font-size: .78rem; font-weight: 600; text-decoration: none; color: var(--muted); }

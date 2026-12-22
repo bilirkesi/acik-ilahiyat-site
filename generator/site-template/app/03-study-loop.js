@@ -15,7 +15,7 @@
     v: 1, cards: {}, days: {}, frozen: [], goal: 20, newPerDay: 10, courses: null, goalDone: "",
     log: [], mocks: [], videos: {}, vrate: 1, listen: {}, lrate: 1, arate: 1, plan: null,
     kcards: {}, kdir: "kavram", games: {}, marks: {}, harf: null, gloss: {},
-    calib: { s: [0, 0], u: [0, 0], g: [0, 0] }, grades: {}, mix: null, nick: "", remind: null, confOff: false, aud: {}, okuma: {}, karne: {}, cizgi: {},
+    calib: { s: [0, 0], u: [0, 0], g: [0, 0] }, grades: {}, hooks: {}, mix: null, nick: "", remind: null, confOff: false, aud: {}, okuma: {}, karne: {}, cizgi: {},
   };
   function loadStudy() {
     let s = {};

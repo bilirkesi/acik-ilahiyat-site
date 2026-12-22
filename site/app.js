@@ -960,6 +960,7 @@
     }
     if (conf === 1 && ok === false) box.insertAdjacentHTML("beforeend", `<p class="conf-note hc"><b>Emin olduğun bir yanlış.</b> Bunlar en değerli hatalar: doğrusunu şimdi dikkatle okursan kalıcı düzelir. Soru Hatalarım'da en üste alındı, yarınki tekrarın da ilk sorularından olacak.</p>`);
     else if (conf === 0 && ok === true) box.insertAdjacentHTML("beforeend", `<p class="conf-note"><b>Atarak doğru.</b> Bu soru bilinmiş sayılmaz; tekrar listesine erken gelecek.</p>`);
+    if (q._qid) box.insertAdjacentHTML("beforeend", hookBox(q._qid));
     box.insertAdjacentHTML("beforeend", bookFlagHtml(q._qid));
     if (Array.isArray(q.chapterMeta) && q.chapterMeta.length) {
       const wrap = document.createElement("div");
@@ -1540,6 +1541,7 @@
         <a class="exam-card" href="#/ters"><span class="exam-badge">Ters köşe</span><h3>Ters Sınav</h3><p>Cevap ortada, soru kayıp: bu cevabın hangi soruya ait olduğunu bul. Benzer konuları ayırt etmeyi çalıştırır.</p></a>
         <a class="exam-card" href="#/otopsi"><span class="exam-badge">Bir sorudan çok bilgi</span><h3>Şık Otopsisi</h3><p>Soruyu çöz, sonra yanlış şıkların hangi soruların cevabı olduğunu bul. Şıklar aynı kalır, soru değişir.</p></a>
         <a class="exam-card" href="#/ikizler"><span class="exam-badge">Karışanlar</span><h3>İkizler Ringi</h3><p>Sınavda birbirinin çeldiricisi olmuş iki kavram karşı karşıya: soru hangisini anlatıyor?</p></a>
+        <a class="exam-card" href="#/tarih"><span class="exam-badge">Hafıza</span><h3>Tarih Kancası</h3><p>Atatürk İlkeleri olayları karışık gelir, sıraya dizersin. Sonra her tarihi çizgi roman sahnesine ya da kendi kancana bağlarsın.</p></a>
         <a class="exam-card" href="#/karisik?mod=deneme"><span class="exam-badge">AÖF formatı</span><h3>Deneme sınavı</h3><p>Seçtiğin derslerden 20 soru, 30 dakika. Sonunda net ve puan; 4 yanlış 1 doğruyu götürür.</p></a>
         <a class="exam-card" href="#/karisik?mod=alistirma"><span class="exam-badge">Karışık</span><h3>Karışık test</h3><p>Ders, kaynak ve ünite seçerek kendi testini oluştur; yanlışlarından ya da hiç çözmediklerinden.</p></a>
         <a class="exam-card" href="#/analiz"><span class="exam-badge">Analiz</span><h3>Gelişim paneli</h3><p>Ünite ünite doğruluk, en zayıf 10 konu ve deneme puanlarının gelişimi.</p></a>
@@ -1877,7 +1879,7 @@
     v: 1, cards: {}, days: {}, frozen: [], goal: 20, newPerDay: 10, courses: null, goalDone: "",
     log: [], mocks: [], videos: {}, vrate: 1, listen: {}, lrate: 1, arate: 1, plan: null,
     kcards: {}, kdir: "kavram", games: {}, marks: {}, harf: null, gloss: {},
-    calib: { s: [0, 0], u: [0, 0], g: [0, 0] }, grades: {}, mix: null, nick: "", remind: null, confOff: false, aud: {}, okuma: {}, karne: {}, cizgi: {},
+    calib: { s: [0, 0], u: [0, 0], g: [0, 0] }, grades: {}, hooks: {}, mix: null, nick: "", remind: null, confOff: false, aud: {}, okuma: {}, karne: {}, cizgi: {},
   };
   function loadStudy() {
     let s = {};
@@ -2964,6 +2966,7 @@
       root.innerHTML = `${hudHtml()}
         <div class="q game-q review-q" data-q="0">
           <p class="review-src"><span class="chip">${esc(c.subject)}</span> <span>${esc(x.label)}</span>${medalHtml(x)}${isFresh ? ` <span class="badge none">Yeni kart</span>` : card.sd ? ` <span class="badge fail">Emin olduğun hata</span>` : card.ok === false ? ` <span class="badge fail">Hata</span>` : ""}</p>
+          ${hookHint(id, (q.answerOptions || []).filter((o) => o.isCorrect).map((o) => o.text).concat(q.bestAnswer))}
           ${questionHTML(q, 0)}
           <div class="btn-row game-actions" id="rv-actions">
             <button class="btn" type="button" id="rv-check">Kontrol et</button>
@@ -3125,6 +3128,80 @@
   }
   const kDue = (now) => Object.entries(study.kcards || {}).filter(([id, c]) => bySlug[kSlug(id)] && c.due <= (now || Date.now()));
 
+  // ---- kendi kancan: öğrencinin kendi yazdığı çağrışım ----
+  // hooks[kart kimliği] = { t: metin, u: son değişiklik }; soru, kavram ve tarih olayı aynı depoyu kullanır.
+  // Silinen kanca boş metinle durur (yedek birleşince geri gelmesin).
+  const HOOK_MAX = 200;
+  const hookOf = (id) => ((study.hooks || {})[id] || {}).t || "";
+  function saveHook(id, text) {
+    const t = String(text || "").replace(/\s+/g, " ").trim().slice(0, HOOK_MAX);
+    if (t === hookOf(id)) return;
+    (study.hooks || (study.hooks = {}))[id] = { t, u: Date.now() };
+    saveStudy();
+  }
+  // Kanca cevabın kendisini içeriyorsa sorudan önce gösterilmez: yoksa hatırlama değil okuma olur.
+  function hookLeaks(hook, answers) {
+    const h = ` ${norm(hook)} `;
+    return answers.some((a) => {
+      const n = norm(a), raw = String(a || "").trim();
+      return n ? h.includes(n.length > 2 ? " " + n : ` ${n} `) : !!raw && String(hook).includes(raw);
+    });
+  }
+  function hookHint(id, answers) {
+    const t = hookOf(id);
+    if (!t) return "";
+    return hookLeaks(t, answers) ? `<p class="hook muted small">Kancan cevabı içeriyor; cevaptan sonra göreceksin.</p>` : `<p class="hook"><b>Kancan:</b> ${esc(t)}</p>`;
+  }
+  const hookInner = (id) => {
+    const t = hookOf(id);
+    return t ? `<p class="hook"><b>Kancan:</b> ${esc(t)}</p><button class="btn ghost sm-mini" type="button" data-hook-edit>Düzenle</button> <a class="small" href="#/notlarim">Kancalarım</a>`
+      : `<button class="btn ghost sm-mini" type="button" data-hook-edit>Kendi kancanı yaz</button>`;
+  };
+  const hookBox = (id) => `<div class="hook-box" data-hook="${esc(id)}">${hookInner(id)}</div>`;
+  // Tek dinleyici: kutu hangi sayfada basılırsa basılsın çalışır. Formdaki tuşlar oturumun 1-4 ve
+  // boşluk kısayollarına ulaşmaz, yoksa yazarken kart puanlanırdı.
+  app.addEventListener("click", (e) => {
+    const box = e.target.closest("[data-hook]");
+    if (!box) return;
+    const id = box.dataset.hook;
+    const close = () => { box.innerHTML = hookInner(id); box.querySelector("button").focus(); };
+    if (e.target.closest("[data-hook-edit]")) {
+      box.innerHTML = `<form class="mk-form hook-form"><label class="mk-f"><span>Bunu sana ne hatırlatır?</span>
+          <textarea rows="2" maxlength="${HOOK_MAX}" placeholder="Bir resim, ses benzerliği ya da tuhaf bir sahne">${esc(hookOf(id))}</textarea></label>
+        <p class="muted small">Cevabı yazma, cevabı çağrıştıranı yaz.${id.includes(":t-") ? "" : " Kart tekrara geldiğinde önce bunu göreceksin."}</p>
+        <div class="btn-row"><button class="btn sm-mini" type="submit">Kaydet</button><button class="btn ghost sm-mini" type="button" data-hook-cancel>Vazgeç</button>${hookOf(id) ? `<button class="btn ghost sm-mini" type="button" data-hook-del>Sil</button>` : ""}</div></form>`;
+      box.querySelector("textarea").focus();
+    } else if (e.target.closest("[data-hook-cancel]")) close();
+    else if (e.target.closest("[data-hook-del]")) { saveHook(id, ""); close(); }
+  });
+  app.addEventListener("submit", (e) => {
+    if (!e.target.matches(".hook-form")) return;
+    e.preventDefault();
+    const box = e.target.closest("[data-hook]");
+    saveHook(box.dataset.hook, box.querySelector("textarea").value);
+    box.innerHTML = hookInner(box.dataset.hook);
+    box.querySelector("button").focus();
+  });
+  app.addEventListener("keydown", (e) => { if (e.target.closest(".hook-box")) e.stopPropagation(); });
+  const hookIds = () => Object.keys(study.hooks || {}).filter(hookOf);
+  const hookSlug = (id) => (bySlug[kSlug(id)] ? kSlug(id) : courseOfId(id));
+  // #/notlarim listesi. Sorusu bulunamayan kanca (paket inmedi, içerik değişti) yine de görünür.
+  function hooksHtml(slug) {
+    const ids = hookIds().filter((id) => !slug || hookSlug(id) === slug);
+    if (!ids.length) return "";
+    const bank = reviewBank(), at = new Map();
+    conceptDecks().forEach((d) => d.cards.forEach((k) => at.set(k.id, [k.term, `${d.n}. bölüm kavramı`, `#/course/${d.slug}/chapter/${d.n}`])));
+    tlEvents().forEach((x) => at.set(x.id, [x.name, `${x.n}. bölüm, tarih`, `#/tarih?unite=${x.n}`]));
+    const rows = ids.sort((a, b) => study.hooks[b].u - study.hooks[a].u).map((id) => {
+      const x = bank.get(id), c = bySlug[hookSlug(id)];
+      const [stem, label, href] = x ? [String(x.q.question || x.q.stem || "").replace(/\s+/g, " "), x.label, x.href] : at.get(id) || ["Bu kancanın kartı şu an bulunamadı", "", ""];
+      const short = stem.length > 140 ? stem.slice(0, 137) + "…" : stem;
+      return `<li class="mk-item"><p class="mistake-meta">${c ? esc(c.subject) : ""}${label ? ` · ${esc(label)}` : ""}</p>
+        <p>${href ? `<a href="${esc(href)}">${txt(short)}</a>` : esc(short)}</p>${hookBox(id)}</li>`;
+    }).join("");
+    return `<h2 class="mk-course" id="kancalar">Kancaların</h2><ul class="mk-list">${rows}</ul>`;
+  }
+
   function kavramDeskHtml() {
     const due = kDue().length;
     return `<a class="desk-card desk-action" href="#/kavram">
@@ -3284,7 +3361,8 @@
         <div class="sw-track" data-r="İyi" data-l="Bilemedim"><div class="k-flash sw-content${reverse ? " rev" : ""}">
           <p class="review-src"><span class="chip">${esc(bySlug[k.slug].subject)}</span> <span>${k.n}. bölüm</span>${card ? "" : ` <span class="badge none">Yeni</span>`}</p>
           <p class="k-q">${txt(front)}${speak ? ` <button class="lp-btn k-say" type="button" data-say-k="f" aria-label="Sesli oku">🔊</button>` : ""}</p>
-          <div class="k-a" hidden><p>${txt(back)}${speak ? ` <button class="lp-btn k-say" type="button" data-say-k="b" aria-label="Sesli oku">🔊</button>` : ""}</p></div>
+          ${hookHint(id, [back])}
+          <div class="k-a" hidden><p>${txt(back)}${speak ? ` <button class="lp-btn k-say" type="button" data-say-k="b" aria-label="Sesli oku">🔊</button>` : ""}</p>${hookBox(id)}</div>
           <div class="btn-row game-actions" id="k-actions"><button class="btn" type="button" id="k-show">${reverse ? "Kavramı göster" : "Tanımı göster"}</button></div>
         </div></div>`;
       root.querySelectorAll("[data-say-k]").forEach((b) => (b.onclick = () => kSpeak(b.dataset.sayK === "f" ? front : back, k.slug)));
@@ -5167,7 +5245,7 @@
         progress = {}; save(progress);
         study = loadStudy();
         // Sonuçlar ve sayaçlar silinir; öğrencinin kendi içeriği (vurgular, notlar, kavram
-        // kartları, video notları, sınav planı) korunur.
+        // kartları, kancalar, video notları, sınav planı) korunur.
         // Varsayılan nesneler kopyalanır: STUDY_DEFAULTS paylaşılan referans olmasın.
         const clone = (v) => (v && typeof v === "object" ? JSON.parse(JSON.stringify(v)) : v);
         for (const k of ["cards", "days", "frozen", "log", "mocks", "games", "calib", "grades", "harf", "aud", "okuma", "karne", "cizgi"]) study[k] = clone(STUDY_DEFAULTS[k]);
@@ -5982,7 +6060,7 @@
       <p class="eyebrow">Kendi notların</p><h1>Notlarım</h1>`;
     if (!all.length) return `${head}<div class="desk-card empty-state"><h3>Henüz vurgun yok</h3>
       <p class="muted">Bir bölüm raporunda metni seç (telefonda kelimeye basılı tut). Ekranın altında çıkan çubuktan sarı ya da yeşil vurgula, not ekle ya da kavram kartı yap. Hepsi burada derse ve bölüme göre toplanır.</p>
-      <div class="btn-row"><a class="btn" href="#/">Derslere git</a></div></div>`;
+      <div class="btn-row"><a class="btn" href="#/">Derslere git</a></div></div>${hooksHtml("")}`;
     const counts = {};
     all.forEach((m) => { if (bySlug[m.s]) counts[m.s] = (counts[m.s] || 0) + 1; });
     const shown = all.filter((m) => bySlug[m.s] && (!slug || m.s === slug));
@@ -6008,7 +6086,7 @@
     const cards = shown.filter((m) => m.k).length;
     return `${head}<p class="lead muted">${all.length} vurgu${cards ? `, ${cards} tanesinden kavram kartı yapıldı` : ""}. Yazdır düğmesiyle bu sayfayı kâğıda ya da PDF'e alabilirsin; vurgular yedek koduna dahildir.</p>
       ${courseFilterHtml("notlarim", slug, counts)}
-      ${body}`;
+      ${body}${hooksHtml(slug)}`;
   }
   function bindMarksPage() {
     app.querySelectorAll("[data-mk-del]").forEach((b) => (b.onclick = () => {
@@ -8105,6 +8183,8 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     // Vurgular: son değiştirilen sürüm kazanır; silinmiş kayıt da bir sürümdür, geri gelmez.
     const marks = study.marks || (study.marks = {});
     for (const [id, m] of Object.entries(b.marks || {})) if (m && typeof m === "object" && (!marks[id] || (m.u || 0) > (marks[id].u || 0))) marks[id] = m;
+    const hooks = study.hooks || (study.hooks = {});
+    for (const [id, h] of Object.entries(b.hooks || {})) if (!hooks[id] || h.u > hooks[id].u) hooks[id] = h;
     // Kelime destesi: aynı kelime iki cihazda varsa daha çok tekrarlanmış sürüm kalır.
     const gloss = study.gloss || (study.gloss = {});
     for (const [slug, list] of Object.entries(b.gloss || {})) {
@@ -8239,6 +8319,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       st.cards = cleanMap(b.cards, numBoolRecord);
       st.kcards = cleanMap(b.kcards, numBoolRecord);
       st.days = cleanMap(b.days, numBoolRecord);
+      st.hooks = cleanMap(b.hooks, (h) => (h && typeof h.t === "string" && isNum(h.u) ? { t: h.t.slice(0, HOOK_MAX), u: h.u } : null));
       st.frozen = Array.isArray(b.frozen) ? b.frozen.filter((k) => typeof k === "string" && /^\d{4}-\d\d-\d\d$/.test(k)) : [];
       st.gloss = known(b.gloss, (list) => (Array.isArray(list) ? list.slice(0, 5000).map(cleanGlossItem).filter(Boolean) : null));
       // Video kaydı { t, d, done, at, notes: [{ t: saniye, s: not }] }: t notta kaçışsız data-seek'e basılır.
@@ -10978,6 +11059,80 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     if (root) runSteps(root, twinSteps(root.dataset.course), { name: "İkizler Ringi", again: () => bindTwins() });
   }
 
+  // ---- #/tarih: tarih kancası ----------------------------------------------------------------------
+  // Olaylar bölüm raporlarının zaman çizelgesinden gelir (INTERACTIVE[TL_SLUG].chapters[n].timeline), sıraları oradaki sıradır.
+  // Karışık turda yıllar farklıdır: aynı yılın iki olayının sırası veriden her zaman çıkmaz.
+  const TL_SLUG = "ataturk-ilkeleri-1", TL_MIX = 6;
+  function tlYear(y) {
+    const c = /^(\d{1,2})\. yy/.exec(y), m = /\d{4}/.exec(y);
+    return c ? (c[1] - 1) * 100 : m ? +m[0] : 0;
+  }
+  function tlEvents() {
+    const chs = ((INTERACTIVE()[TL_SLUG] || {}).chapters) || {};
+    return bySlug[TL_SLUG] ? bySlug[TL_SLUG].chapters.flatMap((ch, i) => ((chs[String(i + 1)] || {}).timeline || []).filter((e) => tlYear(e.year))
+      .map((e) => ({ ...e, n: i + 1, title: ch.title, id: `${TL_SLUG}:${i + 1}:t-${hashStr(e.name)}` }))) : [];
+  }
+  function tlRound(n) {
+    const all = tlEvents();
+    if (n) return all.filter((x) => x.n === n);
+    const years = new Set(), out = [];
+    for (const x of shuffle(all)) if (out.length < TL_MIX && !years.has(tlYear(x.year))) { years.add(tlYear(x.year)); out.push(x); }
+    return out.sort((a, b) => tlYear(a.year) - tlYear(b.year));
+  }
+  // Olay → çizgi roman paneli, elle: benzerlikle eşleştirme (czPanelFor) II. İnönü'yü ve Lozan kesintisini yanlış panele bağlıyordu.
+  // Yeni bir ünitenin çizgi romanı eklenince olayları buraya yazılır.
+  const TL_SCENES = {
+    "I. İnönü Muharebesi": "s3p1", "II. İnönü Muharebesi": "s3p5", "Kütahya-Eskişehir": "s4p1", "Sakarya Meydan Muharebesi": "s4p4", "Büyük Taarruz": "s4p6",
+    "Mudanya ve Davet": "s1p4", "Saltanatın Kaldırılması": "s2p4", "I. Dönem Başladı": "s4p1", "Kesinti": "s4p5", "İmza": "s5p5",
+  };
+  function tlScene(x) {
+    const m = /^s(\d+)p(\d+)$/.exec(TL_SCENES[x.name] || ""), d = m && CIZGI()[TL_SLUG];
+    const u = d && d.uniteler.find((z) => z.unite === x.n), st = u && u.seritler.find((z) => +z.id === +m[1]), p = st && st.paneller[m[2] - 1];
+    return p ? { href: `#/course/${TL_SLUG}/cizgi/${x.n}?p=${m[0]}`, kanca: p.kanca.split(/\s*SINAVDA/)[0] } : null;
+  }
+  function viewTimeline(query) {
+    const units = [...new Set(tlEvents().map((x) => x.n))], n = units.includes(+query.unite) ? +query.unite : 0;
+    const head = `<p class="crumbs"><a href="#/sinavlar">Sınavlar</a> / Tarih Kancası</p><p class="eyebrow">Hafıza</p><h1>Tarih Kancası</h1>`;
+    if (!units.length) return `${head}<p class="muted">Zaman çizelgesi yüklenemedi. İnternete bağlanınca sayfayı yenile.</p>`;
+    return `${head}<p class="lead muted">Olaylara eskiden yeniye doğru sırayla dokun. Kontrol edince yıllar ve sahneler açılır; sahnesi olmayan tarihe kendi kancanı yaz.</p>
+      <div class="chip-row filter-row">${chipLink("#/tarih", !n, "Karışık")}${units.map((u) => chipLink(`#/tarih?unite=${u}`, u === n, `Ünite ${u}`)).join("")}</div>
+      <div id="tl-root" data-n="${n}"></div>`;
+  }
+  function bindTimeline() {
+    const root = document.getElementById("tl-root");
+    if (!root) return;
+    const n = +root.dataset.n, right = tlRound(n), cards = shuffle(right.slice());
+    let picked = [];
+    root.innerHTML = `<div class="q"><p class="rev-k" id="tl-ask">${n ? esc(right[0].title) : "Farklı ünitelerden"}: hangisi önce oldu?</p>
+      <div class="rev-opts" role="group" aria-labelledby="tl-ask">${cards.map((x, j) => `<button class="rev-opt" type="button" data-j="${j}" aria-pressed="false"><b></b><span>${esc(x.name)}${n ? "" : `<small class="muted">${esc(x.title)}</small>`}</span></button>`).join("")}</div>
+      <p class="muted small">Yanlış dokunduysan aynı olaya yeniden dokun, sıradan çıkar.</p>
+      <div class="btn-row"><button class="btn" type="button" id="tl-check" disabled>Kontrol et</button></div></div>`;
+    const btns = [...root.querySelectorAll(".rev-opt")], check = root.querySelector("#tl-check");
+    btns.forEach((b) => (b.onclick = () => {
+      const x = cards[+b.dataset.j];
+      picked = picked.includes(x) ? picked.filter((y) => y !== x) : picked.concat(x);
+      btns.forEach((y) => {
+        const k = picked.indexOf(cards[+y.dataset.j]) + 1;
+        y.querySelector("b").textContent = k || "";
+        y.setAttribute("aria-pressed", String(!!k));
+      });
+      check.disabled = picked.length < cards.length;
+    }));
+    check.onclick = () => {
+      const ok = right.filter((x, k) => picked[k] === x).length;
+      countGame();
+      root.innerHTML = `<div class="result ${ok / right.length >= 0.6 ? "pass" : "fail"} game-result" tabindex="-1"><p class="eyebrow">Sıralama bitti</p><h2>${ok}/${right.length} olay yerinde</h2>
+          <div class="btn-row"><button class="btn ghost on-dark" type="button" id="tl-again">${n ? "Yeniden diz" : "Yeni tur"}</button><a class="btn ghost on-dark" href="#/sinavlar">Sınavlar</a></div></div>
+        <h2>Doğru sıra</h2><ol class="tl-result">${right.map((x, k) => {
+          const mine = picked.indexOf(x), sc = tlScene(x);
+          return `<li><p><b class="tl-year">${esc(x.year)}</b> <b>${esc(x.name)}</b> ${mine === k ? `<span class="badge pass">Yerinde</span>` : `<span class="badge fail">Sen: ${mine + 1}. sıra</span>`}</p>
+            <p>${esc(x.desc)}</p>${sc ? `<p class="hook"><b>Sahne:</b> ${esc(sc.kanca)} <a href="${esc(sc.href)}">Çizgi romanda gör</a></p>` : ""}${hookBox(x.id)}</li>`;
+        }).join("")}</ol>`;
+      root.querySelector("#tl-again").onclick = () => bindTimeline();
+      root.querySelector(".result").focus();
+    };
+  }
+
   // ---- yönlendirici ---------------------------------------------------------------
   function parseLoc() {
     // "##/..." biçimindeki eski kalıcı linkler de açılsın diye baştaki tüm # işaretleri atılır.
@@ -11015,7 +11170,8 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     else if (parts[0] === "ara") need.add("coursegraph");
     else if (parts[0] === "soru") need.add("chat");
     else if (parts[0] === "kavram") need.add("interactive");
-    else if (parts[0] === "notlarim") { /* data.js yeterli */ }
+    else if (parts[0] === "notlarim") { if (hookIds().length) { needExamData(); need.add("interactive"); } }
+    else if (parts[0] === "tarih") { need.add("interactive"); need.add("cizgi"); }
     else if (parts[0] === "harfler") { if (query.mod === "sozluk" && okCourse()) need.add("okuma"); }
     else if (parts[0] === "okuma") need.add("okuma");
     else if (parts[0] === "oyunlar") { need.add("interactive"); if (parts[1]) needExamData(); }
@@ -11074,6 +11230,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     else if (parts[0] === "ters") { html = viewReverse(query); bind = bindReverse; }
     else if (parts[0] === "otopsi") { html = viewAutopsy(query); bind = bindAutopsy; }
     else if (parts[0] === "ikizler") { html = viewTwins(query); bind = bindTwins; }
+    else if (parts[0] === "tarih") { html = viewTimeline(query); bind = bindTimeline; }
     else if (parts[0] === "meydan") { html = viewChallenge(query); bind = bindChallenge; }
     else if (parts[0] === "eklenti") html = viewExtension();
     else if (parts[0] === "kaynaklar") html = viewSources();
@@ -11136,7 +11293,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       document.querySelectorAll(".nav a").forEach((a) => {
         const href = a.getAttribute("href");
         const key = parts[0] || "";
-        const on = href === "#/" + key || (href === "#/calisma" && ["tekrar", "hatalar", "analiz", "plan", "kavram", "notlarim", "harfler"].includes(key)) || (href === "#/sinavlar" && ["karisik", "sikcikan", "puan", "meydan", "deneme", "karne", "altin", "madalya", "terazi", "ters", "otopsi", "ikizler"].includes(key));
+        const on = href === "#/" + key || (href === "#/calisma" && ["tekrar", "hatalar", "analiz", "plan", "kavram", "notlarim", "harfler"].includes(key)) || (href === "#/sinavlar" && ["karisik", "sikcikan", "puan", "meydan", "deneme", "karne", "altin", "madalya", "terazi", "ters", "otopsi", "ikizler", "tarih"].includes(key));
         a.classList.toggle("active", on);
         if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
       });
