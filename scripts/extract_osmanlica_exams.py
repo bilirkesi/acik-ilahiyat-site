@@ -254,28 +254,41 @@ def extract_pdf(pdf: Path, notes: dict | None = None) -> list[dict]:
 
 
 ANNOTATIONS = ("unit", "explanation", "stem")
+# Oturum düzeyinde elle yazılan alanlar (ör. `forecast_exam` = sınavın gerçek soruları).
+SESSION_ANNOTATIONS = ("forecast_exam", "key_note")
 
 
 def carry_annotations(new: list[dict], old: list[dict]) -> list[dict]:
-    """Elle yazılmış alanları taşır.
+    """Elle yazılmış alanları ve soruları taşır.
 
     `unit`, `explanation` ve `stem` yalnızca past_exams.json içinde duran oturumlar var
     (final notları past_exams_notes.json'da değil); yeniden çıkarım onları silmesin diye
-    yeni soruda boş kalan alan eski dosyadan gelir.
+    yeni soruda boş kalan alan eski dosyadan gelir. Eski oturumdaki oturum alanları
+    (`forecast_exam`, `key_note`) ve yeni çıkarımın okumadığı sorular (elle eklenenler,
+    başka PDF'ten gelenler) da korunur.
     """
     by_id = {e.get("exam_id"): e for e in old}
     for exam in new:
         prev = by_id.get(exam["exam_id"])
         if not prev:
             continue
+        for k in SESSION_ANNOTATIONS:
+            if not exam.get(k) and prev.get(k):
+                exam[k] = prev[k]
         by_n = {q["n"]: q for q in prev.get("questions", [])}
+        seen = set()
         for q in exam["questions"]:
+            seen.add(q["n"])
             p = by_n.get(q["n"])
             if not p:
                 continue
             for k in ANNOTATIONS:
                 if not q.get(k) and p.get(k):
                     q[k] = p[k]
+        old_only = [by_n[n] for n in sorted(set(by_n) - seen)]
+        if old_only:
+            exam["questions"].extend(old_only)
+            exam["questions"].sort(key=lambda q: q["n"])
     return new
 
 

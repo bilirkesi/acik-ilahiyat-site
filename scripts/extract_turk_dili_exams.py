@@ -411,6 +411,48 @@ def extract_pdf(path: Path) -> list[dict]:
     return sessions
 
 
+ANNOTATIONS = ("unit", "explanation", "stem")
+# Oturum düzeyinde elle yazılan alanlar (ör. `forecast_exam` = sınavın gerçek soruları).
+SESSION_ANNOTATIONS = ("forecast_exam", "key_note")
+
+
+def carry_annotations(new: list[dict], old: list[dict]) -> list[dict]:
+    """Elle yazılmış alanları ve soruları taşır.
+
+    Yeniden çıkarım `unit` gibi elle verilen alanları, oturum alanlarını ve yeni
+    çıkarımın okumadığı soruları (elle eklenenler, başka PDF'ten gelenler) silmesin.
+    """
+    by_id = {e.get("exam_id"): e for e in old}
+    for exam in new:
+        prev = by_id.get(exam["exam_id"])
+        if not prev:
+            continue
+        for k in SESSION_ANNOTATIONS:
+            if not exam.get(k) and prev.get(k):
+                exam[k] = prev[k]
+        by_n = {q["n"]: q for q in prev.get("questions", [])}
+        seen = set()
+        for q in exam["questions"]:
+            seen.add(q["n"])
+            p = by_n.get(q["n"])
+            if not p:
+                continue
+            for k in ANNOTATIONS:
+                if not q.get(k) and p.get(k):
+                    q[k] = p[k]
+        old_only = [by_n[n] for n in sorted(set(by_n) - seen)]
+        if old_only:
+            exam["questions"].extend(old_only)
+            exam["questions"].sort(key=lambda q: q["n"])
+    return new
+
+
+def merge_exams(new: list[dict], old: list[dict]) -> list[dict]:
+    """Yeniden üretilmeyen oturumları korur (PDF klasörü bütün sınavları içermez)."""
+    produced = {e["exam_id"] for e in new}
+    return new + [e for e in old if e.get("exam_id") not in produced]
+
+
 def main() -> int:
     if not ASSETS.exists():
         print("missing", ASSETS)
@@ -426,6 +468,11 @@ def main() -> int:
             if n == 0:
                 continue
             all_sessions.append(s)
+    old = json.loads(OUT.read_text(encoding="utf-8-sig")) if OUT.exists() else []
+    kept = [e["exam_id"] for e in old if e.get("exam_id") not in {x["exam_id"] for x in all_sessions}]
+    if kept:
+        print(f"{len(kept)} oturum bu klasördeki PDF'lerde yok, dosyada korunuyor: " + ", ".join(kept))
+    all_sessions = merge_exams(carry_annotations(all_sessions, old), old)
     # sort newest first
     all_sessions.sort(key=lambda s: str(s.get("year") or ""), reverse=True)
     OUT.parent.mkdir(parents=True, exist_ok=True)

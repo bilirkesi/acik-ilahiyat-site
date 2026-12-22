@@ -195,8 +195,13 @@ def main() -> int:
                     sess["exam"] = kind
                 if exam_year == year and kind_of_exam == kind:
                     sess["forecast_exam"] = args.exam
-                sess["answer_key"] = {str(q["n"]): q.get("correct") for q in qs if q.get("correct")}
                 sess["questions"] = qs
+                # Aynı oturum yeniden içe aktarılırken elle yazılan alanlar (unit, explanation, stem),
+                # oturum alanları (forecast_exam, key_note) ve elle eklenen sorular korunur.
+                prev = next((e for e in sessions if e.get("exam_id") == eid), None)
+                if prev:
+                    mod.carry_annotations([sess], [prev])
+                sess["answer_key"] = {str(q["n"]): q.get("correct") for q in sess["questions"] if q.get("correct")}
                 sessions = [e for e in sessions if e.get("exam_id") != eid]
                 sessions.append(sess)
                 keyed = len(sess["answer_key"])

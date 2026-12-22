@@ -464,3 +464,52 @@ class TestBookUnitPinsAcrossCourses(unittest.TestCase):
             slug="islam-mezhepleri-tarihi",
         )
         self.assertEqual(u, 2)
+
+
+class TestTextExtractorsKeepHandWrittenData(unittest.TestCase):
+    """extract_ataturk_exams.py / extract_turk_dili_exams.py: yeniden çıkarım elle yazılanı silmemeli.
+
+    Bu iki betik eskiden dosyayı baştan yazıyordu; klasördeki 20 soruluk PDF'ler 60 soruluk
+    oturumların kalanını, diğer 21 oturumu ve elle verilen `unit` alanlarını siliyordu.
+    """
+
+    MODULES = ("extract_ataturk_exams", "extract_turk_dili_exams")
+
+    def _load(self, name: str):
+        import importlib.util
+
+        path = Path(__file__).resolve().parent.parent / "scripts" / f"{name}.py"
+        spec = importlib.util.spec_from_file_location(name, path)
+        assert spec and spec.loader
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        return mod
+
+    def test_unparsed_sessions_are_kept(self) -> None:
+        for name in self.MODULES:
+            mod = self._load(name)
+            new = [{"exam_id": "20252026-guz-vize-a", "year": "2025-2026"}]
+            old = [
+                {"exam_id": "20252026-guz-final-a", "year": "2025-2026"},
+                {"exam_id": "20252026-guz-vize-a", "year": "2025-2026", "stale": True},
+            ]
+            merged = mod.merge_exams(new, old)
+            self.assertEqual([e["exam_id"] for e in merged],
+                             ["20252026-guz-vize-a", "20252026-guz-final-a"], name)
+            self.assertNotIn("stale", merged[0])
+
+    def test_annotations_and_missing_questions_survive(self) -> None:
+        for name in self.MODULES:
+            mod = self._load(name)
+            old = [{"exam_id": "e1", "forecast_exam": "2026-guz-vize", "questions": [
+                {"n": 1, "unit": 6, "stem": "elle düzeltilmiş"},
+                {"n": 2, "unit": 4, "stem": "PDF'te yok"},
+            ]}]
+            new = [{"exam_id": "e1", "questions": [{"n": 1, "unit": None, "stem": "yeniden"}]}]
+            out = mod.carry_annotations(new, old)
+            qs = {q["n"]: q for q in out[0]["questions"]}
+            self.assertEqual(out[0]["forecast_exam"], "2026-guz-vize", name)
+            self.assertEqual(qs[1]["unit"], 6, name)
+            self.assertEqual(qs[1]["stem"], "yeniden", name)
+            self.assertIn(2, qs, name)
+            self.assertEqual(qs[2]["unit"], 4, name)
