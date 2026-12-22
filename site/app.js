@@ -1546,6 +1546,8 @@
         <a class="exam-card" href="#/tarih"><span class="exam-badge">Hafıza</span><h3>Tarih Kancası</h3><p>Atatürk İlkeleri olayları karışık gelir, sıraya dizersin. Sonra her tarihi çizgi roman sahnesine ya da kendi kancana bağlarsın.</p></a>
         ${COURSES.some((c) => (c.cizgi || []).length) ? `<a class="exam-card" href="#/tur"><span class="exam-badge">Hafıza</span><h3>Hafıza Evi Turu</h3><p>Çizgi romanın odalarını yazısız gez. Her durakta ne olduğunu hatırla, panel sonra açılsın.</p></a>` : ""}
         <a class="exam-card" href="#/silinen"><span class="exam-badge">Hafıza</span><h3>Silinen Sayfa</h3><p>Bölüm özeti her okuyuşta biraz daha silinir. Beşinci turda yalnız başlıklar kalır, metni sen yazarsın.</p></a>
+        <a class="exam-card" href="#/anlat"><span class="exam-badge">Hafıza</span><h3>Nuri Hoca'ya Anlat</h3><p>Bölümü kendi cümlelerinle anlat, hangi anahtar kavramları atladığını gör.</p></a>
+        <a class="exam-card" href="#/ezan"><span class="exam-badge">Alışkanlık</span><h3>Ezan Arası 5 Soru</h3><p>Her vakit namazından sonra 5 soru: tekrarı gelenler, yanlışların, sonra yeniler.</p></a>
         <a class="exam-card" href="#/once"><span class="exam-badge">Okumadan önce</span><h3>Önce Yanıl</h3><p>Bölümü okumadan üç soruya tahmin ver. Yanlış tahmin bile okurken dikkatini toplar; cevaplar bölümün sonunda.</p></a>
         ${rootCourse() ? `<a class="exam-card" href="#/kok"><span class="exam-badge">Osmanlıca</span><h3>Kök Ailesi</h3><p>Bir kökten türeyen kelimelerin kalıbını bul: k-t-b'den kâtib, mektûb, mekteb.</p></a>` : ""}
         <a class="exam-card" href="#/karisik?mod=deneme"><span class="exam-badge">AÖF formatı</span><h3>Deneme sınavı</h3><p>Seçtiğin derslerden 20 soru, 30 dakika. Sonunda net ve puan; 4 yanlış 1 doğruyu götürür.</p></a>
@@ -2391,7 +2393,7 @@
         ${marksDeskHtml()}
         ${backupReminderHtml()}
       </div>
-      <div class="btn-row desk-links"><a class="btn ghost" href="#/karisik">Karışık test</a><a class="btn ghost" href="#/deneme">Deneme vizesi</a><a class="btn ghost" href="#/karisik?mod=deneme">Deneme sınavı</a>${goldenCourses().length ? `<a class="btn ghost" href="#/altin">Altın Sınav</a>` : ""}<a class="btn ghost" href="#/terazi">Eminlik Terazisi</a><a class="btn ghost" href="#/ters">Ters Sınav</a><a class="btn ghost" href="#/analiz">Gelişim analizi</a><a class="btn ghost" href="#/zayif">Zayıf kavramlar</a><a class="btn ghost" href="#/sikcikan">Sık çıkan konular</a><a class="btn ghost" href="#/puan">Not hesaplayıcı</a><a class="btn ghost" href="#/oyunlar">Bulmaca ve kelime oyunları</a>${harfCourse() ? `<a class="btn ghost" href="#/harfler">Osmanlıca harf atölyesi</a>` : ""}</div>
+      <div class="btn-row desk-links"><a class="btn ghost" href="#/ezan">Ezan Arası (${ezanDay(todayKey()).filter(Boolean).length}/${EZAN.length})</a><a class="btn ghost" href="#/karisik">Karışık test</a><a class="btn ghost" href="#/deneme">Deneme vizesi</a><a class="btn ghost" href="#/karisik?mod=deneme">Deneme sınavı</a>${goldenCourses().length ? `<a class="btn ghost" href="#/altin">Altın Sınav</a>` : ""}<a class="btn ghost" href="#/terazi">Eminlik Terazisi</a><a class="btn ghost" href="#/ters">Ters Sınav</a><a class="btn ghost" href="#/analiz">Gelişim analizi</a><a class="btn ghost" href="#/zayif">Zayıf kavramlar</a><a class="btn ghost" href="#/sikcikan">Sık çıkan konular</a><a class="btn ghost" href="#/puan">Not hesaplayıcı</a><a class="btn ghost" href="#/oyunlar">Bulmaca ve kelime oyunları</a>${harfCourse() ? `<a class="btn ghost" href="#/harfler">Osmanlıca harf atölyesi</a>` : ""}</div>
       ${resumeVideoHtml()}
       <h2>Bu hafta</h2>
       <div class="week-grid">
@@ -2989,7 +2991,7 @@
         box.classList.add(ok ? "hit" : "miss");
         tally.done++;
         if (ok) tally.ok++;
-        if (mode === "hatalar") {
+        if (mode === "hatalar" || mode === "ezan") {
           recordAnswer(id, ok, ok ? 3 : 1, "exam");
           if (!ok) tally.again++;
           // Tek soru (Soruyu sor): sonuç ekranı yerine doğrudan hata listesine dön.
@@ -3082,11 +3084,12 @@
 
     function finish() {
       setKeys(null);
+      root.dispatchEvent(new Event("session-done"));
       const mins = Math.max(1, Math.round((Date.now() - t0) / 60000));
       const tomorrow = Object.values(study.cards).filter((c) => c.due < addDays(dayStart(Date.now()), 2)).length;
       const left = openMistakes().filter(([id]) => inScope(id)).length;
       root.innerHTML = `<div class="result pass game-result">
-        <p class="eyebrow">${mode === "tekrar" ? "Tekrar oturumu bitti" : mode === "kavram" ? "Kavram turu bitti" : "Hata turu bitti"}</p>
+        <p class="eyebrow">${mode === "tekrar" ? "Tekrar oturumu bitti" : mode === "ezan" ? `${EZAN[+root.dataset.vakit]} vakti tamam` : mode === "kavram" ? "Kavram turu bitti" : "Hata turu bitti"}</p>
         <h2>${tally.done} soru · ${tally.ok} doğru · ${tally.done ? pct(tally.ok / tally.done) : "0%"}</h2>
         <ul class="game-stats">
           <li><b>${mins} dk</b> süre</li>
@@ -10226,7 +10229,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
 
   function gameStripHtml(c, n) {
     if (gamePool(c, n).length < 3) return "";
-    return `<div class="g-strip" data-noprint><span>Bu ünitenin kavramlarıyla oyna:</span>${Object.keys(GAME_KINDS).map((k) => `<a class="btn ghost sm-mini" href="#/oyunlar/${c.slug}/${n}/${k}">${GAME_KINDS[k].name}</a>`).join("")}<a class="btn ghost sm-mini" href="#/silinen?ders=${c.slug}&unite=${n}">Silinen Sayfa</a>${c.kokler && c.kokler.kaliplar.some((k) => k.bolum === n) ? `<a class="btn ghost sm-mini" href="#/kok">Kök Ailesi</a>` : ""}</div>`;
+    return `<div class="g-strip" data-noprint><span>Bu ünitenin kavramlarıyla oyna:</span>${Object.keys(GAME_KINDS).map((k) => `<a class="btn ghost sm-mini" href="#/oyunlar/${c.slug}/${n}/${k}">${GAME_KINDS[k].name}</a>`).join("")}<a class="btn ghost sm-mini" href="#/silinen?ders=${c.slug}&unite=${n}">Silinen Sayfa</a><a class="btn ghost sm-mini" href="#/anlat?ders=${c.slug}&unite=${n}">Nuri Hoca'ya Anlat</a>${c.kokler && c.kokler.kaliplar.some((k) => k.bolum === n) ? `<a class="btn ghost sm-mini" href="#/kok">Kök Ailesi</a>` : ""}</div>`;
   }
 
   function gameShell(c, u, kind, body) {
@@ -11377,6 +11380,142 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     if (!picks) return "";
     return `<details class="q" data-noprint><summary>Önce Yanıl tahminlerinin cevaplarını aç</summary><ul class="rev-missed">${qs.map((q, i) => `<li><p>${txt(q.q)}</p><p><b>${txt(q.options[q.answer])}</b> <span class="muted">${picks[i] === q.answer ? "(tahminin doğruydu)" : `(tahminin: ${txt(q.options[picks[i]])})`}</span></p><p class="small">${txt(q.why || "")}</p></li>`).join("")}</ul></details>`;
   }
+
+  // ---- #/anlat (Nuri Hoca'ya Anlat): konuyu kendi cümlenle yaz, eksik kavramları gör ---------
+  // Kavramlar bölüm panelinin `concepts` listesidir. Yalnız kavramın adı aranır; anlatılanın doğruluğu
+  // ölçülmez ve sayfa bunu söyler. Yazılan metin saklanmaz, hiçbir yere gönderilmez.
+  const TELL_MIN = 4;
+  // "Tef'îl" ile "tefil" aynı sayılır; "-i", "-yı" tamlama ekleri kavramın parçası değildir.
+  const tellWords = (s) => tokenize(String(s).replace(/['’‘`]/g, "").replace(/-y?[ıiuüIİUÜ](?=[\s)]|$)/g, " "));
+  // Kısa kelimede yalnız kendisi ya da çekim eki kabul edilir: "nas" kavramı "nasıl" ile sayılmaz.
+  const TELL_SUFFIX = /^(([yns]?[aeiou](n|m|ni|na|ne|nda|nde|ndan|nden)?)|(l[ae]r.*)|([dt][ae]n?))$/;
+  function tellHit(word, said) {
+    if (word.length > 3) { const stem = word.slice(0, 5); return said.some((w) => w.startsWith(stem)); }
+    return said.some((w) => w === word || (word.length === 3 && w.startsWith(word) && TELL_SUFFIX.test(w.slice(3))));
+  }
+  // [{ t, d, ways: [[kelime]] }]: ways, kavramı saydıran adlardır. "Şedde (…)" gibi ayraç içi ikinci ad da
+  // sayılır; aynı ad iki kavramda geçiyorsa ("Dil (Ergin)", "Dil (Bangoğlu)") ayraç içi de aranır.
+  function tellTerms(slug, n) {
+    const list = ((((INTERACTIVE()[slug] || {}).chapters || {})[n] || {}).concepts || []).filter((k) => k.term && k.def).map((k) => {
+      const m = /^(.*?)\s*\((.*)\)\s*$/.exec(k.term) || [0, k.term.replace(/\([^)]*\)/g, " "), ""];
+      return { t: k.term, d: k.def, main: tellWords(m[1]), par: /^\s*-/.test(m[2]) ? [] : tellWords(m[2]) };
+    });
+    const count = (key, x) => list.filter((y) => y[key].join(" ") === x[key].join(" ")).length;
+    return list.map((x) => ({ t: x.t, d: x.d, ways: x.par.length && count("main", x) > 1 ? [x.main.concat(x.par)]
+      : x.par.length && count("par", x) === 1 && x.par.join("").length > 3 ? [x.main, x.par] : [x.main] })).filter((x) => x.ways[0].length);
+  }
+  function tellCheck(terms, text) {
+    const said = tellWords(text);
+    return terms.map((x) => ({ ...x, hit: x.ways.some((w) => w.every((k) => tellHit(k, said))) }));
+  }
+  const tellChapters = (c) => c.chapters.map((ch, i) => i + 1).filter((n) => tellTerms(c.slug, n).length >= TELL_MIN);
+  function tellPick(query) {
+    const list = COURSES.filter((c) => tellChapters(c).length);
+    const c = list.find((x) => x.slug === query.ders) || list[0], ns = c ? tellChapters(c) : [];
+    return { list, c, ns, n: ns.includes(+query.unite) ? +query.unite : ns[0] };
+  }
+  function viewTell(query) {
+    const { list, c, ns, n } = tellPick(query);
+    const head = `<p class="crumbs"><a href="#/sinavlar">Sınavlar</a> / Nuri Hoca'ya Anlat</p><p class="eyebrow">Hafıza</p><h1>Nuri Hoca'ya Anlat</h1>`;
+    if (!c) return `${head}<p class="muted">Bölüm kavramları yüklenemedi. İnternete bağlanınca sayfayı yenile.</p>`;
+    return `${head}<p class="lead muted">Bölümü kitaba bakmadan, kendi cümlelerinle anlat. Anlatabildiğin şeyi öğrenmişsindir; eksik kalan kavramları hoca sana söyler.</p>
+      <div class="chip-row filter-row">${list.map((x) => chipLink(`#/anlat?ders=${x.slug}`, x === c, esc(x.subject))).join("")}</div>
+      <div class="chip-row filter-row">${ns.map((k) => chipLink(`#/anlat?ders=${c.slug}&unite=${k}`, k === n, `${k}. bölüm`)).join("")}</div>
+      <h2>${esc(c.chapters[n - 1].title)}</h2>
+      <div id="anlat-root"></div>`;
+  }
+  function bindTell(query) {
+    const root = document.getElementById("anlat-root");
+    if (!root) return;
+    const { c, n } = tellPick(query), terms = tellTerms(c.slug, n);
+    let counted = false;
+    const write = (text) => {
+      sessionBegin(); // yeni sürüm gelirse sayfa yazının ortasında yenilenmesin
+      root.innerHTML = `<div class="q"><label class="rev-k" for="anlat-in">Nuri Hoca: “Bana bu bölümü anlat bakalım.”</label>
+        <textarea class="tl-in" id="anlat-in" rows="9" maxlength="5000" placeholder="Bu bölümde…"></textarea>
+        <p class="hf-fb" role="status"></p>
+        <p class="muted small">Bölümde ${terms.length} anahtar kavram var. Yazdığın metin bu sayfadan çıkmaz ve saklanmaz.</p>
+        <div class="btn-row"><button class="btn" type="button" id="anlat-ok">Anlattım, bak hocam</button></div></div>`;
+      const box = root.querySelector("#anlat-in");
+      box.value = text;
+      if (text) box.focus();
+      root.querySelector("#anlat-ok").onclick = () => {
+        if (box.value.trim()) return show(box.value);
+        root.querySelector(".hf-fb").textContent = "Önce birkaç cümle yaz; hatırladığın kadarı yeter.";
+        box.focus();
+      };
+    };
+    const show = (text) => {
+      sessionEnd();
+      if (!counted) { counted = true; countGame(); }
+      const res = tellCheck(terms, text), hit = res.filter((x) => x.hit), miss = res.filter((x) => !x.hit);
+      root.innerHTML = `<div class="result pass game-result" id="anlat-at" tabindex="-1"><p class="eyebrow">Nuri Hoca dinledi</p><h2>${hit.length}/${res.length} kavramı andın</h2>
+          <div class="btn-row">${miss.length ? `<button class="btn ghost on-dark" type="button" id="anlat-more">Anlatmaya devam et</button>` : ""}<button class="btn ghost on-dark" type="button" id="anlat-new">Baştan anlat</button><a class="btn ghost on-dark" href="#/course/${c.slug}/chapter/${n}">Bölümü aç</a></div></div>
+        <p class="muted small">Site yalnız kavramın adını arar; doğru anlatıp anlatmadığını ölçemez. Onu aşağıdaki tanımlarla kendin karşılaştır.</p>
+        ${miss.length ? `<h3>“Şunları duymadım”</h3><p class="muted small">Önce ne olduğunu kendin söyle, sonra aç.</p>${miss.map(tellItem).join("")}` : `<p><b>Nuri Hoca:</b> “Aferin, hepsini andın.”</p>`}
+        ${hit.length ? `<h3>Andıkların</h3>${hit.map(tellItem).join("")}` : ""}
+        <h3>Senin anlatımın</h3><p class="hook anlat-text">${txtPlain(text.trim())}</p>`;
+      const more = root.querySelector("#anlat-more");
+      if (more) more.onclick = () => write(text);
+      root.querySelector("#anlat-new").onclick = () => { write(""); root.querySelector("#anlat-in").focus(); };
+      root.querySelector("#anlat-at").focus({ preventScroll: true });
+      root.scrollIntoView({ block: "start" });
+    };
+    write("");
+  }
+  const tellItem = (x) => `<details class="kok-fam"><summary><b>${txtPlain(x.t)}</b></summary><p>${txt(x.d)}</p></details>`;
+
+  // ---- #/ezan (Ezan Arası 5 Soru): günün beş vaktine bağlı kısa tekrar -------------------------
+  // Site vakit hesaplamaz ve konum istemez: hangi vaktin arasında olduğunu öğrenci seçer.
+  // Biten vakit günün kaydına ez0..ez4 = 1 yazılır; yedek birleşince iki cihazın vakitleri toplanır.
+  const EZAN = ["Sabah", "Öğle", "İkindi", "Akşam", "Yatsı"], EZAN_N = 5;
+  const ezanDay = (key) => EZAN.map((v, i) => !!(study.days[key] || {})["ez" + i]);
+  // Sıra: vadesi gelen kartlar, açık hatalar, plan kapsamındaki yeni sorular, sonra kalanlar. Bugün cevaplanan
+  // soru en sona kalır: yanlış yapılan kart hemen vadeye girer, yoksa her vakitte aynı beş soru dönerdi.
+  function ezanPick() {
+    const plan = activePlan(), slugs = new Set(studyCourses()), all = new Map([...questionBank()].filter(([, x]) => slugs.has(x.slug)));
+    const scope = plan ? new Map([...all].filter(([id, x]) => inPlanScope(plan, x, id))) : all;
+    const ids = (list) => list.filter(([id]) => all.has(id)).map(([id]) => id);
+    const today = new Set(study.log.filter(([t]) => t >= dayStart(Date.now())).map(([, id]) => id));
+    const list = [...new Set([...ids(dueCards().sort(dueOrder)), ...ids(openMistakes()), ...freshCandidates(EZAN_N, scope), ...freshCandidates(EZAN_N, all), ...shuffle([...all.keys()])])];
+    return list.filter((id) => !today.has(id)).concat(list.filter((id) => today.has(id))).slice(0, EZAN_N);
+  }
+  function ezanRowHtml() {
+    const done = ezanDay(todayKey()), n = done.filter(Boolean).length;
+    const week = Array.from({ length: 7 }, (_, i) => ezanDay(dayKey(addDays(Date.now(), -i))).filter(Boolean).length);
+    return `<div class="btn-row">${EZAN.map((v, i) => `<button class="btn${done[i] ? " ghost" : ""}" type="button" data-ezan="${i}">${done[i] ? "✓ " : ""}${v}${done[i] ? `<span class="sr-only"> tamamlandı</span>` : ""}</button>`).join("")}</div>
+      <p class="muted small">Bugün ${n}/${EZAN.length} vakit${n === EZAN.length ? ". Beş vaktin beşi de tamam!" : ""} · Son 7 günde ${week.reduce((a, b) => a + b, 0)}/${7 * EZAN.length}</p>`;
+  }
+  function viewEzan() {
+    const head = `<p class="crumbs"><a href="#/calisma">Çalışma</a> / Ezan Arası</p><p class="eyebrow">Alışkanlık</p><h1>Ezan Arası 5 Soru</h1>`;
+    if (!questionBank().size) return `${head}<p class="muted">Soru arşivi yüklenemedi. İnternete bağlanınca sayfayı yenile.</p>`;
+    return `${head}<p class="lead muted">Her vakit namazından sonra yalnız 5 soru. Zaten var olan bir alışkanlığa bağlanan tekrar unutulmaz; gün sonunda 25 soru eder.</p>
+      <div id="ezan-row">${ezanRowHtml()}</div>
+      <p class="muted small">Vaktini seç, sorular başlasın. Site ezan saatini hesaplamaz ve konumunu istemez. Önce tekrarı gelenler, sonra yanlışların, sonra yeni sorular gelir.</p>
+      <div id="session" data-mode="ezan" data-course="" hidden></div>`;
+  }
+  function bindEzan() {
+    const row = document.getElementById("ezan-row"), s = document.getElementById("session");
+    if (!row || !s) return;
+    const paint = () => {
+      row.innerHTML = ezanRowHtml();
+      row.querySelectorAll("[data-ezan]").forEach((b) => (b.onclick = () => {
+        s.dataset.vakit = b.dataset.ezan;
+        s.dataset.ids = ezanPick().join(",");
+        s.hidden = false;
+        row.hidden = true; // oturum bitmeden başka vakit başlatılmaz
+        runSession(s);
+        s.scrollIntoView({ block: "start" });
+      }));
+    };
+    s.addEventListener("session-done", () => {
+      dayRec(todayKey())["ez" + s.dataset.vakit] = 1;
+      saveStudy();
+      paint();
+      row.hidden = false;
+    });
+    paint();
+  }
   // ---- yönlendirici ---------------------------------------------------------------
   function parseLoc() {
     // "##/..." biçimindeki eski kalıcı linkler de açılsın diye baştaki tüm # işaretleri atılır.
@@ -11419,11 +11558,12 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     else if (parts[0] === "tur") need.add("cizgi");
     else if (parts[0] === "silinen") need.add("interactive");
     else if (parts[0] === "once") need.add("interactive");
+    else if (parts[0] === "anlat") need.add("interactive");
     else if (parts[0] === "harfler") { if (query.mod === "sozluk" && okCourse()) need.add("okuma"); }
     else if (parts[0] === "okuma") need.add("okuma");
     else if (parts[0] === "oyunlar") { need.add("interactive"); if (parts[1]) needExamData(); }
     else if (parts[0] === "transcript" || parts[0] === "certificate" || parts[0] === "calisma") { /* data.js yeterli */ }
-    else if (["tekrar", "hatalar", "karisik", "analiz", "plan", "puan", "meydan", "deneme", "karne", "altin", "madalya", "terazi", "ters", "otopsi", "ikizler"].includes(parts[0])) {
+    else if (["tekrar", "hatalar", "karisik", "analiz", "plan", "puan", "meydan", "deneme", "karne", "altin", "madalya", "terazi", "ters", "otopsi", "ikizler", "ezan"].includes(parts[0])) {
       needExamData();
       // Hatalarım her hatayı ilgili çizgi roman paneline bağlar (czPanelFor).
       // Şerit soruları da soru bankasında: tekrar ve hata listesi cizgi paketini ister.
@@ -11480,8 +11620,10 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     else if (parts[0] === "tarih") { html = viewTimeline(query); bind = bindTimeline; }
     else if (parts[0] === "tur") { html = viewTour(query); bind = () => bindTour(query); }
     else if (parts[0] === "silinen") { html = viewErase(query); bind = () => bindErase(query); }
-      else if (parts[0] === "once") { html = viewPre(query); bind = () => bindPre(query); }
-      else if (parts[0] === "kok") { html = viewRoots(); bind = bindRoots; }
+    else if (parts[0] === "once") { html = viewPre(query); bind = () => bindPre(query); }
+    else if (parts[0] === "kok") { html = viewRoots(); bind = bindRoots; }
+    else if (parts[0] === "anlat") { html = viewTell(query); bind = () => bindTell(query); }
+    else if (parts[0] === "ezan") { html = viewEzan(); bind = bindEzan; }
     else if (parts[0] === "meydan") { html = viewChallenge(query); bind = bindChallenge; }
     else if (parts[0] === "eklenti") html = viewExtension();
     else if (parts[0] === "kaynaklar") html = viewSources();
@@ -11544,7 +11686,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       document.querySelectorAll(".nav a").forEach((a) => {
         const href = a.getAttribute("href");
         const key = parts[0] || "";
-        const on = href === "#/" + key || (href === "#/calisma" && ["tekrar", "hatalar", "analiz", "plan", "kavram", "notlarim", "harfler"].includes(key)) || (href === "#/sinavlar" && ["karisik", "sikcikan", "puan", "meydan", "deneme", "karne", "altin", "madalya", "terazi", "ters", "otopsi", "ikizler", "tarih", "tur", "silinen", "once", "kok"].includes(key));
+        const on = href === "#/" + key || (href === "#/calisma" && ["tekrar", "hatalar", "analiz", "plan", "kavram", "notlarim", "harfler", "ezan"].includes(key)) || (href === "#/sinavlar" && ["karisik", "sikcikan", "puan", "meydan", "deneme", "karne", "altin", "madalya", "terazi", "ters", "otopsi", "ikizler", "tarih", "tur", "silinen", "once", "kok", "anlat"].includes(key));
         a.classList.toggle("active", on);
         if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
       });

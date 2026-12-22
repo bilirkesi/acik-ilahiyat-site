@@ -1,6 +1,7 @@
 """Altın Sınav (#/altin), rozetler (#/madalya), Eminlik Terazisi (#/terazi), Ters Sınav (#/ters),
 Şık Otopsisi (#/otopsi), İkizler Ringi (#/ikizler), kendi kancan, Tarih Kancası (#/tarih),
-Hafıza Evi Turu (#/tur), Silinen Sayfa (#/silinen), Kök Ailesi (#/kok) ve Önce Yanıl (#/once) kuralları.
+Hafıza Evi Turu (#/tur), Silinen Sayfa (#/silinen), Kök Ailesi (#/kok), Önce Yanıl (#/once),
+Nuri Hoca'ya Anlat (#/anlat) ve Ezan Arası (#/ezan) kuralları.
 
 Altın Sınav'ın seçim kuralı test_exam_forecast.py'dedir; burada yayımlanan liste ve tarayıcı tarafı sınanır.
 """
@@ -394,7 +395,77 @@ class TestPreGuess(unittest.TestCase):
         self.assertEqual(dict(n), {"turk-dili-1": 8, "ataturk-ilkeleri-1": 8, "osmanlica-1": 8, "islam-mezhepleri-tarihi": 6})
 
 
+class TestTellTheTeacher(unittest.TestCase):
+    def tell(self, body: str):
+        return run_node("\n".join([
+            "globalThis.window = {};", (ROOT / "site" / "interactive.js").read_text(encoding="utf-8"),
+            "const INTERACTIVE = () => window.INTERACTIVE;",
+            re.search(r"^  const CG_FOLD = .*?;$", APP, re.M).group(0),
+            re.search(r"^  const fold = .*$", APP, re.M).group(0), re.search(r"^  const tokenize = .*$", APP, re.M).group(0),
+            block("  const TELL_MIN = ", "  const tellChapters = "),
+            f"process.stdout.write(JSON.stringify((() => {{ {body} }})()));"]))
+
+    def test_every_concept_is_found_by_its_own_name_and_not_in_an_empty_text(self) -> None:
+        rows = self.tell("""const out = []; for (const [s, c] of Object.entries(window.INTERACTIVE)) for (const n of Object.keys(c.chapters)) {
+            const t = tellTerms(s, n); out.push([s, n, t.length, t.filter((x) => !tellCheck([x], x.t)[0].hit).map((x) => x.t), tellCheck(t, "Bu bölümde nasıl bir konu onlar için anlatıldı").filter((x) => x.hit).map((x) => x.t)]); }
+            return out;""")
+        self.assertEqual(len(rows), 34)
+        for slug, n, size, lost, false in rows:
+            self.assertGreaterEqual(size, 4, (slug, n))
+            self.assertEqual((lost, false), ([], []), (slug, n))
+
+    def test_suffixes_apostrophes_and_second_names_count(self) -> None:
+        hits = self.tell("""const hit = (s, n, text) => tellCheck(tellTerms(s, n), text).filter((x) => x.hit).map((x) => x.t);
+            return [hit("islam-mezhepleri-tarihi", 1, "Bunun nasıl olduğu belli."), hit("islam-mezhepleri-tarihi", 1, "Açık nassa dayanır, içtihadın yeri yok."),
+                hit("turk-dili-1", 1, "Dil bir araçtır."), hit("turk-dili-1", 1, "Ergin'e göre dil canlıdır."),
+                hit("osmanlica-1", 1, "fetha ve şeddeyi yazdım"), hit("osmanlica-1", 8, "tefil babı geçişli yapar"), hit("ataturk-ilkeleri-1", 5, "Kuvayı Milliye dağıldı.")];""")
+        self.assertEqual(hits[0], [])
+        self.assertIn("Nas", hits[1])
+        self.assertEqual(hits[2:4], [[], ["Dil (Ergin)"]])
+        self.assertEqual(hits[4], ["Üstün (Fetha)", "Şedde"])
+        self.assertEqual(hits[5], ["Tef'îl Bâbı"])
+        self.assertEqual(hits[6], ["Kuva-yı Milliye"])
+
+    def test_text_is_neither_saved_nor_graded(self) -> None:
+        code = block("  const TELL_MIN = ", "  const EZAN = ")
+        for word in ("saveStudy", "recordAnswer", "localStorage", "fetch("):
+            self.assertNotIn(word, code)
+        self.assertIn("doğru anlatıp anlatmadığını ölçemez", code)
+
+
+class TestPrayerBreak(unittest.TestCase):
+    def test_pick_order_and_course_filter(self) -> None:
+        js = "\n".join([
+            "const dayStart = () => 100; const study = { log: LOG }; const shuffle = (a) => a, dueOrder = (a, b) => a[1].due - b[1].due, activePlan = () => null, inPlanScope = () => true;",
+            "const bank = new Map(['a1','a2','a3','a4','a5','a6','a7','b1'].map((id) => [id, { slug: id[0], unit: 1 }])); const questionBank = () => bank, studyCourses = () => ['a'];",
+            "let due = [['a3', { due: 2 }], ['b1', { due: 0 }], ['a2', { due: 1 }], ['silinmis', { due: 0 }]]; const dueCards = () => due, openMistakes = () => [['a2', {}], ['a5', {}]];",
+            "const freshCandidates = (n, m) => [...m.keys()].filter((id) => id === 'a1' || id === 'a4' || id === 'a6').slice(0, n);",
+            block("  const EZAN = ", "  const ezanDay = "), block("  function ezanPick(", "  function ezanRowHtml("),
+            "process.stdout.write(JSON.stringify(ezanPick()));"])
+        self.assertEqual(run_node(js.replace("LOG", "[[50, 'a2', 0]]")), ["a2", "a3", "a5", "a1", "a4"])
+        # Bugün yanlış yapılan soru bir sonraki vakitte aynı beşli olarak dönmez.
+        self.assertEqual(run_node(js.replace("LOG", "[[150, 'a2', 0], [160, 'a3', 0]]")), ["a5", "a1", "a4", "a6", "a7"])
+
+    def test_done_prayers_from_two_devices_add_up(self) -> None:
+        js = block("  function mergeRecord(", "  // Tekrar geçmişi:") + "process.stdout.write(JSON.stringify(mergeRecord({ n: 5, ez0: 1 }, { n: 10, ez0: 1, ez3: 1 })));"
+        self.assertEqual(run_node(js), {"n": 10, "ez0": 1, "ez3": 1})
+
+    def test_a_break_counts_only_when_the_session_ends(self) -> None:
+        self.assertIn('root.dispatchEvent(new Event("session-done"))', block("    function finish() {\n      setKeys(null);", "const mins"))
+        self.assertIn('s.addEventListener("session-done"', block("  function bindEzan(", "  // ---- yönlendirici"))
+        self.assertNotIn("geolocation", APP)
+
+
 class TestRoutes(unittest.TestCase):
+    def test_tell_and_prayer_break_pages_are_wired(self) -> None:
+        nav = next(x for x in APP.splitlines() if 'href === "#/sinavlar" &&' in x)
+        self.assertIn('"harfler", "ezan"]', nav)
+        self.assertIn('"kok", "anlat"]', nav)
+        self.assertIn('"ikizler", "ezan"].includes(parts[0])', APP)
+        self.assertIn('parts[0] === "anlat") need.add("interactive");', APP)
+        self.assertIn('parts[0] === "anlat") { html = viewTell(query); bind = () => bindTell(query); }', APP)
+        self.assertIn('parts[0] === "ezan") { html = viewEzan(); bind = bindEzan; }', APP)
+
     def test_root_and_pre_guess_pages_are_wired(self) -> None:
         nav = next(x for x in APP.splitlines() if 'href === "#/sinavlar" &&' in x)
         self.assertIn('"once", "kok"', nav)

@@ -510,7 +510,7 @@
         box.classList.add(ok ? "hit" : "miss");
         tally.done++;
         if (ok) tally.ok++;
-        if (mode === "hatalar") {
+        if (mode === "hatalar" || mode === "ezan") {
           recordAnswer(id, ok, ok ? 3 : 1, "exam");
           if (!ok) tally.again++;
           // Tek soru (Soruyu sor): sonuç ekranı yerine doğrudan hata listesine dön.
@@ -603,11 +603,12 @@
 
     function finish() {
       setKeys(null);
+      root.dispatchEvent(new Event("session-done"));
       const mins = Math.max(1, Math.round((Date.now() - t0) / 60000));
       const tomorrow = Object.values(study.cards).filter((c) => c.due < addDays(dayStart(Date.now()), 2)).length;
       const left = openMistakes().filter(([id]) => inScope(id)).length;
       root.innerHTML = `<div class="result pass game-result">
-        <p class="eyebrow">${mode === "tekrar" ? "Tekrar oturumu bitti" : mode === "kavram" ? "Kavram turu bitti" : "Hata turu bitti"}</p>
+        <p class="eyebrow">${mode === "tekrar" ? "Tekrar oturumu bitti" : mode === "ezan" ? `${EZAN[+root.dataset.vakit]} vakti tamam` : mode === "kavram" ? "Kavram turu bitti" : "Hata turu bitti"}</p>
         <h2>${tally.done} soru · ${tally.ok} doğru · ${tally.done ? pct(tally.ok / tally.done) : "0%"}</h2>
         <ul class="game-stats">
           <li><b>${mins} dk</b> süre</li>
