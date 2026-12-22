@@ -272,6 +272,35 @@ class TestCizgiBundle(unittest.TestCase):
             self.assertEqual(seritler[0]["video"], "assets/x/cizgi-video/u2-s1.mp4")
             self.assertNotIn("video", seritler[1])
 
+    def test_write_cizgi_adds_the_panel_clip_when_the_mp4_exists(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "data" / "x").mkdir(parents=True)
+            (root / "data" / "x" / "cizgi.json").write_text(
+                '{"uniteler": [{"unite": 2, "seritler": [{"id": 1, "paneller": [{}, {}]}]}]}', encoding="utf-8")
+            video = root / "site" / "assets" / "x" / "cizgi-video"
+            video.mkdir(parents=True)
+            (video / "u2-s1-p2.mp4").write_bytes(b"\x00")
+            build_mod.write_cizgi(root, root / "site", ["x"])
+            js = (root / "site" / "cizgi.js").read_text(encoding="utf-8")
+            serit = json.loads(js.split("=", 1)[1].strip().rstrip(";"))["x"]["uniteler"][0]["seritler"][0]
+            self.assertEqual(serit["paneller"], [{}, {"klip": "assets/x/cizgi-video/u2-s1-p2.mp4"}])
+            self.assertNotIn("video", serit)
+
+    def test_panel_clip_plays_muted_and_only_on_tap(self) -> None:
+        body = APP[APP.index('querySelectorAll("[data-cz-klip]")'):]
+        body = body[:body.index("const allBtn")]
+        self.assertIn("b.onclick", body)
+        self.assertIn("v.muted = true", body)
+        self.assertNotIn("autoplay", body)
+
+    def test_every_panel_clip_belongs_to_a_panel(self) -> None:
+        for f in (ROOT / "site" / "assets").glob("*/cizgi-video/u*-s*-p*.mp4"):
+            slug = f.parent.parent.name
+            d = json.loads((ROOT / "data" / slug / "cizgi.json").read_text(encoding="utf-8"))
+            names = {Path(p["gorsel"]).stem for u in d["uniteler"] for s in u["seritler"] for p in s["paneller"]}
+            self.assertIn(f.stem, names)
+
     def test_write_cizgi_writes_captions_for_each_video(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

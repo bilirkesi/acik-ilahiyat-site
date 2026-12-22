@@ -35,7 +35,7 @@ One module per contract; the test names and docstrings carry the details.
 - `test_brand.py` — brand name, stable `storageKey`, shared emblem geometry, notes don't address the reader as a student.
 - `test_book_checks.py` — `data/<slug>/book_checks.json` shape and its embedding in `data.js`.
 - `test_okuma.py` — `data/osmanlica-1/okuma.json` shape and the `okuma.js` bundle.
-- `test_cizgi.py` — `cizgi.json` schema, book pages, textless WebP panels, audio windows, the question→panel page-intersection lookup (app.js `pageSet` compared with `content_check.cz_pages` in node; a stale `?p=` link falls back to the strip's first panel), `cizgi.js` bundle, the hareke game (`TestHarekeGame`: vowel gate, words in the comic, round and same-spelling pairs in node), `scripts/cizgi_video.py` helpers (Pillow-free stub).
+- `test_cizgi.py` — `cizgi.json` schema, book pages, textless WebP panels, audio windows, the question→panel page-intersection lookup (app.js `pageSet` compared with `content_check.cz_pages` in node; a stale `?p=` link falls back to the strip's first panel), `cizgi.js` bundle, panel clips (added only when the MP4 exists, muted, on tap), the hareke game (`TestHarekeGame`: vowel gate, words in the comic, round and same-spelling pairs in node), `scripts/cizgi_video.py` helpers (Pillow-free stub).
 - `test_chat.py` — chat corpus generation/parse, export, OKF page, and the `#/soru` retrieval thresholds read from `app.js`.
 - `test_reports.py` — `scripts/unit_report.py --strict` (cancelled questions are information, conflicts and unitless questions fail, the repo passes) and `scripts/content_coverage.py` gaps.
 - `test_check_chat_corpus.py` — `scripts/check_chat_corpus.py` errors and warnings, abbreviation-safe sentence count; repo corpora stay error-free.

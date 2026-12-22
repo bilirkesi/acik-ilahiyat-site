@@ -1645,6 +1645,10 @@ p, li, dd, blockquote, figcaption { text-wrap: pretty; }
 }
 .cz-panel { margin: 0; display: flex; flex-direction: column; background: var(--surface); border: 2px solid var(--ink); border-radius: 6px; overflow: hidden; }
 .cz-panel img { display: block; width: 100%; height: auto; aspect-ratio: 768 / 1029; object-fit: cover; background: var(--surface-3); order: 2; }
+.cz-klip { order: 2; position: relative; }
+.cz-klip video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.cz-klip .btn { position: absolute; right: .6rem; bottom: .6rem; }
+@media print { .cz-klip video, .cz-klip .btn { display: none; } }
 .cz-bals { order: 1; display: flex; flex-direction: column; gap: .5rem; padding: .75rem .75rem 1rem; background: var(--surface-2); }
 .cz-bal { position: relative; margin: 0; padding: .5rem .75rem; background: var(--paper); color: var(--ink); border: 2px solid var(--ink); border-radius: 1rem; font-size: .95rem; line-height: 1.4; text-wrap: pretty; }
 .cz-bal::after { content: ""; position: absolute; bottom: -.6rem; width: .9rem; height: .9rem; background: inherit; border: inherit; border-top: 0; border-left: 0; transform: rotate(45deg); }

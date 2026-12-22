@@ -306,6 +306,11 @@ def write_cizgi(root, site, order):
                         write_strip_captions(site, rel, s)
                     else:
                         s.pop("video", None)
+                    # Panel klibi: u<ünite>-s<şerit>-p<panel>.mp4 dosyası varsa panelde "Canlandır" düğmesi çıkar.
+                    for i, p in enumerate(s.get("paneller") or [], 1):
+                        clip = f"assets/{slug}/cizgi-video/u{u.get('unite')}-s{s.get('id')}-p{i}.mp4"
+                        if (site / clip).exists():
+                            p["klip"] = clip
             out[slug] = d
     (site / "cizgi.js").write_text("window.CIZGI = " + json.dumps(out, ensure_ascii=False, separators=(",", ":")) + ";\n",
                                    encoding="utf-8")
