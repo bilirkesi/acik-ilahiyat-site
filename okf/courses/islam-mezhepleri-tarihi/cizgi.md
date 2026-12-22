@@ -3,12 +3,12 @@ type: Guide
 title: İslam Mezhepleri Tarihi çizgi roman senaryoları
 course: islam-mezhepleri-tarihi
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-21T13:14:50Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-22T10:31:44Z }
 ---
 
 # İslam Mezhepleri Tarihi çizgi roman senaryoları
 
-Senaryo kitapla karşılaştırıldı; her balon ve kancanın yanında kitap sayfası var. Çıkmış konular 2021-2025 güz vizelerinden seçildi ve cevapları kitapla doğrulandı. Görseller Google Flow ile üretildi (Nano Banana 2.1); panellerde yazı yoktur. Defne ve Nuri Hoca kurgusal anlatıcılardır. Hz. Ali, sahabe, imamlar ve âlimler çizilmez, yalnızca adlarıyla anılır; Kur'an sayfası da çizilmez. Ünite 5 (final için) çıkmış vize, final ve yaz okulu sorularından seçildi; panelleri Nano Banana 3 ile üretildi. Hz. Hüseyin ve Kâbe de çizilmez; Kerbela yalnız insansız bir minyatürle anılır. Ünite 10 (Çağdaş İslâmî Akımlar) beş şerit ve 25 panel olarak eklendi: senaryo kitap s. 183-204 ile karşılaştırıldı, çıkmış sorular 2020-2026 güz finali ve yaz okulu oturumlarından seçildi ve cevapları kitapla doğrulandı.
+Senaryo kitapla karşılaştırıldı; her balon ve kancanın yanında kitap sayfası var. Çıkmış konular 2021-2025 güz vizelerinden seçildi ve cevapları kitapla doğrulandı. Görseller Google Flow ile üretildi (Nano Banana 2.1); panellerde yazı yoktur. Defne ve Nuri Hoca kurgusal anlatıcılardır. Hz. Ali, sahabe, imamlar ve âlimler çizilmez, yalnızca adlarıyla anılır; Kur'an sayfası da çizilmez. Ünite 5 (final için) çıkmış vize, final ve yaz okulu sorularından seçildi; panelleri Nano Banana 3 ile üretildi. Hz. Hüseyin ve Kâbe de çizilmez; Kerbela yalnız insansız bir minyatürle anılır. Ünite 10 (Çağdaş İslâmî Akımlar) beş şerit ve 25 panel olarak eklendi: senaryo kitap s. 183-204 ile karşılaştırıldı, çıkmış sorular 2020-2026 güz finali ve yaz okulu oturumlarından seçildi ve cevapları kitapla doğrulandı. Ünite 8 (Alevîlik ve Bektaşîlik) beş şerit ve 25 panel olarak eklendi: senaryo kitap s. 147-164 ile karşılaştırıldı, çıkmış sorular 2020-2026 güz finali ve yaz okulu oturumlarından seçildi ve cevapları kitapla doğrulandı.
 
 ## Ünite 3: İlk Mezhepler: Hariciler, Mürcie, Kaderiyye, Mu'tezile
 
@@ -198,6 +198,85 @@ Kitap s. 96-98.
 
 1. İsmâilî düşüncenin en önemli unsuru aşağıdakilerden hangisidir? Cevap: Kutsal kitap ve şer'î hükümlerin zâhir ve bâtını arasında ayrıma gidilmesi (s. 96)
 2. İlk İsmâilîlere göre yedinci ve son devri başlatacak olan Kâim-Mehdî kimdir? Cevap: Muhammed b. İsmail (s. 97)
+
+## Ünite 8: Alevîlik ve Bektaşîlik: Dört Kapılı Tekke (Tarihsel Gelişim, İnanç ve İbadet, Cem Erkânları)
+
+Kitap s. 147-164. Dört Kapılı Tekke: Anadolu usulü, avlulu bir Bektaşî tekkesi. Dış avlu tarihi taşır: çadır maketi ve yaylı saz (göçebe dönem), kırık kılıç (Babaî isyanı), rahledeki Makâlât (Hacı Bektaş), geyik heykeli (Geyikli Baba). Hünkâr odasında on iki dilimli kırmızı börk (Kızılbaş) ve boş post (Balım Sultan) durur; yanındaki üç taş üç tarihsel dönemdir. Kitaplıkta üç kitap ve saz yazılı kaynaklardır (velâyetnâme, erkânnâme, buyruk, deyiş), bomboş raf semah'ın yazılı kaynak olmadığını söyler; üst rafta üç kandil Hak-Muhammed-Ali'dir, sepette üç renktaşı eski Türk/Zerdüşt/Mani etkilerini, uçan kuş ruh göçünü anlatır. İç avlunun sonunda dört kapı yan yanadır: şeriat (gemi), tarikat (deniz), marifet (dalgıç), hakikat (inci) - her kapıda onar makam, kırk makam. Cem salonunda kenetli iki halka müsahiplik, dengeli terazi görgü, beyaz mendil dardan indirme, kapalı kapı düşkünlük, mumlar ve insansız çöl minyatürü muharrem erkânıdır. Ünite 3'ün Dört Eyvanlı Medresesi'ndeki medrese geleneği, tekkenin kitaplığına yansır.
+
+### Şerit 1: Dış Avlu: Yolun Tarihi
+
+Kitap s. 147-149.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Alevîlik ve Bektaşîlik, göçebe ve yarı göçebe Türk topluluklarının önceki inançlarını İslâm'la bağdaştırdığı bir yapıdır. Defne: Yesevîlik ve Vefâîlik gibi tasavvufi kalıplar içinde yaşatılmış. | Çadır + yaylı saz = göçebe dönem: Gök Türk inancı, Şamanlık veya Kamlık geleneği İslâm'la iç içe. | 147 |
+| 2 | Nuri: Etkileyen tasavvufi hareketler: Yesevîlik, Vefâîlik, Haydarîlik ve Kalenderîlik. Defne: Peki İbn Arabî'ye dayanan Ekberîlik? Beşinci boş niş onun yeri - bu listede değil. | Dolu dört niş = etki eden dört hareket; boş niş = Ekberîlik DEĞİL. SINAVDA: Ekberîlik şıkkı tuzaktır. | 148 |
+| 3 | Nuri: 1240'ta II. Gıyâseddin Keyhusrev döneminde Baba İlyâs-ı Horasânî'nin halifesi Baba İshak önderliğinde Türkmenler ayaklandı. Defne: Kırşehir'de Malya ovasında yenildiler; kurtulanların dayanışmasından Babaîlik doğdu. | Kırık kılıç + devrilmiş direk = Babaî isyanı (1240): Malya ovası yenilgisi, sonra Babaîlik. | 148-149 |
+| 4 | Nuri: Hacı Bektaş Veli, 'Horasan erenleri' denen Kalenderî sûfîlerdendir; Baba İlyas'a intisap etti ama isyana katılmadı. Defne: 1250 dolaylarında Sulucakarahöyük'e yerleşti; ona başta Makâlât olmak üzere eserler nispet edilir. | Rahledeki kitap = Makâlât. SINAVDA: isyana KATILMADI - kardeşi Menteş katıldı, şehit oldu. | 149 |
+| 5 | Nuri: Hacı Bektaş öğretisini Rum Abdalları yayar; bunlardan biri de Geyikli Baba'dır. Defne: Abdal Musa da bunlardandır; Sarı Saltuk ise Babaî şeyhlerinin devamıdır. | Geyik heykeli = Geyikli Baba: Abdalan-ı Rum'dan. SINAVDA: Mevlânâ, Yunus Emre ve Sarı Saltuk bu tanıma girmez. | 149 |
+
+1. Aşağıdakilerden hangisi günümüz Alevi-Bektaşiliğine etki eden tasavvufi hareketlerden biri değildir? Cevap: Ekberilik (s. 148)
+2. Aşağıdakilerden hangisi Alevi-Bektaşi geleneğinde Abdalan-ı Rum olarak bilinen sûfîlerden biridir? Cevap: Geyikli Baba (s. 149)
+
+### Şerit 2: Hünkâr Odası: Kızılbaş'tan Bektaşîliğe
+
+Kitap s. 149-152.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Safeviyye tarikatı siyasileşip Şiîleşince mensuplarına Kızılbaş denildi. Defne: Sebebini gör: On İki İmam'ı temsil eden on iki dilimli kırmızı börk. | On iki dilimli kırmızı börk = Kızılbaş adının kaynağı (Safevîler). SINAVDA: siyasi destek değil, börk. | 150 |
+| 2 | Nuri: Balım Sultan'la birlikte Kızılbaşlık ile Bektaşîlik arasındaki fark daha belirginleşti. Defne: Bektaşîlik, Yeniçeriliğin kaldırılmasıyla büyük darbe aldı; bugün dernekler halinde yaşıyor. | İki şerit = Kızılbaşlık ve Bektaşîlik; kırık ok = Yeniçeriliğin kaldırılması darbesi. | 150 |
+| 3 | Nuri: Bektaşîlik'te Hacıbektaş'tan sonra ikinci pîr (pîr-ı sânî) Balım Sultan'dır; asıl adı Hızır Bali'dir. Defne: İş başına gelir gelmez ıslahat yaptı, mücerretlik erkânını getirdi; 15 yıl postnişînlikten sonra 1516'da vefat etti. | Boş post = Balım Sultan (pîr-ı sânî): Bektaşîliğin asıl kuruluşu. SINAVDA: şıklarda 'Hızır Bali' de olsa cevap Balım Sultan'dır. | 150-151 |
+| 4 | Nuri: İnançların ilk dönemi göçebe dönemdir: Gök Türk inancı, Şamanlık veya Kamlık geleneği İslâm'la iç içe benimsendi. Defne: Başta Yesevîlik olmak üzere bağdaştırmacı tasavvufi yapılar oluştu. | Üç taş = üç tarihsel dönem: göçebe, Hurûfî, Şiî. İlk taş: göçebe dönem. | 151 |
+| 5 | Nuri: İkinci dönem: 15. yüzyılın ilk yarısında Hurûfî anlayışlar nüfuz etti - Bektaşîliğe daha güçlü, Kızılbaşlığa daha sınırlı. Defne: Üçüncü dönem: aynı yüzyılın ikinci yarısından sonra On İki İmam Şiîliği'nin kimi anlayışları bünyeye girdi. | İkinci taş + çerağ = Hurûfî dönem, üçüncü = Şiî dönem. SINAVDA: Hurûfîlik Bektaşî'ye daha güçlü sirayet etti. | 151-152 |
+
+1. Safeviyye tarikatına aynı zamanda Kızılbaş isminin verilmesinin sebebi aşağıdakilerden hangisidir? Cevap: On İki İmam'ı temsil etmek üzere on iki dilimli kırmızı börk giymeleri (s. 150)
+2. ------- Bektaşîlikte Hacı Bektaş Veli'den sonra ikinci pîr kabul edilen şahsiyet olup 1516 yılında vefat etmiştir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar? Cevap: Balım Sultan (s. 150-151)
+
+### Şerit 3: Kitaplık: Mezhep Değil, Sözel Kültür
+
+Kitap s. 152-153.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Toplumsal ve tarihsel yapısı gereği sözel kültüre dayanır; ama yazılı kaynakları da vardır: velâyetnâmeler, erkânnâmeler, buyruklar ve deyişler. Defne: Peki semah? O bir kitap değil - rafta yer yok. | Üç kitap + saz = dört yazılı kaynak (velâyetnâme, erkânnâme, buyruk, deyiş). Boş raf = SEMAH yazılı kaynak değildir. SINAVDA: semah şıkkı tuzaktır. | 152 |
+| 2 | Nuri: Alevîlik ve Bektaşîlik, itikadî ya da fıkhî konulardaki ihtilaflara bağlı olarak ortaya çıkmadığı için bir mezhep değildir. Defne: İşlenmiş teolojik ya da fıkhî metodolojisi yoktur - harç kovası bomboş. | Bağlanmamış taşlar + boş harç kovası = mezhep değil: ihtilaf yok, metodoloji yok. SINAVDA: sebep 'yazılı kaynak yok' değil, 'itikadî/fıkhî ihtilaf yok'. | 152 |
+| 3 | Nuri: Kelime-i şehadete 'Ali'nin velâyeti' eklenmiştir; 'Hak-Muhammed-Ali' üçleri bunu ifade eder. Defne: Hak = uluhiyet, Muhammed = nübüvvet, Ali = velâyet. | Üç kandil = Hak (uluhiyet), Muhammed (nübüvvet), Ali (velâyet). SINAVDA: 'mana, isim, bab' veya 'eline, beline, diline' şıkları değil. | 152 |
+| 4 | Nuri: Hak yaratıcı, ezelî, ebedî diye anılır; yer yer vahdet-i vücûd temelinde de ifade edilir. Defne: Muhammed peygamberliği, Ali ise tasavvufî velâyeti temsil eder: şâh-ı velâyet, İslam'ın bâtını. | Tek büyük ışık + iki dal = uluhiyet (vahdet-i vücûd), nübüvvet (nûr-u Muhammedî), velâyet (bâtın). | 152 |
+| 5 | Nuri: Eski Türk inançları, Zerdüştîlik, Mazdeizm ve Maniheizm bağdaştırmacı yönlerdir. Defne: Ruh göçü ve tenasüh de bu eski inançlardan gelir - Şiîlikten değil! | Üç renktaşı = eski Türk/Zerdüşt/Mani etkileri; uçan kuş = ruh göçü (tenasüh), eski dinlerden. SINAVDA: ruh göçü Şiîlikten GEÇMEDİ. | 152-153 |
+
+1. Alevilikte ''Hak-Muhammed-Ali'' üçleri ile kastedilen aşağıdakilerden hangisidir? Cevap: Uluhiyet, nübüvvet, velayet (s. 152)
+2. Alevilik ve Bektaşîlikin bir mezhep niteliğinde olmamasının temel sebebi aşağıdakilerden hangisidir? Cevap: İtikadî yahut fıkhî konulardaki ihtilaflara bağlı olarak ortaya çıkmaması (s. 152)
+
+### Şerit 4: Dört Kapı: İnsan-ı Kâmil
+
+Kitap s. 153-157.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: On İki İmam Şiîliğinden geçenler: Hz. Ali'nin ilk halife olması, ilk üç halifenin yerilmesi, On Dört Masum ve Kerbela'ya özel önem. Defne: Ama farklılaştırılarak alındı; ruh göçü bunlardan değil - o eski inançlardan. | Dört halka = Şiîlikten geçen dört unsurlar; ayrı tek halka = ruh göçü GEÇMEDİ. SINAVDA: 'ruh göçü' şıkkı tuzaktır. | 153 |
+| 2 | Nuri: İbadetlerden biri oruçtur: dört kapının ilki şeriat kapısının üçüncü makamı. Defne: Muharrem ayının ilk on günü - bazı yerlerde on iki günü - tutulan oruç, Kerbela'da şehit olanların acısını paylaşma amacındadır. | Tas su + hurmalar = Muharrem orucu (ilk on gün): Kerbela acısını paylaşma. SINAVDA: amaç kazanç değil, acıyı paylaşmak. | 153-154 |
+| 3 | Nuri: Alevîlik ve Bektaşîlik'te asıl amaç insan-ı kâmil olmaktır. Defne: Bunun için her can, bir mürşide bağlanarak bu mertebeye ulaşmak için çalışır. | En üstteki pirinç küre = insan-ı kâmil; merdivenin basamakları mürşidin rehberliğinde katedilir. | 155 |
+| 4 | Nuri: Dört kapı: şeriat, tarikat, marifet ve hakikat; her kapıda onar makam vardır. Defne: Benzetmeleri: şeriat gemi, tarikat deniz, marifet dalgıç, hakikat inci. | Dört kapı + dört nesne = şeriat (gemi), tarikat (deniz), marifet (dalgıç), hakikat (inci); kırk makam. SINAVDA: insan-ı kâmil için dört kapıyı bilmek gerekir, on iki hizmet değil. | 155-156 |
+| 5 | Nuri: İkrar (nasip alma) cemi Bektaşîliğe mahsustur; şartları getiren herkes ikrarla yeni bir hayata doğar. Defne: Musahiplik erkânı ise evli iki çiftin yol kardeşliği kurmasıdır; Muhacir-Ensâr kardeşliğine dayanır. | Kenetli iki halka = Musahiplik: evli çift yol kardeşi olur. SINAVDA: musahiplik ikrar cemine tekabül eder; mürşit-mürit musahip olamaz. | 157 |
+
+1. Aşağıdakilerden hangisi Aleviliğe On İki İmam Şiiliğinden geçen unsurlardan değildir? Cevap: Ruh göçü itikadı (s. 153)
+2. Alevilikte evli iki çiftin birbiriyle yol kardeşliği kurması ve bu suretle yol mensubu olmaları amacıyla düzenlenen erkâna ne ad verilir? Cevap: Müsahiplik erkanı (s. 157)
+
+### Şerit 5: Cem Salonu: Erkânlar
+
+Kitap s. 157-159.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Musahiplik şartları: dil, yaş ve ekonomi yakın olmalı, aynı yerleşimde yaşanmalı, ana-baba ve eşlerin rızası alınmalı. Defne: Cemde on iki hizmetten biri semahcılıktır; semah, miraç ve kırklar meclisinin hatırlanmasıdır. | İki çift ayakkabı = musahiplik şartları; ney + davul = semah hizmeti (on iki hizmetten biri). SINAVDA: semah bir hizmettir, yazılı kaynak değil. | 157 |
+| 2 | Nuri: Görgü erkânı: yola giren canların yılda bir kez pîrin önderliğinde toplum huzurunda sorgulamadan geçip aklanmasıdır. Defne: Şikâyet varsa dinlenir, maddî zarar tazmin edilir; musahiplikten sonra en önemli erkândır. | Dengeli terazi = Görgü: yıllık muhasebe ve aklenme. SINAVDA: yılda bir kez, pîrin önderliğinde. | 158 |
+| 3 | Nuri: Hakk'a yürüyen bir can için velisi veya vasîleri dâr-ı Mansûr'a durur. Defne: Yakınlarla helallik alınır; ödenmemiş borç ve haklar yerine getirilir. | Beyaz mendil + boş minderler = Dardan İndirme: helallik alma erkânı. SINAVDA: vefat eden içindir, yeni giren değil. | 158-159 |
+| 4 | Nuri: Düşkünlük erkânı: ikrarına bağlı kalmayıp büyük suç işleyen can, pîrin talimatıyla toplum dışına itilir. Defne: Ceza çektikten ve pişmanlık duyduktan sonra yeniden topluma döndürülür. | Kapalı kapı + saçılmış tespih = Düşkünlük: dışlama ve geri dönüş. SINAVDA: amacı ceza + pişmanlık sonrası dönüş. | 159 |
+| 5 | Nuri: Muharrem Erkânı: 10 Muharrem 61'de (10 Ekim 680) Hz. Hüseyin ve yetmiş kadar taraftarı şehit edildi; bu erkânla hatırlanır. Defne: Kerbela şehitleri saygıyla anılır, katillerine lanet edilir; Muharrem orucu da aynı acıyı paylaşır. | Mumlar + insansız çöl minyatürü = Muharrem Erkânı. SINAVDA: Nevruz veya Gadîr-i Hum için değil. | 159 |
+
+1. Alevîlik ve Bektaşîlik geleneğinde "düşkünlük erkânı" hangi amaçla uygulanır? Cevap: Suçlunun cezasını çekip pişmanlık duyması üzerine yeniden topluma döndürülmesi (s. 159)
+2. Alevilikte yola giren canların, yılda bir kez pîrin önderliğinde toplum huzurunda sorgulamadan geçip aklanması amacıyla düzenlenen erkâna ne ad verilir? Cevap: Görgü erkanı (s. 158)
 
 ## Ünite 10: Çağdaş İslâmî Akımlar: Üç Yollu Köprü (İhya Hareketleri, Günümüz Akımları, Gelenekselcilik)
 

@@ -1,6 +1,6 @@
 {
- "kaynak": "İSLAM MEZHEPLERİ TARİHİ, Anadolu Üniversitesi AÖF ders kitabı: 3. Ünite İlk Mezhepler (s. 36-55), 5. Ünite Şiîlik I (s. 79-101) ve 10. Ünite Çağdaş İslâmî Akımlar (s. 183-204)",
- "not": "Senaryo kitapla karşılaştırıldı; her balon ve kancanın yanında kitap sayfası var. Çıkmış konular 2021-2025 güz vizelerinden seçildi ve cevapları kitapla doğrulandı. Görseller Google Flow ile üretildi (Nano Banana 2.1); panellerde yazı yoktur. Defne ve Nuri Hoca kurgusal anlatıcılardır. Hz. Ali, sahabe, imamlar ve âlimler çizilmez, yalnızca adlarıyla anılır; Kur'an sayfası da çizilmez. Ünite 5 (final için) çıkmış vize, final ve yaz okulu sorularından seçildi; panelleri Nano Banana 3 ile üretildi. Hz. Hüseyin ve Kâbe de çizilmez; Kerbela yalnız insansız bir minyatürle anılır. Ünite 10 (Çağdaş İslâmî Akımlar) beş şerit ve 25 panel olarak eklendi: senaryo kitap s. 183-204 ile karşılaştırıldı, çıkmış sorular 2020-2026 güz finali ve yaz okulu oturumlarından seçildi ve cevapları kitapla doğrulandı.",
+ "kaynak": "İSLAM MEZHEPLERİ TARİHİ, Anadolu Üniversitesi AÖF ders kitabı: 3. Ünite İlk Mezhepler (s. 36-55), 5. Ünite Şiîlik I (s. 79-101), 8. Ünite Alevîlik ve Bektaşîlik (s. 147-164) ve 10. Ünite Çağdaş İslâmî Akımlar (s. 183-204)",
+ "not": "Senaryo kitapla karşılaştırıldı; her balon ve kancanın yanında kitap sayfası var. Çıkmış konular 2021-2025 güz vizelerinden seçildi ve cevapları kitapla doğrulandı. Görseller Google Flow ile üretildi (Nano Banana 2.1); panellerde yazı yoktur. Defne ve Nuri Hoca kurgusal anlatıcılardır. Hz. Ali, sahabe, imamlar ve âlimler çizilmez, yalnızca adlarıyla anılır; Kur'an sayfası da çizilmez. Ünite 5 (final için) çıkmış vize, final ve yaz okulu sorularından seçildi; panelleri Nano Banana 3 ile üretildi. Hz. Hüseyin ve Kâbe de çizilmez; Kerbela yalnız insansız bir minyatürle anılır. Ünite 10 (Çağdaş İslâmî Akımlar) beş şerit ve 25 panel olarak eklendi: senaryo kitap s. 183-204 ile karşılaştırıldı, çıkmış sorular 2020-2026 güz finali ve yaz okulu oturumlarından seçildi ve cevapları kitapla doğrulandı. Ünite 8 (Alevîlik ve Bektaşîlik) beş şerit ve 25 panel olarak eklendi: senaryo kitap s. 147-164 ile karşılaştırıldı, çıkmış sorular 2020-2026 güz finali ve yaz okulu oturumlarından seçildi ve cevapları kitapla doğrulandı.",
  "karakterler": [
   {
    "ad": "Defne",
@@ -2144,6 +2144,840 @@
       ],
       "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
      }
+    }
+   ]
+  },
+  {
+   "unite": 8,
+   "baslik": "Alevîlik ve Bektaşîlik: Dört Kapılı Tekke (Tarihsel Gelişim, İnanç ve İbadet, Cem Erkânları)",
+   "sayfalar": "147-164",
+   "hafizaEvi": "Dört Kapılı Tekke: Anadolu usulü, avlulu bir Bektaşî tekkesi. Dış avlu tarihi taşır: çadır maketi ve yaylı saz (göçebe dönem), kırık kılıç (Babaî isyanı), rahledeki Makâlât (Hacı Bektaş), geyik heykeli (Geyikli Baba). Hünkâr odasında on iki dilimli kırmızı börk (Kızılbaş) ve boş post (Balım Sultan) durur; yanındaki üç taş üç tarihsel dönemdir. Kitaplıkta üç kitap ve saz yazılı kaynaklardır (velâyetnâme, erkânnâme, buyruk, deyiş), bomboş raf semah'ın yazılı kaynak olmadığını söyler; üst rafta üç kandil Hak-Muhammed-Ali'dir, sepette üç renktaşı eski Türk/Zerdüşt/Mani etkilerini, uçan kuş ruh göçünü anlatır. İç avlunun sonunda dört kapı yan yanadır: şeriat (gemi), tarikat (deniz), marifet (dalgıç), hakikat (inci) — her kapıda onar makam, kırk makam. Cem salonunda kenetli iki halka müsahiplik, dengeli terazi görgü, beyaz mendil dardan indirme, kapalı kapı düşkünlük, mumlar ve insansız çöl minyatürü muharrem erkânıdır. Ünite 3'ün Dört Eyvanlı Medresesi'ndeki medrese geleneği, tekkenin kitaplığına yansır.",
+   "kural": {
+    "metin": "Tekkenin ana kapısının iki kanadı yolun iki ucunu gösterir. Açık kanat Musahiplik'tir: evli iki çift birbirine yol kardeşliği kurar; dil, yaş ve ekonomi yakın olmalı, mürşit ile mürit musahip olamaz. Kapalı kanat Düşkünlük'tür: ikrarına bağlı kalmayıp büyük suç işleyen can pîrin talimatıyla toplum dışına itilir, cezasını çekip pişman olunca geri döner. Görgü yılın muhasebesi, Dardan İndirme ise helallik kapısıdır.",
+    "a": {
+     "etiket": "Açık Kanat · Musahiplik",
+     "anlam": "Evli iki çift yol kardeşliği; Muhacir-Ensâr kardeşliği; dil, yaş, yer yakın; mürşit-mürit olmaz"
+    },
+    "b": {
+     "etiket": "Kapalı Kanat · Düşkünlük",
+     "anlam": "Büyük suç; pîrin talimatıyla dışlama; ceza ve pişmanlık; yeniden topluma dönüş"
+    },
+    "sayfa": "157-159"
+   },
+   "tuzaklar": [
+    {
+     "kelime": "Semah",
+     "soru": "Alevîlik ve Bektaşîliğin yazılı kaynaklarından biri semahlar mıdır?",
+     "cevap": "Hayır. Yazılı kaynaklar velâyetnâmeler, erkânnâmeler, buyruklar ve deyişlerdir; semah, cemde icra edilen bir hizmettir (semah hizmeti), kitap değildir.",
+     "serit": 3,
+     "panel": 1,
+     "sayfa": "152",
+     "sinav": "2022-2023 güz finalleri"
+    },
+    {
+     "kelime": "Dört Kapı",
+     "soru": "İnsan-ı kâmil olmak için on iki hizmeti yerine getirmek yeterli midir?",
+     "cevap": "Hayır. Her canın bir mürşide bağlanıp dört kapı-kırk makamı bilip uygulaması gerekir: şeriat, tarikat, marifet ve hakikat; her kapıda onar makam vardır.",
+     "serit": 4,
+     "panel": 4,
+     "sayfa": "155-156",
+     "sinav": "2021-2022, 2022-2023 yaz okulları, 2024-2025 güz finali"
+    },
+    {
+     "kelime": "Dardan İndirme",
+     "soru": "Dardan İndirme Erkânı, yola yeni giren canlar için yapılır mıdır?",
+     "cevap": "Hayır. Hakk'a yürüyen (vefat eden) bir can için velisi veya vasîlerinin dâr-ı Mansûr'a durup yakınlarla helallik aldığı erkândır; ödenmemiş borç ve haklar yerine getirilir.",
+     "serit": 5,
+     "panel": 3,
+     "sayfa": "158-159",
+     "sinav": "2024-2025 güz finali, 2025-2026 yaz okulu"
+    },
+    {
+     "kelime": "Düşkünlük",
+     "soru": "Toplum dışına itilip pişmanlıkla geri döndürülen cana uygulanan erkân görgü müdür?",
+     "cevap": "Hayır, düşkünlük erkânıdır. Görgü, yılda bir kez pîrin önderliğinde toplum huzurunda sorgulamadan geçip aklanma erkânıdır.",
+     "serit": 5,
+     "panel": 4,
+     "sayfa": "159",
+     "sinav": "2021-2022 güz finalleri"
+    },
+    {
+     "kelime": "Muharrem",
+     "soru": "Muharrem Erkânı, Kerbela şehitlerini anmak yerine nevruz için yapılır mıdır?",
+     "cevap": "Hayır. 10 Muharrem 61'de (10 Ekim 680) Hz. Hüseyin ve yetmiş kadar taraftarının şehit edilmesi bu erkânla hatırlanır; Muharrem orucu da aynı acıyı paylaşma amacındadır.",
+     "serit": 5,
+     "panel": 5,
+     "sayfa": "159",
+     "sinav": "2023-2024 güz finali"
+    }
+   ],
+   "ozet": {
+    "baslik": "Erkânlar Tek Bakışta",
+    "sutunlar": [
+     "Konu",
+     "Musahiplik · Yol Kardeşliği",
+     "Görgü · Yıllık Aklenme",
+     "Düşkünlük · Dışlama",
+     "Dardan İndirme · Helallik",
+     "Muharrem · Anma"
+    ],
+    "satirlar": [
+     [
+      "Ne Zaman",
+      "Yola girişte; evli çiftte",
+      "Yılda bir kez",
+      "Büyük suç işlenince",
+      "Vefat edince",
+      "Muharrem ayında"
+     ],
+     [
+      "Kimin İçin",
+      "Yol mensubu evli çift",
+      "Yola giren bütün canlar",
+      "İkrarsuz büyük suçlu",
+      "Hakk'a yürüyen can",
+      "Hz. Hüseyin ve şehitleri"
+     ],
+     [
+      "Önder",
+      "Dede ve rehber",
+      "Pîr",
+      "Pîr",
+      "Veli veya vasî",
+      "Zâkirler"
+     ],
+     [
+      "Sonuç",
+      "Yol kardeşliği",
+      "Aklenme ve tazminat",
+      "Dışlanma, sonra dönüş",
+      "Helallik ve hakların iadesi",
+      "Saygıyla anma ve lanet"
+     ],
+     [
+      "Dayandığı",
+      "Muhacir-Ensâr kardeşliği",
+      "Yıllık muhasebe",
+      "Pîrin talimatı",
+      "Helallik borcu",
+      "10 Muharrem 61"
+     ],
+     [
+      "Sınav Tuzağı",
+      "Mürşit-mürit musahip olmaz",
+      "Baş okutma değil",
+      "Amaç ceza değil dönüş",
+      "Yeni girenler için değil",
+      "Nevruz değil"
+     ]
+    ],
+    "a": 1,
+    "b": 3,
+    "sayfa": "157-159"
+   },
+   "harita": {
+    "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u8-harita.webp",
+    "duraklar": [
+     {
+      "serit": 1,
+      "x": 50,
+      "y": 85
+     },
+     {
+      "serit": 2,
+      "x": 26,
+      "y": 62
+     },
+     {
+      "serit": 3,
+      "x": 72,
+      "y": 60
+     },
+     {
+      "serit": 4,
+      "x": 46,
+      "y": 36
+     },
+     {
+      "serit": 5,
+      "x": 74,
+      "y": 26
+     }
+    ]
+   },
+   "seritler": [
+    {
+     "id": 1,
+     "baslik": "Dış Avlu: Yolun Tarihi",
+     "sayfalar": "147-149",
+     "paneller": [
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u8-s1-p1.webp",
+       "sahne": "Tekkenin taş dış avlusuna açılan kapı; kapının yanında küçük bir çadır maketi ve yün çuvalı, duvarda asılı basit bir yaylı saz; Defne ve Nuri Hoca avluya giriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Alevîlik ve Bektaşîlik, göçebe ve yarı göçebe Türk topluluklarının önceki inançlarını İslâm'la bağdaştırdığı bir yapıdır."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Yesevîlik ve Vefâîlik gibi tasavvufi kalıplar içinde yaşatılmış."
+        }
+       ],
+       "kanca": "Çadır + yaylı saz = göçebe dönem: Gök Türk inancı, Şamanlık veya Kamlık geleneği İslâm'la iç içe.",
+       "sayfa": "147"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u8-s1-p2.webp",
+       "sahne": "Avlu duvarının dibinde yan yana dört küçük taş kitaplık nişi ve beşinci, bomboş niş; Nuri Hoca boş nişi gösteriyor, Defne dolu nişleri sayıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Etkileyen tasavvufi hareketler: Yesevîlik, Vefâîlik, Haydarîlik ve Kalenderîlik."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Peki İbn Arabî'ye dayanan Ekberîlik? Beşinci boş niş onun yeri — bu listede değil."
+        }
+       ],
+       "kanca": "Dolu dört niş = etki eden dört hareket; boş niş = Ekberîlik DEĞİL. SINAVDA: Ekberîlik şıkkı tuzaktır.",
+       "sayfa": "148",
+       "cikmis": [
+        {
+         "konu": "Günümüz Alevi-Bektaşiliğine etki eden hareketlerden değildir: Ekberîlik",
+         "sinav": "2025-2026 güz finalleri",
+         "sayfa": "148"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u8-s1-p3.webp",
+       "sahne": "Avlunun ötesindeki taş meydanda kırılmış bir kılıç ve yanında devrilmiş bir çadır direği; uzakta iki dağ arasında bir geçit var; Defne ve Nuri Hoca meydana bakıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "1240'ta II. Gıyâseddin Keyhusrev döneminde Baba İlyâs-ı Horasânî'nin halifesi Baba İshak önderliğinde Türkmenler ayaklandı."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Kırşehir'de Malya ovasında yenildiler; kurtulanların dayanışmasından Babaîlik doğdu."
+        }
+       ],
+       "kanca": "Kırık kılıç + devrilmiş direk = Babaî isyanı (1240): Malya ovası yenilgisi, sonra Babaîlik.",
+       "sayfa": "148-149"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u8-s1-p4.webp",
+       "sahne": "Avlunun giriş eyvanında, taş bir rahlede açık deri ciltli bir kitap ve yanında duruyor; Nuri Hoca kitabı gösteriyor, Defne not alıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Hacı Bektaş Veli, 'Horasan erenleri' denen Kalenderî sûfîlerdendir; Baba İlyas'a intisap etti ama isyana katılmadı."
+        },
+        {
+         "kim": "Defne",
+         "metin": "1250 dolaylarında Sulucakarahöyük'e yerleşti; ona başta Makâlât olmak üzere eserler nispet edilir."
+        }
+       ],
+       "kanca": "Rahledeki kitap = Makâlât. SINAVDA: isyana KATILMADI — kardeşi Menteş katıldı, şehit oldu.",
+       "sayfa": "149"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u8-s1-p5.webp",
+       "sahne": "Avlunun arka duvarının dibinde, taş kaide üzerinde duran küçük bir geyik heykeli ve yanında bir derviş değneği; Defne geyiğin başını gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Hacı Bektaş öğretisini Rum Abdalları yayar; bunlardan biri de Geyikli Baba'dır."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Abdal Musa da bunlardandır; Sarı Saltuk ise Babaî şeyhlerinin devamıdır."
+        }
+       ],
+       "kanca": "Geyik heykeli = Geyikli Baba: Abdalan-ı Rum'dan. SINAVDA: Mevlânâ, Yunus Emre ve Sarı Saltuk bu tanıma girmez.",
+       "sayfa": "149",
+       "cikmis": [
+        {
+         "konu": "Abdalan-ı Rum sûfîlerinden biri: Geyikli Baba",
+         "sinav": "2025-2026 güz finalleri",
+         "sayfa": "149"
+        }
+       ]
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Aşağıdakilerden hangisi günümüz Alevi-Bektaşiliğine etki eden tasavvufi hareketlerden biri değildir?",
+       "secenekler": [
+        "Ekberilik",
+        "Vefailik",
+        "Yesevilik",
+        "Haydarilik",
+        "Kalenderilik"
+       ],
+       "cevap": 0,
+       "sayfa": "148",
+       "cikmis": "2025-2026 güz finalleri"
+      },
+      {
+       "soru": "Aşağıdakilerden hangisi Alevi-Bektaşi geleneğinde Abdalan-ı Rum olarak bilinen sûfîlerden biridir?",
+       "secenekler": [
+        "Mevlana Celaleddin-i Rumi",
+        "Sarı Saltuk",
+        "Geyikli Baba",
+        "Evhadüddin Kirmani",
+        "Yunus Emre"
+       ],
+       "cevap": 2,
+       "sayfa": "149",
+       "cikmis": "2025-2026 güz finalleri"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "baslik": "Hünkâr Odası: Kızılbaş'tan Bektaşîliğe",
+     "sayfalar": "149-152",
+     "paneller": [
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u8-s2-p1.webp",
+       "sahne": "Hünkâr odasının girişinde, taş bir askılığa asılı on iki dilimli kırmızı renkli yün börk ve yanında düz kırmızı bir başlık; Nuri Hoca börkü gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Safeviyye tarikatı siyasileşip Şiîleşince mensuplarına Kızılbaş denildi."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Sebebini gör: On İki İmam'ı temsil eden on iki dilimli kırmızı börk."
+        }
+       ],
+       "kanca": "On iki dilimli kırmızı börk = Kızılbaş adının kaynağı (Safevîler). SINAVDA: siyasi destek değil, börk.",
+       "sayfa": "150",
+       "cikmis": [
+        {
+         "konu": "Kızılbaş adının sebebi: On İki İmam'ı temsil eden on iki dilimli kırmızı börk",
+         "sinav": "2024-2025 güz finali",
+         "sayfa": "150"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u8-s2-p2.webp",
+       "sahne": "Hünkâr odasında duvara dayanmış kırık bir ok ve yanında duvara asılı iki renkli, yazısız iki bez şerit; Defne şeritleri iki yana ayırıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Balım Sultan'la birlikte Kızılbaşlık ile Bektaşîlik arasındaki fark daha belirginleşti."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Bektaşîlik, Yeniçeriliğin kaldırılmasıyla büyük darbe aldı; bugün dernekler halinde yaşıyor."
+        }
+       ],
+       "kanca": "İki şerit = Kızılbaşlık ve Bektaşîlik; kırık ok = Yeniçeriliğin kaldırılması darbesi.",
+       "sayfa": "150"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u8-s2-p3.webp",
+       "sahne": "Hünkâr odasının başköşesinde, post üzerine kırmızı bir örtü serilmiş oturak ve yanında küçük, sivri külahlı taş bir türbe maketi; Nuri Hoca boş oturağı gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Bektaşîlik'te Hacıbektaş'tan sonra ikinci pîr (pîr-ı sânî) Balım Sultan'dır; asıl adı Hızır Bali'dir."
+        },
+        {
+         "kim": "Defne",
+         "metin": "İş başına gelir gelmez ıslahat yaptı, mücerretlik erkânını getirdi; 15 yıl postnişînlikten sonra 1516'da vefat etti."
+        }
+       ],
+       "kanca": "Boş post = Balım Sultan (pîr-ı sânî): Bektaşîliğin asıl kuruluşu. SINAVDA: şıklarda 'Hızır Bali' de olsa cevap Balım Sultan'dır.",
+       "sayfa": "150-151",
+       "cikmis": [
+        {
+         "konu": "Hacı Bektaş'tan sonra ikinci pîr: Balım Sultan (1516'da vefat)",
+         "sinav": "2020-2021 yaz okulu",
+         "sayfa": "150-151"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u8-s2-p4.webp",
+       "sahne": "Odada, pencere önünde duran küçük bir çadır maketi ve yanında yan yana dizilmiş üç küçük taş; Defne taşları sayıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "İnançların ilk dönemi göçebe dönemdir: Gök Türk inancı, Şamanlık veya Kamlık geleneği İslâm'la iç içe benimsendi."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Başta Yesevîlik olmak üzere bağdaştırmacı tasavvufi yapılar oluştu."
+        }
+       ],
+       "kanca": "Üç taş = üç tarihsel dönem: göçebe, Hurûfî, Şiî. İlk taş: göçebe dönem.",
+       "sayfa": "151"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u8-s2-p5.webp",
+       "sahne": "Aynı pencere önünde, iki küçük taşın önünde yan yana iki küçük çerağ yanıyor; Nuri Hoca taşları gösteriyor, Defne çerağları sayıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "İkinci dönem: 15. yüzyılın ilk yarısında Hurûfî anlayışlar nüfuz etti — Bektaşîliğe daha güçlü, Kızılbaşlığa daha sınırlı."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Üçüncü dönem: aynı yüzyılın ikinci yarısından sonra On İki İmam Şiîliği'nin kimi anlayışları bünyeye girdi."
+        }
+       ],
+       "kanca": "İkinci taş + çerağ = Hurûfî dönem, üçüncü = Şiî dönem. SINAVDA: Hurûfîlik Bektaşî'ye daha güçlü sirayet etti.",
+       "sayfa": "151-152"
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Safeviyye tarikatına aynı zamanda Kızılbaş isminin verilmesinin sebebi aşağıdakilerden hangisidir?",
+       "secenekler": [
+        "Osmanlı devletine karşı Safevileri desteklemeleri",
+        "On İki İmam'ı temsil etmek üzere on iki dilimli kırmızı börk giymeleri",
+        "Anadolu ve İran'da faaliyet göstermeleri",
+        "İmamiyye Şiiası'nın âşiretlerini benimsemeleri",
+        "Tarikatın siyasi bir hüviyete bürünmesi"
+       ],
+       "cevap": 1,
+       "sayfa": "150",
+       "cikmis": "2024-2025 güz finali"
+      },
+      {
+       "soru": "------- Bektaşîlikte Hacı Bektaş Veli'den sonra ikinci pîr kabul edilen şahsiyet olup 1516 yılında vefat etmiştir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+       "secenekler": [
+        "Ahmed Yesevî",
+        "Hızır Bali",
+        "Abdal Musa",
+        "Geyikli Baba",
+        "Balım Sultan"
+       ],
+       "cevap": 4,
+       "sayfa": "150-151",
+       "cikmis": "2020-2021 yaz okulu"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "baslik": "Kitaplık: Mezhep Değil, Sözel Kültür",
+     "sayfalar": "152-153",
+     "paneller": [
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u8-s3-p1.webp",
+       "sahne": "Tekkenin kitaplığında raflarda duran üç eski deri ciltli kitap ve yanında bir bağlama (saz); rafta bir yer bomboş; Defne boş rafı gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Toplumsal ve tarihsel yapısı gereği sözel kültüre dayanır; ama yazılı kaynakları da vardır: velâyetnâmeler, erkânnâmeler, buyruklar ve deyişler."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Peki semah? O bir kitap değil — rafta yer yok."
+        }
+       ],
+       "kanca": "Üç kitap + saz = dört yazılı kaynak (velâyetnâme, erkânnâme, buyruk, deyiş). Boş raf = SEMAH yazılı kaynak değildir. SINAVDA: semah şıkkı tuzaktır.",
+       "sayfa": "152",
+       "cikmis": [
+        {
+         "konu": "Alevîlik ve Bektaşîliğin yazılı kaynaklarından değildir: Semahlar",
+         "sinav": "2022-2023 güz finalleri",
+         "sayfa": "152"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u8-s3-p2.webp",
+       "sahne": "Kitaplığın önünde yerde, birbirine bağlanmamış üç büyük taş ve onları birleştirecek boş bir harç kovası duruyor; Nuri Hoca boş kovayı gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Alevîlik ve Bektaşîlik, itikadî ya da fıkhî konulardaki ihtilaflara bağlı olarak ortaya çıkmadığı için bir mezhep değildir."
+        },
+        {
+         "kim": "Defne",
+         "metin": "İşlenmiş teolojik ya da fıkhî metodolojisi yoktur — harç kovası bomboş."
+        }
+       ],
+       "kanca": "Bağlanmamış taşlar + boş harç kovası = mezhep değil: ihtilaf yok, metodoloji yok. SINAVDA: sebep 'yazılı kaynak yok' değil, 'itikadî/fıkhî ihtilaf yok'.",
+       "sayfa": "152",
+       "cikmis": [
+        {
+         "konu": "Alevîlik ve Bektaşîliğin mezhep olmamasının sebebi: itikadî/fıkhî ihtilafa bağlı olmaması",
+         "sinav": "2023-2024 güz finali",
+         "sayfa": "152"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u8-s3-p3.webp",
+       "sahne": "Kitaplığın üst rafında yan yana duran üç küçük kandil ve önünde üç küçük taş; Defne üçlüyü sayıyor, Nuri Hoca kandilleri gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Kelime-i şehadete 'Ali'nin velâyeti' eklenmiştir; 'Hak-Muhammed-Ali' üçleri bunu ifade eder."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Hak = uluhiyet, Muhammed = nübüvvet, Ali = velâyet."
+        }
+       ],
+       "kanca": "Üç kandil = Hak (uluhiyet), Muhammed (nübüvvet), Ali (velâyet). SINAVDA: 'mana, isim, bab' veya 'eline, beline, diline' şıkları değil.",
+       "sayfa": "152",
+       "cikmis": [
+        {
+         "konu": "Hak-Muhammed-Ali üçleri: uluhiyet, nübüvvet, velayet",
+         "sinav": "2025-2026 yaz okulu",
+         "sayfa": "152"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u8-s3-p4.webp",
+       "sahne": "Aynı rafın yanında tek bir büyük kandil ve onun ışığından ayrılan iki küçük kandil; Nuri Hoca büyük kandili, Defne iki küçük kandili gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Hak yaratıcı, ezelî, ebedî diye anılır; yer yer vahdet-i vücûd temelinde de ifade edilir."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Muhammed peygamberliği, Ali ise tasavvufî velâyeti temsil eder: şâh-ı velâyet, İslam'ın bâtını."
+        }
+       ],
+       "kanca": "Tek büyük ışık + iki dal = uluhiyet (vahdet-i vücûd), nübüvvet (nûr-u Muhammedî), velâyet (bâtın).",
+       "sayfa": "152"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u8-s3-p5.webp",
+       "sahne": "Kitaplığın altındaki sepette üç farklı renktaş ve açık bir kitabın sayfasının üzerinde duran küçük, kanatları açık bir kuş figürü; Defne kuşu gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Eski Türk inançları, Zerdüştîlik, Mazdeizm ve Maniheizm bağdaştırmacı yönlerdir."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Ruh göçü ve tenasüh de bu eski inançlardan gelir — Şiîlikten değil!"
+        }
+       ],
+       "kanca": "Üç renktaşı = eski Türk/Zerdüşt/Mani etkileri; uçan kuş = ruh göçü (tenasüh), eski dinlerden. SINAVDA: ruh göçü Şiîlikten GEÇMEDİ.",
+       "sayfa": "152-153"
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Alevilikte ''Hak-Muhammed-Ali'' üçleri ile kastedilen aşağıdakilerden hangisidir?",
+       "secenekler": [
+        "Mana, isim, bab",
+        "Uluhiyet, velayet, mehdiyyet",
+        "Nübüvvet, velayet, samimiyet",
+        "Eline, beline, diline sahip olmak",
+        "Uluhiyet, nübüvvet, velayet"
+       ],
+       "cevap": 4,
+       "sayfa": "152",
+       "cikmis": "2025-2026 yaz okulu"
+      },
+      {
+       "soru": "Alevilik ve Bektaşîlikin bir mezhep niteliğinde olmamasının temel sebebi aşağıdakilerden hangisidir?",
+       "secenekler": [
+        "Aleviliğin yazılı kaynaklarının bulunmaması",
+        "Toplumsal ve tarihsel yapısı dolayısıyla sözel kültüre dayalı olması",
+        "Cem adı verilen toplantıların erkân esasî olması",
+        "İtikadî yahut fıkhî konulardaki ihtilaflara bağlı olarak ortaya çıkmaması",
+        "Her talibin bir mürşide bağlanarak dört kapı-kırk makamı bilmesinin gerekmesi"
+       ],
+       "cevap": 3,
+       "sayfa": "152",
+       "cikmis": "2023-2024 güz finali"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "baslik": "Dört Kapı: İnsan-ı Kâmil",
+     "sayfalar": "153-157",
+     "paneller": [
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u8-s4-p1.webp",
+       "sahne": "İç avluda, duvara oyulmuş yan yana dört küçük halka ve onlardan ayrı duran tek bir halka; Defne ayrılan halkayı parmağıyla gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "On İki İmam Şiîliğinden geçenler: Hz. Ali'nin ilk halife olması, ilk üç halifenin yerilmesi, On Dört Masum ve Kerbela'ya özel önem."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Ama farklılaştırılarak alındı; ruh göçü bunlardan değil — o eski inançlardan."
+        }
+       ],
+       "kanca": "Dört halka = Şiîlikten geçen dört unsurlar; ayrı tek halka = ruh göçü GEÇMEDİ. SINAVDA: 'ruh göçü' şıkkı tuzaktır.",
+       "sayfa": "153",
+       "cikmis": [
+        {
+         "konu": "Aleviliğe On İki İmam Şiiliğinden geçmeyen inanç: ruh göçü",
+         "sinav": "2021-2022 güz finalleri, 2023-2024 ve 2024-2025 yaz okulları",
+         "sayfa": "153"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u8-s4-p2.webp",
+       "sahne": "İbadet köşesinde, taş bir sehpanın üzerinde bir tas su ve yan yana dizilmiş küçük hurmalar; Defne hurmaları sayıyor, Nuri Hoca tası gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "İbadetlerden biri oruçtur: dört kapının ilki şeriat kapısının üçüncü makamı."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Muharrem ayının ilk on günü — bazı yerlerde on iki günü — tutulan oruç, Kerbela'da şehit olanların acısını paylaşma amacındadır."
+        }
+       ],
+       "kanca": "Tas su + hurmalar = Muharrem orucu (ilk on gün): Kerbela acısını paylaşma. SINAVDA: amaç kazanç değil, acıyı paylaşmak.",
+       "sayfa": "153-154"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u8-s4-p3.webp",
+       "sahne": "İç avlusunun ortasında, yedi basamaklı kısa bir taş merdivenin en üstünde tek bir parlak pirinç küre duruyor; Nuri Hoca küreyi, Defne merdiveni gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Alevîlik ve Bektaşîlik'te asıl amaç insan-ı kâmil olmaktır."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Bunun için her can, bir mürşide bağlanarak bu mertebeye ulaşmak için çalışır."
+        }
+       ],
+       "kanca": "En üstteki pirinç küre = insan-ı kâmil; merdivenin basamakları mürşidin rehberliğinde katedilir.",
+       "sayfa": "155"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u8-s4-p4.webp",
+       "sahne": "İç avlusunda yan yana dört kapı; birinci kapı önünde küçük taş bir gemi maketi, ikincisinde su dolu bir kabı, üçüncüsünde sarkan bir halat, dördüncüsünde inci kabuklu bir midye; Defne sırayla gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Dört kapı: şeriat, tarikat, marifet ve hakikat; her kapıda onar makam vardır."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Benzetmeleri: şeriat gemi, tarikat deniz, marifet dalgıç, hakikat inci."
+        }
+       ],
+       "kanca": "Dört kapı + dört nesne = şeriat (gemi), tarikat (deniz), marifet (dalgıç), hakikat (inci); kırk makam. SINAVDA: insan-ı kâmil için dört kapıyı bilmek gerekir, on iki hizmet değil.",
+       "sayfa": "155-156",
+       "cikmis": [
+        {
+         "konu": "İnsan-ı kâmil için bilinmesi gereken: dört kapı-kırk makam",
+         "sinav": "2021-2022, 2022-2023 yaz okulları, 2024-2025 güz finali",
+         "sayfa": "156"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u8-s4-p5.webp",
+       "sahne": "İç avlusunun cem köşesinde yerde yan yana duran, birbirine kenetli iki halka ve önünde küçük bir çerağ; Nuri Hoca halkaları birleştiriyor, Defne izliyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "İkrar (nasip alma) cemi Bektaşîliğe mahsustur; şartları getiren herkes ikrarla yeni bir hayata doğar."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Musahiplik erkânı ise evli iki çiftin yol kardeşliği kurmasıdır; Muhacir-Ensâr kardeşliğine dayanır."
+        }
+       ],
+       "kanca": "Kenetli iki halka = Musahiplik: evli çift yol kardeşi olur. SINAVDA: musahiplik ikrar cemine tekabül eder; mürşit-mürit musahip olamaz.",
+       "sayfa": "157",
+       "cikmis": [
+        {
+         "konu": "Evli iki çiftin yol kardeşliği kuran erkân: Musahiplik",
+         "sinav": "2022-2023, 2023-2024 güz finalleri, 2023-2024, 2024-2025 yaz okulları",
+         "sayfa": "157"
+        }
+       ]
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Aşağıdakilerden hangisi Aleviliğe On İki İmam Şiiliğinden geçen unsurlardan değildir?",
+       "secenekler": [
+        "Ruh göçü itikadı",
+        "İlk üç halifenin yerilmesi",
+        "Hz. Ali'nin ilk halife olması gerektiği",
+        "On Dört Masum kavramı",
+        "Kerbela olayına önem verilmesi"
+       ],
+       "cevap": 0,
+       "sayfa": "153",
+       "cikmis": "2021-2022 güz finalleri, 2023-2024 ve 2024-2025 yaz okulları"
+      },
+      {
+       "soru": "Alevilikte evli iki çiftin birbiriyle yol kardeşliği kurması ve bu suretle yol mensubu olmaları amacıyla düzenlenen erkâna ne ad verilir?",
+       "secenekler": [
+        "Müsahiplik erkanı",
+        "Baş okutma erkanı",
+        "Görgü erkanı",
+        "Nasip alma cemi",
+        "İkrar cemi"
+       ],
+       "cevap": 0,
+       "sayfa": "157",
+       "cikmis": "2022-2023, 2023-2024 güz finalleri, 2023-2024, 2024-2025 yaz okulları"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "baslik": "Cem Salonu: Erkânlar",
+     "sayfalar": "157-159",
+     "paneller": [
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u8-s5-p1.webp",
+       "sahne": "Cem salonunda postun yanında iki çift küçük ayakkabı ve birbirine yakın duran iki küçük eşya; duvarda asılı bir ney ve bir davul; Defne neyi gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Musahiplik şartları: dil, yaş ve ekonomi yakın olmalı, aynı yerleşimde yaşanmalı, ana-baba ve eşlerin rızası alınmalı."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Cemde on iki hizmetten biri semahcılıktır; semah, miraç ve kırklar meclisinin hatırlanmasıdır."
+        }
+       ],
+       "kanca": "İki çift ayakkabı = musahiplik şartları; ney + davul = semah hizmeti (on iki hizmetten biri). SINAVDA: semah bir hizmettir, yazılı kaynak değil.",
+       "sayfa": "157"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u8-s5-p2.webp",
+       "sahne": "Cem salonunun ortasında iki taş direk arasında gerilen bir ip ve ipin ucunda asılı küçük bir terazi; Nuri Hoca teraziyi dengeliyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Görgü erkânı: yola giren canların yılda bir kez pîrin önderliğinde toplum huzurunda sorgulamadan geçip aklanmasıdır."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Şikâyet varsa dinlenir, maddî zarar tazmin edilir; musahiplikten sonra en önemli erkândır."
+        }
+       ],
+       "kanca": "Dengeli terazi = Görgü: yıllık muhasebe ve aklenme. SINAVDA: yılda bir kez, pîrin önderliğinde.",
+       "sayfa": "158",
+       "cikmis": [
+        {
+         "konu": "Yılda bir kez pîrin önderliğinde aklenme erkânı: Görgü",
+         "sinav": "2021-2022 yaz okulu, 2022-2023 güz finalleri",
+         "sayfa": "158"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u8-s5-p3.webp",
+       "sahne": "Salonun girişinde duvara asılı beyaz bir mendil ve yanında yan yana duran iki boş minder; Nuri Hoca mendili gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Hakk'a yürüyen bir can için velisi veya vasîleri dâr-ı Mansûr'a durur."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Yakınlarla helallik alınır; ödenmemiş borç ve haklar yerine getirilir."
+        }
+       ],
+       "kanca": "Beyaz mendil + boş minderler = Dardan İndirme: helallik alma erkânı. SINAVDA: vefat eden içindir, yeni giren değil.",
+       "sayfa": "158-159",
+       "cikmis": [
+        {
+         "konu": "Hakk'a yürüyen için helallik erkânı: Dardan İndirme",
+         "sinav": "2024-2025 güz finali, 2025-2026 yaz okulu",
+         "sayfa": "158-159"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u8-s5-p4.webp",
+       "sahne": "Salonun arka duvarında kapalı bir kapı ve kapının önünde yere saçılmış bir tespih; Defne taneleri topluyor, Nuri Hoca kapıyı gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Düşkünlük erkânı: ikrarına bağlı kalmayıp büyük suç işleyen can, pîrin talimatıyla toplum dışına itilir."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Ceza çektikten ve pişmanlık duyduktan sonra yeniden topluma döndürülür."
+        }
+       ],
+       "kanca": "Kapalı kapı + saçılmış tespih = Düşkünlük: dışlama ve geri dönüş. SINAVDA: amacı ceza + pişmanlık sonrası dönüş.",
+       "sayfa": "159",
+       "cikmis": [
+        {
+         "konu": "Düşkünlük erkânının amacı: ceza ve pişmanlık sonrası yeniden topluma dönüş",
+         "sinav": "2025-2026 güz finalleri",
+         "sayfa": "159"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u8-s5-p5.webp",
+       "sahne": "Salonun penceresinin önünde alçak bir sehpanın üzerinde yan yana dizilmiş küçük mumlar ve önünde insansız, boş çadırlı bir çöl minyatürü; Nuri Hoca mumları gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Muharrem Erkânı: 10 Muharrem 61'de (10 Ekim 680) Hz. Hüseyin ve yetmiş kadar taraftarı şehit edildi; bu erkânla hatırlanır."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Kerbela şehitleri saygıyla anılır, katillerine lanet edilir; Muharrem orucu da aynı acıyı paylaşır."
+        }
+       ],
+       "kanca": "Mumlar + insansız çöl minyatürü = Muharrem Erkânı. SINAVDA: Nevruz veya Gadîr-i Hum için değil.",
+       "sayfa": "159",
+       "cikmis": [
+        {
+         "konu": "Kerbela şehitlerini anma erkânı: Muharrem",
+         "sinav": "2023-2024 güz finali",
+         "sayfa": "159"
+        }
+       ]
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Alevîlik ve Bektaşîlik geleneğinde \"düşkünlük erkânı\" hangi amaçla uygulanır?",
+       "secenekler": [
+        "İki evli çiftin arasında yol kardeşliği kurulması",
+        "Gençlerin cem toplantısına alıştırılması",
+        "Suçlunun cezasını çekip pişmanlık duyması üzerine yeniden topluma döndürülmesi",
+        "Ölen bir kimse için helallık alma",
+        "Muharrem ayında Kerbela şehitlerinin anılması"
+       ],
+       "cevap": 2,
+       "sayfa": "159",
+       "cikmis": "2025-2026 güz finalleri"
+      },
+      {
+       "soru": "Alevilikte yola giren canların, yılda bir kez pîrin önderliğinde toplum huzurunda sorgulamadan geçip aklanması amacıyla düzenlenen erkâna ne ad verilir?",
+       "secenekler": [
+        "İkrar cemi",
+        "Baş okutma erkanı",
+        "Görgü erkanı",
+        "Daldan indirme erkanı",
+        "Düşkünlük erkanı"
+       ],
+       "cevap": 2,
+       "sayfa": "158",
+       "cikmis": "2021-2022 yaz okulu, 2022-2023 güz finalleri"
+      }
+     ]
     }
    ]
   },
