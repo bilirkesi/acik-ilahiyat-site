@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T22:10:47Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-22T08:12:44Z }
 resource: /courses/islam-mezhepleri-tarihi/exams/past/20242025-guz-final-a.md
 ---
 
@@ -36,9 +36,9 @@ E) Müslümanlar arasındaki sorunların çözümünde yeni fırsatlar ortaya ç
 
 ## 2. Aşağıdakilerden hangisi nasların tabiatı ile ilgili mezheplerin oluşumunu etkileyen faktörlerden biri değildir?
 
-*Ünite:* Mezhepler Tarihine Giriş
+*Ünite:* Mezheplerin Ortaya Çıkış Nedenleri
 
-*İlgili bölümler:* 1. bölüm (Din, Mezhep İlişkisi ve Mezhepleşme Süreci); 2. bölüm (Hak Mezhep Söylemi ve Mezhepleşmenin Sebepleri)
+*İlgili bölümler:* 2. bölüm (Hak Mezhep Söylemi ve Mezhepleşmenin Sebepleri)
 
 **Cevap anahtarı:** E) Yeni Müslüman olanların katkıları
 
@@ -48,7 +48,7 @@ C) Muhkem - müteşâbih farklılığı
 D) Allah’ın eli, yüzü, istivâsı ifadelerinin yorumları
 E) Yeni Müslüman olanların katkıları *
 
-**Çözüm:** Doğru cevap E) Yeni Müslüman olanların katkıları; konu ünitesi Mezhepler Tarihine Giriş; ilgili ders bölümleri 1. bölüm, 2. bölüm.
+**Çözüm:** Doğru cevap E) Yeni Müslüman olanların katkıları; konu ünitesi Mezheplerin Ortaya Çıkış Nedenleri; ilgili ders bölümleri 2. bölüm.
 
 ## 3. Mu'tezile mezhebinin kurucusu aşağıdakilerden hangisidir?
 

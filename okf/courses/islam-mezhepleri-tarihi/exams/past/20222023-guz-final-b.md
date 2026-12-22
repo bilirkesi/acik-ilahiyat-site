@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T22:10:47Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-22T08:12:44Z }
 resource: /courses/islam-mezhepleri-tarihi/exams/past/20222023-guz-final-b.md
 ---
 
@@ -20,9 +20,9 @@ Ders: İslam Mezhepleri Tarihi · İÜ. 20 soru. Cevap anahtarı var (PDF son sa
 
 ## 1. Hicri 2. ve 3. yüzy ıllarda bir taraftan itikadî konularda naslara sımsıkı bağlanmayı zaruri ve yeterli gören İmam Mâlik, İmam Şâfiî ve Ahmed b. Hanbel gibi Ehl-i hadîs âlimlerinin oluşturduğu kesimce; diğer taraftan da nasları esas almakla birlikte itikadî meselelerin akıl ilkeleriyle desteklemesini gerekli bulan Ebû Hanîfe ve öğrencilerince temsil edilen ekol aşağıdakilerden hangisidir?
 
-*Ünite:* Mezhepler Tarihine Giriş
+*Ünite:* Ehl-i Sünnet ve’l Cemaat
 
-*İlgili bölümler:* 1. bölüm (Din, Mezhep İlişkisi ve Mezhepleşme Süreci); 2. bölüm (Hak Mezhep Söylemi ve Mezhepleşmenin Sebepleri)
+*İlgili bölümler:* 4. bölüm (Kebire Tartışması ve Temel Kelami Meseleler Etrafında Oluşan Mezhepler)
 
 *Anahtar kelimeler:* Hicri, Mâlik, Ahmed b. Hanbel, Ehl-i, Ebû Hanîfe
 
@@ -34,7 +34,7 @@ C) Eş’ariyye
 D) Selefiyye
 E) Ehl-i Sünnet *
 
-**Çözüm:** Doğru cevap E) Ehl-i Sünnet; konu ünitesi Mezhepler Tarihine Giriş; ilgili ders bölümleri 1. bölüm, 2. bölüm.
+**Çözüm:** Doğru cevap E) Ehl-i Sünnet; konu ünitesi Ehl-i Sünnet ve’l Cemaat; ilgili ders bölümleri 4. bölüm.
 
 ## 2. Dinin özündeki ve Müslüman toplumun bütünlüğündeki bozulmayı ifade eden kavram aşağıdakilerden hangisidir?
 
@@ -264,9 +264,9 @@ E) Buyruklar
 
 ## 15. Şiî Mehdi tasavvurlarındaki ortak nokta aşağıdakilerden hangisidir?
 
-*Ünite:* Alevîlik ve Bektaşîlik
+*Ünite:* Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler
 
-*İlgili bölümler:* 8. bölüm (Alevîlik ve Bektaşîlik)
+*İlgili bölümler:* 9. bölüm (Mehdilik İnancı ve Geç Dönem Mezhepler)
 
 *Anahtar kelimeler:* Mehdi
 
@@ -278,7 +278,7 @@ C) Mehdi, Hz. Peygamber neslindendir ve adı Muhammed b. Abdullah olacaktır.
 D) Mehdi, yeryüzünde kırk sene kadar kalacak, sonra vefat edecektir.
 E) Mehdi, Şam Emevî Camii’nin doğu tarafındaki beyaz minareye inecek ve Deccal’i öldürecektir.
 
-**Çözüm:** Doğru cevap B) Mehdi olarak kabul edilen imamlar ölmemiştir, belirli bir yerde gizlenmiş ve zamanı gelince mutlaka dönecektir.; konu ünitesi Alevîlik ve Bektaşîlik; ilgili ders bölümleri 8. bölüm.
+**Çözüm:** Doğru cevap B) Mehdi olarak kabul edilen imamlar ölmemiştir, belirli bir yerde gizlenmiş ve zamanı gelince mutlaka dönecektir.; konu ünitesi Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler; ilgili ders bölümleri 9. bölüm.
 
 ## 16. Yasal olarak Ahmediyye mensuplarının “İslam dışı azınlık” olarak kabul edildiği ülke aşağıdakilerden hangisidir?
 

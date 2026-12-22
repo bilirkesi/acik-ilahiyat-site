@@ -49,6 +49,7 @@ Validation:
 - `check_quiz_answers.py` — all quiz JSON plus `site/unit_quizzes.js`; types from `generator/scripts/quiz_types.py`.
 - `check_chat_corpus.py` — every `chat.json`: errors exit 1 (missing fields, bad `[n]`, repeats, placeholders); long answers and caption-only sources warn (`--strict` makes the latter an error); `--slug`, `--quiet`.
 - `audit_sources.py` — per chapter, the `grounding.tiers` rank of its sources; flags chapters without the textbook (`--strict`).
+- `unit_report.py [slug…] [--sessions] [--json] [--strict]` — past-exam unit distribution by unit and label source (`manual`/`keywords`/`order`), plus same-stem different-unit conflicts; `--strict` exits 1 on a conflict or a unitless question (empty/`[Osmanlıca]` image placeholders are skipped).
 
 ## Local Contracts
 - Export scripts keep module-level, reassignable `ROOT` and `SLUGS` (tests monkeypatch them); `SLUGS` comes from `courses.json` via `course_slugs()`.

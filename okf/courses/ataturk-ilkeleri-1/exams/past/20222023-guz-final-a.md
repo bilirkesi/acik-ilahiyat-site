@@ -10,7 +10,7 @@ term: guz
 question_count: 60
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T22:10:47Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-22T08:12:44Z }
 resource: /courses/ataturk-ilkeleri-1/exams/past/20222023-guz-final-a.md
 ---
 
@@ -1006,9 +1006,9 @@ E) Musul *
 
 ## 56. Mustafa Kemal Paşa'nın 1 Nisan 1923 tarihinde TBMM'de seçim kararı alındıktan sonra 8 Nisan'da Müdafaa-i Hukuk Grubu'na açıkladığı ilkelere ne ad verilir?
 
-*Ünite:* Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri
+*Ünite:* Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler
 
-*İlgili bölümler:* 4. bölüm (Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri)
+*İlgili bölümler:* 7. bölüm (Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler)
 
 *Anahtar kelimeler:* Mustafa Kemal Paşa'nın, Nisan, TBMM'de, Nisan'da Müdafaa-i Hukuk Grubu'na
 
@@ -1020,7 +1020,7 @@ C) Müdafaa-i Hukuk Beyannamesi
 D) Seçim Beyannamesi
 E) Milli Umdeler Beyannamesi *
 
-**Çözüm:** Doğru cevap E) Milli Umdeler Beyannamesi; konu ünitesi Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri; ilgili ders bölümleri 4. bölüm.
+**Çözüm:** Doğru cevap E) Milli Umdeler Beyannamesi; konu ünitesi Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler; ilgili ders bölümleri 7. bölüm.
 
 ## 57. 1913'te Türk Yurdu dergisinde neşredilen "Türkleşmek, İslâmlaşmak, Muâsırlaşmak" adlı çalışmanın sahibi olan Osmanlı aydını aşağıdakilerden hangisidir?
 

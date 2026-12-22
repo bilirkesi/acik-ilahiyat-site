@@ -329,7 +329,7 @@ class TestOrderLabelsFollowBook(unittest.TestCase):
 
     EXPECTED = {
         ("20242025-yaz-a", 3): 1,     # Altay dilleri — bölüm 1
-        ("20242025-yaz-a", 15): 2,    # Osmanlı Türkçesi dönemi — bölüm 2
+        ("20242025-yaz-a", 15): 7,    # Osmanlı Türkçesi dönemi — bölüm 7 (kitap s. 188-207)
         ("20242025-yaz-a", 20): 8,    # Atatürk'ün Geometri terimleri — bölüm 8
         ("20212022-yaz-a", 1): 1,     # Altay dilleri — bölüm 1
         ("20212022-yaz-a", 2): 1,     # kutsal dil — bölüm 1
@@ -397,3 +397,70 @@ class TestTurkDiliVizeUnits(unittest.TestCase):
                     missing.append(f"{exam.get('exam_id')}#{q.get('n')}")
         self.assertEqual(missing[:10], [], f"{len(missing)} vize sorusu ünitesiz")
         self.assertGreater(total, 600, "vize kapsamı beklenenden küçük")
+class TestBookUnitPinsAcrossCourses(unittest.TestCase):
+    """Kitaba sorularak doğrulanan etiketler (2026-12-22).
+
+    Aynı soru her oturumda aynı üniteyi taşır; çakışma kalmadı. Anahtar kelime
+    düzeltmesi: ridde ve Hz. Osman'ın hilafetinin zayıflaması kitapta 2. ünitede (s. 28-30).
+    """
+
+    def test_no_duplicate_stem_has_two_units(self) -> None:
+        import collections
+        import re
+
+        from coursegraph.indexer import fold
+        from coursegraph.past_exams import annotate_questions
+
+        for slug in ("turk-dili-1", "ataturk-ilkeleri-1", "islam-mezhepleri-tarihi"):
+            seen = collections.defaultdict(set)
+            for exam in annotate_questions(slug):
+                for q in exam.get("questions") or []:
+                    key = re.sub(r"\s+", " ", fold(q.get("stem") or "")).strip()
+                    if len(key) < 10:
+                        continue
+                    seen[key].add(q.get("unit"))
+            bad = {k: v for k, v in seen.items() if len({u for u in v if u}) > 1}
+            self.assertEqual(bad, {}, slug)
+
+    def test_book_pins(self) -> None:
+        from coursegraph.past_exams import annotate_questions, classify_unit
+
+        want = {
+            "turk-dili-1": [
+                ("20212022-guz-vize-a", 46, 1),
+                ("20212022-guz-vize-b", 46, 1),
+                ("20242025-guz-vize-a", 30, 1),
+                ("20242025-guz-final-a", 39, 8),
+                ("20202021-yaz-a", 20, 8),
+            ],
+            "ataturk-ilkeleri-1": [
+                ("20212022-guz-final-a", 3, 4),
+                ("20252026-yaz-a", 4, 4),
+                ("20252026-yaz-a", 7, 4),
+                ("20252026-yaz-b", 18, 7),
+                ("20252026-yaz-b", 2, 4),
+            ],
+            "islam-mezhepleri-tarihi": [
+                ("20262027-guz-vize-c", 3, 1),
+                ("20262027-guz-vize-d", 2, 1),
+                ("20262027-guz-vize-d", 14, 4),
+                ("20252026-guz-final-a", 17, 9),
+                ("20222023-guz-final-b", 15, 9),
+                ("20222023-guz-vize-a", 4, 1),
+            ],
+        }
+        for slug, items in want.items():
+            found = {}
+            for exam in annotate_questions(slug):
+                for q in exam.get("questions") or []:
+                    found[(exam.get("exam_id"), q.get("n"))] = (q.get("unit"), q.get("unit_source"))
+            for exam_id, n, unit in items:
+                self.assertEqual(found.get((exam_id, n)), (unit, "manual"), f"{slug}/{exam_id}#{n}")
+
+        # Taşınan anahtar kelimeler 2. üniteyi verir.
+        u, _ = classify_unit(
+            "Hz. Ebû Bekir'in halife olduktan sonra yapması gereken ilk iş aşağıdakilerden hangisidir?",
+            "yalancı peygamberlerle mücadele",
+            slug="islam-mezhepleri-tarihi",
+        )
+        self.assertEqual(u, 2)

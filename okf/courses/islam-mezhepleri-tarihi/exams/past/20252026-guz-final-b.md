@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T22:10:47Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-22T08:12:44Z }
 resource: /courses/islam-mezhepleri-tarihi/exams/past/20252026-guz-final-b.md
 ---
 
@@ -284,9 +284,9 @@ E) Tanrı insan suretinde dünyaya gelecektir.
 
 ## 16. Şiilik ve Sünniliğin mehdi konusundaki temel ayrılık noktası aşağıdakilerden hangisidir?
 
-*Ünite:* Şiîlik I
+*Ünite:* Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler
 
-*İlgili bölümler:* 5. bölüm (İslam Toplumunun Temel Ayrılığı: Şia ve İmamet); 6. bölüm (Günümüze Ulaşan Kollarıyla Şia: Zeydiyye ve İsmailiyye)
+*İlgili bölümler:* 9. bölüm (Mehdilik İnancı ve Geç Dönem Mezhepler)
 
 *Anahtar kelimeler:* Sünniliğin
 
@@ -298,7 +298,7 @@ C) Mehdiye inanmanın temel bir inanç esası olup olmadığı meselesi *
 D) Mehdinin gelişinin habercisi konumundaki kimi gelişmelerin içeriği
 E) Mehdi konusunda verilen bilgilerin içeriklerin birbirine benzemesi
 
-**Çözüm:** Doğru cevap C) Mehdiye inanmanın temel bir inanç esası olup olmadığı meselesi; konu ünitesi Şiîlik I; ilgili ders bölümleri 5. bölüm, 6. bölüm.
+**Çözüm:** Doğru cevap C) Mehdiye inanmanın temel bir inanç esası olup olmadığı meselesi; konu ünitesi Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler; ilgili ders bölümleri 9. bölüm.
 
 ## 17. Aşağıdakilerden hangisi Ahmedîliğin doğuşuna zemin hazırlayan sosyo-kültürel koşullardan biri değildir?
 

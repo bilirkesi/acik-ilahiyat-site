@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T22:10:47Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-22T08:12:44Z }
 resource: /courses/islam-mezhepleri-tarihi/exams/past/20252026-guz-final-a.md
 ---
 
@@ -302,9 +302,9 @@ E) Dâvûd soyundan olacak, İsrâiloğullarını esaretten ve sürgünden kurta
 
 ## 17. Şiilik ve Sünniliğin mehdi konusundaki temel ayrılık noktası aşağıdakilerden hangisidir?
 
-*Ünite:* Şiîlik I
+*Ünite:* Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler
 
-*İlgili bölümler:* 5. bölüm (İslam Toplumunun Temel Ayrılığı: Şia ve İmamet); 6. bölüm (Günümüze Ulaşan Kollarıyla Şia: Zeydiyye ve İsmailiyye)
+*İlgili bölümler:* 9. bölüm (Mehdilik İnancı ve Geç Dönem Mezhepler)
 
 *Anahtar kelimeler:* Sünniliğin
 
@@ -316,7 +316,7 @@ C) Allah’ın inkar edilmesinin mehdinin gelişini bildiren alametler arasında
 D) Mehdiye inanmanın temel bir inanç esası olup olmadığı meselesi *
 E) Mehdi konusunda verilen bilgilerin içeriklerin birbirine benzemesi
 
-**Çözüm:** Doğru cevap D) Mehdiye inanmanın temel bir inanç esası olup olmadığı meselesi; konu ünitesi Şiîlik I; ilgili ders bölümleri 5. bölüm, 6. bölüm.
+**Çözüm:** Doğru cevap D) Mehdiye inanmanın temel bir inanç esası olup olmadığı meselesi; konu ünitesi Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler; ilgili ders bölümleri 9. bölüm.
 
 ## 18. İhvân-ı Müslimîn teşkilatının kurucusu aşağıdakilerden hangisidir?
 

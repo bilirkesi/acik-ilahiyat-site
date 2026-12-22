@@ -394,6 +394,9 @@ UNIT_KEYWORDS: dict[int, list[str]] = {
         "psikolojik sebep", "kurtarici bekleme", "yapay olarak urat",
         "din alanindaki farklil", "ortamin izlerini", "ortamın izlerini",
         "din alanındaki farklılaşmaların", "farklılaşmaların birer ürünü",
+        # Hz. Ebû Bekir'in ridde ile mücadelesi (s. 28) ve Hz. Osman'ın hilafetinin
+        # zayıflaması (s. 29-30) kitabın 2. ünitesinde; 3. üniteden buraya taşındı (2026-12-22).
+        "yalancı peygamber", "hilafetinin zayıflaması",
     ],
     3: [
         "harici", "hârici", "haricilik", "hricilik", "ibadiye", "ibâdiye",
@@ -406,9 +409,9 @@ UNIT_KEYWORDS: dict[int, list[str]] = {
         "ibâd", "yasir", "selefîlik", "selefilik", "hadis ehli",
         "tahkime gitmesi", "tahrime", "tahkim olayi", "tahkim olayı",
         "haricilerin", "hariciler", "hâricîler", "hâriciler",
-        # Hz. Ebû Bekir'in ilk işi (ridde), Hz. Osman'ın hilafetinin zayıflaması ve
-        # Sıffîn'de mushafın mızraklara takılması: ilk siyasi-itikadi mezhepleşme.
-        "yalancı peygamber", "hilafetinin zayıflaması", "mızrakların ucuna",
+        # Sıffîn'de mushafın mızraklara takılması (Tahkîm) ilk siyasi-itikadi
+        # mezhepleşmedir; ridde ve Hz. Osman'ın hilafetinin zayıflaması 2. ünitede.
+        "mızrakların ucuna",
     ],
     4: [
         "ehl-i sunnet", "ehlisunnet", "ehl-i sünnet", "esarî", "esari",

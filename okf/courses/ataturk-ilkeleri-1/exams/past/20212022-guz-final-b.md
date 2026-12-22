@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T22:10:47Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-22T08:12:44Z }
 resource: /courses/ataturk-ilkeleri-1/exams/past/20212022-guz-final-b.md
 ---
 
@@ -20,9 +20,9 @@ Ders: Atatürk İlkeleri ve İnkılap Tarihi · AÖF. 20 soru. Cevap anahtarı v
 
 ## 1. Misak-ı Millî ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?
 
-*Ünite:* Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu
+*Ünite:* Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri
 
-*İlgili bölümler:* 3. bölüm (Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu)
+*İlgili bölümler:* 4. bölüm (Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri)
 
 *Anahtar kelimeler:* Misak-ı Millî
 
@@ -34,7 +34,7 @@ C) İtilaf Devletleri'ne karşı Türk milletinin boyun eğmeyeceğinin kanıtı
 D) Türk vatanının sınırlarını çizmiş ve bu vatan sınırlarının parçalanamaz ve bölünemez olduğunu açıklamıştır.
 E) Misak-ı Millî kararlarına göre , Havza ve Amasya Genelgeleri hazırlanmış ve yayımlanmıştır. *
 
-**Çözüm:** Doğru cevap E) Misak-ı Millî kararlarına göre , Havza ve Amasya Genelgeleri hazırlanmış ve yayımlanmıştır.; konu ünitesi Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu; ilgili ders bölümleri 3. bölüm.
+**Çözüm:** Doğru cevap E) Misak-ı Millî kararlarına göre , Havza ve Amasya Genelgeleri hazırlanmış ve yayımlanmıştır.; konu ünitesi Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri; ilgili ders bölümleri 4. bölüm.
 
 ## 2. Sultan Abdülmecit’in yayımladığı mülki ıslahat programıdır. Bu ferman geleneksel yapıyı kökten sarsacak yenilikler getirmekteydi. Müslim-gayrimüslim eşitliği, Yunan ve Sırp isyanlarıyla birlikte milliyetçi bir tutum sergileyen gayrimüslimlerin imparatorluktan ayrılmasını önlemek amacıyla ortaya atılan ve daha sonra sık sık vurgu yapılan bir Osmanlı milleti teşkil etmeyi hedefleyen önemli projenin ilk adımıydı. Yukarıdaki sözü edilen durum aşağıdakilerden hangisi ile ilgilidir?
 
@@ -236,9 +236,9 @@ E) İkili eğitim anlaşmasının yapılması
 
 ## 13. Mustafa Kemal Paşa'nın 1 Nisan 1923 tarihinde TBMM'de seçim kararı alındıktan sonra 8 Nisan'da Müdafaa-i Hukuk Grubu'na açıkladığı ilkelere ne ad verilir?
 
-*Ünite:* Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri
+*Ünite:* Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler
 
-*İlgili bölümler:* 4. bölüm (Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri)
+*İlgili bölümler:* 7. bölüm (Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler)
 
 *Anahtar kelimeler:* Mustafa Kemal Paşa'nın, Nisan, TBMM'de, Nisan'da Müdafaa-i Hukuk Grubu'na
 
@@ -250,7 +250,7 @@ C) Milli Umdeler Beyannamesi *
 D) Misak-ı İktisadi
 E) Misak-ı Maarif
 
-**Çözüm:** Doğru cevap C) Milli Umdeler Beyannamesi; konu ünitesi Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri; ilgili ders bölümleri 4. bölüm.
+**Çözüm:** Doğru cevap C) Milli Umdeler Beyannamesi; konu ünitesi Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler; ilgili ders bölümleri 7. bölüm.
 
 ## 14. Lozan Barış Konferansı'nda çözülemeyen Musul meselesinin çözümü için bir araya gelen Türk ve İngiliz heyetleri arasında yapılan görüşme aşağıdakilerden hangisidir?
 

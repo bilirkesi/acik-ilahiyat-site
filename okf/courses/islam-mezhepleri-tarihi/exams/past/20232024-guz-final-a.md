@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T21:52:40Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-22T08:12:44Z }
 resource: /courses/islam-mezhepleri-tarihi/exams/past/20232024-guz-final-a.md
 ---
 
@@ -302,9 +302,9 @@ E) Ahmedîlik *
 
 ## 17. Şiî Mehdi tasavvurlarındaki ortak nokta aşağıdakilerden hangisidir?
 
-*Ünite:* Şiîlik I
+*Ünite:* Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler
 
-*İlgili bölümler:* 5. bölüm (İslam Toplumunun Temel Ayrılığı: Şia ve İmamet); 6. bölüm (Günümüze Ulaşan Kollarıyla Şia: Zeydiyye ve İsmailiyye)
+*İlgili bölümler:* 9. bölüm (Mehdilik İnancı ve Geç Dönem Mezhepler)
 
 *Anahtar kelimeler:* Mehdi
 
@@ -316,7 +316,7 @@ C) Mehdi, Hz. Peygamber neslindendir ve adı Muhammed b. Abdullah olacaktır.
 D) Mehdi’nin on ikinci imamdır.
 E) Mehdi olarak kabul edilen imamlar ölmemiştir, belirli bir yerde gizlenmiş ve zamanı gelince mutlaka dönecektir. *
 
-**Çözüm:** Doğru cevap E) Mehdi olarak kabul edilen imamlar ölmemiştir, belirli bir yerde gizlenmiş ve zamanı gelince mutlaka dönecektir.; konu ünitesi Şiîlik I; ilgili ders bölümleri 5. bölüm, 6. bölüm.
+**Çözüm:** Doğru cevap E) Mehdi olarak kabul edilen imamlar ölmemiştir, belirli bir yerde gizlenmiş ve zamanı gelince mutlaka dönecektir.; konu ünitesi Mehdilik İnancı Temelinde Oluşan Geç Dönem Mezhepler; ilgili ders bölümleri 9. bölüm.
 
 ## 18. Aşağıdakilerden hangisi İhyacıların eğitim-öğretim alanındaki ıslah düşüncelerinden biri değildir?
 

@@ -10,7 +10,7 @@ term: guz
 question_count: 60
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T22:10:47Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-22T08:12:44Z }
 resource: /courses/turk-dili-1/exams/past/20242025-guz-final-a.md
 ---
 
@@ -674,9 +674,9 @@ E) Arabanın egzozu bozulunca tamirciye gitti. *
 
 ## 39. “Türk Dil Kurumunun kurulmasıyla birlikte terimler sorunu ele alınmış, açık ve anlaşılır terimlerle öğretim yapılması amacıyla Türkçe terimler türetilmesi yoluna gidilmiştir. Bu alandaki ilk çalışmalardan biri de Atatürk tarafından yapılmıştır.” Atatürk, hangi bilim dalında türettiği terimlerle kitap yazmıştır?
 
-*Ünite:* Türkçenin Gelişimi ve Tarihsel Dönemleri
+*Ünite:* Türkçenin Güncel Sorunları
 
-*İlgili bölümler:* 2. bölüm (Türk Dilinin Tarihsel Gelişimi ve Kullanılan Alfabeler)
+*İlgili bölümler:* 8. bölüm (Güncel Dil Sorunları ve Türkçenin Kullanımı)
 
 *Anahtar kelimeler:* Türk Dil Kurumunun, Türkçe, Atatürk
 
@@ -688,7 +688,7 @@ C) Coğrafya
 D) Biyoloji
 E) Geometri *
 
-**Çözüm:** Doğru cevap E) Geometri; konu ünitesi Türkçenin Gelişimi ve Tarihsel Dönemleri; ilgili ders bölümleri 2. bölüm.
+**Çözüm:** Doğru cevap E) Geometri; konu ünitesi Türkçenin Güncel Sorunları; ilgili ders bölümleri 8. bölüm.
 
 ## 40. Dilimizin söz varlığında karşılığı bulunsa da yabancı kaynaklı sözleri kullanmak bir özenti hâlini aldı. Günlük hayatta, çarşıda, pazarda, radyoda, televizyonda, basında, okulda, sporda kısacası her yerde yabancı kaynaklı sözler artık bilinçsizce kullanılır oldu. Aşağıdaki alıntı sözcüklere karşılık gelen Türkçe sözcük eşleştirmesinden hangisi yanlıştır?
 

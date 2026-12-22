@@ -10,7 +10,7 @@ term: guz
 question_count: 59
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T22:10:47Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-22T08:12:44Z }
 resource: /courses/ataturk-ilkeleri-1/exams/past/20232024-guz-final-a.md
 ---
 
@@ -776,9 +776,9 @@ E) Vilayat-ı Şarkiye Müdafaa-i Hukuk Cemiyeti
 
 ## 43. Sivas Kongresi sonrasında alınan kararların halka duyurulması ve millî birli ğin sağlanması için çıkarılan ve Milli Mücadele’nin ilk resmî yayın organı da sayılabilecek gazete aşağıdakilerden hangisidir?
 
-*Ünite:* İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar
+*Ünite:* Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri
 
-*İlgili bölümler:* 2. bölüm (İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar)
+*İlgili bölümler:* 4. bölüm (Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri)
 
 *Anahtar kelimeler:* Sivas Kongresi, Milli Mücadele’nin
 
@@ -790,7 +790,7 @@ C) Ceride-i Havadis
 D) Resimli Gazete
 E) İrade-i Milliye *
 
-**Çözüm:** Doğru cevap E) İrade-i Milliye; konu ünitesi İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar; ilgili ders bölümleri 2. bölüm.
+**Çözüm:** Doğru cevap E) İrade-i Milliye; konu ünitesi Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri; ilgili ders bölümleri 4. bölüm.
 
 ## 44. 15 Mayıs 1919'da Yunan ordusunun İzmir'i işgali ile başlayan Türk-Yunan çatışmasını sona erdiren antlaşma aşağıdakilerden hangisidir?
 
@@ -992,9 +992,9 @@ E) Teşkilat-ı Maarif Kanunu
 
 ## 55. üç ayrı dönem görev yapmış, 1927 yılından itibaren faaliyetlerini bitirmiştir. Ancak kanun yürürlükte kalmış, nihayet 4 Mayıs 1949 yılında yürürlükten kaldırılmıştır. Yukarıdaki parçada boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
 
-*Ünite:* İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar
+*Ünite:* Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler
 
-*İlgili bölümler:* 2. bölüm (İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar)
+*İlgili bölümler:* 7. bölüm (Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler)
 
 *Anahtar kelimeler:* Mayıs, Yukarıdaki
 
@@ -1006,7 +1006,7 @@ C) Ceza Mahkemeleri
 D) Anayasa Mahkemesi
 E) İstiklal Mahkemeleri *
 
-**Çözüm:** Doğru cevap E) İstiklal Mahkemeleri; konu ünitesi İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar; ilgili ders bölümleri 2. bölüm.
+**Çözüm:** Doğru cevap E) İstiklal Mahkemeleri; konu ünitesi Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler; ilgili ders bölümleri 7. bölüm.
 
 ## 56. 1923-1932 Türk-Yunan ilişkilerinde Milletler Cemiyeti'nin tavsiyesi ile La Haye Daimi Adalet Divanı'na götürülen konu aşağıdakilerden hangisidir?
 
