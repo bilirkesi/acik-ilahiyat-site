@@ -1,7 +1,7 @@
 """Altın Sınav (#/altin), rozetler (#/madalya), Eminlik Terazisi (#/terazi), Ters Sınav (#/ters),
 Şık Otopsisi (#/otopsi), İkizler Ringi (#/ikizler), kendi kancan, Tarih Kancası (#/tarih),
 Hafıza Evi Turu (#/tur), Silinen Sayfa (#/silinen), Kök Ailesi (#/kok), Önce Yanıl (#/once),
-Nuri Hoca'ya Anlat (#/anlat) ve Ezan Arası (#/ezan) kuralları.
+Nuri Hoca'ya Anlat (#/anlat), Ezan Arası (#/ezan) ve Yürüyüş Sınavı (#/yuruyus) kuralları.
 
 Altın Sınav'ın seçim kuralı test_exam_forecast.py'dedir; burada yayımlanan liste ve tarayıcı tarafı sınanır.
 """
@@ -456,15 +456,68 @@ class TestPrayerBreak(unittest.TestCase):
         self.assertNotIn("geolocation", APP)
 
 
+class TestWalkingExam(unittest.TestCase):
+    HEAD = "\n".join([
+        re.search(r"^  const CG_FOLD = .*?;$", APP, re.M).group(0), re.search(r"^  const TR_FOLD = .*$", APP, re.M).group(0),
+        re.search(r"^  const norm = \(s\) => String.*$", APP, re.M).group(0), re.search(r"^  const OTA_RUN = .*$", APP, re.M).group(0),
+        block("  const PLAIN = {", "  let saying = "), block("  function listenChunks(", "  function lisPaint("),
+        block("  const WALK_COUNTS = ", "  const walkPool = ")])
+
+    def test_only_questions_answerable_without_seeing_the_options(self) -> None:
+        rows = [("Mu‘tezile mezhebinin kurucusu aşağıdakilerden hangisidir?", "Vâsıl b. Atâ", False, True),
+                ("Arapçada tek bir varlığı bildiren isme ne ad verilir?", "Müfred", False, True),
+                ("Aşağıdaki kelimelerden hangisi cem-i müennes-i sâlimdir?", "muallimât", False, False),
+                ("Aşağıdakilerden hangisi kutsal dil olarak kabul edilir?", "İbranice", False, False),
+                ("Bu dörtlükte altı çizili sözler neyi anlatır?", "Sabır", False, False),
+                ("كتاب kelimesinin çoğulu nedir?", "kütüb", False, False), ("Kitabın çoğulu nedir?", "كتب", False, False),
+                ("Dilin özelliklerinden biri nedir?", "Canlılık", True, False), ("Uzun cevaplı soru nedir?", "a" * 121, False, False)]
+        got = run_node(self.HEAD + f"process.stdout.write(JSON.stringify({json.dumps(rows)}.map(([stem, ansText, loose]) => walkOk({{ stem, ansText, loose }}))));")
+        self.assertEqual(got, [r[3] for r in rows])
+
+    def test_text_is_made_speakable(self) -> None:
+        cases = {"Kurucusu aşağıdakilerden hangisidir?": "Kurucusu hangisidir?", "Vâsıl b. Atâ": "Vasıl bin Ata", "Hz. Ali’nin oğlu": "Hazreti Alinin oğlu",
+                 "1914-1918 arası": "1914 1918 arası", "1930'da kurulan": "1930 da kurulan", "büt-> bit- örneği": "büt, bit örneği", "Med (~) işareti": "Med işareti", "Dört kapı - kırk makamı": "Dört kapı, kırk makamı"}
+        got = run_node(self.HEAD + f"process.stdout.write(JSON.stringify({json.dumps(list(cases))}.map(walkSay)));")
+        self.assertEqual(got, list(cases.values()))
+
+    def walk(self, body: str):
+        """Sahte ses ve sayaçla oturum: speak() hemen biter, setTimeout süreyi kaydeder."""
+        return run_node("\n".join([self.HEAD, """const log = []; let timers = [], games = 0, locks = 0;
+            globalThis.setTimeout = (f, ms) => { log.push(ms); timers.push(f); return timers.length; }; globalThis.clearTimeout = (i) => { if (i) timers[i - 1] = null; };
+            const flush = () => { const t = timers; timers = []; t.forEach((f) => f && f()); };
+            globalThis.SpeechSynthesisUtterance = class { constructor(t) { this.t = t; } };
+            const speechSynthesis = { cancel() {}, speak(u) { log.push(u.t); if (u.onend) u.onend(); }, paused: false };
+            const document = { getElementById: () => null, addEventListener() {} }; const study = { cards: {}, lrate: 1 };
+            const speechTag = (x) => x, courseLang = () => "tr", countGame = () => games++, sessionEnd = () => {}, sessionBegin = () => {}, showToast = () => {};""",
+            block("  let walk = null;", "  async function walkStart("), "function walkPaint() {} function walkDone() { log.push('bitti'); walkHush(); }",
+            "const list = [1, 2, 3, 4, 5].map((n) => ({ id: 'q' + n, stem: `Soru ${n} nedir?`, ansText: `Yanıt ${n}` }));",
+            "walk = { slug: 'x', list, i: 0, heard: 0, step: '', on: false, tok: 0, timer: 0, lock: null, voice: null, us: [] };", body]))
+
+    def test_question_then_five_seconds_of_silence_then_the_answer(self) -> None:
+        got = self.walk("walkAsk(); for (let k = 0; k < 10; k++) flush(); process.stdout.write(JSON.stringify({ log, games, heard: walk.heard, on: walk.on }));")
+        self.assertEqual(got["log"][:5], ["1. soru. Soru 1 nedir?", 5000, "Cevap: Yanıt 1", 1500, "2. soru. Soru 2 nedir?"])
+        self.assertEqual((got["log"][-1], got["games"], got["heard"], got["on"]), ("bitti", 1, 5, False))
+
+    def test_pause_or_leaving_the_page_silences_everything(self) -> None:
+        got = self.walk("walkAsk(); walkHush(); const n = log.length; flush(); const a = log.length - n; walkAsk(); walkStop(); const m = log.length; flush(); process.stdout.write(JSON.stringify([a, log.length - m, walk]));")
+        self.assertEqual(got, [0, 0, None])
+
+    def test_unheard_answers_are_never_marked_right(self) -> None:
+        code = block("  const WALK_COUNTS = ", "  // ---- yönlendirici")
+        self.assertEqual(re.findall(r"recordAnswer\(.*?\);", code), ['recordAnswer(list[+b.dataset.walkMiss].id, false, 1, "exam");'])
+
+
 class TestRoutes(unittest.TestCase):
     def test_tell_and_prayer_break_pages_are_wired(self) -> None:
         nav = next(x for x in APP.splitlines() if 'href === "#/sinavlar" &&' in x)
         self.assertIn('"harfler", "ezan"]', nav)
-        self.assertIn('"kok", "anlat"]', nav)
-        self.assertIn('"ikizler", "ezan"].includes(parts[0])', APP)
+        self.assertIn('"kok", "anlat", "yuruyus"]', nav)
+        self.assertIn('"ikizler", "ezan", "yuruyus"].includes(parts[0])', APP)
         self.assertIn('parts[0] === "anlat") need.add("interactive");', APP)
         self.assertIn('parts[0] === "anlat") { html = viewTell(query); bind = () => bindTell(query); }', APP)
         self.assertIn('parts[0] === "ezan") { html = viewEzan(); bind = bindEzan; }', APP)
+        self.assertIn('parts[0] === "yuruyus") { html = viewWalk(query); bind = () => bindWalk(query); }', APP)
+        self.assertIn("lisStop();\n    walkStop();", APP)  # sayfadan çıkınca ses susar
 
     def test_root_and_pre_guess_pages_are_wired(self) -> None:
         nav = next(x for x in APP.splitlines() if 'href === "#/sinavlar" &&' in x)
