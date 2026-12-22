@@ -856,6 +856,313 @@
      }
     ]
    },
+   "hareke": [
+    {
+     "ar": "مُكْرِم",
+     "okunus": "mükrim",
+     "anlam": "ağırlayan",
+     "su": "a",
+     "serit": 2,
+     "panel": 4
+    },
+    {
+     "ar": "مُحْضِر",
+     "okunus": "muhzır",
+     "anlam": "hazır eden",
+     "su": "a",
+     "serit": 2,
+     "panel": 4
+    },
+    {
+     "ar": "مُخْرِج",
+     "okunus": "muhric",
+     "anlam": "çıkaran",
+     "su": "a",
+     "serit": 2,
+     "panel": 4
+    },
+    {
+     "ar": "مُفْرِط",
+     "okunus": "müfrit",
+     "anlam": "aşırı giden",
+     "su": "a",
+     "serit": 2,
+     "panel": 4
+    },
+    {
+     "ar": "مُنْكَر",
+     "okunus": "münker",
+     "anlam": "inkâr edilmiş",
+     "su": "b",
+     "serit": 2,
+     "panel": 5
+    },
+    {
+     "ar": "مُحْكَم",
+     "okunus": "muhkem",
+     "anlam": "sağlamlaştırılmış",
+     "su": "b",
+     "serit": 2,
+     "panel": 5
+    },
+    {
+     "ar": "مُلْحَق",
+     "okunus": "mülhak",
+     "anlam": "ilâve olunmuş",
+     "su": "b",
+     "serit": 2,
+     "panel": 5
+    },
+    {
+     "ar": "مُجْبَر",
+     "okunus": "mücber",
+     "anlam": "zorlanmış",
+     "su": "b",
+     "serit": 2,
+     "panel": 5
+    },
+    {
+     "ar": "مُعَلِّم",
+     "okunus": "mu'allim",
+     "anlam": "öğreten",
+     "su": "a",
+     "serit": 3,
+     "panel": 4
+    },
+    {
+     "ar": "مُدَرِّس",
+     "okunus": "müderris",
+     "anlam": "ders veren",
+     "su": "a",
+     "serit": 3,
+     "panel": 4
+    },
+    {
+     "ar": "مُدَقِّق",
+     "okunus": "müdakkık",
+     "anlam": "dikkatle araştıran",
+     "su": "a",
+     "serit": 3,
+     "panel": 4
+    },
+    {
+     "ar": "مُصَدِّق",
+     "okunus": "musaddık",
+     "anlam": "doğrulayan",
+     "su": "a",
+     "serit": 3,
+     "panel": 4
+    },
+    {
+     "ar": "مُرَكَّب",
+     "okunus": "mürekkeb",
+     "anlam": "karışmış",
+     "su": "b",
+     "serit": 3,
+     "panel": 5
+    },
+    {
+     "ar": "مُكَرَّم",
+     "okunus": "mükerrem",
+     "anlam": "ikram olunmuş",
+     "su": "b",
+     "serit": 3,
+     "panel": 5
+    },
+    {
+     "ar": "مُثَلَّث",
+     "okunus": "müselles",
+     "anlam": "üçlü, üçgen",
+     "su": "b",
+     "serit": 3,
+     "panel": 5
+    },
+    {
+     "ar": "مُشَرَّف",
+     "okunus": "müşerref",
+     "anlam": "şereflenmiş, şerefli",
+     "su": "b",
+     "serit": 3,
+     "panel": 5
+    },
+    {
+     "ar": "مُتَعَدِّد",
+     "okunus": "müte'addid",
+     "anlam": "çoğalan, birçok",
+     "su": "a",
+     "serit": 4,
+     "panel": 4
+    },
+    {
+     "ar": "مُتَحَصِّل",
+     "okunus": "mütehassıl",
+     "anlam": "meydana gelen",
+     "su": "a",
+     "serit": 4,
+     "panel": 4
+    },
+    {
+     "ar": "مُتَكَبِّر",
+     "okunus": "mütekebbir",
+     "anlam": "kibirli",
+     "su": "a",
+     "serit": 4,
+     "panel": 4
+    },
+    {
+     "ar": "مُتَعَرِّض",
+     "okunus": "müte'arrız",
+     "anlam": "saldıran, taarruz eden",
+     "su": "a",
+     "serit": 4,
+     "panel": 4
+    },
+    {
+     "ar": "مُتَعَهِّد",
+     "okunus": "müte'ahhid",
+     "anlam": "taahhüd eden",
+     "su": "a",
+     "serit": 4,
+     "panel": 4
+    },
+    {
+     "ar": "مُتَرَدَّد",
+     "okunus": "müteredded",
+     "anlam": "tereddüt edilen",
+     "su": "b",
+     "serit": 4,
+     "panel": 5
+    },
+    {
+     "ar": "مُتَجَسَّس",
+     "okunus": "mütecesses",
+     "anlam": "gizlice araştırılan",
+     "su": "b",
+     "serit": 4,
+     "panel": 5
+    },
+    {
+     "ar": "مُتَشَبَّث",
+     "okunus": "müteşebbes",
+     "anlam": "teşebbüs olunan",
+     "su": "b",
+     "serit": 4,
+     "panel": 5
+    },
+    {
+     "ar": "مُتَعَرَّض",
+     "okunus": "müte'arrez",
+     "anlam": "sataşılan, saldırılan",
+     "su": "b",
+     "serit": 4,
+     "panel": 5
+    },
+    {
+     "ar": "مُتَعَجَّب",
+     "okunus": "müte'acceb",
+     "anlam": "şaşılan",
+     "su": "b",
+     "serit": 4,
+     "panel": 5
+    },
+    {
+     "ar": "مُتَكَامِل",
+     "okunus": "mütekâmil",
+     "anlam": "olgunlaşmış",
+     "su": "a",
+     "serit": 5,
+     "panel": 4,
+     "not": "Anlamı edilgen gibi durur ama işi ona başkası yapmadı, kendisi olgunlaştı."
+    },
+    {
+     "ar": "مُتَجَاهِل",
+     "okunus": "mütecâhil",
+     "anlam": "bilmezlikten gelen",
+     "su": "a",
+     "serit": 5,
+     "panel": 4
+    },
+    {
+     "ar": "مُتَمَايِل",
+     "okunus": "mütemâyil",
+     "anlam": "bir tarafa meyleden, yönelen",
+     "su": "a",
+     "serit": 5,
+     "panel": 4
+    },
+    {
+     "ar": "مُتَنَاقِص",
+     "okunus": "mütenâkıs",
+     "anlam": "noksanlaşan, azalan",
+     "su": "a",
+     "serit": 5,
+     "panel": 4
+    },
+    {
+     "ar": "مُتَعَارَف",
+     "okunus": "müte'âref",
+     "anlam": "meşhur, ünlü",
+     "su": "b",
+     "serit": 5,
+     "panel": 5
+    },
+    {
+     "ar": "مُتَدَاوَل",
+     "okunus": "mütedâvel",
+     "anlam": "elden ele gezdirilen",
+     "su": "b",
+     "serit": 5,
+     "panel": 5
+    },
+    {
+     "ar": "مُحَافِظ",
+     "okunus": "muhâfız",
+     "anlam": "koruyan",
+     "su": "a",
+     "serit": 6,
+     "panel": 3
+    },
+    {
+     "ar": "مُخَابِر",
+     "okunus": "muhâbir",
+     "anlam": "haber veren",
+     "su": "a",
+     "serit": 6,
+     "panel": 3
+    },
+    {
+     "ar": "مُقَابِل",
+     "okunus": "mukābil",
+     "anlam": "karşılık olan",
+     "su": "a",
+     "serit": 6,
+     "panel": 3
+    },
+    {
+     "ar": "مُخَاطَب",
+     "okunus": "muhâtab",
+     "anlam": "kendisine hitab edilen",
+     "su": "b",
+     "serit": 6,
+     "panel": 4
+    },
+    {
+     "ar": "مُشَاهَد",
+     "okunus": "müşâhed",
+     "anlam": "görülen, görülmüş",
+     "su": "b",
+     "serit": 6,
+     "panel": 4
+    },
+    {
+     "ar": "مُبَارَك",
+     "okunus": "mübârek",
+     "anlam": "bereketlenmiş, uğurlu",
+     "su": "b",
+     "serit": 6,
+     "panel": 4
+    }
+   ],
    "seritler": [
     {
      "id": 1,

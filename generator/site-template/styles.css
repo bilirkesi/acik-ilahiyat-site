@@ -1667,6 +1667,19 @@ p, li, dd, blockquote, figcaption { text-wrap: pretty; }
 .cz-hide .cz-bal.cz-open { filter: none; }
 .cz-game { margin: 1rem 0 1.5rem; }
 .cz-game-img { display: block; width: min(100%, 340px); height: auto; aspect-ratio: 768 / 1029; border: 2px solid var(--ink); border-radius: 6px; margin: .5rem 0 .75rem; background: var(--surface-3); }
+/* hareke oyunu: iki karelik soru-cevap şeridi, düğmeler suyun renginde */
+.cz-hk-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 340px)); gap: 1rem; margin: .5rem 0 .75rem; align-items: start; }
+.cz-hk-ans:empty { display: none; }
+.cz-hk-w { font-size: 1.9rem; line-height: 1.8; padding: 0 .15em; }
+.cz-hk-pick { display: flex; flex-wrap: wrap; gap: .6rem; margin-bottom: .75rem; }
+.cz-hk-pick .btn { flex: 1 1 9rem; max-width: 20rem; min-height: 3rem; border-width: 2px; color: var(--ink); }
+.cz-hk-pick .cz-hk-a { border-color: #2b6cb0; background: color-mix(in srgb, #2b6cb0 18%, transparent); }
+.cz-hk-pick .cz-hk-b { border-color: #b7791f; background: color-mix(in srgb, #d69e2e 26%, transparent); }
+.cz-hk-pick .btn.right { outline: 3px solid var(--ok); }
+.cz-hk-pick .btn.wrong { outline: 3px solid var(--bad); }
+.cz-hk-miss li { margin: .3rem 0; }
+@media (prefers-reduced-motion: no-preference) { .cz-hk-in { animation: cz-hk-in .25s ease-out; } }
+@keyframes cz-hk-in { from { opacity: 0; transform: translateY(12px); } }
 .cz-panel.cz-now { outline: 3px solid var(--gold); outline-offset: 3px; }
 .cz-map { margin: 1rem 0 1.5rem; max-width: 420px; }
 .cz-map-box { position: relative; }
