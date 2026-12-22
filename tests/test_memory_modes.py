@@ -1,5 +1,6 @@
 """Altın Sınav (#/altin), rozetler (#/madalya), Eminlik Terazisi (#/terazi), Ters Sınav (#/ters),
-Şık Otopsisi (#/otopsi), İkizler Ringi (#/ikizler), kendi kancan ve Tarih Kancası (#/tarih) kuralları.
+Şık Otopsisi (#/otopsi), İkizler Ringi (#/ikizler), kendi kancan, Tarih Kancası (#/tarih),
+Hafıza Evi Turu (#/tur) ve Silinen Sayfa (#/silinen) kuralları.
 
 Altın Sınav'ın seçim kuralı test_exam_forecast.py'dedir; burada yayımlanan liste ve tarayıcı tarafı sınanır.
 """
@@ -266,7 +267,69 @@ class TestTimeline(unittest.TestCase):
             self.assertIn((unit.get(name), p), panels, name)
 
 
+@unittest.skipUnless(shutil.which("node"), "node yok")
+class TestMemoryTour(unittest.TestCase):
+    def test_every_room_of_every_comic_is_walked_in_panel_order(self) -> None:
+        for path in sorted((ROOT / "data").glob("*/cizgi.json")):
+            for u in json.loads(path.read_text(encoding="utf-8-sig"))["uniteler"]:
+                want = [f"s{s['id']}p{i}" for s in u["seritler"] for i in range(1, len(s["paneller"]) + 1)]
+                got = run_node(block("  function tourStops(", "  const roomName") + f"const u = {json.dumps(u)};"
+                               "process.stdout.write(JSON.stringify([tourStops(u, 0).map((x) => x.at),"
+                               " u.seritler.flatMap((s) => tourStops(u, +s.id).map((x) => x.at))]));")
+                self.assertEqual(got, [want, want], (path.parent.name, u["unite"]))
+
+    def test_hook_and_balloons_stay_closed_until_the_learner_answers(self) -> None:
+        stop = block("      const stop = () => {", "      const finish = () => {")
+        before, after = stop.split('root.querySelector("#tur-show").onclick')
+        for closed in ("kanca", "czBalsHtml"):
+            self.assertNotIn(closed, before)
+            self.assertIn(closed, after)
+
+
+@unittest.skipUnless(shutil.which("node"), "node yok")
+class TestErasedPage(unittest.TestCase):
+    def run_erase(self, body: str):
+        fold = re.search(r"^  const CG_FOLD = .*?;$", APP, re.M | re.S).group(0)
+        return run_node("\n".join([
+            "globalThis.window = {};", (ROOT / "site" / "interactive.js").read_text(encoding="utf-8"),
+            fold, "const TR_FOLD = CG_FOLD; const INTERACTIVE = () => window.INTERACTIVE;",
+            "const shuffle = (a) => a.sort(() => Math.random() - 0.5);",
+            re.search(r"^  const norm = \(s\) => String.*$", APP, re.M).group(0),
+            block("  const ERASE_SHARE = [", "  function erasePick("),
+            f"process.stdout.write(JSON.stringify((() => {{ {body} }})()));"]))
+
+    def test_every_chapter_has_a_text_and_splitting_loses_nothing(self) -> None:
+        slugs = {s: len(json.loads((ROOT / "data" / s / "study_plan.json").read_text(encoding="utf-8-sig"))["chapters"])
+                 for s in ("ataturk-ilkeleri-1", "islam-mezhepleri-tarihi", "turk-dili-1", "osmanlica-1")}
+        rows = self.run_erase(f"""const out = []; for (const [s, k] of Object.entries({json.dumps(slugs)})) for (let n = 1; n <= k; n++)
+            out.push([s, n, eraseText(s, n).map((x) => [x.d, eraseWords(x.d).map((w) => w.join("")).join(" "), eraseOrder(eraseWords(x.d)).length, eraseWords(x.d).filter((w) => w[1]).length])]);
+            return out;""")
+        for slug, n, items in rows:
+            self.assertGreaterEqual(len(items), 4, (slug, n))
+            for text, joined, erased, words in items:
+                self.assertEqual(joined, " ".join(text.split()))
+                self.assertEqual(erased, words)  # son turda her kelime silinir
+
+    def test_long_words_go_first_and_the_last_round_erases_all(self) -> None:
+        share, words = self.run_erase("""const w = eraseWords("Tımar ve iltizam ile vergi: %40'ına el konuldu."); return [ERASE_SHARE, eraseOrder(w).map((i) => w[i][1])];""")
+        self.assertEqual(share, sorted(share))
+        self.assertEqual((len(share), share[0], share[-1]), (5, 0, 1))
+        self.assertEqual(set(words[-3:]), {"ve", "ile", "el"})
+
+    def test_check_ignores_suffixes_and_reads_arabic_script(self) -> None:
+        r = self.run_erase("""const hit = (d, m) => eraseCheck(d, m).filter((w) => w.key && w.hit).map((w) => w.w);
+            return [hit("1839'da Gülhane'de okundu.", "gülhane 1839 okundu"), hit("Sağır kef (كاف) ile", "كاف"), hit("Meclis açıldı", ""), hit("Meclis ve ordu", "ve")];""")
+        self.assertEqual(r, [["1839'da", "Gülhane'de", "okundu"], ["كاف"], [], []])
+
+
 class TestRoutes(unittest.TestCase):
+    def test_tour_and_erased_page_are_wired(self) -> None:
+        nav = next(x for x in APP.splitlines() if 'href === "#/sinavlar" &&' in x)
+        for key, bundle, fn in (("tur", "cizgi", "Tour"), ("silinen", "interactive", "Erase")):
+            self.assertIn(f'"{key}"', nav)
+            self.assertIn(f'parts[0] === "{key}") need.add("{bundle}");', APP)
+            self.assertIn(f'parts[0] === "{key}") {{ html = view{fn}(query); bind = () => bind{fn}(query); }}', APP)
+
     def test_timeline_page_is_wired(self) -> None:
         nav = next(x for x in APP.splitlines() if 'href === "#/sinavlar" &&' in x)
         self.assertIn('"tarih"', nav)

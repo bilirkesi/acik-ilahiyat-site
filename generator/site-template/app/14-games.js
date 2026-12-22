@@ -136,7 +136,7 @@
 
   function gameStripHtml(c, n) {
     if (gamePool(c, n).length < 3) return "";
-    return `<div class="g-strip" data-noprint><span>Bu ünitenin kavramlarıyla oyna:</span>${Object.keys(GAME_KINDS).map((k) => `<a class="btn ghost sm-mini" href="#/oyunlar/${c.slug}/${n}/${k}">${GAME_KINDS[k].name}</a>`).join("")}</div>`;
+    return `<div class="g-strip" data-noprint><span>Bu ünitenin kavramlarıyla oyna:</span>${Object.keys(GAME_KINDS).map((k) => `<a class="btn ghost sm-mini" href="#/oyunlar/${c.slug}/${n}/${k}">${GAME_KINDS[k].name}</a>`).join("")}<a class="btn ghost sm-mini" href="#/silinen?ders=${c.slug}&unite=${n}">Silinen Sayfa</a></div>`;
   }
 
   function gameShell(c, u, kind, body) {
@@ -1049,3 +1049,143 @@
     };
   }
 
+  // ---- #/tur: hafıza evi turu ----------------------------------------------------------------------
+  // Çizgi romanın odaları (şerit) sırayla gezilir: panel yazısız gelir, balon ve kanca hatırladıktan sonra açılır.
+  function tourStops(u, room) {
+    return u.seritler.filter((s) => !room || +s.id === room).flatMap((s) => s.paneller.map((p, i) => ({ s, p, i, at: `s${s.id}p${i + 1}` })));
+  }
+  const roomName = (s) => s.baslik.split(":")[0];
+  function tourPick(query) {
+    const list = COURSES.filter((c) => ((CIZGI()[c.slug] || {}).uniteler || []).length);
+    const c = list.find((x) => x.slug === query.ders) || list[0];
+    if (!c) return { list };
+    const us = CIZGI()[c.slug].uniteler, u = us.find((x) => x.unite === +query.unite) || us[0];
+    const room = query.oda === "0" ? 0 : +(u.seritler.find((s) => +s.id === +query.oda) || u.seritler[0]).id;
+    return { list, c, us, u, room };
+  }
+  function viewTour(query) {
+    const { list, c, us, u, room } = tourPick(query);
+    const head = `<p class="crumbs"><a href="#/sinavlar">Sınavlar</a> / Hafıza Evi Turu</p><p class="eyebrow">Hafıza</p><h1>Hafıza Evi Turu</h1>`;
+    if (!c) return `${head}<p class="muted">Çizgi roman paketi yüklenemedi. İnternete bağlanınca sayfayı yenile.</p>`;
+    const at = (n, o) => `#/tur?ders=${c.slug}&unite=${n}&oda=${o}`;
+    return `${head}<p class="lead muted">Odaları sırayla gez. Her durakta sahne yazısız gelir: burada ne olduğunu ve neyi hatırlattığını söyle, sonra aç.</p>
+      <div class="chip-row filter-row">${list.map((x) => chipLink(`#/tur?ders=${x.slug}`, x === c, esc(x.subject))).join("")}</div>
+      <div class="chip-row filter-row">${us.map((x) => chipLink(at(x.unite, x.seritler[0].id), x === u, `Ünite ${x.unite}`)).join("")}</div>
+      <div class="chip-row filter-row">${u.seritler.map((s) => chipLink(at(u.unite, s.id), +s.id === room, `${s.id}. ${esc(roomName(s))}`)).join("")}${chipLink(at(u.unite, 0), !room, "Bütün ev")}</div>
+      <p class="muted small">Bu üniteyi henüz okumadıysan önce <a href="#/course/${c.slug}/cizgi/${u.unite}">çizgi romanını oku</a>.</p>
+      <div id="tur-root"></div>`;
+  }
+  function bindTour(query) {
+    const root = document.getElementById("tur-root");
+    if (!root) return;
+    const { c, us, u, room } = tourPick(query), hl = czHighlighter(u);
+    const href = (x) => `#/course/${c.slug}/cizgi/${u.unite}?p=${x.at}`;
+    const walk = (stops) => {
+      const missed = [];
+      let i = 0;
+      const stop = () => {
+        const x = stops[i], next = stops[i + 1];
+        root.innerHTML = `<div class="q"><p class="rev-k" id="tur-at" tabindex="-1">${esc(roomName(x.s))} · Durak ${i + 1}/${stops.length}</p>
+          <img class="cz-game-img" src="${esc(x.p.gorsel)}" alt="${esc(x.p.sahne)}" width="768" height="1029" decoding="async">
+          <div id="tur-open" aria-live="polite"><p><b>Burada ne oluyor, sana neyi hatırlatıyor?</b></p>
+          <div class="btn-row"><button class="btn" type="button" id="tur-show">Söyledim, aç</button></div></div></div>`;
+        if (next) new Image().src = next.p.gorsel;
+        root.querySelector("#tur-show").onclick = () => {
+          root.querySelector("#tur-open").innerHTML = `${czBalsHtml(x.p, hl)}<p class="hook"><b>Hafıza kancası:</b> ${hl(x.p.kanca)} <span class="muted small">Kitap s. ${esc(x.p.sayfa)}</span></p>
+            <div class="btn-row" role="group" aria-label="Hatırladın mı?"><button class="btn" type="button" data-ok="1">Hatırladım</button><button class="btn ghost" type="button" data-ok="0">Hatırlamadım</button></div>`;
+          root.querySelectorAll("[data-ok]").forEach((b) => (b.onclick = () => {
+            if (b.dataset.ok === "0") missed.push(x);
+            i++;
+            if (next) { stop(); root.querySelector("#tur-at").focus({ preventScroll: true }); root.scrollIntoView({ block: "start" }); } else finish();
+          }));
+          root.querySelector("[data-ok]").focus({ preventScroll: true });
+        };
+      };
+      const finish = () => {
+        countGame();
+        const ok = stops.length - missed.length, k = u.seritler.findIndex((s) => +s.id === room), after = room ? u.seritler[k + 1] : null;
+        root.innerHTML = `<div class="result ${ok / stops.length >= 0.6 ? "pass" : "fail"} game-result" tabindex="-1"><p class="eyebrow">Tur bitti</p><h2>${ok}/${stops.length} durak aklında</h2>
+            <div class="btn-row">${missed.length ? `<button class="btn ghost on-dark" type="button" id="tur-missed">Takıldıklarını yeniden gez</button>` : ""}${after ? `<a class="btn ghost on-dark" href="#/tur?ders=${c.slug}&unite=${u.unite}&oda=${after.id}">Sonraki oda: ${esc(roomName(after))}</a>` : ""}<button class="btn ghost on-dark" type="button" id="tur-again">Baştan gez</button></div></div>
+          ${missed.length ? `<h2>Takıldığın duraklar</h2><ul class="ok-list">${missed.map((x) => `<li><a href="${esc(href(x))}"><b>${esc(roomName(x.s))}, panel ${x.i + 1}</b><span>${esc(x.p.kanca)}</span></a></li>`).join("")}</ul>` : ""}`;
+        if (missed.length) root.querySelector("#tur-missed").onclick = () => walk(missed);
+        root.querySelector("#tur-again").onclick = () => walk(tourStops(u, room));
+        root.querySelector(".result").focus();
+      };
+      stop();
+    };
+    walk(tourStops(u, room));
+  }
+
+  // ---- #/silinen: silinen sayfa --------------------------------------------------------------------
+  // Metin bölüm panelinin "Ana çıkarımlar"ıdır. Her turda biraz daha silinir; silinen kelime sonraki turda da siliktir.
+  // Son turda yalnız başlıklar kalır, öğrenci metni yazar; yazdığı metin saklanmaz.
+  const ERASE_SHARE = [0, 0.25, 0.5, 0.75, 1];
+  const eraseText = (slug, n) => ((((INTERACTIVE()[slug] || {}).chapters || {})[String(n)] || {}).takeaways || []).filter((x) => x.t && x.d);
+  // [öndeki noktalama, kelime, sondaki noktalama]; noktalama yerinde kalır.
+  const eraseWords = (d) => String(d).split(/\s+/).filter(Boolean).map((w) => /^([^\p{L}\p{N}]*)(.*?)([^\p{L}\p{N}\p{M}]*)$/u.exec(w).slice(1));
+  // Silinme sırası: önce anlam taşıyan uzun kelimeler, en son "ve", "ile" gibi kısalar.
+  function eraseOrder(words) {
+    const ids = shuffle(words.map((w, i) => i).filter((i) => words[i][1]));
+    return ids.filter((i) => words[i][1].length > 3).concat(ids.filter((i) => words[i][1].length <= 3));
+  }
+  // Ekler farklı olabilir ("Ankara'da", "Ankara"): ilk 5 harf karşılaştırılır. Arap harfli kelimede norm() boş kalır.
+  const eraseStem = (w) => (norm(String(w).replace(/['’].*$/, "")) || String(w)).slice(0, 5);
+  const eraseKey = (w) => w.length > 3 || /[\d\u0600-\u06ff]/.test(w);
+  function eraseCheck(d, mine) {
+    const said = new Set(eraseWords(mine).map((w) => eraseStem(w[1])));
+    return eraseWords(d).map(([a, w, b]) => ({ a, w, b, key: eraseKey(w), hit: eraseKey(w) && said.has(eraseStem(w)) }));
+  }
+  function erasePick(query) {
+    const list = COURSES.filter((c) => c.chapters.some((ch, i) => eraseText(c.slug, i + 1).length));
+    const c = list.find((x) => x.slug === query.ders) || list[0];
+    const ns = c ? c.chapters.map((ch, i) => i + 1).filter((k) => eraseText(c.slug, k).length) : [];
+    return { list, c, ns, n: ns.includes(+query.unite) ? +query.unite : ns[0] };
+  }
+  function viewErase(query) {
+    const { list, c, ns, n } = erasePick(query);
+    const head = `<p class="crumbs"><a href="#/sinavlar">Sınavlar</a> / Silinen Sayfa</p><p class="eyebrow">Hafıza</p><h1>Silinen Sayfa</h1>`;
+    if (!c) return `${head}<p class="muted">Bölüm özetleri yüklenemedi. İnternete bağlanınca sayfayı yenile.</p>`;
+    return `${head}<p class="lead muted">Özeti oku; her turda biraz daha silinir. Boşlukları aklından tamamla. Beşinci turda yalnız başlıklar kalır ve metni sen yazarsın.</p>
+      <div class="chip-row filter-row">${list.map((x) => chipLink(`#/silinen?ders=${x.slug}`, x === c, esc(x.subject))).join("")}</div>
+      <div class="chip-row filter-row">${ns.map((k) => chipLink(`#/silinen?ders=${c.slug}&unite=${k}`, k === n, `${k}. bölüm`)).join("")}</div>
+      <h2><a href="#/course/${c.slug}/chapter/${n}">${esc(c.chapters[n - 1].title)}</a></h2>
+      <div id="sil-root"></div>`;
+  }
+  function bindErase(query) {
+    const root = document.getElementById("sil-root");
+    if (!root) return;
+    const { c, n } = erasePick(query), last = ERASE_SHARE.length - 1;
+    const items = eraseText(c.slug, n).map((x) => { const words = eraseWords(x.d); return { ...x, words, order: eraseOrder(words) }; });
+    const top = () => { root.querySelector("#sil-at").focus({ preventScroll: true }); root.scrollIntoView({ block: "start" }); };
+    const bar = (r) => `<p class="rev-k" id="sil-at" tabindex="-1">Tur ${r + 1}/${last + 1}</p>`;
+    const read = (r) => {
+      root.innerHTML = `<div class="q">${bar(r)}${items.map((x) => {
+        const gone = new Set(x.order.slice(0, Math.round(x.order.length * ERASE_SHARE[r])));
+        return `<h3>${txtPlain(x.t)}</h3><p class="sil-text">${x.words.map(([a, w, b], i) => esc(a) + (gone.has(i) ? `<button type="button" class="sil-gap" data-w="${esc(w)}" style="min-width:${Math.min(w.length, 14)}ch" aria-label="Silinen kelimeyi göster"></button>` : txtPlain(w)) + esc(b)).join(" ")}</p>`;
+      }).join("")}
+        ${r ? `<p class="muted small">Takılırsan boşluğa dokun, kelime görünür.</p>` : ""}
+        <div class="btn-row"><button class="btn" type="button" id="sil-next">${r + 1 === last ? "Hepsini sil, ben yazacağım" : "Okudum, biraz sil"}</button></div></div>`;
+      root.querySelectorAll(".sil-gap").forEach((b) => (b.onclick = () => { b.outerHTML = `<mark class="sil-seen">${txtPlain(b.dataset.w)}</mark>`; }));
+      root.querySelector("#sil-next").onclick = () => { if (r + 1 === last) write(); else read(r + 1); top(); };
+    };
+    const write = () => {
+      sessionBegin(); // yeni sürüm gelirse sayfa yazının ortasında yenilenmesin
+      root.innerHTML = `<div class="q">${bar(last)}<p class="muted">Kendi cümlelerinle yaz; kelimesi kelimesine aynı olması gerekmez.</p>
+        ${items.map((x, i) => `<h3 id="sil-h${i}">${txtPlain(x.t)}</h3><textarea class="tl-in" rows="3" maxlength="1000" aria-labelledby="sil-h${i}"></textarea>`).join("")}
+        <div class="btn-row"><button class="btn" type="button" id="sil-check">Metinle karşılaştır</button></div></div>`;
+      root.querySelector("#sil-check").onclick = () => done([...root.querySelectorAll("textarea")].map((t) => t.value));
+    };
+    const done = (mine) => {
+      sessionEnd();
+      countGame();
+      const res = items.map((x, i) => eraseCheck(x.d, mine[i])), keys = res.flat().filter((w) => w.key), hit = keys.filter((w) => w.hit).length;
+      root.innerHTML = `<div class="result pass game-result" id="sil-at" tabindex="-1"><p class="eyebrow">Sayfa tamamlandı</p><h2>${hit}/${keys.length} kelime metinle ortak</h2>
+          <div class="btn-row"><button class="btn ghost on-dark" type="button" id="sil-again">Baştan başla</button><a class="btn ghost on-dark" href="#/sinavlar">Sınavlar</a></div></div>
+        <p class="muted small">Sayı yalnız ortak kelimeleri gösterir, not değildir. Asıl ölçü anlam: aşağıda kendi yazdığını metinle karşılaştır. İşaretli kelimeler sende de var.</p>
+        ${items.map((x, i) => `<h3>${txtPlain(x.t)}</h3><p class="sil-text">${res[i].map((w) => esc(w.a) + (w.hit ? `<mark class="sil-seen">${txtPlain(w.w)}</mark>` : txtPlain(w.w)) + esc(w.b)).join(" ")}</p>
+          <p class="hook"><b>Sen:</b> ${mine[i].trim() ? txtPlain(mine[i].trim()) : "boş bıraktın"}</p>`).join("")}`;
+      root.querySelector("#sil-again").onclick = () => { read(0); top(); };
+      top();
+    };
+    read(0);
+  }
