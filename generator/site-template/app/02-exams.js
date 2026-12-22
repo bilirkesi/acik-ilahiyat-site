@@ -751,6 +751,7 @@
         <a class="exam-card" href="#/silinen"><span class="exam-badge">Hafıza</span><h3>Silinen Sayfa</h3><p>Bölüm özeti her okuyuşta biraz daha silinir. Beşinci turda yalnız başlıklar kalır, metni sen yazarsın.</p></a>
         <a class="exam-card" href="#/anlat"><span class="exam-badge">Hafıza</span><h3>Nuri Hoca'ya Anlat</h3><p>Bölümü kendi cümlelerinle anlat, hangi anahtar kavramları atladığını gör.</p></a>
         <a class="exam-card" href="#/ezan"><span class="exam-badge">Alışkanlık</span><h3>Ezan Arası 5 Soru</h3><p>Her vakit namazından sonra 5 soru: tekrarı gelenler, yanlışların, sonra yeniler.</p></a>
+        <a class="exam-card" href="#/yuruyus"><span class="exam-badge">Hafıza</span><h3>Yürüyüş Sınavı</h3><p>Soru sesli okunur, 5 saniye susar, cevabı söyler. Ekrana bakmadan çalış.</p></a>
         <a class="exam-card" href="#/once"><span class="exam-badge">Okumadan önce</span><h3>Önce Yanıl</h3><p>Bölümü okumadan üç soruya tahmin ver. Yanlış tahmin bile okurken dikkatini toplar; cevaplar bölümün sonunda.</p></a>
         ${rootCourse() ? `<a class="exam-card" href="#/kok"><span class="exam-badge">Osmanlıca</span><h3>Kök Ailesi</h3><p>Bir kökten türeyen kelimelerin kalıbını bul: k-t-b'den kâtib, mektûb, mekteb.</p></a>` : ""}
         <a class="exam-card" href="#/karisik?mod=deneme"><span class="exam-badge">AÖF formatı</span><h3>Deneme sınavı</h3><p>Seçtiğin derslerden 20 soru, 30 dakika. Sonunda net ve puan; 4 yanlış 1 doğruyu götürür.</p></a>

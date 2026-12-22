@@ -1423,3 +1423,187 @@
     });
     paint();
   }
+
+  // ---- #/yuruyus (Yürüyüş Sınavı): soru sesli okunur, 5 saniye susulur, cevap söylenir ----------
+  // Ekrana bakılmadığı için yalnız şıksız cevaplanabilen sorular girer: revPool'un tek doğrulu kökleri,
+  // Arap harfi ve "aşağıdaki kelimelerden hangisi…" gibi listeye bakmayı gerektiren kök olmadan.
+  const WALK_COUNTS = [10, 20, 40], WALK_THINK = 5000, WALK_GAP = 1500, WALK_ANS = 120;
+  const WALK_SKIP = /l[ae]rd[ae]n hangisi(?!dir)|hangiler|alti cizili|dortlu|metinde|parcada/;
+  function walkOk(x) {
+    const s = norm(x.stem), ota = (t) => t.search(OTA_RUN) >= 0;
+    return !x.loose && x.ansText.length <= WALK_ANS && !ota(x.stem) && !ota(x.ansText) && !WALK_SKIP.test(s)
+      && (!s.includes("asag") || /asagidakilerden hangisidir[ .]*$/.test(s));
+  }
+  // Yazı → söz: görülmeyen listeden söz edilmez, kısaltma ve işaretler okunur hâle gelir.
+  function walkSay(s) {
+    return sayText(String(s).replace(/\u00ad/g, "").replace(/aşağıdakilerden hangisidir/gi, "hangisidir")
+      .replace(/\bHz\./g, "Hazreti").replace(/(?<=\s)b\.(?=\s\p{Lu})/gu, "bin")
+      .replace(/(\d)\s*[-–]\s*(?=\d)/g, "$1 ").replace(/(\d)['’‘](?=\p{L})/gu, "$1 ").replace(/-?\s*>/g, ",").replace(/\s[-–]\s/g, ", ")
+      .replace(/\.{3,}|…|_{2,}/g, " boşluk ").replace(/[/~*$]/g, " ").replace(/\(\s*\)/g, " ")).replace(/\s+([,.?])/g, "$1").replace(/\s+/g, " ").trim();
+  }
+  const walkPool = (slug) => revPool(slug).filter(walkOk);
+  const walkCourses = () => COURSES.filter((c) => walkPool(c.slug).length >= WALK_COUNTS[0]);
+  // Önce açık hatalar, sonra karışık.
+  function walkPick(slug, n) {
+    const bad = (x) => ((study.cards[x.id] || {}).ok === false ? 1 : 0);
+    return shuffle(walkPool(slug).slice()).sort((a, b) => bad(b) - bad(a)).slice(0, n);
+  }
+  function walkArgs(query) {
+    const list = walkCourses();
+    return { list, c: list.find((x) => x.slug === query.ders) || list[0], n: WALK_COUNTS.includes(+query.n) ? +query.n : WALK_COUNTS[0] };
+  }
+  function viewWalk(query) {
+    const head = `<p class="crumbs"><a href="#/sinavlar">Sınavlar</a> / Yürüyüş Sınavı</p><p class="eyebrow">Hafıza</p><h1>Yürüyüş Sınavı</h1>`;
+    if (!("speechSynthesis" in window)) return `${head}<p class="muted">Bu tarayıcı sesli okumayı desteklemiyor. Bölümlerin sesli ders kayıtlarını dinleyebilirsin.</p>`;
+    const { list, c, n } = walkArgs(query);
+    if (!c) return `${head}<p class="muted">Soru arşivi yüklenemedi. İnternete bağlanınca sayfayı yenile.</p>`;
+    return `${head}<p class="lead muted">Soru sesli okunur, 5 saniye susar, sonra cevabı söyler. Ekrana bakman gerekmez: susunca cevabı içinden ya da sesli söyle.</p>
+      <div class="chip-row filter-row">${list.map((x) => chipLink(`#/yuruyus?ders=${x.slug}&n=${n}`, x === c, esc(x.subject))).join("")}</div>
+      <div class="chip-row filter-row">${WALK_COUNTS.map((k) => chipLink(`#/yuruyus?ders=${c.slug}&n=${k}`, k === n, `${k} soru`)).join("")}</div>
+      <div id="walk-root"></div>
+      <p class="muted small">Okuma sürerken ekran açık tutulur; ekranı kilitlersen çoğu telefonda ses durur. Yolda trafiği duyacak kadar kıs.</p>`;
+  }
+  let walk = null;
+  // Sayfa değişince router çağırır: ses, sayaç ve ekran kilidi bırakılır.
+  function walkStop() {
+    if (!walk) return;
+    walkHush();
+    walk = null;
+  }
+  function walkHush() {
+    walk.tok++;
+    walk.on = false;
+    clearTimeout(walk.timer);
+    walk.timer = 0;
+    speechSynthesis.cancel();
+    sessionEnd();
+    walkLock(false);
+  }
+  async function walkLock(on) {
+    const w = walk;
+    try {
+      if (on && !w.lock && navigator.wakeLock) {
+        const l = await navigator.wakeLock.request("screen");
+        if (walk !== w || !w.on || w.lock) { l.release(); return; } // beklerken durduruldu
+        w.lock = l;
+        l.addEventListener("release", () => { if (w.lock === l) w.lock = null; });
+      } else if (!on && w.lock) { const l = w.lock; w.lock = null; await l.release(); }
+    } catch (e) { /* desteklenmiyor ya da pil tasarrufu */ }
+  }
+  function walkSpeak(text, then) {
+    const w = walk, tok = w.tok, parts = listenChunks(text);
+    // Söz nesneleri w.us'ta tutulur: bazı tarayıcılar bırakılan nesnenin onend'ini hiç çağırmaz.
+    w.us = parts.map((t, j) => {
+      const u = new SpeechSynthesisUtterance(t);
+      u.lang = speechTag(courseLang(w.slug));
+      u.rate = study.lrate || 1;
+      try { u.voice = w.voice; } catch (e) { /* yalnız dil ile oku */ }
+      if (j === parts.length - 1) u.onend = () => { if (walk === w && w.tok === tok) then(); };
+      u.onerror = (e) => {
+        if (walk !== w || w.tok !== tok) return;
+        walkHush();
+        walkPaint();
+        if (e.error && e.error !== "interrupted" && e.error !== "canceled") showToast("Okuma durdu. Devam et düğmesine dokun.");
+      };
+      return u;
+    });
+    w.us.forEach((u) => speechSynthesis.speak(u));
+    if (speechSynthesis.paused) speechSynthesis.resume();
+  }
+  function walkWait(ms, then) {
+    const w = walk, tok = w.tok;
+    w.timer = setTimeout(() => { w.timer = 0; if (walk === w && w.tok === tok) then(); }, ms);
+  }
+  function walkAsk() {
+    const w = walk;
+    if (w.i >= w.list.length) return walkDone();
+    const x = w.list[w.i];
+    w.tok++;
+    clearTimeout(w.timer);
+    speechSynthesis.cancel();
+    w.on = true;
+    w.step = "soru";
+    walkPaint();
+    walkSpeak(`${w.i + 1}. soru. ${walkSay(x.stem)}`, () => {
+      w.step = "sus";
+      walkPaint();
+      walkWait(WALK_THINK, () => {
+        w.step = "cevap";
+        w.heard = Math.max(w.heard, w.i + 1);
+        if (w.heard === 5) countGame(); // yarıda bırakılan yürüyüş de çalışmadır
+        walkPaint();
+        walkSpeak(`Cevap: ${walkSay(x.ansText)}`, () => walkWait(WALK_GAP, () => { w.i++; walkAsk(); }));
+      });
+    });
+  }
+  async function walkStart() {
+    const w = walk;
+    if (typeof lis !== "undefined" && lis && lis.playing) lisStop();
+    if (!w.voice) {
+      const lang = courseLang(w.slug), vs = await voicesReady(1500);
+      if (walk !== w || w.on) return;
+      w.voice = pickVoice(vs, lang);
+      if (!w.voice) return showToast(`Bu cihazda ${langName(lang)} okuma sesi bulunamadı.`, "Nasıl eklerim?", () => { location.hash = "#/ses"; });
+    }
+    sessionBegin(); // yeni sürüm gelirse sayfa yürüyüşün ortasında yenilenmesin
+    walkAsk();
+    walkLock(true);
+  }
+  function walkPaint() {
+    const w = walk, root = document.getElementById("walk-root");
+    if (!root) return;
+    const x = w.list[w.i], fresh = !w.on && !w.i && !w.step;
+    const info = !w.on ? (fresh ? "Hazır" : "Duraklatıldı") : { soru: "Soru okunuyor", sus: "Sıra sende: 5 saniye", cevap: "Cevap" }[w.step];
+    const had = root.contains(document.activeElement) && document.activeElement.dataset.walk;
+    root.innerHTML = `<div class="q walk"><p class="rev-k">${w.i + 1}/${w.list.length} · ${info}</p>
+      ${fresh ? `<p>Kulaklığını tak, Başlat'a dokun ve yürü.</p>` : `<div class="qt">${txtPlain(x.stem)}</div>${w.step === "cevap" ? `<p><b>Cevap:</b> ${txtPlain(x.ansText)}</p>` : ""}`}
+      <div class="btn-row"><button class="btn" type="button" data-walk="play">${w.on ? "Duraklat" : fresh ? "Başlat" : "Devam et"}</button>
+        ${fresh ? "" : `<button class="btn ghost" type="button" data-walk="next">Sonraki soru</button>`}
+        <button class="btn ghost" type="button" data-walk="rate" aria-label="Okuma hızı">${String(study.lrate || 1).replace(".", ",")}×</button>
+        ${w.heard ? `<button class="btn ghost" type="button" data-walk="end">Bitir</button>` : ""}</div></div>`;
+    const act = {
+      play: () => { if (w.on) { walkHush(); walkPaint(); } else walkStart(); },
+      next: () => { w.i++; if (w.i >= w.list.length) walkDone(); else if (w.on) walkAsk(); else { w.step = "soru"; walkPaint(); } },
+      rate: () => { study.lrate = LISTEN_RATES[(LISTEN_RATES.indexOf(study.lrate || 1) + 1) % LISTEN_RATES.length]; saveStudy(); if (w.on) walkAsk(); else walkPaint(); },
+      end: () => walkDone(),
+    };
+    root.querySelectorAll("[data-walk]").forEach((b) => (b.onclick = act[b.dataset.walk]));
+    const again = had && root.querySelector(`[data-walk="${had}"]`);
+    if (again) again.focus({ preventScroll: true });
+  }
+  // Sitenin duymadığı cevap doğru sayılmaz; öğrenci yalnız bilemediklerini hata listesine ekler.
+  function walkDone() {
+    const w = walk, root = document.getElementById("walk-root");
+    walkHush();
+    if (!root) return;
+    const list = w.list.slice(0, w.heard);
+    root.innerHTML = `<div class="result pass game-result" id="walk-at" tabindex="-1"><p class="eyebrow">Yürüyüş bitti</p><h2>${list.length} soru dinledin</h2>
+        <div class="btn-row"><button class="btn ghost on-dark" type="button" id="walk-again">Yeni yürüyüş</button><a class="btn ghost on-dark" href="#/hatalar">Hatalarım</a></div></div>
+      ${list.length ? `<p class="muted small">Site seni duymadı, bu yüzden not vermez. Bilemediklerini işaretle; Hatalarım'a ve tekrara eklensin.</p>` : ""}
+      ${list.map((x, i) => `<div class="q"><div class="qt">${txtPlain(x.stem)}</div><p><b>Cevap:</b> ${txtPlain(x.ansText)}</p>
+        <div class="btn-row"><button class="btn ghost sm-mini" type="button" data-walk-miss="${i}">Bilemedim</button><a class="btn ghost sm-mini" href="${esc(x.href)}">Soruya git</a></div></div>`).join("")}`;
+    root.querySelectorAll("[data-walk-miss]").forEach((b) => (b.onclick = () => {
+      recordAnswer(list[+b.dataset.walkMiss].id, false, 1, "exam");
+      b.disabled = true;
+      b.textContent = "✓ Hatalarım'a eklendi";
+      paintStudyBadges();
+    }));
+    root.querySelector("#walk-again").onclick = () => { walkNew(w.slug, w.n); root.scrollIntoView({ block: "start" }); };
+    root.querySelector("#walk-at").focus({ preventScroll: true });
+    root.scrollIntoView({ block: "start" });
+  }
+  function walkNew(slug, n) {
+    walk = { slug, n, list: walkPick(slug, n), i: 0, heard: 0, step: "", on: false, tok: 0, timer: 0, lock: null, voice: null, us: [] };
+    walkPaint();
+  }
+  function bindWalk(query) {
+    if (!document.getElementById("walk-root")) return;
+    const { c, n } = walkArgs(query);
+    walkNew(c.slug, n);
+  }
+  // Ekran kapanıp açıldıysa kilit yeniden istenir; ses kesilmişse aynı soru baştan okunur.
+  document.addEventListener("visibilitychange", () => {
+    if (!walk || !walk.on || document.visibilityState !== "visible") return;
+    walkLock(true);
+    setTimeout(() => { if (walk && walk.on && !walk.timer && !speechSynthesis.speaking) walkAsk(); }, 400);
+  });
