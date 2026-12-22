@@ -2108,7 +2108,18 @@
        "cevap": 2,
        "sayfa": "141"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/osmanlica-1/cizgi-u8-s7.mp3",
+      "sure": 62.0,
+      "paneller": [
+       0.0,
+       18.46,
+       33.74,
+       46.98
+      ],
+      "kaynak": "Edge TTS (Kerem: Ahmet, hızlı ve ince; Kâtip Efendi: Ahmet, yavaş ve pes)"
+     }
     },
     {
      "id": 8,
@@ -2212,7 +2223,18 @@
        "cevap": 3,
        "sayfa": "150-151"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/osmanlica-1/cizgi-u8-s8.mp3",
+      "sure": 56.6,
+      "paneller": [
+       0.0,
+       14.52,
+       30.15,
+       43.75
+      ],
+      "kaynak": "Edge TTS (Kerem: Ahmet, hızlı ve ince; Kâtip Efendi: Ahmet, yavaş ve pes)"
+     }
     },
     {
      "id": 9,
@@ -2324,7 +2346,18 @@
        "cevap": 0,
        "sayfa": "143"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/osmanlica-1/cizgi-u8-s9.mp3",
+      "sure": 49.7,
+      "paneller": [
+       0.0,
+       16.78,
+       27.4,
+       38.9
+      ],
+      "kaynak": "Edge TTS (Kerem: Ahmet, hızlı ve ince; Kâtip Efendi: Ahmet, yavaş ve pes)"
+     }
     }
    ]
   }
