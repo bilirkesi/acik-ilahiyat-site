@@ -204,8 +204,7 @@ class TestAppParts(unittest.TestCase):
 
     def test_the_joined_source_parses(self) -> None:
         node = shutil.which("node")
-        if not node:
-            self.skipTest("node yok")
+        self.assertIsNotNone(node, "node yok")
         import subprocess
         with tempfile.NamedTemporaryFile("w", suffix=".js", delete=False, encoding="utf-8") as f:
             f.write(self.source)
@@ -215,8 +214,7 @@ class TestAppParts(unittest.TestCase):
 
     def test_the_built_app_js_is_the_joined_source(self) -> None:
         built = ROOT / "site" / "app.js"
-        if not built.exists():
-            self.skipTest("site/app.js yok")
+        self.assertTrue(built.exists(), "site/app.js yok")
         self.assertEqual(built.read_text(encoding="utf-8"), self.source)
 
 
@@ -258,8 +256,7 @@ class TestUnreviewableExport(unittest.TestCase):
 
     def test_built_data_js_ships_the_same_list(self) -> None:
         built = ROOT / "site" / "data.js"
-        if not built.exists():
-            self.skipTest("site/data.js yok")
+        self.assertTrue(built.exists(), "site/data.js yok")
         m = re.search(r"window\.UNREVIEWABLE = (\[.*?\]);", built.read_text(encoding="utf-8"))
         self.assertIsNotNone(m, "data.js window.UNREVIEWABLE taşımıyor")
         self.assertEqual(json.loads(m.group(1)), self.expected())
