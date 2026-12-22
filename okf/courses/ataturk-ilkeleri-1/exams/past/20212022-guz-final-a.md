@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-22T08:12:44Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-22T17:13:23Z }
 resource: /courses/ataturk-ilkeleri-1/exams/past/20212022-guz-final-a.md
 ---
 
@@ -38,9 +38,9 @@ E) Şehzade Faruk *
 
 ## 2. Kanlı Birinci Dünya Savaşı'nı sona erdiren mütareke ile birlikte Osmanlı Devleti, Orta Doğu ve Arap Yarımadası’ndaki topraklarından ve Kafkasya’dan vazgeçtiğini kabul etmiş oluyordu. Devlet tamamıyla parçalanmış , elinde yalnızca Anadolu ve Doğu Trakya kalmış durumdaydı. Yukarıda sözü edilen antlaşma/mütareke aşağıdakilerden hangisidir?
 
-*Ünite:* Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu
+*Ünite:* Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu
 
-*İlgili bölümler:* 1. bölüm (Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu)
+*İlgili bölümler:* 3. bölüm (Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu)
 
 *Anahtar kelimeler:* Kanlı Birinci Dünya Savaşı'nı, Osmanlı Devleti, Orta Doğu, Arap Yarımadası’ndaki, Kafkasya’dan, Devlet, Anadolu, Doğu Trakya
 
@@ -52,7 +52,7 @@ C) Lozan Antlaşması
 D) Montrö Antlaşması
 E) Mudanya Mütarekesi
 
-**Çözüm:** Doğru cevap B) Mondros Mütarekesi; konu ünitesi Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu; ilgili ders bölümleri 1. bölüm.
+**Çözüm:** Doğru cevap B) Mondros Mütarekesi; konu ünitesi Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu; ilgili ders bölümleri 3. bölüm.
 
 ## 3. Misak-ı Millî ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?
 

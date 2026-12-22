@@ -10,8 +10,6 @@ import re
 import sys
 from pathlib import Path
 
-from pypdf import PdfReader
-
 ROOT = Path(__file__).resolve().parent.parent
 SLUG = "ataturk-ilkeleri-1"
 ASSETS = ROOT / "assets" / SLUG / "aof"
@@ -339,6 +337,8 @@ def detect_group(pages_text: list[str]) -> str:
 
 def extract_pdf(path: Path) -> list[dict]:
     meta = FILE_META.get(path.name, {"year": None, "term": "guz"})
+    from pypdf import PdfReader  # yalnız PDF okurken gerekir; testler onsuz çalışır
+
     reader = PdfReader(str(path))
     pages = [page_lines(p) for p in reader.pages]
     raw_pages = [strip_boiler(p.extract_text() or "") for p in reader.pages]

@@ -10,7 +10,7 @@ term: guz
 question_count: 19
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T21:52:40Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-22T17:13:23Z }
 resource: /courses/turk-dili-1/exams/past/20212022-guz-final-b.md
 ---
 
@@ -258,9 +258,9 @@ E) Fransızca *
 
 ## 15. Aşağıdakilerden hangisi Türkçe üzerinde İngilizcenin etkisinin artmasına neden olan temel olaylardan biridir?
 
-*Ünite:* Diller Arası Etkileşim ve Türkçe
+*Ünite:* Türkçenin Güncel Sorunları
 
-*İlgili bölümler:* 7. bölüm (Diller Arası Etkileşim ve Türkçenin Yaygınlığı)
+*İlgili bölümler:* 8. bölüm (Güncel Dil Sorunları ve Türkçenin Kullanımı)
 
 *Anahtar kelimeler:* Türkçe
 
@@ -272,7 +272,7 @@ C) Birinci Dünya Savaşı’nın başlaması
 D) Tanzimat Fermanı ile birlikte Batı’ya yöneliş
 E) Türklerin İslamiyet ile karşılaşması
 
-**Çözüm:** Doğru cevap B) İkinci Dünya Savaşı’ndan sonra Anglosakson kültürün egemenlik alanının artması; konu ünitesi Diller Arası Etkileşim ve Türkçe; ilgili ders bölümleri 7. bölüm.
+**Çözüm:** Doğru cevap B) İkinci Dünya Savaşı’ndan sonra Anglosakson kültürün egemenlik alanının artması; konu ünitesi Türkçenin Güncel Sorunları; ilgili ders bölümleri 8. bölüm.
 
 ## 16. Seslerden oluşan dilin belli kurallarla yazıya geçirilmesine ne ad verilir?
 

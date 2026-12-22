@@ -10,7 +10,7 @@ term: guz
 question_count: 60
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-22T08:12:44Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-22T17:13:23Z }
 resource: /courses/turk-dili-1/exams/past/20242025-guz-final-a.md
 ---
 
@@ -54,9 +54,9 @@ E) süreksizleşme
 
 ## 3. II. Meşrutiyet’in ilanından sonra dilde sadeleşme hareketinin öncüleri sayılan isimler aşağıdakilerinden hangisinde birlikte ve doğru verilmiştir?
 
-*Ünite:* Biçim Bilgisi
+*Ünite:* Türkçenin Gelişimi ve Tarihsel Dönemleri
 
-*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
+*İlgili bölümler:* 2. bölüm (Türk Dilinin Tarihsel Gelişimi ve Kullanılan Alfabeler)
 
 *Anahtar kelimeler:* Meşrutiyet’in
 
@@ -68,7 +68,7 @@ C) Ahmet Haşim- Tevfik Fikret- Ali Canip
 D) Yahya Kemal- Mehmet Emin –Mehmet Akif
 E) Ziya Gökalp- Tevfik Fikret- Necip Asım
 
-**Çözüm:** Doğru cevap B) Ömer Seyfettin- Ali Canip- Ziya Gökalp; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
+**Çözüm:** Doğru cevap B) Ömer Seyfettin- Ali Canip- Ziya Gökalp; konu ünitesi Türkçenin Gelişimi ve Tarihsel Dönemleri; ilgili ders bölümleri 2. bölüm.
 
 ## 4. kavuşak> kavşak örneğinde görülen ses olayı aşağıdakilerden hangisidir?
 
@@ -122,9 +122,9 @@ E) araştırmacı
 
 ## 7. Aşağıdakilerden hangisinde yapay diller birlikte ve doğru verilmiştir?
 
-*Ünite:* Diller Arası Etkileşim ve Türkçe
+*Ünite:* Dil ve Kültür
 
-*İlgili bölümler:* 7. bölüm (Diller Arası Etkileşim ve Türkçenin Yaygınlığı)
+*İlgili bölümler:* 1. bölüm (Dil, Kültür ve Dünya Dilleri)
 
 **Cevap anahtarı:** E) Volapük, Esperanto
 
@@ -134,7 +134,7 @@ C) Yakutça, Çuvaşça
 D) Kırım Tatarcası, Gagauzca
 E) Volapük, Esperanto *
 
-**Çözüm:** Doğru cevap E) Volapük, Esperanto; konu ünitesi Diller Arası Etkileşim ve Türkçe; ilgili ders bölümleri 7. bölüm.
+**Çözüm:** Doğru cevap E) Volapük, Esperanto; konu ünitesi Dil ve Kültür; ilgili ders bölümleri 1. bölüm.
 
 ## 8. "Bu grup kendi içinde batı (b) ve doğu (d) olmak üzere ikiye ayrılır. GBb(Güney batı) grubunda Gagauzca, Türkiye Türkçesi ve Azerice; GBd(Güney doğu) grubunda ise Türkmence yer alır." Yukarıda özellikleri belirtilen Türk yazı dili grubu aşağıdakilerden hangisidir?
 
@@ -470,9 +470,9 @@ E) İlkel dil, gelişmiş dil ayrımı yoktur.
 
 ## 27. Aşağıdakilerden hangisi izole dillerden biridir?
 
-*Ünite:* Diller Arası Etkileşim ve Türkçe
+*Ünite:* Dil ve Kültür
 
-*İlgili bölümler:* 7. bölüm (Diller Arası Etkileşim ve Türkçenin Yaygınlığı)
+*İlgili bölümler:* 1. bölüm (Dil, Kültür ve Dünya Dilleri)
 
 **Cevap anahtarı:** B) Yunanca
 
@@ -482,7 +482,7 @@ C) İbranice
 D) Kazakça
 E) Tatarca
 
-**Çözüm:** Doğru cevap B) Yunanca; konu ünitesi Diller Arası Etkileşim ve Türkçe; ilgili ders bölümleri 7. bölüm.
+**Çözüm:** Doğru cevap B) Yunanca; konu ünitesi Dil ve Kültür; ilgili ders bölümleri 1. bölüm.
 
 ## 28. büt-> bit- örneğinde görülen ses olayı aşağıdakilerden hangisidir?
 
@@ -744,9 +744,9 @@ E) Soğut alfabesi
 
 ## 43. Aşağıdakilerden hangisi izole dillerden biridir?
 
-*Ünite:* Diller Arası Etkileşim ve Türkçe
+*Ünite:* Dil ve Kültür
 
-*İlgili bölümler:* 7. bölüm (Diller Arası Etkileşim ve Türkçenin Yaygınlığı)
+*İlgili bölümler:* 1. bölüm (Dil, Kültür ve Dünya Dilleri)
 
 **Cevap anahtarı:** A) Arnavutça
 
@@ -756,7 +756,7 @@ C) Gürcüce
 D) İsveççe
 E) Tatarca
 
-**Çözüm:** Doğru cevap A) Arnavutça; konu ünitesi Diller Arası Etkileşim ve Türkçe; ilgili ders bölümleri 7. bölüm.
+**Çözüm:** Doğru cevap A) Arnavutça; konu ünitesi Dil ve Kültür; ilgili ders bölümleri 1. bölüm.
 
 ## 44. I. Alfabe değişikliği Atatürk’ün direktifleriyle ve TBMM’nin kararıyla gerçekleşebilmiştir. II. Eski Sovyetler Birliği’nde yaşayan Türk halklarının tamamı Latin alfabesini kullanmıştır. III. 1924’teki Bakü Türkoloji Kongresinde Kril alfabesini kullanma kararı alınmıştır. IV. Osmanlı devleti içerisindeki topluluklardan Latin harflerini ilk kullananlar Bulgarlardır. V. 1927’de alfabe değişikliği kararı alınır ve kararın uygulanması 1 Kasım 1928 tarihinde çıkarılan bir kanunla olur. Latin alfabesi ile ilgili yukarıdaki ifadelerden hangileri doğrudur?
 
@@ -812,9 +812,9 @@ E) İnsanlar her zaman birbirlerine karşı saygılı olmalıdırlar.
 
 ## 47. Dil konuşma ve dinleme işlevlerini gerçekleştirmek üzere birbirleriyle bağlantılı ses, biçim, söz dizimi, anlam vb. alt sistemlerin oluşturduğu, üzerinde inceleme yapılabilen bir bütündür. Böyle olmasaydı, insanlar tarafından edinilemez ya da öğrenilemezdi. Dilin işleyişi yalnızca kendi yasalarına bağlıdır. İnsan, dilin tek bir zaman ekini, tek bir kişi ekini değiştiremez, dilin üretim yollarının dışına çıkamaz. Yukarıdaki açıklama dilin hangi bilimsel özelliğini vurgulamaktadır?
 
-*Ünite:* Ses Bilgisi
+*Ünite:* Dil ve Kültür
 
-*İlgili bölümler:* 3. bölüm (Türk Dilinin Ses Yapısı ve Ses Özellikleri)
+*İlgili bölümler:* 1. bölüm (Dil, Kültür ve Dünya Dilleri)
 
 *Anahtar kelimeler:* Böyle, Dilin, Yukarıdaki
 
@@ -826,7 +826,7 @@ C) İlkel dil, gelişmiş dil ayrımı yoktur.
 D) Dilin üretim yetisi sınırsızdır.
 E) Dil, toplumsal katmanlara göre değişir.
 
-**Çözüm:** Doğru cevap A) Dil, bir sistemdir.; konu ünitesi Ses Bilgisi; ilgili ders bölümleri 3. bölüm.
+**Çözüm:** Doğru cevap A) Dil, bir sistemdir.; konu ünitesi Dil ve Kültür; ilgili ders bölümleri 1. bölüm.
 
 ## 48. Ünsüzler çıkaklarında oluşurken hava akımı kesintili biçimde veya sızarak çıkar. Hava akımının kesintili olduğu ünsüzlere süreksiz ünsüzler, hava akımının sızdığı ünsüzlere ise sürekli ünsüzler adı verilir. Buna göre aşağıdaki sözcüklerden hangisinin bütün ünsüzleri süreksizdir?
 

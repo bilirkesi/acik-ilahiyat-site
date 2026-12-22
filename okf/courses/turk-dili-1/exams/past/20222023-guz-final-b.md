@@ -10,7 +10,7 @@ term: guz
 question_count: 60
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T22:10:47Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-22T17:13:23Z }
 resource: /courses/turk-dili-1/exams/past/20222023-guz-final-b.md
 ---
 
@@ -250,9 +250,9 @@ E) şov=gösteri
 
 ## 15. I. Bir ülkenin tamamında veya bir bölgesinde yönetim dili olarak kullanılır. II. Tüm resmî işlemlerde kullanılan yasal statüsü bulunan bir veya birden çok dildir. III. Her resmî dil aynı zamanda devlet dilidir. IV. İki devlet dilinin bulunduğu ülkelerde yerli diller de resmi dil kabul edilir. Resmi dil ile ilgili yukarıdaki ifadelerden hangileri yanlıştır?
 
-*Ünite:* Türkçenin Güncel Sorunları
+*Ünite:* Dil ve Kültür
 
-*İlgili bölümler:* 8. bölüm (Güncel Dil Sorunları ve Türkçenin Kullanımı)
+*İlgili bölümler:* 1. bölüm (Dil, Kültür ve Dünya Dilleri)
 
 *Anahtar kelimeler:* Resmi
 
@@ -264,7 +264,7 @@ C) II ve III
 D) II ve IV
 E) III ve IV *
 
-**Çözüm:** Doğru cevap E) III ve IV; konu ünitesi Türkçenin Güncel Sorunları; ilgili ders bölümleri 8. bölüm.
+**Çözüm:** Doğru cevap E) III ve IV; konu ünitesi Dil ve Kültür; ilgili ders bölümleri 1. bölüm.
 
 ## 16. “------- insan dillerinin hayvan seslerinin taklidi esasına dayandığını ileri sürer.” Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
 
@@ -286,9 +286,9 @@ E) Güneş dil kuramı
 
 ## 17. Aşağıdakilerden hangisi izole dillerden biridir?
 
-*Ünite:* Diller Arası Etkileşim ve Türkçe
+*Ünite:* Dil ve Kültür
 
-*İlgili bölümler:* 7. bölüm (Diller Arası Etkileşim ve Türkçenin Yaygınlığı)
+*İlgili bölümler:* 1. bölüm (Dil, Kültür ve Dünya Dilleri)
 
 **Cevap anahtarı:** D) Yunanca
 
@@ -298,7 +298,7 @@ C) İbranice
 D) Yunanca *
 E) Farsça
 
-**Çözüm:** Doğru cevap D) Yunanca; konu ünitesi Diller Arası Etkileşim ve Türkçe; ilgili ders bölümleri 7. bölüm.
+**Çözüm:** Doğru cevap D) Yunanca; konu ünitesi Dil ve Kültür; ilgili ders bölümleri 1. bölüm.
 
 ## 18. I. Türklerin kullandıkları ilk düzenli, kuralları yerleşmiş yazı sistemidir. II. Bu alfabe yabancılarca Runik alfabe olarak da adlandırılmıştır. III. Orhun yazıtları bu alfabe ile taşa yazılmıştır. IV. Bu alfabeyi okumayı başaran ilk bilgin V. Thomsen’dir. Yukarıda özellikleri verilen Türkçenin yazımında kullanılan alfabe aşağıdakilerden hangisidir?
 
@@ -588,9 +588,9 @@ E) roman
 
 ## 35. I. Bir dilin standart özellikleri ölçünlü dil olarak adlandırılır. II. Ölçünlü dil terimi hem yazı hem de konuşma dilini kapsar. III. Ölçünlü Türkçe Ankara ağzına göre biçimlenmiş olan konuşma ve yazı dilidir. IV. Resmî ortamlarda kullanılan ölçünlü dil ile gayri resmî ortamlarda kullanılan ölçün dil birbirinden tamamen farklıdır. Ölçünlü dil ile ilgili yukarıdaki ifadelerden hangileri yanlıştır?
 
-*Ünite:* Türkçenin Güncel Sorunları
+*Ünite:* Dil ve Kültür
 
-*İlgili bölümler:* 8. bölüm (Güncel Dil Sorunları ve Türkçenin Kullanımı)
+*İlgili bölümler:* 1. bölüm (Dil, Kültür ve Dünya Dilleri)
 
 *Anahtar kelimeler:* Türkçe Ankara, Resmî
 
@@ -602,7 +602,7 @@ C) II ve III
 D) II ve IV
 E) III ve IV *
 
-**Çözüm:** Doğru cevap E) III ve IV; konu ünitesi Türkçenin Güncel Sorunları; ilgili ders bölümleri 8. bölüm.
+**Çözüm:** Doğru cevap E) III ve IV; konu ünitesi Dil ve Kültür; ilgili ders bölümleri 1. bölüm.
 
 ## 36. “-------‘na göre, dil ilkel insanın nesneleri sesle anlatmaya çalışmasından doğmuştur. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
 
@@ -624,9 +624,9 @@ E) Etkileşim kuramı
 
 ## 37. Aşağıdakilerden hangisi izole dillerden biridir?
 
-*Ünite:* Diller Arası Etkileşim ve Türkçe
+*Ünite:* Dil ve Kültür
 
-*İlgili bölümler:* 7. bölüm (Diller Arası Etkileşim ve Türkçenin Yaygınlığı)
+*İlgili bölümler:* 1. bölüm (Dil, Kültür ve Dünya Dilleri)
 
 **Cevap anahtarı:** E) Arnavutça
 
@@ -636,7 +636,7 @@ C) Tatarca
 D) İngilizce
 E) Arnavutça *
 
-**Çözüm:** Doğru cevap E) Arnavutça; konu ünitesi Diller Arası Etkileşim ve Türkçe; ilgili ders bölümleri 7. bölüm.
+**Çözüm:** Doğru cevap E) Arnavutça; konu ünitesi Dil ve Kültür; ilgili ders bölümleri 1. bölüm.
 
 ## 38. Müşterek Türkistan Türkçesi olarak da anılan dönem aşağıdakilerden hangisidir?
 
@@ -944,9 +944,9 @@ E) Güneş dil kuramı
 
 ## 56. Aşağıdakilerden hangisi izole dillerden biridir?
 
-*Ünite:* Diller Arası Etkileşim ve Türkçe
+*Ünite:* Dil ve Kültür
 
-*İlgili bölümler:* 7. bölüm (Diller Arası Etkileşim ve Türkçenin Yaygınlığı)
+*İlgili bölümler:* 1. bölüm (Dil, Kültür ve Dünya Dilleri)
 
 **Cevap anahtarı:** B) Toharca
 
@@ -956,7 +956,7 @@ C) Tatarca
 D) Boşnakça
 E) İsveççe
 
-**Çözüm:** Doğru cevap B) Toharca; konu ünitesi Diller Arası Etkileşim ve Türkçe; ilgili ders bölümleri 7. bölüm.
+**Çözüm:** Doğru cevap B) Toharca; konu ünitesi Dil ve Kültür; ilgili ders bölümleri 1. bölüm.
 
 ## 57. Eski Oğuz Türkçesi ve Osmanlı Türkçesinin olduğu dönem aşağıdakilerden hangisidir?
 

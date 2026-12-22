@@ -5,7 +5,7 @@ description: Atatürk İlkeleri ve İnkılap Tarihi dersinin kaynaklarından ür
 course: ataturk-ilkeleri-1
 question_count: 80
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-22T17:13:23Z }
 resource: /courses/ataturk-ilkeleri-1/chat.md
 ---
 
@@ -23,7 +23,7 @@ Kitap ve Ünite 1 Konu Anlatımı 1 kaynaklarına göre, Atlantik ticaret rotala
 
 ### 17. ve 18. yüzyıllarda Sultan II. Osman'ın katledilmesi ve 1703 Edirne Vakası Osmanlı egemenlik anlayışını ve meşruiyetini nasıl etkilemiştir?
 
-Ünite 1 Konu Anlatımı 1 ve Kitap sürümlerinde aktarıldığı üzere, Yeniçerilerin II. Osman'ı katletmesi dokunulmaz sultan imgesini yıkmış ve ulema ile ordunun güç odağı haline gelmesine yol açmıştır [1, 2]. 1703 Edirne Vakası'nda Şeyhülislam Feyzullah Efendi'nin katledilmesiyle meşruiyet krizi doruğa ulaşmış ve ilk kez Osmanlı hanedanına alternatif yeni saltanat arayışları tartışılmıştır [1, 2]. Bu kriz sonucunda II. Mustafa tahttan indirilerek yerine III. Ahmed çıkarılmıştır [1]. Kaynaklarda Edirne Vakası'na katılan tüm sivil ve askeri şahısların tam listesi kapsanmamaktadır [1].
+Ünite 1 Konu Anlatımı 1 ve Kitap sürümlerinde aktarıldığı üzere, Yeniçerilerin II. Osman'ı katletmesi dokunulmaz sultan imgesini yıkmış ve ulema ile ordunun güç odağı haline gelmesine yol açmıştır [1, 2]. 1703 Edirne Vakası'nda Şeyhülislam Feyzullah Efendi'nin katledilmesiyle meşruiyet krizi doruğa ulaşmış ve ilk kez Osmanlı hanedanına alternatif yeni saltanat arayışları tartışılmıştır [1, 2]. Bu kriz sonucunda II. Mustafa tahttan indirilerek yerine III. Ahmed çıkarılmıştır [1].
 
 **Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap, [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 1 Konu Anlatımı 1](https://www.youtube.com/watch?v=wJFIhoBmzdA)
 
@@ -47,7 +47,7 @@ Kitap ve Ünite 1 Konu Anlatımı 2 kaynaklarında ifade edildiği gibi, Şark M
 
 ### III. Selim döneminde gerçekleştirilen Nizam-ı Cedit yenilikleri nelerdir ve bu dönem nasıl sona ermiştir?
 
-Kitap sürümüne göre, III. Selim döneminde Nizam-ı Cedit ordusu kurulmuş, masrafları karşılamak için Nizam-ı Cedit hazinesi oluşturulmuş ve Mühendishane-i Berr-i Hümayun açılmıştır [1]. Ayrıca 1793'te Londra, Paris, Viyana ve Berlin'de daimi ikamet elçilikleri kurularak Batı'daki gelişmeler yakın takibe alınmıştır [1]. Ancak mecburi askerlik denemesi, kıtlık ve huzursuzluklar üzerine patlak veren 1807 Kabakçı Mustafa İsyanı ile III. Selim tahttan indirilmiş ve Nizam-ı Cedit kaldırılmıştır [1]. Kaynaklarda Kabakçı Mustafa İsyanı'na katılan tüm isyancıların isim listesi kapsanmamaktadır [1].
+Kitap sürümüne göre, III. Selim döneminde Nizam-ı Cedit ordusu kurulmuş, masrafları karşılamak için Nizam-ı Cedit hazinesi oluşturulmuş ve Mühendishane-i Berr-i Hümayun açılmıştır [1]. Ayrıca 1793'te Londra, Paris, Viyana ve Berlin'de daimi ikamet elçilikleri kurularak Batı'daki gelişmeler yakın takibe alınmıştır [1]. Ancak mecburi askerlik denemesi, kıtlık ve huzursuzluklar üzerine patlak veren 1807 Kabakçı Mustafa İsyanı ile III. Selim tahttan indirilmiş ve Nizam-ı Cedit kaldırılmıştır [1].
 
 **Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 
@@ -97,13 +97,13 @@ Kitap ve Ünite 2 Konu Anlatımı 2 dersine göre Ekim 1912'de Karadağ, Bulgari
 
 ### Hareket Ordusu'nun İstanbul'a gelişi, 31 Mart Vakası'nı bastırması ve sonrasındaki siyasi sonuçlar nasıl gelişmiştir?
 
-Ünite 2 Konu Anlatımı 1 video dersi ve Kitap kaynağına göre, Rumeli'de örgütlü olan İttihat ve Terakki Meşrutiyet'i korumak amacıyla II. ve III. Ordu birliklerinden Hareket Ordusu'nu oluşturmuştur [1, 2]. Hüseyin Hüsnü Paşa ve ardından Mahmut Şevket Paşa komutasındaki Hareket Ordusu 24 Nisan 1909'da İstanbul'a girerek denetimi sağlamış ve çıkan çatışmalarda 82 şehit vermiştir [2, 1]. Kurulan Örfî İdare Mahkemesi Derviş Vahdeti dahil 76 kişiyi idam ettirmiş, Şeyhülislam fetvasıyla 27 Nisan'da Sultan II. Abdülhamit tahttan indirilerek yerine V. Mehmet Reşat geçirilmiştir [1, 2]. Kaynaklarda Örfî İdare Mahkemesi'nde yargılanan tüm şahısların tam listesi kapsanmamaktadır.
+Ünite 2 Konu Anlatımı 1 video dersi ve Kitap kaynağına göre, Rumeli'de örgütlü olan İttihat ve Terakki Meşrutiyet'i korumak amacıyla II. ve III. Ordu birliklerinden Hareket Ordusu'nu oluşturmuştur [1, 2]. Hüseyin Hüsnü Paşa ve ardından Mahmut Şevket Paşa komutasındaki Hareket Ordusu 24 Nisan 1909'da İstanbul'a girerek denetimi sağlamış ve çıkan çatışmalarda 82 şehit vermiştir [2, 1]. Kurulan Örfî İdare Mahkemesi Derviş Vahdeti dahil 76 kişiyi idam ettirmiş, Şeyhülislam fetvasıyla 27 Nisan'da Sultan II. Abdülhamit tahttan indirilerek yerine V. Mehmet Reşat geçirilmiştir [1, 2].
 
 **Kaynaklar:** [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 2 Konu Anlatımı 1](https://www.youtube.com/watch?v=ALBBsyH5WRU), ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 
 ### II. Meşrutiyet'in ilan edilmesine yol açan Reval Görüşmeleri ve İttihat ve Terakki Cemiyeti'nin eylemleri nelerdir?
 
-Kitap sürümü ve Ünite 2 Konu Anlatımı 1 video dersine göre İttihat ve Terakki Cemiyeti, 13 Mayıs 1908'de padişah ve makamlara ihtarnameler göndererek "Ya Kanûn-ı Esâsî Ya Ölüm" sloganıyla halkı eyleme çağırmıştır [1, 2]. İngiltere Kralı VII. Edward ile Rus Çarı II. Nikola arasında 9-12 Haziran 1908 tarihlerinde gerçekleşen Reval görüşmesi üzerine imparatorluğun paylaşılacağını anlayan İttihatçılar dağa çıkarak silahlı eylemleri tırmandırmıştır [1, 2]. Baskılar karşısında Sultan II. Abdülhamit 23 Temmuz 1908'de Kanun-ı Esasi'yi yeniden yürürlüğe koyarak II. Meşrutiyet'i ilan etmiştir [1, 2]. Ancak Reval görüşmesinde tutulan gizli diplomatik tutanakların tam metni kaynaklarda kapsanmamaktadır.
+Kitap sürümü ve Ünite 2 Konu Anlatımı 1 video dersine göre İttihat ve Terakki Cemiyeti, 13 Mayıs 1908'de padişah ve makamlara ihtarnameler göndererek "Ya Kanûn-ı Esâsî Ya Ölüm" sloganıyla halkı eyleme çağırmıştır [1, 2]. İngiltere Kralı VII. Edward ile Rus Çarı II. Nikola arasında 9-12 Haziran 1908 tarihlerinde gerçekleşen Reval görüşmesi üzerine imparatorluğun paylaşılacağını anlayan İttihatçılar dağa çıkarak silahlı eylemleri tırmandırmıştır [1, 2]. Baskılar karşısında Sultan II. Abdülhamit 23 Temmuz 1908'de Kanun-ı Esasi'yi yeniden yürürlüğe koyarak II. Meşrutiyet'i ilan etmiştir [1, 2].
 
 **Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap, [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 2 Konu Anlatımı 1](https://www.youtube.com/watch?v=ALBBsyH5WRU)
 
@@ -209,7 +209,7 @@ Kitap sürümünde açıklandığı gibi İzmir'in işgal edilmesi kararı Paris
 
 ### I. TBMM'deki siyasi gruplar ve özellikle Temmuz 1922'de kurulan İkinci Müdafaa-ı Hukuk Grubu'nun temel muhalefet gerekçeleri nelerdir?
 
-Kitap ders kitabında ve Ünite 4 Konu Anlatımı 1 video kaynağında aktarıldığı üzere I. TBMM'de partiler yerine Halk Zümresi, Yeşil Ordu, Tesanüt ve İstiklal gibi çeşitli gruplar yer almıştır [1, 2]. Mustafa Kemal Paşa'nın kurduğu I. Müdafaa-ı Hukuk Grubu'na karşı Temmuz 1922'de Hüseyin Avni Bey önderliğinde II. Müdafaa-ı Hukuk Grubu örgütlenmiştir [2, 1]. II. Grup, meclise ait yetkilerin tek elde toplanmasına, Başkomutanlık Yasası'na ve yürütmenin üstünlüğüne karşı çıkarak yasama üstünlüğünü ve hukukun üstünlüğünü savunmuştur [1]. Kaynaklarda II. Grup üyelerinin yaptığı tüm konuşmaların tam metin kopyası kapsanmamaktadır.
+Kitap ders kitabında ve Ünite 4 Konu Anlatımı 1 video kaynağında aktarıldığı üzere I. TBMM'de partiler yerine Halk Zümresi, Yeşil Ordu, Tesanüt ve İstiklal gibi çeşitli gruplar yer almıştır [1, 2]. Mustafa Kemal Paşa'nın kurduğu I. Müdafaa-ı Hukuk Grubu'na karşı Temmuz 1922'de Hüseyin Avni Bey önderliğinde II. Müdafaa-ı Hukuk Grubu örgütlenmiştir [2, 1]. II. Grup, meclise ait yetkilerin tek elde toplanmasına, Başkomutanlık Yasası'na ve yürütmenin üstünlüğüne karşı çıkarak yasama üstünlüğünü ve hukukun üstünlüğünü savunmuştur [1].
 
 **Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap, [ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Ünite 4 Konu Anlatımı 1](https://www.youtube.com/watch?v=XOFZpLVn_DE)
 
@@ -271,7 +271,7 @@ Kitap sürümünde anlatıldığı üzere Türk ordusunun Boğazlar ve Trakya'ya
 
 ### Büyük Taarruz ve Başkomutanlık Meydan Muharebesi (26-30 Ağustos 1922) nasıl planlanmış ve zafer Anadolu'nun kurtuluşuna nasıl yön vermiştir?
 
-Kitap ders kaynağına göre 26 Ağustos 1922 sabahı Kocatepe'den başlayan Türk topçu ateşiyle Büyük Taarruz başlatılmış ve Yunan cephesi yarılmıştır [1]. 30 Ağustos'ta Zafertepe-Çalköy bölgesinde gerçekleşen Başkomutanlık Meydan Muharebesi ile Yunan ordusunun ana unsurları imha edilmiştir [1]. Mustafa Kemal Paşa'nın 1 Eylül'de verdiği 'Ordular! İlk hedefiniz Akdeniz'dir. İleri!' emriyle gelişen takip harekâtı 9 Eylül 1922'de İzmir'in kurtarılmasıyla zaferle taçlanmıştır [1]. Kaynaklarda taarruz esnasında kullanılan nakliye araçlarının marka ve modelleri kapsanmamaktadır.
+Kitap ders kaynağına göre 26 Ağustos 1922 sabahı Kocatepe'den başlayan Türk topçu ateşiyle Büyük Taarruz başlatılmış ve Yunan cephesi yarılmıştır [1]. 30 Ağustos'ta Zafertepe-Çalköy bölgesinde gerçekleşen Başkomutanlık Meydan Muharebesi ile Yunan ordusunun ana unsurları imha edilmiştir [1]. Mustafa Kemal Paşa'nın 1 Eylül'de verdiği 'Ordular! İlk hedefiniz Akdeniz'dir. İleri!' emriyle gelişen takip harekâtı 9 Eylül 1922'de İzmir'in kurtarılmasıyla zaferle taçlanmıştır [1].
 
 **Kaynaklar:** ATATÜRK İLKELERİ VE İNKILAP TARİHİ I - Kitap
 

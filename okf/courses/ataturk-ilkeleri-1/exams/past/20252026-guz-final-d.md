@@ -10,7 +10,7 @@ term: guz
 question_count: 60
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T22:10:47Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-22T17:13:23Z }
 resource: /courses/ataturk-ilkeleri-1/exams/past/20252026-guz-final-d.md
 ---
 
@@ -200,9 +200,9 @@ E) TBMM Hükûmeti, İtilaf devletlerince resmen tanınmıştır.
 
 ## 11. “Bu antlaşma, Türk ulusuna karşı, yüzyıllardan beri hazırlanmış ve Sevr Antlaşması'yla tamamlandığı sanılmış, büyük bir suikastın çöküşünü anlatan bir belgedir. Osmanlı dönemi tarihinde benzeri görülmemiş bir siyasal zafer eseridir.” Gazi Mustafa Kemal Paşa yukarıdaki sözünü aşağıdakilerin hangisi için söylemiştir?
 
-*Ünite:* Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi
+*Ünite:* Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri
 
-*İlgili bölümler:* 6. bölüm (Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi)
+*İlgili bölümler:* 4. bölüm (Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri)
 
 *Anahtar kelimeler:* Türk, Sevr Antlaşması'yla, Osmanlı, Gazi Mustafa Kemal Paşa
 
@@ -214,7 +214,7 @@ C) Moskova Antlaşması
 D) Mudanya Mütarekesi
 E) Lozan Barış Antlaşması *
 
-**Çözüm:** Doğru cevap E) Lozan Barış Antlaşması; konu ünitesi Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi; ilgili ders bölümleri 6. bölüm.
+**Çözüm:** Doğru cevap E) Lozan Barış Antlaşması; konu ünitesi Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri; ilgili ders bölümleri 4. bölüm.
 
 ## 12. Saltanatın kaldırılması yasasının kabulünden sonra, Bakanlar Kurulu Başkanı Rauf Orbay’ın önerisi ile 24 Ekim 1923’te yasalaşarak 1935 yılına kadar kutlanan milli bayram aşağıdakilerden hangisidir?
 
@@ -254,9 +254,9 @@ E) Mısır
 
 ## 14. Musul olarak ifade edilen yer Musul Vilayeti’dir. Musul Vilayeti; Musul, Kerkük ve Süleymaniye Sancaklarından oluşmaktaydı. Bu nedenle Türkiye, Musul Misâk-ı Millî sınırları içerisinde olduğu için bu yerlerin hepsini almak istemiştir. Lozan Konferansı'nda görüşülen Musul konusunda Türkiye ile itilaf yaşayan ülke aşağıdakilerden hangisidir?
 
-*Ünite:* Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi
+*Ünite:* Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri
 
-*İlgili bölümler:* 6. bölüm (Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi)
+*İlgili bölümler:* 4. bölüm (Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri)
 
 *Anahtar kelimeler:* Musul, Musul Vilayeti’dir, Musul Vilayeti, Kerkük, Süleymaniye Sancaklarından, Türkiye, Musul Misâk-ı Millî, Lozan Konferansı'nda
 
@@ -268,7 +268,7 @@ C) Fransa
 D) Sovyet Rusya
 E) İngiltere *
 
-**Çözüm:** Doğru cevap E) İngiltere; konu ünitesi Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi; ilgili ders bölümleri 6. bölüm.
+**Çözüm:** Doğru cevap E) İngiltere; konu ünitesi Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri; ilgili ders bölümleri 4. bölüm.
 
 ## 15. Kuvayı Milliye ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?
 
@@ -308,9 +308,9 @@ E) Mustafa Kemal Atatürk
 
 ## 17. İlk kez “Türkiye” adı geçen ve TBMM Hükûmeti’nin imzaladığı ilk siyasi antlaşma olan ------- ile doğu sınırı büyük ölçüde güvence altına alınmıştır. Ermenilerin Türk topraklarındaki taleplerinden vazgeçmiş olmalarıyla Sevr’e de büyük darbe vurulmuştur. Yukarıdaki parçada boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
 
-*Ünite:* Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi
+*Ünite:* Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri
 
-*İlgili bölümler:* 6. bölüm (Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi)
+*İlgili bölümler:* 4. bölüm (Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri)
 
 *Anahtar kelimeler:* Türkiye, TBMM Hükûmeti’nin, Ermenilerin Türk, Sevr’e, Yukarıdaki
 
@@ -322,7 +322,7 @@ C) Gümrü Antlaşması *
 D) Brest-Litovsk Antlaşması
 E) Türkmençayı Antlaşması
 
-**Çözüm:** Doğru cevap C) Gümrü Antlaşması; konu ünitesi Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi; ilgili ders bölümleri 6. bölüm.
+**Çözüm:** Doğru cevap C) Gümrü Antlaşması; konu ünitesi Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri; ilgili ders bölümleri 4. bölüm.
 
 ## 18. Dokuz Umde olarak bilinen seçim bildirisinden sonra Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyetinden dönüşerek 9 Eylül 1923'te kurulan Halk Fırkası'nın ilk başkanı aşağıdakilerden hangisidir?
 
@@ -344,9 +344,9 @@ E) Celal Bayar
 
 ## 19. Aşağıdakilerden hangisi Birinci Dünya Savaşı sonrasında oluşan dünya düzeninden memnun olan ve antirevizyonist olarak tanımlanan devletlerden biri değildir?
 
-*Ünite:* Atatürk Dönemi Türk Dış Politikası (1923-1938)
+*Ünite:* İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar
 
-*İlgili bölümler:* 8. bölüm (Atatürk Dönemi Türk Dış Politikası (1923-1938))
+*İlgili bölümler:* 2. bölüm (İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar)
 
 *Anahtar kelimeler:* Birinci Dünya Savaşı
 
@@ -358,13 +358,13 @@ C) Sovyet Rusya
 D) ABD
 E) Türkiye *
 
-**Çözüm:** Doğru cevap E) Türkiye; konu ünitesi Atatürk Dönemi Türk Dış Politikası (1923-1938); ilgili ders bölümleri 8. bölüm.
+**Çözüm:** Doğru cevap E) Türkiye; konu ünitesi İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar; ilgili ders bölümleri 2. bölüm.
 
 ## 20. Aşağıdakilerden hangisi Birinci Dünya Savaşı’ndaki Türk cephelerinden biri değildir?
 
-*Ünite:* Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu
+*Ünite:* İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar
 
-*İlgili bölümler:* 1. bölüm (Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu)
+*İlgili bölümler:* 2. bölüm (İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar)
 
 *Anahtar kelimeler:* Birinci Dünya Savaşı’ndaki Türk
 
@@ -376,7 +376,7 @@ C) Doğu (Kafkas) Cephesi
 D) Suriye-Filistin Cephesi
 E) Kanal Cephesi
 
-**Çözüm:** Doğru cevap A) Güney Cephesi; konu ünitesi Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu; ilgili ders bölümleri 1. bölüm.
+**Çözüm:** Doğru cevap A) Güney Cephesi; konu ünitesi İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar; ilgili ders bölümleri 2. bölüm.
 
 ## 21. Kuvayı Milliye’nin oluşturulması fikri hangi olay sırasında gerçekleşmiştir?
 
@@ -470,9 +470,9 @@ E) 1929 yılında etkinlikler yedi güne çıkarılmış ve Çocuk Haftası olar
 
 ## 26. İngilizlerin Birinci Dünya Savaşı'ndan sonra sömürgelerinin ortasında kalan bölge için kullandığı Orta Doğu kavramı için Amerikalılar ve Rusların kullandığı kavram aşağıdakilerden hangisidir?
 
-*Ünite:* Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu
+*Ünite:* İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar
 
-*İlgili bölümler:* 1. bölüm (Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu)
+*İlgili bölümler:* 2. bölüm (İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar)
 
 *Anahtar kelimeler:* Birinci Dünya Savaşı'ndan, Orta Doğu, Amerikalılar, Rusların
 
@@ -484,7 +484,7 @@ C) Orta Asya
 D) Şattü'larap
 E) Mağrip
 
-**Çözüm:** Doğru cevap A) Yakın Doğu; konu ünitesi Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu; ilgili ders bölümleri 1. bölüm.
+**Çözüm:** Doğru cevap A) Yakın Doğu; konu ünitesi İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar; ilgili ders bölümleri 2. bölüm.
 
 ## 27. İtalya'da Mussolini'nin iktidara gelişinden sonra Türkiye'yi en çok rahatsız eden dış politika konusu aşağıdakilerden hangisidir?
 
@@ -506,9 +506,9 @@ E) Kapitülasyonlar
 
 ## 28. Aşağıdakilerden hangisi Birinci Dünya Savaşı'nda Türk ordusunun savaştığı memleket cephelerinden biri değildir?
 
-*Ünite:* Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu
+*Ünite:* İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar
 
-*İlgili bölümler:* 1. bölüm (Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu)
+*İlgili bölümler:* 2. bölüm (İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar)
 
 *Anahtar kelimeler:* Birinci Dünya Savaşı'nda Türk
 
@@ -520,7 +520,7 @@ C) Galiçya Cephesi *
 D) Suriye Filistin Cephesi
 E) Çanakkale Cephesi
 
-**Çözüm:** Doğru cevap C) Galiçya Cephesi; konu ünitesi Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu; ilgili ders bölümleri 1. bölüm.
+**Çözüm:** Doğru cevap C) Galiçya Cephesi; konu ünitesi İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar; ilgili ders bölümleri 2. bölüm.
 
 ## 29. Olağanüstü bir dönemde ihtiyaçları karşılamak, geçici olarak ortaya çıkan kısmi iktidar boşluğunu doldurmak üzere hazırlanan ve 20 Ocak 1921 tarihinde kabul edilen 85. Kanun aşağıdakilerden hangisidir?
 
@@ -704,9 +704,9 @@ E) On İki Ada
 
 ## 39. Aşağıdakilerden hangisi Birinci Dünya Savaşı sonunda ortaya çıkan düzenden memnun olmayan ve revizyonist devletler olarak tanımlanan devletlerden biri değildir?
 
-*Ünite:* Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu
+*Ünite:* İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar
 
-*İlgili bölümler:* 1. bölüm (Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu)
+*İlgili bölümler:* 2. bölüm (İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar)
 
 *Anahtar kelimeler:* Birinci Dünya Savaşı
 
@@ -718,7 +718,7 @@ C) Japonya
 D) Bulgaristan
 E) ABD *
 
-**Çözüm:** Doğru cevap E) ABD; konu ünitesi Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu; ilgili ders bölümleri 1. bölüm.
+**Çözüm:** Doğru cevap E) ABD; konu ünitesi İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar; ilgili ders bölümleri 2. bölüm.
 
 ## 40. Aşağıdakilerden hangisi Türk İstiklal Harbi’nin maddi ve manevi gerçekleşme aşamalarından biri değildir?
 
@@ -758,9 +758,9 @@ E) Sırat-ı Müstakim
 
 ## 42. Birinci Dünya Savaşı sonrasında kurulan dünya düzeninin değişmesini, gözden geçirilmesini istemeyen politika yapıcı devletlere ne ad verilir?
 
-*Ünite:* Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu
+*Ünite:* İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar
 
-*İlgili bölümler:* 1. bölüm (Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu)
+*İlgili bölümler:* 2. bölüm (İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar)
 
 *Anahtar kelimeler:* Birinci Dünya Savaşı
 
@@ -772,7 +772,7 @@ C) Statükocu
 D) Antikomitern
 E) Akılcı
 
-**Çözüm:** Doğru cevap A) Antirevizyonist; konu ünitesi Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu; ilgili ders bölümleri 1. bölüm.
+**Çözüm:** Doğru cevap A) Antirevizyonist; konu ünitesi İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar; ilgili ders bölümleri 2. bölüm.
 
 ## 43. Aşağıdakilerden hangisi Kuvayı Milliye birliklerinin sağladığı yararlar dan biri değildir?
 
@@ -830,9 +830,9 @@ E) Ali Fuat (Cebesoy) Paşa
 
 ## 46. Aşağıdakilerden hangisi Milli Mücadele' ye mali destek sağlayan iç kaynaklardan biridir?
 
-*Ünite:* Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu
+*Ünite:* Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri
 
-*İlgili bölümler:* 3. bölüm (Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu)
+*İlgili bölümler:* 4. bölüm (Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri)
 
 *Anahtar kelimeler:* Milli Mücadele
 
@@ -844,7 +844,7 @@ C) Azerbaycan ve Kıbrıs Türklerinin yardımları
 D) Hint Müslümanlarının yardımları
 E) İşbirlikçi azınlıkların malları *
 
-**Çözüm:** Doğru cevap E) İşbirlikçi azınlıkların malları; konu ünitesi Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu; ilgili ders bölümleri 3. bölüm.
+**Çözüm:** Doğru cevap E) İşbirlikçi azınlıkların malları; konu ünitesi Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri; ilgili ders bölümleri 4. bölüm.
 
 ## 47. Aşağıdakilerden hangisi Lozan Konferansı'na gidecek heyette yer almaz?
 
@@ -884,9 +884,9 @@ E) Çanakkale Olayı
 
 ## 49. Aşağıdakilerden hangisi Birinci Dünya Savaşı'nda Osmanlı Devleti'nin savaştığı memleket cephelerinden biri değildir?
 
-*Ünite:* Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu
+*Ünite:* İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar
 
-*İlgili bölümler:* 1. bölüm (Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu)
+*İlgili bölümler:* 2. bölüm (İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar)
 
 *Anahtar kelimeler:* Birinci Dünya Savaşı'nda Osmanlı Devleti'nin
 
@@ -898,7 +898,7 @@ C) Irak Cephesi
 D) Suriye Cephesi
 E) Kafkas (Doğu) Cephesi
 
-**Çözüm:** Doğru cevap A) Galiçya Cephesi; konu ünitesi Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu; ilgili ders bölümleri 1. bölüm.
+**Çözüm:** Doğru cevap A) Galiçya Cephesi; konu ünitesi İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar; ilgili ders bölümleri 2. bölüm.
 
 ## 50. "Orta Doğu" kavramı ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?
 

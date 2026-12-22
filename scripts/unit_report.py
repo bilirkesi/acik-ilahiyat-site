@@ -7,10 +7,11 @@ Kullanım (depo kökü):
     py -3 scripts/unit_report.py turk-dili-1      # tek ders
     py -3 scripts/unit_report.py --sessions       # oturum bazlı döküm
     py -3 scripts/unit_report.py --json           # JSON çıktı
-    py -3 scripts/unit_report.py --strict         # çakışma ya da ünitesiz soruda 1 döner
+    py -3 scripts/unit_report.py --strict         # çakışma ya da ünitesiz soruda 1 döner (CI kapısı)
 
 Aynı soru (katlanmış gövde) birden çok oturumda farklı ünite taşıyorsa bu bir çakışmadır;
-etiket kaynağı `manual`, `keywords` ya da `order` olur.
+etiket kaynağı `manual`, `keywords` ya da `order` olur. İptal edilmiş sorunun içeriği olmadığı için
+ünitesi de olmaz: `cancelled` altında bilgi olarak yazılır, `--strict` sonucunu etkilemez.
 """
 from __future__ import annotations
 
@@ -36,6 +37,11 @@ def _stem_key(stem: str) -> str:
     return re.sub(r"\s+", " ", fold(stem or "")).strip()
 
 
+def is_cancelled(q: dict) -> bool:
+    """AÖF'ün iptal ettiği soru: gövde yer tutucu, şık ve cevap yok."""
+    return not q.get("options") and not q.get("correct") and _stem_key(q.get("stem") or "").startswith("bu soru iptal edil")
+
+
 def report(slug: str, sessions: bool = False) -> dict:
     rows = annotate_questions(slug)
     titles = unit_titles(slug)
@@ -44,6 +50,7 @@ def report(slug: str, sessions: bool = False) -> dict:
     by_stem: dict[str, set] = collections.defaultdict(set)
     session_rows = []
     total = 0
+    cancelled = []
     for exam in rows:
         qs = exam.get("questions") or []
         src = collections.Counter()
@@ -54,6 +61,9 @@ def report(slug: str, sessions: bool = False) -> dict:
             if u:
                 units[u] += 1
                 use[u] += 1
+            if not u and is_cancelled(q):
+                cancelled.append(f"{exam.get('exam_id')}#{q.get('n')}")
+                continue
             sources[q.get("unit_source") or "none"] += 1
             src[q.get("unit_source") or "none"] += 1
             key = _stem_key(q.get("stem") or "")
@@ -80,6 +90,7 @@ def report(slug: str, sessions: bool = False) -> dict:
         "slug": slug,
         "total": total,
         "unitless": sources.get("none", 0),
+        "cancelled": cancelled,
         "sources": dict(sources),
         "units": [
             {"unit": u, "title": titles.get(u, f"Ünite {u}"), "count": units.get(u, 0)}
@@ -97,6 +108,8 @@ def print_report(rep: dict, sessions: bool = False) -> None:
     parts = ", ".join(f"{k}={v}" for k, v in sorted(src.items()))
     print(f"== {rep['slug']}: {rep['total']} soru, ünitesiz {rep['unitless']}  ({parts})")
     print("  ünite: " + " ".join(f"U{u['unit']}={u['count']}" for u in rep["units"]))
+    if rep["cancelled"]:
+        print("  bilgi: iptal edilmiş soru (ünitesiz): " + ", ".join(rep["cancelled"]))
     for c in rep["conflicts"]:
         print(f"  ÇAKIŞMA U{c['units']}: {c['stem'][:90]}")
     if sessions:

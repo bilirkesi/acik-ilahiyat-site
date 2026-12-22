@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
 from coursegraph import extras  # noqa: E402
-from coursegraph.past_exams import annotate_questions, order_units, unit_to_chapters  # noqa: E402
+from coursegraph.past_exams import _apply_order, annotate_questions, order_units, unit_to_chapters  # noqa: E402
 from coursegraph.sitekeys import concept_card_id, final_qid, hash_str, past_qid, unit_quiz_qid  # noqa: E402
 
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -63,6 +63,33 @@ class TestExamOrder(unittest.TestCase):
     def test_order_fills_unknown_and_fixes_outlier(self) -> None:
         rows = [{"unit": u, "unit_scores": ({u: 6} if u else {})} for u in (1, None, 2, 2, 1, 3, 3, None, 4, 5)]
         self.assertEqual(order_units(rows, 5), [1, 1, 2, 2, 2, 3, 3, 3, 4, 5])
+
+    @staticmethod
+    def _rows(units, pins=()):
+        return [{"unit": u, "unit_scores": ({u: 6} if u else {}), "unit_source": "manual" if i in pins else ("keywords" if u else None)}
+                for i, u in enumerate(units)]
+
+    def test_a_pin_is_an_anchor_not_a_stop(self) -> None:
+        """Elle verilen ünite değişmez; komşu soruların sıra düzeltmesi sürer."""
+        rows = self._rows((1, 1, 2, None, 2, 1, 3, 3, 4, 4), pins={4})
+        _apply_order(rows, "islam-mezhepleri-tarihi")
+        self.assertEqual([r["unit"] for r in rows], [1, 1, 2, 2, 2, 2, 3, 3, 4, 4])
+        self.assertEqual(rows[4]["unit_source"], "manual")
+        self.assertEqual(rows[5]["unit_source"], "order")
+
+    def test_pins_out_of_order_stop_the_correction(self) -> None:
+        units = (1, 1, 3, 2, 3, None, 3, 4, 4, 5)
+        rows = self._rows(units, pins={2, 3})
+        _apply_order(rows, "islam-mezhepleri-tarihi")
+        self.assertEqual([r["unit"] for r in rows], list(units))
+
+    def test_only_vize_booklets_are_reordered(self) -> None:
+        """Final ve yaz okulu kitapçıkları ünite sırasını tutmaz (ölçüm: 111 taşımanın 84'ü yanlış)."""
+        units = (1, None, 2, 2, 1, 3, 3, None, 4, 5)
+        for exam in ("final", "yaz"):
+            rows = self._rows(units)
+            _apply_order(rows, "islam-mezhepleri-tarihi", exam)
+            self.assertEqual([r["unit"] for r in rows], list(units), exam)
 
     def test_mezhepler_sessions_are_in_unit_order(self) -> None:
         # AÖF tek oturumluk vize kitapçığı (20 soru) soruları ünite sırasıyla dizer; ancak

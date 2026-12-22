@@ -15,12 +15,12 @@ tarayıcıda çalışıyor.
 
 | Course | Code | Chapters | Unit quizzes | Questions | Practice exams | Chapter audio |
 |---|---|---|---|---|---|---|
-| İslam Mezhepleri Tarihi | İLH207U | 6 | 6 | 90 | 3 | 6 |
+| İslam Mezhepleri Tarihi | İLH207U | 10 | 6 | 90 | 3 | 6 |
 | Türk Dili I | TÜR201U | 8 | 8 | 115 | 3 | 8 |
 | Atatürk İlkeleri ve İnkılap Tarihi I | TAR201U | 8 | 8 | 108 | 3 | 8 |
 | Osmanlı Türkçesi I | TAR111U | 8 | 8 | 123 | – | 8 |
 
-30 AÖF chapters, 435 AÖF questions and the past midterm (çıkmış vize) of the last five academic years.
+34 AÖF chapters, 435 AÖF questions and the past midterm (çıkmış vize) of the last five academic years.
 
 The Oracle and IFS Cloud DBA training programme (published in English and in Turkish) is published
 from a separate project, `bilirkesi/acik-akademi`. The two are independent.
@@ -58,6 +58,28 @@ courses.json + university.json + data/<slug>/
 
 `data/<slug>/` is the single source of truth for course content. `site/` and `okf/` are **build
 output** — change the data or the template and rebuild, never edit the generated copy by hand.
+
+### Which data file feeds which site file
+
+After editing a file under `data/<slug>/`, run the command in its row, then the closing steps below.
+
+| `data/<slug>/…` | Site output | Command |
+|---|---|---|
+| `study_plan.json`, `manifest.json`, `state.json`, `quiz.json`, `exams/*.json` | `site/data.js`, `site/ders/<slug>/` | `build.py` |
+| `book_checks.json`, `okunus.json`, `sozluk.json`, `audio.json`, `hap_bilgi.json`, `unit_infographics.json` | `site/data.js` | `build.py` |
+| `past_exams.json`, `past_exams_notes.json` | `site/past_exams.js` (and `UNREVIEWABLE` in `site/data.js`) | `scripts/export_past_exams_site.py`, `build.py` |
+| `unit_quizzes/unit-N.json` | `site/unit_quizzes.js` | `scripts/export_unit_quizzes_site.py` |
+| `chat.json` | `site/chat.js` | `scripts/export_chat_site.py` |
+| `cizgi.json` | `site/cizgi.js` | `build.py` |
+| `okuma.json` | `site/okuma.js` | `build.py` |
+| `flashcards.json` | `site/apps/<slug>.html` (the offline study app, which also embeds notes, quizzes and exams) | `scripts/build_study_app.py <slug>` |
+| any of them | `site/coursegraph.js`, `site/graphx.js` | `py -3 -m coursegraph.watch --once` |
+| any of them | `okf/` | `scripts/export_okf.py` |
+
+`build.py` is `generator/scripts/build.py .`. Closing steps, in this order: `coursegraph.watch --once`,
+the export script of the row, `build.py`, `export_okf.py`, then the checks under
+[Common commands](#common-commands). `site/app.js`, `styles.css` and `sw.js` come from
+`generator/site-template/`, not from `data/`.
 
 Study material is generated with [NotebookLM](https://notebooklm.google.com) from the AÖF textbook
 PDFs and YouTube lecture captions, through the `notebooklm` CLI of `notebooklm-py`. The ranking of
@@ -102,6 +124,8 @@ py -3 scripts/export_chat_site.py            # site/chat.js from the corpus
 # checks
 py -3 -m unittest discover -s tests        # the test suite
 py -3 scripts/check_quiz_answers.py         # quiz data integrity
+py -3 scripts/unit_report.py --strict       # past-exam unit labels: conflicts, unitless questions
+py -3 scripts/content_coverage.py           # what each chapter and unit has, and what is missing
 py -3 scripts/audit_sources.py              # how authoritative each chapter's sources are
 py -3 generator/scripts/qa.py .             # pre-publish QA of the built site
 ```

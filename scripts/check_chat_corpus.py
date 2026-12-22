@@ -32,11 +32,13 @@ SLUGS = course_slugs(ROOT)
 CITE = re.compile(r"\[(\d+(?:\s*[-,]\s*\d+)*)\]")
 PLACEHOLDER = re.compile(r"\b(bilmiyorum|emin değilim|emin degilim|as an ai|i don'?t know)\b", re.I)
 SENTENCE_END = re.compile(r"[.!?…](?=\s|$)")
+# Noktası cümle bitirmeyen parçalar: kısaltma (Hz., yy.), tek harf (b., s., ö.), Roma rakamı (II.), sıra sayısı.
+ABBREVIATION = re.compile(r"(?<!\w)(?:Hz|Dr|Prof|Doç|yy|bk|bkz|vb|vs|vd|[IVX]+|[^\W\d_]|\d+)\.(?=\s)")
 
 
 def sentences(text: str) -> int:
     """Kaba cumle sayimi: sonu noktalama ile biten parcalar (kisaltmalar sayilmaz)."""
-    body = re.sub(r"\b\d+\.\s", " ", str(text or ""))
+    body = ABBREVIATION.sub(" ", str(text or ""))
     return len(SENTENCE_END.findall(body.strip()))
 
 

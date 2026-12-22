@@ -10,7 +10,7 @@ term: guz
 question_count: 59
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-22T08:12:44Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-22T17:13:23Z }
 resource: /courses/ataturk-ilkeleri-1/exams/past/20232024-guz-final-a.md
 ---
 
@@ -218,9 +218,9 @@ E) Takrir-i Sükûn Kanunu *
 
 ## 12. I. Balkan Savaşı sonrasında Balkan Devletleri ile Osmanlı Devleti arasında imzalanan antlaşma aşağıdakilerden hangisidir?
 
-*Ünite:* Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu
+*Ünite:* İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar
 
-*İlgili bölümler:* 1. bölüm (Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu)
+*İlgili bölümler:* 2. bölüm (İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar)
 
 *Anahtar kelimeler:* Balkan Savaşı, Balkan Devletleri, Osmanlı Devleti
 
@@ -232,7 +232,7 @@ C) Atina Antlaşması
 D) Brest-Litowsk Barış Antlaşması
 E) Bükreş Antlaşması
 
-**Çözüm:** Doğru cevap A) Londra Barış Antlaşması; konu ünitesi Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu; ilgili ders bölümleri 1. bölüm.
+**Çözüm:** Doğru cevap A) Londra Barış Antlaşması; konu ünitesi İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar; ilgili ders bölümleri 2. bölüm.
 
 ## 13. Aşağıdakilerden hangisi İstanbul'da kurulan ve İstanbul'dan Anadoluya silah, para ve adam geçirmek konusunda fedarkarca Milli Mücadeleye destek sağlayan cemiyetlerden biri değildir?
 
@@ -254,9 +254,9 @@ E) Mim Mim Grubu
 
 ## 14. Sovyet Rusya -------- 20 Mart’ta, TBMM Hükûmeti ise 21 Temmuz 1921’de onaylamıştır. Bu antlaşma TBMM için büyük bir diplomatik başarı olmuştur. Ankara ilk kez büyük bir devletle eşit şartlarda bir antlaşma yapmış ve bu devlete Misak-ı Milli’yi kabul ettirmiştir. Yukarıdaki parçada boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
 
-*Ünite:* Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi
+*Ünite:* Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri
 
-*İlgili bölümler:* 6. bölüm (Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi)
+*İlgili bölümler:* 4. bölüm (Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri)
 
 *Anahtar kelimeler:* Sovyet Rusya, Mart’ta, TBMM Hükûmeti, Temmuz, TBMM, Ankara, Misak-ı Milli’yi, Yukarıdaki
 
@@ -268,7 +268,7 @@ C) Ankara Antlaşması'nı
 D) Moskova Antlaşması'nı *
 E) Nahcivan Antlaşması'nı
 
-**Çözüm:** Doğru cevap D) Moskova Antlaşması'nı; konu ünitesi Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi; ilgili ders bölümleri 6. bölüm.
+**Çözüm:** Doğru cevap D) Moskova Antlaşması'nı; konu ünitesi Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri; ilgili ders bölümleri 4. bölüm.
 
 ## 15. Güz Dönemi Bu soru iptal edilmiştir. Aşağıdakilerden hangisi Lozan Konferansı'na katılacak heyete taviz verilmemesi için talimat verilen konulardan biri değildir?
 
@@ -362,9 +362,9 @@ E) Aslıhanlar-Dumlupınar Muharebesi
 
 ## 20. I. Balkan Savaşı sonunda Osmanlı Devleti’nden koparak bağımsızlığını ilan eden devlet aşağıdakilerden hangisidir?
 
-*Ünite:* Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu
+*Ünite:* İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar
 
-*İlgili bölümler:* 1. bölüm (Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu)
+*İlgili bölümler:* 2. bölüm (İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar)
 
 *Anahtar kelimeler:* Balkan Savaşı, Osmanlı Devleti’nden
 
@@ -376,7 +376,7 @@ C) Arnavutluk *
 D) Macaristan
 E) Romanya
 
-**Çözüm:** Doğru cevap C) Arnavutluk; konu ünitesi Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu; ilgili ders bölümleri 1. bölüm.
+**Çözüm:** Doğru cevap C) Arnavutluk; konu ünitesi İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar; ilgili ders bölümleri 2. bölüm.
 
 ## 21. Aşağıdakilerden hangisi Milli Mücadele'ye destek veren gazetelerden biri değildir?
 
@@ -668,9 +668,9 @@ E) Doğu Cephesi
 
 ## 37. İlk kez “Türkiye” adı geçen ve TBMM Hükûmeti’nin imzaladığı ilk siyasi antlaşma olan ------- ile doğu sınırı büyük ölçüde güvence altına alınmıştır. Bu antlaşmayla Ermeniler Türk topraklarındaki taleplerinden vazgeçmiştir. Bu durum Sevr’e de büyük bir darbe vurulmuştur. Yukarıdaki parçada boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
 
-*Ünite:* Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi
+*Ünite:* Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri
 
-*İlgili bölümler:* 6. bölüm (Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi)
+*İlgili bölümler:* 4. bölüm (Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri)
 
 *Anahtar kelimeler:* Türkiye, TBMM Hükûmeti’nin, Ermeniler Türk, Sevr’e, Yukarıdaki
 
@@ -682,7 +682,7 @@ C) Gümrü Antlaşması *
 D) Ankara Antlaşması
 E) Lozan Antlaşması
 
-**Çözüm:** Doğru cevap C) Gümrü Antlaşması; konu ünitesi Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi; ilgili ders bölümleri 6. bölüm.
+**Çözüm:** Doğru cevap C) Gümrü Antlaşması; konu ünitesi Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri; ilgili ders bölümleri 4. bölüm.
 
 ## 38. Aşağıdakilerden hangisi 20 Ocak 1921 tarihli Teşkilat-ı Esasiye Kanunu'nun maddelerinden biri değildir?
 
@@ -722,9 +722,9 @@ E) Paris Konferansı
 
 ## 40. Balkan Savaşları sonrası Meriç Nehrini Osmanlı Devleti ile Bulgaristan arasında sınır olarak belirleyen antlaşma aşağıdakilerden hangisidir?
 
-*Ünite:* Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu
+*Ünite:* İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar
 
-*İlgili bölümler:* 1. bölüm (Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu)
+*İlgili bölümler:* 2. bölüm (İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar)
 
 *Anahtar kelimeler:* Balkan Savaşları, Meriç Nehrini Osmanlı Devleti, Bulgaristan
 
@@ -736,7 +736,7 @@ C) Londra Antlaşması
 D) Atina Antlaşması
 E) Brest-Litowsk Barış Antlaşması
 
-**Çözüm:** Doğru cevap B) İstanbul Barış Antlaşması; konu ünitesi Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu; ilgili ders bölümleri 1. bölüm.
+**Çözüm:** Doğru cevap B) İstanbul Barış Antlaşması; konu ünitesi İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar; ilgili ders bölümleri 2. bölüm.
 
 ## 41. Mustafa Kemal Paşa “Siyasal ve askerî zaferler ne kadar büyük olurlarsa olsunlar, ekonomik zaferlerle taçlandırılmazlarsa, meydana gelen zaferler kalıcı olmaz, kısa zamanda söner.” sözünü aşağıdakilerin hangisinde dile getirmiştir?
 

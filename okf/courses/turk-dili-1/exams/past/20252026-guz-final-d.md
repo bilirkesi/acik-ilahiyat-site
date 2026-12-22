@@ -10,7 +10,7 @@ term: guz
 question_count: 60
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T21:52:40Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-22T17:13:23Z }
 resource: /courses/turk-dili-1/exams/past/20252026-guz-final-d.md
 ---
 
@@ -278,9 +278,9 @@ E) Etkileşim kuramı varsayımı
 
 ## 16. Dil konuşma ve dinleme işlevlerini gerçekleştirmek üzere birbirleriyle bağlantılı ses, biçim, söz dizimi, anlam vb. alt sistemlerin oluşturduğu, üzerinde inceleme yapılabilen bir bütündür. Böyle olmasaydı, insanlar tarafından edinilemez ya da öğrenilemezdi. Dilin işleyişi yalnızca kendi yasalarına bağlıdır. İnsan, dilin tek bir zaman ekini, tek bir kişi ekini değiştiremez, dilin üretim yollarının dışına çıkamaz. Yukarıdaki açıklama dilin hangi bilimsel özelliğini vurgulamaktadır?
 
-*Ünite:* Ses Bilgisi
+*Ünite:* Dil ve Kültür
 
-*İlgili bölümler:* 3. bölüm (Türk Dilinin Ses Yapısı ve Ses Özellikleri)
+*İlgili bölümler:* 1. bölüm (Dil, Kültür ve Dünya Dilleri)
 
 *Anahtar kelimeler:* Böyle, Dilin, Yukarıdaki
 
@@ -292,7 +292,7 @@ C) Dilin üretim yetisi sınırsızdır.
 D) Dil, bir sistemdir. *
 E) İlkel dil, gelişmiş dil ayrımı yoktur.
 
-**Çözüm:** Doğru cevap D) Dil, bir sistemdir.; konu ünitesi Ses Bilgisi; ilgili ders bölümleri 3. bölüm.
+**Çözüm:** Doğru cevap D) Dil, bir sistemdir.; konu ünitesi Dil ve Kültür; ilgili ders bölümleri 1. bölüm.
 
 ## 17. Süreklileşme, süreksiz ünsüzlerin, akıcı ya da sızıcı sürekli ünsüzlere dönüşmesidir. Aşağıdakilerden hangisinde bu duruma örnek vardır?
 
@@ -626,9 +626,9 @@ E) İzole dil *
 
 ## 36. Söz dizimi bakımından Türkçeyle benzerlik gösteren diller aşağıdakilerin hangisinde birlikte ve doğru verilmiştir?
 
-*Ünite:* Diller Arası Etkileşim ve Türkçe
+*Ünite:* Dil ve Kültür
 
-*İlgili bölümler:* 7. bölüm (Diller Arası Etkileşim ve Türkçenin Yaygınlığı)
+*İlgili bölümler:* 1. bölüm (Dil, Kültür ve Dünya Dilleri)
 
 *Anahtar kelimeler:* Türkçeyle
 
@@ -640,7 +640,7 @@ C) Portekizce, Rusça
 D) Arapça, Fransızca
 E) Japonca ve Latince *
 
-**Çözüm:** Doğru cevap E) Japonca ve Latince; konu ünitesi Diller Arası Etkileşim ve Türkçe; ilgili ders bölümleri 7. bölüm.
+**Çözüm:** Doğru cevap E) Japonca ve Latince; konu ünitesi Dil ve Kültür; ilgili ders bölümleri 1. bölüm.
 
 ## 37. Türk lehçe ve yazı dillerinin sınıflandırılmasında Türkiye Türkçesi, Güneybatı ya da Batı Türkçesi olarak adlandırılan gruba girer. Bu, yönleri esas alan bir sınıflandırmadır. Etnik sınıflandırmada ise Türkiye Türkçesi, ------ bir koludur. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
 
@@ -932,9 +932,9 @@ E) Kargış
 
 ## 54. Yalınlayan dillerde çekim yoktur. Sözcüğün biçimi değişmez veya sözcüğe herhangi bir gramatikal birim eklenmez. Dil bilgisel işlevler sözcük sırasıyla ve işlev sözcükleriyle gösterilir. Aşağıdakilerden hangisi yukarıda açıklanan dil grubuna örnektir?
 
-*Ünite:* Biçim Bilgisi
+*Ünite:* Dil ve Kültür
 
-*İlgili bölümler:* 4. bölüm (Biçim Bilgisi, Ekler ve Sözcük Türleri)
+*İlgili bölümler:* 1. bölüm (Dil, Kültür ve Dünya Dilleri)
 
 *Anahtar kelimeler:* Yalınlayan, Sözcüğün
 
@@ -946,7 +946,7 @@ C) Arapça
 D) Çince *
 E) Japonca
 
-**Çözüm:** Doğru cevap D) Çince; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
+**Çözüm:** Doğru cevap D) Çince; konu ünitesi Dil ve Kültür; ilgili ders bölümleri 1. bölüm.
 
 ## 55. Türkçe kökenli sözlerde ünsüz uyumu vardır: Ötümsüz ünsüzlerle biten sözcüklere, ötümlü ünsüzlerle başlayan ek geldiğinde, ekin ünsüzü, ötümsüz karşılığı varsa, ötümsüzleşir. Aşağıdaki altı çizili sözcüklerin hangisinde bu duruma örnek vardır?
 
