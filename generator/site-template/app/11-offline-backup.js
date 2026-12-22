@@ -479,6 +479,8 @@
     // Vurgular: son değiştirilen sürüm kazanır; silinmiş kayıt da bir sürümdür, geri gelmez.
     const marks = study.marks || (study.marks = {});
     for (const [id, m] of Object.entries(b.marks || {})) if (m && typeof m === "object" && (!marks[id] || (m.u || 0) > (marks[id].u || 0))) marks[id] = m;
+    const hooks = study.hooks || (study.hooks = {});
+    for (const [id, h] of Object.entries(b.hooks || {})) if (!hooks[id] || h.u > hooks[id].u) hooks[id] = h;
     // Kelime destesi: aynı kelime iki cihazda varsa daha çok tekrarlanmış sürüm kalır.
     const gloss = study.gloss || (study.gloss = {});
     for (const [slug, list] of Object.entries(b.gloss || {})) {
@@ -613,6 +615,7 @@
       st.cards = cleanMap(b.cards, numBoolRecord);
       st.kcards = cleanMap(b.kcards, numBoolRecord);
       st.days = cleanMap(b.days, numBoolRecord);
+      st.hooks = cleanMap(b.hooks, (h) => (h && typeof h.t === "string" && isNum(h.u) ? { t: h.t.slice(0, HOOK_MAX), u: h.u } : null));
       st.frozen = Array.isArray(b.frozen) ? b.frozen.filter((k) => typeof k === "string" && /^\d{4}-\d\d-\d\d$/.test(k)) : [];
       st.gloss = known(b.gloss, (list) => (Array.isArray(list) ? list.slice(0, 5000).map(cleanGlossItem).filter(Boolean) : null));
       // Video kaydı { t, d, done, at, notes: [{ t: saniye, s: not }] }: t notta kaçışsız data-seek'e basılır.

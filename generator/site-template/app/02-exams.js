@@ -165,6 +165,7 @@
     }
     if (conf === 1 && ok === false) box.insertAdjacentHTML("beforeend", `<p class="conf-note hc"><b>Emin olduğun bir yanlış.</b> Bunlar en değerli hatalar: doğrusunu şimdi dikkatle okursan kalıcı düzelir. Soru Hatalarım'da en üste alındı, yarınki tekrarın da ilk sorularından olacak.</p>`);
     else if (conf === 0 && ok === true) box.insertAdjacentHTML("beforeend", `<p class="conf-note"><b>Atarak doğru.</b> Bu soru bilinmiş sayılmaz; tekrar listesine erken gelecek.</p>`);
+    if (q._qid) box.insertAdjacentHTML("beforeend", hookBox(q._qid));
     box.insertAdjacentHTML("beforeend", bookFlagHtml(q._qid));
     if (Array.isArray(q.chapterMeta) && q.chapterMeta.length) {
       const wrap = document.createElement("div");
@@ -745,6 +746,7 @@
         <a class="exam-card" href="#/ters"><span class="exam-badge">Ters köşe</span><h3>Ters Sınav</h3><p>Cevap ortada, soru kayıp: bu cevabın hangi soruya ait olduğunu bul. Benzer konuları ayırt etmeyi çalıştırır.</p></a>
         <a class="exam-card" href="#/otopsi"><span class="exam-badge">Bir sorudan çok bilgi</span><h3>Şık Otopsisi</h3><p>Soruyu çöz, sonra yanlış şıkların hangi soruların cevabı olduğunu bul. Şıklar aynı kalır, soru değişir.</p></a>
         <a class="exam-card" href="#/ikizler"><span class="exam-badge">Karışanlar</span><h3>İkizler Ringi</h3><p>Sınavda birbirinin çeldiricisi olmuş iki kavram karşı karşıya: soru hangisini anlatıyor?</p></a>
+        <a class="exam-card" href="#/tarih"><span class="exam-badge">Hafıza</span><h3>Tarih Kancası</h3><p>Atatürk İlkeleri olayları karışık gelir, sıraya dizersin. Sonra her tarihi çizgi roman sahnesine ya da kendi kancana bağlarsın.</p></a>
         <a class="exam-card" href="#/karisik?mod=deneme"><span class="exam-badge">AÖF formatı</span><h3>Deneme sınavı</h3><p>Seçtiğin derslerden 20 soru, 30 dakika. Sonunda net ve puan; 4 yanlış 1 doğruyu götürür.</p></a>
         <a class="exam-card" href="#/karisik?mod=alistirma"><span class="exam-badge">Karışık</span><h3>Karışık test</h3><p>Ders, kaynak ve ünite seçerek kendi testini oluştur; yanlışlarından ya da hiç çözmediklerinden.</p></a>
         <a class="exam-card" href="#/analiz"><span class="exam-badge">Analiz</span><h3>Gelişim paneli</h3><p>Ünite ünite doğruluk, en zayıf 10 konu ve deneme puanlarının gelişimi.</p></a>

@@ -1,5 +1,5 @@
 """Altın Sınav (#/altin), rozetler (#/madalya), Eminlik Terazisi (#/terazi), Ters Sınav (#/ters),
-Şık Otopsisi (#/otopsi) ve İkizler Ringi (#/ikizler) kuralları.
+Şık Otopsisi (#/otopsi), İkizler Ringi (#/ikizler), kendi kancan ve Tarih Kancası (#/tarih) kuralları.
 
 Altın Sınav'ın seçim kuralı test_exam_forecast.py'dedir; burada yayımlanan liste ve tarayıcı tarafı sınanır.
 """
@@ -196,7 +196,83 @@ class TestAutopsyAndTwins(PoolCase):
         self.assertEqual(r["duel"], sorted([[self.A, k], [self.B, t]]))
 
 
+@unittest.skipUnless(shutil.which("node"), "node yok")
+class TestOwnHooks(unittest.TestCase):
+    def run_hooks(self, body: str):
+        fold = re.search(r"^  const CG_FOLD = .*?;$", APP, re.M | re.S).group(0)
+        return run_node("\n".join([
+            fold, "const TR_FOLD = CG_FOLD; const study = {}; const saveStudy = () => {};",
+            "const esc = (s) => String(s).replace(/</g, '&lt;');",
+            re.search(r"^  const norm = \(s\) => String.*$", APP, re.M).group(0),
+            block("  const HOOK_MAX = 200;", "  const hookInner ="),
+            f"process.stdout.write(JSON.stringify((() => {{ {body} }})()));"]))
+
+    def test_a_hook_that_contains_the_answer_waits_for_the_answer(self) -> None:
+        r = self.run_hooks("""saveHook("a", "Maske takan TAKİYYE'ci"); saveHook("b", "Kırmızı <b>fener"); saveHook("c", "كتاب gibi");
+            return [hookHint("a", ["Takiyye"]), hookHint("b", ["Takiyye"]), hookHint("c", ["كتاب"]), hookHint("yok", ["x"])];""")
+        self.assertIn("cevaptan sonra", r[0])
+        self.assertNotIn("Maske", r[0])
+        self.assertIn("Kırmızı &lt;b>fener", r[1])
+        self.assertIn("cevaptan sonra", r[2])  # Arap harfli cevapta norm() boş kalır
+        self.assertEqual(r[3], "")
+
+    def test_delete_leaves_a_tombstone_and_text_is_capped(self) -> None:
+        r = self.run_hooks("""saveHook("a", "x".repeat(500)); const n = study.hooks.a.t.length; saveHook("a", "  "); saveHook("hiç", "");
+            return [n, study.hooks.a.t, Object.keys(study.hooks)];""")
+        self.assertEqual(r, [200, "", ["a"]])
+
+    def test_merge_keeps_the_newer_version(self) -> None:
+        merge = block("    const hooks = study.hooks || (study.hooks = {});", "    // Kelime destesi: aynı kelime iki")
+        r = run_node("const study = { hooks: { a: { t: '', u: 5 }, b: { t: 'eski', u: 1 } } };"
+                     "const b = { hooks: { a: { t: 'silinen', u: 4 }, b: { t: 'yeni', u: 2 }, c: { t: 'c', u: 1 } } };"
+                     + merge + "process.stdout.write(JSON.stringify(study.hooks));")
+        self.assertEqual({k: v["t"] for k, v in r.items()}, {"a": "", "b": "yeni", "c": "c"})
+
+    def test_typing_a_hook_does_not_rate_the_card(self) -> None:
+        self.assertIn('if (e.target.closest(".hook-box")) e.stopPropagation();', APP)
+
+
+@unittest.skipUnless(shutil.which("node"), "node yok")
+class TestTimeline(unittest.TestCase):
+    def run_tl(self, expr: str):
+        src = (ROOT / "site" / "interactive.js").read_text(encoding="utf-8")
+        return run_node("\n".join([
+            "globalThis.window = {};", src, "const INTERACTIVE = () => window.INTERACTIVE; const hashStr = (s) => s;",
+            "const shuffle = (a) => a.sort(() => Math.random() - 0.5);",
+            "const bySlug = { 'ataturk-ilkeleri-1': { chapters: Array.from({ length: 8 }, (_, i) => ({ title: 'B' + (i + 1) })) } };",
+            block('  const TL_SLUG = "ataturk-ilkeleri-1"', "  // Olay → çizgi roman paneli"), block("  const TL_SCENES = {", "  function tlScene("),
+            f"process.stdout.write(JSON.stringify({expr}));"]))
+
+    def test_every_event_is_dated_and_units_are_in_order(self) -> None:
+        rows = self.run_tl("[tlEvents().map((x) => [x.n, tlYear(x.year), x.id]), INTERACTIVE()[TL_SLUG].chapters]")
+        events, chapters = rows
+        self.assertEqual(len(events), sum(len(c.get("timeline") or []) for c in chapters.values()))
+        self.assertEqual(len({e[2] for e in events}), len(events))
+        for n in range(1, 9):
+            years = [y for u, y, _ in events if u == n]
+            self.assertEqual(years, sorted(years), n)
+
+    def test_mixed_round_never_asks_two_events_of_one_year(self) -> None:
+        for years in self.run_tl("Array.from({ length: 40 }, () => tlRound(0).map((x) => tlYear(x.year)))"):
+            self.assertEqual(years, sorted(set(years)))
+            self.assertEqual(len(years), 6)
+
+    def test_scenes_point_to_existing_events_and_panels(self) -> None:
+        scenes, unit = self.run_tl("[TL_SCENES, Object.fromEntries(tlEvents().map((x) => [x.name, x.n]))]")
+        comic = json.loads((ROOT / "data" / "ataturk-ilkeleri-1" / "cizgi.json").read_text(encoding="utf-8-sig"))
+        panels = {(u["unite"], f"s{s['id']}p{i}") for u in comic["uniteler"] for s in u["seritler"]
+                  for i in range(1, len(s["paneller"]) + 1)}
+        for name, p in scenes.items():
+            self.assertIn((unit.get(name), p), panels, name)
+
+
 class TestRoutes(unittest.TestCase):
+    def test_timeline_page_is_wired(self) -> None:
+        nav = next(x for x in APP.splitlines() if 'href === "#/sinavlar" &&' in x)
+        self.assertIn('"tarih"', nav)
+        self.assertIn('parts[0] === "tarih") { need.add("interactive"); need.add("cizgi"); }', APP)
+        self.assertIn('parts[0] === "tarih") { html = viewTimeline(query); bind = bindTimeline; }', APP)
+
     def test_new_pages_are_wired_and_load_the_question_bundles(self) -> None:
         need = next(x for x in APP.splitlines() if '"karisik", "analiz"' in x and "includes(parts[0])" in x)
         nav = next(x for x in APP.splitlines() if 'href === "#/sinavlar" &&' in x)

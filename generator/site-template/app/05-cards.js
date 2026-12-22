@@ -21,6 +21,80 @@
   }
   const kDue = (now) => Object.entries(study.kcards || {}).filter(([id, c]) => bySlug[kSlug(id)] && c.due <= (now || Date.now()));
 
+  // ---- kendi kancan: öğrencinin kendi yazdığı çağrışım ----
+  // hooks[kart kimliği] = { t: metin, u: son değişiklik }; soru, kavram ve tarih olayı aynı depoyu kullanır.
+  // Silinen kanca boş metinle durur (yedek birleşince geri gelmesin).
+  const HOOK_MAX = 200;
+  const hookOf = (id) => ((study.hooks || {})[id] || {}).t || "";
+  function saveHook(id, text) {
+    const t = String(text || "").replace(/\s+/g, " ").trim().slice(0, HOOK_MAX);
+    if (t === hookOf(id)) return;
+    (study.hooks || (study.hooks = {}))[id] = { t, u: Date.now() };
+    saveStudy();
+  }
+  // Kanca cevabın kendisini içeriyorsa sorudan önce gösterilmez: yoksa hatırlama değil okuma olur.
+  function hookLeaks(hook, answers) {
+    const h = ` ${norm(hook)} `;
+    return answers.some((a) => {
+      const n = norm(a), raw = String(a || "").trim();
+      return n ? h.includes(n.length > 2 ? " " + n : ` ${n} `) : !!raw && String(hook).includes(raw);
+    });
+  }
+  function hookHint(id, answers) {
+    const t = hookOf(id);
+    if (!t) return "";
+    return hookLeaks(t, answers) ? `<p class="hook muted small">Kancan cevabı içeriyor; cevaptan sonra göreceksin.</p>` : `<p class="hook"><b>Kancan:</b> ${esc(t)}</p>`;
+  }
+  const hookInner = (id) => {
+    const t = hookOf(id);
+    return t ? `<p class="hook"><b>Kancan:</b> ${esc(t)}</p><button class="btn ghost sm-mini" type="button" data-hook-edit>Düzenle</button> <a class="small" href="#/notlarim">Kancalarım</a>`
+      : `<button class="btn ghost sm-mini" type="button" data-hook-edit>Kendi kancanı yaz</button>`;
+  };
+  const hookBox = (id) => `<div class="hook-box" data-hook="${esc(id)}">${hookInner(id)}</div>`;
+  // Tek dinleyici: kutu hangi sayfada basılırsa basılsın çalışır. Formdaki tuşlar oturumun 1-4 ve
+  // boşluk kısayollarına ulaşmaz, yoksa yazarken kart puanlanırdı.
+  app.addEventListener("click", (e) => {
+    const box = e.target.closest("[data-hook]");
+    if (!box) return;
+    const id = box.dataset.hook;
+    const close = () => { box.innerHTML = hookInner(id); box.querySelector("button").focus(); };
+    if (e.target.closest("[data-hook-edit]")) {
+      box.innerHTML = `<form class="mk-form hook-form"><label class="mk-f"><span>Bunu sana ne hatırlatır?</span>
+          <textarea rows="2" maxlength="${HOOK_MAX}" placeholder="Bir resim, ses benzerliği ya da tuhaf bir sahne">${esc(hookOf(id))}</textarea></label>
+        <p class="muted small">Cevabı yazma, cevabı çağrıştıranı yaz.${id.includes(":t-") ? "" : " Kart tekrara geldiğinde önce bunu göreceksin."}</p>
+        <div class="btn-row"><button class="btn sm-mini" type="submit">Kaydet</button><button class="btn ghost sm-mini" type="button" data-hook-cancel>Vazgeç</button>${hookOf(id) ? `<button class="btn ghost sm-mini" type="button" data-hook-del>Sil</button>` : ""}</div></form>`;
+      box.querySelector("textarea").focus();
+    } else if (e.target.closest("[data-hook-cancel]")) close();
+    else if (e.target.closest("[data-hook-del]")) { saveHook(id, ""); close(); }
+  });
+  app.addEventListener("submit", (e) => {
+    if (!e.target.matches(".hook-form")) return;
+    e.preventDefault();
+    const box = e.target.closest("[data-hook]");
+    saveHook(box.dataset.hook, box.querySelector("textarea").value);
+    box.innerHTML = hookInner(box.dataset.hook);
+    box.querySelector("button").focus();
+  });
+  app.addEventListener("keydown", (e) => { if (e.target.closest(".hook-box")) e.stopPropagation(); });
+  const hookIds = () => Object.keys(study.hooks || {}).filter(hookOf);
+  const hookSlug = (id) => (bySlug[kSlug(id)] ? kSlug(id) : courseOfId(id));
+  // #/notlarim listesi. Sorusu bulunamayan kanca (paket inmedi, içerik değişti) yine de görünür.
+  function hooksHtml(slug) {
+    const ids = hookIds().filter((id) => !slug || hookSlug(id) === slug);
+    if (!ids.length) return "";
+    const bank = reviewBank(), at = new Map();
+    conceptDecks().forEach((d) => d.cards.forEach((k) => at.set(k.id, [k.term, `${d.n}. bölüm kavramı`, `#/course/${d.slug}/chapter/${d.n}`])));
+    tlEvents().forEach((x) => at.set(x.id, [x.name, `${x.n}. bölüm, tarih`, `#/tarih?unite=${x.n}`]));
+    const rows = ids.sort((a, b) => study.hooks[b].u - study.hooks[a].u).map((id) => {
+      const x = bank.get(id), c = bySlug[hookSlug(id)];
+      const [stem, label, href] = x ? [String(x.q.question || x.q.stem || "").replace(/\s+/g, " "), x.label, x.href] : at.get(id) || ["Bu kancanın kartı şu an bulunamadı", "", ""];
+      const short = stem.length > 140 ? stem.slice(0, 137) + "…" : stem;
+      return `<li class="mk-item"><p class="mistake-meta">${c ? esc(c.subject) : ""}${label ? ` · ${esc(label)}` : ""}</p>
+        <p>${href ? `<a href="${esc(href)}">${txt(short)}</a>` : esc(short)}</p>${hookBox(id)}</li>`;
+    }).join("");
+    return `<h2 class="mk-course" id="kancalar">Kancaların</h2><ul class="mk-list">${rows}</ul>`;
+  }
+
   function kavramDeskHtml() {
     const due = kDue().length;
     return `<a class="desk-card desk-action" href="#/kavram">
@@ -180,7 +254,8 @@
         <div class="sw-track" data-r="İyi" data-l="Bilemedim"><div class="k-flash sw-content${reverse ? " rev" : ""}">
           <p class="review-src"><span class="chip">${esc(bySlug[k.slug].subject)}</span> <span>${k.n}. bölüm</span>${card ? "" : ` <span class="badge none">Yeni</span>`}</p>
           <p class="k-q">${txt(front)}${speak ? ` <button class="lp-btn k-say" type="button" data-say-k="f" aria-label="Sesli oku">🔊</button>` : ""}</p>
-          <div class="k-a" hidden><p>${txt(back)}${speak ? ` <button class="lp-btn k-say" type="button" data-say-k="b" aria-label="Sesli oku">🔊</button>` : ""}</p></div>
+          ${hookHint(id, [back])}
+          <div class="k-a" hidden><p>${txt(back)}${speak ? ` <button class="lp-btn k-say" type="button" data-say-k="b" aria-label="Sesli oku">🔊</button>` : ""}</p>${hookBox(id)}</div>
           <div class="btn-row game-actions" id="k-actions"><button class="btn" type="button" id="k-show">${reverse ? "Kavramı göster" : "Tanımı göster"}</button></div>
         </div></div>`;
       root.querySelectorAll("[data-say-k]").forEach((b) => (b.onclick = () => kSpeak(b.dataset.sayK === "f" ? front : back, k.slug)));

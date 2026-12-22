@@ -22,7 +22,7 @@
         progress = {}; save(progress);
         study = loadStudy();
         // Sonuçlar ve sayaçlar silinir; öğrencinin kendi içeriği (vurgular, notlar, kavram
-        // kartları, video notları, sınav planı) korunur.
+        // kartları, kancalar, video notları, sınav planı) korunur.
         // Varsayılan nesneler kopyalanır: STUDY_DEFAULTS paylaşılan referans olmasın.
         const clone = (v) => (v && typeof v === "object" ? JSON.parse(JSON.stringify(v)) : v);
         for (const k of ["cards", "days", "frozen", "log", "mocks", "games", "calib", "grades", "harf", "aud", "okuma", "karne", "cizgi"]) study[k] = clone(STUDY_DEFAULTS[k]);
@@ -837,7 +837,7 @@
       <p class="eyebrow">Kendi notların</p><h1>Notlarım</h1>`;
     if (!all.length) return `${head}<div class="desk-card empty-state"><h3>Henüz vurgun yok</h3>
       <p class="muted">Bir bölüm raporunda metni seç (telefonda kelimeye basılı tut). Ekranın altında çıkan çubuktan sarı ya da yeşil vurgula, not ekle ya da kavram kartı yap. Hepsi burada derse ve bölüme göre toplanır.</p>
-      <div class="btn-row"><a class="btn" href="#/">Derslere git</a></div></div>`;
+      <div class="btn-row"><a class="btn" href="#/">Derslere git</a></div></div>${hooksHtml("")}`;
     const counts = {};
     all.forEach((m) => { if (bySlug[m.s]) counts[m.s] = (counts[m.s] || 0) + 1; });
     const shown = all.filter((m) => bySlug[m.s] && (!slug || m.s === slug));
@@ -863,7 +863,7 @@
     const cards = shown.filter((m) => m.k).length;
     return `${head}<p class="lead muted">${all.length} vurgu${cards ? `, ${cards} tanesinden kavram kartı yapıldı` : ""}. Yazdır düğmesiyle bu sayfayı kâğıda ya da PDF'e alabilirsin; vurgular yedek koduna dahildir.</p>
       ${courseFilterHtml("notlarim", slug, counts)}
-      ${body}`;
+      ${body}${hooksHtml(slug)}`;
   }
   function bindMarksPage() {
     app.querySelectorAll("[data-mk-del]").forEach((b) => (b.onclick = () => {

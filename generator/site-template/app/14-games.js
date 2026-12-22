@@ -975,3 +975,77 @@
     if (root) runSteps(root, twinSteps(root.dataset.course), { name: "İkizler Ringi", again: () => bindTwins() });
   }
 
+  // ---- #/tarih: tarih kancası ----------------------------------------------------------------------
+  // Olaylar bölüm raporlarının zaman çizelgesinden gelir (INTERACTIVE[TL_SLUG].chapters[n].timeline), sıraları oradaki sıradır.
+  // Karışık turda yıllar farklıdır: aynı yılın iki olayının sırası veriden her zaman çıkmaz.
+  const TL_SLUG = "ataturk-ilkeleri-1", TL_MIX = 6;
+  function tlYear(y) {
+    const c = /^(\d{1,2})\. yy/.exec(y), m = /\d{4}/.exec(y);
+    return c ? (c[1] - 1) * 100 : m ? +m[0] : 0;
+  }
+  function tlEvents() {
+    const chs = ((INTERACTIVE()[TL_SLUG] || {}).chapters) || {};
+    return bySlug[TL_SLUG] ? bySlug[TL_SLUG].chapters.flatMap((ch, i) => ((chs[String(i + 1)] || {}).timeline || []).filter((e) => tlYear(e.year))
+      .map((e) => ({ ...e, n: i + 1, title: ch.title, id: `${TL_SLUG}:${i + 1}:t-${hashStr(e.name)}` }))) : [];
+  }
+  function tlRound(n) {
+    const all = tlEvents();
+    if (n) return all.filter((x) => x.n === n);
+    const years = new Set(), out = [];
+    for (const x of shuffle(all)) if (out.length < TL_MIX && !years.has(tlYear(x.year))) { years.add(tlYear(x.year)); out.push(x); }
+    return out.sort((a, b) => tlYear(a.year) - tlYear(b.year));
+  }
+  // Olay → çizgi roman paneli, elle: benzerlikle eşleştirme (czPanelFor) II. İnönü'yü ve Lozan kesintisini yanlış panele bağlıyordu.
+  // Yeni bir ünitenin çizgi romanı eklenince olayları buraya yazılır.
+  const TL_SCENES = {
+    "I. İnönü Muharebesi": "s3p1", "II. İnönü Muharebesi": "s3p5", "Kütahya-Eskişehir": "s4p1", "Sakarya Meydan Muharebesi": "s4p4", "Büyük Taarruz": "s4p6",
+    "Mudanya ve Davet": "s1p4", "Saltanatın Kaldırılması": "s2p4", "I. Dönem Başladı": "s4p1", "Kesinti": "s4p5", "İmza": "s5p5",
+  };
+  function tlScene(x) {
+    const m = /^s(\d+)p(\d+)$/.exec(TL_SCENES[x.name] || ""), d = m && CIZGI()[TL_SLUG];
+    const u = d && d.uniteler.find((z) => z.unite === x.n), st = u && u.seritler.find((z) => +z.id === +m[1]), p = st && st.paneller[m[2] - 1];
+    return p ? { href: `#/course/${TL_SLUG}/cizgi/${x.n}?p=${m[0]}`, kanca: p.kanca.split(/\s*SINAVDA/)[0] } : null;
+  }
+  function viewTimeline(query) {
+    const units = [...new Set(tlEvents().map((x) => x.n))], n = units.includes(+query.unite) ? +query.unite : 0;
+    const head = `<p class="crumbs"><a href="#/sinavlar">Sınavlar</a> / Tarih Kancası</p><p class="eyebrow">Hafıza</p><h1>Tarih Kancası</h1>`;
+    if (!units.length) return `${head}<p class="muted">Zaman çizelgesi yüklenemedi. İnternete bağlanınca sayfayı yenile.</p>`;
+    return `${head}<p class="lead muted">Olaylara eskiden yeniye doğru sırayla dokun. Kontrol edince yıllar ve sahneler açılır; sahnesi olmayan tarihe kendi kancanı yaz.</p>
+      <div class="chip-row filter-row">${chipLink("#/tarih", !n, "Karışık")}${units.map((u) => chipLink(`#/tarih?unite=${u}`, u === n, `Ünite ${u}`)).join("")}</div>
+      <div id="tl-root" data-n="${n}"></div>`;
+  }
+  function bindTimeline() {
+    const root = document.getElementById("tl-root");
+    if (!root) return;
+    const n = +root.dataset.n, right = tlRound(n), cards = shuffle(right.slice());
+    let picked = [];
+    root.innerHTML = `<div class="q"><p class="rev-k" id="tl-ask">${n ? esc(right[0].title) : "Farklı ünitelerden"}: hangisi önce oldu?</p>
+      <div class="rev-opts" role="group" aria-labelledby="tl-ask">${cards.map((x, j) => `<button class="rev-opt" type="button" data-j="${j}" aria-pressed="false"><b></b><span>${esc(x.name)}${n ? "" : `<small class="muted">${esc(x.title)}</small>`}</span></button>`).join("")}</div>
+      <p class="muted small">Yanlış dokunduysan aynı olaya yeniden dokun, sıradan çıkar.</p>
+      <div class="btn-row"><button class="btn" type="button" id="tl-check" disabled>Kontrol et</button></div></div>`;
+    const btns = [...root.querySelectorAll(".rev-opt")], check = root.querySelector("#tl-check");
+    btns.forEach((b) => (b.onclick = () => {
+      const x = cards[+b.dataset.j];
+      picked = picked.includes(x) ? picked.filter((y) => y !== x) : picked.concat(x);
+      btns.forEach((y) => {
+        const k = picked.indexOf(cards[+y.dataset.j]) + 1;
+        y.querySelector("b").textContent = k || "";
+        y.setAttribute("aria-pressed", String(!!k));
+      });
+      check.disabled = picked.length < cards.length;
+    }));
+    check.onclick = () => {
+      const ok = right.filter((x, k) => picked[k] === x).length;
+      countGame();
+      root.innerHTML = `<div class="result ${ok / right.length >= 0.6 ? "pass" : "fail"} game-result" tabindex="-1"><p class="eyebrow">Sıralama bitti</p><h2>${ok}/${right.length} olay yerinde</h2>
+          <div class="btn-row"><button class="btn ghost on-dark" type="button" id="tl-again">${n ? "Yeniden diz" : "Yeni tur"}</button><a class="btn ghost on-dark" href="#/sinavlar">Sınavlar</a></div></div>
+        <h2>Doğru sıra</h2><ol class="tl-result">${right.map((x, k) => {
+          const mine = picked.indexOf(x), sc = tlScene(x);
+          return `<li><p><b class="tl-year">${esc(x.year)}</b> <b>${esc(x.name)}</b> ${mine === k ? `<span class="badge pass">Yerinde</span>` : `<span class="badge fail">Sen: ${mine + 1}. sıra</span>`}</p>
+            <p>${esc(x.desc)}</p>${sc ? `<p class="hook"><b>Sahne:</b> ${esc(sc.kanca)} <a href="${esc(sc.href)}">Çizgi romanda gör</a></p>` : ""}${hookBox(x.id)}</li>`;
+        }).join("")}</ol>`;
+      root.querySelector("#tl-again").onclick = () => bindTimeline();
+      root.querySelector(".result").focus();
+    };
+  }
+
