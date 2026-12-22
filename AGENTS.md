@@ -103,6 +103,7 @@ Rules for the bundle itself live in `okf/AGENTS.md`.
   - Use long phrases, never short stems: short ones match inside other words (`kok` in `kökenli`, `ek` in `ekonomi`, `mi` in `mimari`, `ural` in other words).
   - After a keyword change, check that only the target questions moved (compare the unit split before and after).
   - `_apply_order()` assumes a unit never falls inside one 20-question booklet; where that fails (the TDK/yazım sessions) pin the units by hand from the book instead. A manual pin stops order correction for its whole session.
+  - `tests/test_golden_units.py` holds 30 book-verified question-unit pairs (unique stems, three text courses) and measures `classify_unit()` accuracy directly; it fails when the count drops below `MIN_CORRECT` (13/30 on 2026-12-22). Raise the floor only when a keyword change improves the rule.
   - Same-stem questions across sessions must share one unit: `py -3 scripts/unit_report.py --strict` lists conflicts and remaining `keywords`/`order` labels. On 2026-12-22 the conflicts in the three text courses were checked against the book and pinned (`turk-dili-1` 30 manual pins, `ataturk-ilkeleri-1` 67, `islam-mezhepleri-tarihi` 84); `TestBookUnitPinsAcrossCourses` guards the result.
   - `chat.json`: `islam-mezhepleri-tarihi` covers all 10 chapters (100 questions, generated 2026-12-22); long-answer warnings remain (`check_chat_corpus.py`: 12 in islam, 6 in ataturk).
 ## Child DOX Index
