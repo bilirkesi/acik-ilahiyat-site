@@ -43,7 +43,7 @@
    "explanation": "Türkçe kelimelerde \"e\" ünlüsü kelime içinde genellikle yazılmaz (bazen güzel he ile gösterilir). Bu yüzden \"mutlaka gösterilir\" ifadesi yanlıştır."
   },
   "11": {
-   "unit": 4,
+   "unit": 3,
    "explanation": "Fi'l-hakîka \"gerçekte, hakikatte\" demektir; \"lâkin\" anlamı yoktur. Diğer eşleştirmeler doğrudur."
   },
   "12": {
@@ -627,7 +627,7 @@
    "unit": 5
   },
   "6": {
-   "unit": 8
+   "unit": 7
   },
   "7": {
    "unit": 3
@@ -719,7 +719,7 @@
    "unit": 6
   },
   "18": {
-   "unit": 8
+   "unit": 7
   },
   "19": {
    "unit": 7
@@ -748,7 +748,7 @@
    "unit": 7
   },
   "3": {
-   "unit": 2
+   "unit": 5
   },
   "4": {
    "unit": 5
@@ -849,7 +849,7 @@
    "unit": 6
   },
   "16": {
-   "unit": 2
+   "unit": 5
   },
   "17": {
    "unit": 8
@@ -890,7 +890,7 @@
    "unit": 3
   },
   "9": {
-   "unit": 6
+   "unit": 8
   },
   "10": {
    "unit": 6
@@ -908,7 +908,7 @@
    "unit": 7
   },
   "15": {
-   "unit": 6
+   "unit": 8
   },
   "16": {
    "unit": 5
@@ -940,10 +940,10 @@
    "unit": 4
   },
   "5": {
-   "unit": 8
+   "unit": 7
   },
   "6": {
-   "unit": 7
+   "unit": 6
   },
   "7": {
    "unit": 6
@@ -1005,7 +1005,7 @@
    "unit": 6
   },
   "6": {
-   "unit": 2
+   "unit": 5
   },
   "7": {
    "unit": 6
@@ -1023,7 +1023,7 @@
    "unit": 5
   },
   "12": {
-   "unit": 8
+   "unit": 6
   },
   "13": {
    "unit": 7
@@ -1035,10 +1035,10 @@
    "unit": 8
   },
   "16": {
-   "unit": 8
+   "unit": 7
   },
   "17": {
-   "unit": 8
+   "unit": 7
   },
   "18": {
    "unit": 8
@@ -1067,13 +1067,13 @@
    "unit": 2
   },
   "6": {
-   "unit": 2
+   "unit": 5
   },
   "7": {
    "unit": 1
   },
   "8": {
-   "unit": 8
+   "unit": 6
   },
   "9": {
    "unit": 6
@@ -1091,7 +1091,7 @@
    "unit": 8
   },
   "14": {
-   "unit": 8
+   "unit": 7
   },
   "15": {
    "unit": 8
@@ -1106,7 +1106,7 @@
    "unit": 7
   },
   "19": {
-   "unit": 8
+   "unit": 7
   },
   "20": {
    "unit": 8
@@ -1144,16 +1144,16 @@
    "unit": 2
   },
   "11": {
-   "unit": 2
+   "unit": 5
   },
   "12": {
-   "unit": 8
+   "unit": 6
   },
   "13": {
-   "unit": 8
+   "unit": 7
   },
   "14": {
-   "unit": 8
+   "unit": 7
   },
   "15": {
    "unit": 8
@@ -1188,13 +1188,13 @@
    "unit": 3
   },
   "5": {
-   "unit": 2
+   "unit": 5
   },
   "6": {
    "unit": 6
   },
   "7": {
-   "unit": 8
+   "unit": 6
   },
   "8": {
    "unit": 6
@@ -1218,10 +1218,10 @@
    "unit": 7
   },
   "15": {
-   "unit": 8
+   "unit": 7
   },
   "16": {
-   "unit": 8
+   "unit": 7
   },
   "17": {
    "unit": 8
@@ -1266,7 +1266,7 @@
    "explanation": "Arapça tesniye (iki yıl) ve çokluk anlamları."
   },
   "13": {
-   "unit": 2,
+   "unit": 5,
    "explanation": "Türkçe gün adlarının yazımı."
   },
   "17": {
@@ -1320,7 +1320,7 @@
    "explanation": "Arapça tesniye (iki yıl) ve çokluk anlamları."
   },
   "13": {
-   "unit": 2,
+   "unit": 5,
    "explanation": "Türkçe gün adlarının yazımı."
   },
   "15": {
@@ -1362,7 +1362,7 @@
    "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş."
   },
   "10": {
-   "unit": 2,
+   "unit": 5,
    "explanation": "Türkçe gün adlarının yazımı."
   },
   "13": {
@@ -1387,7 +1387,7 @@
  },
  "20232024-yaz-a": {
   "5": {
-   "unit": 2,
+   "unit": 5,
    "explanation": "Türkçe gün adlarının yazımı."
   },
   "8": {
@@ -1470,7 +1470,7 @@
    "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş."
   },
   "14": {
-   "unit": 8,
+   "unit": 7,
    "explanation": "Aynı soru başka bir oturumda elle ünitelenmiş."
   },
   "15": {
@@ -1486,7 +1486,7 @@
    "explanation": "tefekkür kelimesinin vezni (tef'îl)."
   },
   "20": {
-   "unit": 8,
+   "unit": 6,
    "explanation": "Mezîdünfih masdarların kök harfleri."
   },
   "9": {
@@ -1538,7 +1538,7 @@
    "explanation": "tefekkür kelimesinin vezni (tef'îl)."
   },
   "16": {
-   "unit": 8,
+   "unit": 7,
    "explanation": "mec'ûl masdar (mezîdünfih)."
   },
   "1": {

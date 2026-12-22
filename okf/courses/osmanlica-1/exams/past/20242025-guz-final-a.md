@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-09T09:02:10Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-22T09:42:34Z }
 resource: /courses/osmanlica-1/exams/past/20242025-guz-final-a.md
 ---
 
@@ -96,9 +96,9 @@ E) ![E şıkkı](/assets/osmanlica-1/sinav/a72a615afaee.png)
 
 ![Soru 5 görseli](/assets/osmanlica-1/sinav/854d4cc474c0.png)
 
-*Ünite:* Mezîdünfih Masdarlar (I)
+*Ünite:* Aksâm-ı Seb'a, Mücerred Masdarlar, İsm-i Fâ'il ve İsm-i Mef'ûl
 
-*İlgili bölümler:* 8. bölüm (Mezîdünfih Masdarlar (I))
+*İlgili bölümler:* 7. bölüm (Aksâm-ı Seb'a, Mücerred Masdarlar, İsm-i Fâil ve İsm-i Mef'ûl)
 
 *Anahtar kelimeler:* Osmanlıca
 
@@ -110,13 +110,13 @@ C) ![C şıkkı](/assets/osmanlica-1/sinav/0555c1ecfb95.png)
 D) ![D şıkkı](/assets/osmanlica-1/sinav/bdeaf990844e.png)
 E) ![E şıkkı](/assets/osmanlica-1/sinav/5a8980ccf843.png)
 
-**Çözüm:** Doğru cevap A) ; konu ünitesi Mezîdünfih Masdarlar (I); ilgili ders bölümleri 8. bölüm.
+**Çözüm:** Doğru cevap A) ; konu ünitesi Aksâm-ı Seb'a, Mücerred Masdarlar, İsm-i Fâ'il ve İsm-i Mef'ûl; ilgili ders bölümleri 7. bölüm.
 
 ## 6. Aşağıdakilerden türemiş isim gruplarından hangisi sıfat türündedir?
 
-*Ünite:* Aksâm-ı Seb'a, Mücerred Masdarlar, İsm-i Fâ'il ve İsm-i Mef'ûl
+*Ünite:* Arapça Kelimelerin Yapısı
 
-*İlgili bölümler:* 7. bölüm (Aksâm-ı Seb'a, Mücerred Masdarlar, İsm-i Fâil ve İsm-i Mef'ûl)
+*İlgili bölümler:* 6. bölüm (Arapça Kelimelerin Yapısı)
 
 **Cevap anahtarı:** C) İsm-i tafdîl
 
@@ -126,7 +126,7 @@ C) İsm-i tafdîl *
 D) İsm-i mekân
 E) İsm-i tasgîr
 
-**Çözüm:** Doğru cevap C) İsm-i tafdîl; konu ünitesi Aksâm-ı Seb'a, Mücerred Masdarlar, İsm-i Fâ'il ve İsm-i Mef'ûl; ilgili ders bölümleri 7. bölüm.
+**Çözüm:** Doğru cevap C) İsm-i tafdîl; konu ünitesi Arapça Kelimelerin Yapısı; ilgili ders bölümleri 6. bölüm.
 
 ## 7. [Osmanlıca]
 

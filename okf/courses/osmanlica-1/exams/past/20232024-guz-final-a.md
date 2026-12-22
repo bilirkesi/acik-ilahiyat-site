@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-22T08:54:55Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-22T09:42:34Z }
 resource: /courses/osmanlica-1/exams/past/20232024-guz-final-a.md
 ---
 
@@ -174,9 +174,9 @@ E) ![E şıkkı](/assets/osmanlica-1/sinav/09e145c866d2.png)
 
 ![Soru 9 görseli](/assets/osmanlica-1/sinav/e92677a117a5.png)
 
-*Ünite:* Arapça Kelimelerin Yapısı
+*Ünite:* Mezîdünfih Masdarlar (I)
 
-*İlgili bölümler:* 6. bölüm (Arapça Kelimelerin Yapısı)
+*İlgili bölümler:* 8. bölüm (Mezîdünfih Masdarlar (I))
 
 *Anahtar kelimeler:* Osmanlıca
 
@@ -188,7 +188,7 @@ C) ![C şıkkı](/assets/osmanlica-1/sinav/b44d5d79ef99.png)
 D) ![D şıkkı](/assets/osmanlica-1/sinav/f841adc30258.png) *
 E) ![E şıkkı](/assets/osmanlica-1/sinav/63b6310d3427.png)
 
-**Çözüm:** Doğru cevap D) ; konu ünitesi Arapça Kelimelerin Yapısı; ilgili ders bölümleri 6. bölüm.
+**Çözüm:** Doğru cevap D) ; konu ünitesi Mezîdünfih Masdarlar (I); ilgili ders bölümleri 8. bölüm.
 
 ## 10. [Osmanlıca]
 
@@ -290,9 +290,9 @@ E) Nakıs
 
 ![Soru 15 görseli](/assets/osmanlica-1/sinav/2d4b3e631d84.png)
 
-*Ünite:* Arapça Kelimelerin Yapısı
+*Ünite:* Mezîdünfih Masdarlar (I)
 
-*İlgili bölümler:* 6. bölüm (Arapça Kelimelerin Yapısı)
+*İlgili bölümler:* 8. bölüm (Mezîdünfih Masdarlar (I))
 
 *Anahtar kelimeler:* Osmanlıca
 
@@ -304,7 +304,7 @@ C) ![C şıkkı](/assets/osmanlica-1/sinav/4b5ac8147742.png)
 D) ![D şıkkı](/assets/osmanlica-1/sinav/984ad4459266.png)
 E) ![E şıkkı](/assets/osmanlica-1/sinav/1aec2ac2909a.png)
 
-**Çözüm:** Doğru cevap A) ; konu ünitesi Arapça Kelimelerin Yapısı; ilgili ders bölümleri 6. bölüm.
+**Çözüm:** Doğru cevap A) ; konu ünitesi Mezîdünfih Masdarlar (I); ilgili ders bölümleri 8. bölüm.
 
 ## 16. Aşağıdaki kelimelerin hangisinde ye (ى) harfi uzun î sesini vermek için kullanılmamıştır?
 

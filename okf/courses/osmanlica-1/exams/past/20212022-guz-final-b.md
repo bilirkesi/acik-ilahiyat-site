@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-10T14:36:50Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-22T09:42:34Z }
 resource: /courses/osmanlica-1/exams/past/20212022-guz-final-b.md
 ---
 
@@ -116,9 +116,9 @@ E) Türkçede kullanılan ince ünsüzlerdendir.
 
 ## 6. Aşağıdaki kelimelerden hangisi mec‛ûl masdardır?
 
-*Ünite:* Mezîdünfih Masdarlar (I)
+*Ünite:* Aksâm-ı Seb'a, Mücerred Masdarlar, İsm-i Fâ'il ve İsm-i Mef'ûl
 
-*İlgili bölümler:* 8. bölüm (Mezîdünfih Masdarlar (I))
+*İlgili bölümler:* 7. bölüm (Aksâm-ı Seb'a, Mücerred Masdarlar, İsm-i Fâil ve İsm-i Mef'ûl)
 
 **Cevap anahtarı:** E) 
 
@@ -128,7 +128,7 @@ C) ![C şıkkı](/assets/osmanlica-1/sinav/0ba652dd9409.png)
 D) ![D şıkkı](/assets/osmanlica-1/sinav/3463b974667e.png)
 E) ![E şıkkı](/assets/osmanlica-1/sinav/e88c645f819d.png) *
 
-**Çözüm:** Doğru cevap E) ; konu ünitesi Mezîdünfih Masdarlar (I); ilgili ders bölümleri 8. bölüm.
+**Çözüm:** Doğru cevap E) ; konu ünitesi Aksâm-ı Seb'a, Mücerred Masdarlar, İsm-i Fâ'il ve İsm-i Mef'ûl; ilgili ders bölümleri 7. bölüm.
 
 ## 7. Türkçe dilek-şart kipinin Osmanlı Türkçesinde yazılışıyla ilgili aşağıdaki ifadelerden hangisi yanlıştır?
 

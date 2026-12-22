@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T22:10:47Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-22T09:42:34Z }
 resource: /courses/osmanlica-1/exams/past/20252026-guz-final-b.md
 ---
 
@@ -204,9 +204,9 @@ E) ![E şıkkı](/assets/osmanlica-1/sinav/19f08f64adc5.png) *
 
 ![Soru 11 görseli](/assets/osmanlica-1/sinav/12d20de5f293.png)
 
-*Ünite:* Türkçe Ünlü ve Ünsüzlerin Yazılışı
+*Ünite:* Arapça ve Farsça Kelimelerde Ünlüler ve Yazılışları
 
-*İlgili bölümler:* 2. bölüm (Türkçe Ünlü ve Ünsüzlerin Yazılışı)
+*İlgili bölümler:* 5. bölüm (Arapça ve Farsça Kelimelerde Ünlüler ve Yazılışları)
 
 *Anahtar kelimeler:* Osmanlıca
 
@@ -218,15 +218,15 @@ C) ![C şıkkı](/assets/osmanlica-1/sinav/62aa3fb40e48.png)
 D) ![D şıkkı](/assets/osmanlica-1/sinav/5f8e6b3b24f3.png)
 E) ![E şıkkı](/assets/osmanlica-1/sinav/4fc6bb7e06b0.png)
 
-**Çözüm:** Doğru cevap B) ; konu ünitesi Türkçe Ünlü ve Ünsüzlerin Yazılışı; ilgili ders bölümleri 2. bölüm.
+**Çözüm:** Doğru cevap B) ; konu ünitesi Arapça ve Farsça Kelimelerde Ünlüler ve Yazılışları; ilgili ders bölümleri 5. bölüm.
 
 ## 12. [Osmanlıca]
 
 ![Soru 12 görseli](/assets/osmanlica-1/sinav/2ef5a4a80fa5.png)
 
-*Ünite:* Mezîdünfih Masdarlar (I)
+*Ünite:* Arapça Kelimelerin Yapısı
 
-*İlgili bölümler:* 8. bölüm (Mezîdünfih Masdarlar (I))
+*İlgili bölümler:* 6. bölüm (Arapça Kelimelerin Yapısı)
 
 *Anahtar kelimeler:* Osmanlıca
 
@@ -238,13 +238,13 @@ C) Fu’ûl
 D) Ef’âl
 E) Fa’ale
 
-**Çözüm:** Doğru cevap A) Fi’âl; konu ünitesi Mezîdünfih Masdarlar (I); ilgili ders bölümleri 8. bölüm.
+**Çözüm:** Doğru cevap A) Fi’âl; konu ünitesi Arapça Kelimelerin Yapısı; ilgili ders bölümleri 6. bölüm.
 
 ## 13. Aşağıdaki kelimelerden hangisi mec‛ûl masdardır?
 
-*Ünite:* Mezîdünfih Masdarlar (I)
+*Ünite:* Aksâm-ı Seb'a, Mücerred Masdarlar, İsm-i Fâ'il ve İsm-i Mef'ûl
 
-*İlgili bölümler:* 8. bölüm (Mezîdünfih Masdarlar (I))
+*İlgili bölümler:* 7. bölüm (Aksâm-ı Seb'a, Mücerred Masdarlar, İsm-i Fâil ve İsm-i Mef'ûl)
 
 **Cevap anahtarı:** A) 
 
@@ -254,15 +254,15 @@ C) ![C şıkkı](/assets/osmanlica-1/sinav/5b2e9a63b93d.png)
 D) ![D şıkkı](/assets/osmanlica-1/sinav/99621fd13def.png)
 E) ![E şıkkı](/assets/osmanlica-1/sinav/d709ab3c9094.png)
 
-**Çözüm:** Doğru cevap A) ; konu ünitesi Mezîdünfih Masdarlar (I); ilgili ders bölümleri 8. bölüm.
+**Çözüm:** Doğru cevap A) ; konu ünitesi Aksâm-ı Seb'a, Mücerred Masdarlar, İsm-i Fâ'il ve İsm-i Mef'ûl; ilgili ders bölümleri 7. bölüm.
 
 ## 14. [Osmanlıca]
 
 ![Soru 14 görseli](/assets/osmanlica-1/sinav/854d4cc474c0.png)
 
-*Ünite:* Mezîdünfih Masdarlar (I)
+*Ünite:* Aksâm-ı Seb'a, Mücerred Masdarlar, İsm-i Fâ'il ve İsm-i Mef'ûl
 
-*İlgili bölümler:* 8. bölüm (Mezîdünfih Masdarlar (I))
+*İlgili bölümler:* 7. bölüm (Aksâm-ı Seb'a, Mücerred Masdarlar, İsm-i Fâil ve İsm-i Mef'ûl)
 
 *Anahtar kelimeler:* Osmanlıca
 
@@ -274,7 +274,7 @@ C) ![C şıkkı](/assets/osmanlica-1/sinav/bdeaf990844e.png)
 D) ![D şıkkı](/assets/osmanlica-1/sinav/864652a15441.png)
 E) ![E şıkkı](/assets/osmanlica-1/sinav/37064224deff.png)
 
-**Çözüm:** Doğru cevap B) ; konu ünitesi Mezîdünfih Masdarlar (I); ilgili ders bölümleri 8. bölüm.
+**Çözüm:** Doğru cevap B) ; konu ünitesi Aksâm-ı Seb'a, Mücerred Masdarlar, İsm-i Fâ'il ve İsm-i Mef'ûl; ilgili ders bölümleri 7. bölüm.
 
 ## 15. [Osmanlıca]
 

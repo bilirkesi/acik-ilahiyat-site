@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-09T09:02:10Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-22T09:42:34Z }
 resource: /courses/osmanlica-1/exams/past/20222023-guz-final-b.md
 ---
 
@@ -62,9 +62,9 @@ E) mukâvele
 
 ![Soru 3 görseli](/assets/osmanlica-1/sinav/12d20de5f293.png)
 
-*Ünite:* Türkçe Ünlü ve Ünsüzlerin Yazılışı
+*Ünite:* Arapça ve Farsça Kelimelerde Ünlüler ve Yazılışları
 
-*İlgili bölümler:* 2. bölüm (Türkçe Ünlü ve Ünsüzlerin Yazılışı)
+*İlgili bölümler:* 5. bölüm (Arapça ve Farsça Kelimelerde Ünlüler ve Yazılışları)
 
 *Anahtar kelimeler:* Osmanlıca
 
@@ -76,7 +76,7 @@ C) ![C şıkkı](/assets/osmanlica-1/sinav/5f8e6b3b24f3.png)
 D) ![D şıkkı](/assets/osmanlica-1/sinav/4fc6bb7e06b0.png)
 E) ![E şıkkı](/assets/osmanlica-1/sinav/1974ae243e6f.png) *
 
-**Çözüm:** Doğru cevap E) ; konu ünitesi Türkçe Ünlü ve Ünsüzlerin Yazılışı; ilgili ders bölümleri 2. bölüm.
+**Çözüm:** Doğru cevap E) ; konu ünitesi Arapça ve Farsça Kelimelerde Ünlüler ve Yazılışları; ilgili ders bölümleri 5. bölüm.
 
 ## 4. [Osmanlıca]
 
