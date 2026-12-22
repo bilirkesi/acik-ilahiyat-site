@@ -3,7 +3,7 @@ type: Guide
 title: Osmanlı Türkçesi I çizgi roman senaryoları
 course: osmanlica-1
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-22T20:36:54Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-22T20:54:30Z }
 ---
 
 # Osmanlı Türkçesi I çizgi roman senaryoları
@@ -204,4 +204,46 @@ Kitap s. 152-153.
 
 1. Müfâ'ale bâbının ism-i fâ'il vezninde türetilip “değiştirilen” anlamına gelen kelime aşağıdakilerden hangisidir? Cevap: mübâdil (s. 152)
 2. Aşağıdaki kelimelerin hangisinde işteşlik anlamı yoktur? Cevap: tahammül (s. 148, 152)
+
+### Şerit 7: Dokuz Kapılı Dolap: Kerem ile Kâtip Efendi
+
+Kitap s. 141, 145.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Kerem: Kâtip Efendi, imdat! Karşıma dokuz kapılı bir dolap çıktı. Ben bu bâbların hepsini nasıl ezberleyeceğim? Kâtip: Telaş etme evlâdım. Mücerred masdar semâîdir, işitilerek öğrenilir. Mezîdünfih kıyâsîdir: kapıyı tanırsan anlamını tahmin edersin. | Dokuz kapılı dolap = dokuz mezîdünfih bâbı. Aralık duran beş kapı bu ünitenin bâblarıdır: if'âl, tef'îl, tefa''ül, tefâ'ül, müfâ'ale. Semâî = işitilir, kıyâsî = kuralı vardır. | 141 |
+| 2 | Kerem: Madem kuralı var, harb حرب kelimesini tefâ'ül kapısından geçireyim: tehârüb! Kâtip: Dur evlâdım! Her kelime her kapıdan geçmez. Harb, müfâ'ale kapısından geçer: muhârebe محاربه. Hangi kapıdan geçtiğini lügat söyler. | Uymayan anahtar = kıyâsîlik genel değildir. Harb → muhârebe (müfâ'ale). Tuzak: tehârüb diye bir kullanım yoktur. | 141 |
+| 3 | Kâtip: İlk iki kapı, if'âl ile tef'îl, kardeştir: ikisi de geçişli yapar. Hurûc خروج 'çıkma', if'âl kapısından ihrâc اخراج 'dışarı çıkarma' olarak döner. Kerem: Sade küp girdi, yaldızlı küp çıktı! | Sade küp = geçişsiz masdar, yaldızlı küp = geçişli masdar. İf'âl: başa hemze, ikinci aslî harften sonra elif. Tef'îl: başa te, ikinci aslî harften sonra uzun î. | 141, 145 |
+| 4 | Kerem: İlm علم kökü iki kapıdan da geçmiş: i'lâm اعلام ve ta'lîm تعليم. İkisi de geçişliyse fark ne? Kâtip: Anlam farkı! İ'lâm 'bildirmek', ta'lîm 'öğretmek'. Tef'îl sayıya da geçer: vahdet 'birlik', tevhîd توحيد 'birlemek'. | Tellal davulu = i'lâm (bildirmek, if'âl); rahle = ta'lîm (öğretmek, tef'îl). Tuzak: i'lâm geçişsiz değildir, geçişlidir. | 141, 145 |
+
+1. İlm (علم) kökünden if'âl bâbında türeyen ve 'bildirmek' anlamına gelen masdar hangisidir? Cevap: i'lâm (s. 141)
+2. Mezîdünfih masdarlar için aşağıdakilerden hangisi doğrudur? Cevap: Kıyâsîdir ama her kelime her bâbdan geçmez (s. 141)
+
+### Şerit 8: Ayna ve El Ele Verenler: Kerem ile Kâtip Efendi
+
+Kitap s. 148-152.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Kerem: Aynaya bakıp kendi kendime düşünüyorum. Fikr فكر kelimesi tefa''ül kapısından geçince tefekkür تفكر mü olur? Kâtip: Aynen öyle! Başa te gelir, ikinci aslî harf şeddelenir; iş, yapana döner. Tefa''ül dönüşlüdür. | Ayna = dönüşlülük: iş yapanın kendisine döner. Tefa''ül = te + şeddeli ikinci harf. Fikr → tefekkür, şükr → teşekkür. | 148-149 |
+| 2 | Kerem: Kitapları sırtıma yüklendim: tahammül تحمل. Başında te var, demek ki işteş! Kâtip: Hayır evlâdım, yükü bir tek sen taşıyorsun. Tahammül 'yüklenmek'tir; tefa''ül bâbındandır, dönüşlüdür. Te harfi seni yanıltmasın. | Yükü tek kişi taşıyor = tahammül, işteş değil. Tahmîl 'yüklemek' → tahammül 'yüklenmek'. SINAVDA 'işteşlik anlamı yoktur' = tahammül. | 148 |
+| 3 | Kerem: Sandığı iki kişi taşıyınca iş kolaylaştı. Şimdi işteş oldu mu? Kâtip: Oldu! Avn عون 'yardım' demektir. Tefâ'ülde te'âvün تعاون, müfâ'alede mu'âvenet معاونت: ikisi de 'yardımlaşmak'. | Sandığın iki ucu = işteşlik. Tefâ'ül: te + ilk harften sonra elif (te'âvün). Müfâ'ale: mim + elif + sonda e/et (mu'âvenet, muhâtabe). | 150, 152 |
+| 4 | Kâtip: Hasta değilsin, hasta görünüyorsun: temâruz تمارض. Kökü maraz, yani hastalık. Kerem: Yakalandım! Demek tefâ'ül bazen yapmacıklık da bildiriyor; tecâhül تجاهل 'bilmezlikten gelme' gibi. | Açık kalan göz = yapmacıklık. Tefâ'ül olmayan bir hâli varmış gibi gösterir: temâruz, tecâhül, tegāfül. | 150-151 |
+
+1. Aşağıdaki mezîdünfih masdarlardan hangisinin çatısında işteşlik vardır? Cevap: muhâtabe مخاطبه (s. 152-153)
+2. Temâruz (تمارض) kelimesinde tefâ'ül bâbının kattığı anlam hangisidir? Cevap: yapmacıklık (s. 150-151)
+
+### Şerit 9: Esre mi Üstün mü: Kerem ile Kâtip Efendi
+
+Kitap s. 142-146.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Kerem: Kâğıtta مكرم yazıyor. Bu 'ağırlayan' mı, 'ikram olunmuş' mu? Harfleri aynı! Kâtip: İşin sırrı burada. İkinci aslî harfe bak: esreli okunursa ism-i fâ'il, işi yapan; üstünlü okunursa ism-i mef'ûl, işin yapıldığı. | Büyüteç = ikinci aslî harf. Esre (i) yapan, üstün (a, e) yapılan. Aynı yazılan مكرم iki türlü okunur: mükrim, mükerrem. | 143, 146 |
+| 2 | Kâtip: Adın sana yol göstersin: kerem كرم, ikrâm اكرام, sonra ikram eden, yani mükrim مُكْرِم. Kerem: Tepsi bende, ikram eden benim. Mükrim, ikinci harf esreli! | Tepsiyi tutan = mükrim. Zincir: kerem → ikrâm → mükrim. İf'âl bâbının ism-i fâ'ili müf'il, ikinci harf esreli. | 142-144 |
+| 3 | Kerem: Peki başköşede ikram gören siz ne oluyorsunuz? Kâtip: Tekrîm تكريم 'hürmet göstermek' demektir. İkram olunmuş kişi mükerrem مُكَرَّم olur: ikinci aslî harf şeddeli ve üstünlü. | Başköşede oturan = mükerrem. Tef'îl bâbının ism-i mef'ûlü müfa''al. SINAVDA tuzak şıklar: mükerrim, mekrûm, mütekerrim, mütekerrem. | 146 |
+| 4 | Kerem: Önce ekleme harflerden kapıyı bulurum, sonra ikinci aslî harfe bakarım: müderris مُدَرِّس ders veren, mürekkeb مُرَكَّب karışmış. Kâtip: İşte benim öğrencim! Bu mührü hak ettin. | Mühür = iki adım: önce bâb, sonra hareke. Esre: mükrim, müderris, musaddık. Üstün: mükerrem, mürekkeb. | 146 |
+
+1. Tasdîk (تصديق) masdarının ism-i fâ'ili aşağıdakilerden hangisidir? Cevap: musaddık (s. 146)
+2. مكرم kelimesi 'ağırlayan' anlamında kullanılırsa nasıl okunur ve ne olur? Cevap: mükrim, if'âl bâbının ism-i fâ'ili (s. 143)
 

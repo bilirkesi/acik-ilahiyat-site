@@ -47,15 +47,15 @@ def _load(slug: str):
 
 def prompts(slug: str, unit: int | None = None) -> list[tuple[str, str]]:
     d = _load(slug)
-    chars = " ".join(f"{c['ad']}: {c['tanim']}" for c in d["karakterler"])
+    # Yalnız sahnede adı geçen anlatıcılar tarif edilir: ünite 8'de iki ayrı ikili var.
     out = []
     for u in d["uniteler"]:
         if unit is not None and u["unite"] != unit:
             continue
         for s in u["seritler"]:
             for i, p in enumerate(s["paneller"], 1):
-                who = [c["ad"] for c in d["karakterler"] if c["ad"].split()[0] in p["sahne"]]
-                cast = f" Characters (match the reference sheet): {chars}" if who else ""
+                who = " ".join(f"{c['ad']}: {c['tanim']}" for c in d["karakterler"] if c["ad"].split()[0] in p["sahne"])
+                cast = f" Characters (match the reference sheet): {who}" if who else ""
                 out.append((f"u{u['unite']}-s{s['id']}-p{i}", f"{STYLE}{cast} Scene (Turkish): {p['sahne']}"))
     return out
 
