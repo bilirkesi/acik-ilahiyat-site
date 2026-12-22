@@ -753,7 +753,7 @@
       if (x.q.image || (x.q.stemParts || []).some((p) => p && (p.image || p.src)) || /<img/i.test(stemHtml(x.q))) continue;
       if (vagueAnswer(ans) || s.includes(ans) || seen.has(s.slice(0, 90))) continue;
       seen.add(s.slice(0, 90));
-      list.push({ id, unit: x.unit, stem, ansText, ans, href: x.href, loose: REV_LOOSE.test(s),
+      list.push({ id, unit: x.unit, stem, ansText, ans, href: x.href, q: x.q, loose: REV_LOOSE.test(s),
         wrong: new Set((x.q.answerOptions || []).filter((o) => !o.isCorrect).map((o) => norm(o.text))) });
     }
     revCache[slug] = { bank, list };
@@ -773,6 +773,12 @@
       if (out.length === REV_OPTS - 1) break;
     }
     return out.length === REV_OPTS - 1 ? shuffle([t].concat(out)) : null;
+  }
+  function countGame() {
+    const key = dayKey(Date.now()), wasActive = isActive(key), day = dayRec(key);
+    day.game = (day.game || 0) + 1;
+    saveStudy();
+    afterActivity(wasActive, key);
   }
   const revCourses = () => COURSES.filter((c) => revPool(c.slug).length >= REV_N);
   function viewReverse(query) {
@@ -824,10 +830,7 @@
       }));
     };
     const finish = () => {
-      const key = dayKey(Date.now()), wasActive = isActive(key), day = dayRec(key);
-      day.game = (day.game || 0) + 1;
-      saveStudy();
-      afterActivity(wasActive, key);
+      countGame();
       root.innerHTML = `<div class="result ${ok / rounds.length >= 0.6 ? "pass" : "fail"} game-result"><p class="eyebrow">Ters Sınav bitti</p><h2>${ok}/${rounds.length} doğru</h2>
           <div class="btn-row"><button class="btn ghost on-dark" type="button" data-rev-again>Yeni tur</button><a class="btn ghost on-dark" href="#/sinavlar">Sınavlar</a></div></div>
         ${missed.length ? `<h2>Karıştırdıkların</h2><ul class="rev-missed">${missed.map(({ t, x }) => `<li><p><b>${txt(t.ansText)}</b>: <a href="${esc(t.href)}">${txt(t.stem)}</a></p><p class="muted"><b>${txt(x.ansText)}</b>: <a href="${esc(x.href)}">${txt(x.stem)}</a></p></li>`).join("")}</ul>` : ""}`;
@@ -835,5 +838,140 @@
       root.querySelector("[data-rev-again]").onclick = () => runReverse(root);
     };
     ask();
+  }
+
+  // ---- #/otopsi: şık otopsisi ---------------------------------------------------------------------
+  // Soru çözülür, sonra şıklar aynı kalır ve soru değişir: her yanlış şıkkın doğru cevap olduğu çıkmış soru sorulur.
+  // Bağlanan soru ya tek cevaplıdır ya da kalan şıkları kendi yanlış şıklarında taşır; böylece ikinci doğru şık olmaz.
+  const AUT_N = 5, AUT_MIN = 2;
+  function autopsyPool(slug) {
+    const pool = revPool(slug), by = new Map(), out = [];
+    for (const x of pool) { if (!by.has(x.ans)) by.set(x.ans, []); by.get(x.ans).push(x); }
+    for (const t of pool) {
+      const opts = t.q.answerOptions.map((o) => norm(o.text));
+      if (opts.some((k) => !k) || new Set(opts).size !== opts.length) continue;
+      const links = [];
+      opts.forEach((k, j) => {
+        if (k === t.ans) return;
+        const rest = opts.filter((z) => z !== k);
+        if (rest.some((z) => z.includes(k) || k.includes(z))) return;
+        const c = (by.get(k) || []).filter((x) => !x.loose || rest.every((z) => x.wrong.has(z)));
+        if (c.length) links.push({ j, c });
+      });
+      if (links.length >= AUT_MIN) out.push({ t, links });
+    }
+    return out;
+  }
+  function gamePage(key, query, list, name, eyebrow, lead) {
+    const head = `<p class="crumbs"><a href="#/sinavlar">Sınavlar</a> / ${name}</p><p class="eyebrow">${eyebrow}</p><h1>${name}</h1>`;
+    if (!list.length) return `${head}<p class="muted">Soru arşivi yüklenemedi. İnternete bağlanınca sayfayı yenile.</p>`;
+    const c = list.find((x) => x.slug === query.ders) || list[0];
+    return `${head}<p class="lead muted">${lead}</p>
+      <div class="chip-row filter-row">${list.map((x) => chipLink(`#/${key}?ders=${x.slug}`, x.slug === c.slug, esc(x.subject))).join("")}</div>
+      <div id="${key}-root" data-course="${esc(c.slug)}"></div>`;
+  }
+  // Ortak tur: steps = [{ kicker, stem, href, opts: [html], right, note(j) , done(ok) }]
+  function runSteps(root, steps, o) {
+    const missed = [];
+    let i = 0, ok = 0;
+    const ask = () => {
+      if (i >= steps.length) return finish();
+      const s = steps[i];
+      root.innerHTML = `<div class="hud session-hud"><div class="hud-item"><span class="hud-k">Adım</span><span class="hud-v">${i + 1}/${steps.length}</span></div>
+          <div class="hud-item"><span class="hud-k">Doğru</span><span class="hud-v">${ok}</span></div>
+          <div class="hud-bar" aria-hidden="true"><i style="width:${(i / steps.length) * 100}%"></i></div></div>
+        <div class="q rev-card"><p class="rev-k">${s.kicker}</p><p class="rev-ans rev-stem" id="step-ask">${txt(s.stem)}</p>
+          <div class="rev-opts${s.opts.length === 2 ? " duel" : ""}" role="group" aria-labelledby="step-ask">${s.opts.map((h, j) => `<button class="rev-opt" type="button" data-j="${j}"><b>${s.opts.length === 2 ? j + 1 : LETTERS[j]}</b><span>${txt(h)}</span></button>`).join("")}</div>
+          <p class="hf-fb" role="status"></p>
+          <div class="btn-row" hidden data-rev-row><button class="btn" type="button" data-rev-next>${i + 1 < steps.length ? "Sonraki" : "Sonucu gör"}</button><a class="btn ghost" href="${esc(s.href)}">Çözüme bak</a></div></div>`;
+      typeset(root);
+      const btns = [...root.querySelectorAll(".rev-opt")];
+      btns.forEach((b) => (b.onclick = () => {
+        const j = +b.dataset.j, good = j === s.right;
+        btns.forEach((y) => { y.disabled = true; if (+y.dataset.j === s.right) y.classList.add("correct"); });
+        if (good) ok++;
+        else { b.classList.add("wrong"); missed.push({ s, j }); }
+        if (s.done) s.done(good);
+        root.querySelector(".hf-fb").innerHTML = good ? "<b>Doğru.</b>" : `<b>Bu değil.</b> Doğrusu: <b>${txt(s.opts[s.right])}</b>`;
+        root.querySelector("[data-rev-row]").hidden = false;
+        root.querySelector("[data-rev-next]").onclick = () => { i++; ask(); };
+        root.querySelector("[data-rev-next]").focus();
+      }));
+    };
+    const finish = () => {
+      countGame();
+      root.innerHTML = `<div class="result ${ok / steps.length >= 0.6 ? "pass" : "fail"} game-result"><p class="eyebrow">${o.name} bitti</p><h2>${ok}/${steps.length} doğru</h2>
+          <div class="btn-row"><button class="btn ghost on-dark" type="button" data-rev-again>Yeni tur</button><a class="btn ghost on-dark" href="#/sinavlar">Sınavlar</a></div></div>
+        ${missed.length ? `<h2>Karıştırdıkların</h2><ul class="rev-missed">${missed.map(({ s, j }) => `<li><p><a href="${esc(s.href)}">${txt(s.stem)}</a></p><p><b>${txt(s.opts[s.right])}</b> <span class="muted">(sen: ${txt(s.opts[j])})</span></p></li>`).join("")}</ul>` : ""}`;
+      typeset(root);
+      root.querySelector("[data-rev-again]").onclick = o.again;
+    };
+    ask();
+  }
+  function autopsySteps(slug) {
+    const seen = new Set(), topics = new Set(), rounds = [];
+    for (const { t, links } of shuffle(autopsyPool(slug))) {
+      if (rounds.length === AUT_N) break;
+      if (seen.has(t.id) || topics.has(t.ans)) continue;  // aynı kavram bir turda bir kez ana soru olur
+      const opts = t.q.answerOptions.map((o) => o.text), picks = [];
+      for (const l of shuffle(links)) {
+        const x = shuffle(l.c.slice()).find((y) => !seen.has(y.id));
+        if (x) picks.push([l.j, x]);
+      }
+      if (picks.length < AUT_MIN) continue;
+      seen.add(t.id);
+      topics.add(t.ans);
+      picks.forEach(([, x]) => seen.add(x.id));
+      // Yalnız ilk adım gerçek sorunun kendisidir ve karta işlenir.
+      rounds.push([{ stem: t.stem, href: t.href, opts, right: opts.findIndex((o) => norm(o) === t.ans), done: (good) => recordAnswer(t.id, good, null, "exam") }]
+        .concat(picks.map(([j, x]) => ({ kicker: "Şıklar aynı, soru değişti", stem: x.stem, href: x.href, opts, right: j }))));
+    }
+    rounds.forEach((r, k) => (r[0].kicker = `Soru ${k + 1}/${rounds.length}`));
+    return rounds.flat();
+  }
+  const viewAutopsy = (query) => gamePage("otopsi", query, COURSES.filter((c) => autopsyPool(c.slug).length >= AUT_N), "Şık Otopsisi", "Bir sorudan çok bilgi",
+    `Önce soruyu çöz; sonra şıklar aynı kalır, soru değişir ve yanlış şıkların hangi soruların cevabı olduğunu bulursun. Başka soruda karşılığı olmayan şıklar sorulmaz.`);
+  function bindAutopsy() {
+    const root = document.getElementById("otopsi-root");
+    if (root) runSteps(root, autopsySteps(root.dataset.course), { name: "Şık Otopsisi", again: () => bindAutopsy() });
+  }
+
+  // ---- #/ikizler: ikizler ringi --------------------------------------------------------------------
+  // İkiz: A'nın sorusunda B, B'nin sorusunda A yanlış şık olmuş iki cevap. Çiftler elle yazılmaz, sorulardan çıkar;
+  // her soruda öteki kavramın yanlış olduğu cevap anahtarıyla kesindir. Örnek cümle/sözcük soruları kavram ayırt etmez.
+  const TWIN_PAIRS = 5;
+  const TWIN_SKIP = /ornek|(asagidaki|verilen) (\w+ ){0,3}(sozcuk|cumle|kelime)/;
+  function twinPairs(slug) {
+    const pool = revPool(slug).filter((x) => !TWIN_SKIP.test(norm(x.stem)));
+    const name = new Map(pool.map((x) => [x.ans, x.ansText])), m = new Map();
+    for (const x of pool) for (const b of x.wrong) {
+      if (!name.has(b) || b.includes(x.ans) || x.ans.includes(b)) continue;
+      const k = [x.ans, b].sort(), key = k.join("|");
+      if (!m.has(key)) m.set(key, { a: k[0], b: k[1], qa: [], qb: [] });
+      m.get(key)[x.ans === k[0] ? "qa" : "qb"].push(x);
+    }
+    return [...m.values()].filter((p) => p.qa.length && p.qb.length).map((p) => ({ ...p, names: [name.get(p.a), name.get(p.b)] }));
+  }
+  function twinSteps(slug) {
+    const used = new Set(), steps = [];
+    let n = 0;
+    for (const p of shuffle(twinPairs(slug))) {
+      if (n === TWIN_PAIRS) break;
+      const two = [p.qa, p.qb].map((l) => shuffle(l.slice()).find((x) => !used.has(x.id)));
+      if (!two[0] || !two[1]) continue;
+      n++;
+      two.forEach((x, side) => {
+        used.add(x.id);
+        const flip = Math.random() < 0.5;
+        steps.push({ kicker: "Hangisi?", stem: x.stem, href: x.href, opts: flip ? [p.names[1], p.names[0]] : p.names, right: flip ? 1 - side : side });
+      });
+    }
+    return shuffle(steps);
+  }
+  const viewTwins = (query) => gamePage("ikizler", query, COURSES.filter((c) => twinPairs(c.slug).length >= TWIN_PAIRS), "İkizler Ringi", "Karışanlar",
+    `Çıkmış ve hazırlanmış sorularda birbirinin çeldiricisi olmuş ${TWIN_PAIRS} çift, karışık sırayla ${TWIN_PAIRS * 2} soru. Ezber değil, ikisini ayıran ipucunu ara.`);
+  function bindTwins() {
+    const root = document.getElementById("ikizler-root");
+    if (root) runSteps(root, twinSteps(root.dataset.course), { name: "İkizler Ringi", again: () => bindTwins() });
   }
 

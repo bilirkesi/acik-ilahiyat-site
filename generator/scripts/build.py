@@ -415,6 +415,11 @@ def golden_exam(root):
         out[slug] = {"q": [[q["id"], len(q["years"]), q["asked"]] for q in c["questions"]],
                      "years": c["years"], "sessions": c["sessions"],
                      "hit": b["hit"], "random": b["random"], "last": b["tests"][-1]}
+        # Rozetler (#/madalya) yalnız altın cevaplar bronzlardan daha sık geri dönmüşse yayımlanır.
+        m = c.get("medals") or {}
+        gold, bronze = m.get("altin", [0, 0]), m.get("bronz", [0, 0])
+        if gold[1] and bronze[1] and gold[0] / gold[1] > bronze[0] / bronze[1]:
+            out[slug]["medals"] = m
     return out
 
 

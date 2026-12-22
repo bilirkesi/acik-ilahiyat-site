@@ -61,6 +61,11 @@ class TestGolden(unittest.TestCase):
         self.assertEqual([(t["year"], t["questions"], t["hit"]) for t in b["tests"]], [("2023", 1, 1), ("2024", 2, 1)])
         self.assertEqual(b["tests"][0]["random"], 0.3)  # 9 sorudan 3'ü: tam beklenen değer 1/3
 
+    def test_medals_count_answers_not_questions(self) -> None:
+        ses = [final(y, [q(f"Kök {y}", "Hulûl", 1), q(f"Tek {y}", f"cevap{y}", 1)]) for y in (2021, 2022, 2023, 2024)]
+        # 2023: Hulûl iki yıldır gümüş ve döndü, iki bronz dönmedi; 2024: Hulûl altın ve döndü, üç bronz dönmedi.
+        self.assertEqual(ef.medal_backtest(ses), {"altin": [1, 1], "gumus": [1, 1], "bronz": [0, 5]})
+
     def test_committed_list_is_current(self) -> None:
         stored = json.loads((ROOT / "data" / "forecasts" / "golden.json").read_text(encoding="utf-8"))
         self.assertEqual(stored, ef.golden(), "py -3 scripts/exam_forecast.py golden --write çalıştır")
