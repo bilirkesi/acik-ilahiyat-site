@@ -10,7 +10,7 @@ term: guz
 question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-19T13:45:24Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-22T08:54:55Z }
 resource: /courses/osmanlica-1/exams/past/20232024-guz-final-a.md
 ---
 
@@ -80,9 +80,9 @@ E) Tef'îl
 
 ## 4. Bazı kelimeler birkaç türlü okunabilir. Bunların hangi kelime olduğu ve ne tür okunacağı metin içinde anlama dikkat edilerek belirlenir. ------- kelimesi de bunlardan biridir. Yukarıdaki cümlede boş bırakılan yeri aşağıdaki kelimelerden hangisi doğru olarak tamamlar?
 
-*Ünite:* Arapça ve Farsça Kelimelerde Ünlüler ve Yazılışları
+*Ünite:* Türkçe Ünlü ve Ünsüzlerin Yazılışı
 
-*İlgili bölümler:* 5. bölüm (Arapça ve Farsça Kelimelerde Ünlüler ve Yazılışları)
+*İlgili bölümler:* 2. bölüm (Türkçe Ünlü ve Ünsüzlerin Yazılışı)
 
 *Anahtar kelimeler:* Bazı, Bunların, Yukarıdaki
 
@@ -94,7 +94,7 @@ C) ![C şıkkı](/assets/osmanlica-1/sinav/5e47c6637363.png)
 D) ![D şıkkı](/assets/osmanlica-1/sinav/7f2533cc0489.png)
 E) ![E şıkkı](/assets/osmanlica-1/sinav/7a8d51eb609e.png) *
 
-**Çözüm:** Doğru cevap E) ; konu ünitesi Arapça ve Farsça Kelimelerde Ünlüler ve Yazılışları; ilgili ders bölümleri 5. bölüm.
+**Çözüm:** Doğru cevap E) ; konu ünitesi Türkçe Ünlü ve Ünsüzlerin Yazılışı; ilgili ders bölümleri 2. bölüm.
 
 ## 5. [Osmanlıca]
 
