@@ -232,7 +232,7 @@
       const x = bank.get(ids[i]);
       const a = answers[i];
       box.dataset.state = a.ok === true ? "d" : a.ok === false ? "y" : "b";
-      box.innerHTML = `<p class="review-src"><span class="chip">${esc(bySlug[x.slug].subject)}</span> <span>${esc(x.label)}</span> <span class="badge ${a.ok === true ? "pass" : a.ok === false ? "fail" : "none"}">${a.ok === true ? "Doğru" : a.ok === false ? "Yanlış" : "Boş"}</span></p>${questionHTML(x.q, i, { conf: false })}`;
+      box.innerHTML = `<p class="review-src"><span class="chip">${esc(bySlug[x.slug].subject)}</span> <span>${esc(x.label)}</span>${medalHtml(x)} <span class="badge ${a.ok === true ? "pass" : a.ok === false ? "fail" : "none"}">${a.ok === true ? "Doğru" : a.ok === false ? "Yanlış" : "Boş"}</span></p>${questionHTML(x.q, i, { conf: false })}`;
       (a.picked || []).forEach((j) => { const inp = box.querySelector(`[name=q${i}][value="${j}"]`); if (inp) inp.checked = true; });
       showFeedback(x.q, i, a.ok === undefined ? null : a.ok, box);
     });
@@ -268,7 +268,7 @@
           <div class="hud-bar" aria-hidden="true"><i style="width:${(idx / ids.length) * 100}%"></i></div>
         </div>
         <div class="q game-q" data-q="${idx}">
-          <p class="review-src"><span class="chip">${esc(bySlug[x.slug].subject)}</span> <span>${esc(x.label)}</span></p>
+          <p class="review-src"><span class="chip">${esc(bySlug[x.slug].subject)}</span> <span>${esc(x.label)}</span>${medalHtml(x)}</p>
           ${questionHTML(x.q, idx, o.stakes ? { conf: "force", stakes: true } : null)}
           <div class="btn-row game-actions" id="px-actions">
             <button class="btn" type="button" id="px-check">Kontrol et</button>
@@ -814,6 +814,78 @@
       });
       root.scrollIntoView({ block: "start" });
     };
+  }
+
+  // ---- #/madalya: altın, gümüş, bronz cevaplar ---------------------------------------------------
+  // Rozet soruya değil cevaba verilir: bir cevabın çıkmış sınavlarda doğru cevap olduğu yıl sayısı. Sorunun kendi
+  // tekrar sayısı sonraki yılı ayırt etmiyor, cevabınki ediyor (scripts/exam_forecast.py medal_backtest; eşikler aynı).
+  const MEDALS = [
+    { k: "altin", t: "Altın", min: 3, d: "3 ya da daha çok yılda doğru cevap olmuş" },
+    { k: "gumus", t: "Gümüş", min: 2, d: "2 yılda doğru cevap olmuş" },
+    { k: "bronz", t: "Bronz", min: 1, d: "1 yılda doğru cevap olmuş" },
+  ];
+  const MEDAL_N = 20;
+  const medalCache = {};
+  // cevap (norm) -> { text, years, ids, k }. Metni olmayan (görsel) ve konu söylemeyen cevap girmez.
+  function medalBook(slug) {
+    const bank = questionBank();
+    const c = medalCache[slug];
+    if (c && c.bank === bank) return c.book;
+    const book = new Map();
+    for (const exam of pastFor(slug)) (exam.questions || []).forEach((q, i) => {
+      const id = `p:${slug}:${exam.exam_id}:${q.n || i + 1}`, text = correctText(q).trim(), ans = norm(text), y = yearOf(exam);
+      if (!y || !bank.has(id) || vagueAnswer(ans)) return;
+      if (!book.has(ans)) book.set(ans, { text, years: new Set(), ids: [] });
+      const m = book.get(ans);
+      m.years.add(y);
+      m.ids.push(id);
+    });
+    for (const m of book.values()) m.k = MEDALS.find((l) => m.years.size >= l.min).k;
+    medalCache[slug] = { bank, book };
+    return book;
+  }
+  // Soru satırındaki rozet; bronz çoğunluk olduğu için yazılmaz. Cevabı ele vermez.
+  function medalHtml(x) {
+    const m = (GOLDEN[x.slug] || {}).medals && pastFor(x.slug).length ? medalBook(x.slug).get(norm(correctText(x.q))) : null;
+    if (!m || m.k === "bronz") return "";
+    return ` <a class="medal ${m.k}" href="#/madalya?ders=${x.slug}">${MEDALS.find((l) => l.k === m.k).t} · cevabı ${m.years.size} yılda çıktı</a>`;
+  }
+  // Cevap tamam: sorularından en az biri doğru yapılmış, açık yanlışı yok.
+  const medalDone = (m) => m.ids.some((id) => (study.cards[id] || {}).ok === true) && !m.ids.some((id) => (study.cards[id] || {}).ok === false);
+  const medalLeft = (slug, k) => [...medalBook(slug).values()].filter((m) => m.k === k && !medalDone(m));
+  const medalNext = (m) => m.ids.find((id) => (study.cards[id] || {}).ok === false) || m.ids.find((id) => !study.cards[id]) || m.ids[0];
+  const medalCourses = () => COURSES.filter((c) => GOLDEN[c.slug] && GOLDEN[c.slug].medals && medalBook(c.slug).size);
+  function viewMedals(query) {
+    const list = medalCourses();
+    const head = `<p class="crumbs"><a href="#/sinavlar">Sınavlar</a> / Altın, Gümüş, Bronz</p><p class="eyebrow">Vaktin azsa sıra bu</p><h1>Altın, Gümüş, Bronz</h1>`;
+    if (!list.length) return `${head}<p class="muted">Soru arşivi yüklenemedi. İnternete bağlanınca sayfayı yenile.</p>`;
+    const c = list.find((x) => x.slug === query.ders) || list[0];
+    const all = [...medalBook(c.slug).values()], rate = GOLDEN[c.slug].medals;
+    const p = (k) => (rate[k][1] ? `%${Math.round((rate[k][0] / rate[k][1]) * 100)}` : "(veri yok)");
+    return `${head}
+      <p class="lead muted">Çıkmış sınavlarda aynı cevap farklı sorularla yıllarca dönüyor. Rozet, cevabın kaç ayrı yılda doğru cevap olduğunu gösterir. Önce altınları bitir, vaktin kalırsa gümüşe geç.</p>
+      <div class="chip-row filter-row">${list.map((x) => chipLink(`#/madalya?ders=${x.slug}`, x.slug === c.slug, esc(x.subject))).join("")}</div>
+      <div id="medal-intro" data-course="${esc(c.slug)}">
+        <div class="medal-grid">${MEDALS.map((l) => {
+          const total = all.filter((m) => m.k === l.k).length, left = medalLeft(c.slug, l.k).length, n = Math.min(left, MEDAL_N);
+          return `<section class="desk-card"><h2><span class="medal ${l.k}">${l.t}</span></h2><p class="muted small">${l.d}</p>
+            <p><b>${total - left}/${total}</b> cevap tamam</p><span class="acc-bar" aria-hidden="true" style="--p:${total ? Math.round(((total - left) / total) * 100) : 0}"><i></i></span>
+            ${n ? `<div class="btn-row"><button class="btn${l.k === "altin" ? "" : " ghost"}" type="button" data-medal="${l.k}">${left > n ? `Sıradaki ${n} soru` : `Kalan ${n} soru`}</button></div>` : `<p>${total ? "Hepsi tamam." : "Bu derste yok."}</p>`}</section>`;
+        }).join("")}</div>
+        <p class="muted small">Bu ayrım işe yarıyor mu? Her sınav yılını gizleyip yalnız önceki yıllara baktık: altın cevapların ${p("altin")}, gümüşlerin ${p("gumus")}, bronzların ${p("bronz")} kadarı sonraki yıl yine doğru cevaptı. Geçmişin özetidir, sınavda çıkacakların listesi değildir. Bir cevap, sorularından birini doğru yapınca ve açık yanlışın kalmayınca tamamlanır. Şıkları yalnız görselden oluşan sorular sayılmaz.</p>
+        ${all.some((m) => m.k === "altin") ? `<details class="desk-card"><summary>Altın cevapların listesi</summary><ul class="freq-answers">${all.filter((m) => m.k === "altin").sort((a, b) => b.years.size - a.years.size || a.text.localeCompare(b.text, "tr")).map((m) => `<li><a href="${esc(questionBank().get(m.ids[0]).href)}">${txt(m.text)}</a> <span class="muted small">${m.years.size} yıl${medalDone(m) ? " · tamam" : ""}</span></li>`).join("")}</ul></details>` : ""}
+      </div>
+      <div id="medal-root"></div>`;
+  }
+  function bindMedals() {
+    const intro = document.getElementById("medal-intro");
+    if (!intro) return;
+    intro.querySelectorAll("[data-medal]").forEach((b) => (b.onclick = () => {
+      // Aynı soru iki cevabı temsil edemez; her cevaptan bir soru, ünitelere dengeli.
+      const ids = stratifiedPick(medalLeft(intro.dataset.course, b.dataset.medal).map(medalNext), MEDAL_N);
+      intro.hidden = true;
+      runPractice(document.getElementById("medal-root"), ids, {});
+    }));
   }
 
   // ---- #/meydan: arkadaşına meydan oku ---------------------------------------------------------

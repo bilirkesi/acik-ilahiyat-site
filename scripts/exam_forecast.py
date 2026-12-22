@@ -660,10 +660,29 @@ def golden_backtest(sessions: list[dict], size: int = GOLDEN_SIZE) -> dict:
     return {"tests": tests, "hit": sum(t["hit"] for t in tests), "random": round(sum(t["random"] for t in tests), 1)}
 
 
+def medal_backtest(sessions: list[dict]) -> dict:
+    """Altın/gümüş/bronz cevap: doğru cevap olduğu yıl sayısı 3+, 2, 1 (app.js MEDALS ile aynı eşikler).
+    Her yılı gizle: önceki yılların cevaplarından kaçı o yıl yine doğru cevaptı? {rozet: [tekrar, cevap]}."""
+    out = {"altin": [0, 0], "gumus": [0, 0], "bronz": [0, 0]}
+    years = sorted({year_of(e) for e in sessions if year_of(e)})
+    for y in years[2:]:  # altın için önce en az iki yıl geçmiş gerekir
+        now = {r["ans"] for r in golden_rows([e for e in sessions if year_of(e) == y]) if r["ans"]}
+        seen: dict[str, set] = {}
+        for r in golden_rows([e for e in sessions if year_of(e) and year_of(e) < y]):
+            if r["ans"]:
+                seen.setdefault(r["ans"], set()).update(r["years"])
+        for ans, ys in seen.items():
+            c = out["altin" if len(ys) >= 3 else "gumus" if len(ys) == 2 else "bronz"]
+            c[0] += ans in now
+            c[1] += 1
+    return out
+
+
 def golden(root: Path = ROOT) -> dict:
     courses = {}
     for slug in course_slugs(root):
-        sessions = [e for e in annotated_sessions(slug) if session_kind(e) == "final"]
+        every = annotated_sessions(slug)
+        sessions = [e for e in every if session_kind(e) == "final"]
         years = sorted({year_of(e) for e in sessions if year_of(e)})
         pick = golden_pick(sessions)
         if len(pick) < GOLDEN_SIZE:
@@ -672,7 +691,7 @@ def golden(root: Path = ROOT) -> dict:
             "years": years, "sessions": len(sessions),
             "questions": [{"id": f"p:{slug}:{r['ref'][0]}:{r['ref'][1]}", "unit": r["unit"],
                            "years": sorted(r["years"]), "asked": r["asked"]} for r in pick],
-            "backtest": golden_backtest(sessions)}
+            "backtest": golden_backtest(sessions), "medals": medal_backtest(every)}
     return {"size": GOLDEN_SIZE, "halfLife": GOLDEN_HALF_LIFE, "courses": courses}
 
 
@@ -685,6 +704,7 @@ def cmd_golden(args, root: Path = ROOT) -> int:
               f" -> {'yayımlanır' if b['hit'] > b['random'] else 'YAYIMLANMAZ'}")
         for t in b["tests"]:
             print(f"  {t['year']}: {t['questions']} sorudan altın {t['hit']}, rastgele {t['random']}")
+        print("  rozet, ertesi yıl yine doğru cevap: " + ", ".join(f"{k} {h}/{n}" for k, (h, n) in c["medals"].items()))
     if args.write:
         write_json(root / FORECASTS / "golden.json", res)
     return 0

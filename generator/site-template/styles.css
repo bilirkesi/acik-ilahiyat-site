@@ -1308,6 +1308,14 @@ main:focus, main:focus-visible { outline: none; }
 .rev-opt.wrong { border-color: var(--bad); box-shadow: inset 4px 0 0 var(--bad); }
 .rev-missed { padding-left: 1.1rem; }
 .rev-missed p { margin: .2rem 0; }
+.rev-stem { font-size: 1.12rem; font-weight: 500; }
+@media (min-width: 560px) { .rev-opts.duel { grid-template-columns: 1fr 1fr; } }
+.medal { display: inline-block; padding: .15rem .5rem; border-radius: 999px; border: 1px solid currentColor; font-size: .78rem; font-weight: 600; text-decoration: none; color: var(--muted); }
+.medal.altin { color: var(--gold-text); }
+.medal-grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); }
+.medal-grid h2 { margin: 0 0 .4rem; font-size: 1.1rem; }
+.medal-grid h2 .medal { font-size: 1rem; }
+.medal-grid .acc-bar { width: 100%; }
 .conf-badge { font-size: .72rem; margin-right: .2rem; }
 
 /* #/sikcikan ve #/puan */

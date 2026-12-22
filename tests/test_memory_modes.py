@@ -1,4 +1,5 @@
-"""Altın Sınav (#/altin), Eminlik Terazisi (#/terazi) ve Ters Sınav (#/ters) kuralları.
+"""Altın Sınav (#/altin), rozetler (#/madalya), Eminlik Terazisi (#/terazi), Ters Sınav (#/ters),
+Şık Otopsisi (#/otopsi) ve İkizler Ringi (#/ikizler) kuralları.
 
 Altın Sınav'ın seçim kuralı test_exam_forecast.py'dedir; burada yayımlanan liste ve tarayıcı tarafı sınanır.
 """
@@ -49,6 +50,23 @@ class TestGoldenExport(unittest.TestCase):
             self.assertEqual(out["iyi"]["q"], [["p:a:x:1", 2, 3]])
             self.assertEqual(build.forecast_snapshots(tmp), {})  # donmuş tahmin kartı sanılmaz
         self.assertEqual(build.golden_exam("yok-klasor"), {})
+
+    def test_medals_ship_only_when_gold_returns_more_often_than_bronze(self) -> None:
+        def course(gold: list) -> dict:
+            return {"years": ["2025"], "sessions": 1, "questions": [], "medals": {"altin": gold, "gumus": [1, 5], "bronz": [2, 10]},
+                    "backtest": {"hit": 9, "random": 5, "tests": [{"year": "2025"}]}}
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp) / "data" / "forecasts"
+            folder.mkdir(parents=True)
+            (folder / "golden.json").write_text(json.dumps(
+                {"courses": {"iyi": course([3, 6]), "esit": course([1, 5]), "bos": course([0, 0])}}), encoding="utf-8")
+            out = build.golden_exam(tmp)
+        self.assertEqual([s for s, c in out.items() if "medals" in c], ["iyi"])
+
+    def test_medal_thresholds_match_the_backtest(self) -> None:
+        view = block("  const MEDALS = [", "  const MEDAL_N")
+        self.assertEqual(re.findall(r'k: "(\w+)".*?min: (\d)', view), [("altin", "3"), ("gumus", "2"), ("bronz", "1")])
+        self.assertIn("sınavda çıkacakların listesi değildir", block("  function viewMedals(", "  function bindMedals("))
 
     def test_copy_does_not_promise_exam_questions(self) -> None:
         view = block("  function viewGolden(", "  function goldenResultHtml(")
@@ -105,7 +123,7 @@ class TestConfidence(unittest.TestCase):
 
 
 @unittest.skipUnless(shutil.which("node"), "node yok")
-class TestReverseExam(unittest.TestCase):
+class PoolCase(unittest.TestCase):
     def run_pool(self, questions: list) -> dict:
         bank = [[f"p:x:s:{i}", {"slug": "x", "unit": u, "href": "#", "q": {
             "type": "multiple_choice", "question": stem,
@@ -117,12 +135,19 @@ class TestReverseExam(unittest.TestCase):
             re.search(r"^  const norm = \(s\) => String.*$", APP, re.M).group(0),
             block("  const correctText =", "  // Tek başına"), re.search(r"^  const vagueAnswer = .*$", APP, re.M).group(0),
             f"const bank = new Map({json.dumps(bank)}); const questionBank = () => bank;",
-            block("  const REV_N = 10", "  const revCourses"),
+            block("  const REV_N = 10", "  function countGame("), "const recordAnswer = () => {};",
+            block("  const AUT_N = 5", "  function gamePage("), block("  function autopsySteps(", "  const viewAutopsy"),
+            block("  const TWIN_PAIRS = 5", "  const viewTwins"),
             "const l = revPool('x'); process.stdout.write(JSON.stringify({ ids: l.map((q) => +q.id.split(':')[3]),"
-            " opts: l.map((t) => { const o = revOptions(l, t); return o && o.filter((x) => x !== t).map((x) => +x.id.split(':')[3]); }) }));",
+            " opts: l.map((t) => { const o = revOptions(l, t); return o && o.filter((x) => x !== t).map((x) => +x.id.split(':')[3]); }),"
+            " aut: autopsySteps('x').map((s) => [s.stem, s.opts[s.right], !!s.done]), twins: twinPairs('x').map((p) => p.names),"
+            " duel: twinSteps('x').map((s) => [s.stem, s.opts[s.right]]).sort() }));",
         ])
         return run_node(js)
 
+
+@unittest.skipUnless(shutil.which("node"), "node yok")
+class TestReverseExam(PoolCase):
     def test_ambiguous_questions_are_left_out(self) -> None:
         r = self.run_pool([
             (1, "Mu'tezile mezhebinin kurucusu aşağıdakilerden hangisidir?", "Vâsıl b. Atâ", []),
@@ -143,11 +168,39 @@ class TestReverseExam(unittest.TestCase):
         self.assertEqual(r["opts"][0][0], 4)  # cevabı kendi yanlış şıkkı: en güçlü çeldirici
 
 
+@unittest.skipUnless(shutil.which("node"), "node yok")
+class TestAutopsyAndTwins(PoolCase):
+    A = "Osmanlı Devleti'nin ilk anayasası olan 1876 tarihli belge hangisidir?"
+    B = "1839 yılında Gülhane'de okunan ve ıslahat programı sayılan belge hangisidir?"
+    C = "1808 yılında ayanlarla merkez arasında imzalanan belge hangisidir?"
+    OPTS = ["Kanun-i Esasi", "Tanzimat Fermanı", "Sened-i İttifak"]
+
+    def rows(self, loose_c: bool = False) -> list:
+        k, t, s = self.OPTS
+        c = "Aşağıdakilerden hangisi ayanlarla ilgili belgelerden biridir?" if loose_c else self.C
+        return [(1, self.A, k, [t, s, "Lozan"]), (1, self.B, t, ["Mudanya"]), (1, c, s, ["Mudanya"])]
+
+    def test_autopsy_asks_the_question_each_wrong_option_answers(self) -> None:
+        steps = self.run_pool(self.rows())["aut"]
+        self.assertEqual(steps[0], [self.A, "Kanun-i Esasi", True])  # yalnız gerçek soru karta işlenir
+        self.assertEqual(sorted(steps[1:]), sorted([[self.B, "Tanzimat Fermanı", False], [self.C, "Sened-i İttifak", False]]))
+
+    def test_autopsy_drops_a_link_that_could_have_two_right_options(self) -> None:
+        self.assertEqual(self.run_pool(self.rows(loose_c=True))["aut"], [])  # tek bağ kalır, AUT_MIN altında
+
+    def test_twins_must_be_wrong_options_of_each_other(self) -> None:
+        self.assertEqual(self.run_pool(self.rows())["twins"], [])  # tek yönlü çeldirici ikiz değildir
+        k, t, _ = self.OPTS
+        r = self.run_pool([(1, self.A, k, [t]), (1, self.B, t, [k])])
+        self.assertEqual(r["twins"], [[k, t]])
+        self.assertEqual(r["duel"], sorted([[self.A, k], [self.B, t]]))
+
+
 class TestRoutes(unittest.TestCase):
     def test_new_pages_are_wired_and_load_the_question_bundles(self) -> None:
         need = next(x for x in APP.splitlines() if '"karisik", "analiz"' in x and "includes(parts[0])" in x)
         nav = next(x for x in APP.splitlines() if 'href === "#/sinavlar" &&' in x)
-        for key in ("altin", "terazi", "ters"):
+        for key in ("altin", "madalya", "terazi", "ters", "otopsi", "ikizler"):
             self.assertIn(f'parts[0] === "{key}"', APP)
             self.assertIn(f'"{key}"', need)
             self.assertIn(f'"{key}"', nav)
