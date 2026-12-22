@@ -292,6 +292,7 @@ class TestCizgiBundle(unittest.TestCase):
         body = body[:body.index("const allBtn")]
         self.assertIn("b.onclick", body)
         self.assertIn("v.muted = true", body)
+        self.assertIn("v.hidden = v.ended", body)  # the drawing (and its memory hook) comes back at the end
         self.assertNotIn("autoplay", body)
 
     def test_every_panel_clip_belongs_to_a_panel(self) -> None:

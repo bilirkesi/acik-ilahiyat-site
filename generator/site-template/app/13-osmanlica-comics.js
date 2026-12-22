@@ -327,18 +327,18 @@
       hideBtn.setAttribute("aria-pressed", study.czHide ? "true" : "false");
     };
     app.querySelectorAll(".cz-bal").forEach((x) => (x.onclick = () => { if (x.closest(".cz-hide")) x.classList.toggle("cz-open"); }));
-    // Panel klibi: sessizdir, yalnız dokununca iner ve oynar; bitince son karede durur.
+    // Panel klibi: sessizdir, yalnız dokununca iner ve oynar; bitince asıl resme (kancaya) dönülür.
     app.querySelectorAll("[data-cz-klip]").forEach((b) => (b.onclick = () => {
       let v = b.parentElement.querySelector("video");
       if (!v) {
         v = document.createElement("video");
         v.muted = true; v.playsInline = true; v.src = b.dataset.czKlip;
         v.setAttribute("aria-hidden", "true");
-        v.onpause = () => { b.textContent = v.ended ? "Yeniden oynat" : "Devam et"; b.hidden = false; };
+        v.onpause = () => { v.hidden = v.ended; b.textContent = v.ended ? "Yeniden oynat" : "Devam et"; b.hidden = false; };
         v.onerror = () => { v.remove(); b.textContent = "Klip açılamadı, yeniden dene"; b.hidden = false; };
         b.before(v);
       }
-      b.hidden = true;
+      b.hidden = true; v.hidden = false;
       v.play().catch(() => { b.hidden = false; });
     }));
     const allBtn = app.querySelector("[data-cz-all]");
