@@ -298,6 +298,31 @@ def semantic_cizgi(root: Path, rel: str, data: dict) -> list[str]:
     return out + style_cizgi(rel, data)
 
 
+def semantic_kokler(rel: str, data: dict, n: int) -> list[str]:
+    """Kelimenin yazımı, kök harfleri kalıptaki fe-ayın-lam yerine konunca çıkan yazım olmalı."""
+    out = []
+    kalip = {k.get("ad"): k for k in data.get("kaliplar") or [] if isinstance(k, dict)}
+    for k in kalip.values():
+        if n and isinstance(k.get("bolum"), int) and k["bolum"] > n:
+            out.append(f"{rel}: {k.get('ad')} kalıbının bölümü yok: {k['bolum']}")
+    for a in data.get("aileler") or []:
+        harf = dict(zip("فعل", str(a.get("kok", "")).split()))
+        gorulen = set()
+        for u in a.get("uyeler") or []:
+            where = f"{rel}: {a.get('okunus')} {u.get('tr')}"
+            k = kalip.get(u.get("kalip"))
+            if not k:
+                out.append(f"{where}: kalıp listede yok: {u.get('kalip')}")
+                continue
+            if u["kalip"] in gorulen:
+                out.append(f"{where}: {u['kalip']} kalıbı bu ailede iki kez")
+            gorulen.add(u["kalip"])
+            yazim = "".join(harf.get(ch, ch) for ch in str(k.get("ar", "")))
+            if yazim != u.get("ar"):
+                out.append(f"{where}: yazım {u.get('ar')}, kalıba göre {yazim}")
+    return out
+
+
 def check_project(root: Path, interactive="auto") -> tuple[list[str], list[str]]:
     """Return (problems, notes). `interactive` is the parsed window.INTERACTIVE, None to skip, or
     "auto" to read site/interactive.js with node."""
@@ -332,6 +357,11 @@ def check_project(root: Path, interactive="auto") -> tuple[list[str], list[str]]
                     problems += semantic_chapters(f"data/{slug}/{name}", data[key], n)
         if (d / "sozluk.json").exists():
             check(d / "sozluk.json", "sozluk")
+        if (d / "kokler.json").exists():
+            before = len(problems)
+            data = check(d / "kokler.json", "kokler")
+            if isinstance(data, dict) and len(problems) == before:
+                problems += semantic_kokler(f"data/{slug}/kokler.json", data, n)
         if (d / "cizgi.json").exists():
             data = check(d / "cizgi.json", "cizgi")
             if isinstance(data, dict):

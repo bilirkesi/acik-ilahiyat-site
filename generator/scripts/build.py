@@ -204,6 +204,10 @@ def course_data(proj, slug):
     sozluk = d / "sozluk.json"
     if sozluk.exists():
         course["sozluk"] = json.loads(sozluk.read_text(encoding="utf-8"))
+    # Kök Ailesi (#/kok): kökler, türeyen kelimeler ve kalıpları.
+    kokler = d / "kokler.json"
+    if kokler.exists():
+        course["kokler"] = {k: v for k, v in json.loads(kokler.read_text(encoding="utf-8")).items() if k != "not"}
     # Okuma parçaları: metinler okuma.js'e (ayrı paket), katalog için yalnız başlık listesi data.js'e.
     okuma = d / "okuma.json"
     if okuma.exists():

@@ -1,0 +1,122 @@
+{
+  "not": "Kelimeler ve kalıplar 6-8. bölüm notlarında ve 8. ünite çizgi romanında geçer. Yazım, kök harflerinin kalıptaki fe, ayın ve lam yerine konmasıyla denetlenir. Notlarda verilmeyen anlamlar sözlük karşılığıdır.",
+  "kaliplar": [
+    {"ad": "fa'l", "ar": "فعل", "islev": "yalın masdar", "bolum": 7},
+    {"ad": "fi'l", "ar": "فعل", "islev": "yalın masdar", "bolum": 7},
+    {"ad": "fu'l", "ar": "فعل", "islev": "yalın masdar", "bolum": 7},
+    {"ad": "fa'al", "ar": "فعل", "islev": "yalın masdar", "bolum": 7},
+    {"ad": "fa'âl", "ar": "فعال", "islev": "yalın masdar", "bolum": 7},
+    {"ad": "fa'âlet", "ar": "فعالت", "islev": "yalın masdar", "bolum": 7},
+    {"ad": "fi'âlet", "ar": "فعالت", "islev": "yalın masdar", "bolum": 7},
+    {"ad": "fu'ûl", "ar": "فعول", "islev": "yalın masdar", "bolum": 7},
+    {"ad": "fu'lân", "ar": "فعلان", "islev": "yalın masdar", "bolum": 7},
+    {"ad": "mef'al", "ar": "مفعل", "islev": "başı mimli isim", "bolum": 6},
+    {"ad": "fu''âl", "ar": "فعّال", "islev": "kırık çokluk", "bolum": 6},
+    {"ad": "fâ'il", "ar": "فاعل", "islev": "işi yapan", "bolum": 7},
+    {"ad": "mef'ûl", "ar": "مفعول", "islev": "işin yapıldığı", "bolum": 7},
+    {"ad": "if'âl", "ar": "افعال", "islev": "geçişli yapar", "bolum": 8},
+    {"ad": "muf'il", "ar": "مفعل", "islev": "if'âl bâbında işi yapan", "bolum": 8},
+    {"ad": "muf'al", "ar": "مفعل", "islev": "if'âl bâbında işin yapıldığı", "bolum": 8},
+    {"ad": "tef'îl", "ar": "تفعيل", "islev": "geçişli yapar, pekiştirir", "bolum": 8},
+    {"ad": "mufa''il", "ar": "مفعّل", "islev": "tef'îl bâbında işi yapan", "bolum": 8},
+    {"ad": "mufa''al", "ar": "مفعّل", "islev": "tef'îl bâbında işin yapıldığı", "bolum": 8},
+    {"ad": "tefa''ul", "ar": "تفعّل", "islev": "dönüşlü yapar", "bolum": 8},
+    {"ad": "mütefa''il", "ar": "متفعّل", "islev": "tefa''ul bâbında işi yapan", "bolum": 8},
+    {"ad": "mütefa''al", "ar": "متفعّل", "islev": "tefa''ul bâbında işin yapıldığı", "bolum": 8},
+    {"ad": "tefâ'ul", "ar": "تفاعل", "islev": "işteşlik ya da yapmacıklık katar", "bolum": 8},
+    {"ad": "mütefâ'il", "ar": "متفاعل", "islev": "tefâ'ul bâbında işi yapan", "bolum": 8},
+    {"ad": "müfâ'ale", "ar": "مفاعله", "islev": "işteşlik katar", "bolum": 8},
+    {"ad": "mufâ'il", "ar": "مفاعل", "islev": "müfâ'ale bâbında işi yapan", "bolum": 8},
+    {"ad": "mufâ'al", "ar": "مفاعل", "islev": "müfâ'ale bâbında işin yapıldığı", "bolum": 8}
+  ],
+  "aileler": [
+    {"kok": "ك ت ب", "okunus": "k-t-b", "anlam": "yazmak", "uyeler": [
+      {"ar": "كتابت", "tr": "kitâbet", "kalip": "fi'âlet", "anlam": "yazmak"},
+      {"ar": "كاتب", "tr": "kâtib", "kalip": "fâ'il", "anlam": "yazan"},
+      {"ar": "مكتوب", "tr": "mektûb", "kalip": "mef'ûl", "anlam": "yazılmış"},
+      {"ar": "مكتب", "tr": "mekteb", "kalip": "mef'al", "anlam": "okul"}
+    ]},
+    {"kok": "ع ل م", "okunus": "a-l-m", "anlam": "bilmek", "uyeler": [
+      {"ar": "علم", "tr": "ilm", "kalip": "fi'l", "anlam": "bilmek"},
+      {"ar": "عالم", "tr": "âlim", "kalip": "fâ'il", "anlam": "bilen"},
+      {"ar": "معلوم", "tr": "ma'lûm", "kalip": "mef'ûl", "anlam": "bilinen"},
+      {"ar": "اعلام", "tr": "i'lâm", "kalip": "if'âl", "anlam": "bildirmek"},
+      {"ar": "تعليم", "tr": "ta'lîm", "kalip": "tef'îl", "anlam": "öğretme"},
+      {"ar": "معلّم", "tr": "muallim", "kalip": "mufa''il", "anlam": "öğreten"},
+      {"ar": "معلّم", "tr": "muallem", "kalip": "mufa''al", "anlam": "öğretilmiş"},
+      {"ar": "تعلّم", "tr": "teallüm", "kalip": "tefa''ul", "anlam": "öğrenme"},
+      {"ar": "متعلّم", "tr": "müteallim", "kalip": "mütefa''il", "anlam": "öğrenen"}
+    ]},
+    {"kok": "ك ر م", "okunus": "k-r-m", "anlam": "cömertlik, ağırlama", "uyeler": [
+      {"ar": "كرم", "tr": "kerem", "kalip": "fa'al", "anlam": "cömertlik"},
+      {"ar": "اكرام", "tr": "ikrâm", "kalip": "if'âl", "anlam": "ağırlama"},
+      {"ar": "مكرم", "tr": "mükrim", "kalip": "muf'il", "anlam": "ağırlayan"},
+      {"ar": "مكرم", "tr": "mükrem", "kalip": "muf'al", "anlam": "ağırlanan"},
+      {"ar": "تكريم", "tr": "tekrîm", "kalip": "tef'îl", "anlam": "saygı gösterme"},
+      {"ar": "مكرّم", "tr": "mükerrem", "kalip": "mufa''al", "anlam": "ikram olunmuş"}
+    ]},
+    {"kok": "خ ر ج", "okunus": "h-r-c", "anlam": "çıkmak", "uyeler": [
+      {"ar": "خروج", "tr": "hurûc", "kalip": "fu'ûl", "anlam": "çıkma"},
+      {"ar": "اخراج", "tr": "ihrâc", "kalip": "if'âl", "anlam": "çıkarma"},
+      {"ar": "مخرج", "tr": "muhric", "kalip": "muf'il", "anlam": "çıkaran"},
+      {"ar": "مخرج", "tr": "muhrac", "kalip": "muf'al", "anlam": "çıkarılmış"}
+    ]},
+    {"kok": "ش ك ر", "okunus": "ş-k-r", "anlam": "şükretmek", "uyeler": [
+      {"ar": "شكر", "tr": "şükr", "kalip": "fu'l", "anlam": "şükretme"},
+      {"ar": "شكران", "tr": "şükrân", "kalip": "fu'lân", "anlam": "minnettarlık"},
+      {"ar": "تشكّر", "tr": "teşekkür", "kalip": "tefa''ul", "anlam": "teşekkür etme"}
+    ]},
+    {"kok": "ح م ل", "okunus": "h-m-l", "anlam": "yüklemek", "uyeler": [
+      {"ar": "حمل", "tr": "haml", "kalip": "fa'l", "anlam": "yükleme"},
+      {"ar": "حامل", "tr": "hâmil", "kalip": "fâ'il", "anlam": "yüklenen, taşıyan"},
+      {"ar": "تحميل", "tr": "tahmîl", "kalip": "tef'îl", "anlam": "birine yükleme"},
+      {"ar": "تحمّل", "tr": "tahammül", "kalip": "tefa''ul", "anlam": "yüklenme, katlanma"},
+      {"ar": "متحمّل", "tr": "mütehammel", "kalip": "mütefa''al", "anlam": "katlanılan"}
+    ]},
+    {"kok": "ب ل غ", "okunus": "b-l-ğ", "anlam": "ulaşmak", "uyeler": [
+      {"ar": "بلاغت", "tr": "belâgat", "kalip": "fa'âlet", "anlam": "güzel ve etkili söz söyleme"},
+      {"ar": "بلوغ", "tr": "bülûğ", "kalip": "fu'ûl", "anlam": "ulaşma, erişme"},
+      {"ar": "ابلاغ", "tr": "iblâğ", "kalip": "if'âl", "anlam": "ulaştırma"},
+      {"ar": "تبليغ", "tr": "teblîğ", "kalip": "tef'îl", "anlam": "bildirme"},
+      {"ar": "تبلّغ", "tr": "tebellüğ", "kalip": "tefa''ul", "anlam": "bildirileni alma"},
+      {"ar": "مبالغه", "tr": "mübâlağa", "kalip": "müfâ'ale", "anlam": "abartma"}
+    ]},
+    {"kok": "ح ر ب", "okunus": "h-r-b", "anlam": "savaş", "uyeler": [
+      {"ar": "حرب", "tr": "harb", "kalip": "fa'l", "anlam": "savaş"},
+      {"ar": "محاربه", "tr": "muhârebe", "kalip": "müfâ'ale", "anlam": "savaşma"},
+      {"ar": "محارب", "tr": "muhârib", "kalip": "mufâ'il", "anlam": "savaşan"}
+    ]},
+    {"kok": "ج ه ل", "okunus": "c-h-l", "anlam": "bilmemek", "uyeler": [
+      {"ar": "جهالت", "tr": "cehâlet", "kalip": "fa'âlet", "anlam": "bilgisizlik"},
+      {"ar": "تجهيل", "tr": "techîl", "kalip": "tef'îl", "anlam": "bilgisiz sayma"},
+      {"ar": "تجاهل", "tr": "tecâhül", "kalip": "tefâ'ul", "anlam": "bilmezlikten gelme"},
+      {"ar": "متجاهل", "tr": "mütecâhil", "kalip": "mütefâ'il", "anlam": "bilmezlikten gelen"}
+    ]},
+    {"kok": "ك ب ر", "okunus": "k-b-r", "anlam": "büyüklük", "uyeler": [
+      {"ar": "تكبير", "tr": "tekbîr", "kalip": "tef'îl", "anlam": "Allahu ekber deme"},
+      {"ar": "تكبّر", "tr": "tekebbür", "kalip": "tefa''ul", "anlam": "büyüklenme"},
+      {"ar": "متكبّر", "tr": "mütekebbir", "kalip": "mütefa''il", "anlam": "büyüklenen, kibirli"}
+    ]},
+    {"kok": "ح ك م", "okunus": "h-k-m", "anlam": "hüküm, sağlamlık", "uyeler": [
+      {"ar": "حاكم", "tr": "hâkim", "kalip": "fâ'il", "anlam": "hükmeden"},
+      {"ar": "حكّام", "tr": "hükkâm", "kalip": "fu''âl", "anlam": "hâkimler"},
+      {"ar": "احكام", "tr": "ihkâm", "kalip": "if'âl", "anlam": "sağlamlaştırma"},
+      {"ar": "محكم", "tr": "muhkem", "kalip": "muf'al", "anlam": "sağlamlaştırılmış"}
+    ]},
+    {"kok": "د ر س", "okunus": "d-r-s", "anlam": "ders", "uyeler": [
+      {"ar": "تدريس", "tr": "tedrîs", "kalip": "tef'îl", "anlam": "ders verme"},
+      {"ar": "مدرّس", "tr": "müderris", "kalip": "mufa''il", "anlam": "ders veren"},
+      {"ar": "مدرّس", "tr": "müderres", "kalip": "mufa''al", "anlam": "ders olarak verilen"}
+    ]},
+    {"kok": "د ف ع", "okunus": "d-f-a", "anlam": "savunmak", "uyeler": [
+      {"ar": "مدافعه", "tr": "müdâfaa", "kalip": "müfâ'ale", "anlam": "savunma"},
+      {"ar": "مدافع", "tr": "müdâfi'", "kalip": "mufâ'il", "anlam": "savunan"},
+      {"ar": "مدافع", "tr": "müdâfa'", "kalip": "mufâ'al", "anlam": "savunulan"}
+    ]},
+    {"kok": "ك م ل", "okunus": "k-m-l", "anlam": "olgunluk", "uyeler": [
+      {"ar": "كمال", "tr": "kemâl", "kalip": "fa'âl", "anlam": "olgunluk"},
+      {"ar": "تكامل", "tr": "tekâmül", "kalip": "tefâ'ul", "anlam": "derece derece olgunlaşma"},
+      {"ar": "متكامل", "tr": "mütekâmil", "kalip": "mütefâ'il", "anlam": "olgunlaşmış"}
+    ]}
+  ]
+}

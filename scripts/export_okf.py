@@ -2,7 +2,7 @@
 """Ders verisini OKF (Open Knowledge Format) v0.2 bundle'ına çevirir.
 
 Kaynak:
-  courses.json, data/<slug>/{study_plan,quiz,manifest,unit_infographics,sozluk,cizgi}.json,
+  courses.json, data/<slug>/{study_plan,quiz,manifest,unit_infographics,sozluk,kokler,cizgi}.json,
   site/interactive.js (window.INTERACTIVE), artifacts/catalog.json
 
 assets/ ve artifacts/ git'e girmez. Bulunmadıklarında (ör. temiz bir klon)
@@ -484,6 +484,8 @@ def main() -> int:
         book_units = load_book_units(slug)
         sozluk_path = ROOT / "data" / slug / "sozluk.json"
         sozluk = load_json(sozluk_path) if sozluk_path.exists() else {}
+        kokler_path = ROOT / "data" / slug / "kokler.json"
+        kokler = load_json(kokler_path) if kokler_path.exists() else {}
         cizgi_path = ROOT / "data" / slug / "cizgi.json"
         cizgi = load_json(cizgi_path) if cizgi_path.exists() else {}
         unit_quizzes = load_unit_quizzes(slug)
@@ -537,6 +539,7 @@ def main() -> int:
             f"# Yapı\n\n* [Bölümler](/courses/{slug}/chapters/index.md) ({len(chapters)})\n"
             + (f"* [Ders kitabı üniteleri](/courses/{slug}/units.md) ({len(book_units)})\n" if book_units else "")
             + (f"* [Kelime sözlüğü](/courses/{slug}/sozluk.md) ({len(sozluk)})\n" if sozluk else "")
+            + (f"* [Kök aileleri](/courses/{slug}/kokler.md) ({len(kokler['aileler'])})\n" if kokler else "")
             + (f"* [Çizgi roman senaryoları](/courses/{slug}/cizgi.md) ({len(cizgi.get('uniteler', []))} ünite)\n" if cizgi else "")
             + f"* [Quiz](/courses/{slug}/quiz.md)\n"
             + (f"* [Ünite quizleri](/courses/{slug}/unit-quizzes/index.md) "
@@ -728,6 +731,28 @@ def main() -> int:
                 ("generated", f"{{ by: {ACTOR}, at: {NOW} }}"),
             ]
             write(OKF / "courses" / slug / "sozluk.md", fm(s_fm) + "\n".join(s_lines) + "\n")
+
+        # Kök Ailesi (kokler.json): kök başına türeyen kelimeler ve kalıpları
+        if kokler:
+            kalip = {k["ad"]: k for k in kokler["kaliplar"]}
+            r_lines = [f"# {meta.get('subject', slug)} Kök Aileleri\n", f"{kokler['not']}\n"]
+            for a in kokler["aileler"]:
+                r_lines += [f"## {a['okunus']} ({a['kok']}): {a['anlam']}\n",
+                            "| Kelime | Okunuş | Anlam | Kalıp | Kalıbın işlevi | Bölüm |", "|---|---|---|---|---|---|"]
+                for u in a["uyeler"]:
+                    k = kalip[u["kalip"]]
+                    r_lines.append("| " + " | ".join(md_escape_cell(x) for x in (
+                        u["ar"], u["tr"], u["anlam"], f"{k['ad']} {k['ar']}", k["islev"], str(k["bolum"]))) + " |")
+                r_lines.append("")
+            r_fm = [
+                ("type", "Glossary"),
+                ("title", f"{meta.get('subject', slug)} kök aileleri"),
+                ("course", slug),
+                ("entry_count", str(len(kokler["aileler"]))),
+                ("status", "stable"),
+                ("generated", f"{{ by: {ACTOR}, at: {NOW} }}"),
+            ]
+            write(OKF / "courses" / slug / "kokler.md", fm(r_fm) + "\n".join(r_lines))
 
         # çizgi roman (cizgi.json): şerit şerit panel balonları, hafıza kancaları, kitap sayfaları, sorular
         if cizgi:

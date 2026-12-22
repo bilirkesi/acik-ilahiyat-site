@@ -771,6 +771,7 @@
       ${aofFiguresHtml(ch, n, "figure")}
       ${bookUnitFiguresHtml(c, n, "figure")}
       ${chVids.length ? `<h2 id="videolar">Bu bölümün videoları</h2>${videoPlayerHtml(c, chVids, { chapter: n })}${allVids.length > chVids.length ? `<p class="muted small" data-noprint><a href="#/course/${c.slug}/videolar">Dersin tüm videoları (${allVids.length})</a></p>` : ""}` : ""}
+      ${preTopHtml(c, n)}
       <div class="two-col">
         <div>
           ${chapterReportHtml(c, n)}
@@ -788,6 +789,7 @@
           ${nb ? `<div class="btn-row">${nb}</div>` : ""}
         </aside>
       </div>
+      ${preEndHtml(c, n)}
       <div class="ch-read-row" data-noprint>${chapterReadHtml(c, n)}</div>
       ${gameStripHtml(c, n)}
       <div class="pager">${prev}${next}</div>`;
@@ -1544,6 +1546,8 @@
         <a class="exam-card" href="#/tarih"><span class="exam-badge">Hafıza</span><h3>Tarih Kancası</h3><p>Atatürk İlkeleri olayları karışık gelir, sıraya dizersin. Sonra her tarihi çizgi roman sahnesine ya da kendi kancana bağlarsın.</p></a>
         ${COURSES.some((c) => (c.cizgi || []).length) ? `<a class="exam-card" href="#/tur"><span class="exam-badge">Hafıza</span><h3>Hafıza Evi Turu</h3><p>Çizgi romanın odalarını yazısız gez. Her durakta ne olduğunu hatırla, panel sonra açılsın.</p></a>` : ""}
         <a class="exam-card" href="#/silinen"><span class="exam-badge">Hafıza</span><h3>Silinen Sayfa</h3><p>Bölüm özeti her okuyuşta biraz daha silinir. Beşinci turda yalnız başlıklar kalır, metni sen yazarsın.</p></a>
+        <a class="exam-card" href="#/once"><span class="exam-badge">Okumadan önce</span><h3>Önce Yanıl</h3><p>Bölümü okumadan üç soruya tahmin ver. Yanlış tahmin bile okurken dikkatini toplar; cevaplar bölümün sonunda.</p></a>
+        ${rootCourse() ? `<a class="exam-card" href="#/kok"><span class="exam-badge">Osmanlıca</span><h3>Kök Ailesi</h3><p>Bir kökten türeyen kelimelerin kalıbını bul: k-t-b'den kâtib, mektûb, mekteb.</p></a>` : ""}
         <a class="exam-card" href="#/karisik?mod=deneme"><span class="exam-badge">AÖF formatı</span><h3>Deneme sınavı</h3><p>Seçtiğin derslerden 20 soru, 30 dakika. Sonunda net ve puan; 4 yanlış 1 doğruyu götürür.</p></a>
         <a class="exam-card" href="#/karisik?mod=alistirma"><span class="exam-badge">Karışık</span><h3>Karışık test</h3><p>Ders, kaynak ve ünite seçerek kendi testini oluştur; yanlışlarından ya da hiç çözmediklerinden.</p></a>
         <a class="exam-card" href="#/analiz"><span class="exam-badge">Analiz</span><h3>Gelişim paneli</h3><p>Ünite ünite doğruluk, en zayıf 10 konu ve deneme puanlarının gelişimi.</p></a>
@@ -10222,7 +10226,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
 
   function gameStripHtml(c, n) {
     if (gamePool(c, n).length < 3) return "";
-    return `<div class="g-strip" data-noprint><span>Bu ünitenin kavramlarıyla oyna:</span>${Object.keys(GAME_KINDS).map((k) => `<a class="btn ghost sm-mini" href="#/oyunlar/${c.slug}/${n}/${k}">${GAME_KINDS[k].name}</a>`).join("")}<a class="btn ghost sm-mini" href="#/silinen?ders=${c.slug}&unite=${n}">Silinen Sayfa</a></div>`;
+    return `<div class="g-strip" data-noprint><span>Bu ünitenin kavramlarıyla oyna:</span>${Object.keys(GAME_KINDS).map((k) => `<a class="btn ghost sm-mini" href="#/oyunlar/${c.slug}/${n}/${k}">${GAME_KINDS[k].name}</a>`).join("")}<a class="btn ghost sm-mini" href="#/silinen?ders=${c.slug}&unite=${n}">Silinen Sayfa</a>${c.kokler && c.kokler.kaliplar.some((k) => k.bolum === n) ? `<a class="btn ghost sm-mini" href="#/kok">Kök Ailesi</a>` : ""}</div>`;
   }
 
   function gameShell(c, u, kind, body) {
@@ -10958,6 +10962,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
   }
   // Ortak tur: steps = [{ kicker, stem, href, opts: [html], right, note(j) , done(ok) }]
   function runSteps(root, steps, o) {
+    const say = o.plain ? txtPlain : txt; // plain: aynı yazım birden çok okunuyorsa dokununca seslendirilmez
     const missed = [];
     let i = 0, ok = 0;
     const ask = () => {
@@ -10966,8 +10971,8 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       root.innerHTML = `<div class="hud session-hud"><div class="hud-item"><span class="hud-k">Adım</span><span class="hud-v">${i + 1}/${steps.length}</span></div>
           <div class="hud-item"><span class="hud-k">Doğru</span><span class="hud-v">${ok}</span></div>
           <div class="hud-bar" aria-hidden="true"><i style="width:${(i / steps.length) * 100}%"></i></div></div>
-        <div class="q rev-card"><p class="rev-k">${s.kicker}</p><p class="rev-ans rev-stem" id="step-ask">${txt(s.stem)}</p>
-          <div class="rev-opts${s.opts.length === 2 ? " duel" : ""}" role="group" aria-labelledby="step-ask">${s.opts.map((h, j) => `<button class="rev-opt" type="button" data-j="${j}"><b>${s.opts.length === 2 ? j + 1 : LETTERS[j]}</b><span>${txt(h)}</span></button>`).join("")}</div>
+        <div class="q rev-card"><p class="rev-k">${s.kicker}</p><p class="rev-ans rev-stem" id="step-ask">${say(s.stem)}</p>
+          <div class="rev-opts${s.opts.length === 2 ? " duel" : ""}" role="group" aria-labelledby="step-ask">${s.opts.map((h, j) => `<button class="rev-opt" type="button" data-j="${j}"><b>${s.opts.length === 2 ? j + 1 : LETTERS[j]}</b><span>${say(h)}</span></button>`).join("")}</div>
           <p class="hf-fb" role="status"></p>
           <div class="btn-row" hidden data-rev-row><button class="btn" type="button" data-rev-next>${i + 1 < steps.length ? "Sonraki" : "Sonucu gör"}</button><a class="btn ghost" href="${esc(s.href)}">Çözüme bak</a></div></div>`;
       typeset(root);
@@ -10978,7 +10983,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
         if (good) ok++;
         else { b.classList.add("wrong"); missed.push({ s, j }); }
         if (s.done) s.done(good);
-        root.querySelector(".hf-fb").innerHTML = good ? "<b>Doğru.</b>" : `<b>Bu değil.</b> Doğrusu: <b>${txt(s.opts[s.right])}</b>`;
+        root.querySelector(".hf-fb").innerHTML = good ? "<b>Doğru.</b>" : `<b>Bu değil.</b> Doğrusu: <b>${say(s.opts[s.right])}</b>`;
         root.querySelector("[data-rev-row]").hidden = false;
         root.querySelector("[data-rev-next]").onclick = () => { i++; ask(); };
         root.querySelector("[data-rev-next]").focus();
@@ -10988,7 +10993,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       countGame();
       root.innerHTML = `<div class="result ${ok / steps.length >= 0.6 ? "pass" : "fail"} game-result"><p class="eyebrow">${o.name} bitti</p><h2>${ok}/${steps.length} doğru</h2>
           <div class="btn-row"><button class="btn ghost on-dark" type="button" data-rev-again>Yeni tur</button><a class="btn ghost on-dark" href="#/sinavlar">Sınavlar</a></div></div>
-        ${missed.length ? `<h2>Karıştırdıkların</h2><ul class="rev-missed">${missed.map(({ s, j }) => `<li><p><a href="${esc(s.href)}">${txt(s.stem)}</a></p><p><b>${txt(s.opts[s.right])}</b> <span class="muted">(sen: ${txt(s.opts[j])})</span></p></li>`).join("")}</ul>` : ""}`;
+        ${missed.length ? `<h2>Karıştırdıkların</h2><ul class="rev-missed">${missed.map(({ s, j }) => `<li><p><a href="${esc(s.href)}">${say(s.stem)}</a></p><p><b>${say(s.opts[s.right])}</b> <span class="muted">(sen: ${say(s.opts[j])})</span></p></li>`).join("")}</ul>` : ""}`;
       typeset(root);
       root.querySelector("[data-rev-again]").onclick = o.again;
     };
@@ -11275,6 +11280,103 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     };
     read(0);
   }
+
+  // ---- #/kok (Kök Ailesi): bir kökten türeyen kelimeler (data/<slug>/kokler.json) -----------
+  // Turda 4 aile, her birinden 3 kelime: kelimenin kalıbı, kalıptan kelime, yine kalıp sorulur.
+  const ROOT_FAMS = 4;
+  const rootCourse = () => COURSES.find((c) => c.kokler);
+  const rootWord = (u) => `${u.tr} ${u.ar}`;
+  function rootSteps(d) {
+    const by = Object.fromEntries(d.kaliplar.map((k) => [k.ad, k])), name = (k) => `${k.ad} ${k.ar}`;
+    return shuffle(d.aileler.slice()).slice(0, ROOT_FAMS).flatMap((a) => shuffle(a.uyeler.slice()).slice(0, 3).map((u, i) => {
+      const k = by[u.kalip], word = i === 1;
+      // Çeldiriciler önce aynı aileden gelir: kök aynı kalınca ayırt eden yalnız kalıptır.
+      const kin = shuffle(a.uyeler.filter((x) => x !== u)).slice(0, 3);
+      const wrong = word ? kin.map(rootWord)
+        : kin.map((x) => by[x.kalip]).concat(shuffle(d.kaliplar.filter((x) => x !== k && !kin.some((y) => y.kalip === x.ad)))).slice(0, 3).map(name);
+      const right = word ? rootWord(u) : name(k), opts = shuffle([right, ...wrong]);
+      return {
+        kicker: `${word ? "Kelimeyi türet" : "Kalıbı bul"} · kök ${txtPlain(a.kok)} (${esc(a.okunus)})`,
+        stem: word ? `“${a.anlam}” kökünü ${name(k)} kalıbına dök (${k.islev}). Hangi kelime çıkar?` : `${rootWord(u)}: ${u.anlam}. Bu kelimenin kalıbı hangisi?`,
+        href: `#/course/${rootCourse().slug}/chapter/${k.bolum}`, opts, right: opts.indexOf(right),
+      };
+    }));
+  }
+  function viewRoots() {
+    const c = rootCourse();
+    const head = `<p class="crumbs"><a href="#/sinavlar">Sınavlar</a> / Kök Ailesi</p><p class="eyebrow">Osmanlı Türkçesi</p><h1>Kök Ailesi</h1>`;
+    if (!c) return `${head}<p class="muted">Kök listesi yüklenemedi. İnternete bağlanınca sayfayı yenile.</p>`;
+    return `${head}<p class="lead muted">Aynı üç harften bir aile dolusu kelime çıkar: kâtib, mektûb, mekteb. Kalıbı tanırsan ilk kez gördüğün kelimenin de anlamını çıkarırsın.</p>
+      <div id="kok-root"></div>
+      <h2>Aileler</h2><p class="muted small">Önce turu çöz, sonra buradan bak.</p>
+      ${c.kokler.aileler.map((a) => `<details class="kok-fam"><summary><b>${txtPlain(a.kok)}</b> ${esc(a.okunus)} · ${esc(a.anlam)} (${a.uyeler.length})</summary><ul>${a.uyeler.map((u) => `<li>${txtPlain(rootWord(u))}: ${esc(u.anlam)} <span class="muted small">${esc(u.kalip)}</span></li>`).join("")}</ul></details>`).join("")}`;
+  }
+  function bindRoots() {
+    const root = document.getElementById("kok-root");
+    if (!root) return;
+    const start = () => runSteps(root, rootSteps(rootCourse().kokler), { name: "Kök Ailesi", again: start, plain: true });
+    start();
+  }
+
+  // ---- #/once (Önce Yanıl): bölümü okumadan 3 tahmin -----------------------------------------
+  // Sorular bölüm panelinin kendi testidir. Tahmin karta, istatistiğe ve yedeğe yazılmaz: okunmamış
+  // bölümün yanlışı hata değildir. Sayfa kapanana kadar bellekte durur; cevap bölümün sonunda açılır.
+  const PRE_N = 3, preGuess = new Map();
+  const preQuiz = (slug, n) => (((((INTERACTIVE()[slug] || {}).chapters || {})[n] || {}).quiz) || []).slice(0, PRE_N);
+  const preChapters = (c) => c.chapters.map((ch, i) => i + 1).filter((n) => preQuiz(c.slug, n).length === PRE_N);
+  function prePick(query) {
+    const list = COURSES.filter((c) => preChapters(c).length);
+    const c = list.find((x) => x.slug === query.ders) || list[0], ns = c ? preChapters(c) : [], read = c ? readSet(c.slug) : new Set();
+    return { list, c, ns, n: ns.includes(+query.unite) ? +query.unite : ns.find((k) => !read.has(k)) || ns[0] };
+  }
+  function viewPre(query) {
+    const { list, c, ns, n } = prePick(query);
+    const head = `<p class="crumbs"><a href="#/sinavlar">Sınavlar</a> / Önce Yanıl</p><p class="eyebrow">Okumadan önce</p><h1>Önce Yanıl</h1>`;
+    if (!c) return `${head}<p class="muted">Bölüm soruları yüklenemedi. İnternete bağlanınca sayfayı yenile.</p>`;
+    return `${head}<p class="lead muted">Bölümü okumadan üç soruya tahmin ver. Bilmemen normal: yanlış tahmin bile okurken dikkatini doğru yere çeker. Cevaplar bölümün sonunda açılır.</p>
+      <div class="chip-row filter-row">${list.map((x) => chipLink(`#/once?ders=${x.slug}`, x === c, esc(x.subject))).join("")}</div>
+      <div class="chip-row filter-row">${ns.map((k) => chipLink(`#/once?ders=${c.slug}&unite=${k}`, k === n, `${k}. bölüm`)).join("")}</div>
+      <h2>${esc(c.chapters[n - 1].title)}</h2>
+      ${readSet(c.slug).has(n) ? `<p class="muted small">Bu bölümü okumuşsun. Önce Yanıl, okumadığın bölümde daha çok işe yarar.</p>` : ""}
+      <div id="once-root"></div>`;
+  }
+  function bindPre(query) {
+    const root = document.getElementById("once-root");
+    if (!root) return;
+    const { c, n } = prePick(query), qs = preQuiz(c.slug, n), picks = [];
+    const ask = () => {
+      const i = picks.length, q = qs[i];
+      root.innerHTML = `<div class="q rev-card"><p class="rev-k" id="once-at" tabindex="-1">Tahmin ${i + 1}/${qs.length}</p><p class="rev-ans rev-stem" id="once-ask">${txt(q.q)}</p>
+        <div class="rev-opts" role="group" aria-labelledby="once-ask">${q.options.map((o, j) => `<button class="rev-opt" type="button" data-j="${j}"><b>${LETTERS[j]}</b><span>${txtPlain(o)}</span></button>`).join("")}</div></div>`;
+      typeset(root);
+      root.querySelectorAll(".rev-opt").forEach((b) => (b.onclick = () => {
+        picks.push(+b.dataset.j);
+        if (picks.length < qs.length) ask(); else done();
+        root.querySelector("#once-at").focus();
+      }));
+    };
+    const done = () => {
+      countGame();
+      preGuess.set(`${c.slug}:${n}`, picks);
+      root.innerHTML = `<div class="q"><p class="rev-k" id="once-at" tabindex="-1">Üç tahmin tamam</p><h3>Şimdi oku ve bunların cevabını ara</h3>${preListHtml(qs, picks)}
+        <div class="btn-row"><a class="btn" href="#/course/${c.slug}/chapter/${n}">Bölümü oku</a></div></div>`;
+      typeset(root);
+    };
+    ask();
+  }
+  const preListHtml = (qs, picks) => `<ul class="rev-missed">${qs.map((q, i) => `<li><p>${txt(q.q)}</p><p class="muted small">Tahminin: ${txt(q.options[picks[i]])}</p></li>`).join("")}</ul>`;
+  // Bölüm sayfasının başı: tahmin verildiyse aranacak sorular, verilmediyse ve bölüm okunmadıysa davet.
+  function preTopHtml(c, n) {
+    const qs = preQuiz(c.slug, n), picks = preGuess.get(`${c.slug}:${n}`);
+    if (qs.length < PRE_N) return "";
+    if (picks) return `<section class="hook" data-noprint><h2>Okurken bunların cevabını ara</h2>${preListHtml(qs, picks)}</section>`;
+    return readSet(c.slug).has(n) ? "" : `<div class="g-strip" data-noprint><span>Okumadan önce üç tahmin ver, dikkatin toplansın:</span><a class="btn ghost sm-mini" href="#/once?ders=${c.slug}&unite=${n}">Önce Yanıl</a></div>`;
+  }
+  function preEndHtml(c, n) {
+    const qs = preQuiz(c.slug, n), picks = preGuess.get(`${c.slug}:${n}`);
+    if (!picks) return "";
+    return `<details class="q" data-noprint><summary>Önce Yanıl tahminlerinin cevaplarını aç</summary><ul class="rev-missed">${qs.map((q, i) => `<li><p>${txt(q.q)}</p><p><b>${txt(q.options[q.answer])}</b> <span class="muted">${picks[i] === q.answer ? "(tahminin doğruydu)" : `(tahminin: ${txt(q.options[picks[i]])})`}</span></p><p class="small">${txt(q.why || "")}</p></li>`).join("")}</ul></details>`;
+  }
   // ---- yönlendirici ---------------------------------------------------------------
   function parseLoc() {
     // "##/..." biçimindeki eski kalıcı linkler de açılsın diye baştaki tüm # işaretleri atılır.
@@ -11316,6 +11418,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     else if (parts[0] === "tarih") { need.add("interactive"); need.add("cizgi"); }
     else if (parts[0] === "tur") need.add("cizgi");
     else if (parts[0] === "silinen") need.add("interactive");
+    else if (parts[0] === "once") need.add("interactive");
     else if (parts[0] === "harfler") { if (query.mod === "sozluk" && okCourse()) need.add("okuma"); }
     else if (parts[0] === "okuma") need.add("okuma");
     else if (parts[0] === "oyunlar") { need.add("interactive"); if (parts[1]) needExamData(); }
@@ -11377,6 +11480,8 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     else if (parts[0] === "tarih") { html = viewTimeline(query); bind = bindTimeline; }
     else if (parts[0] === "tur") { html = viewTour(query); bind = () => bindTour(query); }
     else if (parts[0] === "silinen") { html = viewErase(query); bind = () => bindErase(query); }
+      else if (parts[0] === "once") { html = viewPre(query); bind = () => bindPre(query); }
+      else if (parts[0] === "kok") { html = viewRoots(); bind = bindRoots; }
     else if (parts[0] === "meydan") { html = viewChallenge(query); bind = bindChallenge; }
     else if (parts[0] === "eklenti") html = viewExtension();
     else if (parts[0] === "kaynaklar") html = viewSources();
@@ -11439,7 +11544,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       document.querySelectorAll(".nav a").forEach((a) => {
         const href = a.getAttribute("href");
         const key = parts[0] || "";
-        const on = href === "#/" + key || (href === "#/calisma" && ["tekrar", "hatalar", "analiz", "plan", "kavram", "notlarim", "harfler"].includes(key)) || (href === "#/sinavlar" && ["karisik", "sikcikan", "puan", "meydan", "deneme", "karne", "altin", "madalya", "terazi", "ters", "otopsi", "ikizler", "tarih", "tur", "silinen"].includes(key));
+        const on = href === "#/" + key || (href === "#/calisma" && ["tekrar", "hatalar", "analiz", "plan", "kavram", "notlarim", "harfler"].includes(key)) || (href === "#/sinavlar" && ["karisik", "sikcikan", "puan", "meydan", "deneme", "karne", "altin", "madalya", "terazi", "ters", "otopsi", "ikizler", "tarih", "tur", "silinen", "once", "kok"].includes(key));
         a.classList.toggle("active", on);
         if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
       });

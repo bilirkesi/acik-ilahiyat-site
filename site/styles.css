@@ -1313,6 +1313,8 @@ main:focus, main:focus-visible { outline: none; }
 .rev-opt small { display: block; }
 .hook { margin: .6rem 0; padding-left: .7rem; border-left: 3px solid var(--gold); overflow-wrap: anywhere; }
 .hook-box { margin-top: .8rem; }
+.kok-fam { margin: .5rem 0; }
+.kok-fam summary { padding: .5rem 0; cursor: pointer; }
 .mk-item .hook-box a { display: none; }
 .tl-result { display: grid; gap: 1.1rem; padding-left: 1.4rem; }
 .tl-result p { margin: .25rem 0; }

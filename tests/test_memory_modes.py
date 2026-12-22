@@ -1,6 +1,6 @@
 """Altın Sınav (#/altin), rozetler (#/madalya), Eminlik Terazisi (#/terazi), Ters Sınav (#/ters),
 Şık Otopsisi (#/otopsi), İkizler Ringi (#/ikizler), kendi kancan, Tarih Kancası (#/tarih),
-Hafıza Evi Turu (#/tur) ve Silinen Sayfa (#/silinen) kuralları.
+Hafıza Evi Turu (#/tur), Silinen Sayfa (#/silinen), Kök Ailesi (#/kok) ve Önce Yanıl (#/once) kuralları.
 
 Altın Sınav'ın seçim kuralı test_exam_forecast.py'dedir; burada yayımlanan liste ve tarayıcı tarafı sınanır.
 """
@@ -19,6 +19,7 @@ from app_template import app_source
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "generator" / "scripts"))
 import build  # noqa: E402
+import content_check  # noqa: E402
 
 APP = app_source()
 GOLDEN = ROOT / "data" / "forecasts" / "golden.json"
@@ -322,7 +323,85 @@ class TestErasedPage(unittest.TestCase):
         self.assertEqual(r, [["1839'da", "Gülhane'de", "okundu"], ["كاف"], [], []])
 
 
+class TestRootFamilies(unittest.TestCase):
+    D = json.loads((ROOT / "data" / "osmanlica-1" / "kokler.json").read_text(encoding="utf-8"))
+
+    def test_spelling_follows_root_and_pattern(self) -> None:
+        self.assertEqual(content_check.semantic_kokler("x", self.D, 8), [])
+        bad = json.loads(json.dumps(self.D))
+        bad["aileler"][0]["uyeler"][1]["ar"] = "كتاب"
+        bad["aileler"][1]["uyeler"][0]["kalip"] = "yok"
+        self.assertEqual(len(content_check.semantic_kokler("x", bad, 8)), 2)
+
+    def test_words_and_patterns_come_from_the_course(self) -> None:
+        """Kelime uydurulmaz: her kelime ders notunda ya da 8. ünite çizgi romanında geçer."""
+        fold = lambda s: re.sub(r"[^a-zçğıöşü]", "", s.lower().replace("â", "a").replace("î", "i").replace("û", "u"))  # noqa: E731
+        d = ROOT / "data" / "osmanlica-1"
+        # data.js'in tamamına bakılmaz: kök listesi de oradadır, test kendini doğrulardı.
+        course = run_node("globalThis.window = {};" + (ROOT / "site" / "data.js").read_text(encoding="utf-8")
+                          + ";process.stdout.write(JSON.stringify(window.COURSES.find((c) => c.slug === 'osmanlica-1').chapters));")
+        text = json.dumps(course, ensure_ascii=False) + (d / "cizgi.json").read_text(encoding="utf-8-sig")
+        words = {fold(w) for w in re.split(r"[\s\"\\(),.;:/→·*“”]+", text)}
+        for a in self.D["aileler"]:
+            for u in a["uyeler"]:
+                self.assertIn(fold(u["tr"]), words, u["tr"])
+
+    def test_shared_spellings_are_not_spoken(self) -> None:
+        """Dokununca seslendirme yazıma tek okunuş bağlar; mükrim ve mükrem aynı yazılır."""
+        code = block("  const ROOT_FAMS = ", "  const PRE_N = 3")
+        self.assertIn("plain: true", code)
+        self.assertIsNone(re.search(r"\btxt\(", code))
+        self.assertIn("const say = o.plain ? txtPlain : txt;", block("  function runSteps(", "  function autopsySteps("))
+
+    def test_every_step_has_one_right_answer(self) -> None:
+        rounds = run_node("\n".join([
+            "const shuffle = (a) => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };",
+            f"const COURSES = [{{ slug: 'osmanlica-1', kokler: {json.dumps(self.D)} }}]; const esc = String, txtPlain = String;",
+            block("  const ROOT_FAMS = ", "  function viewRoots("),
+            "process.stdout.write(JSON.stringify(Array.from({ length: 200 }, () => rootSteps(COURSES[0].kokler))));"]))
+        by = {f"{u['tr']} {u['ar']}": u["kalip"] for a in self.D["aileler"] for u in a["uyeler"]}
+        for steps in rounds:
+            self.assertEqual(len(steps), 12)
+            for s in steps:
+                self.assertEqual(len(set(s["opts"])), len(s["opts"]))
+                self.assertGreaterEqual(len(s["opts"]), 3)
+                answer = s["opts"][s["right"]]
+                if s["kicker"].startswith("Kelimeyi"):
+                    self.assertIn(f" {by[answer]} ", s["stem"])
+                else:
+                    self.assertEqual(by[s["stem"].split(": ")[0]], answer.split(" ")[0])
+
+
+class TestPreGuess(unittest.TestCase):
+    CODE = block("  const PRE_N = 3", "  function preEndHtml(")
+
+    def test_guesses_do_not_touch_cards_or_reveal_answers(self) -> None:
+        self.assertNotIn("recordAnswer", self.CODE)
+        self.assertNotIn("saveStudy", self.CODE)
+        self.assertNotIn(".answer", block("  function viewPre(", "  function preEndHtml("))
+
+    def test_answers_open_after_the_chapter_text(self) -> None:
+        view = block("  function viewChapter(", 'class="pager"')
+        order = [view.index(x) for x in ("preTopHtml(c, n)", "chapterReportHtml(c, n)", "preEndHtml(c, n)", "chapterReadHtml(c, n)")]
+        self.assertEqual(order, sorted(order))
+
+    def test_chapters_with_three_questions_are_offered(self) -> None:
+        n = run_node("\n".join([
+            "globalThis.window = {};", (ROOT / "site" / "interactive.js").read_text(encoding="utf-8"),
+            "const INTERACTIVE = () => window.INTERACTIVE;", block("  const PRE_N = 3", "  function prePick("),
+            """process.stdout.write(JSON.stringify(Object.entries(window.INTERACTIVE).map(([slug, x]) =>
+                [slug, preChapters({ slug, chapters: Array(Object.keys(x.chapters).length).fill(0) }).length])));"""]))
+        self.assertEqual(dict(n), {"turk-dili-1": 8, "ataturk-ilkeleri-1": 8, "osmanlica-1": 8, "islam-mezhepleri-tarihi": 6})
+
+
 class TestRoutes(unittest.TestCase):
+    def test_root_and_pre_guess_pages_are_wired(self) -> None:
+        nav = next(x for x in APP.splitlines() if 'href === "#/sinavlar" &&' in x)
+        self.assertIn('"once", "kok"', nav)
+        self.assertIn('parts[0] === "once") need.add("interactive");', APP)
+        self.assertIn('parts[0] === "once") { html = viewPre(query); bind = () => bindPre(query); }', APP)
+        self.assertIn('parts[0] === "kok") { html = viewRoots(); bind = bindRoots; }', APP)
+
     def test_tour_and_erased_page_are_wired(self) -> None:
         nav = next(x for x in APP.splitlines() if 'href === "#/sinavlar" &&' in x)
         for key, bundle, fn in (("tur", "cizgi", "Tour"), ("silinen", "interactive", "Erase")):
