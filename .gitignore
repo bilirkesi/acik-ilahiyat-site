@@ -24,3 +24,6 @@ Thumbs.db
 *.swp
 .idea/
 .vscode/
+
+# ECC installer state (machine-specific absolute paths)
+/.claude/ecc/

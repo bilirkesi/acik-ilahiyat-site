@@ -118,3 +118,4 @@ Rules for the bundle itself live in `okf/AGENTS.md`.
 - [okf/](okf/AGENTS.md) — Open Knowledge Format v0.2 Markdown bundle exported from course data.
 - [tests/](tests/AGENTS.md) — stdlib `unittest` suite over the graph, quiz data, and export scripts.
 - [skills/](skills/AGENTS.md) — agent skills for repeatable content workflows (`cizgi-roman`: a book unit → comic strips on the site).
+- [.claude/](.claude/) — Claude Code project skills (`dox`, `okf-generate`, `okf-consume`, `seo`, `accessibility`, `browser-qa`, `python-patterns`, `python-testing`) and agents (`seo-specialist`, `a11y-architect`, `python-reviewer`, `code-reviewer`, `silent-failure-hunter`) vendored unchanged from the owner's ECC fork (`bilirkesi/ECC`, MIT, 6fe795e); no hooks. Reinstall the skills with `node <ECC>/scripts/install-apply.js --target claude-project --skills <ids>`, then delete the `.claude/settings.json` it writes.
