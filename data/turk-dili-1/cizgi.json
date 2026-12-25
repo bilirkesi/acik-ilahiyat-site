@@ -1185,6 +1185,131 @@
      }
     ]
    },
+   "kural": {
+    "metin": "Ekler Çarşısı'nda iki usta çalışır. Marangoz tahtadan yeni bir eşya oyar ve yere mavi talaş düşer: yapım eki ya da ek dışı bir yol (örnekseme, karma, kırpma, kalıplaşma) sözlüğe yeni bir sözcük ekler, türü de değişebilir. Terzi kumaşa dokunmaz, yalnız amber bir etiket diker: çekim eki, eylemsi ya da cümledeki görev aynı sözcüğe geçici bir iş verir. Sınavda tek soru sor: sözlüğe yeni bir madde mi girdi? Evetse talaş, hayırsa etiket.",
+    "a": {
+     "etiket": "Mavi Talaş · Yeni Sözcük",
+     "anlam": "yapım eki; çatı eki; örnekseme; kırpma; karma; kısaltma; kalıplaşma; genelleşme; ters türetme"
+    },
+    "b": {
+     "etiket": "Amber Etiket · Aynı Sözcük, Yeni Görev",
+     "anlam": "ad çekim ekleri (durum, iyelik, çoğul, soru, aitlik); kip, tarz ve kişi ekleri; eylemsi (geçici ad, sıfat, zarf); sözcüğün cümledeki görevi"
+    },
+    "sayfa": "96-114"
+   },
+   "tuzaklar": [
+    {
+     "kelime": "Kadar",
+     "soru": "\"Artık havalar, balkonda oturulmayacak kadar serinledi.\" \"Kadar\" bir zarf mı?",
+     "cevap": "Hayır, edattır. Önündeki ad soylu sözcüğe bağlanır, tek başına cümlede öge olamaz; anlamdan çok görev taşır, tıpkı \"için\" ve \"gibi\" gibi.",
+     "serit": 5,
+     "panel": 5,
+     "sayfa": "114",
+     "sinav": "2023-2024, 2025-2026 güz finali"
+    },
+    {
+     "kelime": "Artık",
+     "soru": "\"Artık yemekleri toplayıp sokaktaki kedileri besliyor.\" Buradaki \"artık\" zaman bildiren bir zarf mı?",
+     "cevap": "Hayır. \"Yemekleri\" adının önünde onu niteliyor: sıfattır. \"Hadi artık bitirelim\" cümlesinde ise eylemi zamanca belirtir, zarftır. Sözcüğü cümledeki işine göre oku.",
+     "serit": 5,
+     "panel": 4,
+     "sayfa": "112-113",
+     "sinav": "2022-2023, 2024-2025, 2025-2026 güz finali"
+    },
+    {
+     "kelime": "Güzel",
+     "soru": "\"Nasıl güzel bakıyordu sokakta bulduğu kediye.\" \"Güzel\" bir sıfat mı?",
+     "cevap": "Hayır. Bir adı değil, \"bakıyordu\" eylemini niteliyor: zarftır. \"Güzel bir çocukluk\" öbeğinde ise adı nitelediği için sıfattır.",
+     "serit": 5,
+     "panel": 5,
+     "sayfa": "112-113",
+     "sinav": "2022-2023, 2023-2024, 2024-2025 güz finali"
+    },
+    {
+     "kelime": "Bildir",
+     "soru": "\"Bana sınav sonuçlarını mutlaka bildir.\" Sondaki -dir, \"zordur\" sözcüğündeki gibi bir çekim eki mi?",
+     "cevap": "Hayır. Bil- eylemine gelen -dir ettirgen çatı ekidir, yani yapım eki: yeni bir eylem doğar. \"Saklanıyordur, öğrenilmelidir, zordur\" sözcüklerindeki -dır ise çekim ekidir.",
+     "serit": 2,
+     "panel": 4,
+     "sayfa": "100",
+     "sinav": "2024-2025 güz finali"
+    },
+    {
+     "kelime": "Söyler misin",
+     "soru": "\"Sınav çıktılarını alması gerektiğini arkadaşına söyler misin?\" Bu cümle bir soru mu?",
+     "cevap": "Hayır. Soru eki burada kendi işi dışında rica bildiriyor: bu kalıplaşmadır. Kitap kalıplaşmayı sözcük yapımı yolları arasında sayar: birden, çıktı, toptan, imambayıldı.",
+     "serit": 3,
+     "panel": 5,
+     "sayfa": "108",
+     "sinav": "2022-2023, 2023-2024 güz finali; 2024-2025 yaz okulu"
+    },
+    {
+     "kelime": "Kızarmış",
+     "soru": "\"Kızarmış ekmeklerin kokusu buraya kadar geliyor.\" \"Kızarmış\" bir isim-fiil mi?",
+     "cevap": "Hayır. -mış ile \"ekmekler\" adını niteliyor: sıfat-fiildir. İsim-fiiller -mek, -me, -iş ile kurulur: geçmek, almayı, bekleyiş.",
+     "serit": 4,
+     "panel": 2,
+     "sayfa": "105-106",
+     "sinav": "2023-2024, 2025-2026 güz finali"
+    },
+    {
+     "kelime": "Arge",
+     "soru": "\"Arge\" örnekseme yoluyla mı üretilmiştir?",
+     "cevap": "Hayır. Kitap arge'yi karma örneği olarak verir: araştırma ve geliştirme sözlerinin parçaları birleşir. Örnekseme yoluyla üretilenler: okul, imge, tümce, genel, boyut, Belleten.",
+     "serit": 6,
+     "panel": 2,
+     "sayfa": "108-109",
+     "sinav": "2025-2026 güz vizesi ve finali"
+    }
+   ],
+   "ozet": {
+    "baslik": "Ekler Çarşısı Tek Bakışta",
+    "sutunlar": [
+     "Dükkân",
+     "Mavi Talaş: Yeni Sözcük",
+     "Amber Etiket: Yeni Görev"
+    ],
+    "satirlar": [
+     [
+      "Tespihçi Dükkânı",
+      "gövde; gözlük; gözlükçülük",
+      "çokluk; iyelik; ayrılma"
+     ],
+     [
+      "Marangoz Atölyesi",
+      "-çı; -lık; çekingen; edilgen; ettirgen; bildir",
+      "—"
+     ],
+     [
+      "Terzi Odası: Ad Çekimi",
+      "—",
+      "durum; iyelik; çoğul; soru eki; aitlik; zamir n'si"
+     ],
+     [
+      "Terzi Odası: Eylem Çekimi",
+      "—",
+      "bildirme; öykü; rivayet; şart"
+     ],
+     [
+      "Eylemsi Kahvesi",
+      "—",
+      "isim-fiil; sıfat-fiil; zarf-fiil; kızarmış; koşarak"
+     ],
+     [
+      "Sözcük Türleri Tezgâhları",
+      "—",
+      "artık yemekler: sıfat; güzel bakıyordu: zarf; kadar: edat"
+     ],
+     [
+      "Hurdacılar Çarşısı",
+      "örnekseme; kırpma; karma; kısaltma; kalıplaşma; genelleşme; ters türetme",
+      "—"
+     ]
+    ],
+    "a": 1,
+    "b": 2,
+    "sayfa": "95-114"
+   },
    "seritler": [
     {
      "id": 1,
@@ -1912,10 +2037,10 @@
         },
         {
          "kim": "Defne",
-         "metin": "Arge ise örnekseme değil; o kısaltma."
+         "metin": "Arge ise örnekseme değil; o karma."
         }
        ],
-       "kanca": "Örnekseme: okul, tümce, Belleten. Arge kısaltmadır; 'örnekseme değildir' sorusu vizede çıktı.",
+       "kanca": "Örnekseme: okul, tümce, Belleten. Arge karmadır (araştırma + geliştirme); 'örnekseme değildir' sorusu vizede çıktı.",
        "sayfa": "107-108",
        "cikmis": [
         {
