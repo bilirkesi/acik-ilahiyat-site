@@ -452,5 +452,39 @@ class TestCizgiVideo(unittest.TestCase):
         self.assertEqual(self.mod.trim_blank_top(busy).height, 300)
 
 
+class TestCizgiSesYerel(unittest.TestCase):
+    """scripts/cizgi_ses_yerel.py: TTS'e giden okunuş (model rakamları okuyamıyor)."""
+
+    @classmethod
+    def setUpClass(cls) -> None:
+        sp = importlib.util.spec_from_file_location("cizgi_ses_yerel", ROOT / "scripts" / "cizgi_ses_yerel.py")
+        cls.mod = importlib.util.module_from_spec(sp)
+        sp.loader.exec_module(cls.mod)
+
+    def test_numbers_years_and_abbreviations_are_spelled_out(self) -> None:
+        o = self.mod.okunus
+        self.assertEqual(o("1240'ta II. Gıyâseddin"), "bin iki yüz kırkta İkinci Gıyâseddin")
+        self.assertEqual(o("15. yüzyılın"), "on beşinci yüzyılın")
+        self.assertEqual(o("Hz. Hüseyin"), "Hazreti Hüseyin")
+        self.assertEqual(o("Muhammed b. Abdülvahhâb (1703-1792), Selefiyye"),
+                         "Muhammed bin Abdülvahhâb, bin yedi yüz üç ile bin yedi yüz doksan iki, Selefiyye")
+        self.assertEqual(o("'Hak-Muhammed-Ali' pe پ"), "'Hak Muhammed Ali' pe")
+
+    def test_every_balloon_reaches_tts_without_digits(self) -> None:
+        for f in ALL:
+            for u in json.loads(f.read_text(encoding="utf-8"))["uniteler"]:
+                for s in u["seritler"]:
+                    for p in s["paneller"]:
+                        for b in p["balon"]:
+                            self.assertNotRegex(self.mod.okunus(b["metin"]), r"\d", (f.parent.name, u["unite"], s["id"]))
+
+    def test_long_balloons_split_at_sentence_ends(self) -> None:
+        t = "Birinci cümle burada biter. " * 6
+        parts = self.mod.parcala(t.strip())
+        self.assertGreater(len(parts), 1)
+        self.assertTrue(all(len(x) <= 120 for x in parts))
+        self.assertEqual(" ".join(parts), t.strip())
+
+
 if __name__ == "__main__":
     unittest.main()

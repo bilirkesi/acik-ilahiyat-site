@@ -2433,7 +2433,19 @@
        "sayfa": "149",
        "cikmis": "2025-2026 güz finalleri"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/islam-mezhepleri-tarihi/cizgi-u8-s1.mp3",
+      "sure": 80.2,
+      "paneller": [
+       0.0,
+       15.43,
+       30.66,
+       49.57,
+       67.24
+      ],
+      "kaynak": "Chatterbox açık kaynak TTS, API'siz"
+     }
     },
     {
      "id": 2,
@@ -2562,7 +2574,19 @@
        "sayfa": "150-151",
        "cikmis": "2020-2021 yaz okulu"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/islam-mezhepleri-tarihi/cizgi-u8-s2.mp3",
+      "sure": 83.4,
+      "paneller": [
+       0.0,
+       12.07,
+       27.18,
+       46.93,
+       62.64
+      ],
+      "kaynak": "Chatterbox açık kaynak TTS, API'siz"
+     }
     },
     {
      "id": 3,
@@ -2698,7 +2722,19 @@
        "sayfa": "152",
        "cikmis": "2023-2024 güz finali"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/islam-mezhepleri-tarihi/cizgi-u8-s3.mp3",
+      "sure": 78.7,
+      "paneller": [
+       0.0,
+       16.51,
+       32.7,
+       46.65,
+       63.2
+      ],
+      "kaynak": "Chatterbox açık kaynak TTS, API'siz"
+     }
     },
     {
      "id": 4,
@@ -2834,7 +2870,19 @@
        "sayfa": "157",
        "cikmis": "2022-2023, 2023-2024 güz finalleri, 2023-2024, 2024-2025 yaz okulları"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/islam-mezhepleri-tarihi/cizgi-u8-s4.mp3",
+      "sure": 80.2,
+      "paneller": [
+       0.0,
+       18.43,
+       36.02,
+       48.97,
+       63.16
+      ],
+      "kaynak": "Chatterbox açık kaynak TTS, API'siz"
+     }
     },
     {
      "id": 5,
@@ -2977,7 +3025,19 @@
        "sayfa": "158",
        "cikmis": "2021-2022 yaz okulu, 2022-2023 güz finalleri"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/islam-mezhepleri-tarihi/cizgi-u8-s5.mp3",
+      "sure": 85.2,
+      "paneller": [
+       0.0,
+       17.43,
+       35.54,
+       48.69,
+       62.68
+      ],
+      "kaynak": "Chatterbox açık kaynak TTS, API'siz"
+     }
     }
    ]
   },
@@ -3279,7 +3339,19 @@
        "sayfa": "183-184",
        "cikmis": "2021-2022 güz finali"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/islam-mezhepleri-tarihi/cizgi-u10-s1.mp3",
+      "sure": 107.2,
+      "paneller": [
+       0.0,
+       27.91,
+       45.66,
+       64.45,
+       82.8
+      ],
+      "kaynak": "Chatterbox açık kaynak TTS, API'siz"
+     }
     },
     {
      "id": 2,
@@ -3415,7 +3487,19 @@
        "sayfa": "186",
        "cikmis": "2021-2022 güz finali"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/islam-mezhepleri-tarihi/cizgi-u10-s2.mp3",
+      "sure": 103.8,
+      "paneller": [
+       0.0,
+       12.59,
+       25.42,
+       50.57,
+       79.16
+      ],
+      "kaynak": "Chatterbox açık kaynak TTS, API'siz"
+     }
     },
     {
      "id": 3,
@@ -3544,7 +3628,19 @@
        "sayfa": "192-193",
        "cikmis": "2020-2021 yaz okulu, 2022-2023 güz finalleri"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/islam-mezhepleri-tarihi/cizgi-u10-s3.mp3",
+      "sure": 104.5,
+      "paneller": [
+       0.0,
+       20.91,
+       44.06,
+       72.73,
+       89.76
+      ],
+      "kaynak": "Chatterbox açık kaynak TTS, API'siz"
+     }
     },
     {
      "id": 4,
@@ -3666,7 +3762,19 @@
        "sayfa": "198",
        "cikmis": "2025-2026 güz finali"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/islam-mezhepleri-tarihi/cizgi-u10-s4.mp3",
+      "sure": 104.7,
+      "paneller": [
+       0.0,
+       21.95,
+       45.5,
+       68.21,
+       88.8
+      ],
+      "kaynak": "Chatterbox açık kaynak TTS, API'siz"
+     }
     },
     {
      "id": 5,
@@ -3814,7 +3922,19 @@
        "sayfa": "200",
        "cikmis": "2021-2022, 2022-2023 yaz okulları"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/islam-mezhepleri-tarihi/cizgi-u10-s5.mp3",
+      "sure": 95.7,
+      "paneller": [
+       0.0,
+       22.35,
+       41.9,
+       62.69,
+       78.96
+      ],
+      "kaynak": "Chatterbox açık kaynak TTS, API'siz"
+     }
     }
    ]
   }
