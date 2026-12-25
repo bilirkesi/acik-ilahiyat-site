@@ -1,5 +1,5 @@
 {
- "kaynak": "OSMANLI TÜRKÇESİ I, Anadolu Üniversitesi AÖF ders kitabı, 1. Bölüm: Osmanlı Türkçesi Alfabesi (s. 2-16); 8. Bölüm: Mezîdünfih Masdarlar (I) (s. 141-153)",
+ "kaynak": "OSMANLI TÜRKÇESİ I, Anadolu Üniversitesi AÖF ders kitabı, 1. Bölüm: Osmanlı Türkçesi Alfabesi (s. 2-16); 6. Bölüm: Arapça Kelimelerin Yapısı (s. 97-112); 8. Bölüm: Mezîdünfih Masdarlar (I) (s. 141-153)",
  "not": "Senaryo kitapla karşılaştırıldı; her balon ve kancanın yanında kitap sayfası var. Çıkmış konular 2021-2025 güz vizelerinden seçildi. Görseller Google Flow ile üretildi; panellerde yazı ve harf yoktur, Osmanlıca harfler balonlarda HTML olarak gösterilir. Defne ve Nuri Hoca kurgusal anlatıcılardır.",
  "karakterler": [
   {
@@ -707,6 +707,1015 @@
       "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
      },
      "video": "assets/osmanlica-1/cizgi-video/u1-s4.mp4"
+    }
+   ]
+  },
+  {
+   "unite": 6,
+   "baslik": "Üç Taşlı Han: Arapça Kelimelerin Yapısı",
+   "sayfalar": "97-112",
+   "hafizaEvi": "Üç Taşlı Han: arnavut kaldırımlı bir sokakta, üç mavi-gri temel taşı üstünde amber tuğlalarla yükselen bir Osmanlı şehir hanı. Mavi taş aslî harf, amber tuğla zâid harftir. Duraklar kitabın sırasıdır: han kapısı (kelime türleri, câmid-müştak, isim-sıfat), mahzendeki temel taşları (aslî ve zâid harfler, hükm ailesi), taş ustasının kalıp atölyesi (vezin: fe-ayn-lâm), üst kattaki çeyiz odası (müenneslik alâmetleri: madalyon, kurdele, püskül), kervan odası (ma'nevî ve semâî müennesler), ikiz kapılar avlusu (müfred, tesniye, cem'-i sâlim) ve kırık kemerler revakı (cem'-i mükesser).",
+   "kural": {
+    "metin": "Han üç mavi temel taşı üstünde durur: aslî harfler. Taşlar yerinden oynamaz; anlamı amber tuğlalar değiştirir: zâid harfler. Kalıp (vezin) taşlara fe, ayn, lâm adını verir, tuğlaları olduğu gibi alır. Sondaki tuğla zâidse dişilik ya da çokluk alâmetidir; aynı harf taşın kendisiyse alâmet sayılmaz (vakt, ma'nâ).",
+    "a": {
+     "etiket": "Mavi Taş · Aslî Harf",
+     "anlam": "Kök harfleri, en az üç; vezinde fe, ayn, lâm: h-k-m, k-r-m, ş-k-r. Sondaki te ya da elif aslîyse kelime müzekker: vakt, sükût, ma'nâ"
+    },
+    "b": {
+     "etiket": "Amber Tuğla · Zâid Harf",
+     "anlam": "Hemze, elif, te, sin, mim, nun, vav, he, ye; vezne aynen geçer: ikrâm (if'âl), mahkeme; sonda alâmet: kapalı te, -eyn, -în, -ât"
+    },
+    "sayfa": "97-102"
+   },
+   "tuzaklar": [
+    {
+     "kelime": "Zâid Harf",
+     "soru": "Kök harflerinin dışında, anlamı değiştirmek için kelimeye eklenen harflere aslî harf mi denir?",
+     "cevap": "Hayır, zâid harf. Aslî harfler kökün kendisidir, en az üç tane. Zâid olabilenler dokuz: hemze, elif, te, sin, mim, nun, vav, he, ye.",
+     "serit": 2,
+     "panel": 1,
+     "sayfa": "97",
+     "sinav": "2025-2026 güz finali"
+    },
+    {
+     "kelime": "İsm-i Tafdîl",
+     "soru": "İsm-i tafdîl türemiş isimlerin isim grubunda mı?",
+     "cevap": "Hayır, sıfattır. İsim olanlar masdar, ism-i zamân, ism-i mekân, ism-i âlet ve ism-i tasgîr.",
+     "serit": 1,
+     "panel": 4,
+     "sayfa": "97",
+     "sinav": "2024-2025 güz finali"
+    },
+    {
+     "kelime": "Ekber",
+     "soru": "Ekber kelimesi müennes mi?",
+     "cevap": "Hayır. Ekber ef'al vezninde müzekker bir ism-i tafdîldir, alâmeti yoktur. Dişisi elif-i maksûreli kübrâdır.",
+     "serit": 4,
+     "panel": 4,
+     "sayfa": "101",
+     "sinav": "2020-2021 yaz okulu"
+    },
+    {
+     "kelime": "Ma'nâ",
+     "soru": "Sondaki elif-i maksûre her zaman dişilik alâmeti midir?",
+     "cevap": "Hayır. Elif aslî harfse alâmet sayılmaz: ma'nâ ve mersâ müzekkerdir. Sondaki te aslîyse de öyle: vakt, sükût.",
+     "serit": 4,
+     "panel": 3,
+     "sayfa": "101"
+    },
+    {
+     "kelime": "Leyle",
+     "soru": "Leyle kelimesinin tesniyesi leyletîn mi?",
+     "cevap": "Hayır, leyleteyn. Tesniye eki -eyn'dir ve okunmayan te tesniyede okunur: sene – seneteyn.",
+     "serit": 6,
+     "panel": 2,
+     "sayfa": "105",
+     "sinav": "2023-2024 yaz okulu"
+    },
+    {
+     "kelime": "Şikâyât",
+     "soru": "Şikâyât bir cem'-i mükesser mi?",
+     "cevap": "Hayır. Şikâyet'in dişilik alâmeti atılıp -ât eklenmiş, vezin kırılmamış: cem'-i müennes-i sâlim. Mu'allimât da öyle.",
+     "serit": 6,
+     "panel": 4,
+     "sayfa": "106",
+     "sinav": "2025-2026 yaz okulu"
+    }
+   ],
+   "ozet": {
+    "baslik": "Üç Taşlı Han Tek Bakışta",
+    "sutunlar": [
+     "Durak",
+     "Mavi Taş: Aslî",
+     "Amber Tuğla: Zâid",
+     "Kural"
+    ],
+    "satirlar": [
+     [
+      "Kök ve Ekleme",
+      "h-k-m kökü",
+      "mahkeme; hükûmet; ihkâm",
+      "en az üç aslî harf; zâid harf dokuz"
+     ],
+     [
+      "Vezin",
+      "kerem; fa'al",
+      "ikrâm; if'âl",
+      "aslî yerine fe, ayn, lâm; zâid aynen"
+     ],
+     [
+      "Sondaki Te",
+      "vakt; sükût; iltifât",
+      "mu'allime; gayret; cehâlet",
+      "te zâidse müennes, aslîyse müzekker"
+     ],
+     [
+      "Sondaki Elif",
+      "ma'nâ; mersâ",
+      "takvâ; fetvâ; kübrâ; sahrâ",
+      "zâid elif müennes, aslî elif değil"
+     ],
+     [
+      "Tesniye",
+      "leyle; devlet",
+      "leyleteyn; devleteyn",
+      "sona -eyn; okunmayan te okunur"
+     ],
+     [
+      "Sâlim Çokluk",
+      "mü'min; me'mûr",
+      "mü'minîn; mu'allimât; şikâyât",
+      "vezin bozulmaz; -în, -ûn, -ât"
+     ],
+     [
+      "Kırık Çokluk",
+      "kâtib; şâ'ir; meclis",
+      "ketebe; şu'arâ; mecâlis",
+      "vezin kırılır; semâî"
+     ]
+    ],
+    "a": 1,
+    "b": 2,
+    "sayfa": "97-108"
+   },
+   "seritler": [
+    {
+     "id": 1,
+     "baslik": "Han Kapısı: Arapça Kelimenin Yapısı",
+     "sayfalar": "97",
+     "paneller": [
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u6-s1-p1.webp",
+       "sahne": "Arnavut kaldırımlı bir sokakta iki katlı, taş ve ahşaptan bir Osmanlı şehir hanı; kemerli büyük kapının iki yanındaki duvarın en altında üç büyük mavi-gri temel taşı, üstünde sıra sıra amber renkli tuğlalar. Nuri Hoca anahtar destesiyle kapıyı açıyor, Defne duvardaki taşlara bakıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Bu han üç mavi temel taşının üstünde durur: aslî harfler. Üstüne konan amber tuğlalar zâid harflerdir; anlamı onlar değiştirir."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Türkçede köke ek getiririz; Arapça ise kökü kırar, başına, ortasına, sonuna ses ekler. Yani bükünlü, tasrîfli bir dil."
+        }
+       ],
+       "kanca": "MAVİ TAŞ = aslî harf (kök), AMBER TUĞLA = zâid harf (ekleme). Arapça bükünlü (tasrîfli) dildir: yeni kelime kökün başına, ortasına, sonuna ses eklenerek yapılır.",
+       "sayfa": "97"
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u6-s1-p2.webp",
+       "sahne": "Hanın avlusuna açılan üç kemerli giriş; birinci kemerin altında kilitli, tozlu bir sandık, ikinci kemerin altında dolu bir kitap rafı, üçüncüsünün altında küçük bir bakır zil asılı. Defne üç kemeri tek tek gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Arapçada kelimeler üç kısımdır: fiil, isim ve harf, yani edat. Fiillerin çekimli hâlleri Osmanlı Türkçesinde kullanılmaz."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Kilitli sandık fiiller: yalnız birkaç özlü söz ve dua cümlesinde açılır. Osmanlıcaya giren asıl hazine isimler."
+        }
+       ],
+       "kanca": "Üç kemer = FİİL, İSİM, HARF (edat). Kilitli sandık: Arapça fiiller çekimli olarak Osmanlıcada kullanılmaz; alınanlar çoğunlukla isimdir.",
+       "sayfa": "97"
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u6-s1-p3.webp",
+       "sahne": "Avluda iki taş: biri doğal hâliyle yontulmamış iri bir kaya, öteki ondan yontulmuş, işlenmiş birkaç küçük taş parçası. Nuri Hoca kayaya elini koymuş, Defne yontulmuş parçaları eline almış.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "İsimler ikiye ayrılır: asıl isim, yani ism-i câmid, ve türemiş isim, yani ism-i müştak. Özel isimler, cins isimleri ve sayı isimleri câmiddir."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Yontulmamış kaya câmid, ondan yontulanlar müştak: masdar, ism-i fâ'il, ism-i mef'ûl, ism-i tafdîl, ism-i âlet ve ötekiler."
+        }
+       ],
+       "kanca": "Yontulmamış kaya = İSM-İ CÂMİD (özel isim, cins ismi, SAYI İSİMLERİ). Yontulan parçalar = İSM-İ MÜŞTAK (türemiş): masdar, fâ'il, mef'ûl, sıfat-ı müşebbehe, tafdîl, zamân, mekân, âlet, tasgîr, mensûb.",
+       "sayfa": "97"
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u6-s1-p4.webp",
+       "sahne": "Avlunun iki yanında iki ayrı raf: soldaki rafta bir saat, bir anahtar, küçük bir oda maketi ve minik bir kandil; sağdaki rafta biri öbüründen büyük iki bakır ibrik ve renkli kumaş topları. Defne sağ rafı, Nuri Hoca sol rafı gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Türemişlerin bir kısmı isimdir: masdar, ism-i zamân, ism-i mekân, ism-i âlet, ism-i tasgîr."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Ötekiler sıfattır: ism-i fâ'il, ism-i mef'ûl, sıfat-ı müşebbehe, mübâlağa-i fâ'il, ism-i tafdîl ve ism-i mensûb. Büyük ibrik, tafdîl gibi: 'daha büyük'."
+        }
+       ],
+       "kanca": "Sol raf İSİM (saat = ism-i zamân, oda = ism-i mekân, anahtar = ism-i âlet, minik kandil = ism-i tasgîr). Sağ raf SIFAT; büyük ibrik = İSM-İ TAFDÎL. SINAVDA 'sıfat türündedir' → ism-i tafdîl.",
+       "sayfa": "97",
+       "cikmis": [
+        {
+         "konu": "Türemiş isimlerden sıfat türünde olan: ism-i tafdîl",
+         "sinav": "2024-2025 güz finali",
+         "sayfa": "97"
+        }
+       ]
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Aşağıdaki türemiş isim gruplarından hangisi sıfat türündedir?",
+       "secenekler": [
+        "İsm-i tafdîl",
+        "İsm-i mekân",
+        "İsm-i zamân",
+        "İsm-i âlet",
+        "İsm-i tasgîr"
+       ],
+       "cevap": 0,
+       "sayfa": "97",
+       "cikmis": "2024-2025 güz finali"
+      },
+      {
+       "soru": "Aşağıdakilerden hangisi ism-i câmid grubuna girer?",
+       "secenekler": [
+        "İsm-i tafdîl",
+        "İsm-i âlet",
+        "İsm-i mensûb",
+        "Sayı isimleri",
+        "İsm-i tasgîr"
+       ],
+       "cevap": 3,
+       "sayfa": "97"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "baslik": "Temel Taşları: Aslî ve Zâid Harfler",
+     "sayfalar": "97-98",
+     "paneller": [
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u6-s2-p1.webp",
+       "sahne": "Hanın bodrumunda kemerli bir mahzen; zeminde yan yana üç büyük mavi-gri temel taşı, üstlerine farklı yerlere konmuş amber tuğlalar: biri en başta, biri ortada, biri en sonda. Nuri Hoca fenerle taşları aydınlatıyor, Defne eğilmiş bakıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Kelimeler çok az istisna dışında en az üç harften oluşur; bunlara aslî harf denir, kök harfleri bunlardır."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Anlamı değiştirmek için başa, ortaya, sona eklenen harfler de zâid harfler. Ekleme belli ölçülere göre olduğu için eklenebilecek harfler de bellidir."
+        }
+       ],
+       "kanca": "Üç mavi taş = en az ÜÇ ASLÎ HARF (kök). Başa, ortaya, sona konan amber tuğla = ZÂİD HARF. SINAVDA 'anlam değiştirmek için eklenen harfler' → zâid harfler.",
+       "sayfa": "97",
+       "cikmis": [
+        {
+         "konu": "Kök harflerinin dışında kelimeye eklenen harflerin adı: zâid harfler",
+         "sinav": "2025-2026 güz finali",
+         "sayfa": "97"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u6-s2-p2.webp",
+       "sahne": "Mahzenin duvarında dokuz bölmeli ahşap bir raf; her bölmede ayrı bir amber tuğla duruyor, hiçbirinin üstünde işaret yok. Defne parmağıyla tuğlaları sayıyor, Nuri Hoca rafın yanında.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Zâid olabilen harfler dokuzdur: hemze, elif, te, sin, mim, nun, vav, he ve ye. Bunların dışındaki bir harf zâid olamaz."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Ama bu harfler her kelimede zâid değil. Kelimede üç aslî harf yoksa, eksik kalanı bu harflerden biri tamamlar ve aslî sayılır."
+        }
+       ],
+       "kanca": "Dokuz bölmeli raf = ZÂİD HARFLER: hemze, elif, te, sin, mim, nun, vav, he, ye. Be, cim, dal, re gibi harfler zâid olamaz. Üçe tamamlayan harf aslî kabul edilir.",
+       "sayfa": "97",
+       "cikmis": [
+        {
+         "konu": "Arapça kelimelerde zâid harf olarak kullanılamayan harf",
+         "sinav": "2022-2023 güz finali; 2023-2024 yaz okulu",
+         "sayfa": "97"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u6-s2-p3.webp",
+       "sahne": "Mahzen kapısının başında, kapı eşiğine oturtulmuş tek bir amber tuğla; içeride ortada ve sonda duran tuğlalar ise mavi taşa dönüşmüş gibi maviye boyanmış. Nuri Hoca eşikteki tuğlayı gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Mim kelime başında zâiddir; ortada ve sonda aslîdir. Sin yalnız ist- ve müst- ile başlayan kalıplarda zâiddir."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Nun in- ve mün- kalıplarında ve -ân ile biten kelimelerde zâid; vav uzun û, ye uzun î olunca, he de sonda -e olunca."
+        }
+       ],
+       "kanca": "Eşikteki tuğla = BAŞTAKİ MİM zâid (mahkeme, mektûb); ortada ve sonda mim aslî (hükm). SİN: ist-, müst-. NUN: in-, mün-, -ân. VAV: û. YE: î. HE: sondaki -e.",
+       "sayfa": "97-98"
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u6-s2-p4.webp",
+       "sahne": "Hanın avlusunu çevreleyen odaların kapıları; her kapının üstünde aynı üç mavi taştan yapılmış küçük bir kabartma, yanlarına farklı sayıda amber tuğla eklenmiş: bir oda mahkeme salonu gibi tahta sıralı, biri hükümet konağı gibi geniş pencereli, biri hakem masalı. Defne kapıları dolaşıyor, Nuri Hoca anlatıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Hükm حكم 'karar, emir'. Kök harfleri h, k, m. Hâkim, hakem, ahkâm, ihkâm, istihkâm, muhâkeme, mahkeme hep bu kökten."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Hükûmet, mahkûm, muhkem, tahkîm, tahakküm de! Kök harfler hiç değişmemiş; ya harekeler değişmiş ya zâid harf eklenmiş."
+        }
+       ],
+       "kanca": "Aynı üç taşlı kapılar = HÜKM ailesi (h-k-m): hâkim, hakem, ahkâm, ihkâm, istihkâm, muhâkeme, mahkeme, hükûmet, mahkûm, muhkem, tahkîm, tahakküm. Kök sabit, tuğla değişir.",
+       "sayfa": "98"
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u6-s2-p5.webp",
+       "sahne": "Avlunun köşesinde beş küçük taş yapı maketi yan yana; dördünün temelinde aynı üç mavi taş deseni, beşincisinin temelindeki taşların biri farklı biçimde ve renkte. Defne farklı olanı eline almış, Nuri Hoca başını sallıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Kökü bulmak için zâidleri ayıkla. İşkâl, teşekkül, teşkîl, şekl: hepsinde ş, k, l."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Meşgûl ise ş, g, l: şugl kökünden. Baştaki mim zâid ama kalan üç taş aynı değil."
+        }
+       ],
+       "kanca": "Farklı taşlı maket = KÖKÜ FARKLI kelime: işkâl, teşekkül, teşkîl, şekl (ş-k-l) ama MEŞGÛL (ş-g-l). SINAVDA 'kök harfleri farklı olan' sorusu: zâidi at, üç taşı karşılaştır.",
+       "sayfa": "97-98",
+       "cikmis": [
+        {
+         "konu": "Kök harfleri diğerlerinden farklı olan kelime",
+         "sinav": "2021-2022 yaz okulu; 2024-2025 güz finali",
+         "sayfa": "97-98"
+        }
+       ]
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Arapçada kelimenin anlamını değiştirmek için kök harflerinin dışında kelimenin başına, ortasına, sonuna eklenen harflere ne ad verilir?",
+       "secenekler": [
+        "aslî harfler",
+        "zâid harfler",
+        "kök harfleri",
+        "hareke",
+        "vezin"
+       ],
+       "cevap": 1,
+       "sayfa": "97",
+       "cikmis": "2025-2026 güz finali"
+      },
+      {
+       "soru": "Aşağıdaki harflerden hangisi Arapça kelimelerde zâid harf olarak kullanılamaz?",
+       "secenekler": [
+        "mim",
+        "sin",
+        "nun",
+        "be",
+        "te"
+       ],
+       "cevap": 3,
+       "sayfa": "97"
+      },
+      {
+       "soru": "Aşağıdaki kelimelerin hangisinin kökü diğerlerinden farklıdır?",
+       "secenekler": [
+        "işkâl",
+        "teşekkül",
+        "meşgûl",
+        "şekl",
+        "teşkîl"
+       ],
+       "cevap": 2,
+       "sayfa": "97-98"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "baslik": "Kalıp Atölyesi: Vezin Bulmak",
+     "sayfalar": "98-99",
+     "paneller": [
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u6-s3-p1.webp",
+       "sahne": "Hanın içinde bir taş ustası atölyesi; tezgâhta ahşap bir döküm kalıbı, kalıpta üç mavi yuva yan yana açılmış, yuvaların arasında amber tuğlalar için boşluklar var. Nuri Hoca kalıbı tutuyor, Defne meraklı.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Kökler belli kalıplara girerek o kalıbın anlamını alır; bu kalıplara vezin denir. Vezinde aslî harflerin adı fe ف, ayn ع ve lâm ل'dır."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Birinci aslî harf fe, ikincisi ayn, üçüncüsü lâm. Dördüncü bir aslî harf varsa o da lâm ile gösterilir."
+        }
+       ],
+       "kanca": "Üç mavi yuvalı kalıp = VEZİN: 1. aslî = FE, 2. aslî = AYN, 3. aslî = LÂM (fazlası da lâm). Kalıp, köke kendi anlamını katar.",
+       "sayfa": "98-99"
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u6-s3-p2.webp",
+       "sahne": "Defne üç mavi taşı kalıbın üç yuvasına tek tek yerleştiriyor; kalıbın yanında aynı boyda, işlenmiş, cilalı bir taş blok ortaya çıkmış. Nuri Hoca alkışlıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Kerem كرم'in üç harfi de aslî. Yerlerine fe, ayn, lâm yazıp harekeleri aynen koyarsak vezni fa'al فعل olur."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Fa'al, Osmanlıcada sık kullanılan bir masdar kalıbı. Zâid harf yoksa kalıp da sade."
+        }
+       ],
+       "kanca": "Hepsi mavi taş = KEREM → FA'AL. Üç harfin üçü de aslî; harekeler aynen vezne geçer. Fa'al sık kullanılan bir masdar veznidir.",
+       "sayfa": "99"
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u6-s3-p3.webp",
+       "sahne": "Kalıba bu kez başa ve ortaya iki amber tuğla da konmuş: en başta bir tuğla, sonra mavi taş, mavi taş, bir tuğla, mavi taş. Ortaya çıkan blok daha uzun ve süslü. Defne tuğlaları gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "İkrâm اكرام'da baştaki elif ile ortadaki elif zâid; onları olduğu gibi alırız. Kef fe olur, re ayn, mim lâm."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Sonuç if'âl افعال! Zâid tuğlalar kalıba aynen geçiyor, yalnız mavi taşların adı değişiyor."
+        }
+       ],
+       "kanca": "Tuğla + taş + taş + tuğla + taş = İKRÂM → İF'ÂL. KURAL: aslî harfin yerine fe-ayn-lâm, zâid harf AYNEN, harekeler aynı sırayla.",
+       "sayfa": "99"
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u6-s3-p4.webp",
+       "sahne": "Atölye duvarında asılı farklı biçimlerde birkaç ahşap kalıp; her birinin altında ondan çıkmış bir taş blok. Defne bir bloğu kalıbına götürüp eşleştiriyor, Nuri Hoca bir kalıbı duvardan indiriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Şükrân'ın aslî harfleri şın, kef, re; ikinci aslî harften sonraki elif ve nun zâid. Vezni fu'lân."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Kitabın alıştırmasında kitâbet fi'âlet, şehâdet fe'âlet, nüzûl fu'ûl, tâlib fâ'il, tefekkür tefa''ül. Kalıbı bilen anlamı da bilir."
+        }
+       ],
+       "kanca": "Duvardaki kalıplar = VEZİN EŞLEŞTİRME: şükrân → fu'lân, kitâbet → fi'âlet, şehâdet → fe'âlet, nüzûl → fu'ûl, tâlib → fâ'il, tefekkür → tefa''ül, isti'câl → istif'âl.",
+       "sayfa": "99-100"
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u6-s3-p5.webp",
+       "sahne": "Atölyenin kapısında Defne elinde bir taş blok, karşısında biri doğru biri yanlış iki kalıp tutan Nuri Hoca; yanlış kalıbın yuvalarından biri bloğa uymuyor, bir taş dışarıda kalmış. Pencereden hanın avlusu görünüyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Tuzak şu: intizâr'da nun zâid değil, kök n-z-r. Te ise zâid. Vezni infi'âl değil ifti'âl."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Önce üç mavi taşı bul, sonra tuğlaları say. Kalıba uymayan taş dışarıda kalır."
+        }
+       ],
+       "kanca": "Kalıba uymayan taş = YANLIŞ VEZİN: intizâr (n-z-r, te zâid) → İFTİ'ÂL, infi'âl değil. Vezin sorularında önce aslî harfleri bul.",
+       "sayfa": "99"
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Kerem kelimesinin vezni aşağıdakilerden hangisidir?",
+       "secenekler": [
+        "fa'al",
+        "if'âl",
+        "fâ'il",
+        "fu'ûl",
+        "tef'îl"
+       ],
+       "cevap": 0,
+       "sayfa": "99"
+      },
+      {
+       "soru": "Aşağıdaki kelime-vezin eşleştirmelerinden hangisi yanlıştır?",
+       "secenekler": [
+        "iş'âr – if'âl",
+        "tedâvül – tefâ'ül",
+        "mütâreke – müfâ'ale",
+        "intizâr – infi'âl",
+        "iftirâk – ifti'âl"
+       ],
+       "cevap": 3,
+       "sayfa": "99"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "baslik": "Çeyiz Odası: Müenneslik Alâmetleri",
+     "sayfalar": "101-102",
+     "paneller": [
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u6-s4-p1.webp",
+       "sahne": "Hanın üst katında, cumbalı bir odada açık bir çeyiz sandığı; sandığın kapağında üç süs yan yana: kapalı, yuvarlak amber bir madalyon, kısa bir amber kurdele ve uzun bir amber püskül. Defne süsleri gösteriyor, Nuri Hoca sandığın yanında.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Arapçada isimler müzekker ve müennes olur. Müzekkerde alâmet yoktur; müennes üç alâmet taşır."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Kapalı madalyon kapalı te, kısa kurdele kısa elif, uzun püskül uzun elif. Tamlayan ve tamlanan da cinsiyette aynı olmak zorunda."
+        }
+       ],
+       "kanca": "Üç süs = MÜENNESLİK ALÂMETİ: yuvarlak madalyon = KAPALI TE (tâ-i merbûta), kısa kurdele = ELİF-İ MAKSÛRE, uzun püskül = ELİF-İ MEMDÛDE. Müzekkerde alâmet yok.",
+       "sayfa": "101"
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u6-s4-p2.webp",
+       "sahne": "Sandığın yanında iki aynı kaftan askıda: birinin yakasında yuvarlak amber madalyon var, ötekinde yok. Defne madalyonlu kaftanı tutuyor, Nuri Hoca madalyonsuzu.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Sonu kapalı te ile biten isimler müennestir: mu'allim معلم – mu'allime معلمه, şâ'ir – şâ'ire, fâzıl – fâzıla, hâricî – hâriciyye."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Osmanlıca kapalı teyi yazmaz; yerine açık te ya da ha-i resmiye kullanır. Sonu te ile biten masdarlar da müennes: gayret, cehâlet, dikkat."
+        }
+       ],
+       "kanca": "Madalyonlu kaftan = KAPALI TE: mu'allime, şâ'ire, fâzıla, hâriciyye; masdarlar: gayret, cehâlet, dikkat, mutâbakat. Osmanlıcada açık te ya da ha-i resmiye ile yazılır.",
+       "sayfa": "101"
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u6-s4-p3.webp",
+       "sahne": "Sandığın dibinde, kapağa oyulmuş, mavi taştan bir madalyon ve bir kurdele; bunlar süs değil, sandığın tahtasının kendisi. Nuri Hoca oyuğu parmağıyla gösteriyor, Defne şaşkın.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Dikkat: sondaki te aslî harfse kelime müzekkerdir: vakt, semt, sükût, iltifât. Elif-i maksûre aslîyse de alâmet sayılmaz: ma'nâ, mersâ."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Yani oyulmuş süs, sonradan takılmış süs değil. Mavi taştaki işaret dişilik alâmeti olmaz."
+        }
+       ],
+       "kanca": "Tahtaya oyulmuş süs = ASLÎ harf, alâmet DEĞİL: vakt, sükût, iltifât (te aslî); MA'NÂ, mersâ (elif aslî) müzekker. SINAVDA 'müenneslik alâmeti yoktur' → ma'nâ.",
+       "sayfa": "101"
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u6-s4-p4.webp",
+       "sahne": "Sandığın üstünde kısa amber kurdeleli dört küçük kutu, yanında kurdelesiz büyük bir kutu ve onun yanında kurdeleli küçük bir kutu. Defne büyük kurdelesiz kutuyu kaldırıyor, Nuri Hoca küçüğünü.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Zâid elif-i maksûre ile yazılanlar müennestir: da'vâ دعوى, fetvâ, şûrâ, takvâ. İsm-i tafdîl ef'al'in dişisi fu'lâ da böyle yazılır."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Ekber اكبر – kübrâ كبرى, ahsen – hüsnâ, asgar – sugrâ. Kurdelesiz büyük kutu ekber: müzekker, alâmet yok."
+        }
+       ],
+       "kanca": "Kısa kurdele = ELİF-İ MAKSÛRE: da'vâ, fetvâ, şûrâ, takvâ; fu'lâ: KÜBRÂ, hüsnâ, sugrâ. Kurdelesiz kutu = EKBER (ef'al, müzekker). SINAVDA 'dişilik alâmeti yoktur' → ekber.",
+       "sayfa": "101",
+       "cikmis": [
+        {
+         "konu": "Müenneslik alâmeti olmayan kelime: ekber",
+         "sinav": "2020-2021 yaz okulu",
+         "sayfa": "101"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u6-s4-p5.webp",
+       "sahne": "Odanın penceresinden uzanan bir çöl manzarası resmi, yanında askıda uzun amber püsküllü kırmızı, beyaz ve esmer kumaşlar. Defne kırmızı kumaşı tutuyor, Nuri Hoca püskülü gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Uzun elifle, yani elif-i memdûde ile yazılanlar da müennes: sahrâ صحرا, gıdâ, şu'arâ, evliyâ. Arapçada sonda hemze var, Osmanlıca göstermez."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Renk ve bozukluk bildiren ef'al'in dişisi fa'lâ: ahmer – hamrâ, ebyaz – beyzâ, esmer – semrâ, esved – sevdâ, ahmak – hamkā."
+        }
+       ],
+       "kanca": "Uzun püskül = ELİF-İ MEMDÛDE: sahrâ, gıdâ, şu'arâ, evliyâ; renk ve kusurda fa'lâ: HAMRÂ (ahmer), beyzâ, semrâ, sevdâ, hamkā.",
+       "sayfa": "101-102"
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Aşağıdaki kelimelerin hangisinde müenneslik (dişilik) alâmeti yoktur?",
+       "secenekler": [
+        "ekber",
+        "kübrâ",
+        "takvâ",
+        "mu'allime",
+        "sahrâ"
+       ],
+       "cevap": 0,
+       "sayfa": "101",
+       "cikmis": "2020-2021 yaz okulu"
+      },
+      {
+       "soru": "Aşağıdaki kelimelerden hangisinde müenneslik alâmeti yoktur?",
+       "secenekler": [
+        "ma'nâ",
+        "müsâdere",
+        "takvâ",
+        "fudalâ",
+        "fikret"
+       ],
+       "cevap": 0,
+       "sayfa": "101"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "baslik": "Kervan Odası: Ma'nevî ve Semâî Müennesler",
+     "sayfalar": "102",
+     "paneller": [
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u6-s5-p1.webp",
+       "sahne": "Hanın kervan odası; duvarda yazısız eski bir harita, haritada bir şehir surları ve bir liman resmi; askıda bir tülbent ve bir kadın yeleği. Hiçbir süsün alâmeti yok. Defne tülbente, Nuri Hoca haritaya bakıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Alâmeti olmadığı hâlde müennes sayılanlar var: ma'nevî ya da i'tibârî müennes. Bütün kadın isimleri ve kadın cinsiyle ilgili kelimeler: Meryem, Zeyneb, ümm, bint, uht."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Ülke, şehir, kabile isimleri de: Mısr, Şâm, Kureyş. Haritadaki her şehir müennes."
+        }
+       ],
+       "kanca": "Alâmetsiz tülbent ve harita = MA'NEVÎ MÜENNES: kadın isimleri (Meryem, Zeyneb), kadın cinsi (ümm, bint, uht); ülke, şehir, kabile (Mısr, Şâm, Kureyş).",
+       "sayfa": "102"
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u6-s5-p2.webp",
+       "sahne": "Kervan odasının rafında çift olarak duran eşyalar: bir çift deri eldiven, bir çift çarık, bir gözlük; yanında kapağı kapalı eski bir elifba cüzü. Defne eldivenleri giyiyor, Nuri Hoca gözlüğünü düzeltiyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Harflere verilen isimler müennestir: elif, be, te. İnsan ve hayvanlarda çift olan organlar da: yed (el), ayn (göz), keff (avuç), kadem (ayak)."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Eldiven el, çarık ayak, gözlük göz: çift olan organ müennes. Kulak, yani üzn de çift!"
+        }
+       ],
+       "kanca": "Çift eldiven, çarık, gözlük = ÇİFT ORGANLAR müennes: yed, ayn, keff, kadem, ÜZN (kulak). Kapalı elifba cüzü = HARF İSİMLERİ müennes (elif, be, te).",
+       "sayfa": "102",
+       "cikmis": [
+        {
+         "konu": "İ'tibârî ya da ma'nevî müennes grubuna giren kelime",
+         "sinav": "2021-2022 yaz okulu; 2025-2026 güz finali",
+         "sayfa": "102"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u6-s5-p3.webp",
+       "sahne": "Kervan odasında üst üste yığılmış kitaplar, defterler ve tomarlar; yanında tek başına duran bir kitap ve bir defter. Defne yığını gösteriyor, Nuri Hoca tek kitabı tutuyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Cem'-i müzekker-i sâlim dışındaki bütün çoğullar da müennes sayılır: vezâ'if, defâtir, kütüb."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Gövdesine ekleme harf alan mücerred masdarlarla bütün mezîdünfih masdarlar da öyle. Yani yığın müennes, tek kitap değil."
+        }
+       ],
+       "kanca": "Kitap yığını = ÇOĞULLAR müennes (vezâ'if, defâtir, kütüb), yalnız cem'-i müzekker-i sâlim hariç. Ekleme harfli mücerred masdarlar ve bütün MEZÎDÜNFİH masdarlar da müennes.",
+       "sayfa": "102"
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u6-s5-p4.webp",
+       "sahne": "Odanın ortasında bakır bir mangalda yanan kor ateş, yanında toprak dolu bir saksı ve duvarda asılı bir okçu yayı. Defne ateşe ellerini uzatmış, Nuri Hoca yayı gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Şekil ve anlamda hiçbir belirti yokken müennes olanlar da var: semâî müennes. Ancak işitilerek ya da sözlükten öğrenilir, altmış kadardır."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Nâr ateş, arz yer, kavs yay, sinn yaş, firdevs cennet: hep müennes. Lisân, kazâ, silâh, sırât ise bazen müennes, bazen müzekker."
+        }
+       ],
+       "kanca": "Mangal, saksı, yay = SEMÂÎ MÜENNES (işitilerek öğrenilir, ~60 isim): NÂR, ARZ, KAVS, sinn, firdevs. Bazen müennes bazen müzekker: lisân, kazâ, silâh, sırât, unk.",
+       "sayfa": "102"
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Aşağıdaki kelimelerden hangisi i'tibârî/ma'nevî müennes grubuna girer?",
+       "secenekler": [
+        "fem (ağız)",
+        "mülkiyye",
+        "şâ'ire",
+        "uzmâ",
+        "üzn (kulak)"
+       ],
+       "cevap": 4,
+       "sayfa": "102"
+      },
+      {
+       "soru": "Aşağıdakilerden hangisi ma'nevî müennes gruplarından biri değildir?",
+       "secenekler": [
+        "Kadın isimleri",
+        "Ülke ve şehir isimleri",
+        "Harf isimleri",
+        "Çift organ isimleri",
+        "Cem'-i müzekker-i sâlimler"
+       ],
+       "cevap": 4,
+       "sayfa": "102"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "baslik": "İkiz Kapılar Avlusu: Müfred, Tesniye, Cem'-i Sâlim",
+     "sayfalar": "104-106",
+     "paneller": [
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u6-s6-p1.webp",
+       "sahne": "Hanın iç avlusunda yan yana üç bölme: birinde tek bir fener, ötekinde iki eş fener, üçüncüsünde sıra sıra birçok fener asılı. Defne fenerleri sayıyor, Nuri Hoca ortadaki ikiz fenerleri gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Arapça isimler sayıca üç türlüdür: tekil müfred, ikili tesniye, üç ve fazlası cem'. Müfred tekil nesneyi anlatır."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Başka dillerde iki de çoğuldur; Arapçada ikinin ayrı bir şekli var. Tek fener müfred, ikiz fener tesniye, sıra sıra fener cem'."
+        }
+       ],
+       "kanca": "Tek fener = MÜFRED (tekil), ikiz fener = TESNİYE (ikili), sıra sıra fener = CEM' (üç ve fazlası). SINAVDA 'tekil nesneyi ifade eden' → müfred.",
+       "sayfa": "104",
+       "cikmis": [
+        {
+         "konu": "Sayı bakımından tekil nesneyi ifade eden kelimeler: müfred",
+         "sinav": "2025-2026 güz finali",
+         "sayfa": "104"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u6-s6-p2.webp",
+       "sahne": "Avlunun karşı yüzünde birbirinin aynı iki ahşap kapı; iki kapının arasına asılmış ikiz bakır fenerler. Defne kapıları açıyor, Nuri Hoca yanında.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Tesniye için kelimenin sonu üstünlü okunur, cezmli ye ve nun eklenir: -eyn. Devlet – devleteyn دولتين, taraf – tarafeyn, vâlid – vâlideyn."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Sonu okunmayan te olanlarda te tesniyede okunur: leyle – leyleteyn, sene – seneteyn, sefîne – sefîneteyn. Leyletîn yanlış!"
+        }
+       ],
+       "kanca": "İkiz kapı = TESNİYE -EYN: devleteyn, tarafeyn, vâlideyn, Haremeyn (Mekke ve Medine), bahreyn, berreyn. Okunmayan te okunur: LEYLETEYN, seneteyn. -ân az: sülüsân.",
+       "sayfa": "104-105",
+       "cikmis": [
+        {
+         "konu": "Tesniyesi yanlış olan: leyle – leyletîn (doğrusu leyleteyn)",
+         "sinav": "2023-2024 yaz okulu",
+         "sayfa": "105"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u6-s6-p3.webp",
+       "sahne": "Avlunun bir kanadında sıra sıra aynı kapılı odalar; kapıların önüne yan yana dizilmiş birbirinin aynı erkek çarıkları, kapıların biçimi hiç bozulmamış, yalnız sonlarına bir halka asılmış. Defne çarıkları sayıyor, Nuri Hoca halkayı gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Kelimeyi bozmadan sonuna ek getirerek yapılan çokluk cem'-i sâlimdir. Müzekkeri -în ya da -ûn ile yapılır; Osmanlıcada -în yaygın."
+        },
+        {
+         "kim": "Defne",
+         "metin": "İnsanlarla ilgili sıfatlar böyle: mü'min – mü'minîn مؤمنين, me'mûr – me'mûrîn, mu'allim – mu'allimîn, hâzır – hâzırûn."
+        }
+       ],
+       "kanca": "Bozulmamış kapı + sona halka = CEM'-İ MÜZEKKER-İ SÂLİM: -ÎN ya da -ÛN, insanlarla ilgili sıfatlar: mü'minîn, me'mûrîn, mu'allimîn, sâbirîn, hâzırûn, merkūmûn.",
+       "sayfa": "105"
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u6-s6-p4.webp",
+       "sahne": "Avlunun öbür kanadında rafları dolu bir dükkân sırası; her rafın sonuna aynı biçimde birer amber kurdele bağlanmış, rafların kendisi değişmemiş. Rafta mektuplar, kumaş topları ve süs eşyaları. Defne kurdeleleri gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Müennesin sâlim çokluğu: dişilik alâmeti atılır, -ât eklenir. Mu'allime – mu'allimât معلمات, şikâyet – şikâyât, inâyet – inâyât."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Mezîdünfih masdarlar ve insan dışı isim, sıfatlar da -ât alır: teşkîlât, mahlûkāt, ma'lûmât; ism-i mensûblarda -iyyât: edebiyyât, neşriyyât."
+        }
+       ],
+       "kanca": "Rafın sonuna kurdele = CEM'-İ MÜENNES-İ SÂLİM -ÂT: MU'ALLİMÂT, ŞİKÂYÂT, inâyât; masdarlar: teşkîlât, terennümât; insan dışı: mahlûkāt, mevcûdât; -iyyât: edebiyyât. Vezin bozulmaz, bu yüzden mükesser değildir.",
+       "sayfa": "105-106",
+       "cikmis": [
+        {
+         "konu": "Cem'-i müennes-i sâlim kelime: mu'allimât",
+         "sinav": "2022-2023 yaz okulu",
+         "sayfa": "106"
+        },
+        {
+         "konu": "Cem'-i mükesser olmayan kelime: şikâyât",
+         "sinav": "2025-2026 yaz okulu",
+         "sayfa": "106"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u6-s6-p5.webp",
+       "sahne": "Avlunun ortasında iki kefeli bir terazi: bir kefede biçimi bozulmamış, sonuna halka takılmış bir kapı tokmağı; öbür kefede kemeri kırılıp yeniden örülmüş küçük bir taş kemer maketi. Nuri Hoca teraziyi tutuyor, Defne iki kefeye bakıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Çokluğun iki yolu var: sona ek getiren sâlim çokluk kıyâsîdir. Kelimenin veznini değiştiren ise cem'-i mükesser, yani kırık çokluk."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Halka sâlim, kırılıp yeniden örülen kemer mükesser. Sıradaki oda kırık kemerler!"
+        }
+       ],
+       "kanca": "Terazi: SÂLİM = kelime bozulmaz, sona ek (-în, -ûn, -ât), kıyâsî. MÜKESSER = vezin değişir, kırık çokluk, semâî (sözlükten öğrenilir).",
+       "sayfa": "105-106"
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Aşağıdaki kelimelerden hangisinin tesniye durumu yanlıştır?",
+       "secenekler": [
+        "devlet – devleteyn",
+        "taraf – tarafeyn",
+        "leyle – leyletîn",
+        "sene – seneteyn",
+        "vâlid – vâlideyn"
+       ],
+       "cevap": 2,
+       "sayfa": "104-105",
+       "cikmis": "2023-2024 yaz okulu"
+      },
+      {
+       "soru": "Arapça isimler sayı bakımından üç şekilde bulunur. ...... olan kelimeler tekil nesneleri ifade eder. Boş bırakılan yere hangisi gelmelidir?",
+       "secenekler": [
+        "Müfred",
+        "Tesniye",
+        "Cem'",
+        "Müennes",
+        "Müzekker"
+       ],
+       "cevap": 0,
+       "sayfa": "104",
+       "cikmis": "2025-2026 güz finali"
+      },
+      {
+       "soru": "Aşağıdaki kelimelerden hangisi cem'-i müennes-i sâlimdir?",
+       "secenekler": [
+        "mu'allimât",
+        "mü'minîn",
+        "ketebe",
+        "şu'arâ",
+        "devleteyn"
+       ],
+       "cevap": 0,
+       "sayfa": "105-106",
+       "cikmis": "2022-2023 yaz okulu"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "baslik": "Kırık Kemerler Revakı: Cem'-i Mükesser",
+     "sayfalar": "106-109",
+     "paneller": [
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u6-s7-p1.webp",
+       "sahne": "Hanın arka revakı; aynı üç mavi temel taşı üstüne yükselen ama her biri farklı biçimde örülmüş kemerler: sivri, yuvarlak, basık. Kemerlerin arasında amber tuğlalar farklı yerlere konmuş. Nuri Hoca kemerleri gösteriyor, Defne başını kaldırmış bakıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Cem'-i mükesser tekilin veznini kırar. Hem müzekker hem müennesten yapılır, kuralı yoktur: semâîdir, işitilerek ya da sözlükten öğrenilir."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Temel taşları aynı, kemer değişiyor. Bir kelime birden fazla vezinle bile çoğaltılabiliyor."
+        }
+       ],
+       "kanca": "Aynı taş, farklı kemer = CEM'-İ MÜKESSER: kök kalır, vezin kırılır. Semâîdir, bir kelimenin birden çok çoğulu olabilir (kâtib → ketebe, küttâb).",
+       "sayfa": "106"
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u6-s7-p2.webp",
+       "sahne": "Revakın altında yan yana çalışan bir grup kâtibin sırtı dönük yazı masaları, kalemlikler ve divitler; yanda talebelerin oturduğu alçak rahleler. Defne masaları sayıyor, Nuri Hoca bir divit tutuyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Fa'ale فعله vezni ism-i fâ'illerin bir kısmının çoğuludur: kâtib – ketebe كتبه, tâlib – talebe, vâris – verese, hâdim – hademe."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Zâlim – zaleme, kâfir – kefere, hâmil – hamele. Kâtibler ketebe, tâlibler talebe: kalıp fa'ale!"
+        }
+       ],
+       "kanca": "Kâtip masaları + talebe rahleleri = FA'ALE: ketebe, TALEBE, verese, hademe, zaleme, kefere, hamele. Nâkıslarda fu'ât: kudât, guzât, vülât.",
+       "sayfa": "107",
+       "cikmis": [
+        {
+         "konu": "Kâtib-ketebe türü çoğulların vezni: fa'ale",
+         "sinav": "2025-2026 yaz okulu",
+         "sayfa": "107"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u6-s7-p3.webp",
+       "sahne": "Revakın bir köşesinde şairler için minderli bir köşk: boş minderler, bir saz ve bir divan kitabı kapalı duruyor; yanında hekimlerin ilaç dolabı. Defne saza dokunuyor, Nuri Hoca dolabı gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Fu'alâ vezni fa'îl'lerin bir kısmının çoğulu: şerîf – şürefâ, hekîm – hükemâ, sefîr – süferâ. Fâ'il'den de gelir: şâ'ir – şu'arâ شعرا."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Ef'âl de çok işlek: vakt – evkât, ferd – efrâd, kavm – akvâm, nûr – envâr. Hemzeyle başlayanlarda â'âl olur: eser – âsâr."
+        }
+       ],
+       "kanca": "Şairler köşkü + hekim dolabı = FU'ALÂ: ŞU'ARÂ, hükemâ, şürefâ, süferâ, fudalâ. EF'ÂL: evkât, efrâd, akvâm, envâr, ezvâc; hemzeli: âsâr, âdâb.",
+       "sayfa": "107"
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u6-s7-p4.webp",
+       "sahne": "Revakın sonunda büyük bir meclis salonu; tavandan sıra sıra sarkan birçok kandil, salonun yanında küçük odalar: bir mektep, bir mesken. Nuri Hoca kandilleri yakıyor, Defne salona giriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Mefâ'il mimli kalıpların çoğulu: meclis – mecâlis مجالس, mekteb – mekâtib, memleket – memâlik. Mefâ'îl: mektûb – mekâtîb, miftâh – mefâtîh."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Dört harflilere fe'âlil, fe'âlîl: asker – asâkir, defter – defâtir, kandîl – kanâdîl قناديل, dükkân – dekâkîn. Sıra sıra kandil kanâdîl!"
+        }
+       ],
+       "kanca": "Meclis salonu = MEFÂ'İL (mecâlis, mekâtib, memâlik); mektûb → mefâ'îl. Sıra sıra kandil = FE'ÂLÎL (KANÂDÎL, dekâkîn, selâtîn); asker → fe'âlil (asâkir, defâtir).",
+       "sayfa": "108"
+      },
+      {
+       "gorsel": "assets/osmanlica-1/cizgi/u6-s7-p5.webp",
+       "sahne": "Revaktan avluya çıkış; Defne elinde iki kart tutuyor, birinde kenarı bozulmamış bir kapı resmi, ötekinde kırılıp yeniden örülmüş bir kemer resmi; ikisinde de yazı yok. Nuri Hoca karşısında, elinde fener. Arkada hanın mavi temel taşları görünüyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Son sınav: terâkîb hangi çokluk? Terkîb tef'îl bâbından; çoğulu tefâ'îl vezninde: terâkîb, tekâlîf, tesâvîr."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Vezin kırılmış, o hâlde mükesser! Müslimûn, müstahfızîn -în ile sâlim; harfeyn tesniye; mükâtebât -ât ile sâlim."
+        }
+       ],
+       "kanca": "Kırık kemer kartı = TERÂKÎB (tefâ'îl) mükesser. Bozulmamış kapı kartı = sâlim: müslimûn, müstahfızîn (-în, -ûn), mükâtebât, tenvîrât (-ât). Harfeyn = tesniye.",
+       "sayfa": "108"
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Aşağıdakilerden hangisi cem'-i mükesser bir kelime değildir?",
+       "secenekler": [
+        "şikâyât",
+        "ketebe",
+        "şu'arâ",
+        "mecâlis",
+        "evkât"
+       ],
+       "cevap": 0,
+       "sayfa": "106-108",
+       "cikmis": "2025-2026 yaz okulu"
+      },
+      {
+       "soru": "Kâtib – ketebe, tâlib – talebe, vâris – verese çoğulları hangi cem'-i mükesser veznindedir?",
+       "secenekler": [
+        "fa'ale",
+        "fu'alâ",
+        "ef'âl",
+        "mefâ'il",
+        "fe'âlîl"
+       ],
+       "cevap": 0,
+       "sayfa": "107",
+       "cikmis": "2025-2026 yaz okulu"
+      },
+      {
+       "soru": "Aşağıdaki kelimelerden hangisi cem'-i mükesser (kırık çokluk) grubundandır?",
+       "secenekler": [
+        "müslimûn",
+        "terâkîb",
+        "müstahfızîn",
+        "harfeyn",
+        "mükâtebât"
+       ],
+       "cevap": 1,
+       "sayfa": "108"
+      }
+     ]
     }
    ]
   },
