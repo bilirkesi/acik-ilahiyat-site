@@ -454,9 +454,9 @@
      "sahne": "Bir ölçü aleti tezgâhı: Nuri Hoca yabancı bir ölçü aletini Türk usulü bir aletin yapısına benzeterek yeni bir alet kuruyor; Defne ölçüyü tutuyor.",
      "balon": [
       { "kim": "Nuri", "metin": "Yabancı sözcüğün yapısına benzetip Türkçe kök ve ekle türetmek: örnekseme. Okul, tümce, Belleten." },
-      { "kim": "Defne", "metin": "Arge ise örnekseme değil; o kısaltma." }
+      { "kim": "Defne", "metin": "Arge ise örnekseme değil; o karma." }
      ],
-     "kanca": "Örnekseme: okul, tümce, Belleten. Arge kısaltmadır; 'örnekseme değildir' sorusu vizede çıktı.",
+     "kanca": "Örnekseme: okul, tümce, Belleten. Arge karmadır (araştırma + geliştirme); 'örnekseme değildir' sorusu vizede çıktı.",
      "sayfa": "107-108",
      "cikmis": [
       { "konu": "'Örnekseme yoluyla üretilmemiştir' sorusu: Arge", "sinav": "2025-2026 güz vizesi", "sayfa": "108" },

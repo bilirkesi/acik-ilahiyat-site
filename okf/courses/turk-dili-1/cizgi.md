@@ -3,7 +3,7 @@ type: Guide
 title: Türk Dili çizgi roman senaryoları
 course: turk-dili-1
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-22T10:43:03Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-25T13:50:01Z }
 ---
 
 # Türk Dili çizgi roman senaryoları
@@ -190,7 +190,7 @@ Kitap s. 107-115.
 | # | Balon | Hafıza kancası | Sayfa |
 |---|---|---|---|
 | 1 | Nuri: Sözcük yalnız ekle türemez; kırpma, karma, kısaltma, örnekseme ve genelleşme de var. Defne: Kilo, arge, selpak: hepsi bu dükkânda yapılmış. | Ek dışı yollar: örnekseme, kırpma, karma, kısaltma, kalıplaşma, genelleşme, kasıtlı yaratma, ters türetme, derleme, tarama, kopyalama, yerlileştirme. | 107-109, 115 |
-| 2 | Nuri: Yabancı sözcüğün yapısına benzetip Türkçe kök ve ekle türetmek: örnekseme. Okul, tümce, Belleten. Defne: Arge ise örnekseme değil; o kısaltma. | Örnekseme: okul, tümce, Belleten. Arge kısaltmadır; 'örnekseme değildir' sorusu vizede çıktı. | 107-108 |
+| 2 | Nuri: Yabancı sözcüğün yapısına benzetip Türkçe kök ve ekle türetmek: örnekseme. Okul, tümce, Belleten. Defne: Arge ise örnekseme değil; o karma. | Örnekseme: okul, tümce, Belleten. Arge karmadır (araştırma + geliştirme); 'örnekseme değildir' sorusu vizede çıktı. | 107-108 |
 | 3 | Defne: Selpak artık marka değil, hepsi selpak: genelleşme. Nuri: Neskafe, jilet, sanayağı da öyle; marka adı tür adı olmuş. | Genelleşme: selpak, neskafe, jilet, sanayağı (marka adı > tür adı). | 109 |
 | 4 | Nuri: Kırpma sözcüğün başından ya da sonundan parça atar: otobüsten kısalmış 'kilo' gibi. Karma iki parçayı birleştirir: ordonat. Defne: Kalıplaşma ise ekin işlevi dışında donması: imambayıldı! | Kırpma (kilo), karma (ordonat), kalıplaşma (imambayıldı), kasıtlı yaratma (uygar), ters türetme (bayılmak > bay-). | 109, 115 |
 | 5 | Nuri: Halk etimolojisi, yani yerlileştirme: İstanbul'un 'İslam' ve 'bol'dan geldiğini söylemek gibi. Defne: Kitap bunu örnek veriyor; doğru etimoloji değil, yerlileştirme. | Yerlileştirme (halk etimolojisi): İstanbul'un 'İslam' + 'bol' açıklaması kitapta aynen var (s. 111). | 111 |
