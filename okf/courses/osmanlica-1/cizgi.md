@@ -3,7 +3,7 @@ type: Guide
 title: Osmanlı Türkçesi I çizgi roman senaryoları
 course: osmanlica-1
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-22T20:54:30Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-25T18:59:06Z }
 ---
 
 # Osmanlı Türkçesi I çizgi roman senaryoları
@@ -67,6 +67,116 @@ Kitap s. 7, 13.
 
 1. Aşağıdakilerden hangisi med işaretinin doğru tanımıdır? Cevap: Elif harfinin üzerine konarak uzun â okutur. (s. 12-13)
 2. Aşağıdaki kelimelerden hangisinin Arap harfleriyle yazımında şedde kullanılır? Cevap: Mekke (s. 12-13)
+
+## Ünite 6: Üç Taşlı Han: Arapça Kelimelerin Yapısı
+
+Kitap s. 97-112. Üç Taşlı Han: arnavut kaldırımlı bir sokakta, üç mavi-gri temel taşı üstünde amber tuğlalarla yükselen bir Osmanlı şehir hanı. Mavi taş aslî harf, amber tuğla zâid harftir. Duraklar kitabın sırasıdır: han kapısı (kelime türleri, câmid-müştak, isim-sıfat), mahzendeki temel taşları (aslî ve zâid harfler, hükm ailesi), taş ustasının kalıp atölyesi (vezin: fe-ayn-lâm), üst kattaki çeyiz odası (müenneslik alâmetleri: madalyon, kurdele, püskül), kervan odası (ma'nevî ve semâî müennesler), ikiz kapılar avlusu (müfred, tesniye, cem'-i sâlim) ve kırık kemerler revakı (cem'-i mükesser).
+
+### Şerit 1: Han Kapısı: Arapça Kelimenin Yapısı
+
+Kitap s. 97.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Bu han üç mavi temel taşının üstünde durur: aslî harfler. Üstüne konan amber tuğlalar zâid harflerdir; anlamı onlar değiştirir. Defne: Türkçede köke ek getiririz; Arapça ise kökü kırar, başına, ortasına, sonuna ses ekler. Yani bükünlü, tasrîfli bir dil. | MAVİ TAŞ = aslî harf (kök), AMBER TUĞLA = zâid harf (ekleme). Arapça bükünlü (tasrîfli) dildir: yeni kelime kökün başına, ortasına, sonuna ses eklenerek yapılır. | 97 |
+| 2 | Nuri: Arapçada kelimeler üç kısımdır: fiil, isim ve harf, yani edat. Fiillerin çekimli hâlleri Osmanlı Türkçesinde kullanılmaz. Defne: Kilitli sandık fiiller: yalnız birkaç özlü söz ve dua cümlesinde açılır. Osmanlıcaya giren asıl hazine isimler. | Üç kemer = FİİL, İSİM, HARF (edat). Kilitli sandık: Arapça fiiller çekimli olarak Osmanlıcada kullanılmaz; alınanlar çoğunlukla isimdir. | 97 |
+| 3 | Nuri: İsimler ikiye ayrılır: asıl isim, yani ism-i câmid, ve türemiş isim, yani ism-i müştak. Özel isimler, cins isimleri ve sayı isimleri câmiddir. Defne: Yontulmamış kaya câmid, ondan yontulanlar müştak: masdar, ism-i fâ'il, ism-i mef'ûl, ism-i tafdîl, ism-i âlet ve ötekiler. | Yontulmamış kaya = İSM-İ CÂMİD (özel isim, cins ismi, SAYI İSİMLERİ). Yontulan parçalar = İSM-İ MÜŞTAK (türemiş): masdar, fâ'il, mef'ûl, sıfat-ı müşebbehe, tafdîl, zamân, mekân, âlet, tasgîr, mensûb. | 97 |
+| 4 | Nuri: Türemişlerin bir kısmı isimdir: masdar, ism-i zamân, ism-i mekân, ism-i âlet, ism-i tasgîr. Defne: Ötekiler sıfattır: ism-i fâ'il, ism-i mef'ûl, sıfat-ı müşebbehe, mübâlağa-i fâ'il, ism-i tafdîl ve ism-i mensûb. Büyük ibrik, tafdîl gibi: 'daha büyük'. | Sol raf İSİM (saat = ism-i zamân, oda = ism-i mekân, anahtar = ism-i âlet, minik kandil = ism-i tasgîr). Sağ raf SIFAT; büyük ibrik = İSM-İ TAFDÎL. SINAVDA 'sıfat türündedir' → ism-i tafdîl. | 97 |
+
+1. Aşağıdaki türemiş isim gruplarından hangisi sıfat türündedir? Cevap: İsm-i tafdîl (s. 97)
+2. Aşağıdakilerden hangisi ism-i câmid grubuna girer? Cevap: Sayı isimleri (s. 97)
+
+### Şerit 2: Temel Taşları: Aslî ve Zâid Harfler
+
+Kitap s. 97-98.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Kelimeler çok az istisna dışında en az üç harften oluşur; bunlara aslî harf denir, kök harfleri bunlardır. Defne: Anlamı değiştirmek için başa, ortaya, sona eklenen harfler de zâid harfler. Ekleme belli ölçülere göre olduğu için eklenebilecek harfler de bellidir. | Üç mavi taş = en az ÜÇ ASLÎ HARF (kök). Başa, ortaya, sona konan amber tuğla = ZÂİD HARF. SINAVDA 'anlam değiştirmek için eklenen harfler' → zâid harfler. | 97 |
+| 2 | Nuri: Zâid olabilen harfler dokuzdur: hemze, elif, te, sin, mim, nun, vav, he ve ye. Bunların dışındaki bir harf zâid olamaz. Defne: Ama bu harfler her kelimede zâid değil. Kelimede üç aslî harf yoksa, eksik kalanı bu harflerden biri tamamlar ve aslî sayılır. | Dokuz bölmeli raf = ZÂİD HARFLER: hemze, elif, te, sin, mim, nun, vav, he, ye. Be, cim, dal, re gibi harfler zâid olamaz. Üçe tamamlayan harf aslî kabul edilir. | 97 |
+| 3 | Nuri: Mim kelime başında zâiddir; ortada ve sonda aslîdir. Sin yalnız ist- ve müst- ile başlayan kalıplarda zâiddir. Defne: Nun in- ve mün- kalıplarında ve -ân ile biten kelimelerde zâid; vav uzun û, ye uzun î olunca, he de sonda -e olunca. | Eşikteki tuğla = BAŞTAKİ MİM zâid (mahkeme, mektûb); ortada ve sonda mim aslî (hükm). SİN: ist-, müst-. NUN: in-, mün-, -ân. VAV: û. YE: î. HE: sondaki -e. | 97-98 |
+| 4 | Nuri: Hükm حكم 'karar, emir'. Kök harfleri h, k, m. Hâkim, hakem, ahkâm, ihkâm, istihkâm, muhâkeme, mahkeme hep bu kökten. Defne: Hükûmet, mahkûm, muhkem, tahkîm, tahakküm de! Kök harfler hiç değişmemiş; ya harekeler değişmiş ya zâid harf eklenmiş. | Aynı üç taşlı kapılar = HÜKM ailesi (h-k-m): hâkim, hakem, ahkâm, ihkâm, istihkâm, muhâkeme, mahkeme, hükûmet, mahkûm, muhkem, tahkîm, tahakküm. Kök sabit, tuğla değişir. | 98 |
+| 5 | Nuri: Kökü bulmak için zâidleri ayıkla. İşkâl, teşekkül, teşkîl, şekl: hepsinde ş, k, l. Defne: Meşgûl ise ş, g, l: şugl kökünden. Baştaki mim zâid ama kalan üç taş aynı değil. | Farklı taşlı maket = KÖKÜ FARKLI kelime: işkâl, teşekkül, teşkîl, şekl (ş-k-l) ama MEŞGÛL (ş-g-l). SINAVDA 'kök harfleri farklı olan' sorusu: zâidi at, üç taşı karşılaştır. | 97-98 |
+
+1. Arapçada kelimenin anlamını değiştirmek için kök harflerinin dışında kelimenin başına, ortasına, sonuna eklenen harflere ne ad verilir? Cevap: zâid harfler (s. 97)
+2. Aşağıdaki harflerden hangisi Arapça kelimelerde zâid harf olarak kullanılamaz? Cevap: be (s. 97)
+3. Aşağıdaki kelimelerin hangisinin kökü diğerlerinden farklıdır? Cevap: meşgûl (s. 97-98)
+
+### Şerit 3: Kalıp Atölyesi: Vezin Bulmak
+
+Kitap s. 98-99.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Kökler belli kalıplara girerek o kalıbın anlamını alır; bu kalıplara vezin denir. Vezinde aslî harflerin adı fe ف, ayn ع ve lâm ل'dır. Defne: Birinci aslî harf fe, ikincisi ayn, üçüncüsü lâm. Dördüncü bir aslî harf varsa o da lâm ile gösterilir. | Üç mavi yuvalı kalıp = VEZİN: 1. aslî = FE, 2. aslî = AYN, 3. aslî = LÂM (fazlası da lâm). Kalıp, köke kendi anlamını katar. | 98-99 |
+| 2 | Nuri: Kerem كرم'in üç harfi de aslî. Yerlerine fe, ayn, lâm yazıp harekeleri aynen koyarsak vezni fa'al فعل olur. Defne: Fa'al, Osmanlıcada sık kullanılan bir masdar kalıbı. Zâid harf yoksa kalıp da sade. | Hepsi mavi taş = KEREM → FA'AL. Üç harfin üçü de aslî; harekeler aynen vezne geçer. Fa'al sık kullanılan bir masdar veznidir. | 99 |
+| 3 | Nuri: İkrâm اكرام'da baştaki elif ile ortadaki elif zâid; onları olduğu gibi alırız. Kef fe olur, re ayn, mim lâm. Defne: Sonuç if'âl افعال! Zâid tuğlalar kalıba aynen geçiyor, yalnız mavi taşların adı değişiyor. | Tuğla + taş + taş + tuğla + taş = İKRÂM → İF'ÂL. KURAL: aslî harfin yerine fe-ayn-lâm, zâid harf AYNEN, harekeler aynı sırayla. | 99 |
+| 4 | Nuri: Şükrân'ın aslî harfleri şın, kef, re; ikinci aslî harften sonraki elif ve nun zâid. Vezni fu'lân. Defne: Kitabın alıştırmasında kitâbet fi'âlet, şehâdet fe'âlet, nüzûl fu'ûl, tâlib fâ'il, tefekkür tefa''ül. Kalıbı bilen anlamı da bilir. | Duvardaki kalıplar = VEZİN EŞLEŞTİRME: şükrân → fu'lân, kitâbet → fi'âlet, şehâdet → fe'âlet, nüzûl → fu'ûl, tâlib → fâ'il, tefekkür → tefa''ül, isti'câl → istif'âl. | 99-100 |
+| 5 | Nuri: Tuzak şu: intizâr'da nun zâid değil, kök n-z-r. Te ise zâid. Vezni infi'âl değil ifti'âl. Defne: Önce üç mavi taşı bul, sonra tuğlaları say. Kalıba uymayan taş dışarıda kalır. | Kalıba uymayan taş = YANLIŞ VEZİN: intizâr (n-z-r, te zâid) → İFTİ'ÂL, infi'âl değil. Vezin sorularında önce aslî harfleri bul. | 99 |
+
+1. Kerem kelimesinin vezni aşağıdakilerden hangisidir? Cevap: fa'al (s. 99)
+2. Aşağıdaki kelime-vezin eşleştirmelerinden hangisi yanlıştır? Cevap: intizâr – infi'âl (s. 99)
+
+### Şerit 4: Çeyiz Odası: Müenneslik Alâmetleri
+
+Kitap s. 101-102.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Arapçada isimler müzekker ve müennes olur. Müzekkerde alâmet yoktur; müennes üç alâmet taşır. Defne: Kapalı madalyon kapalı te, kısa kurdele kısa elif, uzun püskül uzun elif. Tamlayan ve tamlanan da cinsiyette aynı olmak zorunda. | Üç süs = MÜENNESLİK ALÂMETİ: yuvarlak madalyon = KAPALI TE (tâ-i merbûta), kısa kurdele = ELİF-İ MAKSÛRE, uzun püskül = ELİF-İ MEMDÛDE. Müzekkerde alâmet yok. | 101 |
+| 2 | Nuri: Sonu kapalı te ile biten isimler müennestir: mu'allim معلم – mu'allime معلمه, şâ'ir – şâ'ire, fâzıl – fâzıla, hâricî – hâriciyye. Defne: Osmanlıca kapalı teyi yazmaz; yerine açık te ya da ha-i resmiye kullanır. Sonu te ile biten masdarlar da müennes: gayret, cehâlet, dikkat. | Madalyonlu kaftan = KAPALI TE: mu'allime, şâ'ire, fâzıla, hâriciyye; masdarlar: gayret, cehâlet, dikkat, mutâbakat. Osmanlıcada açık te ya da ha-i resmiye ile yazılır. | 101 |
+| 3 | Nuri: Dikkat: sondaki te aslî harfse kelime müzekkerdir: vakt, semt, sükût, iltifât. Elif-i maksûre aslîyse de alâmet sayılmaz: ma'nâ, mersâ. Defne: Yani oyulmuş süs, sonradan takılmış süs değil. Mavi taştaki işaret dişilik alâmeti olmaz. | Tahtaya oyulmuş süs = ASLÎ harf, alâmet DEĞİL: vakt, sükût, iltifât (te aslî); MA'NÂ, mersâ (elif aslî) müzekker. SINAVDA 'müenneslik alâmeti yoktur' → ma'nâ. | 101 |
+| 4 | Nuri: Zâid elif-i maksûre ile yazılanlar müennestir: da'vâ دعوى, fetvâ, şûrâ, takvâ. İsm-i tafdîl ef'al'in dişisi fu'lâ da böyle yazılır. Defne: Ekber اكبر – kübrâ كبرى, ahsen – hüsnâ, asgar – sugrâ. Kurdelesiz büyük kutu ekber: müzekker, alâmet yok. | Kısa kurdele = ELİF-İ MAKSÛRE: da'vâ, fetvâ, şûrâ, takvâ; fu'lâ: KÜBRÂ, hüsnâ, sugrâ. Kurdelesiz kutu = EKBER (ef'al, müzekker). SINAVDA 'dişilik alâmeti yoktur' → ekber. | 101 |
+| 5 | Nuri: Uzun elifle, yani elif-i memdûde ile yazılanlar da müennes: sahrâ صحرا, gıdâ, şu'arâ, evliyâ. Arapçada sonda hemze var, Osmanlıca göstermez. Defne: Renk ve bozukluk bildiren ef'al'in dişisi fa'lâ: ahmer – hamrâ, ebyaz – beyzâ, esmer – semrâ, esved – sevdâ, ahmak – hamkā. | Uzun püskül = ELİF-İ MEMDÛDE: sahrâ, gıdâ, şu'arâ, evliyâ; renk ve kusurda fa'lâ: HAMRÂ (ahmer), beyzâ, semrâ, sevdâ, hamkā. | 101-102 |
+
+1. Aşağıdaki kelimelerin hangisinde müenneslik (dişilik) alâmeti yoktur? Cevap: ekber (s. 101)
+2. Aşağıdaki kelimelerden hangisinde müenneslik alâmeti yoktur? Cevap: ma'nâ (s. 101)
+
+### Şerit 5: Kervan Odası: Ma'nevî ve Semâî Müennesler
+
+Kitap s. 102.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Alâmeti olmadığı hâlde müennes sayılanlar var: ma'nevî ya da i'tibârî müennes. Bütün kadın isimleri ve kadın cinsiyle ilgili kelimeler: Meryem, Zeyneb, ümm, bint, uht. Defne: Ülke, şehir, kabile isimleri de: Mısr, Şâm, Kureyş. Haritadaki her şehir müennes. | Alâmetsiz tülbent ve harita = MA'NEVÎ MÜENNES: kadın isimleri (Meryem, Zeyneb), kadın cinsi (ümm, bint, uht); ülke, şehir, kabile (Mısr, Şâm, Kureyş). | 102 |
+| 2 | Nuri: Harflere verilen isimler müennestir: elif, be, te. İnsan ve hayvanlarda çift olan organlar da: yed (el), ayn (göz), keff (avuç), kadem (ayak). Defne: Eldiven el, çarık ayak, gözlük göz: çift olan organ müennes. Kulak, yani üzn de çift! | Çift eldiven, çarık, gözlük = ÇİFT ORGANLAR müennes: yed, ayn, keff, kadem, ÜZN (kulak). Kapalı elifba cüzü = HARF İSİMLERİ müennes (elif, be, te). | 102 |
+| 3 | Nuri: Cem'-i müzekker-i sâlim dışındaki bütün çoğullar da müennes sayılır: vezâ'if, defâtir, kütüb. Defne: Gövdesine ekleme harf alan mücerred masdarlarla bütün mezîdünfih masdarlar da öyle. Yani yığın müennes, tek kitap değil. | Kitap yığını = ÇOĞULLAR müennes (vezâ'if, defâtir, kütüb), yalnız cem'-i müzekker-i sâlim hariç. Ekleme harfli mücerred masdarlar ve bütün MEZÎDÜNFİH masdarlar da müennes. | 102 |
+| 4 | Nuri: Şekil ve anlamda hiçbir belirti yokken müennes olanlar da var: semâî müennes. Ancak işitilerek ya da sözlükten öğrenilir, altmış kadardır. Defne: Nâr ateş, arz yer, kavs yay, sinn yaş, firdevs cennet: hep müennes. Lisân, kazâ, silâh, sırât ise bazen müennes, bazen müzekker. | Mangal, saksı, yay = SEMÂÎ MÜENNES (işitilerek öğrenilir, ~60 isim): NÂR, ARZ, KAVS, sinn, firdevs. Bazen müennes bazen müzekker: lisân, kazâ, silâh, sırât, unk. | 102 |
+
+1. Aşağıdaki kelimelerden hangisi i'tibârî/ma'nevî müennes grubuna girer? Cevap: üzn (kulak) (s. 102)
+2. Aşağıdakilerden hangisi ma'nevî müennes gruplarından biri değildir? Cevap: Cem'-i müzekker-i sâlimler (s. 102)
+
+### Şerit 6: İkiz Kapılar Avlusu: Müfred, Tesniye, Cem'-i Sâlim
+
+Kitap s. 104-106.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Arapça isimler sayıca üç türlüdür: tekil müfred, ikili tesniye, üç ve fazlası cem'. Müfred tekil nesneyi anlatır. Defne: Başka dillerde iki de çoğuldur; Arapçada ikinin ayrı bir şekli var. Tek fener müfred, ikiz fener tesniye, sıra sıra fener cem'. | Tek fener = MÜFRED (tekil), ikiz fener = TESNİYE (ikili), sıra sıra fener = CEM' (üç ve fazlası). SINAVDA 'tekil nesneyi ifade eden' → müfred. | 104 |
+| 2 | Nuri: Tesniye için kelimenin sonu üstünlü okunur, cezmli ye ve nun eklenir: -eyn. Devlet – devleteyn دولتين, taraf – tarafeyn, vâlid – vâlideyn. Defne: Sonu okunmayan te olanlarda te tesniyede okunur: leyle – leyleteyn, sene – seneteyn, sefîne – sefîneteyn. Leyletîn yanlış! | İkiz kapı = TESNİYE -EYN: devleteyn, tarafeyn, vâlideyn, Haremeyn (Mekke ve Medine), bahreyn, berreyn. Okunmayan te okunur: LEYLETEYN, seneteyn. -ân az: sülüsân. | 104-105 |
+| 3 | Nuri: Kelimeyi bozmadan sonuna ek getirerek yapılan çokluk cem'-i sâlimdir. Müzekkeri -în ya da -ûn ile yapılır; Osmanlıcada -în yaygın. Defne: İnsanlarla ilgili sıfatlar böyle: mü'min – mü'minîn مؤمنين, me'mûr – me'mûrîn, mu'allim – mu'allimîn, hâzır – hâzırûn. | Bozulmamış kapı + sona halka = CEM'-İ MÜZEKKER-İ SÂLİM: -ÎN ya da -ÛN, insanlarla ilgili sıfatlar: mü'minîn, me'mûrîn, mu'allimîn, sâbirîn, hâzırûn, merkūmûn. | 105 |
+| 4 | Nuri: Müennesin sâlim çokluğu: dişilik alâmeti atılır, -ât eklenir. Mu'allime – mu'allimât معلمات, şikâyet – şikâyât, inâyet – inâyât. Defne: Mezîdünfih masdarlar ve insan dışı isim, sıfatlar da -ât alır: teşkîlât, mahlûkāt, ma'lûmât; ism-i mensûblarda -iyyât: edebiyyât, neşriyyât. | Rafın sonuna kurdele = CEM'-İ MÜENNES-İ SÂLİM -ÂT: MU'ALLİMÂT, ŞİKÂYÂT, inâyât; masdarlar: teşkîlât, terennümât; insan dışı: mahlûkāt, mevcûdât; -iyyât: edebiyyât. Vezin bozulmaz, bu yüzden mükesser değildir. | 105-106 |
+| 5 | Nuri: Çokluğun iki yolu var: sona ek getiren sâlim çokluk kıyâsîdir. Kelimenin veznini değiştiren ise cem'-i mükesser, yani kırık çokluk. Defne: Halka sâlim, kırılıp yeniden örülen kemer mükesser. Sıradaki oda kırık kemerler! | Terazi: SÂLİM = kelime bozulmaz, sona ek (-în, -ûn, -ât), kıyâsî. MÜKESSER = vezin değişir, kırık çokluk, semâî (sözlükten öğrenilir). | 105-106 |
+
+1. Aşağıdaki kelimelerden hangisinin tesniye durumu yanlıştır? Cevap: leyle – leyletîn (s. 104-105)
+2. Arapça isimler sayı bakımından üç şekilde bulunur. ...... olan kelimeler tekil nesneleri ifade eder. Boş bırakılan yere hangisi gelmelidir? Cevap: Müfred (s. 104)
+3. Aşağıdaki kelimelerden hangisi cem'-i müennes-i sâlimdir? Cevap: mu'allimât (s. 105-106)
+
+### Şerit 7: Kırık Kemerler Revakı: Cem'-i Mükesser
+
+Kitap s. 106-109.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Cem'-i mükesser tekilin veznini kırar. Hem müzekker hem müennesten yapılır, kuralı yoktur: semâîdir, işitilerek ya da sözlükten öğrenilir. Defne: Temel taşları aynı, kemer değişiyor. Bir kelime birden fazla vezinle bile çoğaltılabiliyor. | Aynı taş, farklı kemer = CEM'-İ MÜKESSER: kök kalır, vezin kırılır. Semâîdir, bir kelimenin birden çok çoğulu olabilir (kâtib → ketebe, küttâb). | 106 |
+| 2 | Nuri: Fa'ale فعله vezni ism-i fâ'illerin bir kısmının çoğuludur: kâtib – ketebe كتبه, tâlib – talebe, vâris – verese, hâdim – hademe. Defne: Zâlim – zaleme, kâfir – kefere, hâmil – hamele. Kâtibler ketebe, tâlibler talebe: kalıp fa'ale! | Kâtip masaları + talebe rahleleri = FA'ALE: ketebe, TALEBE, verese, hademe, zaleme, kefere, hamele. Nâkıslarda fu'ât: kudât, guzât, vülât. | 107 |
+| 3 | Nuri: Fu'alâ vezni fa'îl'lerin bir kısmının çoğulu: şerîf – şürefâ, hekîm – hükemâ, sefîr – süferâ. Fâ'il'den de gelir: şâ'ir – şu'arâ شعرا. Defne: Ef'âl de çok işlek: vakt – evkât, ferd – efrâd, kavm – akvâm, nûr – envâr. Hemzeyle başlayanlarda â'âl olur: eser – âsâr. | Şairler köşkü + hekim dolabı = FU'ALÂ: ŞU'ARÂ, hükemâ, şürefâ, süferâ, fudalâ. EF'ÂL: evkât, efrâd, akvâm, envâr, ezvâc; hemzeli: âsâr, âdâb. | 107 |
+| 4 | Nuri: Mefâ'il mimli kalıpların çoğulu: meclis – mecâlis مجالس, mekteb – mekâtib, memleket – memâlik. Mefâ'îl: mektûb – mekâtîb, miftâh – mefâtîh. Defne: Dört harflilere fe'âlil, fe'âlîl: asker – asâkir, defter – defâtir, kandîl – kanâdîl قناديل, dükkân – dekâkîn. Sıra sıra kandil kanâdîl! | Meclis salonu = MEFÂ'İL (mecâlis, mekâtib, memâlik); mektûb → mefâ'îl. Sıra sıra kandil = FE'ÂLÎL (KANÂDÎL, dekâkîn, selâtîn); asker → fe'âlil (asâkir, defâtir). | 108 |
+| 5 | Nuri: Son sınav: terâkîb hangi çokluk? Terkîb tef'îl bâbından; çoğulu tefâ'îl vezninde: terâkîb, tekâlîf, tesâvîr. Defne: Vezin kırılmış, o hâlde mükesser! Müslimûn, müstahfızîn -în ile sâlim; harfeyn tesniye; mükâtebât -ât ile sâlim. | Kırık kemer kartı = TERÂKÎB (tefâ'îl) mükesser. Bozulmamış kapı kartı = sâlim: müslimûn, müstahfızîn (-în, -ûn), mükâtebât, tenvîrât (-ât). Harfeyn = tesniye. | 108 |
+
+1. Aşağıdakilerden hangisi cem'-i mükesser bir kelime değildir? Cevap: şikâyât (s. 106-108)
+2. Kâtib – ketebe, tâlib – talebe, vâris – verese çoğulları hangi cem'-i mükesser veznindedir? Cevap: fa'ale (s. 107)
+3. Aşağıdaki kelimelerden hangisi cem'-i mükesser (kırık çokluk) grubundandır? Cevap: terâkîb (s. 108)
 
 ## Ünite 8: Beş Çeşmeli Su Yolu: Mezîdünfih Masdarlar (I)
 

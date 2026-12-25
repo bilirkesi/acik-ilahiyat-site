@@ -942,7 +942,18 @@
        "cevap": 3,
        "sayfa": "97"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/osmanlica-1/cizgi-u6-s1.mp3",
+      "sure": 91.4,
+      "paneller": [
+       0.0,
+       21.51,
+       42.26,
+       68.17
+      ],
+      "kaynak": "Chatterbox açık kaynak TTS"
+     }
     },
     {
      "id": 2,
@@ -1089,7 +1100,19 @@
        "cevap": 2,
        "sayfa": "97-98"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/osmanlica-1/cizgi-u6-s2.mp3",
+      "sure": 100.3,
+      "paneller": [
+       0.0,
+       22.27,
+       44.58,
+       62.85,
+       84.52
+      ],
+      "kaynak": "Chatterbox açık kaynak TTS"
+     }
     },
     {
      "id": 3,
@@ -1202,7 +1225,19 @@
        "cevap": 3,
        "sayfa": "99"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/osmanlica-1/cizgi-u6-s3.mp3",
+      "sure": 89.7,
+      "paneller": [
+       0.0,
+       20.07,
+       36.38,
+       52.89,
+       74.0
+      ],
+      "kaynak": "Chatterbox açık kaynak TTS"
+     }
     },
     {
      "id": 4,
@@ -1323,7 +1358,19 @@
        "cevap": 0,
        "sayfa": "101"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/osmanlica-1/cizgi-u6-s4.mp3",
+      "sure": 109.5,
+      "paneller": [
+       0.0,
+       19.43,
+       41.78,
+       62.97,
+       83.2
+      ],
+      "kaynak": "Chatterbox açık kaynak TTS"
+     }
     },
     {
      "id": 5,
@@ -1427,7 +1474,18 @@
        "cevap": 4,
        "sayfa": "102"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/osmanlica-1/cizgi-u6-s5.mp3",
+      "sure": 89.0,
+      "paneller": [
+       0.0,
+       21.71,
+       45.3,
+       64.05
+      ],
+      "kaynak": "Chatterbox açık kaynak TTS"
+     }
     },
     {
      "id": 6,
@@ -1581,7 +1639,19 @@
        "sayfa": "105-106",
        "cikmis": "2022-2023 yaz okulu"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/osmanlica-1/cizgi-u6-s6.mp3",
+      "sure": 110.1,
+      "paneller": [
+       0.0,
+       20.51,
+       45.22,
+       65.85,
+       91.16
+      ],
+      "kaynak": "Chatterbox açık kaynak TTS"
+     }
     },
     {
      "id": 7,
@@ -1715,7 +1785,19 @@
        "cevap": 1,
        "sayfa": "108"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/osmanlica-1/cizgi-u6-s7.mp3",
+      "sure": 110.5,
+      "paneller": [
+       0.0,
+       19.39,
+       40.46,
+       64.33,
+       90.2
+      ],
+      "kaynak": "Chatterbox açık kaynak TTS"
+     }
     }
    ]
   },
