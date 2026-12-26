@@ -9,6 +9,8 @@
 # + cz-panel.zip (indirilir). Referans paneller aynı şeritten seçilmez: model şeridi kopyalamasın, yeniden çizsin.
 import io, json, os, subprocess, sys, time, urllib.request, zipfile
 
+os.environ.setdefault("PYTORCH_CUDA_ALLOC_CONF", "expandable_segments:True")  # parçalı bellekte büyük VAE ayırması sığsın
+
 # Model kartı Flux2KleinPipeline için diffusers ana dalını istiyor.
 subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-U", "git+https://github.com/huggingface/diffusers.git",
                 "transformers", "accelerate", "sentencepiece"], check=True)
@@ -84,6 +86,8 @@ with torch.no_grad():
 pipe.text_encoder = None
 gc.collect(); torch.cuda.empty_cache()
 pipe.transformer = Flux2Transformer2DModel.from_pretrained(MODEL, subfolder="transformer", torch_dtype=torch.bfloat16, device_map="cuda")
+pipe.vae.enable_tiling()  # 768x1024 çözümü T4'te tek parça 3,4 GB daha istiyordu (OOM); parça parça çözülür
+pipe.vae.enable_slicing()
 print(f"İstemler kodlandı, çizim modeli GPU'da ({torch.cuda.memory_allocated() / 2**30:.1f} GB)")
 
 made = []
@@ -92,6 +96,7 @@ for (name, _), emb in zip(jobs, embeds):
     kw = dict(prompt_embeds=emb, height=1024, width=768, guidance_scale=1.0, num_inference_steps=STEPS,
               generator=torch.Generator("cpu").manual_seed(SEED + len(made) + 1))
     img = pipe(image=ref_imgs, **kw).images[0]  # image listesi çoklu referans (pipeline_flux2_klein __call__)
+    torch.cuda.empty_cache()
     img = img.convert("RGB").resize((768, 1029), Image.LANCZOS)
     img.save(f"{OUT}/{name}.webp", "WEBP", quality=75, method=6)
     made.append(name)
