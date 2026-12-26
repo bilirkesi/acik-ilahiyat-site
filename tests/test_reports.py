@@ -87,5 +87,21 @@ class TestContentCoverage(unittest.TestCase):
             self.assertIn(slug, out.getvalue())
 
 
+    def test_comic_queue_ranks_units_without_comics_by_share(self) -> None:
+        reps = [
+            {"slug": "a", "units": [
+                {"unit": 1, "title": "", "cizgi": 0, "past": 90, "past_final": 1},
+                {"unit": 2, "title": "", "cizgi": 4, "past": 5, "past_final": 9},
+                {"unit": 3, "title": "", "cizgi": 0, "past": 5, "past_final": 10}]},
+            {"slug": "b", "units": [{"unit": 1, "title": "", "cizgi": 0, "past": 2, "past_final": 2}]},
+        ]
+        final = content_coverage.comic_queue(reps)
+        self.assertEqual([(r["slug"], r["unit"]) for r in final], [("b", 1), ("a", 3), ("a", 1)])  # çizgili Ü2 yok
+        self.assertAlmostEqual(final[1]["share"], 0.5)
+        self.assertEqual([(r["slug"], r["unit"]) for r in content_coverage.comic_queue(reps, "hepsi")][:1], [("b", 1)])
+        with contextlib.redirect_stdout(io.StringIO()) as out:
+            self.assertEqual(content_coverage.main(["--cizgi-sira"]), 0)
+        self.assertIn(" Ü", out.getvalue())
+
 if __name__ == "__main__":
     unittest.main()

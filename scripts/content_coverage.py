@@ -12,6 +12,8 @@ Kullanım (depo kökü):
     py -3 scripts/content_coverage.py --gaps           # yalnız boşluklar
     py -3 scripts/content_coverage.py --json           # JSON çıktı
     py -3 scripts/content_coverage.py --strict         # boşluk varsa 1 döner
+    py -3 scripts/content_coverage.py --cizgi-sira     # çizgi romanı olmayan üniteler, final sorularındaki paya göre
+    py -3 scripts/content_coverage.py --cizgi-sira hepsi   # aynısı, tüm çıkmış arşivle
 """
 from __future__ import annotations
 
@@ -51,7 +53,9 @@ def coverage(slug: str) -> dict:
         "audio": _by_chapter(_load(d / "audio.json", {}).get("chapters")),
     }
     titles = unit_titles(slug)
-    past = collections.Counter(q.get("unit") for e in annotate_questions(slug) for q in e["questions"])
+    exams = annotate_questions(slug)
+    past = collections.Counter(q.get("unit") for e in exams for q in e["questions"])
+    past_final = collections.Counter(q.get("unit") for e in exams if "final" in e.get("exam_id", "") for q in e["questions"])
     comics = {u.get("unite"): len(u.get("seritler") or []) for u in _load(d / "cizgi.json", {}).get("uniteler") or []}
     chapters = [
         {"chapter": n, "title": c.get("title", ""), **{k: per_chapter[k][n] for k, _ in CHAPTER_KINDS}}
@@ -63,6 +67,7 @@ def coverage(slug: str) -> dict:
             "title": titles[u],
             "unit_quiz": len(_load(d / "unit_quizzes" / f"unit-{u}.json", {}).get("questions") or []),
             "past": past[u],
+            "past_final": past_final[u],
             "cizgi": comics.get(u, 0),
         }
         for u in sorted(titles)
@@ -80,6 +85,22 @@ def coverage(slug: str) -> dict:
         "units": units,
         "gaps": gaps,
     }
+
+
+def comic_queue(reps: list[dict], exam: str = "final") -> list[dict]:
+    """Çizgi romanı olmayan üniteler, dersin çıkmış sorularındaki paya göre büyükten küçüğe.
+
+    `exam="final"` yalnız final oturumlarını sayar (vize arşivi ilk dört üniteyi şişirir), `"hepsi"` tümünü.
+    Pay ders içinde hesaplanır: derslerin arşiv büyüklüğü farklı, ham sayı Türk Dili'ni öne iterdi.
+    """
+    key = "past_final" if exam == "final" else "past"
+    out = []
+    for rep in reps:
+        total = sum(u[key] for u in rep["units"])
+        for u in rep["units"]:
+            if not u["cizgi"] and total:
+                out.append({"slug": rep["slug"], "unit": u["unit"], "title": u["title"], "past": u[key], "share": u[key] / total})
+    return sorted(out, key=lambda r: (-r["share"], r["slug"], r["unit"]))
 
 
 def print_report(rep: dict, gaps_only: bool = False) -> None:
@@ -105,8 +126,17 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--gaps", action="store_true", help="yalnız boşlukları yaz")
     ap.add_argument("--json", action="store_true", help="JSON çıktı ver")
     ap.add_argument("--strict", action="store_true", help="boşluk varsa 1 döner")
+    ap.add_argument("--cizgi-sira", nargs="?", const="final", choices=("final", "hepsi"),
+                    help="çizgi roman yapılacak üniteleri sırala (final: yalnız final soruları, hepsi: tüm arşiv)")
     args = ap.parse_args(argv)
     reps = [coverage(s) for s in args.slugs or SLUGS]
+    if args.cizgi_sira:
+        rows = comic_queue(reps, args.cizgi_sira)
+        if args.json:
+            print(json.dumps(rows, ensure_ascii=False, indent=1))
+        for i, r in enumerate([] if args.json else rows, 1):
+            print(f"{i:>3}. {r['slug']} Ü{r['unit']}  %{round(r['share'] * 100):>2} ({r['past']} soru)  {r['title'][:50]}")
+        return 0
     if args.json:
         print(json.dumps(reps, ensure_ascii=False, indent=1))
     else:

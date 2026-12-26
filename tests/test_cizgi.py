@@ -100,6 +100,95 @@ class TestEveryCourseCizgi(unittest.TestCase):
                             self.assertRegex(q["sayfa"], r"\d")
 
 
+class TestCizgiBudget(unittest.TestCase):
+    """Çevrimdışı paket telefona iner: panel ve ünite boyutu bütçede, her panelin alt metni (sahne) dolu."""
+
+    PANEL_MAX = 250_000      # bayt; en büyüğü 2026-12-26'da 229 KB
+    PANEL_AVG_MAX = 150_000  # ünite ortalaması; en yükseği ~123 KB
+    UNIT_MAX = 6_000_000     # harita dahil; en büyüğü osmanlica-1 Ü8, 5,2 MB
+    ALT_MIN = 40             # karakter; sahne ekran okuyucuya alt metin olarak gider
+
+    def test_every_unit_fits_the_offline_budget(self) -> None:
+        for f in ALL:
+            d = json.loads(f.read_text(encoding="utf-8"))
+            for u in d["uniteler"]:
+                files = [p["gorsel"] for s in u["seritler"] for p in s["paneller"]]
+                if u.get("harita"):
+                    files.append(u["harita"]["gorsel"])
+                sizes = {x: (ROOT / "site" / x).stat().st_size for x in files}
+                with self.subTest(slug=f.parent.name, unite=u["unite"]):
+                    big = {x: n for x, n in sizes.items() if n > self.PANEL_MAX}
+                    self.assertEqual(big, {}, "panel 250 KB'ı aşıyor: WebP kalitesini düşür")
+                    self.assertLessEqual(sum(sizes.values()) / len(sizes), self.PANEL_AVG_MAX)
+                    self.assertLessEqual(sum(sizes.values()), self.UNIT_MAX)
+
+    def test_every_panel_has_a_real_alt_text(self) -> None:
+        for f in ALL:
+            d = json.loads(f.read_text(encoding="utf-8"))
+            for u in d["uniteler"]:
+                for s in u["seritler"]:
+                    for i, p in enumerate(s["paneller"], 1):
+                        with self.subTest(slug=f.parent.name, panel=f"u{u['unite']}-s{s['id']}-p{i}"):
+                            self.assertGreaterEqual(len(p["sahne"].strip()), self.ALT_MIN)
+        self.assertIn('alt="${esc(p.sahne)}"', APP)
+
+
+class TestCizgiReport(unittest.TestCase):
+    """Panel altındaki "Hata bildir" #/talep formunu ünite, şerit, panel ve kitap sayfasıyla doldurur."""
+
+    def test_panel_links_to_a_prefilled_report(self) -> None:
+        self.assertIn('class="cz-report" href="${czReportHref(c, u, s, p, i)}"', APP)
+        m = re.search(r"const czReportHref = \(c, u, s, p, i\) => (.+);\n", APP)
+        self.assertIsNotNone(m)
+        self.assertIn('encodeURIComponent("Hata bildirimi")', m.group(1))
+        self.assertIn("kitap s. ${p.sayfa}", m.group(1))
+
+    @unittest.skipUnless(shutil.which("node"), "node yok")
+    def test_link_round_trips_through_the_router(self) -> None:
+        helper = re.search(r"  const czReportHref = .+;\n", APP).group(0)
+        parse = APP[APP.index("  function parseLoc() {"):APP.index("    }\n", APP.index("queryPart.split"))] + "    }\n    return query;\n  }\n"
+        js = "\n".join([
+            "const safeDecode = (s) => { try { return decodeURIComponent(s); } catch (e) { return s; } };",
+            "let location = { hash: '' };",
+            helper, parse,
+            'location.hash = czReportHref({ slug: "turk-dili-1" }, { unite: 3 }, { id: 2 }, { sayfa: "54-55" }, 0);',
+            "process.stdout.write(JSON.stringify(parseLoc()));",
+        ])
+        out = subprocess.run(["node", "-e", js], capture_output=True, text=True, encoding="utf-8", check=True).stdout
+        q = json.loads(out)
+        self.assertEqual(q["tur"], "Hata bildirimi")
+        self.assertEqual(q["ders"], "turk-dili-1")
+        self.assertEqual(q["mesaj"], "Çizgi roman, Ünite 3, Şerit 2, panel 1 (kitap s. 54-55). Sorun: ")
+
+    def test_form_prefills_and_refuses_an_empty_problem(self) -> None:
+        self.assertIn('${esc(String(query.mesaj || "").slice(0, 300))}</textarea>', APP)
+        self.assertIn("if (/Sorun:\\s*$/.test(f.mesaj.value))", APP)
+
+
+@unittest.skipUnless(shutil.which("node"), "node yok")
+class TestCizgiEffect(unittest.TestCase):
+    """#/analiz: çizgi romanlı ve romansız ünitelerde sınav tipi doğruluk; şerit soruları (z:) sayılmaz."""
+
+    def test_groups_exam_answers_by_comic_units(self) -> None:
+        start = APP.index("  const CZ_MIN = 20;")
+        block = APP[start:APP.index("  function czEffectHtml()", start)]
+        js = "\n".join([
+            "function accuracyOf(list) { let r = 0, w = 0; for (const c of list) { r += c.right || 0; w += c.wrong || 0; } return { r, w, n: r + w, p: r + w ? r / (r + w) : 0 }; }",
+            'const sourceOf = (id) => id.split(":")[0];',
+            'const COURSES = [{ slug: "a", cizgi: [{ unite: 3 }] }, { slug: "b", cizgi: [] }];',
+            'const QB = new Map([["p:a:1", { slug: "a", unit: 3 }], ["u:a:4:x", { slug: "a", unit: 4 }], ["z:a:3:1:0", { slug: "a", unit: 3 }], ["f:b:1", { slug: "b", unit: 3 }]]);',
+            "const questionBank = () => QB;",
+            'const study = { cards: { "p:a:1": { right: 3, wrong: 1 }, "u:a:4:x": { right: 1, wrong: 1 }, "z:a:3:1:0": { right: 9 }, "f:b:1": { right: 5 } } };',
+            block,
+            "process.stdout.write(JSON.stringify(czEffect()));",
+        ])
+        out = subprocess.run(["node", "-e", js], capture_output=True, text=True, encoding="utf-8", check=True).stdout
+        r = json.loads(out)
+        self.assertEqual((r["y"]["r"], r["y"]["n"]), (3, 4))  # şerit sorusu ve çizgi romansız ders dışarıda
+        self.assertEqual((r["n"]["r"], r["n"]["n"]), (1, 2))
+        self.assertIn("${czEffectHtml()}", APP)
+
+
 class TestCizgiStyleRules(unittest.TestCase):
     """content_check.style_cizgi: SKILL.md adım 4'teki yazım kuralları her derste ve yeni ünitede otomatik denetlenir."""
 
