@@ -3,7 +3,7 @@ type: Guide
 title: İslam Mezhepleri Tarihi çizgi roman senaryoları
 course: islam-mezhepleri-tarihi
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-26T14:37:55Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-26T15:25:32Z }
 ---
 
 # İslam Mezhepleri Tarihi çizgi roman senaryoları
@@ -211,7 +211,7 @@ Kitap s. 129-130.
 |---|---|---|---|
 | 1 | Nuri: Bâtınî fırkaların ortak yanı bu konak gibidir: temel inanç ve ibadetlere kendine has yorum, kapalı toplum hayatı ve gizlilik. Defne: Bir de içinden geldikleri çevrenin eski inanç ve geleneklerini sürdürmeleri. Kepenkler bu yüzden hep kapalı. | Kapalı kepenk = gizlilik ve kapalı toplum. SINAVDA: bâtınî fırkaların ortak özelliği yaygın yorumu benimsemek değil, kendine has yorumdur. | 129 |
 | 2 | Nuri: Bâtıniyye başlığındaki fırkaların çoğu tarihe karıştı. Bugüne ulaşanlardan en çok öne çıkan üçü bu kapıların ardında. Defne: Mavi kapı Nusayrîlik, kehribar kapı Dürzîlik, toprak renkli kapı Yezidîlik. Sıra da kitaptaki gibi. | Üç kapı = günümüze ulaşan üç bâtınî fırka. Renkleri ezberle: mavi Nusayrî, kehribar Dürzî, toprak Yezidî. | 129 |
-| 3 | Nuri: Nusayrîliği 9. yüzyılda Muhammed b. Nusayr en-Nemirî kurdu; öldüğü yıl 270/883. Fırkaya bazen Nemîriyye de denir. Defne: 20. yüzyılın ilk çeyreğinden beri de Alevîlik, mensupları Alevîler diye anılıyor. | İlk anahtar = kurucu İbn Nusayr en-Nemirî. SINAVDA: Hasîbî, Cillî, Meymûn et-Taberânî kurucu değildir. | 129 |
+| 3 | Nuri: Nusayrîliği 9. yüzyılda Muhammed b. Nusayr en-Nemirî kurdu; hicrî 270, miladi 883 yılında öldü. Fırkaya bazen Nemîriyye de denir. Defne: 20. yüzyılın ilk çeyreğinden beri de Alevîlik, mensupları Alevîler diye anılıyor. | İlk anahtar = kurucu İbn Nusayr en-Nemirî. SINAVDA: Hasîbî, Cillî, Meymûn et-Taberânî kurucu değildir. | 129 |
 | 4 | Nuri: İkinci anahtar Hasîbî'dir: bazen ikinci kurucu denir. Fırkanın ana kaynağı Kitâbü'l-Mecmû'u o yazdı. Defne: Sonra fırka ikiye ayrılmış: büyük kesim Haydarîlik, yani Şemsiye; küçük kesim Kilâziyye, yani Kameriye. | İkinci anahtar = Hasîbî ve Kitâbü'l-Mecmû. Güneş Haydarî (Şemsiye), ay Kilâzî (Kameriye). | 130 |
 | 5 | Nuri: Temel özelliği Hz. Ali'ye bir çeşit uluhiyet nispet etmesidir; ibadetleri bâtınî yorumla açıklar ve gizliliğe özel önem verir. Defne: Bağdaştırmacı da: Şiî anlayışın yanında Sabiîlik, Musevîlik ve Hıristiyanlık izleri taşıyor. | Parmak dudakta = gizlilik. SINAVDA: "Hz. Ali'ye bir çeşit uluhiyet nispet eden" fırka Nusayrîliktir; Yezidîlik ve Dürzîlik çeldiricidir. | 129 |
 
@@ -285,7 +285,7 @@ Kitap s. 138-142.
 | # | Balon | Hafıza kancası | Sayfa |
 |---|---|---|---|
 | 1 | Nuri: Yezidî adı için en güçlü görüş: Farsça melek anlamındaki İzed ya da tanrı anlamındaki Yezdan'dan gelir. Defne: Yezid b. Muaviye'yle ya da Yezd şehriyle ilgisi yok yani. Bugün kendilerine Ezdî ya da Ezidî diyorlar. | Fars kilimi = İzed / Yezdan kökü. Yezidîlikte Şiî unsur yoktur. | 138 |
-| 2 | Nuri: Merkezdeki isim Şeyh Adî b. Müsâfir: Lâleş'te zaviye kurdu, 555/1160'ta öldü. Eserlerinde Ehl-i Sünnet inancını savunur. Defne: Yani fikirleri Yezidî görüşlerle örtüşmüyor; ayrılık sonradan, Şeyh Hasan döneminde başlamış. | Dağdaki türbe = Lâleş, Şeyh Adî. SINAVDA: Şeyh Adî Dürzî esaslarında yoktur. | 139 |
+| 2 | Nuri: Merkezdeki isim Şeyh Adî b. Müsâfir: Lâleş'te zaviye kurdu, hicrî 555, miladi 1160 yılında öldü. Eserlerinde Ehl-i Sünnet inancını savunur. Defne: Yani fikirleri Yezidî görüşlerle örtüşmüyor; ayrılık sonradan, Şeyh Hasan döneminde başlamış. | Dağdaki türbe = Lâleş, Şeyh Adî. SINAVDA: Şeyh Adî Dürzî esaslarında yoktur. | 139 |
 | 3 | Nuri: Yezidîliğin en önemli sembolü Melek Tavus'tur; horoz şeklinde tasvir edilir. Kutsal kitapları Kitabü'l-Cilve ve Mushaf-ı Reş. Defne: Tavus tüyü Melek Tavus'u hatırlatsın. İki kitap da 19. yüzyılın sonunda bilim dünyasının eline geçmiş. | Tavus tüyü ve iki kitap = Melek Tavus, Kitabü'l-Cilve, Mushaf-ı Reş. SINAVDA: bunlar Nusayrî kitabı değildir. | 141 |
 | 4 | Nuri: Namaz sabah ve akşam, günde iki kez güneşe dönerek, gizli ve tek başına kılınır; ibadethane yoktur. Hac, Lâleş'te Şeyh Adî türbesine ziyarettir. Defne: Tenâsüh de var: kötü insan domuz, eşek, köpek gibi hayvana girer. Yani ruh burada da hayvana geçiyor. | Güneşe dönük kilim = günde iki namaz. Türbe yolu = hac. Tenâsüh hayvana geçer: Nusayrî gibi, Dürzî gibi değil. | 142 |
 | 5 | Nuri: En büyük bayram Sare Sale, yani Sarsaliya: Nisan ayının ilk Çarşamba gününden ay sonuna kadar sürer. Defne: Cemai, Yezid, Şeyh Adî ve Bülende bayramları da var. Marul, horoz eti, koyu mavi elbise ve hamam ise yasak. | Nisan çiçekleri = Sare Sale. Kenara itilmiş marul = yasaklar. SINAVDA: Gadir-i Hum Yezidî bayramı değildir (o Nusayrî Ğadîr'i). | 142 |
@@ -371,6 +371,100 @@ Kitap s. 157-159.
 
 1. Alevîlik ve Bektaşîlik geleneğinde "düşkünlük erkânı" hangi amaçla uygulanır? Cevap: Suçlunun cezasını çekip pişmanlık duyması üzerine yeniden topluma döndürülmesi (s. 159)
 2. Alevilikte yola giren canların, yılda bir kez pîrin önderliğinde toplum huzurunda sorgulamadan geçip aklanması amacıyla düzenlenen erkâna ne ad verilir? Cevap: Görgü erkanı (s. 158)
+
+## Ünite 9: Mehdilik ve Geç Dönem Mezhepler: Bekleyiş Hanı (Ahmedîlik, Bâbîlik-Bahâîlik)
+
+Kitap s. 164-177. Bekleyiş Hanı: bozkırda bir yol ayrımındaki taş kemerli Osmanlı hanı; herkes ufuktan gelecek kurtarıcıyı bekler. Avlu mehdilik kavramıdır: kapıdaki yolcular (mehdi = hidayete erdirilmiş), taç ve anahtar (Yahudi mesihi: Dâvûd soyu, vaat edilmiş topraklar), kum saati (Hıristiyanlık: İsa'nın ikinci gelişi, milenyum), yedi fener (Sünnî mehdi Muhammed b. Abdullah, Mekke, yedi yıl; temel inanç esası değil), uzaktaki beyaz minare (Hz. İsa'nın inişi, Deccal). Avlunun köşesindeki perdeli hücre Şiî tasavvurdur: ince ve kalın sütun (iman esası olup olmaması), perde ardındaki kandil (ölmedi, gizlendi, dönecek; Muhammed b. el-Hanefiyye, Keysâniyye), üç sancak (Zeydî, İsmâilî, Fâtımî mehdileri), dört mühürlü mektup (küçük gaybetin dört sefiri, hicrî 260-318). Avludan iki kanat açılır. Kızıl basma perdeli kanat Ahmedîliktir: Pencap-Kâdiyân, çok renkli çarşı (Hint çoğulculuğu), karışık kazan ve süpürge (Ekber Şah, İmam Rabbanî), limandaki yabancı gemiler (İngiliz sömürgesi), kırık kılıç (1857 Sipahi Ayaklanması); içerde ciltler (Berâhin, 1880), on çakıl (1888 biatı), duvardaki gölge (zıllî nebî), yol ayrımı (Lahor ve Kadiyan) ve duvardaki kılıçla masadaki kalem (kalemle cihad, Hanefî fıkıh, Pakistan 1974). Fîruze çinili kanat Bâbîlik-Bahâîliktir: İran eyvanı (Şiî eksen), aralık kapı ve post (Şeyhîlik, kâmil Şiî), fenerli yolcular (Kazım Reştî'nin ölümü), üç basamaklı kapı (bâb, mehdi, peygamber; 1844 Şiraz), üç şehirli kervan yolu (Bağdat, İstanbul, Edirne); arka bahçede gül bahçesi (1863 Bağ-ı Rıdvan), dokuz sandalye (Umûmî Adalet Evi, Hayfa), on dokuzluk boncuklar (kutsal 19), iki kitap (el-İkan, el-Akdes) ve dokuz cepheli köşk (Meşriku'l-Envar). Perdeli hücre Ünite 5'teki Üç Kapılı Kervansaray'ın Zeydî ve İsmâilî kapılarını hatırlatır.
+
+### Şerit 1: Avlu: Mehdi Kavramı ve Dinlerde Beklenen Kurtarıcı
+
+Kitap s. 165-166.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Burası Bekleyiş Hanı. Herkes ufuktan gelecek birini bekliyor. Mehdi sözlükte hidayete erdirilmiş, kendisine doğru yol gösterilmiş kimse demektir. Defne: Ahir zamanda beklenen kurtarıcı. Kitap, bu fikrin hemen hemen bütün dinlerde ve kültürlerde ortak bir ümit ideali olduğunu söylüyor. | Handa bekleyen yolcular = beklenen kurtarıcı. SINAVDA: mehdi "hidayete erdirilmiş kimse"dir; hükümdar, mabet kurucu, zulme mani olan çeldiricidir. | 165 |
+| 2 | Nuri: Yahudilikte beklenen kurtarıcının adı mesihtir. Dâvûd soyundan bir kral olarak gelecek, İsrâiloğulları'nı esaretten ve sürgünden kurtaracaktır. Defne: Onları vaat edilmiş topraklara kavuşturup kutsal mabedi yeniden inşa edecek. Taç Dâvûd soyu, anahtar vaat edilmiş topraklar. | Taç ve anahtar = Yahudi mesihi: Dâvûd soyundan, tamamen yeni bir insan. SINAVDA: "İsa yeniden inecek" Hıristiyan, "Muhammed b. Abdullah" Sünnî görüştür. | 165 |
+| 3 | Nuri: Hıristiyanlıkta mesih başka biri değil, Hz. İsa'nın kendisidir. Ölmediğine, Tanrı katına yükseldiğine ve kıyametten önce ikinci kez geleceğine inanırlar. Defne: Bazıları onun ardından bin yıllık bir krallık kurulacağına inanıyor. Bu bin yıla milenyum deniyor; kum saati bu yüzden burada. | Büyük kum saati = milenyum, ikinci geliş. SINAVDA: Hıristiyanlıkta mesih yeni bir şahıs değil, Hz. İsa'nın kendisidir. | 166 |
+| 4 | Nuri: Sünnî kaynaklarda mehdi ile mesih iki ayrı kişidir. Mehdi, Hz. Peygamber neslinden adı Muhammed b. Abdullah olacak biridir; mesih ise Hz. İsa'dır. Defne: Mekke'de mehdiliğini ilan edecek, yedi yıl adaletle idare edecek. Yedi fener yedi yıl. Ama Sünnîlikte mehdilik temel bir inanç esası sayılmıyor. | Yedi fener = Sünnî mehdinin yedi yılı. SINAVDA: Sünnî görüşte mehdi ve mesih iki ayrı şahıstır; mehdilik temel inanç esası değildir. | 166 |
+| 5 | Nuri: Rivayetlere göre mehdinin idaresinin sonunda Hz. İsa, Şam Emevî Camii'nin doğu tarafındaki beyaz minareye inecek ve Deccal'i öldürecektir. Defne: Mehdinin arkasında namaza duracak, yeryüzünde kırk sene kadar kalıp vefat edecek. Bu rivayetlerin çoğu da zayıf kabul ediliyor. | Beyaz minare = Hz. İsa'nın inişi ve Deccal. SINAVDA: beyaz minareye inmek Şiî mehdi tasavvurunun ortak noktası değildir; Sünnî rivayettir. | 166 |
+
+1. Mehdi teriminin sözlük anlamı aşağıdakilerden hangisidir? Cevap: Hidayete erdirilmiş kimse (s. 165)
+2. Yahudilikteki “mesih” inancı ile ilgili aşağıdakilerden hangisi doğrudur? Cevap: Dâvûd soyundan olacak, İsrâiloğullarını esaretten ve sürgünden kurtarıp “vaat edilmiş topraklara” kavuşturacaktır. (s. 165)
+
+### Şerit 2: Perdeli Hücre: Şiî Mehdi Tasavvurları ve Gaybet
+
+Kitap s. 166-167.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Sünnî ve Şiî rivayetlerin içeriği birbirine çok benzer. Temel ayrılık şudur: mehdiye inanmak temel bir inanç esası mıdır, değil midir? Defne: İnce sütun Sünnîlik: mehdilik halk zihninde yer etmiş ama esas değil. Kalın sütun Şiîlik: mehdi inancı imamet akidesinin bir parçası. | İnce sütun, kalın sütun = temel inanç esası olup olmaması. SINAVDA: ayrılık alametlerin içeriğinde değil, mehdiliğin iman esası olup olmamasındadır. | 166 |
+| 2 | Nuri: Şiî çevrelerde mehdi kavramı ilk kez Hz. Ali'nin oğlu Muhammed b. el-Hanefiyye için kullanıldı; bu fikir en çok Keysâniyye kolunda karşılık buldu. Defne: Ortak nokta: o imamlar ölmedi, belli bir yerde gizlendi ve zamanı gelince mutlaka dönecek. Perdenin ardındaki ışık bu yüzden hiç sönmüyor. | Perde ardındaki kandil = ölmedi, gizlendi, dönecek. SINAVDA: Şiî tasavvurların ortak noktası budur; "on ikinci imam" ya da "kırk yıl kalacak" değildir. | 167 |
+| 3 | Nuri: Mehdilik, Ehl-i Beyt liderlerinin isyanlarında da motivasyon oldu. Zeydîler Nefsü'z-Zekiyye'yi, Fâtımî İsmâilîleri devletin kurucusu Ubeydullah'ı mehdi saydı. Defne: İsmâiliyye kolu ise beklenen kurtarıcının İsmail b. Cafer ya da Muhammed b. İsmail olduğunu söyledi. Üç sancak, üç kol. | Üç sancak = Zeydî, İsmâilî, Fâtımî mehdileri. Ünite 5'teki kervansarayın Zeydî ve İsmâilî kapılarını hatırla. | 167 |
+| 4 | Nuri: İmâmiyye'ye göre mehdi on ikinci imam Muhammed b. Hasan el-Askerî'dir. Babasının hicrî 260'taki ölümünden sonra ortadan kayboldu. Defne: Hicrî 260'tan 318'e küçük gaybet: imamla insanlar arasındaki bağı sırayla dört sefir sürdürdü. Dört mektup dört sefir. | Dört mühürlü mektup = küçük gaybetin dört sefiri. SINAVDA: gaybet-i suğra hicrî 260-318; son sefirin ölümüyle gaybet-i kübra başlar. | 167 |
+| 5 | Nuri: Son sefirin hicrî 318'deki ölümüyle büyük gaybet başladı. Bunalım çağlarında kurtarıcı fikri hep öne çıkar. Defne: Geç dönemde Ahmedîlik ve Bâbîlik-Bahâîlik de bu fikir etrafında doğdu. Kızıl kemer Ahmedîlik, fîruze kemer Bâbîlik-Bahâîlik. | İki kemer = mehdilik temelinde doğan iki geç dönem hareketi. Renkleri ezberle: kızıl Ahmedî, fîruze Bâbî-Bahâî. | 167 |
+
+1. Şiilik ve Sünniliğin mehdi konusundaki temel ayrılık noktası aşağıdakilerden hangisidir? Cevap: Mehdiye inanmanın temel bir inanç esası olup olmadığı meselesi (s. 166)
+2. Şiî Mehdi tasavvurlarındaki ortak nokta aşağıdakilerden hangisidir? Cevap: Mehdi olarak kabul edilen imamlar ölmemiştir, belirli bir yerde gizlenmiş ve zamanı gelince mutlaka dönecektir. (s. 167)
+
+### Şerit 3: Kızıl Kanat: Ahmedîliğin Sosyo-Kültürel Arka Planı
+
+Kitap s. 168.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Ahmedîliği Mirza Gulam Ahmed Kadiyânî, on dokuzuncu yüzyılın sonlarına doğru Hindistan'da Pencap-Kâdiyân'da kurdu. Defne: Mirzaîlik ve Kâdiyânîlik diye de anılıyor. Kendileri Ahmediyye adını kullanıyor, İslâm dünyasında ise genellikle Kâdiyâniyye deniyor. | Kızıl basma = Hint alt kıtası, Ahmedîlik. SINAVDA: Pencap-Kâdiyân'da kurulan, Mirzaîlik ve Kâdiyânîlik denen hareket Ahmedîliktir; Bâbîlik değil. | 168 |
+| 2 | Nuri: Hindistan birçok etnik unsurun ve dinin bir arada yaşadığı, çok kültürlü bir bölgeydi. İslâm buraya sufiler aracılığıyla taşındı. Defne: Mistik bir din anlayışı taşıyan Hinduizm ile yakınlaşma oldu; bazı sufiler Hind mistiklerinden etkilenip aşırı inzivacı bir anlayışa kaydı. | Rengârenk tezgâh = çoğulculuk ve Hint mistisizmi. SINAVDA: "İran'dan Hindistan'a büyük göçler" Ahmedîliğin arka planında sayılmaz. | 168 |
+| 3 | Nuri: On altıncı yüzyılda Ekber Şah, Hinduizm ile İslâm'ı içine alan eklektik bir din olarak Dîn-i İlahî'yi kurmaya çalıştı. Bölgede ıslah talepleri arttı. Defne: Süpürge ıslah: İmam Rabbanî diye bilinen Ahmed Serhendî buna karşı çıkan ilk isim oldu; bir asır sonra Şah Veliyyullah Dihlevî çabayı sistemleştirdi. | Karışık kazan = Ekber Şah'ın Dîn-i İlahî'si. Süpürge = İmam Rabbanî ve Şah Veliyyullah'ın ıslahı. | 168 |
+| 4 | Nuri: Osmanlı Batılı devletler karşısında gücünü yitirince İslâm toprakları sömürgeleştirilmek istendi. Hindistan'da İngiliz hâkimiyeti kuruldu. Defne: İngilizler milliyetçi fikirleri de taşıdı, misyonerlik faaliyetleri gerilimi tırmandırdı. Yani Osmanlı ile güçlü bir ittifak değil, sömürge baskısı var. | Limandaki yabancı gemiler = İngiliz sömürgesi ve misyonerlik. SINAVDA: "Osmanlı'nın İngiltere ile güçlü ittifakı" zemin hazırlayan koşullardan değildir. | 168 |
+| 5 | Nuri: İngiliz sömürüsüne karşı 1857'de Müslümanların başlattığı Sipahi Ayaklanması başarısızlıkla sonuçlandı; ardından ağır bir sindirme politikası geldi. Defne: Bu kaos, beklenen kurtarıcı düşüncesini Müslümanların gündemine taşıdı. Kırık kılıçtan sonra herkes ufka bakmaya başlamış. | Kırık kılıç = 1857 Sipahi Ayaklanması'nın başarısızlığı. Ufka bakan kalabalık = kurtarıcı beklentisi. | 168 |
+
+1. Aşağıdakilerden hangisi Ahmedîliğin sosyo-kültürel arka planıyla ilgili tarihsel gerçeklerden biri değildir? Cevap: İran’dan Hindistan’a doğru büyük göçlerin olması (s. 168)
+2. Aşağıdakilerden hangisi Ahmedîliğin doğuşuna zemin hazırlayan sosyo-kültürel koşullardan biri değildir? Cevap: Osmanlı İmparatorluğu’nun İngiltere ile kurduğu güçlü siyasî ittifak (s. 168)
+
+### Şerit 4: Kızıl Oda: Ahmedîliğin Gelişimi, Kolları ve Görüşleri
+
+Kitap s. 169-171.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Gulam Ahmed önce İslâm'ı savunan yazılarla tanındı. 1880'de Berâhin-i Ahmedîyye adlı geniş eserinin ilk iki cildini yayımladı. Defne: Sonraki ciltlerde müceddidlik imaları arttı. 1885'te kendisinin hicrî on dokuzuncu yüzyılın müceddidi olduğunu açıkça ilan etti. | Üst üste ciltler = Berâhin-i Ahmedîyye (1880). SINAVDA: Berâhin Ahmedî eseridir, Bahâî kutsal kitabı değildir. | 169 |
+| 2 | Nuri: 1888'de taraftarlarından biat aldı; biat şartlarını on madde halinde düzenledi. Sonuncusu her konuda kendisine kayıtsız şartsız itaatti. Defne: Mehdilik için de Hz. İsa'nın çarmıhta ölmediğini, mağarada iyileşip Keşmir'e geldiğini ve orada vefat ettiğini savundu. Karlı dağlar Keşmir. | On çakıl = 1888 biatının on şartı. Karlı dağlar = Keşmir: Gulam Ahmed'e göre Hz. İsa orada vefat etti. | 169 |
+| 3 | Nuri: Ona göre Müslümanların beklediği mehdi ile Hıristiyanların beklediği mesih aynı kişidir ve o kişi kendisidir. 1902'de nebî ve resûl olduğunu da iddia etti. Defne: Zıllî, yani gölge nebî; yeni şeriat getirmediğini söylüyor. 1904'te Hinduların beklediği Krişna olduğunu ileri sürdü, 1908'de aniden öldü. | Duvardaki gölge = zıllî nebî (1902). Basamaklar: müceddid, mehdi-mesih, nebî, Krişna. SINAVDA: Krişnacılık ayrı bir mezhep şıkkı değildir. | 170 |
+| 4 | Nuri: Hakim Nureddin'in 1914'teki ölümüyle hareket ikiye ayrıldı. Ayrılığın özü, Gulam Ahmed'in nebî olduğunu kabul etmeyenlerin tekfir edilip edilemeyeceğiydi. Defne: Kadiyan kolu onu nebî sayar, inanmayanı kâfir görür. Lahor kolu nebîliği reddeder: Gulam Ahmed yalnızca bir müceddid ve velidir. | Yol ayrımı = Lahor ve Kadiyan. SINAVDA: ayrılığın temel sebebi nebîlik iddiasıdır; müceddidlik, cihad ya da iman tanımı değildir. | 170-171 |
+| 5 | Nuri: Ahmedîlere göre silahla cihad devri geçmiştir; İslâm'ın yayılması için cihad kalem ve dua ile yapılmalıdır. İbadet ve muamelatta tamamen Hanefîdirler. Defne: İmanları da Sünnî mezheplere paralel. Pakistan Parlamentosu ise 1974'te Ahmedîliği İslâm dışı azınlık kabul etti; taraftarı iki ile on milyon arası. | Duvardaki kılıç, masadaki kalem = kalemle ve duayla cihad. SINAVDA: İslâm dışı azınlık kararı Pakistan'dır; ibadette Hanefî, Caferî değil. | 171 |
+
+1. Ahmedîlerin Lahor ve Kadıyân şeklinde ikiye ayrılmasının temel sebebi aşağıdakilerden hangisidir? Cevap: Gulam Ahmed'in Nebîlik iddiası hakkındaki görüşleri (s. 170-171)
+2. Yasal olarak Ahmediyye mensuplarının “İslam dışı azınlık” olarak kabul edildiği ülke aşağıdakilerden hangisidir? Cevap: Pakistan (s. 171)
+
+### Şerit 5: Fîruze Kanat: Şeyhîlik ve Bâbîliğin Doğuşu
+
+Kitap s. 171-173.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Bâbîlik-Bahâîlik de on dokuzuncu yüzyılda kurtarıcı beklentisinin yüksek sesle dile getirildiği bir kaos ortamında doğdu. Ama Hint alt kıtasında değil, İran'da. Defne: Ahmedîlik Sünnî eksende, bu hareket Şiî İslâm anlayışı merkezinde gelişti. Kurucusu Şirazlı Mirza Ali Muhammed. | Fîruze çini = İran ve Şiî eksen. SINAVDA: Bâbîlik Hint alt kıtasında doğmamıştır; o Ahmedîliktir. | 171-172 |
+| 2 | Nuri: Hareketin arka planında İmâmiyye Şîası'nın tasavvufî bir yorumu olan Şeyhîlik tarikatı yatar. Kurucusu Şeyh Ahmed el-Ahsaî'dir. Defne: Büyük gaybette on ikinci imamın nuruna açılan bir kapı gibi, kâmil bir Şiî mutlaka bulunmalı. Aralık kapı bu kâmil Şiî. | Aralık kapı ve post = Şeyhîlik, kâmil Şiî. SINAVDA: "Bâbîliğin tasavvufî yönü yoktur" yanlıştır; kökünde tasavvufî Şeyhîlik var. | 171-172 |
+| 3 | Nuri: Ahsaî'nin 1825'te ölümü üzerine yerine Kazım Reştî geçti. Mehdinin ortaya çıkışının yaklaştığını, kendisi ölmeden çıkmayacağını söyledi. Defne: Reştî halife tayin etmeden ölünce müritleri onun vasiyetine uyup beklenen imamı aramaya koyuldu. Boş post Reştî'nin, fenerler arayış. | Boş post ve fenerli yolcular = Kazım Reştî'nin ölümü, mehdi arayışı. SINAVDA: kesin bekleyiş Reştî'nin ölümüyle başladı; Ahsaî'nin doğumu değil. | 172 |
+| 4 | Nuri: Mirza Ali Muhammed 1844'te Şiraz'da kendisinin mehdiye açılan kapı, yani bâb olduğunu ilan etti. Sonra mehdi, sonra da peygamber olduğunu ileri sürdü. Defne: Bâb, mehdi, peygamber: üç basamak. El-Beyan adlı eserini bu iddianın kutsal kitabı saydı ve İslâm şeriatının kaldırıldığını iddia etti. | Üç basamaklı kapı = bâb, mehdi, peygamber (1844 Şiraz). SINAVDA: el-Beyan Bâb'ın, el-Akdes Bahâullah'ın eseridir. | 173 |
+| 5 | Nuri: 1850'de Tebriz'de âlimlerle yaptığı münazaradan sonra hakkında küfür fetvası verildi ve aynı yıl kurşuna dizildi. 1852'de taraftarları Şah'a suikast girişiminde bulundu. Defne: Subh-i Ezel Mirza Yahya ile kardeşi Mirza Hüseyin Ali önce Bağdat'a, sonra İstanbul'a, ardından Edirne'ye sürgün edildi. Üç şehir, üç durak. | Üç şehirli kervan yolu = Bağdat, İstanbul, Edirne sürgünü. Bâbîliğin Bahâîliğe dönüştüğü dönem budur. | 173 |
+
+1. Mehdilik inancı temelinde oluşan geç dönem mezheplerinden Bâbîlik hakkında aşağıdakilerden hangisi yanlıştır? Cevap: Hint alt kıtasında teşekkül etmiş bir harekettir. (s. 171-172)
+2. Bâbîlikle ilgili aşağıdaki ifadelerden hangisi yanlıştır? Cevap: Hareketin tasavvufî bir yönü yoktur. (s. 171-172)
+
+### Şerit 6: Gül Bahçesi: Bahâîliğin Kuruluşu, İnancı ve İbadetleri
+
+Kitap s. 174-176.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Mirza Hüseyin Ali 1863'te Bağ-ı Rıdvan'da, Bâb'ın "Allah'ın ortaya çıkaracağı zat" diye haber verdiği kişinin kendisi olduğunu söyledi. Bahâullah unvanı buradan. Defne: Kardeşi Mirza Yahya karşı çıkıp Bâbîliği sürdürdü. Sonra Yahya Kıbrıs'a, Hüseyin Ali Akka'ya sürgün edildi. | Gül bahçesi = 1863 Bağ-ı Rıdvan, Bahâîliğin kuruluşu. Kıbrıs Ezel'in, Akka Bahâullah'ın sürgün yeri. | 174 |
+| 2 | Nuri: Bahâullah'tan sonra oğlu Abbas Efendi Abdülbahâ unvanıyla başa geçti; merkez Hayfa oldu. 1921'den sonra Şevki Efendi hareketi yönetti. Defne: Şevki Efendi 1957'de ölünce idare Umûmî Adalet Evi'ne geçti; dünya Bahâîleri dokuz kişilik üst idareyi seçiyor. Taraftar dört milyon civarında. | Dokuz boş sandalye = Umûmî Adalet Evi'nin dokuz kişilik idaresi, Hayfa. Sıra: Bahâullah, Abdülbahâ, Şevki Efendi. | 174 |
+| 3 | Nuri: Bâb'a göre her harfin ve sayının ayrı bir değeri vardır; on dokuz sayısı Bâbîlik ve Bahâîlikte kutsaldır. Defne: Bir yıl on dokuz ay, bir ay on dokuz gün. Her on dokuz günde bir on dokuz yoldaşa ikram ediliyor. Boncuk grupları on dokuzar. | On dokuzluk boncuk grupları = kutsal sayı 19: on dokuz ay, on dokuz gün. | 175 |
+| 4 | Nuri: Bahâullah'ın el-İkan ve el-Akdes adlı eserleri, vahiy ürünü olduğu iddiasıyla kutsal kitap sayılır. Kelimât-ı Meknûne de kutsal kabul edilenlerdendir. Defne: Onlara göre Tanrı ezeli olarak yaratıcıdır; kıyamet kopmaz. Cennet ve cehennem birer semboldür; yeni peygamber de bin yıl sonra gelebilir. | Ayrılmış iki kitap = el-İkan ve el-Akdes. SINAVDA: Bahâî kutsal kitabı el-Akdes'tir; Berâhin Ahmedî eseri, Meşriku'l-Envâr mabettir. | 175 |
+| 5 | Nuri: Namaz, kişinin tek başına sabah, öğle ve akşam günde üç kez Allah'ı anmasıdır; kıble Bahâullah'ın kabrinin bulunduğu Akka'dır. Defne: Oruç on dokuzuncu ay olan a'lâ ayında on dokuz gün, aslında bir perhiz. Zekât malın beşte biri, cihad yasak. Ana mabet dokuz cepheli Meşriku'l-Envar. | Dokuz cepheli köşk = Meşriku'l-Envar. Üç ışık = günde üç namaz, kıble Akka. SINAVDA: Bahâîlikte cihad yasaktır; Ahmedîlikte kalemle yapılır. | 176 |
+
+1. Aşağıdakilerden hangisi Bahâîlerin kutsal kitaplarından biridir? Cevap: El-Akdes (s. 175)
+2. Aşağıdakilerden hangisinde Bahâîliğin doğuşunu hazırlayan dini yapılar birlikte ve doğru olarak verilmiştir? Cevap: Şeyhiyye tarikatı ve Bâbîlik (s. 171-174)
 
 ## Ünite 10: Çağdaş İslâmî Akımlar: Üç Yollu Köprü (İhya Hareketleri, Günümüz Akımları, Gelenekselcilik)
 

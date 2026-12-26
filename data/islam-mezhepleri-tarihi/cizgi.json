@@ -2326,7 +2326,7 @@
        "balon": [
         {
          "kim": "Nuri",
-         "metin": "Nusayrîliği 9. yüzyılda Muhammed b. Nusayr en-Nemirî kurdu; öldüğü yıl 270/883. Fırkaya bazen Nemîriyye de denir."
+         "metin": "Nusayrîliği 9. yüzyılda Muhammed b. Nusayr en-Nemirî kurdu; hicrî 270, miladi 883 yılında öldü. Fırkaya bazen Nemîriyye de denir."
         },
         {
          "kim": "Defne",
@@ -2967,7 +2967,7 @@
        "balon": [
         {
          "kim": "Nuri",
-         "metin": "Merkezdeki isim Şeyh Adî b. Müsâfir: Lâleş'te zaviye kurdu, 555/1160'ta öldü. Eserlerinde Ehl-i Sünnet inancını savunur."
+         "metin": "Merkezdeki isim Şeyh Adî b. Müsâfir: Lâleş'te zaviye kurdu, hicrî 555, miladi 1160 yılında öldü. Eserlerinde Ehl-i Sünnet inancını savunur."
         },
         {
          "kim": "Defne",
@@ -3960,6 +3960,931 @@
       ],
       "kaynak": "Chatterbox açık kaynak TTS, API'siz"
      }
+    }
+   ]
+  },
+  {
+   "unite": 9,
+   "baslik": "Mehdilik ve Geç Dönem Mezhepler: Bekleyiş Hanı (Ahmedîlik, Bâbîlik-Bahâîlik)",
+   "sayfalar": "164-177",
+   "hafizaEvi": "Bekleyiş Hanı: bozkırda bir yol ayrımındaki taş kemerli Osmanlı hanı; herkes ufuktan gelecek kurtarıcıyı bekler. Avlu mehdilik kavramıdır: kapıdaki yolcular (mehdi = hidayete erdirilmiş), taç ve anahtar (Yahudi mesihi: Dâvûd soyu, vaat edilmiş topraklar), kum saati (Hıristiyanlık: İsa'nın ikinci gelişi, milenyum), yedi fener (Sünnî mehdi Muhammed b. Abdullah, Mekke, yedi yıl; temel inanç esası değil), uzaktaki beyaz minare (Hz. İsa'nın inişi, Deccal). Avlunun köşesindeki perdeli hücre Şiî tasavvurdur: ince ve kalın sütun (iman esası olup olmaması), perde ardındaki kandil (ölmedi, gizlendi, dönecek; Muhammed b. el-Hanefiyye, Keysâniyye), üç sancak (Zeydî, İsmâilî, Fâtımî mehdileri), dört mühürlü mektup (küçük gaybetin dört sefiri, hicrî 260-318). Avludan iki kanat açılır. Kızıl basma perdeli kanat Ahmedîliktir: Pencap-Kâdiyân, çok renkli çarşı (Hint çoğulculuğu), karışık kazan ve süpürge (Ekber Şah, İmam Rabbanî), limandaki yabancı gemiler (İngiliz sömürgesi), kırık kılıç (1857 Sipahi Ayaklanması); içerde ciltler (Berâhin, 1880), on çakıl (1888 biatı), duvardaki gölge (zıllî nebî), yol ayrımı (Lahor ve Kadiyan) ve duvardaki kılıçla masadaki kalem (kalemle cihad, Hanefî fıkıh, Pakistan 1974). Fîruze çinili kanat Bâbîlik-Bahâîliktir: İran eyvanı (Şiî eksen), aralık kapı ve post (Şeyhîlik, kâmil Şiî), fenerli yolcular (Kazım Reştî'nin ölümü), üç basamaklı kapı (bâb, mehdi, peygamber; 1844 Şiraz), üç şehirli kervan yolu (Bağdat, İstanbul, Edirne); arka bahçede gül bahçesi (1863 Bağ-ı Rıdvan), dokuz sandalye (Umûmî Adalet Evi, Hayfa), on dokuzluk boncuklar (kutsal 19), iki kitap (el-İkan, el-Akdes) ve dokuz cepheli köşk (Meşriku'l-Envar). Perdeli hücre Ünite 5'teki Üç Kapılı Kervansaray'ın Zeydî ve İsmâilî kapılarını hatırlatır.",
+   "kural": {
+    "metin": "Bu handa iki renk, mehdilik fikrinden doğan iki geç dönem hareketini ayırır. Kızıl basma Ahmedîliktir: Hint alt kıtasında, Sünnî eksende doğdu; fıkıhta Hanefîdir, kurucusu Mirza Gulam Ahmed'dir; Kadiyan ve Lahor diye ikiye ayrılır, cihadı kalem ve duayla yapar. Fîruze çini Bâbîlik-Bahâîliktir: 19. yüzyıl İran'ında, Şiî eksende ve Şeyhîlik zemininde doğdu; Bâb Mirza Ali Muhammed ile başlayıp Bahâullah ile bağımsız bir dine dönüştü; 19 sayısı kutsaldır, cihad yasaktır. Avlu ikisinin ortak zeminidir: bunalım çağında beklenen kurtarıcı.",
+    "a": {
+     "etiket": "Kızıl Basma · Ahmedîlik",
+     "anlam": "Hint alt kıtası; Sünnî eksen ve Hanefî fıkıh; Mirza Gulam Ahmed; Kadiyan ve Lahor kolları; kalem ve dua ile cihad"
+    },
+    "b": {
+     "etiket": "Fîruze Çini · Bâbîlik-Bahâîlik",
+     "anlam": "19. yüzyıl İran; Şiî eksen ve Şeyhîlik; Mirza Ali Muhammed ve Bahâullah; kutsal 19; el-Akdes; cihad yasak"
+    },
+    "sayfa": "167-176"
+   },
+   "tuzaklar": [
+    {
+     "kelime": "Temel İnanç Esası",
+     "soru": "Sünnî görüşte mehdiye inanmak temel bir inanç esası mıdır?",
+     "cevap": "Hayır. Sünnîlikte mehdilik halk zihninde yer etmiş ama temel inanç esası sayılmaz; Şiîlikte ise imametin parçası olarak temel esastır. İki görüşün temel ayrılığı budur.",
+     "serit": 2,
+     "panel": 1,
+     "sayfa": "166",
+     "sinav": "2024-2025, 2025-2026 güz finalleri"
+    },
+    {
+     "kelime": "İran Göçleri",
+     "soru": "İran'dan Hindistan'a büyük göçler Ahmedîliğin sosyo-kültürel arka planında sayılır mı?",
+     "cevap": "Hayır. Arka plan: çok din ve etnik unsurlu Hindistan, Hint mistisizmi, Ekber Şah'ın Dîn-i İlahî çabası ve 1857 Sipahi Ayaklanması'nın başarısızlığı.",
+     "serit": 3,
+     "panel": 2,
+     "sayfa": "168",
+     "sinav": "2025-2026 yaz okulu"
+    },
+    {
+     "kelime": "Osmanlı-İngiltere İttifakı",
+     "soru": "Osmanlı'nın İngiltere ile kurduğu güçlü ittifak Ahmedîliğe zemin hazırladı mı?",
+     "cevap": "Hayır. Kitap, tersine Osmanlı'nın Batılı devletler karşısında güç yitirmesini ve Müslümanların İngiliz sömürgesi altında baskı yaşamasını anlatır.",
+     "serit": 3,
+     "panel": 4,
+     "sayfa": "168",
+     "sinav": "2025-2026 güz finali"
+    },
+    {
+     "kelime": "Müceddidlik",
+     "soru": "Ahmedîliğin Lahor ve Kadiyan diye ayrılmasının sebebi müceddidlik tartışması mıdır?",
+     "cevap": "Hayır. Sebep Gulam Ahmed'in nebîlik iddiasıdır: Kadiyan kolu onu nebî sayar ve inanmayanı kâfir görür; Lahor kolu onu yalnızca müceddid ve veli sayar.",
+     "serit": 4,
+     "panel": 4,
+     "sayfa": "170-171",
+     "sinav": "2024-2025 güz finali"
+    },
+    {
+     "kelime": "Hint Alt Kıtası",
+     "soru": "Bâbîlik Hint alt kıtasında teşekkül etmiş bir hareket midir?",
+     "cevap": "Hayır. Bâbîlik 19. yüzyıl İran'ında, Şiî İslâm anlayışı merkezinde gelişti; kurucusu Şirazlı Mirza Ali Muhammed'dir. Hint alt kıtası Ahmedîliğin doğduğu yerdir.",
+     "serit": 5,
+     "panel": 1,
+     "sayfa": "171-172",
+     "sinav": "2021-2022, 2022-2023 güz finalleri"
+    },
+    {
+     "kelime": "Tasavvufî Yön",
+     "soru": "Bâbîlik hareketinin tasavvufî bir yönü yok mudur?",
+     "cevap": "Vardır. Arka planında İmâmiyye Şîası'nın tasavvufî bir yorumu olan Şeyhîlik tarikatı yatar (Şeyh Ahmed el-Ahsaî, Kazım Reştî).",
+     "serit": 5,
+     "panel": 2,
+     "sayfa": "171-172",
+     "sinav": "2021-2022, 2022-2023 yaz okulları"
+    }
+   ],
+   "ozet": {
+    "baslik": "Bekleyiş Hanı Tek Bakışta",
+    "sutunlar": [
+     "Konu",
+     "Ahmedîlik · Kızıl Kanat",
+     "Bâbîlik-Bahâîlik · Fîruze Kanat"
+    ],
+    "satirlar": [
+     [
+      "Doğduğu Yer",
+      "Hint alt kıtası; Pencap-Kâdiyân",
+      "19. yüzyıl İran; Şiraz"
+     ],
+     [
+      "Mezhep Zemini",
+      "Sünnî eksen; Hanefî fıkıh",
+      "Şiî eksen; Şeyhîlik"
+     ],
+     [
+      "Kurucu ve Halef",
+      "Mirza Gulam Ahmed; Hakim Nureddin",
+      "Mirza Ali Muhammed; Bahâullah"
+     ],
+     [
+      "İddia Basamakları",
+      "Müceddid; zıllî nebî; Krişna",
+      "Bâb-mehdi-peygamber zinciri"
+     ],
+     [
+      "Kutsal Eser",
+      "Berâhin-i Ahmedîyye",
+      "el-Beyan; el-İkan; el-Akdes"
+     ],
+     [
+      "Bölünme",
+      "Kadiyan kolu; Lahor kolu",
+      "Subh-i Ezel; Mirza Hüseyin Ali"
+     ],
+     [
+      "Cihad",
+      "Kalem ve dua ile",
+      "Cihad yasak"
+     ],
+     [
+      "Bugün",
+      "İslâm dışı azınlık; Pakistan",
+      "Hayfa; Umûmî Adalet Evi"
+     ],
+     [
+      "Sınav Tuzağı",
+      "İran göçü yok",
+      "Tasavvufî kökü var"
+     ]
+    ],
+    "a": 1,
+    "b": 2,
+    "sayfa": "167-176"
+   },
+   "seritler": [
+    {
+     "id": 1,
+     "baslik": "Avlu: Mehdi Kavramı ve Dinlerde Beklenen Kurtarıcı",
+     "sayfalar": "165-166",
+     "paneller": [
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u9-s1-p1.webp",
+       "sahne": "Akşamüstü bozkırda bir yol ayrımında, taş kemerli büyük bir Osmanlı hanı; kapı önünde yük denkleri üzerinde oturup ufku seyreden yolcular; Defne handaki kalabalığı şaşkın izliyor, Nuri Hoca pirinç anahtar destesiyle kapıyı gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Burası Bekleyiş Hanı. Herkes ufuktan gelecek birini bekliyor. Mehdi sözlükte hidayete erdirilmiş, kendisine doğru yol gösterilmiş kimse demektir."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Ahir zamanda beklenen kurtarıcı. Kitap, bu fikrin hemen hemen bütün dinlerde ve kültürlerde ortak bir ümit ideali olduğunu söylüyor."
+        }
+       ],
+       "kanca": "Handa bekleyen yolcular = beklenen kurtarıcı. SINAVDA: mehdi \"hidayete erdirilmiş kimse\"dir; hükümdar, mabet kurucu, zulme mani olan çeldiricidir.",
+       "sayfa": "165",
+       "cikmis": [
+        {
+         "konu": "Mehdi teriminin sözlük anlamı: hidayete erdirilmiş kimse",
+         "sinav": "2024-2025 güz finali, 2023-2024, 2024-2025 yaz okulları",
+         "sayfa": "165"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u9-s1-p2.webp",
+       "sahne": "Han avlusunun ilk kemeri altında kadife bir yastık üzerinde altın, sade bir taç ve yanında eski, büyük bir demir anahtar; Defne tacı inceliyor, Nuri Hoca anahtarı uzaktaki bir yola doğru tutuyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Yahudilikte beklenen kurtarıcının adı mesihtir. Dâvûd soyundan bir kral olarak gelecek, İsrâiloğulları'nı esaretten ve sürgünden kurtaracaktır."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Onları vaat edilmiş topraklara kavuşturup kutsal mabedi yeniden inşa edecek. Taç Dâvûd soyu, anahtar vaat edilmiş topraklar."
+        }
+       ],
+       "kanca": "Taç ve anahtar = Yahudi mesihi: Dâvûd soyundan, tamamen yeni bir insan. SINAVDA: \"İsa yeniden inecek\" Hıristiyan, \"Muhammed b. Abdullah\" Sünnî görüştür.",
+       "sayfa": "165",
+       "cikmis": [
+        {
+         "konu": "Yahudilikte mesih: Dâvûd soyundan, vaat edilmiş topraklar",
+         "sinav": "2025-2026 güz finali",
+         "sayfa": "165"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u9-s1-p3.webp",
+       "sahne": "Avlunun ikinci kemerinde ahşap bir sehpa üzerinde kocaman, kum dolu pirinç bir kum saati; Defne kum saatini ters çevirmeye uzanıyor, Nuri Hoca parmağıyla bin yılı anlatan bir halka çiziyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Hıristiyanlıkta mesih başka biri değil, Hz. İsa'nın kendisidir. Ölmediğine, Tanrı katına yükseldiğine ve kıyametten önce ikinci kez geleceğine inanırlar."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Bazıları onun ardından bin yıllık bir krallık kurulacağına inanıyor. Bu bin yıla milenyum deniyor; kum saati bu yüzden burada."
+        }
+       ],
+       "kanca": "Büyük kum saati = milenyum, ikinci geliş. SINAVDA: Hıristiyanlıkta mesih yeni bir şahıs değil, Hz. İsa'nın kendisidir.",
+       "sayfa": "166"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u9-s1-p4.webp",
+       "sahne": "Avlunun revakları boyunca dizilmiş yedi bakır fener, hepsi yanıyor; revakın sonunda boş bir minder; Defne fenerleri sayıyor, Nuri Hoca defterine bakarak anlatıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Sünnî kaynaklarda mehdi ile mesih iki ayrı kişidir. Mehdi, Hz. Peygamber neslinden adı Muhammed b. Abdullah olacak biridir; mesih ise Hz. İsa'dır."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Mekke'de mehdiliğini ilan edecek, yedi yıl adaletle idare edecek. Yedi fener yedi yıl. Ama Sünnîlikte mehdilik temel bir inanç esası sayılmıyor."
+        }
+       ],
+       "kanca": "Yedi fener = Sünnî mehdinin yedi yılı. SINAVDA: Sünnî görüşte mehdi ve mesih iki ayrı şahıstır; mehdilik temel inanç esası değildir.",
+       "sayfa": "166"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u9-s1-p5.webp",
+       "sahne": "Şafak vakti handan uzakta, yüksek bir kubbeli caminin doğu yanında yükselen bembeyaz ince bir minare; Defne ile Nuri Hoca hanın damından minareye bakıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Rivayetlere göre mehdinin idaresinin sonunda Hz. İsa, Şam Emevî Camii'nin doğu tarafındaki beyaz minareye inecek ve Deccal'i öldürecektir."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Mehdinin arkasında namaza duracak, yeryüzünde kırk sene kadar kalıp vefat edecek. Bu rivayetlerin çoğu da zayıf kabul ediliyor."
+        }
+       ],
+       "kanca": "Beyaz minare = Hz. İsa'nın inişi ve Deccal. SINAVDA: beyaz minareye inmek Şiî mehdi tasavvurunun ortak noktası değildir; Sünnî rivayettir.",
+       "sayfa": "166"
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Mehdi teriminin sözlük anlamı aşağıdakilerden hangisidir?",
+       "secenekler": [
+        "Hidayete erdirilmiş kimse",
+        "Kutsal mabedi inşa eden kimse",
+        "İdareci, hükümdar kimse",
+        "Zulme mani olan kimse",
+        "Sezgi yeteneğine sahip kimse"
+       ],
+       "cevap": 0,
+       "sayfa": "165",
+       "cikmis": "2024-2025 güz finali, 2023-2024, 2024-2025 yaz okulları"
+      },
+      {
+       "soru": "Yahudilikteki “mesih” inancı ile ilgili aşağıdakilerden hangisi doğrudur?",
+       "secenekler": [
+        "Peygamber neslinden Muhammed b. Abdullah mesih olarak gelecektir.",
+        "İsa kıyametten önce yeniden yeryüzüne inecek ve insanlığı kurtaracaktır.",
+        "Dâvûd soyundan olacak, İsrâiloğullarını esaretten ve sürgünden kurtarıp “vaat edilmiş topraklara” kavuşturacaktır.",
+        "Tanrı insan suretinde dünyaya gelecektir.",
+        "On ikinci imam tekrar yeryüzüne dönerek adaleti tesis edecektir."
+       ],
+       "cevap": 2,
+       "sayfa": "165",
+       "cikmis": "2025-2026 güz finali"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "baslik": "Perdeli Hücre: Şiî Mehdi Tasavvurları ve Gaybet",
+     "sayfalar": "166-167",
+     "paneller": [
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u9-s2-p1.webp",
+       "sahne": "Han avlusunun köşesinde iki taş sütun: soldaki ince ve süslemesiz, sağdaki kalın ve kemeri taşıyan; Defne iki sütunu karşılaştırıyor, Nuri Hoca kalın sütuna elini koymuş.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Sünnî ve Şiî rivayetlerin içeriği birbirine çok benzer. Temel ayrılık şudur: mehdiye inanmak temel bir inanç esası mıdır, değil midir?"
+        },
+        {
+         "kim": "Defne",
+         "metin": "İnce sütun Sünnîlik: mehdilik halk zihninde yer etmiş ama esas değil. Kalın sütun Şiîlik: mehdi inancı imamet akidesinin bir parçası."
+        }
+       ],
+       "kanca": "İnce sütun, kalın sütun = temel inanç esası olup olmaması. SINAVDA: ayrılık alametlerin içeriğinde değil, mehdiliğin iman esası olup olmamasındadır.",
+       "sayfa": "166",
+       "cikmis": [
+        {
+         "konu": "Şiilik ile Sünniliğin mehdi konusundaki temel ayrılığı",
+         "sinav": "2024-2025, 2025-2026 güz finalleri",
+         "sayfa": "166"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u9-s2-p2.webp",
+       "sahne": "Avlunun gölgeli bir köşesinde kalın kadife perdeyle örtülmüş bir hücre; perdenin ardından sızan sıcak kandil ışığı; Defne perdeyi aralamak istiyor, Nuri Hoca nazikçe elini kaldırıp onu durduruyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Şiî çevrelerde mehdi kavramı ilk kez Hz. Ali'nin oğlu Muhammed b. el-Hanefiyye için kullanıldı; bu fikir en çok Keysâniyye kolunda karşılık buldu."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Ortak nokta: o imamlar ölmedi, belli bir yerde gizlendi ve zamanı gelince mutlaka dönecek. Perdenin ardındaki ışık bu yüzden hiç sönmüyor."
+        }
+       ],
+       "kanca": "Perde ardındaki kandil = ölmedi, gizlendi, dönecek. SINAVDA: Şiî tasavvurların ortak noktası budur; \"on ikinci imam\" ya da \"kırk yıl kalacak\" değildir.",
+       "sayfa": "167",
+       "cikmis": [
+        {
+         "konu": "Şiî mehdi tasavvurlarının ortak noktası: ölmedi, gizlendi, dönecek",
+         "sinav": "2022-2023, 2023-2024 güz finalleri",
+         "sayfa": "167"
+        },
+        {
+         "konu": "Şîa'da gaybet fikrini savunan ilk fırka: Keysâniyye",
+         "sinav": "2020-2021 yaz okulu",
+         "sayfa": "167"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u9-s2-p3.webp",
+       "sahne": "Hücrenin önündeki duvarda üç ayrı renkte, desensiz ipek sancak asılı: biri yeşil, biri beyaz, biri koyu mor; Defne sancakları sırayla gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Mehdilik, Ehl-i Beyt liderlerinin isyanlarında da motivasyon oldu. Zeydîler Nefsü'z-Zekiyye'yi, Fâtımî İsmâilîleri devletin kurucusu Ubeydullah'ı mehdi saydı."
+        },
+        {
+         "kim": "Defne",
+         "metin": "İsmâiliyye kolu ise beklenen kurtarıcının İsmail b. Cafer ya da Muhammed b. İsmail olduğunu söyledi. Üç sancak, üç kol."
+        }
+       ],
+       "kanca": "Üç sancak = Zeydî, İsmâilî, Fâtımî mehdileri. Ünite 5'teki kervansarayın Zeydî ve İsmâilî kapılarını hatırla.",
+       "sayfa": "167"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u9-s2-p4.webp",
+       "sahne": "Perdeli hücrenin önünde bakır bir tepsi üzerinde mühürlü dört katlanmış mektup ve yanında sönmüş bir mum; Defne mektupları tek tek sayıyor, Nuri Hoca tepsiyi tutuyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "İmâmiyye'ye göre mehdi on ikinci imam Muhammed b. Hasan el-Askerî'dir. Babasının hicrî 260'taki ölümünden sonra ortadan kayboldu."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Hicrî 260'tan 318'e küçük gaybet: imamla insanlar arasındaki bağı sırayla dört sefir sürdürdü. Dört mektup dört sefir."
+        }
+       ],
+       "kanca": "Dört mühürlü mektup = küçük gaybetin dört sefiri. SINAVDA: gaybet-i suğra hicrî 260-318; son sefirin ölümüyle gaybet-i kübra başlar.",
+       "sayfa": "167"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u9-s2-p5.webp",
+       "sahne": "Sönmüş mumun yanında, avludan iki koridora açılan iki kemer: soldaki kızıl Hint basması perdeli, sağdaki fîruze çinili; Defne iki kemer arasında duruyor, Nuri Hoca iki yönü birden gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Son sefirin hicrî 318'deki ölümüyle büyük gaybet başladı. Bunalım çağlarında kurtarıcı fikri hep öne çıkar."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Geç dönemde Ahmedîlik ve Bâbîlik-Bahâîlik de bu fikir etrafında doğdu. Kızıl kemer Ahmedîlik, fîruze kemer Bâbîlik-Bahâîlik."
+        }
+       ],
+       "kanca": "İki kemer = mehdilik temelinde doğan iki geç dönem hareketi. Renkleri ezberle: kızıl Ahmedî, fîruze Bâbî-Bahâî.",
+       "sayfa": "167"
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Şiilik ve Sünniliğin mehdi konusundaki temel ayrılık noktası aşağıdakilerden hangisidir?",
+       "secenekler": [
+        "Mehdinin gelişinin habercisi konumundaki kimi gelişmelerin içeriği",
+        "Mehdiye inanmanın temel bir inanç esası olup olmadığı meselesi",
+        "Allah’ın inkar edilmesinin mehdinin gelişini bildiren alametler arasında yer alması",
+        "Mehdinin kıyamet öncesinde dünyada gerçekleştireceği faaliyetlere ilişkin bilgiler",
+        "Mehdi konusunda verilen bilgilerin içeriklerin birbirine benzemesi"
+       ],
+       "cevap": 1,
+       "sayfa": "166",
+       "cikmis": "2024-2025, 2025-2026 güz finalleri"
+      },
+      {
+       "soru": "Şiî Mehdi tasavvurlarındaki ortak nokta aşağıdakilerden hangisidir?",
+       "secenekler": [
+        "Mehdi, yeryüzünde kırk sene kadar kalacak, sonra vefat edecektir.",
+        "Mehdi, Şam Emevî Camii’nin doğu tarafındaki beyaz minareye inecek ve Deccal’i öldürecektir.",
+        "Mehdi, Hz. Peygamber neslindendir ve adı Muhammed b. Abdullah olacaktır.",
+        "Mehdi’nin on ikinci imamdır.",
+        "Mehdi olarak kabul edilen imamlar ölmemiştir, belirli bir yerde gizlenmiş ve zamanı gelince mutlaka dönecektir."
+       ],
+       "cevap": 4,
+       "sayfa": "167",
+       "cikmis": "2022-2023, 2023-2024 güz finalleri"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "baslik": "Kızıl Kanat: Ahmedîliğin Sosyo-Kültürel Arka Planı",
+     "sayfalar": "168",
+     "paneller": [
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u9-s3-p1.webp",
+       "sahne": "Kızıl Hint basması perdeli kemerden geçilen uzun bir koridor; duvarlarda desenli kızıl basma kumaşlar ve uzakta Pencap'ı andıran yeşil ovalar görünen bir pencere; Defne kumaşa dokunuyor, Nuri Hoca anlatıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Ahmedîliği Mirza Gulam Ahmed Kadiyânî, on dokuzuncu yüzyılın sonlarına doğru Hindistan'da Pencap-Kâdiyân'da kurdu."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Mirzaîlik ve Kâdiyânîlik diye de anılıyor. Kendileri Ahmediyye adını kullanıyor, İslâm dünyasında ise genellikle Kâdiyâniyye deniyor."
+        }
+       ],
+       "kanca": "Kızıl basma = Hint alt kıtası, Ahmedîlik. SINAVDA: Pencap-Kâdiyân'da kurulan, Mirzaîlik ve Kâdiyânîlik denen hareket Ahmedîliktir; Bâbîlik değil.",
+       "sayfa": "168",
+       "cikmis": [
+        {
+         "konu": "Pencap-Kâdiyân'da kurulan, Mirzaîlik ve Kâdiyânîlik denen hareket: Ahmedîlik",
+         "sinav": "2023-2024 güz finali",
+         "sayfa": "168"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u9-s3-p2.webp",
+       "sahne": "Koridorun bir köşesinde rengârenk bir baharat ve kumaş çarşısı tezgâhı: farklı desende sarıklar, şallar, sandal ağacı kutular; Defne renk renk kumaşlara bakıyor, Nuri Hoca tezgâhı gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Hindistan birçok etnik unsurun ve dinin bir arada yaşadığı, çok kültürlü bir bölgeydi. İslâm buraya sufiler aracılığıyla taşındı."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Mistik bir din anlayışı taşıyan Hinduizm ile yakınlaşma oldu; bazı sufiler Hind mistiklerinden etkilenip aşırı inzivacı bir anlayışa kaydı."
+        }
+       ],
+       "kanca": "Rengârenk tezgâh = çoğulculuk ve Hint mistisizmi. SINAVDA: \"İran'dan Hindistan'a büyük göçler\" Ahmedîliğin arka planında sayılmaz.",
+       "sayfa": "168",
+       "cikmis": [
+        {
+         "konu": "Ahmedîliğin arka planında olmayan: İran'dan Hindistan'a büyük göçler",
+         "sinav": "2025-2026 yaz okulu",
+         "sayfa": "168"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u9-s3-p3.webp",
+       "sahne": "Koridordaki bir odada büyük bir bakır kazanın içine farklı renkte baharatlar dökülüp karıştırılıyor; kazanın yanında eski bir hasır süpürge duvara dayalı; Defne kazana bakıp kaşlarını çatıyor, Nuri Hoca süpürgeyi gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "On altıncı yüzyılda Ekber Şah, Hinduizm ile İslâm'ı içine alan eklektik bir din olarak Dîn-i İlahî'yi kurmaya çalıştı. Bölgede ıslah talepleri arttı."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Süpürge ıslah: İmam Rabbanî diye bilinen Ahmed Serhendî buna karşı çıkan ilk isim oldu; bir asır sonra Şah Veliyyullah Dihlevî çabayı sistemleştirdi."
+        }
+       ],
+       "kanca": "Karışık kazan = Ekber Şah'ın Dîn-i İlahî'si. Süpürge = İmam Rabbanî ve Şah Veliyyullah'ın ıslahı.",
+       "sayfa": "168"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u9-s3-p4.webp",
+       "sahne": "Koridorun penceresinden görünen bir limanda yabancı bayraksız yelkenli gemiler ve rıhtımda yük sandıkları; sandıkların yanında bir matbaa presi; Defne pencereden gemilere bakıyor, Nuri Hoca kollarını kavuşturmuş.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Osmanlı Batılı devletler karşısında gücünü yitirince İslâm toprakları sömürgeleştirilmek istendi. Hindistan'da İngiliz hâkimiyeti kuruldu."
+        },
+        {
+         "kim": "Defne",
+         "metin": "İngilizler milliyetçi fikirleri de taşıdı, misyonerlik faaliyetleri gerilimi tırmandırdı. Yani Osmanlı ile güçlü bir ittifak değil, sömürge baskısı var."
+        }
+       ],
+       "kanca": "Limandaki yabancı gemiler = İngiliz sömürgesi ve misyonerlik. SINAVDA: \"Osmanlı'nın İngiltere ile güçlü ittifakı\" zemin hazırlayan koşullardan değildir.",
+       "sayfa": "168",
+       "cikmis": [
+        {
+         "konu": "Ahmedîliğin doğuşuna zemin hazırlamayan: Osmanlı-İngiltere ittifakı",
+         "sinav": "2025-2026 güz finali",
+         "sayfa": "168"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u9-s3-p5.webp",
+       "sahne": "Koridorun sonunda yerde kırık bir eğri kılıç ve sönmüş bir meşale; arkada tozlu bir pencereden ufka bakan kalabalığın sırtı; Defne kırık kılıcın yanına çömelmiş, Nuri Hoca başını öne eğmiş.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "İngiliz sömürüsüne karşı 1857'de Müslümanların başlattığı Sipahi Ayaklanması başarısızlıkla sonuçlandı; ardından ağır bir sindirme politikası geldi."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Bu kaos, beklenen kurtarıcı düşüncesini Müslümanların gündemine taşıdı. Kırık kılıçtan sonra herkes ufka bakmaya başlamış."
+        }
+       ],
+       "kanca": "Kırık kılıç = 1857 Sipahi Ayaklanması'nın başarısızlığı. Ufka bakan kalabalık = kurtarıcı beklentisi.",
+       "sayfa": "168"
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Aşağıdakilerden hangisi Ahmedîliğin sosyo-kültürel arka planıyla ilgili tarihsel gerçeklerden biri değildir?",
+       "secenekler": [
+        "İran’dan Hindistan’a doğru büyük göçlerin olması",
+        "Ekber Şah’ın dîn-i ilâhî kurma çabası",
+        "Hint mistisizmi",
+        "Sipâhi isyanının başarısızlıkla sonuçlanması",
+        "Hindistan’ın çok farklı din ve etnik unsura sahip olması"
+       ],
+       "cevap": 0,
+       "sayfa": "168",
+       "cikmis": "2025-2026 yaz okulu"
+      },
+      {
+       "soru": "Aşağıdakilerden hangisi Ahmedîliğin doğuşuna zemin hazırlayan sosyo-kültürel koşullardan biri değildir?",
+       "secenekler": [
+        "İslâm ile Hinduizm arasında tarihsel olarak yaşanan mistik etkileşim",
+        "Dinî ıslah hareketlerinin 17. ve 18. yy.da Hindistan’da yaygınlaşması",
+        "Hindistan’da dinî çoğulculuğun ve kültürel çeşitliliğin fazla olması",
+        "Osmanlı İmparatorluğu’nun İngiltere ile kurduğu güçlü siyasî ittifak",
+        "Müslümanların sömürge yönetimi altında siyasi ve ekonomik baskı yaşamaları"
+       ],
+       "cevap": 3,
+       "sayfa": "168",
+       "cikmis": "2025-2026 güz finali"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "baslik": "Kızıl Oda: Ahmedîliğin Gelişimi, Kolları ve Görüşleri",
+     "sayfalar": "169-171",
+     "paneller": [
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u9-s4-p1.webp",
+       "sahne": "Kızıl basma perdeli bir çalışma odası; ahşap bir rahle üzerinde kalın, yazısız deri ciltli kitap ciltleri üst üste ve yanında hokka ile kamış kalem; Defne ciltleri sayıyor, Nuri Hoca birini açmış gibi tutuyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Gulam Ahmed önce İslâm'ı savunan yazılarla tanındı. 1880'de Berâhin-i Ahmedîyye adlı geniş eserinin ilk iki cildini yayımladı."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Sonraki ciltlerde müceddidlik imaları arttı. 1885'te kendisinin hicrî on dokuzuncu yüzyılın müceddidi olduğunu açıkça ilan etti."
+        }
+       ],
+       "kanca": "Üst üste ciltler = Berâhin-i Ahmedîyye (1880). SINAVDA: Berâhin Ahmedî eseridir, Bahâî kutsal kitabı değildir.",
+       "sayfa": "169"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u9-s4-p2.webp",
+       "sahne": "Odadaki alçak bir sehpada düz bir sıra halinde dizilmiş on beyaz çakıl taşı; pencereden karlı Keşmir dağları görünüyor; Defne çakılları parmağıyla sayıyor, Nuri Hoca dağları gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "1888'de taraftarlarından biat aldı; biat şartlarını on madde halinde düzenledi. Sonuncusu her konuda kendisine kayıtsız şartsız itaatti."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Mehdilik için de Hz. İsa'nın çarmıhta ölmediğini, mağarada iyileşip Keşmir'e geldiğini ve orada vefat ettiğini savundu. Karlı dağlar Keşmir."
+        }
+       ],
+       "kanca": "On çakıl = 1888 biatının on şartı. Karlı dağlar = Keşmir: Gulam Ahmed'e göre Hz. İsa orada vefat etti.",
+       "sayfa": "169"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u9-s4-p3.webp",
+       "sahne": "Odanın duvarında, kandilin ışığıyla büyüyen koyu bir insan gölgesi; gölgenin sahibi görünmüyor, yalnızca kandil ve boş bir sandalye var; Defne gölgeye şaşkınlıkla bakıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Ona göre Müslümanların beklediği mehdi ile Hıristiyanların beklediği mesih aynı kişidir ve o kişi kendisidir. 1902'de nebî ve resûl olduğunu da iddia etti."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Zıllî, yani gölge nebî; yeni şeriat getirmediğini söylüyor. 1904'te Hinduların beklediği Krişna olduğunu ileri sürdü, 1908'de aniden öldü."
+        }
+       ],
+       "kanca": "Duvardaki gölge = zıllî nebî (1902). Basamaklar: müceddid, mehdi-mesih, nebî, Krişna. SINAVDA: Krişnacılık ayrı bir mezhep şıkkı değildir.",
+       "sayfa": "170"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u9-s4-p4.webp",
+       "sahne": "Kızıl odanın kapısından çıkınca taş döşeli yol ikiye ayrılıyor; yol ağzında iki boş ahşap tabela direği, biri sola biri sağa dönük; Defne yol ayrımında duruyor, Nuri Hoca iki yolu gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Hakim Nureddin'in 1914'teki ölümüyle hareket ikiye ayrıldı. Ayrılığın özü, Gulam Ahmed'in nebî olduğunu kabul etmeyenlerin tekfir edilip edilemeyeceğiydi."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Kadiyan kolu onu nebî sayar, inanmayanı kâfir görür. Lahor kolu nebîliği reddeder: Gulam Ahmed yalnızca bir müceddid ve velidir."
+        }
+       ],
+       "kanca": "Yol ayrımı = Lahor ve Kadiyan. SINAVDA: ayrılığın temel sebebi nebîlik iddiasıdır; müceddidlik, cihad ya da iman tanımı değildir.",
+       "sayfa": "170-171",
+       "cikmis": [
+        {
+         "konu": "Lahor ve Kadiyan ayrılığının temel sebebi: nebîlik iddiası",
+         "sinav": "2024-2025 güz finali",
+         "sayfa": "170-171"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u9-s4-p5.webp",
+       "sahne": "Lahor yolunun sonundaki bir okuma odasında duvara asılmış, kınında duran bir kılıç ve masada kamış kalem, hokka ve tespih; Defne kalemi eline almış, Nuri Hoca duvardaki kılıcı gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Ahmedîlere göre silahla cihad devri geçmiştir; İslâm'ın yayılması için cihad kalem ve dua ile yapılmalıdır. İbadet ve muamelatta tamamen Hanefîdirler."
+        },
+        {
+         "kim": "Defne",
+         "metin": "İmanları da Sünnî mezheplere paralel. Pakistan Parlamentosu ise 1974'te Ahmedîliği İslâm dışı azınlık kabul etti; taraftarı iki ile on milyon arası."
+        }
+       ],
+       "kanca": "Duvardaki kılıç, masadaki kalem = kalemle ve duayla cihad. SINAVDA: İslâm dışı azınlık kararı Pakistan'dır; ibadette Hanefî, Caferî değil.",
+       "sayfa": "171",
+       "cikmis": [
+        {
+         "konu": "Ahmedîliği İslâm dışı azınlık kabul eden ülke: Pakistan",
+         "sinav": "2021-2022, 2022-2023 güz finalleri, 2020-2021, 2025-2026 yaz okulları",
+         "sayfa": "171"
+        },
+        {
+         "konu": "Ahmedîlik ibadette Hanefî mezhebini benimser",
+         "sinav": "2020-2021 yaz okulu",
+         "sayfa": "171"
+        }
+       ]
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Ahmedîlerin Lahor ve Kadıyân şeklinde ikiye ayrılmasının temel sebebi aşağıdakilerden hangisidir?",
+       "secenekler": [
+        "Gulam Ahmed'in Nebîlik iddiası hakkındaki görüşleri",
+        "Gulam Ahmed'in müceddidlik iddiası hakkindaki görüşleri",
+        "Silahla cihad hakkındaki görüşleri",
+        "İman tanımlarındaki farklılıkları",
+        "İctihada yaklaşımlarındaki farklılıkları"
+       ],
+       "cevap": 0,
+       "sayfa": "170-171",
+       "cikmis": "2024-2025 güz finali"
+      },
+      {
+       "soru": "Yasal olarak Ahmediyye mensuplarının “İslam dışı azınlık” olarak kabul edildiği ülke aşağıdakilerden hangisidir?",
+       "secenekler": [
+        "Türkiye",
+        "Pakistan",
+        "Hindistan",
+        "Endonezya",
+        "Rusya"
+       ],
+       "cevap": 1,
+       "sayfa": "171",
+       "cikmis": "2021-2022, 2022-2023 güz finalleri, 2020-2021, 2025-2026 yaz okulları"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "baslik": "Fîruze Kanat: Şeyhîlik ve Bâbîliğin Doğuşu",
+     "sayfalar": "171-173",
+     "paneller": [
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u9-s5-p1.webp",
+       "sahne": "Fîruze çinili kemerden geçilen, İran usulü sivri kemerli bir eyvan; duvarlarda mavi-yeşil çini panolar, ortada küçük bir havuz; Defne çinilere hayranlıkla bakıyor, Nuri Hoca havuzun kenarında.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Bâbîlik-Bahâîlik de on dokuzuncu yüzyılda kurtarıcı beklentisinin yüksek sesle dile getirildiği bir kaos ortamında doğdu. Ama Hint alt kıtasında değil, İran'da."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Ahmedîlik Sünnî eksende, bu hareket Şiî İslâm anlayışı merkezinde gelişti. Kurucusu Şirazlı Mirza Ali Muhammed."
+        }
+       ],
+       "kanca": "Fîruze çini = İran ve Şiî eksen. SINAVDA: Bâbîlik Hint alt kıtasında doğmamıştır; o Ahmedîliktir.",
+       "sayfa": "171-172",
+       "cikmis": [
+        {
+         "konu": "Bâbîlik Hint alt kıtasında değil, İran'da doğdu",
+         "sinav": "2021-2022, 2022-2023 güz finalleri",
+         "sayfa": "171-172"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u9-s5-p2.webp",
+       "sahne": "Eyvanın içinde yarı aralık ahşap bir kapı; aralıktan içeri altın bir ışık huzmesi sızıyor; kapının önünde tasavvuf ehline yakışır sade bir post ve tespih; Defne ışığa bakıyor, Nuri Hoca kapıyı biraz daha aralıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Hareketin arka planında İmâmiyye Şîası'nın tasavvufî bir yorumu olan Şeyhîlik tarikatı yatar. Kurucusu Şeyh Ahmed el-Ahsaî'dir."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Büyük gaybette on ikinci imamın nuruna açılan bir kapı gibi, kâmil bir Şiî mutlaka bulunmalı. Aralık kapı bu kâmil Şiî."
+        }
+       ],
+       "kanca": "Aralık kapı ve post = Şeyhîlik, kâmil Şiî. SINAVDA: \"Bâbîliğin tasavvufî yönü yoktur\" yanlıştır; kökünde tasavvufî Şeyhîlik var.",
+       "sayfa": "171-172",
+       "cikmis": [
+        {
+         "konu": "Bâbîliğin tasavvufî bir yönü vardır: Şeyhîlik",
+         "sinav": "2021-2022, 2022-2023 yaz okulları",
+         "sayfa": "171-172"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u9-s5-p3.webp",
+       "sahne": "Gece vakti hanın kapısından ellerinde fenerlerle yola çıkan bir grup yolcu; arkalarında boş kalmış bir post; Defne kapıda fenerini yakıyor, Nuri Hoca yolculara bakıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Ahsaî'nin 1825'te ölümü üzerine yerine Kazım Reştî geçti. Mehdinin ortaya çıkışının yaklaştığını, kendisi ölmeden çıkmayacağını söyledi."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Reştî halife tayin etmeden ölünce müritleri onun vasiyetine uyup beklenen imamı aramaya koyuldu. Boş post Reştî'nin, fenerler arayış."
+        }
+       ],
+       "kanca": "Boş post ve fenerli yolcular = Kazım Reştî'nin ölümü, mehdi arayışı. SINAVDA: kesin bekleyiş Reştî'nin ölümüyle başladı; Ahsaî'nin doğumu değil.",
+       "sayfa": "172",
+       "cikmis": [
+        {
+         "konu": "Mehdinin kesin beklenmeye başlandığı olay: Kazım Reştî'nin ölümü",
+         "sinav": "2023-2024, 2024-2025 yaz okulları",
+         "sayfa": "172"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u9-s5-p4.webp",
+       "sahne": "Şiraz'ı andıran bir şehirde, servi ağaçlı bir avlunun ortasında tek başına duran, süslü kemerli büyük bir kapı; kapının üç basamaklı merdiveni; Defne birinci basamakta, Nuri Hoca üçüncü basamağı gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Mirza Ali Muhammed 1844'te Şiraz'da kendisinin mehdiye açılan kapı, yani bâb olduğunu ilan etti. Sonra mehdi, sonra da peygamber olduğunu ileri sürdü."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Bâb, mehdi, peygamber: üç basamak. El-Beyan adlı eserini bu iddianın kutsal kitabı saydı ve İslâm şeriatının kaldırıldığını iddia etti."
+        }
+       ],
+       "kanca": "Üç basamaklı kapı = bâb, mehdi, peygamber (1844 Şiraz). SINAVDA: el-Beyan Bâb'ın, el-Akdes Bahâullah'ın eseridir.",
+       "sayfa": "173"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u9-s5-p5.webp",
+       "sahne": "Uzun bir kervan yolu üzerinde sırayla üç şehir silueti: hurmalıklar arasında kubbeli bir şehir, çok minareli bir liman şehri ve büyük kubbeli bir caminin yükseldiği bir şehir; yolda yüklü atlar; Defne şehirleri sırayla gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "1850'de Tebriz'de âlimlerle yaptığı münazaradan sonra hakkında küfür fetvası verildi ve aynı yıl kurşuna dizildi. 1852'de taraftarları Şah'a suikast girişiminde bulundu."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Subh-i Ezel Mirza Yahya ile kardeşi Mirza Hüseyin Ali önce Bağdat'a, sonra İstanbul'a, ardından Edirne'ye sürgün edildi. Üç şehir, üç durak."
+        }
+       ],
+       "kanca": "Üç şehirli kervan yolu = Bağdat, İstanbul, Edirne sürgünü. Bâbîliğin Bahâîliğe dönüştüğü dönem budur.",
+       "sayfa": "173"
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Mehdilik inancı temelinde oluşan geç dönem mezheplerinden Bâbîlik hakkında aşağıdakilerden hangisi yanlıştır?",
+       "secenekler": [
+        "Arka planında tasavvufi bir yorum olan Şeyhîlik yatmaktadır.",
+        "Hint alt kıtasında teşekkül etmiş bir harekettir.",
+        "Şiî İslâm anlayışı merkezinde gelişmiştir.",
+        "Kurucusu Şirazlı Mirza Ali Muhammed’dir.",
+        "Bâbîlik hareketinin geliştiği ortam, 19. yüzyıl İran’ıdır."
+       ],
+       "cevap": 1,
+       "sayfa": "171-172",
+       "cikmis": "2021-2022, 2022-2023 güz finalleri"
+      },
+      {
+       "soru": "Bâbîlikle ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+       "secenekler": [
+        "Şiî anlayışı çerçevesinde gelişmiştir.",
+        "Hareketin arka planında şeyhîlik tarikatı vardır.",
+        "Mehdi söyleminin dillendirildiği bir kaos ortamında şekillenmiştir.",
+        "Hareketin tasavvufî bir yönü yoktur.",
+        "İran'da ortaya çıkmıştır."
+       ],
+       "cevap": 3,
+       "sayfa": "171-172",
+       "cikmis": "2021-2022, 2022-2023 yaz okulları"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "baslik": "Gül Bahçesi: Bahâîliğin Kuruluşu, İnancı ve İbadetleri",
+     "sayfalar": "174-176",
+     "paneller": [
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u9-s6-p1.webp",
+       "sahne": "Bağdat'ı andıran bir şehir kenarında, Dicle kıyısında güllerle dolu bir bahçe; bahçenin ortasında çadır ve etrafına toplanmış, yüzleri seçilmeyen yolcular; Defne gülleri koklarken Nuri Hoca kalabalığı gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Mirza Hüseyin Ali 1863'te Bağ-ı Rıdvan'da, Bâb'ın \"Allah'ın ortaya çıkaracağı zat\" diye haber verdiği kişinin kendisi olduğunu söyledi. Bahâullah unvanı buradan."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Kardeşi Mirza Yahya karşı çıkıp Bâbîliği sürdürdü. Sonra Yahya Kıbrıs'a, Hüseyin Ali Akka'ya sürgün edildi."
+        }
+       ],
+       "kanca": "Gül bahçesi = 1863 Bağ-ı Rıdvan, Bahâîliğin kuruluşu. Kıbrıs Ezel'in, Akka Bahâullah'ın sürgün yeri.",
+       "sayfa": "174"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u9-s6-p2.webp",
+       "sahne": "Deniz kenarında, yamaçtaki bahçelere bakan bir salonda büyük yuvarlak ceviz bir masa ve etrafında dokuz boş sandalye; Defne sandalyeleri sayıyor, Nuri Hoca masanın başında duruyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Bahâullah'tan sonra oğlu Abbas Efendi Abdülbahâ unvanıyla başa geçti; merkez Hayfa oldu. 1921'den sonra Şevki Efendi hareketi yönetti."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Şevki Efendi 1957'de ölünce idare Umûmî Adalet Evi'ne geçti; dünya Bahâîleri dokuz kişilik üst idareyi seçiyor. Taraftar dört milyon civarında."
+        }
+       ],
+       "kanca": "Dokuz boş sandalye = Umûmî Adalet Evi'nin dokuz kişilik idaresi, Hayfa. Sıra: Bahâullah, Abdülbahâ, Şevki Efendi.",
+       "sayfa": "174"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u9-s6-p3.webp",
+       "sahne": "Gül bahçesinin kenarındaki bir köşkte uzun bir ipe dizilmiş kehribar boncuklar; boncuklar on dokuzar on dokuzar gruplara ayrılmış; Defne bir grubu parmaklarıyla sayıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Bâb'a göre her harfin ve sayının ayrı bir değeri vardır; on dokuz sayısı Bâbîlik ve Bahâîlikte kutsaldır."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Bir yıl on dokuz ay, bir ay on dokuz gün. Her on dokuz günde bir on dokuz yoldaşa ikram ediliyor. Boncuk grupları on dokuzar."
+        }
+       ],
+       "kanca": "On dokuzluk boncuk grupları = kutsal sayı 19: on dokuz ay, on dokuz gün.",
+       "sayfa": "175"
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u9-s6-p4.webp",
+       "sahne": "Köşkün içinde cam kapaklı bir dolapta kapalı, yazısız, desenli ciltli birkaç kitap; dolabın yanında boş bir ahşap kitap sehpası; pencereden güller görünüyor; Defne dolabı açmak üzere, Nuri Hoca iki kitabı ayırıp sehpaya koymuş.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Bahâullah'ın el-İkan ve el-Akdes adlı eserleri, vahiy ürünü olduğu iddiasıyla kutsal kitap sayılır. Kelimât-ı Meknûne de kutsal kabul edilenlerdendir."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Onlara göre Tanrı ezeli olarak yaratıcıdır; kıyamet kopmaz. Cennet ve cehennem birer semboldür; yeni peygamber de bin yıl sonra gelebilir."
+        }
+       ],
+       "kanca": "Ayrılmış iki kitap = el-İkan ve el-Akdes. SINAVDA: Bahâî kutsal kitabı el-Akdes'tir; Berâhin Ahmedî eseri, Meşriku'l-Envâr mabettir.",
+       "sayfa": "175",
+       "cikmis": [
+        {
+         "konu": "Bahâîlerin kutsal kitabı: el-Akdes",
+         "sinav": "2023-2024 güz finali, 2021-2022, 2022-2023 yaz okulları",
+         "sayfa": "175"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u9-s6-p5.webp",
+       "sahne": "Gül bahçesinin ortasında dokuz cepheli, kubbeli beyaz bir köşk; köşkün önünde sabah, öğle ve akşamı anlatan üç farklı ışıkta gökyüzü; Defne köşkün cephelerini sayıyor, Nuri Hoca kubbeyi gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Namaz, kişinin tek başına sabah, öğle ve akşam günde üç kez Allah'ı anmasıdır; kıble Bahâullah'ın kabrinin bulunduğu Akka'dır."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Oruç on dokuzuncu ay olan a'lâ ayında on dokuz gün, aslında bir perhiz. Zekât malın beşte biri, cihad yasak. Ana mabet dokuz cepheli Meşriku'l-Envar."
+        }
+       ],
+       "kanca": "Dokuz cepheli köşk = Meşriku'l-Envar. Üç ışık = günde üç namaz, kıble Akka. SINAVDA: Bahâîlikte cihad yasaktır; Ahmedîlikte kalemle yapılır.",
+       "sayfa": "176"
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Aşağıdakilerden hangisi Bahâîlerin kutsal kitaplarından biridir?",
+       "secenekler": [
+        "El-Akdes",
+        "Berâhin",
+        "Bâb",
+        "Kitâbü’l-Celve",
+        "Resâilü’l-Hikme"
+       ],
+       "cevap": 0,
+       "sayfa": "175",
+       "cikmis": "2023-2024 güz finali, 2021-2022, 2022-2023 yaz okulları"
+      },
+      {
+       "soru": "Aşağıdakilerden hangisinde Bahâîliğin doğuşunu hazırlayan dini yapılar birlikte ve doğru olarak verilmiştir?",
+       "secenekler": [
+        "Abbâsîlik ve Bağdâdiyye tarikatı",
+        "Ahmediyye mezhebi ve Bâbiyye",
+        "Mirzâiyye ve Nûriyye tarikatları",
+        "Reştiyye ve Mirzâiyye tarikatları",
+        "Şeyhiyye tarikatı ve Bâbîlik"
+       ],
+       "cevap": 4,
+       "sayfa": "171-174",
+       "cikmis": "2021-2022 güz finali"
+      }
+     ]
     }
    ]
   },
