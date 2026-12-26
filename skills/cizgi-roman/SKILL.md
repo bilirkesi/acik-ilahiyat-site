@@ -55,7 +55,7 @@ NotebookLM Comics'in güçlü yanları (tek görsel kural, tuzakları hikâyeye 
 10. **Raporla.** Kısa özet: şerit/panel/soru sayısı, kural, tuzaklar, kendi gözden geçirmenin sonucu, PR bağlantısı; sesi teklif et.
 
 ## Kontrol listesi
-- [ ] Paneller bütçede (`TestCizgiBudget`: panel ≤ 250 KB, ünite ortalaması ≤ 150 KB, ünite ≤ 6 MB); dersin çevrimdışı paketi 20/50 MB içinde (`tests/test_offline_packs.py`). Aşarsa WebP kalite 75 ile yeniden kaydet.
+- [ ] Paneller bütçede (`TestCizgiBudget`: panel ≤ 250 KB, ünite ortalaması ≤ 150 KB, ünite ≤ 6 MB); dersin çevrimdışı paketi 20/64 MB içinde (`tests/test_offline_packs.py`). Aşarsa WebP kalite 75 ile yeniden kaydet.
 - [ ] Her panel var (`u<ü>-s<ş>-p<n>.webp`), yazısız, gerçek kişi yok, mekân kültüre uygun.
 - [ ] Balon, kanca, soru, tuzak, özet kitapla aynı ve sayfalı; kitap hatası aktarılmadı.
 - [ ] Kural iki yanı nesneye bağlı; renkler panelle çakışmıyor.
