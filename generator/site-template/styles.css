@@ -1832,3 +1832,21 @@ textarea.tl-in { resize: vertical; }
 .st-rules .cz-kural h3 { margin: 0 0 .4rem; }
 .cz-oz-top h3 { margin: 0; font-size: 1.05rem; }
 @media print { .st-bar button { display: none; } }
+
+/* #/ansiklopedi ve #/madde: kişiye özel ansiklopedi */
+.ans-search { display: block; margin: 1rem 0; }
+.ans-search input { width: 100%; max-width: 32rem; min-height: 44px; padding: .5rem .8rem; font: inherit; border: 1px solid var(--line, #ccc); border-radius: 8px; background: var(--surface, #fff); color: var(--ink); }
+.ans-list { list-style: none; padding: 0; margin: 0 0 1rem; }
+.ans-list li { padding: .45rem 0; border-bottom: 1px solid var(--line, #e5e5e5); }
+.ans-first li { display: block; }
+.ans-def { margin: .25rem 0 0; color: var(--ink-2, inherit); }
+.ans-letter { font: 600 1.2rem/1 var(--serif); color: var(--gold-text); margin: 1.2rem 0 .3rem; }
+.bc-chip.ans-mine { background: var(--gold-soft); }
+.bc-chip.ans-weak { background: color-mix(in srgb, var(--bad, #b3261e) 18%, transparent); }
+.bc-chip.ans-ok { background: color-mix(in srgb, var(--ok, #2e7d32) 18%, transparent); }
+.madde .ans-sec { margin: 1rem 0; }
+.madde .ans-sec h2 { margin-top: 0; }
+.ans-you h3 { font-size: 1rem; margin: 1rem 0 .2rem; }
+.ans-own { font-size: 1.05rem; border-left: 3px solid var(--gold); padding-left: .7rem; }
+.ans-panels { display: flex; flex-wrap: wrap; gap: .6rem 1.2rem; }
+.ans-panels .k-cz { max-width: 22rem; }

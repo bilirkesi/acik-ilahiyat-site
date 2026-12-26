@@ -1889,7 +1889,7 @@
     v: 1, cards: {}, days: {}, frozen: [], goal: 20, newPerDay: 10, courses: null, goalDone: "",
     log: [], mocks: [], videos: {}, vrate: 1, listen: {}, lrate: 1, arate: 1, plan: null,
     kcards: {}, kdir: "kavram", games: {}, marks: {}, harf: null, gloss: {},
-    calib: { s: [0, 0], u: [0, 0], g: [0, 0] }, grades: {}, hooks: {}, mix: null, nick: "", remind: null, confOff: false, aud: {}, okuma: {}, karne: {}, cizgi: {},
+    calib: { s: [0, 0], u: [0, 0], g: [0, 0] }, grades: {}, hooks: {}, defs: {}, mix: null, nick: "", remind: null, confOff: false, aud: {}, okuma: {}, karne: {}, cizgi: {},
   };
   function loadStudy() {
     let s = {};
@@ -2391,11 +2391,12 @@
           <span class="btn ghost">${mist ? "Yanlışlarımı çöz" : "Listeye bak"}</span>
         </a>
         ${kavramDeskHtml()}
+        ${ansDeskHtml()}
         ${glossDeskHtml()}
         ${marksDeskHtml()}
         ${backupReminderHtml()}
       </div>
-      <div class="btn-row desk-links"><a class="btn ghost" href="#/ezan">Ezan Arası (${ezanDay(todayKey()).filter(Boolean).length}/${EZAN.length})</a><a class="btn ghost" href="#/yuruyus">Yürüyüş Sınavı</a><a class="btn ghost" href="#/karisik">Karışık test</a><a class="btn ghost" href="#/deneme">Deneme vizesi</a><a class="btn ghost" href="#/karisik?mod=deneme">Deneme sınavı</a>${goldenCourses().length ? `<a class="btn ghost" href="#/altin">Altın Sınav</a>` : ""}<a class="btn ghost" href="#/terazi">Eminlik Terazisi</a><a class="btn ghost" href="#/ters">Ters Sınav</a><a class="btn ghost" href="#/analiz">Gelişim analizi</a><a class="btn ghost" href="#/zayif">Zayıf kavramlar</a><a class="btn ghost" href="#/sikcikan">Sık çıkan konular</a><a class="btn ghost" href="#/puan">Not hesaplayıcı</a><a class="btn ghost" href="#/oyunlar">Bulmaca ve kelime oyunları</a>${harfCourse() ? `<a class="btn ghost" href="#/harfler">Osmanlıca harf atölyesi</a>` : ""}</div>
+      <div class="btn-row desk-links"><a class="btn ghost" href="#/ezan">Ezan Arası (${ezanDay(todayKey()).filter(Boolean).length}/${EZAN.length})</a><a class="btn ghost" href="#/yuruyus">Yürüyüş Sınavı</a><a class="btn ghost" href="#/karisik">Karışık test</a><a class="btn ghost" href="#/deneme">Deneme vizesi</a><a class="btn ghost" href="#/karisik?mod=deneme">Deneme sınavı</a>${goldenCourses().length ? `<a class="btn ghost" href="#/altin">Altın Sınav</a>` : ""}<a class="btn ghost" href="#/terazi">Eminlik Terazisi</a><a class="btn ghost" href="#/ters">Ters Sınav</a><a class="btn ghost" href="#/analiz">Gelişim analizi</a><a class="btn ghost" href="#/zayif">Zayıf kavramlar</a><a class="btn ghost" href="#/ansiklopedi">Ansiklopedim</a><a class="btn ghost" href="#/sikcikan">Sık çıkan konular</a><a class="btn ghost" href="#/puan">Not hesaplayıcı</a><a class="btn ghost" href="#/oyunlar">Bulmaca ve kelime oyunları</a>${harfCourse() ? `<a class="btn ghost" href="#/harfler">Osmanlıca harf atölyesi</a>` : ""}</div>
       ${resumeVideoHtml()}
       <h2>Bu hafta</h2>
       <div class="week-grid">
@@ -3443,6 +3444,224 @@
 
   applyFreeze();
 
+
+  // ---- #/ansiklopedi ve #/madde: kişiye özel ansiklopedi ---------------------------------
+  // Her bölüm kavramı (INTERACTIVE[slug].chapters[n].concepts) bir maddedir. Madde kimliği kavram
+  // kartınınkiyle aynıdır (kId: "slug:n:hash"), böylece kanca (study.hooks), kart (study.kcards) ve
+  // öğrencinin kendi tanımı (study.defs) aynı kavramda buluşur. Graf katmanı (CGX().k) maddeye onu
+  // soran soruları (q), çizgi roman panellerini (z) ve kitapla çelişen kart işaretini (f) ekler.
+  //   defs[madde kimliği] = { t: kendi cümlesiyle tanım, u: son değişiklik }; silinen tanım boş metinle durur.
+  const DEF_MAX = 400;
+  const defOf = (id) => ((study.defs || {})[id] || {}).t || "";
+  function saveDef(id, text) {
+    const t = String(text || "").replace(/\s+/g, " ").trim().slice(0, DEF_MAX);
+    if (t === defOf(id)) return;
+    (study.defs || (study.defs = {}))[id] = { t, u: Date.now() };
+    saveStudy();
+  }
+  let ansCache = null, ansSig = [];
+  function ansEntries() {
+    const I = INTERACTIVE(), X = CGX();
+    if (ansCache && ansSig[0] === I && ansSig[1] === X) return ansCache;
+    const kx = new Map((X.k || []).map((k) => [`${k.s}|${k.c}|${k.t}`, k]));
+    const out = [], seen = new Set();
+    for (const c of COURSES) {
+      const chs = (I[c.slug] || {}).chapters || {};
+      c.chapters.forEach((ch, i) => {
+        const n = i + 1;
+        for (const k of (chs[String(n)] || {}).concepts || []) {
+          if (!k || !k.term || !k.def) continue;
+          const term = String(k.term).trim(), id = kId(c.slug, n, term);
+          if (seen.has(id)) continue;
+          seen.add(id);
+          out.push({ id, slug: c.slug, n, term, def: k.def, chTitle: ch.title || "", g: kx.get(`${c.slug}|${n}|${k.term}`) || { s: c.slug, c: n, t: term } });
+        }
+      });
+    }
+    out.sort((a, b) => a.term.localeCompare(b.term, "tr"));
+    ansCache = out; ansSig = [I, X];
+    return out;
+  }
+  const ansHref = (e) => `#/madde/${e.slug}/${e.n}/${e.id.slice(e.id.lastIndexOf(":") + 1)}`;
+  const ansPast = (e) => (e.g.q || []).filter((id) => id.startsWith("p:")).length;
+  // Öncelik: zayıflık × sınav sıklığı. Hiç denenmemiş maddenin zayıflığı 0.3 sayılır; böylece
+  // çok sorulan ama hiç çalışılmamış madde öne çıkar, oturmuş madde (hatasız) geri düşer.
+  function ansRank(e) {
+    const st = conceptStats(e.g), past = ansPast(e);
+    const w = st.tries ? (st.err ? st.w : st.w / 2) : 0.3;
+    return { st, past, p: w * (1 + past) };
+  }
+  function ansBadges(e, r) {
+    const b = [];
+    if (defOf(e.id)) b.push(`<span class="bc-chip ans-mine">kendi tanımın</span>`);
+    if (hookOf(e.id)) b.push(`<span class="bc-chip ans-mine">kancan</span>`);
+    if (r.st.err) b.push(`<span class="bc-chip ans-weak">${r.st.err} hata</span>`);
+    else if (r.st.tries >= 3) b.push(`<span class="bc-chip ans-ok">oturmuş</span>`);
+    if (r.past) b.push(`<span class="bc-chip">${r.past} çıkmış soru</span>`);
+    return b.join(" ");
+  }
+  function ansLi(e, r, withDef) {
+    const c = bySlug[e.slug];
+    // Kesme ve boşluk farkı aramayı bozmasın: "mutezile" de "Mu'tezile"yi bulur.
+    const hay = `${fold(`${e.term} ${c.subject} ${defOf(e.id)} ${hookOf(e.id)}`)} ${fold(e.term).replace(/ /g, "")}`;
+    const mine = defOf(e.id);
+    return `<li data-hay="${esc(hay)}"><a href="${ansHref(e)}"><b>${esc(e.term)}</b></a> <span class="muted small">${esc(c.subject)} · ${e.n}. bölüm</span> ${ansBadges(e, r)}
+      ${withDef ? `<p class="small ans-def">${mine ? `<b>Senin tanımın:</b> ${esc(mine)}` : txt(e.def.length > 160 ? e.def.slice(0, 157) + "…" : e.def)}</p>` : ""}</li>`;
+  }
+  function viewAnsiklopedi(query) {
+    const slug = bySlug[query.ders] ? query.ders : "";
+    const all = ansEntries();
+    const head = `<p class="crumbs"><a href="#/calisma">Çalışma masan</a> / Ansiklopedim</p>
+      <p class="eyebrow">Kişiye özel ansiklopedi</p><h1>Ansiklopedim</h1>
+      <p class="lead muted">Her bölüm kavramı bir madde. Maddenin içinde kitaptaki tanım, kavramı soran çıkmış sorular, çizgi roman panelleri, vurguların ve senin yazdığın tanım ile kanca bir arada. Sıralama senin cevaplarına göre değişir: zorlandığın ve sınavda sık sorulan maddeler öne çıkar.</p>`;
+    if (!all.length) return `${head}<p class="muted">Kavramlar yüklenemedi. İnternete bağlanınca sayfayı yenile.</p>`;
+    const list = all.filter((e) => !slug || e.slug === slug).map((e) => ({ e, r: ansRank(e) }));
+    const counts = {};
+    all.forEach((e) => (counts[e.slug] = (counts[e.slug] || 0) + 1));
+    const chips = `<div class="chip-row filter-row">${chipLink("#/ansiklopedi", !slug, "Tümü")}${COURSES.filter((c) => counts[c.slug]).map((c) => chipLink(`#/ansiklopedi?ders=${c.slug}`, c.slug === slug, esc(c.subject))).join("")}</div>`;
+    const mine = list.filter(({ e }) => defOf(e.id) || hookOf(e.id));
+    const weak = list.filter(({ r }) => r.st.err).length;
+    const first = list.slice().sort((a, b) => b.r.p - a.r.p || b.r.past - a.r.past).slice(0, 10);
+    const groups = new Map();
+    for (const x of list) {
+      const L = x.e.term.charAt(0).toLocaleUpperCase("tr");
+      if (!groups.has(L)) groups.set(L, []);
+      groups.get(L).push(x);
+    }
+    const az = [...groups].map(([L, xs]) => `<section class="ans-group" data-ans-group><h3 class="ans-letter">${esc(L)}</h3><ul class="ans-list">${xs.map((x) => ansLi(x.e, x.r)).join("")}</ul></section>`).join("");
+    return `${head}${chips}
+      <div class="kpi-grid">
+        <div class="desk-card kpi"><span class="desk-k">Madde</span><b>${list.length}</b><span class="muted small">bölüm kavramı</span></div>
+        <div class="desk-card kpi"><span class="desk-k">Senin yazdıkların</span><b>${mine.length}</b><span class="muted small">kendi tanımı ya da kancası olan madde</span></div>
+        <div class="desk-card kpi"><span class="desk-k">Zorlandıkların</span><b>${weak}</b><span class="muted small">sorusunda ya da kartında hatan olan madde</span></div>
+      </div>
+      <label class="ans-search"><span class="sr-only">Maddelerde ara</span><input type="search" id="ans-q" placeholder="Maddelerde ara (ör. Mu'tezile, ünlü uyumu)" autocomplete="off"></label>
+      <div id="ans-top">
+        <h2>Önce bunlar</h2>
+        <p class="muted small">Zayıflığın ile çıkmış sınavlarda kaç kez sorulduğu çarpılarak sıralanır. Soru çözdükçe ve kartları tekrarladıkça değişir.</p>
+        <ol class="weak-list ans-first">${first.map((x) => ansLi(x.e, x.r, true)).join("")}</ol>
+        ${mine.length ? `<h2>Senin maddelerin</h2><ul class="ans-list">${mine.map((x) => ansLi(x.e, x.r, true)).join("")}</ul>` : `<p class="muted">Bir maddeyi açıp tanımı kendi cümlenle yazdığında ya da bir kanca eklediğinde burada <b>senin maddelerin</b> listesi oluşur.</p>`}
+      </div>
+      <h2>Tüm maddeler</h2>
+      <p class="muted small" id="ans-none" hidden>Aramana uyan madde yok.</p>
+      ${az}`;
+  }
+  function bindAnsiklopedi() {
+    const q = document.getElementById("ans-q");
+    if (!q) return;
+    q.addEventListener("input", () => {
+      const terms = tokenize(q.value);
+      let any = false;
+      document.getElementById("ans-top").hidden = terms.length > 0;
+      document.querySelectorAll("[data-ans-group]").forEach((g) => {
+        let shown = 0;
+        g.querySelectorAll("li[data-hay]").forEach((li) => {
+          const ok = terms.every((t) => li.dataset.hay.includes(t)) || li.dataset.hay.includes(terms.join(""));
+          li.hidden = !ok;
+          if (ok) shown++;
+        });
+        g.hidden = !shown;
+        any = any || shown > 0;
+      });
+      document.getElementById("ans-none").hidden = any;
+    });
+  }
+
+  // Kendi tanımın: kanca kutusu gibi yerinde düzenlenir.
+  const defInner = (id) => {
+    const t = defOf(id);
+    return t ? `<p class="ans-own">${esc(t)}</p><button class="btn ghost sm-mini" type="button" data-def-edit>Düzenle</button>`
+      : `<p class="muted small">Kitaptaki tanımı okuyup kapat, sonra kavramı kendi cümlenle anlat. Kendi kelimelerinle yazdığın tanım, okuduğundan daha kalıcı olur.</p><button class="btn sm-mini" type="button" data-def-edit>Kendi cümlemle yaz</button>`;
+  };
+  app.addEventListener("click", (e) => {
+    const box = e.target.closest("[data-def]");
+    if (!box) return;
+    const id = box.dataset.def;
+    const close = () => { box.innerHTML = defInner(id); box.querySelector("button").focus(); };
+    if (e.target.closest("[data-def-edit]")) {
+      box.innerHTML = `<form class="mk-form def-form"><label class="mk-f"><span>Bu kavram ne demek? Kendi cümlenle yaz.</span>
+          <textarea rows="3" maxlength="${DEF_MAX}" placeholder="Kitaba bakmadan, birine anlatır gibi">${esc(defOf(id))}</textarea></label>
+        <div class="btn-row"><button class="btn sm-mini" type="submit">Kaydet</button><button class="btn ghost sm-mini" type="button" data-def-cancel>Vazgeç</button>${defOf(id) ? `<button class="btn ghost sm-mini" type="button" data-def-del>Sil</button>` : ""}</div></form>`;
+      box.querySelector("textarea").focus();
+    } else if (e.target.closest("[data-def-cancel]")) close();
+    else if (e.target.closest("[data-def-del]")) { saveDef(id, ""); close(); }
+  });
+  app.addEventListener("submit", (e) => {
+    if (!e.target.matches(".def-form")) return;
+    e.preventDefault();
+    const box = e.target.closest("[data-def]");
+    saveDef(box.dataset.def, box.querySelector("textarea").value);
+    box.innerHTML = defInner(box.dataset.def);
+    box.querySelector("button").focus();
+  });
+  app.addEventListener("keydown", (e) => { if (e.target.closest(".def-box")) e.stopPropagation(); });
+
+  function czPanelAt(slug, unit, strip, panel) {
+    const u = ((CIZGI()[slug] || {}).uniteler || []).find((x) => x.unite === unit);
+    const s = u && u.seritler.find((x) => x.id === strip);
+    const p = s && s.paneller[panel - 1];
+    return p ? { p, title: s.baslik || "", href: `#/course/${slug}/cizgi/${unit}?p=s${strip}p${panel}` } : null;
+  }
+  function viewMadde(slug, n, h) {
+    const e = ansEntries().find((x) => x.id === `${slug}:${n}:${h}`);
+    const crumbs = `<p class="crumbs"><a href="#/calisma">Çalışma masan</a> / <a href="#/ansiklopedi">Ansiklopedim</a>${e ? ` / ${esc(e.term)}` : ""}</p>`;
+    if (!e) return `${crumbs}<h1>Madde bulunamadı</h1><p class="muted">Bu madde artık yok ya da kavramlar henüz yüklenmedi. <a href="#/ansiklopedi">Ansiklopedine dön</a>.</p>`;
+    const c = bySlug[e.slug], g = e.g, { st, past } = ansRank(e);
+    const bits = [];
+    if (st.right + st.wrong) bits.push(`${st.right}/${st.right + st.wrong} doğru`);
+    if (st.sure) bits.push(`${st.sure} kez eminken yanlış`);
+    if (st.lapses) bits.push(`kartı ${st.lapses} kez unutuldu`);
+    const bank = questionBank();
+    const qs = (g.q || []).filter((id) => bank.has(id));
+    const qRow = (id) => {
+      const x = bank.get(id), card = study.cards[id];
+      const stem = String(x.q.question || x.q.stem || "").replace(/\s+/g, " ");
+      const mark = !card ? `<span class="bc-chip">çözülmedi</span>` : card.ok === false ? `<span class="bc-chip ans-weak">yanlış</span>` : `<span class="bc-chip ans-ok">doğru</span>`;
+      return `<li><p class="mistake-meta">${esc(x.label)} ${mark}</p><p><a href="${esc(x.href)}">${txt(stem.length > 180 ? stem.slice(0, 177) + "…" : stem)}</a></p></li>`;
+    };
+    // Önce yanlışlar, sonra çözülmeyenler, en son doğrular.
+    const order = (id) => { const k = study.cards[id]; return !k ? 1 : k.ok === false ? 0 : 2; };
+    const panels = (g.z || []).map(([u, s, p]) => czPanelAt(e.slug, u, s, p)).filter(Boolean);
+    const keys = conceptKeys({ label: e.term });
+    const marks = keys.length ? markList(e.slug, e.n).filter((m) => hasKeys(`${m.q} ${m.note || ""}`, keys)) : [];
+    const sib = ansEntries().filter((x) => x.slug === e.slug && x.n === e.n && x.id !== e.id);
+    const extras = conceptExtrasHtml(c, { label: e.term, def: e.def, unit: e.n });
+    return `${crumbs}
+      <article class="madde">
+      <p class="eyebrow">${esc(c.subject)} · ${e.n}. bölüm${e.chTitle ? ` · ${esc(e.chTitle)}` : ""}</p>
+      <h1>${esc(e.term)}</h1>
+      <p class="muted small"><span class="acc-bar" style="--p:${Math.round((1 - st.w) * 100)}"><i></i></span> ${st.tries ? bits.join(" · ") || "hatasız" : "Bu maddeyi henüz sınamadın."}${past ? ` · çıkmış sınavlarda ${past} soru` : ""}</p>
+      ${(g.f || []).length ? `<p><span class="bc-chip bc-duzeltme">kartı kitapla çelişiyor</span> <a class="small" href="#/course/${e.slug}/chapter/${e.n}">Bölümdeki kitap notuna bak</a></p>` : ""}
+      <section class="desk-card ans-sec"><h2>Tanım</h2><p>${txt(e.def)}</p></section>
+      <section class="desk-card ans-sec ans-you"><h2>Senin cümlen</h2>
+        <div class="def-box" data-def="${esc(e.id)}">${defInner(e.id)}</div>
+        <h3>Hafıza ipucu</h3>${hookBox(e.id)}</section>
+      ${extras ? `<section class="ans-sec">${extras}</section>` : ""}
+      ${qs.length ? `<section class="ans-sec"><h2>Bu kavramı soran sorular (${qs.length})</h2>
+        <div class="btn-row"><button class="btn sm-mini" type="button" data-zq="${esc(qs.join(","))}">Hepsini çöz</button></div>
+        <div id="session" data-mode="kavram" hidden></div>
+        <ul class="mk-list">${qs.slice().sort((a, b) => order(a) - order(b)).slice(0, 12).map(qRow).join("")}</ul>
+        ${qs.length > 12 ? `<p class="muted small">İlk 12 soru gösteriliyor; "Hepsini çöz" ${qs.length} sorunun tamamını açar.</p>` : ""}</section>` : ""}
+      ${panels.length ? `<section class="ans-sec"><h2>Çizgi romanda</h2><div class="ans-panels">${panels.map((x) => `<a class="k-cz" href="${esc(x.href)}"><img src="${esc(x.p.gorsel)}" alt="${esc(x.p.sahne)}" width="768" height="1029" loading="lazy" decoding="async"><span>${esc(x.p.kanca || x.title)}</span></a>`).join("")}</div></section>` : ""}
+      ${marks.length ? `<section class="ans-sec"><h2>Vurguların ve notların</h2><ul class="mk-list">${marks.map((m) => `<li class="mk-item"><blockquote>${esc(m.q)}</blockquote>${m.note ? `<p>${esc(m.note)}</p>` : ""}</li>`).join("")}</ul></section>` : ""}
+      <div class="btn-row"><a class="btn ghost" href="#/kavram?ders=${e.slug}&bolum=${e.n}&calis=1">Bölümün kavram kartları</a><a class="btn ghost" href="#/course/${e.slug}/chapter/${e.n}">Konuyu oku</a><a class="btn ghost" href="#/ansiklopedi">Ansiklopedim</a></div>
+      ${sib.length ? `<h2>Aynı bölümde</h2><div class="chip-row">${sib.map((x) => `<a class="chip" href="${ansHref(x)}">${esc(x.term)}</a>`).join("")}</div>` : ""}
+      </article>`;
+  }
+  // "Hepsini çöz" #/zayif'taki gibi soruları sayfada açar.
+  const bindMadde = bindZayif;
+
+  function ansDeskHtml() {
+    const all = ansEntries();
+    if (!all.length) return "";
+    const mine = all.filter((e) => defOf(e.id) || hookOf(e.id)).length;
+    return `<a class="desk-card desk-action" href="#/ansiklopedi">
+      <span class="desk-k">Ansiklopedim</span>
+      <b class="desk-n">${all.length}</b>
+      <span>madde${mine ? `, ${mine} tanesinde senin cümlen var` : "; zorlandıkların ve sık sorulanlar önde"}</span>
+      <span class="btn ghost">Ansiklopediyi aç</span>
+    </a>`;
+  }
   // ---- karışık test ve AÖF formatı deneme sınavı (#/karisik) ------------------------
   // Havuz: soru bankası (final, ünite quiz'i, çıkmış vize) ders, kaynak, ünite ve geçmişe göre süzülür.
   // Alıştırma: her sorudan sonra açıklama. Deneme: süre, soru gezgini, sonda puan (4 yanlış 1 doğruyu götürür).
@@ -5172,7 +5391,7 @@
       if (st.sure) bits.push(`${st.sure} kez eminken yanlış`);
       if (st.lapses) bits.push(`kartı ${st.lapses} kez unutuldu`);
       return `<li>
-        <div><b>${esc(k.t)}</b> <span class="muted">${esc(c.subject)} · ${k.c}. bölüm</span>${(k.f || []).length ? ` <span class="bc-chip bc-duzeltme">kartı kitapla çelişiyor</span>` : ""}
+        <div><a href="#/madde/${k.s}/${k.c}/${hashStr(String(k.t).trim())}"><b>${esc(k.t)}</b></a> <span class="muted">${esc(c.subject)} · ${k.c}. bölüm</span>${(k.f || []).length ? ` <span class="bc-chip bc-duzeltme">kartı kitapla çelişiyor</span>` : ""}
           <div class="muted small"><span class="acc-bar" style="--p:${Math.round((1 - st.w) * 100)}"><i></i></span> ${bits.join(" · ") || "veri az"}</div></div>
         <div class="weak-actions">${qs.length ? `<button class="btn sm-mini" type="button" data-zq="${esc(qs.join(","))}">Soruları çöz (${qs.length})</button>` : ""}<a class="btn ghost sm-mini" href="#/kavram?ders=${k.s}&bolum=${k.c}&calis=1">Kavram kartları</a><a class="btn ghost sm-mini" href="#/course/${k.s}/chapter/${k.c}">Konu</a>${(k.z || []).length ? `<a class="btn ghost sm-mini" href="#/course/${k.s}/cizgi/${k.z[0][0]}?p=s${k.z[0][1]}p${k.z[0][2]}">Çizgi romanda gör</a>` : ""}</div>
       </li>`;
@@ -8237,6 +8456,8 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     for (const [id, m] of Object.entries(b.marks || {})) if (m && typeof m === "object" && (!marks[id] || (m.u || 0) > (marks[id].u || 0))) marks[id] = m;
     const hooks = study.hooks || (study.hooks = {});
     for (const [id, h] of Object.entries(b.hooks || {})) if (!hooks[id] || h.u > hooks[id].u) hooks[id] = h;
+    const defs = study.defs || (study.defs = {});
+    for (const [id, h] of Object.entries(b.defs || {})) if (!defs[id] || h.u > defs[id].u) defs[id] = h;
     // Kelime destesi: aynı kelime iki cihazda varsa daha çok tekrarlanmış sürüm kalır.
     const gloss = study.gloss || (study.gloss = {});
     for (const [slug, list] of Object.entries(b.gloss || {})) {
@@ -8372,6 +8593,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       st.kcards = cleanMap(b.kcards, numBoolRecord);
       st.days = cleanMap(b.days, numBoolRecord);
       st.hooks = cleanMap(b.hooks, (h) => (h && typeof h.t === "string" && isNum(h.u) ? { t: h.t.slice(0, HOOK_MAX), u: h.u } : null));
+      st.defs = cleanMap(b.defs, (h) => (h && typeof h.t === "string" && isNum(h.u) ? { t: h.t.slice(0, DEF_MAX), u: h.u } : null));
       st.frozen = Array.isArray(b.frozen) ? b.frozen.filter((k) => typeof k === "string" && /^\d{4}-\d\d-\d\d$/.test(k)) : [];
       st.gloss = known(b.gloss, (list) => (Array.isArray(list) ? list.slice(0, 5000).map(cleanGlossItem).filter(Boolean) : null));
       // Video kaydı { t, d, done, at, notes: [{ t: saniye, s: not }] }: t notta kaçışsız data-seek'e basılır.
@@ -12086,6 +12308,10 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       if (["hatalar", "tekrar"].includes(parts[0]) && COURSES.some((c) => (c.cizgi || []).length)) need.add("cizgi");
     }
     else if (parts[0] === "zayif") { needExamData(); need.add("interactive"); }
+    else if (parts[0] === "ansiklopedi" || parts[0] === "madde") {
+      needExamData(); need.add("interactive");
+      if (parts[0] === "madde" && COURSES.some((c) => (c.cizgi || []).length)) need.add("cizgi");
+    }
     else if (parts[0] === "son72") needExamData();
     else if (parts[0] === "sontur") { needExamData(); need.add("cizgi"); }
     else if (parts[0] === "sikcikan") { needExamData(); need.add("interactive"); }
@@ -12120,6 +12346,8 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     else if (parts[0] === "karisik") { html = viewMix(query); bind = bindMix; }
     else if (parts[0] === "analiz") { html = viewAnalysis(query); bind = () => {}; }
     else if (parts[0] === "zayif") { html = viewZayif(query); bind = bindZayif; }
+    else if (parts[0] === "ansiklopedi") { html = viewAnsiklopedi(query); bind = bindAnsiklopedi; }
+    else if (parts[0] === "madde") { html = viewMadde(safeDecode(parts[1] || ""), +parts[2] || 0, safeDecode(parts[3] || "")); bind = bindMadde; }
     else if (parts[0] === "son72") html = viewSon72();
     else if (parts[0] === "sontur") { html = viewSonTur(query); bind = bindSonTur; }
     else if (parts[0] === "plan") { html = viewPlan(); bind = bindPlan; }
