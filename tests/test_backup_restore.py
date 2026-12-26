@@ -37,6 +37,7 @@ POC = {
         "days": {"2026-12-01": {"n": "<b>", "ok": 3}},
         "videos": {"v1": {"at": 1, "done": True, "notes": [{"t": '1"><b data-bh="seek">', "s": "not"}, {"t": 12, "s": "iyi"}]}},
         "hooks": {"f:turk-dili-1:abc": {"t": "h" * 500, "u": 3, "x": 1}, "a": {"t": 5, "u": 1}, "b": {"t": "b", "u": "<b>"}},
+        "defs": {"turk-dili-1:1:x": {"t": "d" * 900, "u": 4, "x": 1}, "c": {"t": ["<b>"], "u": 1}},
         "goal": "<b>", "kdir": "tanim", "nick": "N",
         "__proto__": {"polluted": 1},
     },
@@ -55,7 +56,7 @@ class TestCleanBackup(unittest.TestCase):
             f'const CONFIG = {{ storageKey: "{KEY}" }};',
             'const bySlug = { "turk-dili-1": {} };',
             "const GOAL_OPTIONS = [10, 20, 30, 50]; const NEW_OPTIONS = [0, 5, 10, 20, 30];",
-            "const GLOSS_STEPS = [0, 1, 3, 7, 16, 35]; const HOOK_MAX = 200;",
+            "const GLOSS_STEPS = [0, 1, 3, 7, 16, 35]; const HOOK_MAX = 200; const DEF_MAX = 400;",
             block("  // ---- yedek geri yükleme: şema zorlaması ----", "  function restoreBackup("),
             "process.stdout.write(JSON.stringify(cleanBackup(require('fs').readFileSync(0, 'utf8'))));",
         ])
@@ -80,6 +81,7 @@ class TestCleanBackup(unittest.TestCase):
         self.assertEqual(data["study"]["days"]["2026-12-01"], {"ok": 3})
         self.assertEqual(data["study"]["videos"]["v1"]["notes"], [{"t": 12, "s": "iyi"}])
         self.assertEqual(data["study"]["hooks"], {"f:turk-dili-1:abc": {"t": "h" * 200, "u": 3}})
+        self.assertEqual(data["study"]["defs"], {"turk-dili-1:1:x": {"t": "d" * 400, "u": 4}})
         self.assertNotIn("goal", data["study"])          # izinli değer değil
         self.assertEqual(data["study"]["kdir"], "tanim")  # izinli değer kalır
         self.assertNotIn("polluted", dump)
@@ -95,6 +97,7 @@ class TestCleanBackup(unittest.TestCase):
             "kcards": {"turk-dili-1:1:x": {"s": 1, "d": 2, "due": 3, "last": 4, "reps": 1, "lapses": 0, "ivl": 2}},
             "kdir": "tanim", "games": {"turk-dili-1": {"stars": 3}}, "marks": {"m1": {"id": "m1", "u": 5, "c": "sari"}},
             "hooks": {"f:turk-dili-1:abc": {"t": "kırmızı fener", "u": 7}},
+            "defs": {"turk-dili-1:1:x": {"t": "kendi cümlemle tanım", "u": 8}},
             "gloss": {"turk-dili-1": [{"w": "ünlü", "m": "sesli", "ctx": "…", "src": 3, "ch": 3, "box": 2,
                                        "due": 5, "t": 4, "seen": 6}]},
             "calib": {"s": [4, 3], "g": [2, 1]}, "grades": {"turk-dili-1": {"vize": 60}}, "nick": "N",

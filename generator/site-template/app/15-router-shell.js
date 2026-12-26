@@ -53,6 +53,10 @@
       if (["hatalar", "tekrar"].includes(parts[0]) && COURSES.some((c) => (c.cizgi || []).length)) need.add("cizgi");
     }
     else if (parts[0] === "zayif") { needExamData(); need.add("interactive"); }
+    else if (parts[0] === "ansiklopedi" || parts[0] === "madde") {
+      needExamData(); need.add("interactive");
+      if (parts[0] === "madde" && COURSES.some((c) => (c.cizgi || []).length)) need.add("cizgi");
+    }
     else if (parts[0] === "son72") needExamData();
     else if (parts[0] === "sontur") { needExamData(); need.add("cizgi"); }
     else if (parts[0] === "sikcikan") { needExamData(); need.add("interactive"); }
@@ -87,6 +91,8 @@
     else if (parts[0] === "karisik") { html = viewMix(query); bind = bindMix; }
     else if (parts[0] === "analiz") { html = viewAnalysis(query); bind = () => {}; }
     else if (parts[0] === "zayif") { html = viewZayif(query); bind = bindZayif; }
+    else if (parts[0] === "ansiklopedi") { html = viewAnsiklopedi(query); bind = bindAnsiklopedi; }
+    else if (parts[0] === "madde") { html = viewMadde(safeDecode(parts[1] || ""), +parts[2] || 0, safeDecode(parts[3] || "")); bind = bindMadde; }
     else if (parts[0] === "son72") html = viewSon72();
     else if (parts[0] === "sontur") { html = viewSonTur(query); bind = bindSonTur; }
     else if (parts[0] === "plan") { html = viewPlan(); bind = bindPlan; }
