@@ -3473,7 +3473,7 @@
       },
       {
        "gorsel": "assets/turk-dili-1/cizgi/u6-s2-p2.webp",
-       "sahne": "Odanın bir yanında resimli bir çini pano; öbür yanında ak sakallı bir usta genç bir çırağa parmağını kaldırarak öğüt veriyor. Defne ikisinin arasında durur.",
+       "sahne": "Odanın duvarında manzara resimli büyük bir çini pano. Nuri Hoca bir parmağını kaldırmış, yaşlı bir usta gibi öğüt veriyor; Defne yanında durup resimle Nuri Hoca arasında bakışlarını gezdiriyor.",
        "balon": [
         {
          "kim": "Nuri",
@@ -3626,7 +3626,7 @@
       },
       {
        "gorsel": "assets/turk-dili-1/cizgi/u6-s3-p4.webp",
-       "sahne": "Çeşmenin çevresinde küçük sahneler: saçak altında yuva yapan bir kuş, kapıda konuğunu karşılayan bir ev sahibi, çayırda otlayan bir at. Defne sahneleri tek tek gösterir.",
+       "sahne": "Ahşap bir evin saçağı altında yuva yapan bir kuş; açık avlu kapısından çayırda otlayan bir at görünüyor. Defne yukarıdaki yuvayı gösterir, Nuri Hoca yanında durur.",
        "balon": [
         {
          "kim": "Nuri",
@@ -3985,7 +3985,7 @@
       },
       {
        "gorsel": "assets/turk-dili-1/cizgi/u6-s6-p2.webp",
-       "sahne": "Balıkçılardan biri göz kırpıp tek bir söz söylüyor, öbürü anlamış gibi başını sallıyor; yanlarındaki çocuk hiçbir şey anlamamış. Defne gülümser, Nuri Hoca açıklar.",
+       "sahne": "İskelede iki yaşlı balıkçı başlarını birbirine yaklaştırmış; biri elini ağzına siper edip fısıldıyor, öbürü parmağıyla bir yeri gösteriyor. Konuştukları gizli sözü yanlarından geçen kimse anlamıyor.",
        "balon": [
         {
          "kim": "Nuri",
@@ -4112,7 +4112,8 @@
        "sayfa": "175-176",
        "cikmis": "2024-2025 güz finali"
       }
-     ]
+     ],
+     "not": "Panel 2, Gemini Notebook (NotebookLM) Comics sayfasından yazısız kesit; diğer paneller FLUX.2 klein ile çizildi"
     }
    ]
   }
