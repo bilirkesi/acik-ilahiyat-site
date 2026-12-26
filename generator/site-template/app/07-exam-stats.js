@@ -731,7 +731,7 @@
       return `<li>
         <div><b>${esc(k.t)}</b> <span class="muted">${esc(c.subject)} · ${k.c}. bölüm</span>${(k.f || []).length ? ` <span class="bc-chip bc-duzeltme">kartı kitapla çelişiyor</span>` : ""}
           <div class="muted small"><span class="acc-bar" style="--p:${Math.round((1 - st.w) * 100)}"><i></i></span> ${bits.join(" · ") || "veri az"}</div></div>
-        <div class="weak-actions">${qs.length ? `<button class="btn sm-mini" type="button" data-zq="${esc(qs.join(","))}">Soruları çöz (${qs.length})</button>` : ""}<a class="btn ghost sm-mini" href="#/kavram?ders=${k.s}&bolum=${k.c}&calis=1">Kavram kartları</a><a class="btn ghost sm-mini" href="#/course/${k.s}/chapter/${k.c}">Konu</a></div>
+        <div class="weak-actions">${qs.length ? `<button class="btn sm-mini" type="button" data-zq="${esc(qs.join(","))}">Soruları çöz (${qs.length})</button>` : ""}<a class="btn ghost sm-mini" href="#/kavram?ders=${k.s}&bolum=${k.c}&calis=1">Kavram kartları</a><a class="btn ghost sm-mini" href="#/course/${k.s}/chapter/${k.c}">Konu</a>${(k.z || []).length ? `<a class="btn ghost sm-mini" href="#/course/${k.s}/cizgi/${k.z[0][0]}?p=s${k.z[0][1]}p${k.z[0][2]}">Çizgi romanda gör</a>` : ""}</div>
       </li>`;
     };
     return `${head}${chips}

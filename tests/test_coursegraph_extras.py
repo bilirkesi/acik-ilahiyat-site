@@ -145,6 +145,31 @@ class TestGraphLayers(unittest.TestCase):
             if e["rel"] == "flags_infographic":
                 self.assertEqual(self.nodes[e["dst"]]["kind"], "notebooklm")
 
+    def test_every_comic_strip_is_a_node_under_its_book_unit(self) -> None:
+        for f in sorted((ROOT / "data").glob("*/cizgi.json")):
+            slug = f.parent.name
+            for u in json.loads(f.read_text(encoding="utf-8"))["uniteler"]:
+                for st in u["seritler"]:
+                    nid = f"comic:{slug}:{u['unite']}:{st['id']}"
+                    self.assertIn(nid, self.nodes)
+                    self.assertIn({"src": f"unit:{slug}:{u['unite']}", "dst": nid, "rel": "has_comic_strip"}, self.graph["edges"])
+                    for qi in range(len(st.get("sorular") or [])):
+                        self.assertEqual(self.nodes[f"czq:{slug}:{u['unite']}:{st['id']}:{qi}"]["type"], "comic_question")
+
+    def test_comic_concepts_stay_in_unit_chapters(self) -> None:
+        seen = 0
+        for e in self.graph["edges"]:
+            if e["rel"] != "depicts_concept":
+                continue
+            seen += 1
+            strip, con = self.nodes[e["src"]], self.nodes[e["dst"]]
+            self.assertEqual(strip["course"], con["course"])
+            self.assertFalse(con.get("generic"), e)
+            if strip.get("chapters") and con.get("chapters"):
+                self.assertTrue(set(strip["chapters"]) & set(con["chapters"]), e)
+            self.assertTrue(1 <= len(e["panels"]) <= extras.COMIC_PANEL_MAX, e)
+        self.assertGreater(seen, 50)
+
 
 class TestSiteBundle(unittest.TestCase):
     def test_graphx_ids_exist_in_site_bank(self) -> None:
@@ -153,6 +178,12 @@ class TestSiteBundle(unittest.TestCase):
         self.assertTrue(cgx["checks"] and cgx["k"])
         for qid in cgx["q"]:
             self.assertRegex(qid, r"^[fup]:")
+        for row in cgx["k"]:
+            for qid in row.get("q") or []:
+                self.assertRegex(qid, r"^([fup]:|z:[a-z0-9-]+:\d+:\d+:\d+$)")
+            for z in row.get("z") or []:
+                self.assertEqual(len(z), 3)
+        self.assertTrue(any(row.get("z") for row in cgx["k"]))
         for i_list in cgx["q"].values():
             for i in i_list:
                 self.assertIn(cgx["checks"][i]["d"], extras.FLAG_STATES)
