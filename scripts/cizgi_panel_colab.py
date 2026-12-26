@@ -22,7 +22,7 @@ from PIL import Image, ImageDraw
 RAW = "https://raw.githubusercontent.com/bilirkesi/acik-ilahiyat-site/" + os.environ.get("CZ_GIT_REF", "main")  # dal ya da commit
 SLUG = os.environ.get("CZ_SLUG", "turk-dili-1")
 UNIT = int(os.environ.get("CZ_UNIT", "3"))
-# CZ_STRIP: "1", "1,3" ya da "hepsi"; model bir kez yüklenir, bütün şeritler tek oturumda çizilir.
+# CZ_STRIP: "1", "1,3" ya da "hepsi" (CZ_PANELS ile tek tek panel); model bir kez yüklenir, bütün şeritler tek oturumda çizilir.
 STRIP_ENV = os.environ.get("CZ_STRIP", "1")
 SEED = int(os.environ.get("CZ_SEED", "7"))
 STEPS = int(os.environ.get("CZ_STEPS", "4"))
@@ -35,7 +35,8 @@ os.makedirs(OUT, exist_ok=True)
 # kancası tam sayıya dayanan panel gözle kontrol edilir, gerekirse başka CZ_SEED ile yeniden çizilir.
 STYLE = ("Ligne-claire comic panel, clean even black outlines, flat colours, warm earthy palette, "
          "simple uncluttered background, portrait 3:4. Absolutely no text, letters, numbers, "
-         "speech balloons, empty balloons, panels or captions anywhere in the image. Keep the upper third "
+         "speech balloons, empty balloons, panels or captions anywhere in the image. Each named character appears "
+         "exactly once. Keep the upper third "
          "calm and simple (sky or plain wall). Never depict real historical people. "
          "Setting: Turkish-Islamic culture and tradition (Ottoman-Turkish town: wooden konak houses "
          "with cumba bay windows, cobblestones, bazaar arches, a mosque dome "
@@ -108,6 +109,9 @@ for strip in STRIPS:
         who = " ".join(f"{c['ad']}: {c['tanim']}" for c in d["karakterler"] if c["ad"].split()[0] in p["sahne"])
         scene = f"Scene: {en[str(i)]}" if isinstance(en, dict) and str(i) in en else f"Scene (Turkish): {p['sahne']}"
         jobs.append((f"u{UNIT}-s{strip['id']}-p{i}", f"{STYLE} {REF_NOTE if who else ''} Characters: {who} {scene}".replace("  ", " "), bool(who)))
+# CZ_PANELS="u6-s2-p2,u6-s3-p4": yalnız bu panelleri yeniden çiz (göz kontrolünde ayıklananlar).
+if os.environ.get("CZ_PANELS"):
+    jobs = [j for j in jobs if j[0] in os.environ["CZ_PANELS"].split(",")]
 if os.environ.get("CZ_HARITA") == "1" and "harita" in EN:  # yazısız, insansız kuşbakışı harita: referanssız
     jobs.append((f"u{UNIT}-harita", f"{STYLE} {EN['harita']}", False))
 
