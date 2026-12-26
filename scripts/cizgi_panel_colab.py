@@ -3,7 +3,7 @@
 # Colab: Çalışma zamanı > Çalışma zamanı türünü değiştir > T4 GPU. Sonra bir hücreye:
 #   import os; os.environ["CZ_SLUG"] = "turk-dili-1"; os.environ["CZ_UNIT"] = "3"; os.environ["CZ_STRIP"] = "1"
 #   !wget -q -O cz.py https://raw.githubusercontent.com/bilirkesi/acik-ilahiyat-site/main/scripts/cizgi_panel_colab.py && python cz.py
-# İsteğe bağlı: CZ_REFS = "u3-s2-p1,u3-s4-p2" (karakter ve stil referansı olacak paneller; yoksa aynı ünitenin başka
+# İsteğe bağlı: CZ_REF_PX (referansların uzun kenarı, varsayılan 512), CZ_REFS = "u3-s2-p1,u3-s4-p2" (karakter ve stil referansı olacak paneller; yoksa aynı ünitenin başka
 # şeritlerinden Defne ve Nuri'nin birlikte göründüğü ilk iki panel), CZ_SEED (varsayılan 7), CZ_STEPS (varsayılan 4).
 # Çıktı: /content/cz-panel/<ad>.webp (768x1029, WebP q75: TestCizgiBudget) + karsilastirma.jpg (üst sıra Flow, alt sıra klein)
 # + cz-panel.zip (indirilir). Referans paneller aynı şeritten seçilmez: model şeridi kopyalamasın, yeniden çizsin.
@@ -57,7 +57,13 @@ else:
         if k.split("-p")[0] not in seen and len(refs) < 2:
             seen.add(k.split("-p")[0]); refs.append(k)
     refs = refs or [k for k in panels if not k.startswith(f"u{UNIT}-s{STRIP}-")][:2]
-ref_imgs = [Image.open(io.BytesIO(get(f"site/{panels[r]['gorsel']}"))).convert("RGB") for r in refs]
+# Referanslar küçültülür: T4 bf16 hızlı dikkat çekirdeğini desteklemez, tam boyutlu iki referansla dikkat 8,5 GB ister (OOM).
+REF_PX = int(os.environ.get("CZ_REF_PX", "512"))
+ref_imgs = []
+for r in refs:
+    im = Image.open(io.BytesIO(get(f"site/{panels[r]['gorsel']}"))).convert("RGB")
+    k = REF_PX / max(im.size)
+    ref_imgs.append(im.resize((round(im.width * k / 16) * 16, round(im.height * k / 16) * 16), Image.LANCZOS))
 print("Referans paneller:", ", ".join(refs))
 
 pipe = Flux2KleinPipeline.from_pretrained("black-forest-labs/FLUX.2-klein-4B", torch_dtype=torch.bfloat16)
