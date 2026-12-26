@@ -189,6 +189,43 @@ class TestCizgiEffect(unittest.TestCase):
         self.assertIn("${czEffectHtml()}", APP)
 
 
+@unittest.skipUnless(shutil.which("node"), "node yok")
+class TestCizgiConceptPanel(unittest.TestCase):
+    """#/kavram: cevap açılınca kavramın çizgi roman paneli (küçük görsel + bağlantı), yalnız emin eşleşmede."""
+
+    def _hit(self, term: str, definition: str) -> object:
+        start = APP.index("  const CZ_STOP = new Set(")
+        block = APP[start:APP.index("  function czWords(u, col)", start)]
+        d = json.loads((ROOT / "data" / "turk-dili-1" / "cizgi.json").read_text(encoding="utf-8"))
+        js = "\n".join([
+            "const window = { CIZGI: { 'turk-dili-1': " + json.dumps(d, ensure_ascii=False) + " } };",
+            "const CIZGI = () => window.CIZGI || {};",
+            block,
+            "process.stdout.write(JSON.stringify(czPanelHit('turk-dili-1', 0, " + json.dumps(f"{term} {definition}", ensure_ascii=False) + ")));",
+        ])
+        out = subprocess.run(["node", "-e", js], capture_output=True, text=True, encoding="utf-8", check=True).stdout
+        return json.loads(out)
+
+    def test_hit_carries_the_panel_picture(self) -> None:
+        d = json.loads((ROOT / "data" / "turk-dili-1" / "cizgi.json").read_text(encoding="utf-8"))
+        u = d["uniteler"][0]
+        p = u["seritler"][0]["paneller"][0]
+        hit = self._hit(p["kanca"], " ".join(b["metin"] for b in p["balon"]))
+        self.assertIsNotNone(hit)
+        self.assertEqual(set(hit) >= {"href", "gorsel", "sahne"}, True)
+        self.assertTrue((ROOT / "site" / hit["gorsel"]).is_file())
+        self.assertIn(f"/cizgi/{u['unite']}?p=", hit["href"])
+
+    def test_unrelated_concept_gets_no_panel(self) -> None:
+        self.assertIsNone(self._hit("Fotosentez", "Bitkilerin ışıkla besin üretmesi"))
+
+    def test_card_back_and_route_use_it(self) -> None:
+        self.assertIn("${kPanel(k)}${hookBox(id)}</div>", APP)
+        self.assertIn("czPanelHit(k.slug, u, `${k.term} ${k.def}`)", APP)
+        self.assertIn("(c.chapters[k.n - 1] || {}).bookCheck || {}).uniteler || [k.n]", APP)
+        self.assertIn('parts[0] === "kavram") { need.add("interactive"); if (COURSES.some((c) => (c.cizgi || []).length)) need.add("cizgi"); }', APP)
+
+
 class TestCizgiStyleRules(unittest.TestCase):
     """content_check.style_cizgi: SKILL.md adım 4'teki yazım kuralları her derste ve yeni ünitede otomatik denetlenir."""
 

@@ -3136,6 +3136,16 @@
     }
     return out;
   }
+  // Kavramın çizgi roman paneli: cevapla birlikte küçük görseli ve panele bağlantı. Deste site bölümüdür,
+  // çizgi roman AÖF ünitesi: bölümün üniteleri bookCheck.uniteler'den (yoksa bölüm = ünite); arama yalnız
+  // o ünitelerin panellerinde. Dersin tümünde aramak kavramı başka ünitenin paneline bağlıyordu.
+  function kPanel(k) {
+    const c = bySlug[k.slug];
+    if (!(c.cizgi || []).length) return "";
+    const units = ((c.chapters[k.n - 1] || {}).bookCheck || {}).uniteler || [k.n];
+    const hit = units.map((u) => czPanelHit(k.slug, u, `${k.term} ${k.def}`)).find(Boolean);
+    return hit ? `<a class="k-cz" href="${esc(hit.href)}"><img src="${esc(hit.gorsel)}" alt="${esc(hit.sahne)}" width="768" height="1029" loading="lazy" decoding="async"><span>Çizgi romanda gör</span></a>` : "";
+  }
   const kDue = (now) => Object.entries(study.kcards || {}).filter(([id, c]) => bySlug[kSlug(id)] && c.due <= (now || Date.now()));
 
   // ---- kendi kancan: öğrencinin kendi yazdığı çağrışım ----
@@ -3372,7 +3382,7 @@
           <p class="review-src"><span class="chip">${esc(bySlug[k.slug].subject)}</span> <span>${k.n}. bölüm</span>${card ? "" : ` <span class="badge none">Yeni</span>`}</p>
           <p class="k-q">${txt(front)}${speak ? ` <button class="lp-btn k-say" type="button" data-say-k="f" aria-label="Sesli oku">🔊</button>` : ""}</p>
           ${hookHint(id, [back])}
-          <div class="k-a" hidden><p>${txt(back)}${speak ? ` <button class="lp-btn k-say" type="button" data-say-k="b" aria-label="Sesli oku">🔊</button>` : ""}</p>${hookBox(id)}</div>
+          <div class="k-a" hidden><p>${txt(back)}${speak ? ` <button class="lp-btn k-say" type="button" data-say-k="b" aria-label="Sesli oku">🔊</button>` : ""}</p>${kPanel(k)}${hookBox(id)}</div>
           <div class="btn-row game-actions" id="k-actions"><button class="btn" type="button" id="k-show">${reverse ? "Kavramı göster" : "Tanımı göster"}</button></div>
         </div></div>`;
       root.querySelectorAll("[data-say-k]").forEach((b) => (b.onclick = () => kSpeak(b.dataset.sayK === "f" ? front : back, k.slug)));
@@ -9261,7 +9271,12 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
   const CZ_STOP = new Set(["sözcü", "aşağı", "hangi", "örnek", "olmuş", "bulun", "veril", "cümle", "türkç", "değil", "dilin", "yazıl", "olara", "olduğ", "bunla", "şekli", "ünite", "kitap", "sınav", "şerit", "nuri", "defne", "hoca", "için", "olan", "gibi", "daha", "eski", "sonra", "önce", "burad", "bunu"]);
   const czStems = (t) => new Set((String(t).toLocaleLowerCase("tr").match(/[a-zçğıöşüâîû]{4,}/g) || []).map((w) => w.slice(0, 5)).filter((w) => !CZ_STOP.has(w) && !CZ_STOP.has(w.slice(0, 4))));
   const czIdx = new WeakMap();
+  // En iyi eşleşen panel: { href, gorsel, sahne } ya da null. czPanelFor yalnız bağlantıyı verir.
   function czPanelFor(slug, unit, text) {
+    const hit = czPanelHit(slug, unit, text);
+    return hit ? hit.href : null;
+  }
+  function czPanelHit(slug, unit, text) {
     const d = CIZGI()[slug];
     if (!d) return null;
     let idx = czIdx.get(d);
@@ -9270,7 +9285,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       for (const u of d.uniteler) for (const s of u.seritler) s.paneller.forEach((p, i) => {
         const st = czStems(p.kanca + " " + p.balon.map((b) => b.metin).join(" "));
         st.forEach((w) => df.set(w, (df.get(w) || 0) + 1));
-        panels.push({ unit: u.unite, href: `#/course/${slug}/cizgi/${u.unite}?p=s${s.id}p${i + 1}`, st });
+        panels.push({ unit: u.unite, href: `#/course/${slug}/cizgi/${u.unite}?p=s${s.id}p${i + 1}`, gorsel: p.gorsel, sahne: p.sahne, st });
       });
       czIdx.set(d, (idx = { panels, df }));
     }
@@ -9278,7 +9293,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     const scored = idx.panels.filter((p) => !unit || p.unit === unit).map((p) => {
       let n = 0;
       q.forEach((w) => { if (p.st.has(w)) n += 1 / idx.df.get(w); });
-      return [n, p.href];
+      return [n, p];
     }).sort((a, b) => b[0] - a[0]);
     const [best, second] = [scored[0] || [0], scored[1] || [0]];
     return best[0] >= (unit ? 1.5 : 2) && best[0] >= 1.4 * second[0] ? best[1] : null;
@@ -11970,7 +11985,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     else if (parts[0] === "ozet") { need.add("interactive"); need.add("coursegraph"); needExamData(); }
     else if (parts[0] === "ara") need.add("coursegraph");
     else if (parts[0] === "soru") need.add("chat");
-    else if (parts[0] === "kavram") need.add("interactive");
+    else if (parts[0] === "kavram") { need.add("interactive"); if (COURSES.some((c) => (c.cizgi || []).length)) need.add("cizgi"); }
     else if (parts[0] === "notlarim") { if (hookIds().length) { needExamData(); need.add("interactive"); } }
     else if (parts[0] === "tarih") { need.add("interactive"); need.add("cizgi"); }
     else if (parts[0] === "tur") need.add("cizgi");

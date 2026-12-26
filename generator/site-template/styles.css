@@ -1660,6 +1660,8 @@ p, li, dd, blockquote, figcaption { text-wrap: pretty; }
 .cz-no { display: inline-grid; place-items: center; width: 1.4rem; height: 1.4rem; border-radius: 50%; background: var(--navy); color: #fff; font-size: .75rem; font-weight: 700; }
 .cz-from { font: inherit; font-size: .78rem; margin-left: .25rem; padding: .15rem .5rem; border: 1px solid var(--muted); border-radius: 4px; background: var(--paper); color: var(--ink); cursor: pointer; white-space: nowrap; }
 .cz-from:hover, .cz-from:focus-visible { border-color: var(--navy); color: var(--navy); }
+.k-cz { display: inline-flex; align-items: center; gap: .6rem; margin: .4rem 0; font-size: .88rem; }
+.k-cz img { width: 72px; height: auto; border-radius: 6px; border: 1px solid var(--line, #ddd); }
 .cz-report { font-size: .78rem; margin-left: .35rem; color: var(--muted); white-space: nowrap; }
 .cz-report:hover, .cz-report:focus-visible { color: var(--navy); }
 .cz-seek-row { display: flex; align-items: center; gap: .6rem; max-width: 520px; margin: .5rem 0 0; }

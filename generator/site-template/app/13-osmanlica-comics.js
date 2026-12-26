@@ -23,7 +23,12 @@
   const CZ_STOP = new Set(["sözcü", "aşağı", "hangi", "örnek", "olmuş", "bulun", "veril", "cümle", "türkç", "değil", "dilin", "yazıl", "olara", "olduğ", "bunla", "şekli", "ünite", "kitap", "sınav", "şerit", "nuri", "defne", "hoca", "için", "olan", "gibi", "daha", "eski", "sonra", "önce", "burad", "bunu"]);
   const czStems = (t) => new Set((String(t).toLocaleLowerCase("tr").match(/[a-zçğıöşüâîû]{4,}/g) || []).map((w) => w.slice(0, 5)).filter((w) => !CZ_STOP.has(w) && !CZ_STOP.has(w.slice(0, 4))));
   const czIdx = new WeakMap();
+  // En iyi eşleşen panel: { href, gorsel, sahne } ya da null. czPanelFor yalnız bağlantıyı verir.
   function czPanelFor(slug, unit, text) {
+    const hit = czPanelHit(slug, unit, text);
+    return hit ? hit.href : null;
+  }
+  function czPanelHit(slug, unit, text) {
     const d = CIZGI()[slug];
     if (!d) return null;
     let idx = czIdx.get(d);
@@ -32,7 +37,7 @@
       for (const u of d.uniteler) for (const s of u.seritler) s.paneller.forEach((p, i) => {
         const st = czStems(p.kanca + " " + p.balon.map((b) => b.metin).join(" "));
         st.forEach((w) => df.set(w, (df.get(w) || 0) + 1));
-        panels.push({ unit: u.unite, href: `#/course/${slug}/cizgi/${u.unite}?p=s${s.id}p${i + 1}`, st });
+        panels.push({ unit: u.unite, href: `#/course/${slug}/cizgi/${u.unite}?p=s${s.id}p${i + 1}`, gorsel: p.gorsel, sahne: p.sahne, st });
       });
       czIdx.set(d, (idx = { panels, df }));
     }
@@ -40,7 +45,7 @@
     const scored = idx.panels.filter((p) => !unit || p.unit === unit).map((p) => {
       let n = 0;
       q.forEach((w) => { if (p.st.has(w)) n += 1 / idx.df.get(w); });
-      return [n, p.href];
+      return [n, p];
     }).sort((a, b) => b[0] - a[0]);
     const [best, second] = [scored[0] || [0], scored[1] || [0]];
     return best[0] >= (unit ? 1.5 : 2) && best[0] >= 1.4 * second[0] ? best[1] : null;
