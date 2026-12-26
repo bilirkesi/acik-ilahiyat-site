@@ -3,7 +3,7 @@
 # Colab: Çalışma zamanı > Çalışma zamanı türünü değiştir > T4 GPU. Sonra bir hücreye:
 #   import os; os.environ["CZ_SLUG"] = "turk-dili-1"; os.environ["CZ_UNIT"] = "3"; os.environ["CZ_STRIP"] = "1"
 #   !wget -q -O cz.py https://raw.githubusercontent.com/bilirkesi/acik-ilahiyat-site/main/scripts/cizgi_panel_colab.py && python cz.py
-# İsteğe bağlı: CZ_REF_PX (referansların uzun kenarı, varsayılan 512), CZ_REFS = "u3-s2-p1,u3-s4-p2" (karakter ve stil referansı olacak paneller; yoksa aynı ünitenin başka
+# İsteğe bağlı: CZ_SAHNE_EN (İngilizce sahne JSON'u), CZ_REF_PX (referansların uzun kenarı, varsayılan 512), CZ_REFS = "u3-s3-p1@455,515,768,990" (karakter ve stil referansı olacak paneller, ; ile ayrılır, @ kırpma kutusu; yoksa aynı ünitenin başka
 # şeritlerinden Defne ve Nuri'nin birlikte göründüğü ilk iki panel), CZ_SEED (varsayılan 7), CZ_STEPS (varsayılan 4).
 # Çıktı: /content/cz-panel/<ad>.webp (768x1029, WebP q75: TestCizgiBudget) + karsilastirma.jpg (üst sıra Flow, alt sıra klein)
 # + cz-panel.zip (indirilir). Referans paneller aynı şeritten seçilmez: model şeridi kopyalamasın, yeniden çizsin.
@@ -19,7 +19,7 @@ import torch
 from diffusers import Flux2KleinPipeline
 from PIL import Image, ImageDraw
 
-RAW = "https://raw.githubusercontent.com/bilirkesi/acik-ilahiyat-site/main"
+RAW = "https://raw.githubusercontent.com/bilirkesi/acik-ilahiyat-site/" + os.environ.get("CZ_GIT_REF", "main")  # dal ya da commit
 SLUG = os.environ.get("CZ_SLUG", "turk-dili-1")
 UNIT = int(os.environ.get("CZ_UNIT", "3"))
 STRIP = int(os.environ.get("CZ_STRIP", "1"))
@@ -35,9 +35,10 @@ STYLE = ("Ligne-claire comic panel, clean even black outlines, flat colours, war
          "third for speech balloons added later. Never depict real historical people. "
          "Setting: Turkish-Islamic culture and tradition (Ottoman-Turkish town: wooden konak houses "
          "with cumba bay windows, cobblestones, marble Ottoman fountains, bazaar arches, a mosque dome "
-         "and minaret in the distance outdoors); no church, cross, bell tower or European shop fronts.")
-REF_NOTE = ("Draw the same two characters exactly as in the reference images (faces, clothes, colours) "
-            "and in the same drawing style, but compose a new scene.")
+         "and minaret in the distance outdoors); no church, cross, bell tower or European shop fronts. "
+         "No Gothic, pointed-arch or European-style windows, gables or spires.")
+REF_NOTE = ("Use the reference image only for the two characters' look (faces, hair, clothes, colours) and the "
+            "line style. Do not copy its background, framing or poses: draw the scene described below.")
 
 
 def get(path: str) -> bytes:
@@ -49,8 +50,17 @@ u = next(x for x in d["uniteler"] if x["unite"] == UNIT)
 strip = next(s for s in u["seritler"] if s["id"] == STRIP)
 
 panels = {f"u{UNIT}-s{s['id']}-p{i}": p for s in u["seritler"] for i, p in enumerate(s["paneller"], 1)}
+# CZ_REFS = "u3-s3-p1@455,515,768,990;u3-s4-p2": panel adları, isteğe bağlı @x0,y0,x1,y1 kırpma kutusu (karakterleri
+# sahnesinden ayırmak için). Tam sahne referans verilince model o sahnenin kompozisyonunu kopyalıyordu (deneme 1).
+boxes = {}
 if os.environ.get("CZ_REFS"):
-    refs = [r.strip() for r in os.environ["CZ_REFS"].split(",") if r.strip()]
+    refs = []
+    for r in os.environ["CZ_REFS"].split(";"):
+        name, _, box = r.strip().partition("@")
+        if name:
+            refs.append(name)
+            if box:
+                boxes[name] = tuple(int(v) for v in box.split(","))
 else:
     both = [k for k, p in panels.items() if not k.startswith(f"u{UNIT}-s{STRIP}-")
             and all(c["ad"].split()[0] in p["sahne"] for c in d["karakterler"][:2])]
@@ -64,6 +74,8 @@ REF_PX = int(os.environ.get("CZ_REF_PX", "512"))
 ref_imgs = []
 for r in refs:
     im = Image.open(io.BytesIO(get(f"site/{panels[r]['gorsel']}"))).convert("RGB")
+    if r in boxes:
+        im = im.crop(boxes[r])
     k = REF_PX / max(im.size)
     ref_imgs.append(im.resize((round(im.width * k / 16) * 16, round(im.height * k / 16) * 16), Image.LANCZOS))
 print("Referans paneller:", ", ".join(refs))
@@ -75,10 +87,14 @@ import gc
 from diffusers import Flux2Transformer2DModel
 
 MODEL = "black-forest-labs/FLUX.2-klein-4B"
+# CZ_SAHNE_EN: İngilizce sahneleri tutan JSON'un depodaki yolu ({"1": "...", ...}); yoksa cizgi.json'daki Türkçe sahne.
+# Deneme 1'de Türkçe sahneler izlenmedi; metin kodlayıcı (Qwen3) İngilizceyi daha iyi anlıyor.
+EN = json.loads(get(os.environ["CZ_SAHNE_EN"])) if os.environ.get("CZ_SAHNE_EN") else {}
 jobs = []
 for i, p in enumerate(strip["paneller"], 1):
     who = " ".join(f"{c['ad']}: {c['tanim']}" for c in d["karakterler"] if c["ad"].split()[0] in p["sahne"])
-    jobs.append((f"u{UNIT}-s{STRIP}-p{i}", f"{STYLE} {REF_NOTE if who else ''} Characters: {who} Scene (Turkish): {p['sahne']}".replace("  ", " ")))
+    scene = f"Scene: {EN[str(i)]}" if str(i) in EN else f"Scene (Turkish): {p['sahne']}"
+    jobs.append((f"u{UNIT}-s{STRIP}-p{i}", f"{STYLE} {REF_NOTE if who else ''} Characters: {who} {scene}".replace("  ", " ")))
 
 pipe = Flux2KleinPipeline.from_pretrained(MODEL, transformer=None, torch_dtype=torch.bfloat16).to("cuda")
 with torch.no_grad():
