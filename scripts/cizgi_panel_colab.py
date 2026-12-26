@@ -30,8 +30,8 @@ OUT = "/content/cz-panel"
 os.makedirs(OUT, exist_ok=True)
 
 # scripts/cizgi_flow_prompts.py'nin stil satırı, klein için iki değişiklikle (deneme 2): "balonlar için boş alan" klein'e
-# boş balon çizdiriyordu; gotik pencere ve katlı süs havuzu açıkça yasak. Ü6'da stil satırındaki "Osmanlı çeşmesi" her
-# panele katlı havuz soktu: çeşme yalnız sahne isterse çizilir ve duvara gömülü olarak tarif edilir. klein sayı tutturamıyor (8 tokmak yerine 4):
+# boş balon çizdiriyordu; gotik pencere ve katlı süs havuzu açıkça yasak. Ü6'da stil satırındaki çeşme tarifi her
+# panele çeşme, "içecek yalnız çay" cümlesi her panele bardak soktu: ikisi de yalnız sahne tarif ederse çizilir. klein sayı tutturamıyor (8 tokmak yerine 4):
 # kancası tam sayıya dayanan panel gözle kontrol edilir, gerekirse başka CZ_SEED ile yeniden çizilir.
 STYLE = ("Ligne-claire comic panel, clean even black outlines, flat colours, warm earthy palette, "
          "simple uncluttered background, portrait 3:4. Absolutely no text, letters, numbers, "
@@ -41,10 +41,8 @@ STYLE = ("Ligne-claire comic panel, clean even black outlines, flat colours, war
          "Setting: Turkish-Islamic culture and tradition (Ottoman-Turkish town: wooden konak houses "
          "with cumba bay windows, cobblestones, bazaar arches, a mosque dome "
          "and minaret in the distance outdoors); no church, cross, bell tower or European shop fronts. "
-         "No Gothic, pointed-arch or European-style windows, gables or spires. Draw no fountain unless the "
-         "scene asks for one; a requested fountain is an Ottoman wall fountain (çeşme): a flat marble slab built into a "
-         "wall with a carved arched niche, one brass spout and a small rectangular trough, never freestanding, round, "
-         "pedestal or tiered. Drinks are only tea, water or sherbet in small tulip-shaped tea glasses.")
+         "No Gothic, pointed-arch or European-style windows, gables or spires. Draw no fountain, tap, spout, "
+         "basin, cup or glass unless the scene describes one. Everyone stands on solid ground, never on water.")
 REF_NOTE = ("Use the reference image only for the two characters' look (faces, hair, clothes, colours) and the "
             "line style. Do not copy its background, framing or poses: draw the scene described below.")
 
@@ -106,7 +104,8 @@ for strip in STRIPS:
     sid = str(strip["id"])
     en = EN[sid] if isinstance(EN.get(sid), dict) else (EN if len(STRIPS) == 1 else {})
     for i, p in enumerate(strip["paneller"], 1):
-        who = " ".join(f"{c['ad']}: {c['tanim']}" for c in d["karakterler"] if c["ad"].split()[0] in p["sahne"])
+        # EN["karakterler"]: karakterlerin İngilizce, kesin tarifi (Türkçe tarifle klein Nuri'yi kâh sakallı kâh sakalsız çizdi).
+        who = " ".join(f"{c['ad']}: {EN.get('karakterler', {}).get(c['ad'].split()[0], c['tanim'])}" for c in d["karakterler"] if c["ad"].split()[0] in p["sahne"])
         scene = f"Scene: {en[str(i)]}" if isinstance(en, dict) and str(i) in en else f"Scene (Turkish): {p['sahne']}"
         jobs.append((f"u{UNIT}-s{strip['id']}-p{i}", f"{STYLE} {REF_NOTE if who else ''} Characters: {who} {scene}".replace("  ", " "), bool(who)))
 # CZ_PANELS="u6-s2-p2,u6-s3-p4": yalnız bu panelleri yeniden çiz (göz kontrolünde ayıklananlar).

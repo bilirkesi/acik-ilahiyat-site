@@ -6,7 +6,7 @@
   "2": "The arcaded two-storey courtyard of the han. In front of each room door stands a different object: a copper ewer, a hanging balance scale, an oil lamp, a rolled carpet. Defne walks along the doors looking at the objects; Nuri Hoca explains from the middle of the courtyard.",
   "3": "A large brass balance scale in the courtyard. On the left pan a tall pile of cloth sacks; on the right pan a single small lit oil lamp, and the lamp side is clearly heavier and lower. Nuri Hoca points at the lamp; Defne looks surprised.",
   "4": "Inside a warm han room by a stone hearth: an old grandmother tells a story to a small child on her lap. Defne watches from the half-open door; Nuri Hoca stands next to her, smiling.",
-  "5": "An old plane tree in the corner of the courtyard, its branches spreading in every direction, small birds on the branches. Nuri Hoca touches the trunk; Defne points at the far branches."
+  "5": "An old plane tree in the corner of the courtyard, its branches spreading in every direction, small birds on the branches, nothing attached to its trunk. Nuri Hoca touches the trunk; Defne points at the far branches."
  },
  "2": {
   "1": "A room of the han whose walls are covered with square painted ceramic tiles, each tile showing a different tiny scene (a boat, a tree, a house). Nuri Hoca points at one tile; Defne leans in to look.",
@@ -23,7 +23,7 @@
   "5": "Defne stands between two woven baskets in the courtyard: one basket full of painted ceramic tiles, the other full of plain marble stones from the fountain. She holds one tile, hesitating. Nuri Hoca points at the basket of painted tiles."
  },
  "4": {
-  "1": "Behind the han, an Ottoman stone bridge with two identical arches over a stream, the two arches mirrored in the water. Nuri Hoca stands at the head of the bridge; Defne looks at the arches.",
+  "1": "Behind the han, an Ottoman stone bridge with two identical arches over a stream, the two arches mirrored in the water. Nuri Hoca and Defne stand side by side on the cobbled river bank at the head of the bridge, on dry ground; Defne looks at the arches.",
   "2": "On the middle of the bridge two brass bells hang from the parapet and ring, small curved sound lines around them. Defne turns her ear towards the bells; Nuri Hoca points with one hand to the left bell and with the other to the right bell.",
   "3": "On the stream bank a copper cauldron bubbles over a wood fire; nearby a porter sleeps under a plane tree with his mouth open. Nuri Hoca points at the cauldron; Defne points at the sleeping porter, amused.",
   "4": "In the foreground on the stone bridge, a young woman in a long dress and headscarf walks gracefully with her head held high, swaying as she walks. At the far end of the bridge a traveller with a donkey loaded with grain sacks turns and looks back over his shoulder. Defne compares the two; Nuri Hoca stands beside her.",
@@ -43,5 +43,9 @@
   "4": "At the han gate a traveller leads a mule away down the road; the family waves goodbye, and a woman pours water from a copper bowl onto the ground behind him. Nuri Hoca waves; Defne waves too.",
   "5": "In the centre of the courtyard an old white-bearded man in a white skullcap stands with both forearms raised and both palms open upward, praying; facing him a young traveller with a bundle listens with his head bowed. Defne and Nuri Hoca wait respectfully to one side.",
   "6": "The writing room of the han: on a low desk a single ink pot and a reed pen; around it, arranged as if growing out of it, a notebook, a closed book, a sealed letter and a small blank writing board. Defne arranges the objects; Nuri Hoca points at the ink pot."
+ },
+ "karakterler": {
+  "Defne": "a fictional woman in her thirties, shoulder-length dark brown hair, burgundy scarf, mustard-yellow cardigan over a white blouse, black trousers, holding a small spiral notebook.",
+  "Nuri": "a fictional elderly archivist, short white hair, a short white moustache and a clean-shaven chin (no beard at all), round glasses, light blue shirt, grey waistcoat, brown trousers, a big bunch of brass keys at his belt."
  }
 }
