@@ -157,6 +157,16 @@
         row.querySelector("[data-cz-trs]").textContent = czTrapStatus(id);
       }));
   }
+  // Şerit dinleme konumu: study.aud["cz:slug:ünite:şerit"] = { at } (kaydın saniyesi) ya da { p } (kayıt
+  // yoksa cihaz sesinde panel sırası). Şerit sonuna kadar dinlenince silinir; düğme "Kaldığın yerden" olur.
+  const czPosKey = (c, u, s) => `cz:${c.slug}:${u.unite}:${s.id}`;
+  // Yedekten gelen değer güvenilmez: sayıya çevrilir, HTML'e yalnız sayı girer.
+  const czPos = (c, u, s) => {
+    const x = (study.aud || {})[czPosKey(c, u, s)] || {};
+    const at = Math.max(0, Math.floor(Number(x.at) || 0)), p = Math.max(0, Math.floor(Number(x.p) || 0));
+    return at > 0 ? { at } : p > 0 && p < s.paneller.length ? { p } : null;
+  };
+  const czSayLabel = (pos) => (!pos ? "Şeridi dinle" : pos.at ? `Kaldığın yerden dinle (${fmtClock(pos.at)})` : `Kaldığın yerden dinle (${pos.p + 1}. panel)`);
   const czBalsHtml = (p, fmt) => `<div class="cz-bals">${p.balon.map((b) => `<p class="cz-bal cz-${/^(defne|kerem)/i.test(b.kim) ? "defne" : "nuri"}"><b>${esc(b.kim)}:</b> ${fmt(b.metin)}</p>`).join("")}</div>`;
   // Hareke oyunu (u.hareke): iki karelik çizgi roman. İlk karede kelime harekesiz durur, okur anlamına bakıp
   // esre ya da üstün seçer; ikinci karede doğru çeşme (mavi/altın su) ve harekeli yazılış açılır. İlk kare hep
@@ -252,10 +262,11 @@
     // İki renkli su: özet tablosunun fâ'il (a) ve mef'ûl (b) sütunlarındaki kelimeler balon ve kancalarda renklenir.
     const hl = czHighlighter(u);
     const strips = u.seritler.map((s) => {
+      const pos = czPos(c, u, s);
       const panels = s.paneller.map((p, i) => `<figure class="cz-panel" id="s${s.id}p${i + 1}">
           ${czBalsHtml(p, hl)}
           ${p.klip ? `<div class="cz-klip">` : ""}<img src="${esc(p.gorsel)}" alt="${esc(p.sahne)}" width="768" height="1029" loading="lazy" decoding="async">${p.klip ? `<button type="button" class="btn small" data-cz-klip="${esc(p.klip)}">Canlandır</button></div>` : ""}
-          <figcaption><span class="cz-no">${i + 1}</span> <b>Hafıza kancası:</b> ${hl(p.kanca)} <span class="muted small">Kitap s. ${esc(p.sayfa)}</span>
+          <figcaption><span class="cz-no">${i + 1}</span> <b>Hafıza kancası:</b> ${hl(p.kanca)} <span class="muted small">Kitap s. ${esc(p.sayfa)}</span> <button type="button" class="cz-from" data-cz-from="${s.id}:${i}" aria-label="Şerit ${s.id}, panel ${i + 1}: buradan dinle">▶ Buradan dinle</button>
             ${(p.cikmis || []).map((x) => `<span class="cz-exam"><b>Sınavda çıktı</b> ${esc(x.sinav)}: ${esc(x.konu)} <span class="muted">(kitap s. ${esc(x.sayfa)})</span></span>`).join("")}</figcaption>
         </figure>`).join("");
       const qs = s.sorular.map((q, qi) => {
@@ -270,7 +281,8 @@
       return `<section class="cz-strip" id="s${s.id}">
         <h2>Şerit ${s.id}: ${esc(s.baslik)}</h2>
         <p class="muted small">Kitap s. ${esc(s.sayfalar)}${s.not ? ". " + esc(s.not) : ""}</p>
-        <div class="btn-row"><button type="button" class="btn ghost small" data-cz-say="${s.id}">Şeridi dinle</button>${s.ses ? `<span class="muted small">İki sesli kayıt, ${Math.max(1, Math.round(s.ses.sure / 60))} dk · ${esc(s.ses.kaynak)}</span>` : ""}</div>
+        <div class="btn-row"><button type="button" class="btn ghost small" data-cz-say="${s.id}">${czSayLabel(pos)}</button><button type="button" class="btn ghost small" data-cz-restart="${s.id}"${pos ? "" : " hidden"}>Baştan</button>${s.ses ? `<span class="muted small">İki sesli kayıt, ${Math.max(1, Math.round(s.ses.sure / 60))} dk · ${esc(s.ses.kaynak)}</span>` : ""}</div>
+        ${s.ses ? `<div class="cz-seek-row"><input type="range" class="cz-seek" data-cz-seek="${s.id}" min="0" max="${Math.ceil(s.ses.sure)}" step="1" value="${(pos && pos.at) || 0}" aria-label="Şerit ${s.id} kaydında konum: istediğin ana kaydır"><span class="muted small" data-cz-time="${s.id}">${fmtClock((pos && pos.at) || 0)} / ${fmtClock(s.ses.sure)}</span></div>` : ""}
         <div class="cz-panels${study.czHide ? " cz-hide" : ""}">${panels}</div>
         ${s.video ? `<figure class="cz-video"><video controls preload="none" playsinline width="720" height="1280" data-rel="${esc(s.video)}" poster="${esc((s.paneller[0] || {}).gorsel || "")}" src="${esc(s.video)}"><track kind="captions" src="${esc(s.video.replace(/\.mp4$/, ".vtt"))}" srclang="tr" label="Türkçe"></video>
           <div class="cz-tools"><span class="muted small">Hız</span>${[0.75, 1, 1.25, 1.5].map((r) => `<button type="button" class="cz-rate" data-rate="${r}" aria-pressed="${(study.vrate || 1) === r}">${r}×</button>`).join("")}<button type="button" class="cz-sleep" data-sleep="30">30 dk sonra dur</button><button type="button" class="cz-off" data-off="${esc(s.video)}">Çevrimdışına al</button></div>
@@ -342,7 +354,7 @@
       v.play().catch(() => { b.hidden = false; });
     }));
     const allBtn = app.querySelector("[data-cz-all]");
-    if (allBtn) allBtn.onclick = () => { const f = app.querySelector("[data-cz-say]"); if (f) f.click(); };
+    if (allBtn) allBtn.onclick = () => { const f = app.querySelector("[data-cz-say]"); if (f) czPlay(f, 0); };
     // Panel oyunu: balonsuz panel + aynı ünitenin 4 kancası; puan yalnızca bu sayfada tutulur.
     const pool = u.seritler.flatMap((s) => s.paneller.map((p, i) => ({ s, p, i, l: czLabel(p.kanca) }))).filter((x) => x.l);
     const gBox = app.querySelector("[data-cz-game]"), gGo = app.querySelector("[data-cz-game-go]"), gSc = app.querySelector("[data-cz-game-score]");
@@ -386,14 +398,59 @@
     // seferde kuyruğa alınca çoğu zaman sessiz kalır; bu yüzden balonlar birer birer okunur.
     // Bir şerit bitince 2 sn sonra sıradakine geçer; bekleme sırasında sıradaki düğme "Durdur" olur.
     // Tek bir ses öğesi yeniden kullanılır: iOS Safari dokunuşla açılan öğede sonraki şeritleri de çalar.
-    let czTok = 0, czAud = null, czEl = null;
+    // Konum: durdurulan şerit study.aud'da kalır (czPos); düğmeye yeniden dokununca oradan sürer. Panel
+    // altındaki "Buradan dinle" o panelden, kaydırma çubuğu kaydın istenen saniyesinden başlatır; "Baştan"
+    // ve "Üniteyi baştan dinle" konumu yok sayar. Otomatik geçilen sonraki şerit de baştan başlar.
+    let czTok = 0, czAud = null, czEl = null, czCur = null, czSavedAt = 0;
+    const czStrip = (sid) => u.seritler.find((x) => String(x.id) === String(sid));
+    const czBtn = (sid) => app.querySelector(`[data-cz-say="${sid}"]`);
+    const czShowPos = (s) => {
+      const b = czBtn(s.id), pos = czPos(c, u, s);
+      if (b && !b.dataset.on) b.textContent = czSayLabel(pos);
+      const r = app.querySelector(`[data-cz-restart="${s.id}"]`);
+      if (r) r.hidden = !pos;
+      const sk = app.querySelector(`[data-cz-seek="${s.id}"]`);
+      if (sk && !sk.dataset.drag && !(czCur === s && czAud)) { sk.value = (pos && pos.at) || 0; czShowTime(s, +sk.value); }
+    };
+    const czShowTime = (s, t) => {
+      const el = app.querySelector(`[data-cz-time="${s.id}"]`);
+      if (el && s.ses) el.textContent = `${fmtClock(t)} / ${fmtClock(s.ses.sure)}`;
+    };
+    // Kayıt: sonuna 3 sn kala ya da ilk 3 sn içinde konum tutulmaz (bitti / hiç başlamadı sayılır).
+    const czSetPos = (s, v) => {
+      const aud = study.aud || (study.aud = {}), key = czPosKey(c, u, s);
+      if (v) aud[key] = v; else delete aud[key];
+      saveStudy();
+    };
+    const czSaveAudio = (s, t) => {
+      czSavedAt = Date.now();
+      const end = s.ses ? s.ses.sure : Infinity;
+      czSetPos(s, t >= 3 && t < end - 3 ? { at: Math.floor(t) } : null);
+    };
     const czMark = (sid, k) => {
       app.querySelectorAll(".cz-panel.cz-now").forEach((x) => x.classList.remove("cz-now"));
       const el = k >= 0 && document.getElementById(`s${sid}p${k + 1}`);
       if (el) { el.classList.add("cz-now"); el.scrollIntoView({ behavior: "smooth", block: "nearest" }); }
     };
-    const czReset = (b) => { delete b.dataset.on; b.textContent = "Şeridi dinle"; czMark(0, -1); };
+    // Çalan şeridi durdurur ve konumunu yazar (kayıtta saniye; cihaz sesinde panel, parts ile).
+    const czHalt = () => {
+      if (czAud && czCur) czSaveAudio(czCur, czAud.currentTime || 0);
+      if (czAud) { czAud.pause(); czAud = null; }
+      const synth = window.speechSynthesis;
+      if (synth) synth.cancel();
+      czCur = null;
+    };
+    const czReset = (b) => {
+      delete b.dataset.on;
+      const s = czStrip(b.dataset.czSay);
+      b.textContent = s ? czSayLabel(czPos(c, u, s)) : "Şeridi dinle";
+      if (s) czShowPos(s);
+      czMark(0, -1);
+    };
     const czDone = (b, tok) => {
+      const s = czStrip(b.dataset.czSay);
+      if (s) czSetPos(s, null);
+      czCur = null;
       czReset(b);
       const all = [...app.querySelectorAll("[data-cz-say]")];
       const nb = all[all.indexOf(b) + 1];
@@ -404,24 +461,36 @@
       setTimeout(() => {
         if (tok !== czTok || !nb.isConnected || !nb.dataset.on) return;
         delete nb.dataset.on;
-        nb.click();
+        czPlay(nb, 0);
       }, 2000);
     };
-    app.querySelectorAll("[data-cz-say]").forEach((b) => (b.onclick = async () => {
-      const s = u.seritler.find((x) => String(x.id) === b.dataset.czSay);
+    // from: undefined → kaldığı yerden; sayı → kaydın o saniyesi; { panel } → o panelin başı.
+    const czPlay = async (b, from) => {
+      const s = czStrip(b.dataset.czSay);
       if (!s) return;
       const synth = window.speechSynthesis;
       const tok = ++czTok;
       if (lis && lis.playing) lisStop();
-      if (synth) synth.cancel();
-      if (czAud) { czAud.pause(); czAud = null; }
-      if (b.dataset.on) { czReset(b); return; }
+      const wasOn = !!b.dataset.on && from === undefined;
+      czHalt();
       app.querySelectorAll("[data-cz-say][data-on]").forEach(czReset);
+      if (wasOn) return;
       b.dataset.on = "1"; b.textContent = "Durdur";
+      czCur = s;
+      const r = app.querySelector(`[data-cz-restart="${s.id}"]`);
+      if (r) r.hidden = false;
+      const pos = from === undefined ? czPos(c, u, s) : null;
+      const panelAt = from && typeof from === "object" ? from.panel : -1;
       if (s.ses) {
         // play() tıklamanın içinde, beklemeden çağrılır: iOS Safari başka türlü sesi engeller.
         const a = czEl || (czEl = new Audio());
         a.src = s.ses.dosya;
+        const startAt = panelAt >= 0 ? s.ses.paneller[panelAt] || 0 : typeof from === "number" ? from : (pos && pos.at) || 0;
+        // Bazı tarayıcılar meta veri gelmeden currentTime'ı kabul etmez: hem şimdi hem yüklenince ayarlanır.
+        if (startAt > 0) {
+          try { a.currentTime = startAt; } catch (e) { /* meta veri bekleniyor */ }
+          a.addEventListener("loadedmetadata", () => { if (czAud === a && Math.abs(a.currentTime - startAt) > 1) a.currentTime = startAt; }, { once: true });
+        }
         // Kilit ekranı: şerit adı + ilk panel; önceki/sonraki şerit düğmeleri sıradaki şeridi çalar.
         if ("mediaSession" in navigator) try {
           navigator.mediaSession.metadata = new MediaMetadata({
@@ -429,20 +498,26 @@
             artwork: [{ src: s.paneller[0].gorsel, sizes: "768x1029", type: "image/webp" }],
           });
           const all = [...app.querySelectorAll("[data-cz-say]")], at = all.indexOf(b);
-          const jump = (d) => () => { const t = all[at + d]; if (t) t.click(); };
+          const jump = (d) => () => { const t = all[at + d]; if (t) czPlay(t, 0); };
           navigator.mediaSession.setActionHandler("nexttrack", at < all.length - 1 ? jump(1) : null);
           navigator.mediaSession.setActionHandler("previoustrack", at > 0 ? jump(-1) : null);
           navigator.mediaSession.setActionHandler("play", () => a.play());
-          navigator.mediaSession.setActionHandler("pause", () => a.pause());
+          navigator.mediaSession.setActionHandler("pause", () => { a.pause(); czSaveAudio(s, a.currentTime || 0); });
         } catch (e) { /* eski tarayıcı */ }
         a.playbackRate = study.arate || 1;
         czAud = a;
         let k = -1;
+        const sk = app.querySelector(`[data-cz-seek="${s.id}"]`);
         a.ontimeupdate = () => {
-          if (!b.isConnected) { a.pause(); return; }
+          if (!b.isConnected) { czSaveAudio(s, a.currentTime || 0); a.pause(); return; }
+          if (czAud !== a) return;
           let j = 0;
           s.ses.paneller.forEach((t, i) => { if (a.currentTime >= t) j = i; });
           if (j !== k) { k = j; czMark(s.id, j); }
+          if (sk && !sk.dataset.drag) sk.value = Math.floor(a.currentTime);
+          czShowTime(s, a.currentTime);
+          // Sekme kapanır ya da telefon sesi keserse konum kaybolmasın: 5 sn'de bir yazılır.
+          if (Date.now() - czSavedAt > 5000) czSaveAudio(s, a.currentTime);
         };
         a.onended = () => { if (tok === czTok) { czAud = null; czDone(b, tok); } };
         try {
@@ -454,37 +529,70 @@
           showToast("Şerit kaydı açılamadı; cihaz sesiyle okunuyor.");
         }
       }
-      if (!synth) { czReset(b); showToast("Bu tarayıcı sesli okumayı desteklemiyor."); return; }
+      if (!synth) { czCur = null; czReset(b); showToast("Bu tarayıcı sesli okumayı desteklemiyor."); return; }
       const vs = await voicesReady(1500);
       if (tok !== czTok) return;
       const v = pickVoice(vs, "tr");
       if (!v) {
-        czReset(b);
+        czCur = null; czReset(b);
         showToast("Bu cihazda Türkçe okuma sesi bulunamadı.", "Nasıl eklerim?", () => { location.hash = "#/ses"; });
         return;
       }
       const parts = s.paneller.flatMap((p, k) => p.balon.flatMap((x) => listenChunks(sayText(`${x.kim}: ${x.metin}`.replace(/[[\]]/g, ""))).map((t) => ({ t, k }))));
-      let i = 0;
+      // Cihaz sesinde konum panel düzeyindedir: kayıt saniyesi varsa panel zaman çizelgesiyle panele çevrilir.
+      let p0 = panelAt >= 0 ? panelAt : pos ? (pos.p || 0) : 0;
+      if (panelAt < 0 && s.ses) {
+        const t = typeof from === "number" ? from : (pos && pos.at) || 0;
+        s.ses.paneller.forEach((x, i) => { if (t >= x) p0 = i; });
+      }
+      let i = Math.max(0, parts.findIndex((x) => x.k >= p0));
       const next = () => {
         if (tok !== czTok) return;
         if (!b.isConnected) { synth.cancel(); return; }
         if (i >= parts.length) { czDone(b, tok); return; }
         const part = parts[i++];
         czMark(s.id, part.k);
+        if (!s.ses) czSetPos(s, part.k > 0 ? { p: part.k } : null);
         const ut = new SpeechSynthesisUtterance(part.t);
         ut.lang = "tr-TR"; ut.rate = study.lrate || 1;
         try { ut.voice = v; } catch (e) { /* yalnız dil ile oku */ }
         ut.onend = next;
         ut.onerror = (e) => {
           if (tok !== czTok) return;
-          czReset(b);
+          czCur = null; czReset(b);
           if (e.error && e.error !== "interrupted" && e.error !== "canceled") showToast("Okuma durdu. Tekrar denemek için Şeridi dinle düğmesine dokun.");
         };
         synth.speak(ut);
         if (synth.paused) synth.resume();
       };
       next();
+    };
+    app.querySelectorAll("[data-cz-say]").forEach((b) => (b.onclick = () => czPlay(b)));
+    app.querySelectorAll("[data-cz-restart]").forEach((r) => (r.onclick = () => {
+      const b = czBtn(r.dataset.czRestart);
+      if (b) czPlay(b, 0);
     }));
+    app.querySelectorAll("[data-cz-from]").forEach((x) => (x.onclick = () => {
+      const [sid, k] = x.dataset.czFrom.split(":");
+      const b = czBtn(sid);
+      if (b) czPlay(b, { panel: +k });
+    }));
+    // Kaydırma çubuğu: çalarken kayıt o ana atlar; dururken bırakılınca o andan çalmaya başlar.
+    app.querySelectorAll("[data-cz-seek]").forEach((sk) => {
+      const s = czStrip(sk.dataset.czSeek);
+      if (!s) return;
+      sk.oninput = () => {
+        sk.dataset.drag = "1";
+        czShowTime(s, +sk.value);
+        if (czCur === s && czAud) czAud.currentTime = +sk.value;
+      };
+      sk.onchange = () => {
+        delete sk.dataset.drag;
+        if (czCur === s && czAud) { czAud.currentTime = +sk.value; czSaveAudio(s, +sk.value); return; }
+        const b = czBtn(s.id);
+        if (b) czPlay(b, +sk.value);
+      };
+    });
     czBindStudy(app);
     app.querySelectorAll("[data-cz-q]").forEach((li) => li.querySelectorAll("[data-cz-o]").forEach((b) => (b.onclick = () => {
       const a = +li.dataset.czA, pick = +b.dataset.czO, ok = pick === a;

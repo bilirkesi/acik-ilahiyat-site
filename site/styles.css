@@ -1658,6 +1658,11 @@ p, li, dd, blockquote, figcaption { text-wrap: pretty; }
 .cz-nuri::after { right: 1.5rem; }
 .cz-panel figcaption { order: 3; padding: .6rem .75rem .75rem; font-size: .9rem; border-top: 2px solid var(--ink); }
 .cz-no { display: inline-grid; place-items: center; width: 1.4rem; height: 1.4rem; border-radius: 50%; background: var(--navy); color: #fff; font-size: .75rem; font-weight: 700; }
+.cz-from { font: inherit; font-size: .78rem; margin-left: .25rem; padding: .15rem .5rem; border: 1px solid var(--muted); border-radius: 4px; background: var(--paper); color: var(--ink); cursor: pointer; white-space: nowrap; }
+.cz-from:hover, .cz-from:focus-visible { border-color: var(--navy); color: var(--navy); }
+.cz-seek-row { display: flex; align-items: center; gap: .6rem; max-width: 520px; margin: .5rem 0 0; }
+.cz-seek { flex: 1; min-width: 0; accent-color: var(--navy); height: 1.6rem; }
+@media print { .cz-from, .cz-seek-row, [data-cz-restart] { display: none !important; } }
 .cz-exam { display: block; margin-top: .4rem; padding: .3rem .5rem; border-left: 3px solid var(--bad); background: var(--bad-bg); font-size: .85rem; }
 .cz-tag { display: inline-block; padding: 0 .4rem; border-radius: .3rem; background: var(--bad-bg); color: var(--bad); font-size: .8rem; }
 .cz-qs { padding-left: 1.25rem; }
