@@ -66,22 +66,32 @@ for r in refs:
     ref_imgs.append(im.resize((round(im.width * k / 16) * 16, round(im.height * k / 16) * 16), Image.LANCZOS))
 print("Referans paneller:", ", ".join(refs))
 
-pipe = Flux2KleinPipeline.from_pretrained("black-forest-labs/FLUX.2-klein-4B", torch_dtype=torch.bfloat16)
-pipe.enable_model_cpu_offload()  # T4 16 GB: metin kodlayıcı ile dönüştürücü aynı anda sığmayabilir
+# Bellek: Colab T4 makinesinde 12 GB RAM var, model 16 GB. enable_model_cpu_offload parçaları RAM'de tutup ilk panelin
+# sonunda süreci öldürüyordu (^C). Bunun yerine iki aşama: (1) metin kodlayıcı GPU'da bütün istemleri kodlar ve bellekten
+# atılır, (2) çizim modeli (~8 GB) doğrudan GPU'ya yüklenir ve istem gömmeleriyle çalışır.
+import gc
+from diffusers import Flux2Transformer2DModel
+
+MODEL = "black-forest-labs/FLUX.2-klein-4B"
+jobs = []
+for i, p in enumerate(strip["paneller"], 1):
+    who = " ".join(f"{c['ad']}: {c['tanim']}" for c in d["karakterler"] if c["ad"].split()[0] in p["sahne"])
+    jobs.append((f"u{UNIT}-s{STRIP}-p{i}", f"{STYLE} {REF_NOTE if who else ''} Characters: {who} Scene (Turkish): {p['sahne']}".replace("  ", " ")))
+
+pipe = Flux2KleinPipeline.from_pretrained(MODEL, transformer=None, torch_dtype=torch.bfloat16).to("cuda")
+with torch.no_grad():
+    embeds = [pipe.encode_prompt(prompt=text, device="cuda")[0] for _, text in jobs]
+pipe.text_encoder = None
+gc.collect(); torch.cuda.empty_cache()
+pipe.transformer = Flux2Transformer2DModel.from_pretrained(MODEL, subfolder="transformer", torch_dtype=torch.bfloat16, device_map="cuda")
+print(f"İstemler kodlandı, çizim modeli GPU'da ({torch.cuda.memory_allocated() / 2**30:.1f} GB)")
 
 made = []
-for i, p in enumerate(strip["paneller"], 1):
-    name = f"u{UNIT}-s{STRIP}-p{i}"
-    who = " ".join(f"{c['ad']}: {c['tanim']}" for c in d["karakterler"] if c["ad"].split()[0] in p["sahne"])
-    prompt = f"{STYLE} {REF_NOTE if who else ''} Characters: {who} Scene (Turkish): {p['sahne']}".replace("  ", " ")
+for (name, _), emb in zip(jobs, embeds):
     t = time.time()
-    kw = dict(prompt=prompt, height=1024, width=768, guidance_scale=1.0, num_inference_steps=STEPS,
-              generator=torch.Generator("cpu").manual_seed(SEED + i))
-    try:  # çoklu referans: kart kod vermiyor, liste kabul edilmezse tek referansa düş
-        img = pipe(image=ref_imgs, **kw).images[0]
-    except (TypeError, ValueError) as e:
-        print("Çoklu referans olmadı, tek referansla:", e)
-        img = pipe(image=ref_imgs[0], **kw).images[0]
+    kw = dict(prompt_embeds=emb, height=1024, width=768, guidance_scale=1.0, num_inference_steps=STEPS,
+              generator=torch.Generator("cpu").manual_seed(SEED + len(made) + 1))
+    img = pipe(image=ref_imgs, **kw).images[0]  # image listesi çoklu referans (pipeline_flux2_klein __call__)
     img = img.convert("RGB").resize((768, 1029), Image.LANCZOS)
     img.save(f"{OUT}/{name}.webp", "WEBP", quality=75, method=6)
     made.append(name)
