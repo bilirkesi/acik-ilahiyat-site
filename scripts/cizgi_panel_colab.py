@@ -30,17 +30,20 @@ OUT = "/content/cz-panel"
 os.makedirs(OUT, exist_ok=True)
 
 # scripts/cizgi_flow_prompts.py'nin stil satırı, klein için iki değişiklikle (deneme 2): "balonlar için boş alan" klein'e
-# boş balon çizdiriyordu; gotik pencere ve katlı süs havuzu açıkça yasak. klein sayı tutturamıyor (8 tokmak yerine 4):
+# boş balon çizdiriyordu; gotik pencere ve katlı süs havuzu açıkça yasak. Ü6'da stil satırındaki "Osmanlı çeşmesi" her
+# panele katlı havuz soktu: çeşme yalnız sahne isterse çizilir ve duvara gömülü olarak tarif edilir. klein sayı tutturamıyor (8 tokmak yerine 4):
 # kancası tam sayıya dayanan panel gözle kontrol edilir, gerekirse başka CZ_SEED ile yeniden çizilir.
 STYLE = ("Ligne-claire comic panel, clean even black outlines, flat colours, warm earthy palette, "
          "simple uncluttered background, portrait 3:4. Absolutely no text, letters, numbers, "
          "speech balloons, empty balloons, panels or captions anywhere in the image. Keep the upper third "
          "calm and simple (sky or plain wall). Never depict real historical people. "
          "Setting: Turkish-Islamic culture and tradition (Ottoman-Turkish town: wooden konak houses "
-         "with cumba bay windows, cobblestones, marble Ottoman fountains, bazaar arches, a mosque dome "
+         "with cumba bay windows, cobblestones, bazaar arches, a mosque dome "
          "and minaret in the distance outdoors); no church, cross, bell tower or European shop fronts. "
-         "No Gothic, pointed-arch or European-style windows, gables or spires. Fountains are Ottoman wall "
-         "fountains (çeşme) with a marble niche and a spout; no tiered European garden fountains.")
+         "No Gothic, pointed-arch or European-style windows, gables or spires. Draw no fountain unless the "
+         "scene asks for one; a requested fountain is an Ottoman wall fountain (çeşme): a flat marble slab built into a "
+         "wall with a carved arched niche, one brass spout and a small rectangular trough, never freestanding, round, "
+         "pedestal or tiered. Drinks are only tea, water or sherbet in small tulip-shaped tea glasses.")
 REF_NOTE = ("Use the reference image only for the two characters' look (faces, hair, clothes, colours) and the "
             "line style. Do not copy its background, framing or poses: draw the scene described below.")
 
