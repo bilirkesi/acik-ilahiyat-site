@@ -9496,6 +9496,26 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       if (queue.length) ask(); else finish();
     };
   }
+  // Harita durağı = şerit. Durum, şerit sonu sorularındaki ilk cevaplardan: "bad" en az biri yanlış, "ok" hepsi
+  // doğru, "part" bir kısmı çözülmüş, "new" hiç açılmamış. İpucu kartı önce "ne vardı?" diye sorar, "Göster" ile
+  // panellerin kancalarını, SINAVDA tuzaklarını ve kitap sayfasını açar: hepsi mevcut veriden, yeni içerik yok.
+  const CZ_PIN = { ok: "hepsi doğru", bad: "yanlış var", part: "yarım", new: "henüz çözülmedi" };
+  const czPinState = (r) => r.some((x) => x === 0) ? "bad" : r.length && r.every((x) => x === 1) ? "ok" : r.some((x) => x === 1) ? "part" : "new";
+  const czHookParts = (k) => { const t = String(k || ""), m = t.search(/\s(?:SINAVDA|Tuzak)\b/); return m < 0 ? [t.trim(), ""] : [t.slice(0, m).trim(), t.slice(m).trim()]; };
+  function czPinHtml(c, u, s, h, st) {
+    const state = czPinState(s.sorular.map((q, qi) => st[`${c.slug}:${u.unite}:${s.id}:${qi}`]));
+    return `<button type="button" class="cz-pin cz-pin-${state}" data-cz-pin="${s.id}" aria-expanded="false" aria-controls="cz-pc-${s.id}" style="left:${h.x}%;top:${h.y}%" aria-label="Durak ${s.id}: ${esc(s.baslik)} (${CZ_PIN[state]})"><span>${s.id}</span></button>`;
+  }
+  function czPinCardHtml(s) {
+    const parts = s.paneller.map((p) => czHookParts(p.kanca));
+    const traps = [...new Set(parts.map((x) => x[1]).filter(Boolean))];
+    return `<div class="cz-pincard" id="cz-pc-${s.id}" data-cz-pc="${s.id}" hidden>
+        <p><b>Durak ${s.id}.</b> Bu durakta ne vardı? Önce kendin hatırla.</p>
+        <button type="button" class="btn small" data-cz-pc-show>İpucunu göster</button>
+        <div class="cz-pc-a" hidden><p class="cz-pc-t">${esc(s.baslik)}</p><ol>${parts.filter((x) => x[0]).map((x) => `<li>${esc(x[0])}</li>`).join("")}</ol>${traps.length ? `<ul class="cz-pc-trap">${traps.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}
+        <p class="muted small">Kitap s. ${esc(s.sayfalar)} · <a href="#s${s.id}" data-cz-jump="s${s.id}">Şeride git</a></p></div>
+      </div>`;
+  }
   // Panel hata bildirimi: #/talep ünite, şerit, panel ve kitap sayfasıyla dolu açılır; okur sorunu yazar.
   const czReportHref = (c, u, s, p, i) => `#/talep?tur=${encodeURIComponent("Hata bildirimi")}&ders=${encodeURIComponent(c.slug)}&mesaj=${encodeURIComponent(`Çizgi roman, Ünite ${u.unite}, Şerit ${s.id}, panel ${i + 1} (kitap s. ${p.sayfa}). Sorun: `)}`;
   function viewCizgi(c, n) {
@@ -9551,8 +9571,9 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       <p class="eyebrow">${esc(c.subject)} · Ünite ${u.unite}</p><h1>${esc(u.baslik)}</h1>
       <p class="lead muted">${esc(u.hafizaEvi)}</p>
       ${u.harita ? `<figure class="cz-map"><div class="cz-map-box"><img src="${esc(u.harita.gorsel)}" alt="Hafıza yolu haritası: ${esc(u.hafizaEvi)}" width="768" height="1029" decoding="async">
-        ${u.harita.duraklar.map((h) => { const s = u.seritler.find((x) => x.id === h.serit); return s ? `<a class="cz-pin" href="#s${s.id}" data-cz-jump="s${s.id}" style="left:${h.x}%;top:${h.y}%" title="Şerit ${s.id}: ${esc(s.baslik)}"><span>${s.id}</span></a>` : ""; }).join("")}</div>
-        <figcaption class="muted small">Hafıza yolu: duraklar ünite sırasıdır. Bir durağa dokun, o şeride git.${u.harita.duraklar.length ? " " + u.harita.duraklar.map((h) => { const s = u.seritler.find((x) => x.id === h.serit); return s ? `<b>${s.id}</b> ${esc(s.baslik.split(":")[0])}` : ""; }).join(" · ") : ""}</figcaption></figure>` : ""}
+        ${u.harita.duraklar.map((h) => { const s = u.seritler.find((x) => x.id === h.serit); return s ? czPinHtml(c, u, s, h, st) : ""; }).join("")}</div>
+        ${u.harita.duraklar.map((h) => { const s = u.seritler.find((x) => x.id === h.serit); return s ? czPinCardHtml(s) : ""; }).join("")}
+        <figcaption class="muted small">Hafıza yolu: duraklar ünite sırasıdır. Bir durağa dokun: önce ne olduğunu hatırla, sonra ipucunu aç. <span class="cz-pin-key"><i class="cz-pin-ok"></i> hepsi doğru <i class="cz-pin-bad"></i> yanlış var <i class="cz-pin-part"></i> yarım <i class="cz-pin-new"></i> çözülmedi</span>${u.harita.duraklar.length ? " " + u.harita.duraklar.map((h) => { const s = u.seritler.find((x) => x.id === h.serit); return s ? `<b>${s.id}</b> ${esc(s.baslik.split(":")[0])}` : ""; }).join(" · ") : ""}</figcaption></figure>` : ""}
       ${czKuralHtml(u)}
       ${czTuzakHtml(c, u, st)}
       <p class="muted small">${d.karakterler.filter((k) => u.seritler.some((s) => s.paneller.some((p) => p.balon.some((b) => k.ad.startsWith(b.kim))))).map((k) => `<b>${esc(k.ad)}</b>: ${esc(k.tanim)}`).join(" ")} ${esc(d.not)}</p>
@@ -9642,6 +9663,25 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     };
     if (gGo) { if (pool.length < 4) gGo.closest(".cz-game").hidden = true; else gGo.onclick = gRound; }
     bindCzHareke(u);
+    app.querySelectorAll("[data-cz-pin]").forEach((b) => (b.onclick = () => {
+      const open = b.getAttribute("aria-expanded") === "true";
+      app.querySelectorAll("[data-cz-pin]").forEach((x) => x.setAttribute("aria-expanded", "false"));
+      app.querySelectorAll("[data-cz-pc]").forEach((x) => (x.hidden = true));
+      if (open) return;
+      const card = app.querySelector(`[data-cz-pc="${b.dataset.czPin}"]`);
+      b.setAttribute("aria-expanded", "true");
+      card.hidden = false;
+      card.querySelector(".cz-pc-a").hidden = true;
+      card.querySelector("[data-cz-pc-show]").hidden = false;
+      card.querySelector("[data-cz-pc-show]").focus({ preventScroll: true });
+      card.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }));
+    app.querySelectorAll("[data-cz-pc-show]").forEach((b) => (b.onclick = () => {
+      b.hidden = true;
+      const a = b.parentElement.querySelector(".cz-pc-a");
+      a.hidden = false;
+      a.querySelector("a").focus();
+    }));
     app.querySelectorAll("[data-cz-jump]").forEach((a) => (a.onclick = (e) => {
       e.preventDefault();
       const t = document.getElementById(a.dataset.czJump);
@@ -9858,7 +9898,18 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       if (!(li.dataset.czQ in st)) { st[li.dataset.czQ] = ok ? 1 : 0; saveStudy(); }
       // İlk cevap kart olarak da yazılır: yanlışsa Hatalarım'a düşer, doğruysa aralıklı tekrara girer.
       if (!study.cards["z:" + li.dataset.czQ]) { recordAnswer("z:" + li.dataset.czQ, ok, ok ? 3 : 1, "fresh"); saveStudy(); }
+      czPaintPin(li.dataset.czQ);
     })));
+  }
+  // Şerit sorusu cevaplanınca haritadaki durağın rengi ve etiketi yenilenir.
+  function czPaintPin(qkey) {
+    const base = qkey.slice(0, qkey.lastIndexOf(":")), sid = base.slice(base.lastIndexOf(":") + 1);
+    const pin = app.querySelector(`[data-cz-pin="${sid}"]`);
+    if (!pin) return;
+    const st = study.cizgi || {};
+    const state = czPinState([...app.querySelectorAll(`[data-cz-q^="${base}:"]`)].map((li) => st[li.dataset.czQ]));
+    pin.className = `cz-pin cz-pin-${state}`;
+    pin.setAttribute("aria-label", pin.getAttribute("aria-label").replace(/\([^)]*\)$/, `(${CZ_PIN[state]})`));
   }
 
   const OKUMA = () => window.OKUMA || {};

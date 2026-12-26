@@ -226,6 +226,41 @@ class TestCizgiConceptPanel(unittest.TestCase):
         self.assertIn('parts[0] === "kavram") { need.add("interactive"); if (COURSES.some((c) => (c.cizgi || []).length)) need.add("cizgi"); }', APP)
 
 
+@unittest.skipUnless(shutil.which("node"), "node yok")
+class TestCizgiMapPins(unittest.TestCase):
+    """Harita durağı: renk şerit sorularının ilk cevaplarından; kart önce sorar, kancayı ve tuzağı sonra açar."""
+
+    def _run(self, expr: str) -> object:
+        start = APP.index("  const CZ_PIN = {")
+        block = APP[start:APP.index("  function czPinHtml(", start)]
+        out = subprocess.run(["node", "-e", block + "\nprocess.stdout.write(JSON.stringify(" + expr + "));"],
+                             capture_output=True, text=True, encoding="utf-8", check=True).stdout
+        return json.loads(out)
+
+    def test_state_follows_first_answers(self) -> None:
+        self.assertEqual(self._run("[czPinState([]), czPinState([undefined, undefined]), czPinState([1, undefined]), czPinState([1, 1]), czPinState([1, 0])]"),
+                         ["new", "new", "part", "ok", "bad"])
+
+    def test_hook_is_split_from_its_exam_trap(self) -> None:
+        self.assertEqual(self._run('czHookParts("Kapı = Mondros. SINAVDA: tuzak şık")'), ["Kapı = Mondros.", "SINAVDA: tuzak şık"])
+        self.assertEqual(self._run('czHookParts("Doğu-K, Batı-A")'), ["Doğu-K, Batı-A", ""])
+
+    def test_map_renders_buttons_cards_and_repaints(self) -> None:
+        self.assertIn("return s ? czPinHtml(c, u, s, h, st) : \"\";", APP)
+        self.assertIn("return s ? czPinCardHtml(s) : \"\";", APP)
+        self.assertIn('data-cz-pin="${s.id}" aria-expanded="false" aria-controls="cz-pc-${s.id}"', APP)
+        self.assertIn('<div class="cz-pc-a" hidden>', APP)
+        self.assertIn("czPaintPin(li.dataset.czQ);", APP)
+        for f in ALL:
+            d = json.loads(f.read_text(encoding="utf-8"))
+            for u in d["uniteler"]:
+                ids = {s["id"] for s in u["seritler"]}
+                for h in (u.get("harita") or {}).get("duraklar", []):
+                    with self.subTest(slug=f.parent.name, unite=u["unite"], serit=h["serit"]):
+                        self.assertIn(h["serit"], ids)
+                        self.assertTrue(0 <= h["x"] <= 100 and 0 <= h["y"] <= 100)
+
+
 class TestCizgiStyleRules(unittest.TestCase):
     """content_check.style_cizgi: SKILL.md adım 4'teki yazım kuralları her derste ve yeni ünitede otomatik denetlenir."""
 
