@@ -229,7 +229,21 @@ class TestCizgiBundle(unittest.TestCase):
         body = APP[i:APP.index("data-cz-q", i)]
         self.assertIn("czDone(b, tok)", body[body.index("a.onended"):])
         self.assertIn("if (i >= parts.length) { czDone(b, tok); return; }", body)
-        self.assertRegex(body, r"setTimeout\(\(\) => \{[^}]*tok !== czTok[\s\S]*?nb\.click\(\);\s*\}, 2000\)")
+        self.assertRegex(body, r"setTimeout\(\(\) => \{[^}]*tok !== czTok[\s\S]*?czPlay\(nb, 0\);\s*\}, 2000\)")
+
+    def test_strip_resumes_where_it_was_left(self) -> None:
+        """Durdurulan şerit study.aud'da kalır; düğme oradan sürer, panel/çubuk/Baştan başka yerden başlatır."""
+        i = APP.index("function bindCizgi")
+        body = APP[i:APP.index("data-cz-q", i)]
+        self.assertIn("czSaveAudio(czCur, czAud.currentTime", body)
+        self.assertIn("(b.onclick = () => czPlay(b))", body)
+        self.assertIn("czPlay(b, { panel: +k })", body)
+        self.assertIn("czPlay(b, +sk.value)", body)
+        self.assertIn("czPlay(b, 0)", body)
+        self.assertIn("if (s) czSetPos(s, null);", body[body.index("const czDone"):])
+        self.assertIn("s.ses.paneller[panelAt]", body)
+        self.assertIn('data-cz-from="${s.id}:${i}"', APP)
+        self.assertIn('data-cz-seek="${s.id}"', APP)
 
     def test_strip_audio_goes_into_the_audio_pack(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
