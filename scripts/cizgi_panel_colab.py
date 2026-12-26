@@ -42,7 +42,8 @@ STYLE = ("Ligne-claire comic panel, clean even black outlines, flat colours, war
          "with cumba bay windows, cobblestones, bazaar arches, a mosque dome "
          "and minaret in the distance outdoors); no church, cross, bell tower or European shop fronts. "
          "No Gothic, pointed-arch or European-style windows, gables or spires. Draw no fountain, tap, spout, "
-         "basin, cup or glass unless the scene describes one. Everyone stands on solid ground, never on water.")
+         "basin, cup or glass unless the scene describes one. Everyone stands on solid ground, never on water. "
+         "No crosses anywhere: every dome and minaret ends in a crescent finial (alem).")
 REF_NOTE = ("Use the reference image only for the two characters' look (faces, hair, clothes, colours) and the "
             "line style. Do not copy its background, framing or poses: draw the scene described below.")
 
