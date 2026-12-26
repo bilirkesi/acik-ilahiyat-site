@@ -28,7 +28,7 @@ NotebookLM Comics'in güçlü yanları (tek görsel kural, tuzakları hikâyeye 
 - Kaynak sırası `university.json` `grounding`: Kitap > AÖF özet/infografik > çıkmış > altyazı.
 
 ## Adımlar
-1. **Konu seç.** `data/<slug>/past_exams.json` (`encoding="utf-8-sig"`) ve `#/sikcikan`'dan en çok sorulan üniteyi say (final için `exam` final+yaz; vize kapsamı `courses.json` `vize_chapters`, yoksa ilk yarı). `unite` = AÖF kitap ünitesi (site bölümü değil). Kullanıcının terimi kitapta yoksa en yakın kitap terimini seç ve söyle.
+1. **Konu seç.** Önce `python3 scripts/content_coverage.py --cizgi-sira` (çizgi romanı olmayan üniteler, dersin final sorularındaki paya göre; `hepsi` tüm arşiv). Sonra `data/<slug>/past_exams.json` (`encoding="utf-8-sig"`) ve `#/sikcikan`'dan en çok sorulan konuları say (final için `exam` final+yaz; vize kapsamı `courses.json` `vize_chapters`, yoksa ilk yarı). `unite` = AÖF kitap ünitesi (site bölümü değil). Kullanıcının terimi kitapta yoksa en yakın kitap terimini seç ve söyle.
 2. **Kitabı oku.** Kitap PDF'i kullanıcının PC'sinde (`...\assets\<slug>\aof\<DERS> - Kitap.pdf` ya da İndirilenler) ya da Gemini Notebook kaynağında (`document.body.innerText`; sayfa numarası yok, içindekilerden al). Basılı sayfa = PDF sayfası − ön sayfa (Türk Dili 12, Mezhepler 10, Osmanlıca 8).
 3. **Senaryo.** Hafıza yolu kur (`hafizaEvi`: konak, kale, kervansaray, su yolu): her şerit bir durak, sıra ünite sırası. 5-7 şerit × 5 panel, şerit başına 2 çıkmış soru. Panel: `sahne` (yazısız), 1-2 `balon` (`kim`: Defne|Nuri, ≤ ~30 sözcük), `kanca` (hatırlatıcı + "SINAVDA tuzak"), `sayfa`, varsa `cikmis[{konu, sinav, sayfa}]`. Soru: 5 şık, `cevap`, `sayfa`, `cikmis`. Teknikler: kelime kökü kancası, karşıtlık, kısaltma, sayı = nesne, "boş yer" kancası (hangisi değildir), kültür nesnesi metaforu.
 4. **Kural, tuzak, özet.**
@@ -55,6 +55,7 @@ NotebookLM Comics'in güçlü yanları (tek görsel kural, tuzakları hikâyeye 
 10. **Raporla.** Kısa özet: şerit/panel/soru sayısı, kural, tuzaklar, kendi gözden geçirmenin sonucu, PR bağlantısı; sesi teklif et.
 
 ## Kontrol listesi
+- [ ] Paneller bütçede (`TestCizgiBudget`: panel ≤ 250 KB, ünite ortalaması ≤ 150 KB, ünite ≤ 6 MB); dersin çevrimdışı paketi 20/50 MB içinde (`tests/test_offline_packs.py`). Aşarsa WebP kalite 75 ile yeniden kaydet.
 - [ ] Her panel var (`u<ü>-s<ş>-p<n>.webp`), yazısız, gerçek kişi yok, mekân kültüre uygun.
 - [ ] Balon, kanca, soru, tuzak, özet kitapla aynı ve sayfalı; kitap hatası aktarılmadı.
 - [ ] Kural iki yanı nesneye bağlı; renkler panelle çakışmıyor.

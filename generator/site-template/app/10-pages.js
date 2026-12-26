@@ -182,7 +182,7 @@
             ${COURSES.map((c) => `<option${c.subject === ders ? " selected" : ""}>${esc(c.subject)}</option>`).join("")}
           </select></label>
         <label class="field talep-msg"><span>Mesajın</span>
-          <textarea name="mesaj" required minlength="10" maxlength="3000" rows="6" aria-describedby="talep-msg-help" placeholder="Örn. Türk Dili 3. ünite testinde 5. sorunun cevabı kitapla uyuşmuyor."></textarea>
+          <textarea name="mesaj" required minlength="10" maxlength="3000" rows="6" aria-describedby="talep-msg-help" placeholder="Örn. Türk Dili 3. ünite testinde 5. sorunun cevabı kitapla uyuşmuyor.">${esc(String(query.mesaj || "").slice(0, 300))}</textarea>
           <small id="talep-msg-help" class="muted">En az 10, en çok 3000 karakter. Hata bildiriyorsan sayfayı ve soruyu yaz.</small></label>
         <label class="field"><span>Adın (isteğe bağlı)</span>
           <input name="ad" maxlength="60" autocomplete="name"></label>
@@ -219,6 +219,8 @@
         if (bad) bad.focus();
         return;
       }
+      // Panelden gelen ön dolu mesaj: "Sorun:" boş kaldıysa gönderme.
+      if (/Sorun:\s*$/.test(f.mesaj.value)) { status.textContent = "Sorunu \"Sorun:\" sözcüğünden sonra yaz."; f.mesaj.focus(); return; }
       const t = {
         id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6),
         tur: f.tur.value, ders: f.ders.value, mesaj: f.mesaj.value.trim(),

@@ -5067,6 +5067,34 @@
     for (const u of units.values()) Object.assign(u, accuracyOf(u.cards), { open: u.cards.filter((c) => c.ok === false).length });
     return [...units.values()];
   }
+  // Çizgi roman etkisi, okurun kendi verisiyle: çizgi romanı olan derslerde sınav tipi soruların (çıkmış vize,
+  // final, ünite quiz'i; şerit soruları "z:" sayılmaz, onlar şeridin hemen ardından çözülür) doğruluğu,
+  // çizgi romanlı ve çizgi romansız ünitelerde ayrı. Üniteler aynı zorlukta değil: bir ipucu, deney değil.
+  const CZ_MIN = 20;
+  function czEffect() {
+    const bank = questionBank();
+    const has = new Map(COURSES.filter((c) => (c.cizgi || []).length).map((c) => [c.slug, new Set(c.cizgi.map((u) => u.unite))]));
+    const g = { y: [], n: [] };
+    for (const [id, card] of Object.entries(study.cards)) {
+      if (!["p", "f", "u"].includes(sourceOf(id))) continue;
+      const x = bank.get(id), set = x && has.get(x.slug);
+      if (!set || !x.unit) continue;
+      g[set.has(x.unit) ? "y" : "n"].push(card);
+    }
+    return { y: accuracyOf(g.y), n: accuracyOf(g.n) };
+  }
+  function czEffectHtml() {
+    if (!COURSES.some((c) => (c.cizgi || []).length)) return "";
+    const { y, n } = czEffect();
+    const head = `<h2>Çizgi roman işe yarıyor mu?</h2>`;
+    if (y.n < CZ_MIN || n.n < CZ_MIN) return `${head}<p class="muted">Çizgi romanlı ve çizgi romansız ünitelerden en az ${CZ_MIN}'şer sınav sorusu çözünce burada ikisinin doğruluğunu karşılaştırırız. Şimdilik ${y.n} ve ${n.n} cevap var.</p>`;
+    const d = Math.round((y.p - n.p) * 100);
+    return `${head}<div class="kpi-grid">
+        <div class="desk-card kpi"><span class="desk-k">Çizgi romanlı ünitelerde</span><b>${pct(y.p)}</b><span class="muted small">${y.n} cevap</span></div>
+        <div class="desk-card kpi"><span class="desk-k">Çizgi romansız ünitelerde</span><b>${pct(n.p)}</b><span class="muted small">${n.n} cevap</span></div>
+      </div>
+      <p class="muted small">Yalnız sınav tipi sorular (çıkmış, final, ünite quiz'i) sayılır; şerit sonu soruları dışarıda. Fark ${d > 0 ? `+${d}` : d} puan. Üniteler aynı zorlukta olmadığı için bu bir ipucudur, kesin sonuç değil.</p>`;
+  }
   const accClass = (p) => (p >= 0.8 ? "a4" : p >= 0.65 ? "a3" : p >= 0.5 ? "a2" : "a1");
 
   // "Emin misin?" isabeti: eminim / kararsızım / attım cevaplarının doğruluğu ve hâlâ açık "yanlış bildiklerin".
@@ -5224,6 +5252,7 @@
         return `<div class="unit-map"><h3>${esc(r.c.subject)}</h3><div class="unit-grid">${us.map((u) => `<a class="unit-cell ${accClass(u.p)}" href="#/karisik?ders=${u.slug}&unite=${u.unit}&mod=alistirma" title="${esc(u.title)}"><b>${u.unit}</b><span>${pct(u.p)}</span><small>${u.n} cevap</small></a>`).join("")}</div></div>`;
       }).join("")}
       <p class="muted small acc-legend"><span class="unit-cell a1"></span> %50 altı <span class="unit-cell a2"></span> %50-65 <span class="unit-cell a3"></span> %65-80 <span class="unit-cell a4"></span> %80 üstü</p>
+      ${czEffectHtml()}
       ${calibHtml(cards)}
       ${bySource.length > 1 ? `<h2>Kaynağa göre</h2><div class="week-grid">${bySource.map((s) => `<div class="stat"><b>${pct(s.p)}</b><span>${esc(s.label)} · ${s.n} cevap</span></div>`).join("")}</div>` : ""}
       <h2>Deneme sınavları</h2>
@@ -7201,7 +7230,7 @@
             ${COURSES.map((c) => `<option${c.subject === ders ? " selected" : ""}>${esc(c.subject)}</option>`).join("")}
           </select></label>
         <label class="field talep-msg"><span>Mesajın</span>
-          <textarea name="mesaj" required minlength="10" maxlength="3000" rows="6" aria-describedby="talep-msg-help" placeholder="Örn. Türk Dili 3. ünite testinde 5. sorunun cevabı kitapla uyuşmuyor."></textarea>
+          <textarea name="mesaj" required minlength="10" maxlength="3000" rows="6" aria-describedby="talep-msg-help" placeholder="Örn. Türk Dili 3. ünite testinde 5. sorunun cevabı kitapla uyuşmuyor.">${esc(String(query.mesaj || "").slice(0, 300))}</textarea>
           <small id="talep-msg-help" class="muted">En az 10, en çok 3000 karakter. Hata bildiriyorsan sayfayı ve soruyu yaz.</small></label>
         <label class="field"><span>Adın (isteğe bağlı)</span>
           <input name="ad" maxlength="60" autocomplete="name"></label>
@@ -7238,6 +7267,8 @@
         if (bad) bad.focus();
         return;
       }
+      // Panelden gelen ön dolu mesaj: "Sorun:" boş kaldıysa gönderme.
+      if (/Sorun:\s*$/.test(f.mesaj.value)) { status.textContent = "Sorunu \"Sorun:\" sözcüğünden sonra yaz."; f.mesaj.focus(); return; }
       const t = {
         id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6),
         tur: f.tur.value, ders: f.ders.value, mesaj: f.mesaj.value.trim(),
@@ -9450,6 +9481,8 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       if (queue.length) ask(); else finish();
     };
   }
+  // Panel hata bildirimi: #/talep ünite, şerit, panel ve kitap sayfasıyla dolu açılır; okur sorunu yazar.
+  const czReportHref = (c, u, s, p, i) => `#/talep?tur=${encodeURIComponent("Hata bildirimi")}&ders=${encodeURIComponent(c.slug)}&mesaj=${encodeURIComponent(`Çizgi roman, Ünite ${u.unite}, Şerit ${s.id}, panel ${i + 1} (kitap s. ${p.sayfa}). Sorun: `)}`;
   function viewCizgi(c, n) {
     const { d, u, us } = cizgiUnit(c, n);
     const crumbs = `<p class="crumbs"><a href="#/">Katalog</a> / <a href="#/course/${c.slug}">${esc(c.subject)}</a> / `;
@@ -9473,7 +9506,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       const panels = s.paneller.map((p, i) => `<figure class="cz-panel" id="s${s.id}p${i + 1}">
           ${czBalsHtml(p, hl)}
           ${p.klip ? `<div class="cz-klip">` : ""}<img src="${esc(p.gorsel)}" alt="${esc(p.sahne)}" width="768" height="1029" loading="lazy" decoding="async">${p.klip ? `<button type="button" class="btn small" data-cz-klip="${esc(p.klip)}">Canlandır</button></div>` : ""}
-          <figcaption><span class="cz-no">${i + 1}</span> <b>Hafıza kancası:</b> ${hl(p.kanca)} <span class="muted small">Kitap s. ${esc(p.sayfa)}</span> <button type="button" class="cz-from" data-cz-from="${s.id}:${i}" aria-label="Şerit ${s.id}, panel ${i + 1}: buradan dinle">▶ Buradan dinle</button>
+          <figcaption><span class="cz-no">${i + 1}</span> <b>Hafıza kancası:</b> ${hl(p.kanca)} <span class="muted small">Kitap s. ${esc(p.sayfa)}</span> <button type="button" class="cz-from" data-cz-from="${s.id}:${i}" aria-label="Şerit ${s.id}, panel ${i + 1}: buradan dinle">▶ Buradan dinle</button> <a class="cz-report" href="${czReportHref(c, u, s, p, i)}" aria-label="Şerit ${s.id}, panel ${i + 1}: hata bildir">Hata bildir</a>
             ${(p.cikmis || []).map((x) => `<span class="cz-exam"><b>Sınavda çıktı</b> ${esc(x.sinav)}: ${esc(x.konu)} <span class="muted">(kitap s. ${esc(x.sayfa)})</span></span>`).join("")}</figcaption>
         </figure>`).join("");
       const qs = s.sorular.map((q, qi) => {

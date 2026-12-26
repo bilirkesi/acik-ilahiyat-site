@@ -635,6 +635,34 @@
     for (const u of units.values()) Object.assign(u, accuracyOf(u.cards), { open: u.cards.filter((c) => c.ok === false).length });
     return [...units.values()];
   }
+  // Çizgi roman etkisi, okurun kendi verisiyle: çizgi romanı olan derslerde sınav tipi soruların (çıkmış vize,
+  // final, ünite quiz'i; şerit soruları "z:" sayılmaz, onlar şeridin hemen ardından çözülür) doğruluğu,
+  // çizgi romanlı ve çizgi romansız ünitelerde ayrı. Üniteler aynı zorlukta değil: bir ipucu, deney değil.
+  const CZ_MIN = 20;
+  function czEffect() {
+    const bank = questionBank();
+    const has = new Map(COURSES.filter((c) => (c.cizgi || []).length).map((c) => [c.slug, new Set(c.cizgi.map((u) => u.unite))]));
+    const g = { y: [], n: [] };
+    for (const [id, card] of Object.entries(study.cards)) {
+      if (!["p", "f", "u"].includes(sourceOf(id))) continue;
+      const x = bank.get(id), set = x && has.get(x.slug);
+      if (!set || !x.unit) continue;
+      g[set.has(x.unit) ? "y" : "n"].push(card);
+    }
+    return { y: accuracyOf(g.y), n: accuracyOf(g.n) };
+  }
+  function czEffectHtml() {
+    if (!COURSES.some((c) => (c.cizgi || []).length)) return "";
+    const { y, n } = czEffect();
+    const head = `<h2>Çizgi roman işe yarıyor mu?</h2>`;
+    if (y.n < CZ_MIN || n.n < CZ_MIN) return `${head}<p class="muted">Çizgi romanlı ve çizgi romansız ünitelerden en az ${CZ_MIN}'şer sınav sorusu çözünce burada ikisinin doğruluğunu karşılaştırırız. Şimdilik ${y.n} ve ${n.n} cevap var.</p>`;
+    const d = Math.round((y.p - n.p) * 100);
+    return `${head}<div class="kpi-grid">
+        <div class="desk-card kpi"><span class="desk-k">Çizgi romanlı ünitelerde</span><b>${pct(y.p)}</b><span class="muted small">${y.n} cevap</span></div>
+        <div class="desk-card kpi"><span class="desk-k">Çizgi romansız ünitelerde</span><b>${pct(n.p)}</b><span class="muted small">${n.n} cevap</span></div>
+      </div>
+      <p class="muted small">Yalnız sınav tipi sorular (çıkmış, final, ünite quiz'i) sayılır; şerit sonu soruları dışarıda. Fark ${d > 0 ? `+${d}` : d} puan. Üniteler aynı zorlukta olmadığı için bu bir ipucudur, kesin sonuç değil.</p>`;
+  }
   const accClass = (p) => (p >= 0.8 ? "a4" : p >= 0.65 ? "a3" : p >= 0.5 ? "a2" : "a1");
 
   // "Emin misin?" isabeti: eminim / kararsızım / attım cevaplarının doğruluğu ve hâlâ açık "yanlış bildiklerin".
@@ -792,6 +820,7 @@
         return `<div class="unit-map"><h3>${esc(r.c.subject)}</h3><div class="unit-grid">${us.map((u) => `<a class="unit-cell ${accClass(u.p)}" href="#/karisik?ders=${u.slug}&unite=${u.unit}&mod=alistirma" title="${esc(u.title)}"><b>${u.unit}</b><span>${pct(u.p)}</span><small>${u.n} cevap</small></a>`).join("")}</div></div>`;
       }).join("")}
       <p class="muted small acc-legend"><span class="unit-cell a1"></span> %50 altı <span class="unit-cell a2"></span> %50-65 <span class="unit-cell a3"></span> %65-80 <span class="unit-cell a4"></span> %80 üstü</p>
+      ${czEffectHtml()}
       ${calibHtml(cards)}
       ${bySource.length > 1 ? `<h2>Kaynağa göre</h2><div class="week-grid">${bySource.map((s) => `<div class="stat"><b>${pct(s.p)}</b><span>${esc(s.label)} · ${s.n} cevap</span></div>`).join("")}</div>` : ""}
       <h2>Deneme sınavları</h2>

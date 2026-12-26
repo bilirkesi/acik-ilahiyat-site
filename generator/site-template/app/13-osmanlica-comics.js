@@ -243,6 +243,8 @@
       if (queue.length) ask(); else finish();
     };
   }
+  // Panel hata bildirimi: #/talep ünite, şerit, panel ve kitap sayfasıyla dolu açılır; okur sorunu yazar.
+  const czReportHref = (c, u, s, p, i) => `#/talep?tur=${encodeURIComponent("Hata bildirimi")}&ders=${encodeURIComponent(c.slug)}&mesaj=${encodeURIComponent(`Çizgi roman, Ünite ${u.unite}, Şerit ${s.id}, panel ${i + 1} (kitap s. ${p.sayfa}). Sorun: `)}`;
   function viewCizgi(c, n) {
     const { d, u, us } = cizgiUnit(c, n);
     const crumbs = `<p class="crumbs"><a href="#/">Katalog</a> / <a href="#/course/${c.slug}">${esc(c.subject)}</a> / `;
@@ -266,7 +268,7 @@
       const panels = s.paneller.map((p, i) => `<figure class="cz-panel" id="s${s.id}p${i + 1}">
           ${czBalsHtml(p, hl)}
           ${p.klip ? `<div class="cz-klip">` : ""}<img src="${esc(p.gorsel)}" alt="${esc(p.sahne)}" width="768" height="1029" loading="lazy" decoding="async">${p.klip ? `<button type="button" class="btn small" data-cz-klip="${esc(p.klip)}">Canlandır</button></div>` : ""}
-          <figcaption><span class="cz-no">${i + 1}</span> <b>Hafıza kancası:</b> ${hl(p.kanca)} <span class="muted small">Kitap s. ${esc(p.sayfa)}</span> <button type="button" class="cz-from" data-cz-from="${s.id}:${i}" aria-label="Şerit ${s.id}, panel ${i + 1}: buradan dinle">▶ Buradan dinle</button>
+          <figcaption><span class="cz-no">${i + 1}</span> <b>Hafıza kancası:</b> ${hl(p.kanca)} <span class="muted small">Kitap s. ${esc(p.sayfa)}</span> <button type="button" class="cz-from" data-cz-from="${s.id}:${i}" aria-label="Şerit ${s.id}, panel ${i + 1}: buradan dinle">▶ Buradan dinle</button> <a class="cz-report" href="${czReportHref(c, u, s, p, i)}" aria-label="Şerit ${s.id}, panel ${i + 1}: hata bildir">Hata bildir</a>
             ${(p.cikmis || []).map((x) => `<span class="cz-exam"><b>Sınavda çıktı</b> ${esc(x.sinav)}: ${esc(x.konu)} <span class="muted">(kitap s. ${esc(x.sayfa)})</span></span>`).join("")}</figcaption>
         </figure>`).join("");
       const qs = s.sorular.map((q, qi) => {
