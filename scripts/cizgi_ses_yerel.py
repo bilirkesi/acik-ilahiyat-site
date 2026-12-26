@@ -36,6 +36,17 @@ SIRA = {"bir": "birinci", "iki": "ikinci", "üç": "üçüncü", "dört": "dörd
 ROMA = {"I": 1, "II": 2, "III": 3, "IV": 4, "V": 5, "VI": 6, "VII": 7, "VIII": 8, "IX": 9, "X": 10}
 ARAP = re.compile(r"\s*[\u0600-\u06FF\u0750-\u077F\uFB50-\uFDFF\uFE70-\uFEFF]+")
 BUYUK = "A-ZÂÎÛÇĞİÖŞÜ"
+# Modelin yanlış okuduğu kelimeler için TTS'e giden yazım (balon metni değişmez). Her satır Chatterbox ve
+# faster-whisper ile denendi: "İshak" -> "İşhak", "ictihat" -> "iktihat", "özlü" -> "özcü/özgü", "fiil" -> "fi" okunuyordu.
+TELAFFUZ = [
+    (r"\bİshak", "İs hak"),
+    (r"\b([iİ])ctihat", r"\1çtihat"),
+    (r"\bözlü\b", "öz lü"),
+    (r"\b([fF])iil", r"\1îil"),
+    (r"\b([fF])â'il", r"\1â il"),
+    (r"\b([mM])ef'ûl", r"\1ef ûl"),
+    (r"\b([eE])f'al'", r"\1fal'"),
+]
 
 
 def sayi(n: int) -> str:
@@ -86,6 +97,8 @@ def okunus(t: str) -> str:
     t = re.sub(r"\s*,\s*,", ",", t)
     t = re.sub(r",\s*([:.;])", r"\1", t)
     t = re.sub(r"\s+,", ",", t)
+    for kalip, yazim in TELAFFUZ:
+        t = re.sub(kalip, yazim, t)
     return re.sub(r"\s{2,}", " ", t).strip()
 
 

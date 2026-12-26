@@ -484,6 +484,14 @@ class TestCizgiSesYerel(unittest.TestCase):
                          "Muhammed bin Abdülvahhâb, bin yedi yüz üç ile bin yedi yüz doksan iki, Selefiyye")
         self.assertEqual(o("'Hak-Muhammed-Ali' pe پ"), "'Hak Muhammed Ali' pe")
 
+    def test_misread_words_get_their_tts_spelling(self) -> None:
+        o = self.mod.okunus
+        self.assertEqual(o("Baba İshak önderliğinde"), "Baba İs hak önderliğinde")
+        self.assertEqual(o("ictihat kapısını"), "içtihat kapısını")
+        self.assertEqual(o("birkaç özlü söz"), "birkaç öz lü söz")
+        self.assertEqual(o("fiil, isim; Fiillerin"), "fîil, isim; Fîillerin")
+        self.assertEqual(o("ism-i fâ'il, ism-i mef'ûl, ef'al'in"), "ism i fâ il, ism i mef ûl, efal'in")
+
     def test_every_balloon_reaches_tts_without_digits(self) -> None:
         for f in ALL:
             for u in json.loads(f.read_text(encoding="utf-8"))["uniteler"]:

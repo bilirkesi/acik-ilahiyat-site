@@ -2436,13 +2436,13 @@
      ],
      "ses": {
       "dosya": "audio/islam-mezhepleri-tarihi/cizgi-u8-s1.mp3",
-      "sure": 80.2,
+      "sure": 79.0,
       "paneller": [
        0.0,
        15.43,
        30.66,
-       49.57,
-       67.24
+       48.44,
+       66.11
       ],
       "kaynak": "Chatterbox açık kaynak TTS, API'siz"
      }
@@ -3062,7 +3062,7 @@
     {
      "kelime": "Hadis Ayıklaması",
      "soru": "İhyacılığın temel meselelerinden biri zayıf hadisleri ayıklamak mıdır?",
-     "cevap": "Hayır. Temel meseleler: dinin ana kaynaklarına dönüş ve İslam'ı hayata hakim kılmak, ictihat kapısını yeniden açmak, taklitçiliğe karşı çıkmak, seçmeci usuller, tasavvuf ve tarikat eleştirisi, eğitim-öğretimin ıslahı, ittihad-ı İslâm, millete vekalet, reddiyeler, kadın hakları ve mucizelerin aklîleştirilmesi. Hadis ayıklaması bu listede yok.",
+     "cevap": "Hayır. Temel meseleler: dinin ana kaynaklarına dönüş ve İslam'ı hayata hakim kılmak, içtihat kapısını yeniden açmak, taklitçiliğe karşı çıkmak, seçmeci usuller, tasavvuf ve tarikat eleştirisi, eğitim-öğretimin ıslahı, ittihad-ı İslâm, millete vekalet, reddiyeler, kadın hakları ve mucizelerin aklîleştirilmesi. Hadis ayıklaması bu listede yok.",
      "serit": 1,
      "panel": 1,
      "sayfa": "183-184",
@@ -3118,7 +3118,7 @@
      [
       "Kaynak",
       "Selefin örneği; sahâbe",
-      "Kur'an ve sünnet; ictihat",
+      "Kur'an ve sünnet; içtihat",
       "Akıl ve metin",
       "Ezelî hikmet; tasavvuf"
      ],
@@ -3211,7 +3211,7 @@
        "balon": [
         {
          "kim": "Nuri",
-         "metin": "İhya'nın temel meseleleri sekizdir: ana kaynaklara dönüş, ictihat kapısını yeniden açmak, taklitçiliğe karşı çıkmak, seçmeci usuller, tasavvuf ve tarikat eleştirisi."
+         "metin": "İhya'nın temel meseleleri sekizdir: ana kaynaklara dönüş, içtihat kapısını yeniden açmak, taklitçiliğe karşı çıkmak, seçmeci usuller, tasavvuf ve tarikat eleştirisi."
         },
         {
          "kim": "Defne",
@@ -3342,13 +3342,13 @@
      ],
      "ses": {
       "dosya": "audio/islam-mezhepleri-tarihi/cizgi-u10-s1.mp3",
-      "sure": 107.2,
+      "sure": 106.6,
       "paneller": [
        0.0,
-       27.91,
-       45.66,
-       64.45,
-       82.8
+       27.24,
+       44.99,
+       63.78,
+       82.13
       ],
       "kaynak": "Chatterbox açık kaynak TTS, API'siz"
      }
