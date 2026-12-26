@@ -1,11 +1,11 @@
 # Açık İlahiyat: çizgi roman panellerini Colab'da açık kaynak FLUX.2 [klein] 4B (Apache 2.0) ile çizer. API anahtarı yok.
-# Amaç önce DENEME: var olan bir şeridin panellerini aynı istemlerle yeniden çizip Flow (Nano Banana) panelleriyle yan yana koymak.
+# Var olan şeridi yeniden çizip Flow panelleriyle karşılaştırır ya da yeni bir ünitenin bütün şeritlerini (CZ_STRIP=hepsi) ve haritasını (CZ_HARITA=1) çizer.
 # Colab: Çalışma zamanı > Çalışma zamanı türünü değiştir > T4 GPU. Sonra bir hücreye:
 #   import os; os.environ["CZ_SLUG"] = "turk-dili-1"; os.environ["CZ_UNIT"] = "3"; os.environ["CZ_STRIP"] = "1"
 #   !wget -q -O cz.py https://raw.githubusercontent.com/bilirkesi/acik-ilahiyat-site/main/scripts/cizgi_panel_colab.py && python cz.py
 # İsteğe bağlı: CZ_SAHNE_EN (İngilizce sahne JSON'u), CZ_REF_PX (referansların uzun kenarı, varsayılan 512), CZ_REFS = "u3-s3-p1@455,515,768,990" (karakter ve stil referansı olacak paneller, ; ile ayrılır, @ kırpma kutusu; yoksa aynı ünitenin başka
 # şeritlerinden Defne ve Nuri'nin birlikte göründüğü ilk iki panel), CZ_SEED (varsayılan 7), CZ_STEPS (varsayılan 4).
-# Çıktı: /content/cz-panel/<ad>.webp (768x1029, WebP q75: TestCizgiBudget) + karsilastirma.jpg (üst sıra Flow, alt sıra klein)
+# Çıktı: /content/cz-panel/<ad>.webp (768x1029, harita 768x1024, WebP q75: TestCizgiBudget) + karsilastirma.jpg (şerit başına satır)
 # + cz-panel.zip (indirilir). Referans paneller aynı şeritten seçilmez: model şeridi kopyalamasın, yeniden çizsin.
 import io, json, os, subprocess, sys, time, urllib.request, zipfile
 
@@ -22,7 +22,8 @@ from PIL import Image, ImageDraw
 RAW = "https://raw.githubusercontent.com/bilirkesi/acik-ilahiyat-site/" + os.environ.get("CZ_GIT_REF", "main")  # dal ya da commit
 SLUG = os.environ.get("CZ_SLUG", "turk-dili-1")
 UNIT = int(os.environ.get("CZ_UNIT", "3"))
-STRIP = int(os.environ.get("CZ_STRIP", "1"))
+# CZ_STRIP: "1", "1,3" ya da "hepsi"; model bir kez yüklenir, bütün şeritler tek oturumda çizilir.
+STRIP_ENV = os.environ.get("CZ_STRIP", "1")
 SEED = int(os.environ.get("CZ_SEED", "7"))
 STEPS = int(os.environ.get("CZ_STEPS", "4"))
 OUT = "/content/cz-panel"
@@ -50,9 +51,11 @@ def get(path: str) -> bytes:
 
 d = json.loads(get(f"data/{SLUG}/cizgi.json"))
 u = next(x for x in d["uniteler"] if x["unite"] == UNIT)
-strip = next(s for s in u["seritler"] if s["id"] == STRIP)
+STRIPS = [s for s in u["seritler"] if STRIP_ENV == "hepsi" or str(s["id"]) in STRIP_ENV.split(",")]
+OWN = tuple(f"u{UNIT}-s{s['id']}-" for s in STRIPS)
 
-panels = {f"u{UNIT}-s{s['id']}-p{i}": p for s in u["seritler"] for i, p in enumerate(s["paneller"], 1)}
+# Referans adları başka ünitelerden de olabilir (yeni ünitenin henüz paneli yok): u3-s3-p1.
+panels = {f"u{x['unite']}-s{s['id']}-p{i}": p for x in d["uniteler"] for s in x["seritler"] for i, p in enumerate(s["paneller"], 1)}
 # CZ_REFS = "u3-s3-p1@455,515,768,990;u3-s4-p2": panel adları, isteğe bağlı @x0,y0,x1,y1 kırpma kutusu (karakterleri
 # sahnesinden ayırmak için). Tam sahne referans verilince model o sahnenin kompozisyonunu kopyalıyordu (deneme 1).
 boxes = {}
@@ -65,13 +68,13 @@ if os.environ.get("CZ_REFS"):
             if box:
                 boxes[name] = tuple(int(v) for v in box.split(","))
 else:
-    both = [k for k, p in panels.items() if not k.startswith(f"u{UNIT}-s{STRIP}-")
+    both = [k for k, p in panels.items() if k.startswith(f"u{UNIT}-") and not k.startswith(OWN)
             and all(c["ad"].split()[0] in p["sahne"] for c in d["karakterler"][:2])]
     seen, refs = set(), []
     for k in both:  # iki ayrı şeritten: tek sahnenin ayrıntısı (ör. yabancı tarz bir köşk) referansa baskın çıkmasın
         if k.split("-p")[0] not in seen and len(refs) < 2:
             seen.add(k.split("-p")[0]); refs.append(k)
-    refs = refs or [k for k in panels if not k.startswith(f"u{UNIT}-s{STRIP}-")][:2]
+    refs = refs or [k for k in panels if k.startswith(f"u{UNIT}-") and not k.startswith(OWN)][:2]
 # Referanslar küçültülür: T4 bf16 hızlı dikkat çekirdeğini desteklemez, tam boyutlu iki referansla dikkat 8,5 GB ister (OOM).
 REF_PX = int(os.environ.get("CZ_REF_PX", "512"))
 ref_imgs = []
@@ -90,18 +93,24 @@ import gc
 from diffusers import Flux2Transformer2DModel
 
 MODEL = "black-forest-labs/FLUX.2-klein-4B"
-# CZ_SAHNE_EN: İngilizce sahneleri tutan JSON'un depodaki yolu ({"1": "...", ...}); yoksa cizgi.json'daki Türkçe sahne.
+# CZ_SAHNE_EN: İngilizce sahneleri tutan JSON'un depodaki yolu ({"<şerit>": {"<panel>": "..."}, "harita": "..."};
+# eski düz biçim {"<panel>": "..."} tek şerit içindir); yoksa cizgi.json'daki Türkçe sahne. CZ_HARITA=1 haritayı da çizer.
 # Deneme 1'de Türkçe sahneler izlenmedi; metin kodlayıcı (Qwen3) İngilizceyi daha iyi anlıyor.
 EN = json.loads(get(os.environ["CZ_SAHNE_EN"])) if os.environ.get("CZ_SAHNE_EN") else {}
-jobs = []
-for i, p in enumerate(strip["paneller"], 1):
-    who = " ".join(f"{c['ad']}: {c['tanim']}" for c in d["karakterler"] if c["ad"].split()[0] in p["sahne"])
-    scene = f"Scene: {EN[str(i)]}" if str(i) in EN else f"Scene (Turkish): {p['sahne']}"
-    jobs.append((f"u{UNIT}-s{STRIP}-p{i}", f"{STYLE} {REF_NOTE if who else ''} Characters: {who} {scene}".replace("  ", " ")))
+jobs = []  # (ad, istem, referans kullanılsın mı)
+for strip in STRIPS:
+    sid = str(strip["id"])
+    en = EN[sid] if isinstance(EN.get(sid), dict) else (EN if len(STRIPS) == 1 else {})
+    for i, p in enumerate(strip["paneller"], 1):
+        who = " ".join(f"{c['ad']}: {c['tanim']}" for c in d["karakterler"] if c["ad"].split()[0] in p["sahne"])
+        scene = f"Scene: {en[str(i)]}" if isinstance(en, dict) and str(i) in en else f"Scene (Turkish): {p['sahne']}"
+        jobs.append((f"u{UNIT}-s{strip['id']}-p{i}", f"{STYLE} {REF_NOTE if who else ''} Characters: {who} {scene}".replace("  ", " "), bool(who)))
+if os.environ.get("CZ_HARITA") == "1" and "harita" in EN:  # yazısız, insansız kuşbakışı harita: referanssız
+    jobs.append((f"u{UNIT}-harita", f"{STYLE} {EN['harita']}", False))
 
 pipe = Flux2KleinPipeline.from_pretrained(MODEL, transformer=None, torch_dtype=torch.bfloat16).to("cuda")
 with torch.no_grad():
-    embeds = [pipe.encode_prompt(prompt=text, device="cuda")[0] for _, text in jobs]
+    embeds = [pipe.encode_prompt(prompt=text, device="cuda")[0] for _, text, _ in jobs]
 pipe.text_encoder = None
 gc.collect(); torch.cuda.empty_cache()
 pipe.transformer = Flux2Transformer2DModel.from_pretrained(MODEL, subfolder="transformer", torch_dtype=torch.bfloat16, device_map="cuda")
@@ -110,28 +119,36 @@ pipe.vae.enable_slicing()
 print(f"İstemler kodlandı, çizim modeli GPU'da ({torch.cuda.memory_allocated() / 2**30:.1f} GB)")
 
 made = []
-for (name, _), emb in zip(jobs, embeds):
+for (name, _, use_ref), emb in zip(jobs, embeds):
     t = time.time()
     kw = dict(prompt_embeds=emb, height=1024, width=768, guidance_scale=1.0, num_inference_steps=STEPS,
               generator=torch.Generator("cpu").manual_seed(SEED + len(made) + 1))
-    img = pipe(image=ref_imgs, **kw).images[0]  # image listesi çoklu referans (pipeline_flux2_klein __call__)
+    img = pipe(image=ref_imgs if use_ref else None, **kw).images[0]  # image listesi çoklu referans (pipeline_flux2_klein __call__)
     torch.cuda.empty_cache()
-    img = img.convert("RGB").resize((768, 1029), Image.LANCZOS)
+    img = img.convert("RGB").resize((768, 1024 if name.endswith("harita") else 1029), Image.LANCZOS)
     img.save(f"{OUT}/{name}.webp", "WEBP", quality=75, method=6)
     made.append(name)
     print(f"{name}: {time.time() - t:.0f} sn, {os.path.getsize(f'{OUT}/{name}.webp') // 1000} KB")
 
-# Karşılaştırma: üst sıra sitedeki Flow paneli, alt sıra klein. Göz kontrolü: yazı sızmış mı, karakterler tanınıyor mu,
-# mekân Türk-İslam kültürüne uygun mu, sahne kancayı anlatıyor mu.
+# Temas sayfası, şerit başına bir satır. Sitede eski (Flow) paneli varsa üstünde küçük gösterilir; yeni ünitede yoktur.
+# Göz kontrolü: yazı sızmış mı, karakterler tanınıyor mu, mekân Türk-İslam kültürüne uygun mu, sahne kancayı anlatıyor mu.
 W, H = 256, 343
-sheet = Image.new("RGB", (W * len(made), H * 2 + 24), "white")
+rows = {}
+for name in made:
+    rows.setdefault(name.rsplit("-p", 1)[0], []).append(name)
+cols = max(len(v) for v in rows.values())
+sheet = Image.new("RGB", (W * cols, (H + 24) * len(rows)), "white")
 dr = ImageDraw.Draw(sheet)
-for j, name in enumerate(made):
-    old = Image.open(io.BytesIO(get(f"site/{strip['paneller'][j]['gorsel']}"))).convert("RGB").resize((W, H))
-    new = Image.open(f"{OUT}/{name}.webp").resize((W, H))
-    sheet.paste(old, (j * W, 0))
-    sheet.paste(new, (j * W, H + 24))
-    dr.text((j * W + 6, H + 6), f"{name}  (üst: Flow, alt: klein)", fill="black")
+for r, names in enumerate(rows.values()):
+    for j, name in enumerate(names):
+        sheet.paste(Image.open(f"{OUT}/{name}.webp").resize((W, H)), (j * W, r * (H + 24) + 24))
+        old = panels.get(name)
+        try:
+            if old:
+                sheet.paste(Image.open(io.BytesIO(get(f"site/{old['gorsel']}"))).convert("RGB").resize((W // 3, H // 3)), (j * W, r * (H + 24) + 24))
+        except Exception:
+            pass  # yeni ünite: sitede eski panel yok
+        dr.text((j * W + 6, r * (H + 24) + 6), name, fill="black")
 sheet.save(f"{OUT}/karsilastirma.jpg", quality=85)
 
 with zipfile.ZipFile("/content/cz-panel.zip", "w") as z:

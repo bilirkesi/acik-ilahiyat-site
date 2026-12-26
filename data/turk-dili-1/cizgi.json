@@ -1,5 +1,5 @@
 {
- "kaynak": "TÜRK DİLİ I, Anadolu Üniversitesi AÖF ders kitabı (3. Ünite: Ses Bilgisi s. 62-93; 5. Ünite: Cümle Bilgisi s. 124-160)",
+ "kaynak": "TÜRK DİLİ I, Anadolu Üniversitesi AÖF ders kitabı (3. Ünite: Ses Bilgisi s. 62-93; 5. Ünite: Cümle Bilgisi s. 124-160; 6. Ünite: Türkçenin Söz Varlığı s. 159-181)",
  "not": "Senaryo kitapla karşılaştırıldı; her balon, kanca ve sorunun yanında kitap sayfası var. Ünite 3 çıkmış soruları 2021-2025 güz vizelerinden (7 oturum), ünite 5 çıkmış soruları 2020-2026 final ve yaz okulu oturumlarından (8 oturum) seçildi; yanıtlar kitapla doğrulandı. Görseller Google Flow ile üretildi (Nano Banana 2.1); panellerde yazı yoktur. Defne ve Nuri Hoca kurgusal anlatıcılardır.",
  "karakterler": [
   {
@@ -3217,6 +3217,902 @@
       ],
       "kaynak": "Gemini 3.1 Flash TTS (Defne: Leda, Nuri: Charon)"
      }
+    }
+   ]
+  },
+  {
+   "unite": 6,
+   "baslik": "Türkçenin Söz Varlığı: Söz Hanı",
+   "sayfalar": "159-181",
+   "hafizaEvi": "Söz Hanı: liman kıyısında iki katlı taş bir Osmanlı hanı. Duraklar ünitenin sırasıdır: han kapısı ve avlu (söz varlığı, anlatım gücü), resimli çinili Deyim Odası, avludaki Atasözü Çeşmesi, arka deredeki iki kemerli İkileme Köprüsü, önündeki Alıntı İskelesi ve avluda kurulan Ağız Pazarı, köşedeki kahve ocağı ile mahalle kapısı (argo, ilişki sözleri, alkış ve kargış, türetme). Çini tasvir eder, çeşme taşı hüküm verir; köprü iki kemerle tek yol olur.",
+   "kural": {
+    "metin": "Söz Hanı'nın duvarında iki çeşit taş vardır. Resimli çiniler deyimdir: bir durumu tasvir eder, yargı bildirmez, çoğu mastarla biter, bir sözcüğü değişebilir. Çeşme taşındaki sözler atasözüdür: yargı bildirir, öğüt verir, çoğu iki kısımlı ve kafiyelidir, tek sözcüğü değiştirilemez. Sınavda önce yargıyı ara.",
+    "a": {
+     "etiket": "Resimli Çini · Deyim",
+     "anlam": "yargısız; tasvir eder; mastarla biter; sözcüğü değişebilir: çam devirmek, göz koymak, dişinden tırnağından artırmak"
+    },
+    "b": {
+     "etiket": "Çeşme Taşı · Atasözü",
+     "anlam": "yargı + öğüt; iki kısım, kafiye; değiştirilemez: Bakarsan bağ, bakmazsan dağ olur; Sabreden derviş, muradına ermiş"
+    },
+    "sayfa": "161, 164-167"
+   },
+   "tuzaklar": [
+    {
+     "kelime": "Yargı",
+     "soru": "\"Bakarsan bağ olur, bakmazsan dağ olur.\" bir deyim mi?",
+     "cevap": "Hayır. Yargı bildirip öğüt veren, iki kısımlı ve kafiyeli bir cümledir: atasözü. Deyim yargı bildirmez.",
+     "serit": 3,
+     "panel": 2,
+     "sayfa": "161, 166",
+     "sinav": "2025-2026 yaz okulu"
+    },
+    {
+     "kelime": "Mastar",
+     "soru": "\"Dişinden tırnağından artırmak\" bir atasözü mü?",
+     "cevap": "Hayır. Mastarla biten, yargı bildirmeyen bir kalıptır: deyim.",
+     "serit": 3,
+     "panel": 5,
+     "sayfa": "161, 164",
+     "sinav": "2025-2026 güz finali"
+    },
+    {
+     "kelime": "deste deste",
+     "soru": "\"Deste deste para\" yansıma kaynaklı bir ikileme mi?",
+     "cevap": "Hayır. İsimden eksiz kurulmuş bir ikilemedir. Yansıma kaynaklılar ses taklidinden gelir: horul horul, fokur fokur.",
+     "serit": 4,
+     "panel": 3,
+     "sayfa": "168",
+     "sinav": "2025-2026 yaz okulu"
+    },
+    {
+     "kelime": "salına salına",
+     "soru": "\"Salına salına yürümek\" isimden mi kurulmuş bir ikileme?",
+     "cevap": "Hayır. Fiil kökünden ekle kurulmuştur. İsimden eksiz örnek: çuval çuval un.",
+     "serit": 4,
+     "panel": 4,
+     "sayfa": "168",
+     "sinav": "2023-2024 güz finali"
+    },
+    {
+     "kelime": "İç alıntı",
+     "soru": "Bir dilin kendi ağızlarından aldığı sözcüğe dış alıntı mı denir?",
+     "cevap": "Hayır. İç alıntı denir; Türkçe Sözlük'te (hlk) kısaltmasıyla gösterilenler bunlardandır.",
+     "serit": 5,
+     "panel": 4,
+     "sayfa": "171-172",
+     "sinav": "2023-2024 güz finali"
+    },
+    {
+     "kelime": "Güle güle",
+     "soru": "\"Güle güle git güzel dost, bizden de selam söyle herkese.\" cümlesinde bir deyim mi var?",
+     "cevap": "Hayır. Yolcu ederken söylenen kalıplaşmış bir ilişki sözü vardır.",
+     "serit": 6,
+     "panel": 4,
+     "sayfa": "175-176",
+     "sinav": "2024-2025 güz finali"
+    }
+   ],
+   "harita": {
+    "gorsel": "assets/turk-dili-1/cizgi/u6-harita.webp",
+    "duraklar": [
+     {
+      "serit": 1,
+      "x": 50,
+      "y": 88
+     },
+     {
+      "serit": 2,
+      "x": 30,
+      "y": 68
+     },
+     {
+      "serit": 3,
+      "x": 55,
+      "y": 58
+     },
+     {
+      "serit": 4,
+      "x": 72,
+      "y": 40
+     },
+     {
+      "serit": 5,
+      "x": 25,
+      "y": 30
+     },
+     {
+      "serit": 6,
+      "x": 55,
+      "y": 15
+     }
+    ]
+   },
+   "seritler": [
+    {
+     "id": 1,
+     "baslik": "Han Kapısı: Söz Varlığı ve Anlatım Gücü",
+     "sayfalar": "159-160",
+     "paneller": [
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u6-s1-p1.webp",
+       "sahne": "Liman kıyısında taş bir Osmanlı hanının büyük kemerli kapısı; arkada cami kubbesi ve minare. Nuri Hoca anahtar destesiyle kapıyı açar, Defne defteriyle içeri bakar.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Söz Hanı'na hoş geldin. Bir dilin söz varlığı yalnız sözlükteki sözcüklerden ibaret değildir."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Deyimler, atasözleri, ikilemeler, alkış ve kargışlar da mı bu handa?"
+        }
+       ],
+       "kanca": "Ünite 6 = Türkçenin Söz Varlığı. Söz varlığı: sözcükler + deyim, atasözü, kalıp söz, ikileme, terim, argolaşmış söz, ilişki sözü, alkış ve kargış (s. 159).",
+       "sayfa": "159"
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u6-s1-p2.webp",
+       "sahne": "Hanın iki katlı revaklı avlusu: her oda kapısının önünde farklı bir nesne durur (bakır ibrik, kantar, kandil, halı topu). Defne odaları tek tek inceler, Nuri Hoca avlunun ortasından anlatır.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Söz varlığı bir milletin tarihini, komşularını, kültür ve kavramlar dünyasını gösterir. Buna dil içi dünya görüşü denir."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Odalara bakınca hanın sahiplerini tanıyorum yani."
+        }
+       ],
+       "kanca": "Söz varlığının ortaya koyduğu kavramlar dünyası = 'dil içi dünya görüşü' (s. 159). Söz dağarcığı, kelime hazinesi, kelime serveti eş terimlerdir (s. 159).",
+       "sayfa": "159"
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u6-s1-p3.webp",
+       "sahne": "Avluda büyük bir pirinç terazi: bir kefesinde yığın yığın çuval, öbür kefesinde tek bir yanan kandil. Kandilli kefe ağır basar. Nuri Hoca kandili gösterir, Defne şaşırır.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Dilin zenginliği ne sözcük sayısıyla, ne konuşan sayısıyla, ne de coğrafyanın genişliğiyle ölçülür."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Asıl ölçü duygu, düşünce ve kavramları anlatabilme gücü!"
+        }
+       ],
+       "kanca": "Dillerin zenginliğinin başta gelen ölçüsü: duygu, düşünce ve kavramları anlatabilme gücü; sözcük sayısından önemlisi türetme ve soyutlama gücü (s. 159). SINAVDA tuzak şıklar: fiil/sözcük sayısı, konuşan sayısı, coğrafya genişliği.",
+       "sayfa": "159",
+       "cikmis": [
+        {
+         "konu": "dillerin zenginliğinin ölçüsü",
+         "sinav": "2021-2022 güz finali",
+         "sayfa": "159"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u6-s1-p4.webp",
+       "sahne": "Hanın bir odasında ocak başı: yaşlı bir nine kucağındaki küçük çocuğa masal anlatıyor; Defne kapı aralığından izler, Nuri Hoca yanında durur.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "İnsanın ana diliyle ilişkisi doğmadan başlar. Zihni ana dilinin mantığına göre kurulur."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Eğitimini yabancı dille alanın türetmeleri bu yüzden kurala uymuyor."
+        }
+       ],
+       "kanca": "Ana dili bilinci türetme ve soyutlamayı belirler: eğitimini ana diliyle yapan dilin bütün imkânlarının farkında olur (s. 159-160).",
+       "sayfa": "159-160"
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u6-s1-p5.webp",
+       "sahne": "Avlunun köşesinde dalları her yöne uzanmış yaşlı bir çınar; Nuri Hoca gövdeyi, Defne uzak dalları gösterir. Dallarda kuşlar.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Sözcük ilk çıktığında tek anlamlıdır; kullanıldıkça dal budak salar. Anlatım gücünü en çok mecaz dünyası artırır."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Mecazın yanında bir de deyim zenginliği var."
+        }
+       ],
+       "kanca": "Çok anlamlılık kullanım sıklığıyla ilgilidir; söz varlığını çeşitlendiren başlıca unsur mecaz dünyasıdır, ardından deyim zenginliği gelir (s. 160).",
+       "sayfa": "160"
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Dillerin zenginliğinin başta gelen ölçüsü aşağıdakilerden hangisidir?",
+       "secenekler": [
+        "Fiil sayısının çokluğu",
+        "Çeşitli duygu, düşünce ve kavramları anlatabilme gücü",
+        "Dili konuşan insan sayısının çokluğu",
+        "Dilin konuşulduğu coğrafyanın genişliği",
+        "Dilin bilim dili olarak kullanılması"
+       ],
+       "cevap": 1,
+       "sayfa": "159",
+       "cikmis": "2021-2022 güz finali"
+      },
+      {
+       "soru": "Bir dilin söz varlığının ortaya koyduğu kavramlar dünyasına dilcilikte ne ad verilir?",
+       "secenekler": [
+        "Dil içi dünya görüşü",
+        "Ölçünlü dil",
+        "Söz dağarcığı",
+        "İç alıntı",
+        "Ağız"
+       ],
+       "cevap": 0,
+       "sayfa": "159"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "baslik": "Deyim Odası",
+     "sayfalar": "161-165",
+     "paneller": [
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u6-s2-p1.webp",
+       "sahne": "Duvarları resimli çinilerle kaplı bir han odası; her çinide başka bir küçük sahne var. Nuri Hoca bir çiniyi gösterir, Defne yaklaşıp bakar.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Deyim en az iki sözcüklü, gerçek anlamından uzaklaşan, toplumca benimsenmiş kalıplaşmış sözdür."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Sözcük gibi sözlükte madde başı olur, değil mi?"
+        }
+       ],
+       "kanca": "Deyim: iki ya da daha çok sözcük, anlatım gücü için az çok mantık dışı, gerçek anlamdan uzak, kalıplaşmış; sözlük maddesidir (s. 161).",
+       "sayfa": "161"
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u6-s2-p2.webp",
+       "sahne": "Odanın bir yanında resimli bir çini pano; öbür yanında ak sakallı bir usta genç bir çırağa parmağını kaldırarak öğüt veriyor. Defne ikisinin arasında durur.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Deyim yargı bildirmez, bir durumu tasvir eder. Atasözü tecrübeye dayalı bir yargı bildirir ve öğüt verir."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Atasözünün kalıbı da deyiminkinden daha sıkı."
+        }
+       ],
+       "kanca": "Deyim ≠ atasözü: deyim yargısız, benzetme ve kıyaslamayla tasvir eder; atasözü yargı + öğüt, kalıplaşması daha sıkı (s. 161). SINAVDA: 'Deyimler yargı bildirir' yanlış şıktır.",
+       "sayfa": "161",
+       "cikmis": [
+        {
+         "konu": "deyimin özellikleri",
+         "sinav": "2023-2024 yaz okulu",
+         "sayfa": "161"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u6-s2-p3.webp",
+       "sahne": "Masada iki ahşap parça: biri tek parça oyulmuş bir sandık, öbürü ahşap çiviyle birleştirilmiş iki blok ve aralarına küçük bir takoz sokulmuş. Defne takozu iter, Nuri Hoca izler.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Birleşik sözcüğün arasına hiçbir şey giremez. Deyimin arasına girer: göz mü koyuyor?"
+        },
+        {
+         "kim": "Defne",
+         "metin": "Deyimin ikinci sözcüğü de fiil gibi çekimleniyor: göz koydu, göz koymuş."
+        }
+       ],
+       "kanca": "Deyim ≠ birleşik sözcük: deyim bitişik yazılmaz, araya ek ya da sözcük girer, fiil gibi çekimlenir, bir sözcüğü değişebilir, anlamı derindir (s. 161-162).",
+       "sayfa": "161-162"
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u6-s2-p4.webp",
+       "sahne": "Bir köşk bahçesi: yere devrilmiş büyük çam ağaçları, iki kişilik büyük testereyle çalışan bir hızarcı ve bir uşak; duvar dibinde dokunulmamış tomruk yığını. Nuri Hoca ve Defne bahçe kapısından bakar.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Uşak istifli tomrukları değil, bahçenin çamlarını biçtirmiş. Çam devirmek deyimi buradan kalmış."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Pot kırmak, kaş yaparken göz çıkarmak gibi bir şey yani."
+        }
+       ],
+       "kanca": "Deyimlerin büyük kısmı konuşucuların ürünüdür, kimi bir hikâyeye dayanır: çam devirmek (İskender Pala, İki Dirhem Bir Çekirdek). Orhun Yazıtları'nda bile deyim çoktur (s. 162-163).",
+       "sayfa": "162-163"
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u6-s2-p5.webp",
+       "sahne": "Duvarında sıra sıra küçük nişler olan bir oda; her nişte yanan bir kandil. Defne kandilleri saymaya çalışır, Nuri Hoca gülümser.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Gönül sözcüğüyle kurulan deyimler yüzü aşar: gönül almak, gönlünde taht kurmak, gönlüne su serpmek."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Bu kadar deyim, gönlün bu milleti ne kadar meşgul ettiğini gösteriyor."
+        }
+       ],
+       "kanca": "Bir kavrama çok deyim düşmesi o kavramın zihni meşgul ettiğini gösterir (acele, gönül) (s. 163-165). Türkçedeki deyimlerin büyük kısmı mastarla biter (s. 164).",
+       "sayfa": "163-165"
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Aşağıdakilerden hangisi deyimin özelliklerinden biri değildir?",
+       "secenekler": [
+        "Deyimler cümle içinde kullanılırlar.",
+        "Daha çok benzetme, kıyaslama yoluyla bir durumu açıklamak amacıyla kullanılırlar.",
+        "Deyimler yargı bildirirler.",
+        "Deyimi oluşturan sözcükler arasına başka bir ek ya da sözcük girebilir.",
+        "İki veya daha fazla sözcükten oluşurlar."
+       ],
+       "cevap": 2,
+       "sayfa": "161-162",
+       "cikmis": "2023-2024 yaz okulu"
+      },
+      {
+       "soru": "Deyimleri birleşik sözcüklerden ayıran özellik aşağıdakilerden hangisidir?",
+       "secenekler": [
+        "Deyimi oluşturan sözcüklerin arasına ek ya da sözcük girebilir.",
+        "Deyimler her zaman bitişik yazılır.",
+        "Deyimlerin sözcükleri hiçbir zaman değiştirilemez.",
+        "Deyimler tek sözcükten oluşur.",
+        "Deyimlerin derin bir anlamı yoktur."
+       ],
+       "cevap": 0,
+       "sayfa": "161-162"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "baslik": "Atasözü Çeşmesi",
+     "sayfalar": "165-167",
+     "paneller": [
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u6-s3-p1.webp",
+       "sahne": "Han avlusunda mermer nişli bir Osmanlı duvar çeşmesi; ak sakallı bir dede bakır taşla su doldurup bir çocuğa uzatıyor. Nuri Hoca ve Defne yanlarında.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Atasözü uzun gözlem ve tecrübenin ürünüdür; yargı bildiren, ders veren kalıplaşmış sözdür."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Su gibi ağızdan ağza, kuşaktan kuşağa akıyor."
+        }
+       ],
+       "kanca": "Atasözü: uzun gözlem ve deneyimin ürünü, yargı bildirir, ders verir, kalıplaşmıştır; Türk dünyasında atalar sözü, eskiler sözü, makal, nakıl (s. 165-166).",
+       "sayfa": "165-166"
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u6-s3-p2.webp",
+       "sahne": "Çeşmenin altında ortadan ikiye bölünmüş, iki eş yarısı yan yana duran mermer bir yalak; iki yarıdan aynı su akar. Defne iki yarıyı gösterir, Nuri Hoca başını sallar.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Çoğu atasözü ortadan ikiye bölünmüş tek cümledir; iki yarısı kafiyelidir."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Bakarsan bağ, bakmazsan dağ olur! İkinci yarı birinciyi pekiştiriyor."
+        }
+       ],
+       "kanca": "Atasözü çoğunlukla tek cümle, iki kısım, kafiyeli; ikinci kısım birincinin anlamını kuvvetlendirir: 'Sabreden derviş, muradına ermiş' (s. 166).",
+       "sayfa": "166"
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u6-s3-p3.webp",
+       "sahne": "Defne çeşme kemerindeki bir taşı başka renkli bir taşla değiştirmeye çalışıyor; o anda çeşmenin suyu kesiliyor. Nuri Hoca elini kaldırıp onu durdurur.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Atasözünün bir sözcüğü, eş anlamlısıyla bile değiştirilmez. Aş yerine yemek dersen sözün büyüsü kaybolur."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Pişirdiği aş olaydı, başımı yaran taş olaydı."
+        }
+       ],
+       "kanca": "Atasözleri ağızdan ağza aktarıldıkça kalıplaşır: sözcük çıkarılamaz, sırası ve eş anlamlıyla bile değiştirilemez (s. 166-167). SINAVDA: deyimde bir sözcük zaman zaman değişebilir, atasözünde değişmez.",
+       "sayfa": "166-167"
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u6-s3-p4.webp",
+       "sahne": "Çeşmenin çevresinde küçük sahneler: saçak altında yuva yapan bir kuş, kapıda konuğunu karşılayan bir ev sahibi, çayırda otlayan bir at. Defne sahneleri tek tek gösterir.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Atasözleri yiğitlikten konukseverliğe, aileden komşuluğa hayatın her yönünü anlatır."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Yuvayı dişi kuş yapar: bu da aileye dair."
+        }
+       ],
+       "kanca": "Konular: yiğitlik, mertlik, ağırbaşlılık, sabır, konukseverlik, aile, anne, baba, evlat, kardeş, akrabalık, komşuluk, sağlık… (s. 166). SINAVDA: atasözü-konu eşleştirme.",
+       "sayfa": "166"
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u6-s3-p5.webp",
+       "sahne": "Defne avluda iki sepetin başında: birinde resimli çiniler, öbüründe çeşme taşları; elindeki bir taşı hangi sepete koyacağını düşünüyor. Nuri Hoca resimli çini sepetini gösterir.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Dişinden tırnağından artırmak yargı bildirmez, mastarla biter: o bir deyimdir."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Öyleyse atasözü sepetine değil, deyim sepetine."
+        }
+       ],
+       "kanca": "Ayırt etme: mastarla biten, yargısız kalıp → deyim; yargı bildiren, öğüt veren cümle → atasözü (s. 161, 164-166). SINAVDA: 'Dişinden tırnağından artırmak' atasözü değildir.",
+       "sayfa": "161, 164-166",
+       "cikmis": [
+        {
+         "konu": "atasözü olmayanı bulma",
+         "sinav": "2025-2026 güz finali",
+         "sayfa": "166"
+        }
+       ]
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Aşağıdakilerden hangisi atasözü değildir?",
+       "secenekler": [
+        "Çocuğun yediği helal, giydiği haram.",
+        "Ağırlık altın kale, hafiflik başa bela.",
+        "Baban varken dost tanı, atın varken yol tanı.",
+        "Dişinden tırnağından artırmak",
+        "At ölür meydan kalır, yiğit ölür şan kalır."
+       ],
+       "cevap": 3,
+       "sayfa": "166",
+       "cikmis": "2025-2026 güz finali"
+      },
+      {
+       "soru": "Aşağıdaki cümlelerin hangisinde deyim kullanılmamıştır?",
+       "secenekler": [
+        "Bakarsan bağ olur, bakmazsan dağ olur.",
+        "Bana caka satmayı bırak da önündeki işi bitir bir an önce.",
+        "Son söylediğinle beni can evimden vurdun sen.",
+        "Meydanı boş bulan sahtekârlar hiç vakit kaybetmemişlerdi.",
+        "Üstüne alınma hemen, laf olsun diye söylemiştir o."
+       ],
+       "cevap": 0,
+       "sayfa": "161, 166",
+       "cikmis": "2025-2026 yaz okulu"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "baslik": "İkileme Köprüsü",
+     "sayfalar": "167-169",
+     "paneller": [
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u6-s4-p1.webp",
+       "sahne": "Hanın arkasındaki derenin üzerinde iki eş kemerli taş Osmanlı köprüsü; kemerler suda yansıyor. Nuri Hoca köprünün başında, Defne kemerlere bakar.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "İkileme, aynı sözcüğün tekrarı ya da yakın, karşıt veya sesçe benzer iki sözcüğün yan yana gelmesidir."
+        },
+        {
+         "kim": "Defne",
+         "metin": "İki kemer, tek köprü: tek sözcük gibi anlam veriyor."
+        }
+       ],
+       "kanca": "İkileme: anlatımı güçlendirmek, anlamı pekiştirmek için tekrar ya da yakın, karşıt, sesçe benzer iki sözcük (Hatiboğlu) (s. 167).",
+       "sayfa": "167"
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u6-s4-p2.webp",
+       "sahne": "Köprünün ortasında Defne kulağını iki yana çevirmiş, köprü korkuluğuna asılı iki pirinç çan yankılanıyor. Nuri Hoca bir eliyle başı, bir eliyle sonu gösterir.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Ses benzerliği ya başta olur: çoluk çocuk, toz toprak; ya sonda: kırık dökük, eciş bücüş."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Yansımada ilk hecede a varsa ikincide u gelir: çarpık çurpuk, takır tukur!"
+        }
+       ],
+       "kanca": "Ön seste benzerlik (çoluk çocuk, sağ salim), son seste benzerlik (kırık dökük, yırtık pırtık); yansımalarda a → u: allak bullak (s. 167).",
+       "sayfa": "167"
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u6-s4-p3.webp",
+       "sahne": "Dere kenarında ateş üstünde kaynayan bakır bir kazan ve yakındaki çınar altında uyuyan bir hamal. Nuri Hoca kazanı, Defne hamalı gösterir.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Türkçe sözcüklerle kurulan ikilemelerin çoğu yansımadır: fokur fokur kaynamak, harıl harıl çalışmak."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Horul horul uyuyan hamal da yansıma ikilemesi."
+        }
+       ],
+       "kanca": "İsim yapılı ikilemeler: yansıma kaynaklı (fırıl fırıl, fokur fokur), eksiz (çuval çuval un, deste deste para), ekli (baş başa, dilden dile, dereden tepeden) (s. 168). SINAVDA: deste deste ve dereden tepeden yansıma değildir.",
+       "sayfa": "168",
+       "cikmis": [
+        {
+         "konu": "yansıma kaynaklı ikileme",
+         "sinav": "2022-2023 güz finali",
+         "sayfa": "168"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u6-s4-p4.webp",
+       "sahne": "Köprü üstünde başı dik, salına salına yürüyen bir kadın ve köprünün ucunda dönüp dönüp geriye bakan bir yolcu; yolcunun eşeğinde çuvallar. Defne ikisini karşılaştırır.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Fiil kök ve gövdelerinden de ikileme kurulur: salına salına yürümek, dönüp dönüp bakmak, gelir gelmez."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Eşekteki çuval çuval un ise isimden, eksiz kurulmuş."
+        }
+       ],
+       "kanca": "Fiil yapılı: salına salına, sere serpe, yatıp kalkıp, dönüp dönüp, bitmez tükenmez; isim yapılı eksiz: çuval çuval (s. 168). SINAVDA: 'salına salına' fiilden, 'çuval çuval' isimden.",
+       "sayfa": "168",
+       "cikmis": [
+        {
+         "konu": "fiil kökünden ikileme",
+         "sinav": "2023-2024 güz finali",
+         "sayfa": "168"
+        },
+        {
+         "konu": "isim kaynaklı ikileme",
+         "sinav": "2024-2025 yaz okulu",
+         "sayfa": "168"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u6-s4-p5.webp",
+       "sahne": "Köprü korkuluğunda yan yana iki farklı renkte taş: biri yerli gri taş, öbürü uzaktan gelmiş pembe mermer. Defne taşlara dokunur, Nuri Hoca açıklar.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "İkilemenin iki sözcüğü de Türkçe, biri alıntı ya da ikisi de alıntı olabilir: güçlü kuvvetli, hâl hatır."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Özel addan ise az kurulur: Hanya'yı Konya'yı. Az heceli de önce gelir: çul çaput."
+        }
+       ],
+       "kanca": "Sözcük yapısı ve türü: Türkçe + alıntı (güçlü kuvvetli), iki alıntı (rica minnet); özel addan az (Çinden Maçine, Hanyayı Konyayı); az heceli önce (çul çaput); m ile (kitap mitap); bazı sözcükleri tek başına kullanılmaz (s. 168).",
+       "sayfa": "168",
+       "cikmis": [
+        {
+         "konu": "özel addan ikileme",
+         "sinav": "2022-2023 yaz okulu",
+         "sayfa": "168"
+        }
+       ]
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Yapı ve kuruluş olarak fiil kök ve gövdelerinden birtakım eklerle ya da yalın olarak ikilemeler oluşturulabilir. Aşağıdaki ikilemelerin hangisi bu duruma örnektir?",
+       "secenekler": [
+        "günlük güneşlik",
+        "salına salına",
+        "çar çur",
+        "harıl harıl",
+        "oradan buradan"
+       ],
+       "cevap": 1,
+       "sayfa": "168",
+       "cikmis": "2023-2024 güz finali"
+      },
+      {
+       "soru": "Aşağıdaki cümlelerde geçen ikilemelerden hangisi yapı ve kuruluş yönünden isim kaynaklıdır?",
+       "secenekler": [
+        "Mahallede salına salına yürüyüşüne dönüp bakmayan olmazdı.",
+        "Onu hastaneye yetiştiren kadına yatıp kalkıp dua ederdi.",
+        "Yorgunluğunu atmak için sere serpe kumlara uzandı.",
+        "Eskiden memleketinden dönerken çuval çuval un getirirdi.",
+        "Köyden ayrılırken dönüp dönüp köpeğine baktı."
+       ],
+       "cevap": 3,
+       "sayfa": "168",
+       "cikmis": "2024-2025 yaz okulu"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "baslik": "Alıntı İskelesi ve Ağız Pazarı",
+     "sayfalar": "169-172",
+     "paneller": [
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u6-s5-p1.webp",
+       "sahne": "Hanın önündeki taş iskele: uzak diyarlardan gelmiş yelkenli gemilerden sandıklar indiriliyor. Nuri Hoca sandıkları gösterir, Defne iskelede yürür.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Hiçbir medeniyet dili yalnız kendi sözleriyle yaşamaz; diller ilişki kurdukça birbirinden sözcük alır."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Buna ödünçleme de deniyor, değil mi?"
+        }
+       ],
+       "kanca": "Alıntı (ödünçleme): gereklilik, özenti ya da moda; başlıca nedenler büyük devletler, din, medeni ve teknolojik gelişmeler (s. 169).",
+       "sayfa": "169"
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u6-s5-p2.webp",
+       "sahne": "Hanın kütüphane odası: rahle üstünde açık eski bir el yazması, köşede yazısız, aşınmış bir taş anıt kopyası. Defne anıta, Nuri Hoca el yazmasına bakar.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Orhun Yazıtları'nda yalnız birkaç alıntı var: sengün, kunçuy. Kutadgu Bilig'de Arapça ve Farsça oranı yüzde iki civarında."
+        },
+        {
+         "kim": "Defne",
+         "metin": "On beş-on altıncı yüzyıl din metinlerinde ise yüzde altmışı geçiyor!"
+        }
+       ],
+       "kanca": "Orhun: birkaç alıntı (sengün, kunçuy, işgiti, yençü); Uygur: din metinlerinde artış; Kutadgu Bilig ~%2; Tanzimat'tan sonra Fransızca, sonra İngilizce (s. 170). SINAVDA: Orhun'da alıntı Uygur metinlerinden fazla değildir.",
+       "sayfa": "170"
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u6-s5-p3.webp",
+       "sahne": "İskelede balık tezgâhları ve sepetlerde deniz balıkları; arkada halat ve yelkenleriyle uğraşan gemiciler. Defne bir balığı, Nuri Hoca yelkenleri gösterir.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Deniz balıklarının adları çoğunlukla Rumca, denizcilik terimleri ise İtalyanca."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Alıntılar, hangi milletle nasıl yaşadığımızın belgesi o hâlde."
+        }
+       ],
+       "kanca": "Alıntılar ilişkinin belgesidir: deniz balığı adları Rumca (karagöz, mercan, yılan balığı hariç), denizcilik terimleri İtalyanca; m maddesindeki sözcüklerin çoğu Arapça (s. 170-171).",
+       "sayfa": "170-171"
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u6-s5-p4.webp",
+       "sahne": "Han avlusunda pazar: Anadolu'nun farklı yörelerinden yöresel giysili köylüler sepetlerle ürün getirmiş (mantar, ayran, yoğurt). Defne defterine not alır, Nuri Hoca köylülerle konuşur.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Bir lehçenin küçük ses farklarıyla ayrılan koluna ağız denir. Dil kendi ağızlarından sözcük alırsa buna iç alıntı denir."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Göbelek, alaz, ağartı: hepsi halk ağzından!"
+        }
+       ],
+       "kanca": "Ağızlar ölçünlü dile sözcük verir: iç alıntı (s. 171). Derleme Sözlüğü (TDK); Türkçe Sözlük'te (hlk) kısaltmalı sözcükler halk ağzından (s. 171-172). SINAVDA: dış, yan, yabancı alıntı değil; iç alıntı.",
+       "sayfa": "171-172",
+       "cikmis": [
+        {
+         "konu": "iç alıntılar",
+         "sinav": "2023-2024 güz finali",
+         "sayfa": "171"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u6-s5-p5.webp",
+       "sahne": "Hanın duvarı dibinde iki küçük dere birleşip tek bir ırmak olarak akıyor. Nuri Hoca birleşme noktasını gösterir, Defne iki kolu izler.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Ağızdaki sözcük önce yazarların eserlerine girer, sonra yaygınlaşır. Yine'nin ağızdaki biçimi gene bugün onunla birlikte yaşıyor."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Cumhuriyet de yazı dilini ağızlardan zenginleştirmiş."
+        }
+       ],
+       "kanca": "Ağız sözcüğünün yazı diline geçişi: önce ölçünlü dili kullanan yazarların eserlerinde kullanılır, sonra yaygınlaşır; 'yine' ~ 'gene' (14-15. yy) (s. 172).",
+       "sayfa": "172"
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "\"Ağızlar, zaman zaman ölçünlü dile sözcükler verir. Bir dilin kendi ağız ve lehçelerinden yaptığı bu tür alıntılara ------- denir.\" Boş bırakılan yere aşağıdakilerden hangisi gelmelidir?",
+       "secenekler": [
+        "yan alıntılar",
+        "dış alıntılar",
+        "yabancı alıntılar",
+        "benzer alıntılar",
+        "iç alıntılar"
+       ],
+       "cevap": 4,
+       "sayfa": "171",
+       "cikmis": "2023-2024 güz finali"
+      },
+      {
+       "soru": "Türkçedeki deniz balığı adlarının çoğu hangi dilden alınmıştır?",
+       "secenekler": [
+        "Rumca",
+        "İtalyanca",
+        "Fransızca",
+        "Arapça",
+        "Farsça"
+       ],
+       "cevap": 0,
+       "sayfa": "170-171"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "baslik": "Kahve Ocağı ve Mahalle Kapısı",
+     "sayfalar": "173-178",
+     "paneller": [
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u6-s6-p1.webp",
+       "sahne": "Hanın bir köşesinde balıkçılar ve hamallar ellerini ağızlarına siper edip fısıldaşıyor; yanlarındaki bir yabancı şaşkın bakıyor. Nuri Hoca ve Defne biraz uzaktan izler.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Argo, bir grubun ayrılmak ya da gizlenmek için kendine kurduğu konuşma sistemidir."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Balıkçı argosu, öğrenci argosu… Herkes yeri gelince başvurabiliyor."
+        }
+       ],
+       "kanca": "Argo: belli sosyal sınıfın, çoğu toplum dışı damgalanmış grupların ayrılma ya da gizlenme içgüdüsüyle kurduğu özel dil; ana dil içinde bir dil adası (s. 173). SINAVDA: tanımın cevabı argo; jargon, ağız, alkış değil.",
+       "sayfa": "173",
+       "cikmis": [
+        {
+         "konu": "argonun tanımı",
+         "sinav": "2024-2025 yaz okulu",
+         "sayfa": "173"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u6-s6-p2.webp",
+       "sahne": "Balıkçılardan biri göz kırpıp tek bir söz söylüyor, öbürü anlamış gibi başını sallıyor; yanlarındaki çocuk hiçbir şey anlamamış. Defne gülümser, Nuri Hoca açıklar.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Argo gizli ve sanatlı bir dildir; sövgü ise açık ve kabadır. Türk argosundaki yabancı sözlerin çoğu Rumcadır."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Kaçmak için tüymek, toz olmak… Argo eş anlamlılarla dolu."
+        }
+       ],
+       "kanca": "Argo ≠ sövgü; Türk argosunda yabancı sözcüklerin çoğu Rumca; kaçmak için tüymek, toz olmak; kaynatmak ve askıntı ortak dile geçmiş (s. 174). SINAVDA: 'tüydü gitti' argo sözcüktür.",
+       "sayfa": "174",
+       "cikmis": [
+        {
+         "konu": "argo sözcük",
+         "sinav": "2022-2023 yaz okulu",
+         "sayfa": "174"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u6-s6-p3.webp",
+       "sahne": "Mahallede cumbalı bir evin kapısı: komşular elinde tepsiyle (lokum, şerbet) iyi bir haber alan aileyi ziyarete gelmiş; kapıda sarılan iki kadın. Defne ve Nuri Hoca sokaktan izler.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Güzel bir haber alan komşuya göz aydınlığına gidilir: gözün aydın! O da aydınlık içinde kalasın der."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Mahalle ve komşuluk, ilişki sözlerine de yansımış."
+        }
+       ],
+       "kanca": "İlişki sözleri: günlük ilişkilerdeki incelik ve zarafet; mahalle ve komşuluk kültürü; 'gözün aydın' – 'aydınlık içinde kalasın'; geçmiş olsun, baş sağlığı (s. 174-175).",
+       "sayfa": "174-175"
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u6-s6-p4.webp",
+       "sahne": "Han kapısında yola çıkan bir yolcu katırıyla uzaklaşıyor; aile el sallıyor, bir kadın arkasından bakır taştan su döküyor. Nuri Hoca el sallar, Defne de katılır.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Yolcu ederken: güle güle git güle güle gel, yolun açık olsun, uğurlar olsun."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Düğün yapana da: Allah bir yastıkta kocatsın."
+        }
+       ],
+       "kanca": "Kalıplaşmış ilişki sözleri: yolcu etme, doğum (Allah analı babalı büyütsün), sünnet, düğün; 'sizden iyi olmasın', 'bendeniz', 'ellerinizden öper', 'cemaate rahmet' (s. 175-176). SINAVDA: 'Güle güle git…' ilişki sözüdür, deyim ya da atasözü değil.",
+       "sayfa": "175-176",
+       "cikmis": [
+        {
+         "konu": "ilişki sözü kullanımı",
+         "sinav": "2024-2025 güz finali",
+         "sayfa": "175-176"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u6-s6-p5.webp",
+       "sahne": "Avluda ak sakallı yaşlı bir adam iki elini açmış dua ediyor; karşısında genç bir yolcu başını eğmiş dinliyor. Defne ve Nuri Hoca saygıyla bir kenarda bekler.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Eski dilde alkış dua, kargış beddua demekti. Alkamak övmek, kargamak beddua etmekti."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Kargış yerine ilenç de deniyor; Anadolu ağızlarında hâlâ yaşıyor."
+        }
+       ],
+       "kanca": "Alkış = dua, kargış = beddua (ilenmek, ilenç); din ögesi temel belirleyicidir; manzum örnekler Dede Korkut'ta (s. 176-177). SINAVDA: kötülük edene Tanrı'dan ceza dileyen söz = kargış.",
+       "sayfa": "176-177",
+       "cikmis": [
+        {
+         "konu": "kargış tanımı",
+         "sinav": "2022-2023 yaz okulu",
+         "sayfa": "176-177"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/turk-dili-1/cizgi/u6-s6-p6.webp",
+       "sahne": "Hanın yazı odası: masada tek bir mürekkep hokkası ve kamış kalem; çevresinde ondan türemiş gibi dizilmiş nesneler: bir defter, bir kitap, mühürlü bir mektup, bir yazı tahtası. Defne nesneleri sıralar, Nuri Hoca hokkayı gösterir.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Türkçede kök değişmez, ekler eklenir: yazı, yazıcı, yazar, yazgı, yazım."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Arapçada ise kitap, kâtip, mektup aynı kökten seslerin yer değiştirmesiyle doğuyor."
+        }
+       ],
+       "kanca": "Türetme gücü: Türkçe eklemeli dildir, kök sabittir; iki yol: ekleme (kap-ı-cı) ve birleştirme (ne için > niçin), tamlama da birleştirmedir (s. 177-178).",
+       "sayfa": "177-178"
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "\"İnsanlar; canlarını yakana, kendilerine, ailelerine, komşularına, ülke ve milletine kötülük edenlere din içerikli ve kötülük dileyen sözler söyler, Tanrı'dan bu davranışın cezasını vermesini dilerler.\" Bu sözlere ne ad verilir?",
+       "secenekler": [
+        "İlişki sözleri",
+        "Kargış",
+        "Alkış",
+        "Argo",
+        "İkileme"
+       ],
+       "cevap": 1,
+       "sayfa": "176-177",
+       "cikmis": "2022-2023 yaz okulu"
+      },
+      {
+       "soru": "Aşağıdaki cümlelerden hangisinde ilişki sözü kullanılmıştır?",
+       "secenekler": [
+        "Her toplantıda başkanın ağzının içine bakar, ona göre düzenlerdi her şeyi.",
+        "Güle güle git güzel dost, bizden de selam söyle herkese.",
+        "Salonda bir kahkaha patladı, herkes anlattıklarına gülüyordu.",
+        "Çok mal haramsız, çok laf yalansız olmaz.",
+        "O gün bu gündür her söylenileni defterine not eder."
+       ],
+       "cevap": 1,
+       "sayfa": "175-176",
+       "cikmis": "2024-2025 güz finali"
+      }
+     ]
     }
    ]
   }
