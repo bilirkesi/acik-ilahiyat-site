@@ -8968,8 +8968,9 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
   // Bulunulan sayfaya göre yazdırılabilecek şeyler.
   function printTargets() {
     const { parts, query } = parseLoc();
-    const out = { sheet: null, booklet: null };
+    const out = { sheet: null, booklet: null, cizgi: null };
     const c = parts[0] === "course" ? bySlug[parts[1]] : null;
+    if (c && parts[2] === "cizgi" && cizgiUnit(c, +parts[3] || 0).u) out.cizgi = { c, n: +parts[3] || 0 };
     if (c) {
       if (parts[2] === "quiz") out.sheet = { title: c.course + " · Final", sub: "Final deneme sınavı", questions: (c.quiz || []).filter((q) => GRADED.has(q.type)) };
       else if (parts[2] === "unit-quiz" && +parts[3]) {
@@ -9002,7 +9003,8 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     const what = [["page", "Bu sayfa", "Ekranda gördüğün içerik, menüler olmadan."]];
     if (t.sheet) what.push(["sheet", `Sınav kâğıdı (${t.sheet.questions.length} soru)`, "Tüm sorular alt alta, cevap formu ile."]);
     if (t.booklet) what.push(["booklet", "Ders notları kitapçığı", `${t.booklet.chapters.length} bölümün notları, kapak ve içindekilerle.`]);
-    const def = t.sheet ? "sheet" : "page";
+    if (t.cizgi) what.push(["cizgi", "Tek sayfa özet", "Hafıza yolu haritası, durak durak kancalar, sınav tuzakları ve kitap sayfaları; tek A4."]);
+    const def = t.sheet ? "sheet" : t.cizgi ? "cizgi" : "page";
     return `<form method="dialog" class="pd" id="print-form">
       <h2 id="pd-h">Yazdır</h2>
       <fieldset><legend>Ne yazdırılsın?</legend>
@@ -9057,10 +9059,10 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     printPrep = { opened: [], kind };
     body.classList.toggle("print-noimg", !prefs.img);
     body.classList.toggle("print-big", !!prefs.big);
-    if (kind === "sheet" || kind === "booklet") {
+    if (kind === "sheet" || kind === "booklet" || kind === "cizgi") {
       let root = document.getElementById("print-root");
       if (!root) { root = document.createElement("div"); root.id = "print-root"; body.appendChild(root); }
-      root.innerHTML = kind === "sheet" ? printSheetHtml(Object.assign({ answers: prefs.answers }, t.sheet)) : printBookletHtml(t.booklet, prefs);
+      root.innerHTML = kind === "sheet" ? printSheetHtml(Object.assign({ answers: prefs.answers }, t.sheet)) : kind === "cizgi" ? printCizgiHtml(t.cizgi, prefs) : printBookletHtml(t.booklet, prefs);
       if (kind === "booklet") root.querySelectorAll(".pb-ch").forEach((sec, i) => paintMarks([sec.querySelector(".pb-notes")], t.booklet.slug, i + 1));
       body.classList.add("print-doc");
       typeset(root);
@@ -9501,7 +9503,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
   // panellerin kancalarını, SINAVDA tuzaklarını ve kitap sayfasını açar: hepsi mevcut veriden, yeni içerik yok.
   const CZ_PIN = { ok: "hepsi doğru", bad: "yanlış var", part: "yarım", new: "henüz çözülmedi" };
   const czPinState = (r) => r.some((x) => x === 0) ? "bad" : r.length && r.every((x) => x === 1) ? "ok" : r.some((x) => x === 1) ? "part" : "new";
-  const czHookParts = (k) => { const t = String(k || ""), m = t.search(/\s(?:SINAVDA|Tuzak)\b/); return m < 0 ? [t.trim(), ""] : [t.slice(0, m).trim(), t.slice(m).trim()]; };
+  const czHookParts = (k) => { const t = String(k || ""), m = t.search(/(?:^|\s)(?:SINAVDA|Tuzak)\b/); return m < 0 ? [t.trim(), ""] : [t.slice(0, m).trim(), t.slice(m).trim()]; };
   function czPinHtml(c, u, s, h, st) {
     const state = czPinState(s.sorular.map((q, qi) => st[`${c.slug}:${u.unite}:${s.id}:${qi}`]));
     return `<button type="button" class="cz-pin cz-pin-${state}" data-cz-pin="${s.id}" aria-expanded="false" aria-controls="cz-pc-${s.id}" style="left:${h.x}%;top:${h.y}%" aria-label="Durak ${s.id}: ${esc(s.baslik)} (${CZ_PIN[state]})"><span>${s.id}</span></button>`;
@@ -9515,6 +9517,35 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
         <div class="cz-pc-a" hidden><p class="cz-pc-t">${esc(s.baslik)}</p><ol>${parts.filter((x) => x[0]).map((x) => `<li>${esc(x[0])}</li>`).join("")}</ol>${traps.length ? `<ul class="cz-pc-trap">${traps.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}
         <p class="muted small">Kitap s. ${esc(s.sayfalar)} · <a href="#s${s.id}" data-cz-jump="s${s.id}">Şeride git</a></p></div>
       </div>`;
+  }
+  // Yazdır → "Tek sayfa özet": ünitenin hafıza yolu tek A4'te. Harita (duraklar numaralı ve şerit sonucuna göre
+  // renkli), her durakta panellerin kancası (SINAVDA kısmı ayrılır, en çok 120 karakter), kitap sayfası;
+  // altta tekrarsız SINAVDA tuzakları. Yeni içerik yok; hepsi cizgi.json'dan. Panel görselleri girmez.
+  const CZ_PRINT_DENSE = [3100, 3600, 5000];
+  const czShort = (t, n) => (t.length > n ? t.slice(0, n - 1).replace(/\s+\S*$/, "") + "…" : t);
+  function printCizgiHtml(t, prefs) {
+    const { c, n } = t, { u } = cizgiUnit(c, n);
+    if (!u) return "";
+    const st = study.cizgi || {}, traps = new Set();
+    const state = (s) => czPinState(s.sorular.map((q, qi) => st[`${c.slug}:${u.unite}:${s.id}:${qi}`]));
+    const stops = u.seritler.map((s) => {
+      const hooks = s.paneller.map((p) => {
+        const [h, tr] = czHookParts(p.kanca);
+        if (tr) traps.add(tr.replace(/^(?:SINAVDA|Tuzak)\s*:?\s*/i, ""));
+        return czShort(h, 120);
+      }).filter(Boolean);
+      return `<section class="pz-stop"><h3><span class="pz-n pz-${state(s)}">${s.id}</span>${esc(s.baslik)}</h3><ul>${hooks.map((h) => `<li>${esc(h)}</li>`).join("")}</ul><p class="pz-p">Kitap s. ${esc(s.sayfalar)}</p></section>`;
+    }).join("");
+    const map = prefs.img && u.harita ? `<figure class="pz-map"><div class="pz-map-box"><img src="${esc(u.harita.gorsel)}" alt="Hafıza yolu haritası: ${esc(u.hafizaEvi)}" width="768" height="1029">${u.harita.duraklar.map((h) => { const s = u.seritler.find((x) => x.id === h.serit); return s ? `<span class="pz-n pz-${state(s)}" style="left:${h.x}%;top:${h.y}%">${s.id}</span>` : ""; }).join("")}</div></figure>` : "";
+    // Yoğunluk: metin uzadıkça yazı küçülür, tek A4'e sığsın (eşikler 14 ünitenin PDF ölçümünden).
+    const chars = u.seritler.reduce((a, s) => a + s.paneller.reduce((b, p) => b + Math.min(120, czHookParts(p.kanca)[0].length), 0), 0) + [...traps].join("").length;
+    const dense = chars > CZ_PRINT_DENSE[2] ? " pz-d2 pz-d3" : chars > CZ_PRINT_DENSE[1] ? " pz-d2" : chars > CZ_PRINT_DENSE[0] ? " pz-d1" : "";
+    return `<article class="pz${dense}" data-chars="${chars}">
+      <header><p class="pb-eyebrow">${esc(c.subject)} · Ünite ${u.unite} · Çizgi roman özeti</p><h1>${esc(u.baslik)}</h1><p class="pz-evi">${esc(czShort(String(u.hafizaEvi || ""), 220))}</p></header>
+      <div class="pz-stops">${map}${stops}</div>
+      ${traps.size ? `<section class="pz-traps"><h2>Sınav tuzakları</h2><ul>${[...traps].map((x) => `<li>${esc(czShort(x, 160))}</li>`).join("")}</ul></section>` : ""}
+      <footer class="pz-foot">Durak rengi şerit sonu sorularındaki ilk cevabın: <i class="pz-ok"></i> hepsi doğru <i class="pz-bad"></i> yanlış var <i class="pz-part"></i> yarım <i class="pz-new"></i> çözülmedi. Kancalar hatırlatıcıdır; bilginin kaynağı ders kitabıdır. ${esc(CONFIG.name)} · ${esc(new Date().toLocaleDateString("tr-TR"))}</footer>
+    </article>`;
   }
   // Panel hata bildirimi: #/talep ünite, şerit, panel ve kitap sayfasıyla dolu açılır; okur sorunu yazar.
   const czReportHref = (c, u, s, p, i) => `#/talep?tur=${encodeURIComponent("Hata bildirimi")}&ders=${encodeURIComponent(c.slug)}&mesaj=${encodeURIComponent(`Çizgi roman, Ünite ${u.unite}, Şerit ${s.id}, panel ${i + 1} (kitap s. ${p.sayfa}). Sorun: `)}`;

@@ -244,6 +244,7 @@ class TestCizgiMapPins(unittest.TestCase):
     def test_hook_is_split_from_its_exam_trap(self) -> None:
         self.assertEqual(self._run('czHookParts("Kapı = Mondros. SINAVDA: tuzak şık")'), ["Kapı = Mondros.", "SINAVDA: tuzak şık"])
         self.assertEqual(self._run('czHookParts("Doğu-K, Batı-A")'), ["Doğu-K, Batı-A", ""])
+        self.assertEqual(self._run('czHookParts("SINAVDA: boşluk = bâb.")'), ["", "SINAVDA: boşluk = bâb."])
 
     def test_map_renders_buttons_cards_and_repaints(self) -> None:
         self.assertIn("return s ? czPinHtml(c, u, s, h, st) : \"\";", APP)
@@ -259,6 +260,49 @@ class TestCizgiMapPins(unittest.TestCase):
                     with self.subTest(slug=f.parent.name, unite=u["unite"], serit=h["serit"]):
                         self.assertIn(h["serit"], ids)
                         self.assertTrue(0 <= h["x"] <= 100 and 0 <= h["y"] <= 100)
+
+
+@unittest.skipUnless(shutil.which("node"), "node yok")
+class TestCizgiPrintSummary(unittest.TestCase):
+    """Yazdır → "Tek sayfa özet": harita, durak durak kancalar (tuzak ayrı), kitap sayfaları; yoğunluk sınıfı."""
+
+    def _html(self, slug: str, unite: int, img: bool = True) -> str:
+        start = APP.index("  const CZ_PIN = {")
+        pins = APP[start:APP.index("  function czPinHtml(", start)]
+        start = APP.index("  const CZ_PRINT_DENSE =")
+        printer = APP[start:APP.index("  // Panel hata bildirimi:", start)]
+        label = re.search(r"  function czLabel\(k\) \{.*?\n  \}\n", APP, re.S).group(0)
+        js = "\n".join([
+            "const fs = require('fs');",
+            f"const D = JSON.parse(fs.readFileSync({json.dumps(str(ROOT / 'data' / slug / 'cizgi.json'))}, 'utf8'));",
+            "const esc = (s) => String(s ?? '').replace(/[&<>\"']/g, (c) => '&#' + c.charCodeAt(0) + ';');",
+            "const study = { cizgi: {} }; const CONFIG = { name: 'Site' };",
+            "const cizgiUnit = (c, n) => ({ u: D.uniteler.find((x) => x.unite === n) });",
+            label, pins, printer,
+            f"process.stdout.write(printCizgiHtml({{ c: {{ slug: {json.dumps(slug)}, subject: 'Ders' }}, n: {unite} }}, {{ img: {'true' if img else 'false'} }}));",
+        ])
+        return subprocess.run(["node", "-e", js], capture_output=True, text=True, encoding="utf-8", check=True).stdout
+
+    def test_summary_lists_every_stop_with_pages_and_traps(self) -> None:
+        d = json.loads((ROOT / "data" / "ataturk-ilkeleri-1" / "cizgi.json").read_text(encoding="utf-8"))
+        u = next(x for x in d["uniteler"] if x["unite"] == 5)
+        html = self._html("ataturk-ilkeleri-1", 5)
+        self.assertEqual(html.count('class="pz-stop"'), len(u["seritler"]))
+        for s in u["seritler"]:
+            self.assertIn(f"Kitap s. {s['sayfalar']}", html)
+        self.assertIn('class="pz-traps"', html)
+        self.assertNotIn("SINAVDA", html.split('class="pz-traps"')[0].split('class="pz-stops"')[1])  # tuzak kanca listesinde değil
+        self.assertIn('class="pz-map"', html)
+        self.assertNotIn('class="pz-map"', self._html("ataturk-ilkeleri-1", 5, img=False))
+
+    def test_long_units_get_a_denser_class(self) -> None:
+        self.assertIn('class="pz"', self._html("osmanlica-1", 1))
+        self.assertIn('class="pz pz-d2 pz-d3"', self._html("osmanlica-1", 8))
+
+    def test_print_dialog_offers_it_on_comic_pages(self) -> None:
+        self.assertIn('if (c && parts[2] === "cizgi" && cizgiUnit(c, +parts[3] || 0).u) out.cizgi = { c, n: +parts[3] || 0 };', APP)
+        self.assertIn('const def = t.sheet ? "sheet" : t.cizgi ? "cizgi" : "page";', APP)
+        self.assertIn('kind === "cizgi" ? printCizgiHtml(t.cizgi, prefs)', APP)
 
 
 class TestCizgiStyleRules(unittest.TestCase):
