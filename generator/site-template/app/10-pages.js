@@ -551,7 +551,7 @@
     if (!hits.length) return `<p class="sm-empty">Aramanızla eşleşen sonuç yok.</p>`;
     const byType = {};
     for (const h of hits) (byType[h.item.type] = byType[h.item.type] || []).push(h);
-    const order = ["course", "chapter", "concept", "quiz_question", "unit_quiz_question", "past_question", "exam_question", "unit", "unit_quiz", "keyword", "event", "artifact", "past_exam"];
+    const order = ["course", "chapter", "concept", "comic_strip", "quiz_question", "unit_quiz_question", "past_question", "exam_question", "unit", "unit_quiz", "keyword", "event", "artifact", "past_exam"];
     let out = `<p class="sm-progress-label">${hits.length} sonuç</p>`;
     for (const t of order) {
       const list = byType[t];

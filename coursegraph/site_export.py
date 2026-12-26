@@ -46,6 +46,8 @@ def _href(n: dict) -> str:
         return f"#/course/{c}/chapter/{chs[0]}" if chs else f"#/course/{c}"
     if t == "keyword":
         return f"#/ara?q={quote(n.get('title') or '')}"
+    if t == "comic_strip":
+        return f"#/course/{c}/cizgi/{n.get('unit')}?p=s{n.get('strip')}p1"
     return f"#/course/{c}"
 
 
@@ -65,6 +67,7 @@ KEEP = {
     "keyword",
     "unit_quiz",
     "unit_quiz_question",
+    "comic_strip",
 }
 
 
@@ -120,6 +123,10 @@ def build_site_cg(g: CourseGraph | None = None) -> dict:
         elif t == "keyword":
             hay_src = f"{title} anahtar kelime"
             snippet = title
+        elif t == "comic_strip":
+            hooks = n.get("kancalar") or []
+            hay_src = f"{title} {n.get('unit_title') or ''} çizgi roman ünite {n.get('unit') or ''} {' '.join(hooks)}"
+            snippet = f"{n.get('unit_title') or ''} · Ünite {n.get('unit')}, Şerit {n.get('strip')}" + (f" · kitap s. {n['pages']}" if n.get("pages") else "")
         else:
             hay_src = f"{title} {snippet}"
 
@@ -172,6 +179,8 @@ def build_site_cg(g: CourseGraph | None = None) -> dict:
         "unit_chapter",
         "has_unit_quiz",
         "cites_past_question",
+        "has_comic_strip",
+        "depicts_concept",
     }
     for e in g.edges:
         if e["rel"] not in interesting:
@@ -197,12 +206,13 @@ def build_site_cg(g: CourseGraph | None = None) -> dict:
 #   checks[i] = { s, c, d, m, p }  kitapla çelişen (d="duzeltme") / kitapta olmayan (d="kitapta_yok") madde
 #   q[qid] = [i]                    işaretli soru (app.js _qid: f:/u:/p:)
 #   ch[slug][n] = [i]               bölümün NotebookLM sesi/görseli için işaretler
-#   k[j] = { s, c, t, q, f?, o? }   bölüm kavramı: soruları (qid), işaretleri, Osmanlıca bağlantıları
+#   k[j] = { s, c, t, q, f?, o?, z? } bölüm kavramı: soruları (qid), işaretleri, Osmanlıca bağlantıları,
+#                                   çizgi roman panelleri (z = [[ünite, şerit, panel], …], panel 1 tabanlı)
 OUT_X = ROOT / "site" / "graphx.js"
 
 
 def _site_qid(n: dict) -> str | None:
-    from .sitekeys import final_qid, past_qid, unit_quiz_qid
+    from .sitekeys import comic_qid, final_qid, past_qid, unit_quiz_qid
 
     t, slug = n.get("type"), n.get("course", "")
     if t == "quiz_question":
@@ -211,6 +221,8 @@ def _site_qid(n: dict) -> str | None:
         return unit_quiz_qid(slug, n["unit"], n.get("question", ""))
     if t == "past_question" and n.get("exam_id"):
         return past_qid(slug, n["exam_id"], int(n.get("num") or 0))
+    if t == "comic_question":
+        return comic_qid(slug, n["unit"], n["strip"], int(n.get("num") or 0))
     return None
 
 
@@ -257,6 +269,14 @@ def build_site_extras(g: CourseGraph | None = None) -> dict:
             if qid:
                 tests.setdefault(e["dst"], []).append(qid)
 
+    # Kavramı en çok panelinde anlatan şerit önce gelir: zayıf kavram haritası ilk paneli açar.
+    comics: dict[str, list[list[int]]] = {}
+    depicts = sorted((e for e in g.edges if e["rel"] == "depicts_concept"), key=lambda e: -len(e.get("panels") or []))
+    for e in depicts:
+        src = nodes.get(e["src"]) or {}
+        for pn in e.get("panels") or []:
+            comics.setdefault(e["dst"], []).append([src["unit"], src["strip"], pn])
+
     k = []
     for nid, n in nodes.items():
         if n.get("type") != "concept" or not n.get("chapters"):
@@ -266,6 +286,8 @@ def build_site_extras(g: CourseGraph | None = None) -> dict:
             row["q"] = sorted(set(tests[nid]))
         if concept_flags.get(nid):
             row["f"] = concept_flags[nid]
+        if comics.get(nid):
+            row["z"] = comics[nid]
         osm = []
         for e in out_by.get(nid, []):
             dst = nodes.get(e["dst"]) or {}

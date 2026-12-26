@@ -467,11 +467,13 @@ def build() -> dict:
                 if qid:
                     g.edge(f"chapter:{slug}:{i:02d}", qid, "cites_past_question")
 
-        # bölüm kavramları, kart/Soru & Cevap, ses/görsel, kavram-soru bağları, kitap kontrolü
+        # bölüm kavramları, kart/Soru & Cevap, ses/görsel, çizgi roman, kavram-soru bağları, kitap kontrolü
         extras.add_chapter_concepts(g, slug, cid, panel)
         extras.add_cards_and_qa(g, slug)
         extras.add_media(g, slug)
+        extras.add_comics(g, slug)
         extras.add_concept_questions(g, slug)
+        extras.add_comic_concepts(g, slug)
         extras.add_book_checks(g, slug)
 
         # artifacts (data/artifacts/catalog.json)

@@ -13,14 +13,15 @@ Ders verisi için CodeGraph mantığında yerel bilgi grafiği + MCP sunucusu + 
 | unit, keyword | AÖF üniteleri + anahtar kelimeler |
 | unit_quiz, unit_quiz_question | Ünite quiz'leri (`data/<slug>/unit_quizzes/unit-N.json`) |
 | artifact, source | NotebookLM çıktıları, kaynaklar |
+| comic_strip, comic_question | Çizgi roman şeritleri ve şerit sonu soruları (`data/<slug>/cizgi.json`) |
 
-Kenarlar: `has_course`, `has_chapter`, `defines_concept`, `mentions_concept`, `has_quiz`, `has_exam`, `has_question`, `has_artifact`, `has_past_exam`, `in_unit`, `in_chapter`, `has_keyword`, `covers_unit`, `covers_chapter`, `has_unit_quiz`, `unit_chapter`, `cites_past_question` (bölüm notundaki çıkmış soru atfı), …
+Kenarlar: `has_course`, `has_chapter`, `defines_concept`, `mentions_concept`, `has_quiz`, `has_exam`, `has_question`, `has_artifact`, `has_past_exam`, `in_unit`, `in_chapter`, `has_keyword`, `covers_unit`, `covers_chapter`, `has_unit_quiz`, `unit_chapter`, `cites_past_question` (bölüm notundaki çıkmış soru atfı), `has_comic_strip` (ünite → şerit), `depicts_concept` (şerit → kavram, panel sıralarıyla), …
 
 Ek katmanlar (`extras.py`): bölüm kavramları, çalışma kartları, Soru & Cevap, sesli dersler, görseller, kitap kontrol notları (çelişen içerik `flags_*` kenarlarıyla işaretlenir), kavram ↔ soru bağları (`tests_concept`, #/zayif sayfasının dayanağı), Osmanlıca okuma parçaları ve sözlük (diğer derslerin kavramlarına `ottoman_*` bağları), dondurulmuş vize tahmini ve deneme vizesi.
 
 Artifact kataloğu repoda: `data/artifacts/catalog.json`. PC'deki `artifacts/catalog.json` varsa yeni kayıtları birleştirilir.
 
-Site, grafın küçük bir katmanını `site/graphx.js` (`window.CGX`) olarak her sayfada yükler: kitapla çelişen soru/ses/görsel uyarıları, zayıf kavram haritası, Osmanlıca bağlantıları.
+Site, grafın küçük bir katmanını `site/graphx.js` (`window.CGX`) olarak her sayfada yükler: kitapla çelişen soru/ses/görsel uyarıları, zayıf kavram haritası ("Çizgi romanda gör" bağlantısıyla), Osmanlıca bağlantıları. Çizgi roman şeritleri aramada da çıkar.
 
 ## Kurulum
 

@@ -87,8 +87,9 @@
     keyword: "Anahtar",
     unit_quiz: "Ünite Quiz'i",
     unit_quiz_question: "Ünite Sorusu",
+    comic_strip: "Çizgi Roman",
   };
-  const TYPE_RANK = { course: 0, chapter: 1, concept: 2, quiz_question: 3, unit_quiz_question: 4, exam_question: 5, past_question: 6, unit: 7, unit_quiz: 8, keyword: 9, event: 10, artifact: 11, past_exam: 12, quiz: 13, exam: 14 };
+  const TYPE_RANK = { course: 0, chapter: 1, concept: 2, quiz_question: 3, unit_quiz_question: 4, exam_question: 5, past_question: 6, unit: 7, unit_quiz: 8, keyword: 9, event: 10, artifact: 11, past_exam: 12, quiz: 13, exam: 14, comic_strip: 3 };
 
   // Tek Türkçe katlama tablosu: coursegraph/indexer.py TR_FOLD_MAP ile aynı olmalı (tests/test_turkish_fold.py).
   const CG_FOLD = { "ç": "c", "Ç": "c", "ğ": "g", "Ğ": "g", "ı": "i", "İ": "i", "I": "i", "ö": "o", "Ö": "o", "ş": "s", "Ş": "s", "ü": "u", "Ü": "u", "â": "a", "Â": "a", "î": "i", "Î": "i", "û": "u", "Û": "u" };

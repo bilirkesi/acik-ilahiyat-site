@@ -43,6 +43,11 @@ def past_qid(slug: str, exam_id: str, num: int) -> str:
     return f"p:{slug}:{exam_id}:{num}"
 
 
+def comic_qid(slug: str, unit: int, strip: int, num: int) -> str:
+    """Çizgi roman şerit sorusu: `z:<slug>:<ünite>:<şerit>:<soru sırası, 0 tabanlı>`."""
+    return f"z:{slug}:{unit}:{strip}:{num}"
+
+
 def concept_card_id(slug: str, chapter: int, term: str) -> str:
     """Kavram destesi kartı (study.kcards): `<slug>:<bölüm>:<hash(terim)>`."""
     return f"{slug}:{chapter}:{hash_str(str(term).strip())}"

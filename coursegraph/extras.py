@@ -5,6 +5,8 @@ adımları çağırır:
 
 - bölüm kavramları (kavram desteleri), çalışma kartları, Soru & Cevap, sesli dersler, görseller
 - kitap kontrol notları ve kitapla çelişen içeriğin işaretlenmesi (`flags_*` kenarları)
+- çizgi roman şeritleri (`data/<slug>/cizgi.json`), şerit soruları ve şerit → kavram bağları
+  (`depicts_concept`, panel numarasıyla): kavramın hangi panelde anlatıldığı
 - kavram ↔ soru bağları (`tests_concept`): zayıf kavram haritasının dayanağı
 - Osmanlıca okuma parçaları ve sözlük, diğer derslerin kavramlarına bağlantı (`ottoman_*`)
 - dondurulmuş vize tahmini ve deneme vizesi
@@ -191,6 +193,87 @@ def add_media(g: GraphBuilder, slug: str) -> None:
 
 
 # ---------------------------------------------------------------------------------------------
+# çizgi roman
+
+
+# Bir kavram bir ünitenin bu kadar panelinden fazlasında geçiyorsa (ör. "Şîa" Şîa ünitesinde)
+# panel bağı bilgi taşımaz: yalnız kancasında geçtiği panellere, o da yoksa ilk panele bağlanır.
+COMIC_PANEL_MAX = 3
+
+
+def _panel_text(p: dict) -> str:
+    return " ".join([p.get("kanca", "")] + [b.get("metin", "") for b in p.get("balon") or []])
+
+
+def add_comics(g: GraphBuilder, slug: str) -> None:
+    """cizgi.json → şerit düğümü (`comic_strip`) ve şerit sorusu (`comic_question`).
+
+    `unite` AÖF kitap ünitesidir (grafın `unit` düğümü, çıkmış soruların `unit` alanı): ünite →
+    şerit `has_comic_strip`, şerit → ünitenin bölümleri `in_chapter`. Şerit soruları
+    `add_concept_questions` ile kavramlara bağlansın diye ondan önce çağrılır.
+    """
+    d = _read(ROOT / "data" / slug / "cizgi.json")
+    if not d:
+        return
+    for u in d.get("uniteler") or []:
+        unit = int(u.get("unite") or 0)
+        chs = _chapters_of_unit(slug, unit)
+        uid = f"unit:{slug}:{unit}"
+        for st in u.get("seritler") or []:
+            sid = int(st.get("id") or 0)
+            nid = f"comic:{slug}:{unit}:{sid}"
+            panels = st.get("paneller") or []
+            texts = [_panel_text(p) for p in panels]
+            g.node(nid, "comic_strip", st.get("baslik", ""), course=slug, unit=unit, strip=sid,
+                   chapters=chs, chapter=chs[0] if chs else None, pages=st.get("sayfalar", ""),
+                   unit_title=u.get("baslik", ""), kancalar=[p.get("kanca", "") for p in panels],
+                   gorsel=panels[0].get("gorsel", "") if panels else "", text=" ".join([st.get("baslik", "")] + texts))
+            if uid in g.nodes:
+                g.edge(uid, nid, "has_comic_strip")
+            for n_ in chs:
+                if f"chapter:{slug}:{n_:02d}" in g.nodes:
+                    g.edge(nid, f"chapter:{slug}:{n_:02d}", "in_chapter")
+            for qi, cq in enumerate(st.get("sorular") or []):
+                opts = cq.get("secenekler") or []
+                ans = opts[cq["cevap"]] if isinstance(cq.get("cevap"), int) and cq["cevap"] < len(opts) else ""
+                qid = f"czq:{slug}:{unit}:{sid}:{qi}"
+                g.node(qid, "comic_question", cq.get("soru", "")[:80], course=slug, unit=unit, strip=sid, num=qi,
+                       question=cq.get("soru", ""), answer=ans, page=cq.get("sayfa", ""), cikmis=cq.get("cikmis", ""))
+                g.edge(nid, qid, "has_question")
+
+
+def add_comic_concepts(g: GraphBuilder, slug: str) -> None:
+    """Şerit → kavram (`depicts_concept`, `panels` = 1 tabanlı panel sıraları).
+
+    Yalnız ünitenin bölümlerinde tanımlı, genel olmayan (`generic`) kavrama, terim panelin kanca ya
+    da balon metninde aynen geçiyorsa kurulur. `generic` işareti `add_concept_questions`'tan gelir,
+    bu yüzden ondan sonra çağrılır.
+    """
+    d = _read(ROOT / "data" / slug / "cizgi.json")
+    if not d:
+        return
+    concepts = [(nid, set(n.get("chapters") or []), term_tokens(n.get("title", ""))) for nid, n in g.nodes.items()
+                if n.get("type") == "concept" and n.get("course") == slug and not n.get("generic")]
+    for u in d.get("uniteler") or []:
+        unit = int(u.get("unite") or 0)
+        chs = set(_chapters_of_unit(slug, unit))
+        for st in u.get("seritler") or []:
+            nid = f"comic:{slug}:{unit}:{int(st.get('id') or 0)}"
+            panels = st.get("paneller") or []
+            toks = [norm_tokens(_panel_text(p)) for p in panels]
+            hooks = [norm_tokens(p.get("kanca", "")) for p in panels]
+            for kid, kchs, kt in concepts:
+                if chs and kchs and not (chs & kchs):
+                    continue
+                hit = [i + 1 for i, t in enumerate(toks) if contains_term(t, kt)]
+                if not hit:
+                    continue
+                if len(hit) > COMIC_PANEL_MAX:
+                    hit = [i for i in hit if contains_term(hooks[i - 1], kt)][:COMIC_PANEL_MAX] or hit[:1]
+                g.edge(nid, kid, "depicts_concept", panels=hit)
+
+
+# ---------------------------------------------------------------------------------------------
 # kitap kontrol notları
 
 
@@ -305,9 +388,9 @@ def add_concept_questions(g: GraphBuilder, slug: str) -> None:
     qs = []
     for nid, n in g.nodes.items():
         t = n.get("type")
-        if n.get("course") != slug or t not in ("quiz_question", "unit_quiz_question", "exam_question", "past_question"):
+        if n.get("course") != slug or t not in ("quiz_question", "unit_quiz_question", "exam_question", "past_question", "comic_question"):
             continue
-        chs = set(_chapters_of_unit(slug, n.get("unit"))) if t in ("unit_quiz_question", "past_question") else set()
+        chs = set(_chapters_of_unit(slug, n.get("unit"))) if t in ("unit_quiz_question", "past_question", "comic_question") else set()
         body = n.get("question", "")
         if t == "past_question":
             body += " " + " ".join(o.get("text", "") for o in n.get("options") or [] if o.get("isCorrect") or o.get("key") == n.get("correct"))

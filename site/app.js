@@ -87,8 +87,9 @@
     keyword: "Anahtar",
     unit_quiz: "Ünite Quiz'i",
     unit_quiz_question: "Ünite Sorusu",
+    comic_strip: "Çizgi Roman",
   };
-  const TYPE_RANK = { course: 0, chapter: 1, concept: 2, quiz_question: 3, unit_quiz_question: 4, exam_question: 5, past_question: 6, unit: 7, unit_quiz: 8, keyword: 9, event: 10, artifact: 11, past_exam: 12, quiz: 13, exam: 14 };
+  const TYPE_RANK = { course: 0, chapter: 1, concept: 2, quiz_question: 3, unit_quiz_question: 4, exam_question: 5, past_question: 6, unit: 7, unit_quiz: 8, keyword: 9, event: 10, artifact: 11, past_exam: 12, quiz: 13, exam: 14, comic_strip: 3 };
 
   // Tek Türkçe katlama tablosu: coursegraph/indexer.py TR_FOLD_MAP ile aynı olmalı (tests/test_turkish_fold.py).
   const CG_FOLD = { "ç": "c", "Ç": "c", "ğ": "g", "Ğ": "g", "ı": "i", "İ": "i", "I": "i", "ö": "o", "Ö": "o", "ş": "s", "Ş": "s", "ü": "u", "Ü": "u", "â": "a", "Â": "a", "î": "i", "Î": "i", "û": "u", "Û": "u" };
@@ -5173,7 +5174,7 @@
       return `<li>
         <div><b>${esc(k.t)}</b> <span class="muted">${esc(c.subject)} · ${k.c}. bölüm</span>${(k.f || []).length ? ` <span class="bc-chip bc-duzeltme">kartı kitapla çelişiyor</span>` : ""}
           <div class="muted small"><span class="acc-bar" style="--p:${Math.round((1 - st.w) * 100)}"><i></i></span> ${bits.join(" · ") || "veri az"}</div></div>
-        <div class="weak-actions">${qs.length ? `<button class="btn sm-mini" type="button" data-zq="${esc(qs.join(","))}">Soruları çöz (${qs.length})</button>` : ""}<a class="btn ghost sm-mini" href="#/kavram?ders=${k.s}&bolum=${k.c}&calis=1">Kavram kartları</a><a class="btn ghost sm-mini" href="#/course/${k.s}/chapter/${k.c}">Konu</a></div>
+        <div class="weak-actions">${qs.length ? `<button class="btn sm-mini" type="button" data-zq="${esc(qs.join(","))}">Soruları çöz (${qs.length})</button>` : ""}<a class="btn ghost sm-mini" href="#/kavram?ders=${k.s}&bolum=${k.c}&calis=1">Kavram kartları</a><a class="btn ghost sm-mini" href="#/course/${k.s}/chapter/${k.c}">Konu</a>${(k.z || []).length ? `<a class="btn ghost sm-mini" href="#/course/${k.s}/cizgi/${k.z[0][0]}?p=s${k.z[0][1]}p${k.z[0][2]}">Çizgi romanda gör</a>` : ""}</div>
       </li>`;
     };
     return `${head}${chips}
@@ -7609,7 +7610,7 @@
     if (!hits.length) return `<p class="sm-empty">Aramanızla eşleşen sonuç yok.</p>`;
     const byType = {};
     for (const h of hits) (byType[h.item.type] = byType[h.item.type] || []).push(h);
-    const order = ["course", "chapter", "concept", "quiz_question", "unit_quiz_question", "past_question", "exam_question", "unit", "unit_quiz", "keyword", "event", "artifact", "past_exam"];
+    const order = ["course", "chapter", "concept", "comic_strip", "quiz_question", "unit_quiz_question", "past_question", "exam_question", "unit", "unit_quiz", "keyword", "event", "artifact", "past_exam"];
     let out = `<p class="sm-progress-label">${hits.length} sonuç</p>`;
     for (const t of order) {
       const list = byType[t];
