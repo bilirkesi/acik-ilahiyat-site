@@ -1699,6 +1699,19 @@ p, li, dd, blockquote, figcaption { text-wrap: pretty; }
 .cz-map img { display: block; width: 100%; height: auto; aspect-ratio: 768 / 1029; border: 2px solid var(--ink); border-radius: 6px; background: var(--surface-3); }
 .cz-pin { position: absolute; transform: translate(-50%, -50%); width: 2.4rem; height: 2.4rem; border-radius: 50%; background: var(--gold); color: var(--ink); border: 2px solid var(--ink); display: grid; place-items: center; font-weight: 700; text-decoration: none; box-shadow: 0 2px 6px rgb(0 0 0 / .35); }
 .cz-pin:focus-visible, .cz-pin:hover { outline: 3px solid var(--ink); outline-offset: 2px; }
+.cz-pin { cursor: pointer; padding: 0; font: inherit; font-weight: 700; }
+.cz-pin-ok { background: var(--ok); color: var(--surface); }
+.cz-pin-bad { background: var(--bad); color: var(--surface); }
+.cz-pin-part { background: var(--gold-soft); }
+.cz-pin-new { background: var(--gold); }
+.cz-pin[aria-expanded="true"] { outline: 3px solid var(--ink); outline-offset: 2px; }
+.cz-pin-key { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem .5rem; margin: .35rem 0; }
+.cz-pin-key i { display: inline-block; width: .8rem; height: .8rem; border-radius: 50%; border: 1px solid var(--ink); vertical-align: -1px; }
+.cz-pincard { margin-top: .6rem; padding: .7rem .85rem; border: 1px solid var(--line-strong); border-radius: 8px; background: var(--surface-2); }
+.cz-pincard p { margin: 0 0 .45rem; }
+.cz-pincard ol, .cz-pincard ul { margin: .3rem 0 .5rem 1.2rem; padding: 0; }
+.cz-pc-t { font-weight: 700; }
+.cz-pc-trap li { color: var(--bad); }
 .cz-map figcaption { margin-top: .5rem; }
 /* iki renkli su: esre/ism-i fâ'il mavi, üstün/ism-i mef'ûl altın; tuzak defteri; özet tablosu */
 .cz-kural, .cz-tuzak, .cz-ozet { margin: 1rem 0 1.5rem; }
