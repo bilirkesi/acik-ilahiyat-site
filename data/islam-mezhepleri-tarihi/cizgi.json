@@ -4294,7 +4294,19 @@
        "sayfa": "165",
        "cikmis": "2025-2026 güz finali"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/islam-mezhepleri-tarihi/cizgi-u9-s1.mp3",
+      "sure": 120.0,
+      "paneller": [
+       0.0,
+       24.35,
+       46.94,
+       70.65,
+       97.4
+      ],
+      "kaynak": "Chatterbox açık kaynak TTS"
+     }
     },
     {
      "id": 2,
@@ -4428,7 +4440,19 @@
        "sayfa": "167",
        "cikmis": "2022-2023, 2023-2024 güz finalleri"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/islam-mezhepleri-tarihi/cizgi-u9-s2.mp3",
+      "sure": 118.8,
+      "paneller": [
+       0.0,
+       24.15,
+       47.46,
+       72.73,
+       97.04
+      ],
+      "kaynak": "Chatterbox açık kaynak TTS"
+     }
     },
     {
      "id": 3,
@@ -4564,7 +4588,19 @@
        "sayfa": "168",
        "cikmis": "2025-2026 güz finali"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/islam-mezhepleri-tarihi/cizgi-u9-s3.mp3",
+      "sure": 115.7,
+      "paneller": [
+       0.0,
+       21.15,
+       44.46,
+       69.01,
+       92.2
+      ],
+      "kaynak": "Chatterbox açık kaynak TTS"
+     }
     },
     {
      "id": 4,
@@ -4698,7 +4734,19 @@
        "sayfa": "171",
        "cikmis": "2021-2022, 2022-2023 güz finalleri, 2020-2021, 2025-2026 yaz okulları"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/islam-mezhepleri-tarihi/cizgi-u9-s4.mp3",
+      "sure": 127.8,
+      "paneller": [
+       0.0,
+       24.95,
+       48.22,
+       75.85,
+       100.04
+      ],
+      "kaynak": "Chatterbox açık kaynak TTS"
+     }
     },
     {
      "id": 5,
@@ -4834,7 +4882,19 @@
        "sayfa": "171-172",
        "cikmis": "2021-2022, 2022-2023 yaz okulları"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/islam-mezhepleri-tarihi/cizgi-u9-s5.mp3",
+      "sure": 122.2,
+      "paneller": [
+       0.0,
+       23.23,
+       42.66,
+       68.25,
+       94.48
+      ],
+      "kaynak": "Chatterbox açık kaynak TTS"
+     }
     },
     {
      "id": 6,
@@ -4956,7 +5016,19 @@
        "sayfa": "171-174",
        "cikmis": "2021-2022 güz finali"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/islam-mezhepleri-tarihi/cizgi-u9-s6.mp3",
+      "sure": 117.9,
+      "paneller": [
+       0.0,
+       22.31,
+       49.18,
+       67.25,
+       92.2
+      ],
+      "kaynak": "Chatterbox açık kaynak TTS"
+     }
     }
    ]
   },
