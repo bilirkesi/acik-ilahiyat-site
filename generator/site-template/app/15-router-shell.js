@@ -35,7 +35,7 @@
     else if (parts[0] === "ozet") { need.add("interactive"); need.add("coursegraph"); needExamData(); }
     else if (parts[0] === "ara") need.add("coursegraph");
     else if (parts[0] === "soru") need.add("chat");
-    else if (parts[0] === "kavram") need.add("interactive");
+    else if (parts[0] === "kavram") { need.add("interactive"); if (COURSES.some((c) => (c.cizgi || []).length)) need.add("cizgi"); }
     else if (parts[0] === "notlarim") { if (hookIds().length) { needExamData(); need.add("interactive"); } }
     else if (parts[0] === "tarih") { need.add("interactive"); need.add("cizgi"); }
     else if (parts[0] === "tur") need.add("cizgi");

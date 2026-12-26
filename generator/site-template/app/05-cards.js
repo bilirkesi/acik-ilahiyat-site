@@ -19,6 +19,16 @@
     }
     return out;
   }
+  // Kavramın çizgi roman paneli: cevapla birlikte küçük görseli ve panele bağlantı. Deste site bölümüdür,
+  // çizgi roman AÖF ünitesi: bölümün üniteleri bookCheck.uniteler'den (yoksa bölüm = ünite); arama yalnız
+  // o ünitelerin panellerinde. Dersin tümünde aramak kavramı başka ünitenin paneline bağlıyordu.
+  function kPanel(k) {
+    const c = bySlug[k.slug];
+    if (!(c.cizgi || []).length) return "";
+    const units = ((c.chapters[k.n - 1] || {}).bookCheck || {}).uniteler || [k.n];
+    const hit = units.map((u) => czPanelHit(k.slug, u, `${k.term} ${k.def}`)).find(Boolean);
+    return hit ? `<a class="k-cz" href="${esc(hit.href)}"><img src="${esc(hit.gorsel)}" alt="${esc(hit.sahne)}" width="768" height="1029" loading="lazy" decoding="async"><span>Çizgi romanda gör</span></a>` : "";
+  }
   const kDue = (now) => Object.entries(study.kcards || {}).filter(([id, c]) => bySlug[kSlug(id)] && c.due <= (now || Date.now()));
 
   // ---- kendi kancan: öğrencinin kendi yazdığı çağrışım ----
@@ -255,7 +265,7 @@
           <p class="review-src"><span class="chip">${esc(bySlug[k.slug].subject)}</span> <span>${k.n}. bölüm</span>${card ? "" : ` <span class="badge none">Yeni</span>`}</p>
           <p class="k-q">${txt(front)}${speak ? ` <button class="lp-btn k-say" type="button" data-say-k="f" aria-label="Sesli oku">🔊</button>` : ""}</p>
           ${hookHint(id, [back])}
-          <div class="k-a" hidden><p>${txt(back)}${speak ? ` <button class="lp-btn k-say" type="button" data-say-k="b" aria-label="Sesli oku">🔊</button>` : ""}</p>${hookBox(id)}</div>
+          <div class="k-a" hidden><p>${txt(back)}${speak ? ` <button class="lp-btn k-say" type="button" data-say-k="b" aria-label="Sesli oku">🔊</button>` : ""}</p>${kPanel(k)}${hookBox(id)}</div>
           <div class="btn-row game-actions" id="k-actions"><button class="btn" type="button" id="k-show">${reverse ? "Kavramı göster" : "Tanımı göster"}</button></div>
         </div></div>`;
       root.querySelectorAll("[data-say-k]").forEach((b) => (b.onclick = () => kSpeak(b.dataset.sayK === "f" ? front : back, k.slug)));
