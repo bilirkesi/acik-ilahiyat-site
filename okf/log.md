@@ -1,5 +1,8 @@
 # Bundle Log
 
+## 2026-12-26
+* **Update**: Yeniden export; dersler: islam-mezhepleri-tarihi, turk-dili-1, ataturk-ilkeleri-1, osmanlica-1.
+
 ## 2026-12-25
 * **Update**: Yeniden export; dersler: islam-mezhepleri-tarihi, turk-dili-1, ataturk-ilkeleri-1, osmanlica-1.
 

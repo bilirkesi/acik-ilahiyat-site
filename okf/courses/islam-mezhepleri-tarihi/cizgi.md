@@ -3,7 +3,7 @@ type: Guide
 title: İslam Mezhepleri Tarihi çizgi roman senaryoları
 course: islam-mezhepleri-tarihi
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-22T10:31:44Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-26T11:53:19Z }
 ---
 
 # İslam Mezhepleri Tarihi çizgi roman senaryoları
@@ -288,7 +288,7 @@ Kitap s. 183-185.
 
 | # | Balon | Hafıza kancası | Sayfa |
 |---|---|---|---|
-| 1 | Nuri: İhya'nın temel meseleleri sekizdir: ana kaynaklara dönüş, ictihat kapısını yeniden açmak, taklitçiliğe karşı çıkmak, seçmeci usuller, tasavvuf ve tarikat eleştirisi. Defne: Eğitim-öğretimin ıslahı, ittihad-ı İslâm, millete vekalet, reddiyeler, kadın hakları ve mucizelerin aklîleştirilmesi... Sekiz mesele de gerilemeye karşı çıkış. | Sekiz kollu şamdan = temel meseleler (a-h). SINAVDA: hadis ayıklaması bu listede DEĞİL; hilafet de değil - üç dayanakta var, meselelerde yok. | 183-184 |
+| 1 | Nuri: İhya'nın temel meseleleri sekizdir: ana kaynaklara dönüş, içtihat kapısını yeniden açmak, taklitçiliğe karşı çıkmak, seçmeci usuller, tasavvuf ve tarikat eleştirisi. Defne: Eğitim-öğretimin ıslahı, ittihad-ı İslâm, millete vekalet, reddiyeler, kadın hakları ve mucizelerin aklîleştirilmesi... Sekiz mesele de gerilemeye karşı çıkış. | Sekiz kollu şamdan = temel meseleler (a-h). SINAVDA: hadis ayıklaması bu listede DEĞİL; hilafet de değil - üç dayanakta var, meselelerde yok. | 183-184 |
 | 2 | Nuri: Eğitim-öğretimin ıslahı: medrese sistemi değiştirilmeli, günün ihtiyaçlarına göre dersler okutulmalı, felsefe ve pozitif bilimlere önem verilmeli. Defne: Örnekler: Aligarh Mektebi, el-Ezher müfredatının ıslahı, Zehrâ Medresesi. | Usturlap + medrese maketi = eğitimde ıslah: yeni müfredat, felsefe, pozitif bilimler. SINAVDA: Latin harfleri bu programda yok. | 183 |
 | 3 | Nuri: Efgânî'ye göre İttihad-ı İslâm'ın üç dayanağı var: din bağı, hac ve hilafet. Hac, Mekke ve Medine'de buluşup ortak meseleleri görüşmektir. Defne: Yani din kardeşliği, ortak ibadet ve hilafet ekseninde birlik. | Üç halka = din bağı, hac, hilafet (Efgânî'nin üç dayanağı). SINAVDA: hilafet üç dayanakta, temel meseleler listesinde değil. | 183-184 |
 | 4 | Nuri: Kur'an ve sünnet belli bir yönetim şekli koymaz; hilafet 'peygamber vekâleti' değil, 'millete vekalet' olarak anlaşılır. Defne: Karşılığı anayasa, vekiller meclisi, meşveret, şura ve biat; demokrasi, parlamento ve serbest seçimle bağ kurulur. | Boş meclis sandığı + mühür = millete vekalet: halk egemenliği, anayasa, meclis ↔ demokrasi, parlamento, seçim. | 184 |
