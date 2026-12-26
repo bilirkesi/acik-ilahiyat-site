@@ -1,0 +1,107 @@
+# Açık İlahiyat: çizgi roman panellerini Colab'da açık kaynak FLUX.2 [klein] 4B (Apache 2.0) ile çizer. API anahtarı yok.
+# Amaç önce DENEME: var olan bir şeridin panellerini aynı istemlerle yeniden çizip Flow (Nano Banana) panelleriyle yan yana koymak.
+# Colab: Çalışma zamanı > Çalışma zamanı türünü değiştir > T4 GPU. Sonra bir hücreye:
+#   import os; os.environ["CZ_SLUG"] = "turk-dili-1"; os.environ["CZ_UNIT"] = "3"; os.environ["CZ_STRIP"] = "1"
+#   !wget -q -O cz.py https://raw.githubusercontent.com/bilirkesi/acik-ilahiyat-site/main/scripts/cizgi_panel_colab.py && python cz.py
+# İsteğe bağlı: CZ_REFS = "u3-s2-p1,u3-s4-p2" (karakter ve stil referansı olacak paneller; yoksa aynı ünitenin başka
+# şeritlerinden Defne ve Nuri'nin birlikte göründüğü ilk iki panel), CZ_SEED (varsayılan 7), CZ_STEPS (varsayılan 4).
+# Çıktı: /content/cz-panel/<ad>.webp (768x1029, WebP q75: TestCizgiBudget) + karsilastirma.jpg (üst sıra Flow, alt sıra klein)
+# + cz-panel.zip (indirilir). Referans paneller aynı şeritten seçilmez: model şeridi kopyalamasın, yeniden çizsin.
+import io, json, os, subprocess, sys, time, urllib.request, zipfile
+
+# Model kartı Flux2KleinPipeline için diffusers ana dalını istiyor.
+subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-U", "git+https://github.com/huggingface/diffusers.git",
+                "transformers", "accelerate", "sentencepiece"], check=True)
+
+import torch
+from diffusers import Flux2KleinPipeline
+from PIL import Image, ImageDraw
+
+RAW = "https://raw.githubusercontent.com/bilirkesi/acik-ilahiyat-site/main"
+SLUG = os.environ.get("CZ_SLUG", "turk-dili-1")
+UNIT = int(os.environ.get("CZ_UNIT", "3"))
+STRIP = int(os.environ.get("CZ_STRIP", "1"))
+SEED = int(os.environ.get("CZ_SEED", "7"))
+STEPS = int(os.environ.get("CZ_STEPS", "4"))
+OUT = "/content/cz-panel"
+os.makedirs(OUT, exist_ok=True)
+
+# scripts/cizgi_flow_prompts.py ile aynı stil satırı: iki yol aynı tarifle çizsin, fark yalnız model olsun.
+STYLE = ("Ligne-claire comic panel, clean even black outlines, flat colours, warm earthy palette, "
+         "simple uncluttered background, portrait 3:4. Absolutely no text, letters, numbers, "
+         "speech balloons or captions anywhere in the image. Leave calm empty space in the upper "
+         "third for speech balloons added later. Never depict real historical people. "
+         "Setting: Turkish-Islamic culture and tradition (Ottoman-Turkish town: wooden konak houses "
+         "with cumba bay windows, cobblestones, marble Ottoman fountains, bazaar arches, a mosque dome "
+         "and minaret in the distance outdoors); no church, cross, bell tower or European shop fronts.")
+REF_NOTE = ("Draw the same two characters exactly as in the reference images (faces, clothes, colours) "
+            "and in the same drawing style, but compose a new scene.")
+
+
+def get(path: str) -> bytes:
+    return urllib.request.urlopen(f"{RAW}/{path}").read()
+
+
+d = json.loads(get(f"data/{SLUG}/cizgi.json"))
+u = next(x for x in d["uniteler"] if x["unite"] == UNIT)
+strip = next(s for s in u["seritler"] if s["id"] == STRIP)
+
+panels = {f"u{UNIT}-s{s['id']}-p{i}": p for s in u["seritler"] for i, p in enumerate(s["paneller"], 1)}
+if os.environ.get("CZ_REFS"):
+    refs = [r.strip() for r in os.environ["CZ_REFS"].split(",") if r.strip()]
+else:
+    both = [k for k, p in panels.items() if not k.startswith(f"u{UNIT}-s{STRIP}-")
+            and all(c["ad"].split()[0] in p["sahne"] for c in d["karakterler"][:2])]
+    seen, refs = set(), []
+    for k in both:  # iki ayrı şeritten: tek sahnenin ayrıntısı (ör. yabancı tarz bir köşk) referansa baskın çıkmasın
+        if k.split("-p")[0] not in seen and len(refs) < 2:
+            seen.add(k.split("-p")[0]); refs.append(k)
+    refs = refs or [k for k in panels if not k.startswith(f"u{UNIT}-s{STRIP}-")][:2]
+ref_imgs = [Image.open(io.BytesIO(get(f"site/{panels[r]['gorsel']}"))).convert("RGB") for r in refs]
+print("Referans paneller:", ", ".join(refs))
+
+pipe = Flux2KleinPipeline.from_pretrained("black-forest-labs/FLUX.2-klein-4B", torch_dtype=torch.bfloat16)
+pipe.enable_model_cpu_offload()  # T4 16 GB: metin kodlayıcı ile dönüştürücü aynı anda sığmayabilir
+
+made = []
+for i, p in enumerate(strip["paneller"], 1):
+    name = f"u{UNIT}-s{STRIP}-p{i}"
+    who = " ".join(f"{c['ad']}: {c['tanim']}" for c in d["karakterler"] if c["ad"].split()[0] in p["sahne"])
+    prompt = f"{STYLE} {REF_NOTE if who else ''} Characters: {who} Scene (Turkish): {p['sahne']}".replace("  ", " ")
+    t = time.time()
+    kw = dict(prompt=prompt, height=1024, width=768, guidance_scale=1.0, num_inference_steps=STEPS,
+              generator=torch.Generator("cpu").manual_seed(SEED + i))
+    try:  # çoklu referans: kart kod vermiyor, liste kabul edilmezse tek referansa düş
+        img = pipe(image=ref_imgs, **kw).images[0]
+    except (TypeError, ValueError) as e:
+        print("Çoklu referans olmadı, tek referansla:", e)
+        img = pipe(image=ref_imgs[0], **kw).images[0]
+    img = img.convert("RGB").resize((768, 1029), Image.LANCZOS)
+    img.save(f"{OUT}/{name}.webp", "WEBP", quality=75, method=6)
+    made.append(name)
+    print(f"{name}: {time.time() - t:.0f} sn, {os.path.getsize(f'{OUT}/{name}.webp') // 1000} KB")
+
+# Karşılaştırma: üst sıra sitedeki Flow paneli, alt sıra klein. Göz kontrolü: yazı sızmış mı, karakterler tanınıyor mu,
+# mekân Türk-İslam kültürüne uygun mu, sahne kancayı anlatıyor mu.
+W, H = 256, 343
+sheet = Image.new("RGB", (W * len(made), H * 2 + 24), "white")
+dr = ImageDraw.Draw(sheet)
+for j, name in enumerate(made):
+    old = Image.open(io.BytesIO(get(f"site/{strip['paneller'][j]['gorsel']}"))).convert("RGB").resize((W, H))
+    new = Image.open(f"{OUT}/{name}.webp").resize((W, H))
+    sheet.paste(old, (j * W, 0))
+    sheet.paste(new, (j * W, H + 24))
+    dr.text((j * W + 6, H + 6), f"{name}  (üst: Flow, alt: klein)", fill="black")
+sheet.save(f"{OUT}/karsilastirma.jpg", quality=85)
+
+with zipfile.ZipFile("/content/cz-panel.zip", "w") as z:
+    for f in sorted(os.listdir(OUT)):
+        z.write(f"{OUT}/{f}", f)
+print("Bitti:", OUT, "ve /content/cz-panel.zip")
+try:
+    from IPython.display import Image as IPImage, display
+    display(IPImage(f"{OUT}/karsilastirma.jpg"))
+    from google.colab import files
+    files.download("/content/cz-panel.zip")
+except Exception:
+    pass
