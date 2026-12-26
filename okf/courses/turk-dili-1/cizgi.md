@@ -3,7 +3,7 @@ type: Guide
 title: Türk Dili çizgi roman senaryoları
 course: turk-dili-1
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-25T13:50:01Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-26T21:54:06Z }
 ---
 
 # Türk Dili çizgi roman senaryoları
@@ -295,4 +295,99 @@ Kitap s. 143-152.
 
 1. Aşağıdaki cümlelerden hangisinin yüklemi birleşik eylem öbeğinden oluşmaktadır? Cevap: Hiçbir şey olmamış gibi yemeğine devam etti. (s. 131, 146)
 2. Nietzsche, yazılarını bir şiir uyumu içinde yazar. Dil bilgisi kurallarını bir yana iter aklından geçeni yazıya dökerken. Yazdığı eserlerinin büyük kısmı imalarla, düşüncelerine dair ipuçları ile doludur. Olumlu başladığı bir cümleyi ya da paragrafı olumsuz bitirir ya da olumsuz başlar, olumlu bitirir. Sizce de alaycı, iğneleyici bir anlatımı yok mu? Bu parçada aşağıdaki cümle türlerinden hangisi yoktur? Cevap: Emir cümlesi (s. 143-150)
+
+## Ünite 6: Türkçenin Söz Varlığı: Söz Hanı
+
+Kitap s. 159-181. Söz Hanı: liman kıyısında iki katlı taş bir Osmanlı hanı. Duraklar ünitenin sırasıdır: han kapısı ve avlu (söz varlığı, anlatım gücü), resimli çinili Deyim Odası, avludaki Atasözü Çeşmesi, arka deredeki iki kemerli İkileme Köprüsü, önündeki Alıntı İskelesi ve avluda kurulan Ağız Pazarı, köşedeki kahve ocağı ile mahalle kapısı (argo, ilişki sözleri, alkış ve kargış, türetme). Çini tasvir eder, çeşme taşı hüküm verir; köprü iki kemerle tek yol olur.
+
+### Şerit 1: Han Kapısı: Söz Varlığı ve Anlatım Gücü
+
+Kitap s. 159-160.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Söz Hanı'na hoş geldin. Bir dilin söz varlığı yalnız sözlükteki sözcüklerden ibaret değildir. Defne: Deyimler, atasözleri, ikilemeler, alkış ve kargışlar da mı bu handa? | Ünite 6 = Türkçenin Söz Varlığı. Söz varlığı: sözcükler + deyim, atasözü, kalıp söz, ikileme, terim, argolaşmış söz, ilişki sözü, alkış ve kargış (s. 159). | 159 |
+| 2 | Nuri: Söz varlığı bir milletin tarihini, komşularını, kültür ve kavramlar dünyasını gösterir. Buna dil içi dünya görüşü denir. Defne: Odalara bakınca hanın sahiplerini tanıyorum yani. | Söz varlığının ortaya koyduğu kavramlar dünyası = 'dil içi dünya görüşü' (s. 159). Söz dağarcığı, kelime hazinesi, kelime serveti eş terimlerdir (s. 159). | 159 |
+| 3 | Nuri: Dilin zenginliği ne sözcük sayısıyla, ne konuşan sayısıyla, ne de coğrafyanın genişliğiyle ölçülür. Defne: Asıl ölçü duygu, düşünce ve kavramları anlatabilme gücü! | Dillerin zenginliğinin başta gelen ölçüsü: duygu, düşünce ve kavramları anlatabilme gücü; sözcük sayısından önemlisi türetme ve soyutlama gücü (s. 159). SINAVDA tuzak şıklar: fiil/sözcük sayısı, konuşan sayısı, coğrafya genişliği. | 159 |
+| 4 | Nuri: İnsanın ana diliyle ilişkisi doğmadan başlar. Zihni ana dilinin mantığına göre kurulur. Defne: Eğitimini yabancı dille alanın türetmeleri bu yüzden kurala uymuyor. | Ana dili bilinci türetme ve soyutlamayı belirler: eğitimini ana diliyle yapan dilin bütün imkânlarının farkında olur (s. 159-160). | 159-160 |
+| 5 | Nuri: Sözcük ilk çıktığında tek anlamlıdır; kullanıldıkça dal budak salar. Anlatım gücünü en çok mecaz dünyası artırır. Defne: Mecazın yanında bir de deyim zenginliği var. | Çok anlamlılık kullanım sıklığıyla ilgilidir; söz varlığını çeşitlendiren başlıca unsur mecaz dünyasıdır, ardından deyim zenginliği gelir (s. 160). | 160 |
+
+1. Dillerin zenginliğinin başta gelen ölçüsü aşağıdakilerden hangisidir? Cevap: Çeşitli duygu, düşünce ve kavramları anlatabilme gücü (s. 159)
+2. Bir dilin söz varlığının ortaya koyduğu kavramlar dünyasına dilcilikte ne ad verilir? Cevap: Dil içi dünya görüşü (s. 159)
+
+### Şerit 2: Deyim Odası
+
+Kitap s. 161-165.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Deyim en az iki sözcüklü, gerçek anlamından uzaklaşan, toplumca benimsenmiş kalıplaşmış sözdür. Defne: Sözcük gibi sözlükte madde başı olur, değil mi? | Deyim: iki ya da daha çok sözcük, anlatım gücü için az çok mantık dışı, gerçek anlamdan uzak, kalıplaşmış; sözlük maddesidir (s. 161). | 161 |
+| 2 | Nuri: Deyim yargı bildirmez, bir durumu tasvir eder. Atasözü tecrübeye dayalı bir yargı bildirir ve öğüt verir. Defne: Atasözünün kalıbı da deyiminkinden daha sıkı. | Deyim ≠ atasözü: deyim yargısız, benzetme ve kıyaslamayla tasvir eder; atasözü yargı + öğüt, kalıplaşması daha sıkı (s. 161). SINAVDA: 'Deyimler yargı bildirir' yanlış şıktır. | 161 |
+| 3 | Nuri: Birleşik sözcüğün arasına hiçbir şey giremez. Deyimin arasına girer: göz mü koyuyor? Defne: Deyimin ikinci sözcüğü de fiil gibi çekimleniyor: göz koydu, göz koymuş. | Deyim ≠ birleşik sözcük: deyim bitişik yazılmaz, araya ek ya da sözcük girer, fiil gibi çekimlenir, bir sözcüğü değişebilir, anlamı derindir (s. 161-162). | 161-162 |
+| 4 | Nuri: Uşak istifli tomrukları değil, bahçenin çamlarını biçtirmiş. Çam devirmek deyimi buradan kalmış. Defne: Pot kırmak, kaş yaparken göz çıkarmak gibi bir şey yani. | Deyimlerin büyük kısmı konuşucuların ürünüdür, kimi bir hikâyeye dayanır: çam devirmek (İskender Pala, İki Dirhem Bir Çekirdek). Orhun Yazıtları'nda bile deyim çoktur (s. 162-163). | 162-163 |
+| 5 | Nuri: Gönül sözcüğüyle kurulan deyimler yüzü aşar: gönül almak, gönlünde taht kurmak, gönlüne su serpmek. Defne: Bu kadar deyim, gönlün bu milleti ne kadar meşgul ettiğini gösteriyor. | Bir kavrama çok deyim düşmesi o kavramın zihni meşgul ettiğini gösterir (acele, gönül) (s. 163-165). Türkçedeki deyimlerin büyük kısmı mastarla biter (s. 164). | 163-165 |
+
+1. Aşağıdakilerden hangisi deyimin özelliklerinden biri değildir? Cevap: Deyimler yargı bildirirler. (s. 161-162)
+2. Deyimleri birleşik sözcüklerden ayıran özellik aşağıdakilerden hangisidir? Cevap: Deyimi oluşturan sözcüklerin arasına ek ya da sözcük girebilir. (s. 161-162)
+
+### Şerit 3: Atasözü Çeşmesi
+
+Kitap s. 165-167.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Atasözü uzun gözlem ve tecrübenin ürünüdür; yargı bildiren, ders veren kalıplaşmış sözdür. Defne: Su gibi ağızdan ağza, kuşaktan kuşağa akıyor. | Atasözü: uzun gözlem ve deneyimin ürünü, yargı bildirir, ders verir, kalıplaşmıştır; Türk dünyasında atalar sözü, eskiler sözü, makal, nakıl (s. 165-166). | 165-166 |
+| 2 | Nuri: Çoğu atasözü ortadan ikiye bölünmüş tek cümledir; iki yarısı kafiyelidir. Defne: Bakarsan bağ, bakmazsan dağ olur! İkinci yarı birinciyi pekiştiriyor. | Atasözü çoğunlukla tek cümle, iki kısım, kafiyeli; ikinci kısım birincinin anlamını kuvvetlendirir: 'Sabreden derviş, muradına ermiş' (s. 166). | 166 |
+| 3 | Nuri: Atasözünün bir sözcüğü, eş anlamlısıyla bile değiştirilmez. Aş yerine yemek dersen sözün büyüsü kaybolur. Defne: Pişirdiği aş olaydı, başımı yaran taş olaydı. | Atasözleri ağızdan ağza aktarıldıkça kalıplaşır: sözcük çıkarılamaz, sırası ve eş anlamlıyla bile değiştirilemez (s. 166-167). SINAVDA: deyimde bir sözcük zaman zaman değişebilir, atasözünde değişmez. | 166-167 |
+| 4 | Nuri: Atasözleri yiğitlikten konukseverliğe, aileden komşuluğa hayatın her yönünü anlatır. Defne: Yuvayı dişi kuş yapar: bu da aileye dair. | Konular: yiğitlik, mertlik, ağırbaşlılık, sabır, konukseverlik, aile, anne, baba, evlat, kardeş, akrabalık, komşuluk, sağlık… (s. 166). SINAVDA: atasözü-konu eşleştirme. | 166 |
+| 5 | Nuri: Dişinden tırnağından artırmak yargı bildirmez, mastarla biter: o bir deyimdir. Defne: Öyleyse atasözü sepetine değil, deyim sepetine. | Ayırt etme: mastarla biten, yargısız kalıp → deyim; yargı bildiren, öğüt veren cümle → atasözü (s. 161, 164-166). SINAVDA: 'Dişinden tırnağından artırmak' atasözü değildir. | 161, 164-166 |
+
+1. Aşağıdakilerden hangisi atasözü değildir? Cevap: Dişinden tırnağından artırmak (s. 166)
+2. Aşağıdaki cümlelerin hangisinde deyim kullanılmamıştır? Cevap: Bakarsan bağ olur, bakmazsan dağ olur. (s. 161, 166)
+
+### Şerit 4: İkileme Köprüsü
+
+Kitap s. 167-169.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: İkileme, aynı sözcüğün tekrarı ya da yakın, karşıt veya sesçe benzer iki sözcüğün yan yana gelmesidir. Defne: İki kemer, tek köprü: tek sözcük gibi anlam veriyor. | İkileme: anlatımı güçlendirmek, anlamı pekiştirmek için tekrar ya da yakın, karşıt, sesçe benzer iki sözcük (Hatiboğlu) (s. 167). | 167 |
+| 2 | Nuri: Ses benzerliği ya başta olur: çoluk çocuk, toz toprak; ya sonda: kırık dökük, eciş bücüş. Defne: Yansımada ilk hecede a varsa ikincide u gelir: çarpık çurpuk, takır tukur! | Ön seste benzerlik (çoluk çocuk, sağ salim), son seste benzerlik (kırık dökük, yırtık pırtık); yansımalarda a → u: allak bullak (s. 167). | 167 |
+| 3 | Nuri: Türkçe sözcüklerle kurulan ikilemelerin çoğu yansımadır: fokur fokur kaynamak, harıl harıl çalışmak. Defne: Horul horul uyuyan hamal da yansıma ikilemesi. | İsim yapılı ikilemeler: yansıma kaynaklı (fırıl fırıl, fokur fokur), eksiz (çuval çuval un, deste deste para), ekli (baş başa, dilden dile, dereden tepeden) (s. 168). SINAVDA: deste deste ve dereden tepeden yansıma değildir. | 168 |
+| 4 | Nuri: Fiil kök ve gövdelerinden de ikileme kurulur: salına salına yürümek, dönüp dönüp bakmak, gelir gelmez. Defne: Eşekteki çuval çuval un ise isimden, eksiz kurulmuş. | Fiil yapılı: salına salına, sere serpe, yatıp kalkıp, dönüp dönüp, bitmez tükenmez; isim yapılı eksiz: çuval çuval (s. 168). SINAVDA: 'salına salına' fiilden, 'çuval çuval' isimden. | 168 |
+| 5 | Nuri: İkilemenin iki sözcüğü de Türkçe, biri alıntı ya da ikisi de alıntı olabilir: güçlü kuvvetli, hâl hatır. Defne: Özel addan ise az kurulur: Hanya'yı Konya'yı. Az heceli de önce gelir: çul çaput. | Sözcük yapısı ve türü: Türkçe + alıntı (güçlü kuvvetli), iki alıntı (rica minnet); özel addan az (Çinden Maçine, Hanyayı Konyayı); az heceli önce (çul çaput); m ile (kitap mitap); bazı sözcükleri tek başına kullanılmaz (s. 168). | 168 |
+
+1. Yapı ve kuruluş olarak fiil kök ve gövdelerinden birtakım eklerle ya da yalın olarak ikilemeler oluşturulabilir. Aşağıdaki ikilemelerin hangisi bu duruma örnektir? Cevap: salına salına (s. 168)
+2. Aşağıdaki cümlelerde geçen ikilemelerden hangisi yapı ve kuruluş yönünden isim kaynaklıdır? Cevap: Eskiden memleketinden dönerken çuval çuval un getirirdi. (s. 168)
+
+### Şerit 5: Alıntı İskelesi ve Ağız Pazarı
+
+Kitap s. 169-172.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Hiçbir medeniyet dili yalnız kendi sözleriyle yaşamaz; diller ilişki kurdukça birbirinden sözcük alır. Defne: Buna ödünçleme de deniyor, değil mi? | Alıntı (ödünçleme): gereklilik, özenti ya da moda; başlıca nedenler büyük devletler, din, medeni ve teknolojik gelişmeler (s. 169). | 169 |
+| 2 | Nuri: Orhun Yazıtları'nda yalnız birkaç alıntı var: sengün, kunçuy. Kutadgu Bilig'de Arapça ve Farsça oranı yüzde iki civarında. Defne: On beş-on altıncı yüzyıl din metinlerinde ise yüzde altmışı geçiyor! | Orhun: birkaç alıntı (sengün, kunçuy, işgiti, yençü); Uygur: din metinlerinde artış; Kutadgu Bilig ~%2; Tanzimat'tan sonra Fransızca, sonra İngilizce (s. 170). SINAVDA: Orhun'da alıntı Uygur metinlerinden fazla değildir. | 170 |
+| 3 | Nuri: Deniz balıklarının adları çoğunlukla Rumca, denizcilik terimleri ise İtalyanca. Defne: Alıntılar, hangi milletle nasıl yaşadığımızın belgesi o hâlde. | Alıntılar ilişkinin belgesidir: deniz balığı adları Rumca (karagöz, mercan, yılan balığı hariç), denizcilik terimleri İtalyanca; m maddesindeki sözcüklerin çoğu Arapça (s. 170-171). | 170-171 |
+| 4 | Nuri: Bir lehçenin küçük ses farklarıyla ayrılan koluna ağız denir. Dil kendi ağızlarından sözcük alırsa buna iç alıntı denir. Defne: Göbelek, alaz, ağartı: hepsi halk ağzından! | Ağızlar ölçünlü dile sözcük verir: iç alıntı (s. 171). Derleme Sözlüğü (TDK); Türkçe Sözlük'te (hlk) kısaltmalı sözcükler halk ağzından (s. 171-172). SINAVDA: dış, yan, yabancı alıntı değil; iç alıntı. | 171-172 |
+| 5 | Nuri: Ağızdaki sözcük önce yazarların eserlerine girer, sonra yaygınlaşır. Yine'nin ağızdaki biçimi gene bugün onunla birlikte yaşıyor. Defne: Cumhuriyet de yazı dilini ağızlardan zenginleştirmiş. | Ağız sözcüğünün yazı diline geçişi: önce ölçünlü dili kullanan yazarların eserlerinde kullanılır, sonra yaygınlaşır; 'yine' ~ 'gene' (14-15. yy) (s. 172). | 172 |
+
+1. "Ağızlar, zaman zaman ölçünlü dile sözcükler verir. Bir dilin kendi ağız ve lehçelerinden yaptığı bu tür alıntılara ------- denir." Boş bırakılan yere aşağıdakilerden hangisi gelmelidir? Cevap: iç alıntılar (s. 171)
+2. Türkçedeki deniz balığı adlarının çoğu hangi dilden alınmıştır? Cevap: Rumca (s. 170-171)
+
+### Şerit 6: Kahve Ocağı ve Mahalle Kapısı
+
+Kitap s. 173-178.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Argo, bir grubun ayrılmak ya da gizlenmek için kendine kurduğu konuşma sistemidir. Defne: Balıkçı argosu, öğrenci argosu… Herkes yeri gelince başvurabiliyor. | Argo: belli sosyal sınıfın, çoğu toplum dışı damgalanmış grupların ayrılma ya da gizlenme içgüdüsüyle kurduğu özel dil; ana dil içinde bir dil adası (s. 173). SINAVDA: tanımın cevabı argo; jargon, ağız, alkış değil. | 173 |
+| 2 | Nuri: Argo gizli ve sanatlı bir dildir; sövgü ise açık ve kabadır. Türk argosundaki yabancı sözlerin çoğu Rumcadır. Defne: Kaçmak için tüymek, toz olmak… Argo eş anlamlılarla dolu. | Argo ≠ sövgü; Türk argosunda yabancı sözcüklerin çoğu Rumca; kaçmak için tüymek, toz olmak; kaynatmak ve askıntı ortak dile geçmiş (s. 174). SINAVDA: 'tüydü gitti' argo sözcüktür. | 174 |
+| 3 | Nuri: Güzel bir haber alan komşuya göz aydınlığına gidilir: gözün aydın! O da aydınlık içinde kalasın der. Defne: Mahalle ve komşuluk, ilişki sözlerine de yansımış. | İlişki sözleri: günlük ilişkilerdeki incelik ve zarafet; mahalle ve komşuluk kültürü; 'gözün aydın' – 'aydınlık içinde kalasın'; geçmiş olsun, baş sağlığı (s. 174-175). | 174-175 |
+| 4 | Nuri: Yolcu ederken: güle güle git güle güle gel, yolun açık olsun, uğurlar olsun. Defne: Düğün yapana da: Allah bir yastıkta kocatsın. | Kalıplaşmış ilişki sözleri: yolcu etme, doğum (Allah analı babalı büyütsün), sünnet, düğün; 'sizden iyi olmasın', 'bendeniz', 'ellerinizden öper', 'cemaate rahmet' (s. 175-176). SINAVDA: 'Güle güle git…' ilişki sözüdür, deyim ya da atasözü değil. | 175-176 |
+| 5 | Nuri: Eski dilde alkış dua, kargış beddua demekti. Alkamak övmek, kargamak beddua etmekti. Defne: Kargış yerine ilenç de deniyor; Anadolu ağızlarında hâlâ yaşıyor. | Alkış = dua, kargış = beddua (ilenmek, ilenç); din ögesi temel belirleyicidir; manzum örnekler Dede Korkut'ta (s. 176-177). SINAVDA: kötülük edene Tanrı'dan ceza dileyen söz = kargış. | 176-177 |
+| 6 | Nuri: Türkçede kök değişmez, ekler eklenir: yazı, yazıcı, yazar, yazgı, yazım. Defne: Arapçada ise kitap, kâtip, mektup aynı kökten seslerin yer değiştirmesiyle doğuyor. | Türetme gücü: Türkçe eklemeli dildir, kök sabittir; iki yol: ekleme (kap-ı-cı) ve birleştirme (ne için > niçin), tamlama da birleştirmedir (s. 177-178). | 177-178 |
+
+1. "İnsanlar; canlarını yakana, kendilerine, ailelerine, komşularına, ülke ve milletine kötülük edenlere din içerikli ve kötülük dileyen sözler söyler, Tanrı'dan bu davranışın cezasını vermesini dilerler." Bu sözlere ne ad verilir? Cevap: Kargış (s. 176-177)
+2. Aşağıdaki cümlelerden hangisinde ilişki sözü kullanılmıştır? Cevap: Güle güle git güzel dost, bizden de selam söyle herkese. (s. 175-176)
 
