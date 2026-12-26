@@ -409,8 +409,9 @@
   // Bulunulan sayfaya göre yazdırılabilecek şeyler.
   function printTargets() {
     const { parts, query } = parseLoc();
-    const out = { sheet: null, booklet: null };
+    const out = { sheet: null, booklet: null, cizgi: null };
     const c = parts[0] === "course" ? bySlug[parts[1]] : null;
+    if (c && parts[2] === "cizgi" && cizgiUnit(c, +parts[3] || 0).u) out.cizgi = { c, n: +parts[3] || 0 };
     if (c) {
       if (parts[2] === "quiz") out.sheet = { title: c.course + " · Final", sub: "Final deneme sınavı", questions: (c.quiz || []).filter((q) => GRADED.has(q.type)) };
       else if (parts[2] === "unit-quiz" && +parts[3]) {
@@ -443,7 +444,8 @@
     const what = [["page", "Bu sayfa", "Ekranda gördüğün içerik, menüler olmadan."]];
     if (t.sheet) what.push(["sheet", `Sınav kâğıdı (${t.sheet.questions.length} soru)`, "Tüm sorular alt alta, cevap formu ile."]);
     if (t.booklet) what.push(["booklet", "Ders notları kitapçığı", `${t.booklet.chapters.length} bölümün notları, kapak ve içindekilerle.`]);
-    const def = t.sheet ? "sheet" : "page";
+    if (t.cizgi) what.push(["cizgi", "Tek sayfa özet", "Hafıza yolu haritası, durak durak kancalar, sınav tuzakları ve kitap sayfaları; tek A4."]);
+    const def = t.sheet ? "sheet" : t.cizgi ? "cizgi" : "page";
     return `<form method="dialog" class="pd" id="print-form">
       <h2 id="pd-h">Yazdır</h2>
       <fieldset><legend>Ne yazdırılsın?</legend>
@@ -498,10 +500,10 @@
     printPrep = { opened: [], kind };
     body.classList.toggle("print-noimg", !prefs.img);
     body.classList.toggle("print-big", !!prefs.big);
-    if (kind === "sheet" || kind === "booklet") {
+    if (kind === "sheet" || kind === "booklet" || kind === "cizgi") {
       let root = document.getElementById("print-root");
       if (!root) { root = document.createElement("div"); root.id = "print-root"; body.appendChild(root); }
-      root.innerHTML = kind === "sheet" ? printSheetHtml(Object.assign({ answers: prefs.answers }, t.sheet)) : printBookletHtml(t.booklet, prefs);
+      root.innerHTML = kind === "sheet" ? printSheetHtml(Object.assign({ answers: prefs.answers }, t.sheet)) : kind === "cizgi" ? printCizgiHtml(t.cizgi, prefs) : printBookletHtml(t.booklet, prefs);
       if (kind === "booklet") root.querySelectorAll(".pb-ch").forEach((sec, i) => paintMarks([sec.querySelector(".pb-notes")], t.booklet.slug, i + 1));
       body.classList.add("print-doc");
       typeset(root);
