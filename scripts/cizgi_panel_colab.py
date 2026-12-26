@@ -28,15 +28,18 @@ STEPS = int(os.environ.get("CZ_STEPS", "4"))
 OUT = "/content/cz-panel"
 os.makedirs(OUT, exist_ok=True)
 
-# scripts/cizgi_flow_prompts.py ile aynı stil satırı: iki yol aynı tarifle çizsin, fark yalnız model olsun.
+# scripts/cizgi_flow_prompts.py'nin stil satırı, klein için iki değişiklikle (deneme 2): "balonlar için boş alan" klein'e
+# boş balon çizdiriyordu; gotik pencere ve katlı süs havuzu açıkça yasak. klein sayı tutturamıyor (8 tokmak yerine 4):
+# kancası tam sayıya dayanan panel gözle kontrol edilir, gerekirse başka CZ_SEED ile yeniden çizilir.
 STYLE = ("Ligne-claire comic panel, clean even black outlines, flat colours, warm earthy palette, "
          "simple uncluttered background, portrait 3:4. Absolutely no text, letters, numbers, "
-         "speech balloons or captions anywhere in the image. Leave calm empty space in the upper "
-         "third for speech balloons added later. Never depict real historical people. "
+         "speech balloons, empty balloons, panels or captions anywhere in the image. Keep the upper third "
+         "calm and simple (sky or plain wall). Never depict real historical people. "
          "Setting: Turkish-Islamic culture and tradition (Ottoman-Turkish town: wooden konak houses "
          "with cumba bay windows, cobblestones, marble Ottoman fountains, bazaar arches, a mosque dome "
          "and minaret in the distance outdoors); no church, cross, bell tower or European shop fronts. "
-         "No Gothic, pointed-arch or European-style windows, gables or spires.")
+         "No Gothic, pointed-arch or European-style windows, gables or spires. Fountains are Ottoman wall "
+         "fountains (çeşme) with a marble niche and a spout; no tiered European garden fountains.")
 REF_NOTE = ("Use the reference image only for the two characters' look (faces, hair, clothes, colours) and the "
             "line style. Do not copy its background, framing or poses: draw the scene described below.")
 
