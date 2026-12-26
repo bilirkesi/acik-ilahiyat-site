@@ -2410,7 +2410,19 @@
        "sayfa": "129",
        "cikmis": "2021-2022, 2022-2023, 2023-2024 güz finalleri"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/islam-mezhepleri-tarihi/cizgi-u7-s1.mp3",
+      "sure": 95.0,
+      "paneller": [
+       0.0,
+       20.19,
+       36.5,
+       59.17,
+       76.6
+      ],
+      "kaynak": "Chatterbox açık kaynak TTS"
+     }
     },
     {
      "id": 2,
@@ -2539,7 +2551,19 @@
        "sayfa": "132",
        "cikmis": "2020-2021, 2023-2024, 2024-2025 yaz okulları"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/islam-mezhepleri-tarihi/cizgi-u7-s2.mp3",
+      "sure": 84.5,
+      "paneller": [
+       0.0,
+       15.63,
+       28.38,
+       48.21,
+       65.88
+      ],
+      "kaynak": "Chatterbox açık kaynak TTS"
+     }
     },
     {
      "id": 3,
@@ -2675,7 +2699,19 @@
        "sayfa": "133",
        "cikmis": "2023-2024 güz finali"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/islam-mezhepleri-tarihi/cizgi-u7-s3.mp3",
+      "sure": 88.0,
+      "paneller": [
+       0.0,
+       15.31,
+       34.02,
+       56.09,
+       72.76
+      ],
+      "kaynak": "Chatterbox açık kaynak TTS"
+     }
     },
     {
      "id": 4,
@@ -2804,7 +2840,19 @@
        "sayfa": "136",
        "cikmis": "2022-2023 güz finali"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/islam-mezhepleri-tarihi/cizgi-u7-s4.mp3",
+      "sure": 85.0,
+      "paneller": [
+       0.0,
+       21.95,
+       40.34,
+       54.05,
+       67.88
+      ],
+      "kaynak": "Chatterbox açık kaynak TTS"
+     }
     },
     {
      "id": 5,
@@ -2938,7 +2986,19 @@
        "sayfa": "137",
        "cikmis": "2020-2021, 2021-2022, 2022-2023 yaz okulları"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/islam-mezhepleri-tarihi/cizgi-u7-s5.mp3",
+      "sure": 91.3,
+      "paneller": [
+       0.0,
+       18.95,
+       37.98,
+       57.05,
+       76.16
+      ],
+      "kaynak": "Chatterbox açık kaynak TTS"
+     }
     },
     {
      "id": 6,
@@ -3065,7 +3125,19 @@
        "sayfa": "142",
        "cikmis": "2022-2023 güz finali"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/islam-mezhepleri-tarihi/cizgi-u7-s6.mp3",
+      "sure": 98.1,
+      "paneller": [
+       0.0,
+       15.67,
+       38.94,
+       58.97,
+       80.08
+      ],
+      "kaynak": "Chatterbox açık kaynak TTS"
+     }
     }
    ]
   },
