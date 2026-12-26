@@ -3,7 +3,7 @@ type: Guide
 title: İslam Mezhepleri Tarihi çizgi roman senaryoları
 course: islam-mezhepleri-tarihi
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-26T11:53:19Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-26T14:37:55Z }
 ---
 
 # İslam Mezhepleri Tarihi çizgi roman senaryoları
@@ -198,6 +198,100 @@ Kitap s. 96-98.
 
 1. İsmâilî düşüncenin en önemli unsuru aşağıdakilerden hangisidir? Cevap: Kutsal kitap ve şer'î hükümlerin zâhir ve bâtını arasında ayrıma gidilmesi (s. 96)
 2. İlk İsmâilîlere göre yedinci ve son devri başlatacak olan Kâim-Mehdî kimdir? Cevap: Muhammed b. İsmail (s. 97)
+
+## Ünite 7: Nusayrîlik, Dürzîlik, Yezidîlik: Sırlı Konak (Bâtınî Fırkalar)
+
+Kitap s. 128-143. Sırlı Konak: kepenkleri hep kapalı, cumbalı ahşap bir Osmanlı konağı. Kapalı kepenkler bâtınî fırkaların ortak yanıdır: kendine has yorum, kapalı toplum, gizlilik ve eski geleneklerin sürmesi. Sofaya üç kilitli kapı açılır. Mavi çinili kapı Nusayrîliktir: ilk anahtar kurucu İbn Nusayr en-Nemirî, ikinci anahtar Hasîbî ve Kitâbü'l-Mecmû; içeride üç mavi kandil (ilah-hicâb-bâb, AMS), kandilden kandile geçen alev (Ali, Muhammed, Selman, beş yetim, âlem), her yöne bakan kilimler (mekânsız namaz), mühürlü sandık (oruç = sessizlik), rahle (zekât = öğrenip aktarma), bayram tepsileri (Ğadîr) ve din amcası. Kehribar kapı Dürzîliktir: boş minder Hâkim-Biemrillah'ın yeri, Türk yayı Anuş Tekin ed-Derezî, gün batımında ferman (30 Mayıs 1017), sürgülü kapı (1042, kapalı toplum), dört ayaklı sehpa (dört esas), terazi (doğru sözlülük = namaz yerine) ve askıdaki gömlek (takammus: ruh yalnız insana geçer). Toprak renkli kapı Yezidîliktir: Fars kilimi (İzed, Yezdan), dağdaki türbe (Lâleş, Şeyh Adî), tavus tüyü (Melek Tavus), güneşe dönük kilim (günde iki namaz) ve Nisan çiçekleri (Sare Sale). Konağın sofası Ünite 5'teki Üç Kapılı Kervansaray'ın İsmâilî kapısını hatırlatır: bâtınî yorum oradan bu odalara uzanır.
+
+### Şerit 1: Kapalı Kapılar: Bâtınî Fırkalar ve Nusayrîliğin Doğuşu
+
+Kitap s. 129-130.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Bâtınî fırkaların ortak yanı bu konak gibidir: temel inanç ve ibadetlere kendine has yorum, kapalı toplum hayatı ve gizlilik. Defne: Bir de içinden geldikleri çevrenin eski inanç ve geleneklerini sürdürmeleri. Kepenkler bu yüzden hep kapalı. | Kapalı kepenk = gizlilik ve kapalı toplum. SINAVDA: bâtınî fırkaların ortak özelliği yaygın yorumu benimsemek değil, kendine has yorumdur. | 129 |
+| 2 | Nuri: Bâtıniyye başlığındaki fırkaların çoğu tarihe karıştı. Bugüne ulaşanlardan en çok öne çıkan üçü bu kapıların ardında. Defne: Mavi kapı Nusayrîlik, kehribar kapı Dürzîlik, toprak renkli kapı Yezidîlik. Sıra da kitaptaki gibi. | Üç kapı = günümüze ulaşan üç bâtınî fırka. Renkleri ezberle: mavi Nusayrî, kehribar Dürzî, toprak Yezidî. | 129 |
+| 3 | Nuri: Nusayrîliği 9. yüzyılda Muhammed b. Nusayr en-Nemirî kurdu; öldüğü yıl 270/883. Fırkaya bazen Nemîriyye de denir. Defne: 20. yüzyılın ilk çeyreğinden beri de Alevîlik, mensupları Alevîler diye anılıyor. | İlk anahtar = kurucu İbn Nusayr en-Nemirî. SINAVDA: Hasîbî, Cillî, Meymûn et-Taberânî kurucu değildir. | 129 |
+| 4 | Nuri: İkinci anahtar Hasîbî'dir: bazen ikinci kurucu denir. Fırkanın ana kaynağı Kitâbü'l-Mecmû'u o yazdı. Defne: Sonra fırka ikiye ayrılmış: büyük kesim Haydarîlik, yani Şemsiye; küçük kesim Kilâziyye, yani Kameriye. | İkinci anahtar = Hasîbî ve Kitâbü'l-Mecmû. Güneş Haydarî (Şemsiye), ay Kilâzî (Kameriye). | 130 |
+| 5 | Nuri: Temel özelliği Hz. Ali'ye bir çeşit uluhiyet nispet etmesidir; ibadetleri bâtınî yorumla açıklar ve gizliliğe özel önem verir. Defne: Bağdaştırmacı da: Şiî anlayışın yanında Sabiîlik, Musevîlik ve Hıristiyanlık izleri taşıyor. | Parmak dudakta = gizlilik. SINAVDA: "Hz. Ali'ye bir çeşit uluhiyet nispet eden" fırka Nusayrîliktir; Yezidîlik ve Dürzîlik çeldiricidir. | 129 |
+
+1. Nusayrîliğin kurucusu olarak kabul edilen kişi aşağıdakilerden hangisidir? Cevap: Muhammed b. Nusayr en-Nemirî (s. 129)
+2. Temel karakteristiği bakımından Hz. Ali'ye bir çeşit uluhiyet nispet eden, gizliliğe özel önem veren bâtınî fırka aşağıdakilerden hangisidir? Cevap: Nusayrîlik (s. 129)
+
+### Şerit 2: Mavi Oda: Mânâ, İsim, Bâb ve Yaratılış Zinciri
+
+Kitap s. 131-132.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Fırkanın temel akidesi Kitâbü'l-Mecmû'un on birinci, şehâdet sûresindedir: ilah Ali, hicâb Muhammed, bâb Selmân-ı Fârisî. Defne: Kitap on altı sûre. Üç kandil üç makam: biri ilah, biri hicâb, biri bâb. | Üç mavi kandil = Ali-Muhammed-Selman akidesi. SINAVDA: bu şehâdet Nusayrîliğindir; Dürzîlik, Yezidîlik, İsmâilîlik değil. | 131 |
+| 2 | Nuri: Ali mânâdır, Muhammed isim yani hicâb, Selman bâb. Harfleri ayn, mim ve sin. Defne: Ayn-mim-sin: kısaca AMS. Fırkanın sembolü bu üç harf. | Üç halka = mânâ-isim-bâb (AMS). SINAVDA: "mânâ-isim-bâb" Dürzîliğin dört esasından biri değildir. | 131 |
+| 3 | Nuri: Yaratılış Ali'ye nispet edilir: Ali kendi nurundan Muhammed'i, Muhammed Selman'ı, Selman beş yetimi, beş yetim de bütün âlemi yaratır. Defne: Bir alevden öbürüne: bir, bir, bir, sonra beş, sonra bütün oda. | Alev zinciri = Ali → Muhammed → Selman → beş yetim → âlem. SINAVDA: bu paragraf Nusayriyye'dir; Ahmediyye, Müsta'liyye değil. | 132 |
+| 4 | Nuri: Tanrı daha önce altı kez beşer kalıbında tecelli etti, yedincisi Hz. Muhammed döneminde Ali'de. Buna yedi devir denir. Defne: Bu yüzden Ali, onlara göre "zâhirde imam, bâtında ilah". | Yedi niş = yedi devir. Yedinci parlak niş: "zâhirde imam, bâtında ilah". | 132 |
+| 5 | Nuri: Nusayrîlikte tenâsüh var: ruh ölümden sonra başka bedene girer. İnkârı ve kötülüğü seçen köpek, deve, katır ya da koyun olarak doğar. Defne: Yani ruh hayvana da geçebiliyor. Bunu Dürzî odasındaki gömlekle karşılaştıracağım. | Avludaki hayvanlar = tenâsüh hayvana da geçer. SINAVDA: Dürzîlik bunu reddeder (takammus). | 132 |
+
+1. "Ali b. Ebî Talib'ten başka ilah, Muhammed Mahmûd'dan başka hicâb, Selmân-ı Fârisî'den başka bâb olmadığına" şehadet etmek hangi fırkanın temel akidesidir? Cevap: Nusayrîlik (s. 131)
+2. "Ali kendi zâtının nurundan Muhammed'i, Muhammed kendi nurundan Selman'ı, Selman beş yetimi, onlar da bütün âlemi yaratmıştır." Bu paragraf hangi fırkanın görüşüdür? Cevap: Nusayriyye (s. 132)
+
+### Şerit 3: Mavi Oda: İbadetler, Bayramlar ve Din Amcası
+
+Kitap s. 133-134.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Nusayrîlikte namaz, Ali'ye açılan kalbin niyazıdır. Bu yüzden özel bir mekâna, camiye gerek yoktur. Defne: Bir tarafa yönelmek ya da özel bir duruş da yok. Kilimler bu yüzden her yöne bakıyor. | Her yöne bakan kilim = namaz: mekân ve yön yok. Toplu namaza kadınlar ve topluma kabul edilmemişler alınmaz. | 133 |
+| 2 | Nuri: Oruç, Hz. Peygamber'in babası Abdullah'ın sessizliğidir: sırları gizlemek. Zekât Selmân-ı Fârisî'dir: dini öğrenip aktarmak. Defne: Haccın menasiki de kutsal sayılan kişileri sembolize ediyor; bilinen hac ibadetiyle ilgisi yok. | Mühürlü sandık = oruç (sessizlik), rahle = zekât (öğrenip aktarma). SINAVDA yanlış olan: "hac Kâbe'yi ziyaret etmeyi gerektirir". | 133 |
+| 3 | Nuri: Ramazan ve Kurban'dan başka Ğadîr bayramı vardır: 18 Zilhicce, Hz. Peygamber'in Hz. Ali'yi imam tayin ettiğine inanılan gün. Defne: Firâş 29 Zilhicce; sonra Nevruz, Mihricân ve İsa'nın doğumu bayramları. Bazı bayramlarda yardımlaşma da yapılıyor. | Kapı kapı tepsi = bayram. SINAVDA: Ali'nin imam tayin edildiği gün = Ğadîr; Firâş yatak gecesidir. | 133 |
+| 4 | Nuri: Ergenliğe gelen erkek çocuk, sırları öğrenmek için "din amcası" denen bir kimsenin yanına gönderilir; onun manevi evladı sayılır. Defne: Birkaç haftada Kitâbü'l-Mecmû'u ezberler. Kız çocukları için böyle bir eğitim yok. | Amca ile oğlan = din amcası. SINAVDA çeldiriciler: din şeyhi, nakib ü necib, din âlimi, nükebâ-i din. | 134 |
+| 5 | Nuri: Dinî hiyerarşi dört basamaktır: büyük şeyhlik, şeyhlik, nakiplik, neciplik. Defne: Nakip şeyh adayı demek; necip ise toplantılarda şeyhe yardım eden ara görev. | Dört şamdan = büyük şeyh, şeyh, nakip, necip. Öğretiler sırdır; dışarıya açıklanması yasaktır. | 134 |
+
+1. Nusayrî inanç sisteminde ibadetlerin yorumlanışıyla ilgili aşağıdakilerden hangisi yanlıştır? Cevap: Hac, İslam'ın beş şartından biridir ve Kâbe'yi ziyaret etmeyi gerektirir. (s. 133)
+2. Nusayrîlikte "Hz. Peygamber'in Hz. Ali'yi imam tayin ettiğine inanılan gün" olarak kutlanan bayram hangisidir? Cevap: Ğadîr bayramı (s. 133)
+
+### Şerit 4: Kehribar Oda: Dürzîliğin Doğuşu ve Kapanışı
+
+Kitap s. 134-136.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Dürzîlik, Fatımî halifesi Hâkim-Biemrillah döneminde (996-1021) onun ilah olduğunu, bütün dinlerin geçerliliğinin bittiğini ileri süren aşırı, gâlî bir fırkadır. Defne: Kurucusu Hâkim'in veziri Hamza b. Ali. Boş minder Hâkim'in yeri; kendisini çizmiyoruz. | Boş kehribar minder = Hâkim-Biemrillah. SINAVDA: bu fırka Dürzîliktir; Nemîrîlik, Hurufîlik, Kâdiyânîlik, İsmâilîlik değil. | 134 |
+| 2 | Nuri: İsim, önce Hamza'nın dâisi olup sonra mürted sayılan Anuş Tekin ed-Derezî'den gelir. O, Buharalı bir Türk'tü. Defne: Kendileri ise tevhidi tam gerçekleştirdiklerini düşünüp Muvahhidûn ya da Ehlü't-tevhîd adını kullanıyor. | Türk yayı ve keçe = Buharalı Anuş Tekin ed-Derezî: adı veren kişi. Kendi adları Muvahhidûn. | 134-135 |
+| 3 | Nuri: 30 Mayıs 1017'de, Perşembe günü gün batarken yeni dönemin başladığını ilan eden bir bildiri dağıtıldı. Defne: Aynı akşam Hamza b. Ali hareketin imamı ilan edilmiş. | Gün batımında rulo ferman = 30 Mayıs 1017 bildirisi, aynı akşam Hamza imam. | 134-135 |
+| 4 | Nuri: Hamza'nın atadığı Bahâeddin el-Muktenâ, 1042'de davete son verip gaybete girdi. Defne: Ondan sonra giriş ve çıkış yasaklandı; fırka kapalı bir topluma dönüştü. | Sürgü ve ikinci kilit = 1042 Muktenâ: davet kapandı, giriş-çıkış yasak. | 135 |
+| 5 | Nuri: İnançları yüzyıllarca bilinemedi: bâtınî özellik, kapalı toplum ve öğretileri dışarıya yansıtmama yüzünden. Defne: 1830'larda İbrahim Paşa kitaplarına el koyunca eserler kütüphanelere geçti ve özgün bilgiye ulaşıldı. | Rafa yeni gelen ciltler = 19. yüzyılda eserlere ulaşıldı. SINAVDA sebep DEĞİL: "ilgi görmemesi". | 136 |
+
+1. Fatımî halifelerinden Hâkim-Biemrillah döneminde (996-1021) onun ilah olduğunu, bütün dinlerin geçerliliğini yitirdiğini ileri süren aşırı (gâlî) fırka hangisidir? Cevap: Dürzîlik (s. 134)
+2. Aşağıdakilerden hangisi Dürzîliğin inanç esasları ve amelî uygulamalarının yüzyıllarca bilinememesinin sebeplerinden biri değildir? Cevap: İnanç esasları ve amelî uygulamalarının ilgi görmemesi (s. 136)
+
+### Şerit 5: Kehribar Oda: Dört Esas, Yedi Esas ve Takammus
+
+Kitap s. 136-138.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Dürzîliğin dört esası: Hâkim'in ilah olduğuna inanmak, "emr" yani Hamza b. Ali'yi bilmek, hudûdu tanımak, yedi esası bilip yerine getirmek. Defne: Hudûd da dört kişi. Ama "mânâ-isim-bâb" bu sehpada yok; o mavi odanındı. | Dört ayak = dört esas. SINAVDA esas DEĞİL: "mânâ-isim-bâb" (Nusayrî) ve "Şeyh Adî'nin uluhiyeti" (Yezidî kapısı). | 136-137 |
+| 2 | Nuri: Hamza, namaz, oruç, hac, zekât gibi esasları kaldırıp yerlerine yedi esas koydu. Doğru sözlülük namazın yerine geçti. Defne: Din kardeşlerini korumak zekâtın, var olmayana ibadetten vazgeçmek orucun, iblislerden uzaklaşmak haccın yerine. | Terazi = doğru sözlülük → namaz yerine. Kenetli eller = din kardeşini korumak → zekât yerine. SINAVDA: doğru sözlülük oruç, hac, zekât değil. | 137 |
+| 3 | Nuri: Dürzîlere göre ruh ölünce hemen başka bir insan bedenine girer. Ölüm, ruhun gömlek değiştirmesidir. Defne: Ruhun bitkiye ya da hayvana geçmesini reddettikleri için tenâsüh değil takammus diyorlar. Erkeklik ve kadınlık da aynen sürüyor. | Gömlek değiştirme = takammus: ruh yalnız insandan insana. Mavi odadaki avlu hayvanları burada yok. | 137 |
+| 4 | Nuri: Kutsal metinleri Resâilü'l-Hikme ya da el-Hikmetü'ş-Şerîfe: 111 risale. Ahiret, cennet ve cehennem onlara göre bu dünyadadır. Defne: Birden fazla kadınla evlenmek yasak; Dürzî olmayanla evlenmek de kesinlikle yasak. | Sandıkta risaleler = Resâilü'l-Hikme (111). SINAVDA: Nusayrî kitabı Kitâbü'l-Mecmû'dur, Resâilü'l-Hikme değil. | 137-138 |
+| 5 | Nuri: Toplum ikiye ayrılır: dini bilen ukkâl ve bilmeyen cühhâl. Ukkâl olmak için kırk yaşını geçmek gerekir. Defne: Cühhâl cemaatin yüzde 85'i; ukkâl Perşembe akşamları halvetlerde toplanıyor. | Sarıklı az grup = ukkâl, kalabalık = cühhâl (%85). | 138 |
+
+1. Aşağıdakilerden hangisi Dürzîliğin inanç ve amelle ilgili dört esasından biri değildir? Cevap: "Mânâ-isim-bâb" üçlerini tanımak (s. 136-137)
+2. Dürzîlikte "doğru sözlülük" hangi ibadetin yerine ikame edilmiştir? Cevap: Namaz (s. 137)
+
+### Şerit 6: Toprak Oda: Yezidîlik, Lâleş ve Sare Sale
+
+Kitap s. 138-142.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Yezidî adı için en güçlü görüş: Farsça melek anlamındaki İzed ya da tanrı anlamındaki Yezdan'dan gelir. Defne: Yezid b. Muaviye'yle ya da Yezd şehriyle ilgisi yok yani. Bugün kendilerine Ezdî ya da Ezidî diyorlar. | Fars kilimi = İzed / Yezdan kökü. Yezidîlikte Şiî unsur yoktur. | 138 |
+| 2 | Nuri: Merkezdeki isim Şeyh Adî b. Müsâfir: Lâleş'te zaviye kurdu, 555/1160'ta öldü. Eserlerinde Ehl-i Sünnet inancını savunur. Defne: Yani fikirleri Yezidî görüşlerle örtüşmüyor; ayrılık sonradan, Şeyh Hasan döneminde başlamış. | Dağdaki türbe = Lâleş, Şeyh Adî. SINAVDA: Şeyh Adî Dürzî esaslarında yoktur. | 139 |
+| 3 | Nuri: Yezidîliğin en önemli sembolü Melek Tavus'tur; horoz şeklinde tasvir edilir. Kutsal kitapları Kitabü'l-Cilve ve Mushaf-ı Reş. Defne: Tavus tüyü Melek Tavus'u hatırlatsın. İki kitap da 19. yüzyılın sonunda bilim dünyasının eline geçmiş. | Tavus tüyü ve iki kitap = Melek Tavus, Kitabü'l-Cilve, Mushaf-ı Reş. SINAVDA: bunlar Nusayrî kitabı değildir. | 141 |
+| 4 | Nuri: Namaz sabah ve akşam, günde iki kez güneşe dönerek, gizli ve tek başına kılınır; ibadethane yoktur. Hac, Lâleş'te Şeyh Adî türbesine ziyarettir. Defne: Tenâsüh de var: kötü insan domuz, eşek, köpek gibi hayvana girer. Yani ruh burada da hayvana geçiyor. | Güneşe dönük kilim = günde iki namaz. Türbe yolu = hac. Tenâsüh hayvana geçer: Nusayrî gibi, Dürzî gibi değil. | 142 |
+| 5 | Nuri: En büyük bayram Sare Sale, yani Sarsaliya: Nisan ayının ilk Çarşamba gününden ay sonuna kadar sürer. Defne: Cemai, Yezid, Şeyh Adî ve Bülende bayramları da var. Marul, horoz eti, koyu mavi elbise ve hamam ise yasak. | Nisan çiçekleri = Sare Sale. Kenara itilmiş marul = yasaklar. SINAVDA: Gadir-i Hum Yezidî bayramı değildir (o Nusayrî Ğadîr'i). | 142 |
+
+1. Yezidîlikte, Melek Tavus'un yeryüzüne inmesi münasebetiyle Nisan ayının ilk Çarşamba gününden ay sonuna kadar süren ve en büyük bayram kabul edilen bayram hangisidir? Cevap: Sare Sale (Sarsaliya) bayramı (s. 142)
+2. Aşağıdakilerden hangisi Yezidîlikteki bayramlardan biri değildir? Cevap: Gadir-i Hum bayramı (s. 142)
 
 ## Ünite 8: Alevîlik ve Bektaşîlik: Dört Kapılı Tekke (Tarihsel Gelişim, İnanç ve İbadet, Cem Erkânları)
 
