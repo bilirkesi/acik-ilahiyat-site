@@ -154,7 +154,7 @@ class TestCizgiReport(unittest.TestCase):
             'location.hash = czReportHref({ slug: "turk-dili-1" }, { unite: 3 }, { id: 2 }, { sayfa: "54-55" }, 0);',
             "process.stdout.write(JSON.stringify(parseLoc()));",
         ])
-        out = subprocess.run(["node", "-e", js], capture_output=True, text=True, encoding="utf-8", check=True).stdout
+        out = subprocess.run(["node"], input=js, capture_output=True, text=True, encoding="utf-8", check=True).stdout  # stdin: the data outgrows the argv limit
         q = json.loads(out)
         self.assertEqual(q["tur"], "Hata bildirimi")
         self.assertEqual(q["ders"], "turk-dili-1")
@@ -182,7 +182,7 @@ class TestCizgiEffect(unittest.TestCase):
             block,
             "process.stdout.write(JSON.stringify(czEffect()));",
         ])
-        out = subprocess.run(["node", "-e", js], capture_output=True, text=True, encoding="utf-8", check=True).stdout
+        out = subprocess.run(["node"], input=js, capture_output=True, text=True, encoding="utf-8", check=True).stdout  # stdin: the data outgrows the argv limit
         r = json.loads(out)
         self.assertEqual((r["y"]["r"], r["y"]["n"]), (3, 4))  # şerit sorusu ve çizgi romansız ders dışarıda
         self.assertEqual((r["n"]["r"], r["n"]["n"]), (1, 2))
@@ -203,7 +203,7 @@ class TestCizgiConceptPanel(unittest.TestCase):
             block,
             "process.stdout.write(JSON.stringify(czPanelHit('turk-dili-1', 0, " + json.dumps(f"{term} {definition}", ensure_ascii=False) + ")));",
         ])
-        out = subprocess.run(["node", "-e", js], capture_output=True, text=True, encoding="utf-8", check=True).stdout
+        out = subprocess.run(["node"], input=js, capture_output=True, text=True, encoding="utf-8", check=True).stdout  # stdin: the data outgrows the argv limit
         return json.loads(out)
 
     def test_hit_carries_the_panel_picture(self) -> None:
