@@ -3,12 +3,12 @@ type: Guide
 title: Türk Dili çizgi roman senaryoları
 course: turk-dili-1
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-26T21:54:06Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-27T08:16:25Z }
 ---
 
 # Türk Dili çizgi roman senaryoları
 
-Senaryo kitapla karşılaştırıldı; her balon, kanca ve sorunun yanında kitap sayfası var. Ünite 3 çıkmış soruları 2021-2025 güz vizelerinden (7 oturum), ünite 5 çıkmış soruları 2020-2026 final ve yaz okulu oturumlarından (8 oturum) seçildi; yanıtlar kitapla doğrulandı. Görseller Google Flow ile üretildi (Nano Banana 2.1); panellerde yazı yoktur. Defne ve Nuri Hoca kurgusal anlatıcılardır.
+Senaryo kitapla karşılaştırıldı; her balon, kanca ve sorunun yanında kitap sayfası var. Ünite 3 çıkmış soruları 2021-2025 güz vizelerinden (7 oturum), ünite 5 çıkmış soruları 2020-2026 final ve yaz okulu oturumlarından (8 oturum) seçildi; yanıtlar kitapla doğrulandı. Görseller: Ünite 3 ve 5 Google Flow (Nano Banana 2.1), Ünite 4 yerleşik görsel aracı, Ünite 6 açık model FLUX.2 klein (Colab) ile üretildi; panellerde yazı yoktur. Defne ve Nuri Hoca kurgusal anlatıcılardır.
 
 ## Ünite 3: Ses Bilgisi: Ses Mahallesi
 
