@@ -297,6 +297,19 @@
       <footer class="pz-foot">Durak rengi şerit sonu sorularındaki ilk cevabın: <i class="pz-ok"></i> hepsi doğru <i class="pz-bad"></i> yanlış var <i class="pz-part"></i> yarım <i class="pz-new"></i> çözülmedi. Kancalar hatırlatıcıdır; bilginin kaynağı ders kitabıdır. ${esc(CONFIG.name)} · ${esc(new Date().toLocaleDateString("tr-TR"))}</footer>
     </article>`;
   }
+  // Kitap sayfasından konu anlatımına: sayfayı kapsayan site bölümü (bookCheck.sayfalar), çizgi romanın
+  // ünitesini anlatan bölüm önce. Kitap kontrolü olmayan derste (Osmanlıca) bölüm = ünite.
+  function czChapterFor(c, unit, sayfa) {
+    const pages = pageSet(sayfa), chs = c.chapters.map((ch, i) => ({ n: i + 1, bc: ch.bookCheck || null }));
+    const hits = (x) => { if (!x.bc) return false; const pp = pageSet(x.bc.sayfalar); for (const n of pages) if (pp.has(n)) return true; return false; };
+    const ofUnit = (x) => x.bc && (x.bc.uniteler || []).includes(unit);
+    const best = chs.find((x) => hits(x) && ofUnit(x)) || chs.find(hits) || chs.find(ofUnit) || (!chs.some((x) => x.bc) && chs[unit - 1]);
+    return best ? best.n : 0;
+  }
+  const czPageHtml = (c, unit, sayfa) => {
+    const n = czChapterFor(c, unit, sayfa);
+    return `Kitap s. ${esc(sayfa)}${n ? ` · <a href="#/course/${c.slug}/chapter/${n}">Konu anlatımı</a>` : ""}`;
+  };
   // Panel hata bildirimi: #/talep ünite, şerit, panel ve kitap sayfasıyla dolu açılır; okur sorunu yazar.
   const czReportHref = (c, u, s, p, i) => `#/talep?tur=${encodeURIComponent("Hata bildirimi")}&ders=${encodeURIComponent(c.slug)}&mesaj=${encodeURIComponent(`Çizgi roman, Ünite ${u.unite}, Şerit ${s.id}, panel ${i + 1} (kitap s. ${p.sayfa}). Sorun: `)}`;
   function viewCizgi(c, n) {
@@ -322,7 +335,7 @@
       const panels = s.paneller.map((p, i) => `<figure class="cz-panel" id="s${s.id}p${i + 1}">
           ${czBalsHtml(p, hl)}
           ${p.klip ? `<div class="cz-klip">` : ""}<img src="${esc(p.gorsel)}" alt="${esc(p.sahne)}" width="768" height="1029" loading="lazy" decoding="async">${p.klip ? `<button type="button" class="btn small" data-cz-klip="${esc(p.klip)}">Canlandır</button></div>` : ""}
-          <figcaption><span class="cz-no">${i + 1}</span> <b>Hafıza kancası:</b> ${hl(p.kanca)} <span class="muted small">Kitap s. ${esc(p.sayfa)}</span> <button type="button" class="cz-from" data-cz-from="${s.id}:${i}" aria-label="Şerit ${s.id}, panel ${i + 1}: buradan dinle">▶ Buradan dinle</button> <a class="cz-report" href="${czReportHref(c, u, s, p, i)}" aria-label="Şerit ${s.id}, panel ${i + 1}: hata bildir">Hata bildir</a>
+          <figcaption><span class="cz-no">${i + 1}</span> <b>Hafıza kancası:</b> ${hl(p.kanca)} <span class="muted small">${czPageHtml(c, u.unite, p.sayfa)}</span> <button type="button" class="cz-from" data-cz-from="${s.id}:${i}" aria-label="Şerit ${s.id}, panel ${i + 1}: buradan dinle">▶ Buradan dinle</button> <a class="cz-report" href="${czReportHref(c, u, s, p, i)}" aria-label="Şerit ${s.id}, panel ${i + 1}: hata bildir">Hata bildir</a>
             ${(p.cikmis || []).map((x) => `<span class="cz-exam"><b>Sınavda çıktı</b> ${esc(x.sinav)}: ${esc(x.konu)} <span class="muted">(kitap s. ${esc(x.sayfa)})</span></span>`).join("")}</figcaption>
         </figure>`).join("");
       const qs = s.sorular.map((q, qi) => {
@@ -331,12 +344,12 @@
         return `<li class="cz-q" data-cz-q="${esc(key)}" data-cz-a="${q.cevap}">
           <p>${esc(q.soru)}${q.cikmis ? ` <span class="cz-tag">Çıkmış: ${esc(q.cikmis)}</span>` : ""}</p>
           <div class="cz-opts">${q.secenekler.map((o, oi) => `<button type="button" class="btn ghost small${done && oi === q.cevap ? " right" : ""}" data-cz-o="${oi}">${"ABCDE"[oi]}) ${esc(o)}</button>`).join("")}</div>
-          <p class="cz-fb muted small"${done ? "" : " hidden"}>Doğru cevap: ${"ABCDE"[q.cevap]}) ${esc(q.secenekler[q.cevap])} · kitap s. ${esc(q.sayfa)}</p>
+          <p class="cz-fb muted small"${done ? "" : " hidden"}>Doğru cevap: ${"ABCDE"[q.cevap]}) ${esc(q.secenekler[q.cevap])} · ${czPageHtml(c, u.unite, q.sayfa)}</p>
         </li>`;
       }).join("");
       return `<section class="cz-strip" id="s${s.id}">
         <h2>Şerit ${s.id}: ${esc(s.baslik)}</h2>
-        <p class="muted small">Kitap s. ${esc(s.sayfalar)}${s.not ? ". " + esc(s.not) : ""}</p>
+        <p class="muted small">${czPageHtml(c, u.unite, s.sayfalar)}${s.not ? ". " + esc(s.not) : ""}</p>
         <div class="btn-row"><button type="button" class="btn ghost small" data-cz-say="${s.id}">${czSayLabel(pos)}</button><button type="button" class="btn ghost small" data-cz-restart="${s.id}"${pos ? "" : " hidden"}>Baştan</button>${s.ses ? `<span class="muted small">İki sesli kayıt, ${Math.max(1, Math.round(s.ses.sure / 60))} dk · ${esc(s.ses.kaynak)}</span>` : ""}</div>
         ${s.ses ? `<div class="cz-seek-row"><input type="range" class="cz-seek" data-cz-seek="${s.id}" min="0" max="${Math.ceil(s.ses.sure)}" step="1" value="${(pos && pos.at) || 0}" aria-label="Şerit ${s.id} kaydında konum: istediğin ana kaydır"><span class="muted small" data-cz-time="${s.id}">${fmtClock((pos && pos.at) || 0)} / ${fmtClock(s.ses.sure)}</span></div>` : ""}
         <div class="cz-panels${study.czHide ? " cz-hide" : ""}">${panels}</div>
