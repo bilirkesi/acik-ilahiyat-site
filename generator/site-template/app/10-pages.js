@@ -561,7 +561,8 @@
         const it = h.item;
         const courseSub = it.course && bySlug[it.course] ? esc(bySlug[it.course].subject) : "";
         const chap = it.chapter ? ` · B${it.chapter}` : "";
-        out += `<li><a href="${esc(it.href)}"><span class="cg-title">${esc(it.title)}</span><span class="cg-course">${courseSub}${chap}</span></a>${it.snippet ? `<p class="cg-snippet">${esc(it.snippet)}</p>` : ""}${it.answer ? `<p class="cg-snippet">Cevap: ${esc(it.answer)}</p>` : ""}</li>`;
+        const href = (it.type === "concept" && ansHrefFor(it.course, it.title)) || it.href;
+        out += `<li><a href="${esc(href)}"><span class="cg-title">${esc(it.title)}</span><span class="cg-course">${courseSub}${chap}</span></a>${it.snippet ? `<p class="cg-snippet">${esc(it.snippet)}</p>` : ""}${it.answer ? `<p class="cg-snippet">Cevap: ${esc(it.answer)}</p>` : ""}</li>`;
       }
       out += `</ul></section>`;
     }

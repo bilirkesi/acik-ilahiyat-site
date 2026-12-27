@@ -102,7 +102,12 @@
     const title = fold(it.title || "");
     let score = 0;
     for (const t of terms) {
-      if (!hay.includes(t)) return 0;
+      if (!hay.includes(t)) {
+        // Kesme ve boşluk farkı: "mutezile" de "Mu'tezile"yi (hay: "mu tezile") bulsun.
+        if (t.length < 5 || !(it._sq || (it._sq = hay.replace(/ /g, ""))).includes(t)) return 0;
+        score += 1;
+        continue;
+      }
       if (title.includes(t)) score += title === t ? 12 : 6;
       else score += 2;
     }
@@ -3384,7 +3389,7 @@
           <p class="review-src"><span class="chip">${esc(bySlug[k.slug].subject)}</span> <span>${k.n}. bölüm</span>${card ? "" : ` <span class="badge none">Yeni</span>`}</p>
           <p class="k-q">${txt(front)}${speak ? ` <button class="lp-btn k-say" type="button" data-say-k="f" aria-label="Sesli oku">🔊</button>` : ""}</p>
           ${hookHint(id, [back])}
-          <div class="k-a" hidden><p>${txt(back)}${speak ? ` <button class="lp-btn k-say" type="button" data-say-k="b" aria-label="Sesli oku">🔊</button>` : ""}</p>${kPanel(k)}${hookBox(id)}</div>
+          <div class="k-a" hidden><p>${txt(back)}${speak ? ` <button class="lp-btn k-say" type="button" data-say-k="b" aria-label="Sesli oku">🔊</button>` : ""}</p>${k.mine ? "" : `<p class="small"><a href="#/madde/${k.slug}/${k.n}/${hashStr(String(k.term).trim())}">Ansiklopedide aç</a></p>`}${kPanel(k)}${hookBox(id)}</div>
           <div class="btn-row game-actions" id="k-actions"><button class="btn" type="button" id="k-show">${reverse ? "Kavramı göster" : "Tanımı göster"}</button></div>
         </div></div>`;
       root.querySelectorAll("[data-say-k]").forEach((b) => (b.onclick = () => kSpeak(b.dataset.sayK === "f" ? front : back, k.slug)));
@@ -3644,9 +3649,57 @@
         ${qs.length > 12 ? `<p class="muted small">İlk 12 soru gösteriliyor; "Hepsini çöz" ${qs.length} sorunun tamamını açar.</p>` : ""}</section>` : ""}
       ${panels.length ? `<section class="ans-sec"><h2>Çizgi romanda</h2><div class="ans-panels">${panels.map((x) => `<a class="k-cz" href="${esc(x.href)}"><img src="${esc(x.p.gorsel)}" alt="${esc(x.p.sahne)}" width="768" height="1029" loading="lazy" decoding="async"><span>${esc(x.p.kanca || x.title)}</span></a>`).join("")}</div></section>` : ""}
       ${marks.length ? `<section class="ans-sec"><h2>Vurguların ve notların</h2><ul class="mk-list">${marks.map((m) => `<li class="mk-item"><blockquote>${esc(m.q)}</blockquote>${m.note ? `<p>${esc(m.note)}</p>` : ""}</li>`).join("")}</ul></section>` : ""}
+      ${ansLinksHtml(e)}
       <div class="btn-row"><a class="btn ghost" href="#/kavram?ders=${e.slug}&bolum=${e.n}&calis=1">Bölümün kavram kartları</a><a class="btn ghost" href="#/course/${e.slug}/chapter/${e.n}">Konuyu oku</a><a class="btn ghost" href="#/ansiklopedi">Ansiklopedim</a></div>
       ${sib.length ? `<h2>Aynı bölümde</h2><div class="chip-row">${sib.map((x) => `<a class="chip" href="${ansHref(x)}">${esc(x.term)}</a>`).join("")}</div>` : ""}
       </article>`;
+  }
+  // Çapraz bağlar: maddeler birbirine tanımları ve sorularıyla bağlanır.
+  //   tanımında geçen: bu maddenin tanımında başka bir maddenin adı geçiyor;
+  //   anıldığı: başka bir maddenin tanımında bu maddenin adı geçiyor (dersler arası da);
+  //   aynı ad: aynı terim başka ders ya da bölümde de madde;
+  //   karıştırılan: İkizler Ringi çiftleri (twinPairs), birbirinin çeldiricisi olmuş cevaplar.
+  // Kısa adlar (3 harften az anlamlı sözcük) gürültü yapmasın diye dışarıda kalır.
+  const ansKeys = (e) => (e._k || (e._k = conceptKeys({ label: e.term })));
+  const ansLinkable = (e) => ansKeys(e).join("").length >= 4;
+  function ansLinks(e) {
+    const all = ansEntries(), self = fold(e.term);
+    const inDef = [], citedBy = [], same = [];
+    for (const x of all) {
+      if (x.id === e.id) continue;
+      if (fold(x.term) === self) { same.push(x); continue; }
+      if (ansLinkable(x) && hasKeys(e.def, ansKeys(x))) inDef.push(x);
+      if (ansLinkable(e) && hasKeys(x.def, ansKeys(e))) citedBy.push(x);
+    }
+    const twins = [], seen = new Set();
+    if (typeof twinPairs === "function") {
+      const me = norm(e.term);
+      for (const p of twinPairs(e.slug)) {
+        const side = p.a === me ? 1 : p.b === me ? 0 : -1;
+        if (side < 0) continue;
+        const other = p.names[side], key = norm(other);
+        if (seen.has(key)) continue;
+        seen.add(key);
+        twins.push({ name: other, e: all.find((x) => x.slug === e.slug && norm(x.term) === key) });
+      }
+    }
+    return { inDef: inDef.slice(0, 12), citedBy: citedBy.slice(0, 12), same, twins };
+  }
+  const ansChip = (x, cur) => `<a class="chip" href="${ansHref(x)}">${esc(x.term)}${x.slug !== cur.slug ? ` <span class="muted small">· ${esc(bySlug[x.slug].subject)}</span>` : ""}</a>`;
+  function ansLinksHtml(e) {
+    const L = ansLinks(e);
+    const rows = [];
+    if (L.twins.length) rows.push(`<h3>Karıştırılan</h3><p class="muted small">Sorularda birbirinin yanlış şıkkı olmuş. İkisini ayıran ipucunu bul.</p><div class="chip-row">${L.twins.map((t) => (t.e ? ansChip(t.e, e) : `<span class="chip">${esc(t.name)}</span>`)).join("")}<a class="chip" href="#/ikizler?ders=${e.slug}">İkizler Ringi</a></div>`);
+    if (L.same.length) rows.push(`<h3>Aynı ad, başka yerde</h3><div class="chip-row">${L.same.map((x) => `<a class="chip" href="${ansHref(x)}">${esc(bySlug[x.slug].subject)} · ${x.n}. bölüm</a>`).join("")}</div>`);
+    if (L.inDef.length) rows.push(`<h3>Tanımında geçen</h3><div class="chip-row">${L.inDef.map((x) => ansChip(x, e)).join("")}</div>`);
+    if (L.citedBy.length) rows.push(`<h3>Bu maddeyi anan</h3><div class="chip-row">${L.citedBy.map((x) => ansChip(x, e)).join("")}</div>`);
+    return rows.length ? `<section class="ans-sec ans-links"><h2>Bağlantılı maddeler</h2>${rows.join("")}</section>` : "";
+  }
+  // #/ara: kavram sonucu ders sayfası yerine maddeyi açar (ad ve ders eşleşirse).
+  function ansHrefFor(slug, term) {
+    const f = fold(term);
+    const e = ansEntries().find((x) => x.slug === slug && fold(x.term) === f);
+    return e ? ansHref(e) : "";
   }
   // "Hepsini çöz" #/zayif'taki gibi soruları sayfada açar.
   const bindMadde = bindZayif;
@@ -4877,7 +4930,7 @@
       </li>`;
     }).join("");
     const ansRow = (a) => `<li${outOfVize(a) ? ` class="out"` : ""}><a href="${esc(a.href)}">${esc(a.text)}</a> <span class="muted small">${a.years.size} yıl${a.n > a.years.size ? ` · ${a.n} soru` : ""}${a.unit ? ` · Ünite ${a.unit}` : ""}</span>${outOfVize(a) ? ` <span class="badge none">Vize kapsamı dışı</span>` : ""}</li>`;
-    const conRow = (k) => `<li><a href="#/course/${slug}/chapter/${k.n}">${esc(k.term)}</a> <span class="muted small">${k.years} yıl · ${k.q} soru · ${k.n}. bölüm</span> <a class="small" href="#/kavram?ders=${slug}&bolum=${k.n}&calis=1">desteyle çalış</a></li>`;
+    const conRow = (k) => `<li><a href="#/madde/${slug}/${k.n}/${hashStr(String(k.term).trim())}">${esc(k.term)}</a> <span class="muted small">${k.years} yıl · ${k.q} soru · ${k.n}. bölüm</span> <a class="small" href="#/kavram?ders=${slug}&bolum=${k.n}&calis=1">desteyle çalış</a></li>`;
     const sq = query.sinav ? `&sinav=${kind}` : "";
     const chips = withPast.map((x) => chipLink(`#/sikcikan?ders=${x.slug}${sq}`, x.slug === slug, esc(x.subject))).join("");
     const kindChips = hasFinal ? `<div class="chip-row filter-row" aria-label="Sınav türü">${[["vize", "Vize"], ["final", "Final"]]
@@ -7839,7 +7892,8 @@
         const it = h.item;
         const courseSub = it.course && bySlug[it.course] ? esc(bySlug[it.course].subject) : "";
         const chap = it.chapter ? ` · B${it.chapter}` : "";
-        out += `<li><a href="${esc(it.href)}"><span class="cg-title">${esc(it.title)}</span><span class="cg-course">${courseSub}${chap}</span></a>${it.snippet ? `<p class="cg-snippet">${esc(it.snippet)}</p>` : ""}${it.answer ? `<p class="cg-snippet">Cevap: ${esc(it.answer)}</p>` : ""}</li>`;
+        const href = (it.type === "concept" && ansHrefFor(it.course, it.title)) || it.href;
+        out += `<li><a href="${esc(href)}"><span class="cg-title">${esc(it.title)}</span><span class="cg-course">${courseSub}${chap}</span></a>${it.snippet ? `<p class="cg-snippet">${esc(it.snippet)}</p>` : ""}${it.answer ? `<p class="cg-snippet">Cevap: ${esc(it.answer)}</p>` : ""}</li>`;
       }
       out += `</ul></section>`;
     }
@@ -12288,7 +12342,7 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
     if (!parts.length) { /* katalog: yalnızca data.js */ }
     else if (parts[0] === "sinavlar") needExamData();
     else if (parts[0] === "ozet") { need.add("interactive"); need.add("coursegraph"); needExamData(); }
-    else if (parts[0] === "ara") need.add("coursegraph");
+    else if (parts[0] === "ara") { need.add("coursegraph"); need.add("interactive"); }
     else if (parts[0] === "soru") need.add("chat");
     else if (parts[0] === "kavram") { need.add("interactive"); if (COURSES.some((c) => (c.cizgi || []).length)) need.add("cizgi"); }
     else if (parts[0] === "notlarim") { if (hookIds().length) { needExamData(); need.add("interactive"); } }
