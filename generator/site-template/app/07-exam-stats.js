@@ -215,7 +215,7 @@
       </li>`;
     }).join("");
     const ansRow = (a) => `<li${outOfVize(a) ? ` class="out"` : ""}><a href="${esc(a.href)}">${esc(a.text)}</a> <span class="muted small">${a.years.size} yıl${a.n > a.years.size ? ` · ${a.n} soru` : ""}${a.unit ? ` · Ünite ${a.unit}` : ""}</span>${outOfVize(a) ? ` <span class="badge none">Vize kapsamı dışı</span>` : ""}</li>`;
-    const conRow = (k) => `<li><a href="#/course/${slug}/chapter/${k.n}">${esc(k.term)}</a> <span class="muted small">${k.years} yıl · ${k.q} soru · ${k.n}. bölüm</span> <a class="small" href="#/kavram?ders=${slug}&bolum=${k.n}&calis=1">desteyle çalış</a></li>`;
+    const conRow = (k) => `<li><a href="#/madde/${slug}/${k.n}/${hashStr(String(k.term).trim())}">${esc(k.term)}</a> <span class="muted small">${k.years} yıl · ${k.q} soru · ${k.n}. bölüm</span> <a class="small" href="#/kavram?ders=${slug}&bolum=${k.n}&calis=1">desteyle çalış</a></li>`;
     const sq = query.sinav ? `&sinav=${kind}` : "";
     const chips = withPast.map((x) => chipLink(`#/sikcikan?ders=${x.slug}${sq}`, x.slug === slug, esc(x.subject))).join("");
     const kindChips = hasFinal ? `<div class="chip-row filter-row" aria-label="Sınav türü">${[["vize", "Vize"], ["final", "Final"]]

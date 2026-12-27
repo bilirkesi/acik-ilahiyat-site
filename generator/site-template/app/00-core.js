@@ -102,7 +102,12 @@
     const title = fold(it.title || "");
     let score = 0;
     for (const t of terms) {
-      if (!hay.includes(t)) return 0;
+      if (!hay.includes(t)) {
+        // Kesme ve boşluk farkı: "mutezile" de "Mu'tezile"yi (hay: "mu tezile") bulsun.
+        if (t.length < 5 || !(it._sq || (it._sq = hay.replace(/ /g, ""))).includes(t)) return 0;
+        score += 1;
+        continue;
+      }
       if (title.includes(t)) score += title === t ? 12 : 6;
       else score += 2;
     }
