@@ -3448,7 +3448,19 @@
        "cevap": 0,
        "sayfa": "159"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/turk-dili-1/cizgi-u6-s1.mp3",
+      "sure": 67.4,
+      "paneller": [
+       0.0,
+       14.93,
+       29.74,
+       42.43,
+       55.72
+      ],
+      "kaynak": "Chatterbox açık kaynak TTS"
+     }
     },
     {
      "id": 2,
@@ -3569,7 +3581,19 @@
        "cevap": 0,
        "sayfa": "161-162"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/turk-dili-1/cizgi-u6-s2.mp3",
+      "sure": 69.6,
+      "paneller": [
+       0.0,
+       12.17,
+       27.1,
+       41.91,
+       54.76
+      ],
+      "kaynak": "Chatterbox açık kaynak TTS"
+     }
     },
     {
      "id": 3,
@@ -3691,7 +3715,19 @@
        "sayfa": "161, 166",
        "cikmis": "2025-2026 yaz okulu"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/turk-dili-1/cizgi-u6-s3.mp3",
+      "sure": 63.6,
+      "paneller": [
+       0.0,
+       12.81,
+       25.3,
+       39.03,
+       51.36
+      ],
+      "kaynak": "Chatterbox açık kaynak TTS"
+     }
     },
     {
      "id": 4,
@@ -3832,7 +3868,19 @@
        "sayfa": "168",
        "cikmis": "2024-2025 yaz okulu"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/turk-dili-1/cizgi-u6-s4.mp3",
+      "sure": 75.0,
+      "paneller": [
+       0.0,
+       14.01,
+       29.54,
+       42.63,
+       57.92
+      ],
+      "kaynak": "Chatterbox açık kaynak TTS"
+     }
     },
     {
      "id": 5,
@@ -3953,7 +4001,19 @@
        "cevap": 0,
        "sayfa": "170-171"
       }
-     ]
+     ],
+     "ses": {
+      "dosya": "audio/turk-dili-1/cizgi-u6-s5.mp3",
+      "sure": 66.0,
+      "paneller": [
+       0.0,
+       11.85,
+       28.02,
+       39.87,
+       49.96
+      ],
+      "kaynak": "Chatterbox açık kaynak TTS"
+     }
     },
     {
      "id": 6,
@@ -4113,7 +4173,20 @@
        "cikmis": "2024-2025 güz finali"
       }
      ],
-     "not": "Panel 2, Gemini Notebook (NotebookLM) Comics sayfasından yazısız kesit; diğer paneller FLUX.2 klein ile çizildi"
+     "not": "Panel 2, Gemini Notebook (NotebookLM) Comics sayfasından yazısız kesit; diğer paneller FLUX.2 klein ile çizildi",
+     "ses": {
+      "dosya": "audio/turk-dili-1/cizgi-u6-s6.mp3",
+      "sure": 80.8,
+      "paneller": [
+       0.0,
+       12.81,
+       26.82,
+       40.67,
+       52.44,
+       66.89
+      ],
+      "kaynak": "Chatterbox açık kaynak TTS"
+     }
     }
    ]
   }
