@@ -182,12 +182,19 @@ def build_site_cg(g: CourseGraph | None = None) -> dict:
         "has_comic_strip",
         "depicts_concept",
     }
+    item_ids = {it["id"] for it in items}
     for e in g.edges:
         if e["rel"] not in interesting:
             continue
-        edges.setdefault(e["src"], []).append(e["dst"])
-        # reverse için de
-        edges.setdefault(e["dst"], []).append(e["src"])
+        src, dst = e["src"], e["dst"]
+        if src not in item_ids or dst not in item_ids:
+            continue
+        edges.setdefault(src, [])
+        if dst not in edges[src]:
+            edges[src].append(dst)
+        edges.setdefault(dst, [])
+        if src not in edges[dst]:
+            edges[dst].append(src)
 
     # phrase keys: client araması için
     return {
@@ -322,7 +329,7 @@ def write_site_cg(data: dict | None = None) -> Path:
     js = (
         "/* CourseGraph site arama indeksi. python -m coursegraph.site_export ile üretilir. */\n"
         "window.CG = "
-        + json.dumps(data, ensure_ascii=False)
+        + json.dumps(data, ensure_ascii=False, separators=(",", ":"))
         + ";\n"
     )
     OUT.parent.mkdir(parents=True, exist_ok=True)

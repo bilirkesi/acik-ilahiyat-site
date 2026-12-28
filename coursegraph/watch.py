@@ -103,6 +103,7 @@ def watch_loop(interval: float = 0.4) -> None:
 def main() -> int:
     ap = argparse.ArgumentParser(description="CourseGraph canlı izleyici")
     ap.add_argument("--once", action="store_true", help="tek sefer rebuild")
+    ap.add_argument("--if-stale", action="store_true", help="yalnızca bayatsa rebuild (CI/local hızlandırma)")
     ap.add_argument("--check", action="store_true", help="graf girdilerden geride mi? (geride ise çıkış 1)")
     args = ap.parse_args()
     if args.check:
@@ -114,6 +115,11 @@ def main() -> int:
         print(f"coursegraph: graf güncel ({cur})")
         return 0
     if args.once:
+        if args.if_stale:
+            stale, _, cur = is_stale()
+            if not stale:
+                print(json.dumps({"skipped": "up-to-date", "inputs_sha": cur}, ensure_ascii=False))
+                return 0
         print(json.dumps(run_once(), ensure_ascii=False))
         return 0
     try:

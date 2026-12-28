@@ -39,6 +39,12 @@ jobs:
       # aynı kural test_indexer.py'de yerel koşuda da pinlenir).
       - name: Check that CourseGraph is up to date
         run: python -m coursegraph.watch --check
+      # Site arama/graph katmanı (coursegraph.js, graphx.js) index'ten yeniden üretilince
+      # byte-identical olmalı; bayat kalırsa arama ve kavram/soru bağları geride kalır.
+      - name: Check that site graph exports are up to date
+        run: |
+          python -m coursegraph.site_export
+          git diff --exit-code -- site/coursegraph.js site/graphx.js || { echo "::error::site/coursegraph.js veya site/graphx.js bayat. python -m coursegraph.watch --once çalıştırıp commit et."; exit 1; }
       # Aynı gövdeli soru iki oturumda farklı ünite taşıyorsa ya da bir soru ünitesiz kaldıysa durdurur
       # (iptal edilmiş sorular bilgi olarak yazılır, kapıyı düşürmez).
       - name: Check past-exam unit labels
