@@ -3,12 +3,12 @@ type: Guide
 title: Osmanlı Türkçesi I çizgi roman senaryoları
 course: osmanlica-1
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-25T18:59:06Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-28T11:57:09Z }
 ---
 
 # Osmanlı Türkçesi I çizgi roman senaryoları
 
-Senaryo kitapla karşılaştırıldı; her balon ve kancanın yanında kitap sayfası var. Çıkmış konular 2021-2025 güz vizelerinden seçildi. Görseller Google Flow ile üretildi; panellerde yazı ve harf yoktur, Osmanlıca harfler balonlarda HTML olarak gösterilir. Defne ve Nuri Hoca kurgusal anlatıcılardır.
+Senaryo kitapla karşılaştırıldı; her balon ve kancanın yanında kitap sayfası var. Çıkmış konular 2021-2025 güz vizelerinden seçildi. Görseller Google Flow ile üretildi; panellerde yazı ve harf yoktur, Osmanlıca harfler balonlarda HTML olarak gösterilir. Defne ve Nuri Hoca kurgusal anlatıcılardır. Ünite 6 (Arapça Kelimelerin Yapısı) yedi şerit ve 33 panel olarak eklendi: senaryo kitap s. 97-112 ile karşılaştırıldı, çıkmış sorular 2020-2026 güz finali ve yaz okulu oturumlarından seçildi, görsel şıklar yerel PNG'lerden okundu ve cevapları kitapla doğrulandı.
 
 ## Ünite 1: Harf Çarşısı: Osmanlı Türkçesi Alfabesi
 

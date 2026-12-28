@@ -3,12 +3,12 @@ type: Guide
 title: İslam Mezhepleri Tarihi çizgi roman senaryoları
 course: islam-mezhepleri-tarihi
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-26T15:25:32Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-28T11:57:09Z }
 ---
 
 # İslam Mezhepleri Tarihi çizgi roman senaryoları
 
-Senaryo kitapla karşılaştırıldı; her balon ve kancanın yanında kitap sayfası var. Çıkmış konular 2021-2025 güz vizelerinden seçildi ve cevapları kitapla doğrulandı. Görseller Google Flow ile üretildi (Nano Banana 2.1); panellerde yazı yoktur. Defne ve Nuri Hoca kurgusal anlatıcılardır. Hz. Ali, sahabe, imamlar ve âlimler çizilmez, yalnızca adlarıyla anılır; Kur'an sayfası da çizilmez. Ünite 5 (final için) çıkmış vize, final ve yaz okulu sorularından seçildi; panelleri Nano Banana 3 ile üretildi. Hz. Hüseyin ve Kâbe de çizilmez; Kerbela yalnız insansız bir minyatürle anılır. Ünite 10 (Çağdaş İslâmî Akımlar) beş şerit ve 25 panel olarak eklendi: senaryo kitap s. 183-204 ile karşılaştırıldı, çıkmış sorular 2020-2026 güz finali ve yaz okulu oturumlarından seçildi ve cevapları kitapla doğrulandı. Ünite 8 (Alevîlik ve Bektaşîlik) beş şerit ve 25 panel olarak eklendi: senaryo kitap s. 147-164 ile karşılaştırıldı, çıkmış sorular 2020-2026 güz finali ve yaz okulu oturumlarından seçildi ve cevapları kitapla doğrulandı.
+Senaryo kitapla karşılaştırıldı; her balon ve kancanın yanında kitap sayfası var. Çıkmış konular 2021-2025 güz vizelerinden seçildi ve cevapları kitapla doğrulandı. Görseller Google Flow ile üretildi (Nano Banana 2.1); panellerde yazı yoktur. Defne ve Nuri Hoca kurgusal anlatıcılardır. Hz. Ali, sahabe, imamlar ve âlimler çizilmez, yalnızca adlarıyla anılır; Kur'an sayfası da çizilmez. Ünite 5 (final için) çıkmış vize, final ve yaz okulu sorularından seçildi; panelleri Nano Banana 3 ile üretildi. Hz. Hüseyin ve Kâbe de çizilmez; Kerbela yalnız insansız bir minyatürle anılır. Ünite 10 (Çağdaş İslâmî Akımlar) beş şerit ve 25 panel olarak eklendi: senaryo kitap s. 183-204 ile karşılaştırıldı, çıkmış sorular 2020-2026 güz finali ve yaz okulu oturumlarından seçildi ve cevapları kitapla doğrulandı. Ünite 8 (Alevîlik ve Bektaşîlik) beş şerit ve 25 panel olarak eklendi: senaryo kitap s. 147-164 ile karşılaştırıldı, çıkmış sorular 2020-2026 güz finali ve yaz okulu oturumlarından seçildi ve cevapları kitapla doğrulandı. Ünite 7 (Nusayrîlik, Dürzîlik, Yezidîlik) altı şerit ve 30 panel olarak eklendi: senaryo kitap s. 129-146 ile karşılaştırıldı, çıkmış sorular 2020-2026 güz finali ve yaz okulu oturumlarından seçildi ve cevapları kitapla doğrulandı. Ünite 9 (Mehdilik temelinde geç dönem mezhepler) altı şerit ve 30 panel olarak eklendi: senaryo kitap s. 165-182 ile karşılaştırıldı, çıkmış sorular 2020-2026 güz finali ve yaz okulu oturumlarından seçildi ve cevapları kitapla doğrulandı.
 
 ## Ünite 3: İlk Mezhepler: Hariciler, Mürcie, Kaderiyye, Mu'tezile
 
