@@ -82,6 +82,13 @@ class TestGraphContract(unittest.TestCase):
         self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
         self.assertIn("== islam-mezhepleri-tarihi", r.stdout)
 
+    def test_graph_coverage_priority_and_match_audit(self) -> None:
+        r = subprocess.run([sys.executable, str(ROOT / "scripts" / "graph_coverage.py"), "--priority", "--match-audit", "--strict"],
+                           cwd=ROOT, capture_output=True, text=True, encoding="utf-8")
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        self.assertIn("priority (final-share", r.stdout)
+        self.assertIn("match-audit:", r.stdout)
+
 
 if __name__ == "__main__":
     unittest.main()
