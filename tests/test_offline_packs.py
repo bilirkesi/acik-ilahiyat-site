@@ -28,8 +28,11 @@ MB = 1048576
 # Ders başına üst sınır (2026-12-20 ölçümü: sessiz en çok 14,7 MB, hepsi en çok 42,3 MB).
 # Sesli sınır 2026-12-26'da sahibin kararıyla 50'den 64 MB'a çıktı: tüm sesler 48 kbps standardındayken
 # İslam Mezhepleri 51,5 MB'a ulaştı; 7-10. bölüm sesleri (~10 MB) de sığsın.
-BUDGET_SESSIZ = 20 * MB
-BUDGET_HEPSI = 64 * MB
+# 2026-12-28 sahip kararı: tam kapsama projeksiyonu (tüm üniteler çizgi roman + sesli + tüm bölüm
+# sesleri) sessiz ≈ 30 MB, hepsi ≈ 70-84 MB tutuyor; tavanlar 32 / 88 MB'a çıktı ki içerik üretimi
+# ortasında bir daha bütçe kararı gerekmesin (ünite başına panel ≈ 2,6-3,2 MB).
+BUDGET_SESSIZ = 32 * MB
+BUDGET_HEPSI = 88 * MB
 
 
 class TestPackContents(unittest.TestCase):
