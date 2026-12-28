@@ -13,4 +13,4 @@ Agent skills (Claude Code / opencode `SKILL.md` format) for content workflows th
 - `cizgi-roman/SKILL.md` is also saved as the owner's claude.ai skill; when it changes, propose the same text to the owner as a skill update.
 
 ## Verification
-- `python3 -m unittest tests.test_cizgi` checks every course's `cizgi.json` against the rules `cizgi-roman` relies on.
+- `py -3 -m unittest discover -s tests -p "test_cizgi.py"` checks every course's `cizgi.json` against the rules `cizgi-roman` relies on (single-module `tests.test_cizgi` import fails: `tests/` is not on `sys.path` outside discovery).
