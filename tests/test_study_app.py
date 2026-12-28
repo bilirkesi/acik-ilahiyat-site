@@ -288,6 +288,10 @@ class FlashcardParserTest(unittest.TestCase):
                                     {"front": "f", "back": long_back}, {"front": "ok", "back": "fine"}]})
         self.assertEqual(self.pipeline.parse_cards(raw), [{"front": "ok", "back": "fine"}])
 
+    def test_strips_the_space_before_punctuation_the_model_writes(self):
+        raw = json.dumps({"cards": [{"front": "Terim ?", "back": "tanım etmiştir . [1]"}]})
+        self.assertEqual(self.pipeline.parse_cards(raw), [{"front": "Terim?", "back": "tanım etmiştir."}])
+
     def test_unparsable_answer_is_no_cards(self):
         self.assertEqual(self.pipeline.parse_cards("Kartları yazamam."), [])
 

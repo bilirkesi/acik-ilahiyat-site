@@ -1,0 +1,331 @@
+{
+  "unit": 10,
+  "unitTitle": "Çağdaş İslâmî Akımlar",
+  "title": "İslâmî Akımlar Testi",
+  "questions": [
+    {
+      "question": "XIX. ve XX. yüzyılda şekillenen İhyacılık (İslâmcılık) hareketi ile geleneksel Selefiyye yaklaşımı karşılaştırıldığında, ders kitabına göre İhyacılığın temel belirleyici niteliği aşağıdakilerden hangisidir?",
+      "answerOptions": [
+        {
+          "text": "İslâm toplumunu modernleştirmeyi amaçlayan rasyonel, bilimci ve Müslümanları birleştirici küresel bir siyasi proje niteliği taşıması",
+          "isCorrect": true,
+          "rationale": "Ders kitabında İhyacılık/İslâmcılık, entelektüel, rasyonel, bilimci ve birleştirici yönleri ağır basan küresel bir siyasi proje olarak tanımlanırken geleneksel Selefiyye metin odaklı ve muhafazakâr bir çizgi olarak ayrıştırılmaktadır."
+        },
+        {
+          "text": "Sadece hadis merkezli metinciliği esas alıp akılcı ve rasyonel çözümlere mesafeli durması",
+          "isCorrect": false,
+          "rationale": "Bu özellik İhyacılığın değil, metinci ve muhafazakâr karakteri baskın olan geleneksel Selefiyye yaklaşımının belirleyici niteliğidir."
+        },
+        {
+          "text": "Dini anlamada tamamen içe kapanık ve yenilenmeye karşı pasif bir tutum sergilemesi",
+          "isCorrect": false,
+          "rationale": "İhyacılık pasif veya içe kapanık olmayıp Müslüman dünyayı sömürgeden ve taklitten kurtarmayı hedefleyen aktivist ve kalkınmacı bir harekettir."
+        },
+        {
+          "text": "Maddi ve siyasi kalkınma yerine yalnızca tasavvufi ve manevi derinleşmeyi merkeze alması",
+          "isCorrect": false,
+          "rationale": "Tasavvufi ve manevi boyutu merkeze alıp siyasi/maddi alan yerine manevi ihyayı savunan yaklaşım İhyacılık değil, Gelenekselcilik (Traditionalism) ekolüdür."
+        }
+      ],
+      "hint": "İhyacılık hareketi, Müslüman dünyayı batı sömürüsü ve taklitten kurtarmayı hedefleyen akılcı ve aktivist bir siyasi proje olarak öne çıkar.",
+      "type": "multiple_choice"
+    },
+    {
+      "question": "Günümüz İslâm dünyasındaki ana dinî akımlardan İslâm modernizmini, gelenekçi ve ıslahatçı akımlardan ayıran en temel iddiası aşağıdakilerden hangisidir?",
+      "answerOptions": [
+        {
+          "text": "Bozulma ve çöküşün asıl sebebinin Müslümanlar değil, \"bugüne İslâm diye gelen din\" olduğunu ileri sürerek geleneği derin bir sorgulamaya tabi tutması",
+          "isCorrect": true,
+          "rationale": "Gelenekçi ve ıslahatçı akımlar çöküşün sebebini Müslümanların kusurlarında görürken, İslâm modernistleri sorunun bizzat tarihten bugüne aktarılan geleneksel din anlayışı olduğunu savunurlar."
+        },
+        {
+          "text": "İslâm medeniyetindeki gerilemenin tek sebebinin dış güçlerin Müslüman coğrafyası üzerindeki sömürgeci tahribatı olduğunu kabul etmesi",
+          "isCorrect": false,
+          "rationale": "Dış güçlerin tahribatı tezi daha çok gelenekçi ve ıslahatçı yapılarca öne sürülür; modernistlerin odak noktası geleneksel din anlayışının sorgulanmasıdır."
+        },
+        {
+          "text": "Müslümanların gerilemesini durdurmak için teorik tartışmalar yerine tamamen pratik teşkilatlanmaya öncelik vermesi",
+          "isCorrect": false,
+          "rationale": "İslâm modernizminde teşkilatçılık yaygın olmayıp aksine nazari (teorik), akademik ve yazılı boyut ön plandadır."
+        },
+        {
+          "text": "Geleneksel dinî mirası hiçbir eleştiriye tabi tutmadan aynen korumayı tek kurtuluş yolu olarak görmesi",
+          "isCorrect": false,
+          "rationale": "Dini mirası korumaya öncelik veren yaklaşım gelenekçi akımlardır; modernistler dini geleneği cesaretle sorgularlar."
+        }
+      ],
+      "hint": "Modernistler sorunun Müslümanlarda ya da dış güçlerde değil, tarihsel süreçte kurumsallaşan mevcut din anlayışında olduğunu savunurlar.",
+      "type": "multiple_choice"
+    },
+    {
+      "question": "Ders kitabına göre, Islahatçılık (reformculuk) akımının teşkilatçı yapısı ve kadro profili ile ilgili aşağıdakilerden hangisi doğrudur?",
+      "answerOptions": [
+        {
+          "text": "Üst kadrolarında ve liderlik seviyesinde daha çok seküler eğitimden gelen teknokrat, mühendis ve gazetecilerin bulunması",
+          "isCorrect": true,
+          "rationale": "Islahatçı yapılarda liderliğe yükselmede klasik dini tahsil şart görülmez; yönetici kadrolarda seküler eğitimli meslek sahipleri ön plana çıkar."
+        },
+        {
+          "text": "Faaliyetlerinde eylem ve pratik yerine akademik ve teorik tartışmalara ağırlık verilmesi",
+          "isCorrect": false,
+          "rationale": "Islahatçılıkta söz ve teori yerine iş, eylem ve pratik hareket ön plandadır."
+        },
+        {
+          "text": "Gevşek ve hiyerarşisi bulunmayan, kurumsallaşmamış bireysel yapılar şeklinde örgütlenmesi",
+          "isCorrect": false,
+          "rationale": "Ders kitabına göre ıslahatçı yapılar gelenekçi yapılara kıyasla daha sıkı disiplin, katı hiyerarşi ve resmi ilişkilere sahiptir."
+        },
+        {
+          "text": "Batı dünyasından ve modern medeniyetin imkânlarından yararlanmayı tamamen reddetmesi",
+          "isCorrect": false,
+          "rationale": "Islahatçılık Batı eleştirisi yapsa da seçmeci ve faydacı bir mantıkla modern dünyadan yararlanma yoluna gider."
+        }
+      ],
+      "hint": "Islahatçı hareketlerde dini eğitimden ziyade pratik uzmanlığa ve seküler alanlarda yetişmiş kadrolara önem verilir.",
+      "type": "multiple_choice"
+    },
+    {
+      "question": "Kur'ân ayetlerinin indiği dönemin tarihsel şartlarını kavrayarak günümüz şartlarına uygun hükümler türetilmesi gerektiğini savunan \"tarihselci İslâm modernizmi\" ekolünün öncüsü kabul edilen düşünür aşağıdakilerden hangisidir?",
+      "answerOptions": [
+        {
+          "text": "Fazlurrahman",
+          "isCorrect": true,
+          "rationale": "Ders kitabında Pakistanlı düşünür ve ilim adamı Fazlurrahman, tarihselci İslâm modernizminin öncüsü olarak açıkça belirtilmektedir."
+        },
+        {
+          "text": "Seyyid Hüseyin Nasr",
+          "isCorrect": false,
+          "rationale": "Seyyid Hüseyin Nasr tarihselci modernizmin değil, Traditionalism (Gelenekselcilik) ekolünün temsilcisidir."
+        },
+        {
+          "text": "Hasan el-Bennâ",
+          "isCorrect": false,
+          "rationale": "Hasan el-Bennâ İhvân-ı Müslimîn teşkilatının kurucusu olup ıslahatçı/aktivist İslâmcılık temsilcileri arasında yer alır."
+        },
+        {
+          "text": "Rene Guenon",
+          "isCorrect": false,
+          "rationale": "Rene Guenon (Abdülvâhid Yahya), modernizm karşıtı ezelî hikmet anlayışını savunan Gelenekselcilik ekolünün kurucu isimlerindendir."
+        }
+      ],
+      "hint": "Bu Pakistanlı akademisyen ve düşünür, Kur'ân metninin indirildiği tarihsel bağlamın anlaşılmasını metodolojisinin merkezine koymuştur.",
+      "type": "multiple_choice"
+    },
+    {
+      "question": "Bütün dinlerin özünde \"ezelî hikmet\" kavramının bulunduğunu savunan, İslâm'ı bu kadim geleneğin son halkası olarak gören ve bu bağlamı tasavvuf vasıtasıyla kuran çağdaş söylem aşağıdakilerden hangisidir?",
+      "answerOptions": [
+        {
+          "text": "Gelenekselcilik (Traditionalism)",
+          "isCorrect": true,
+          "rationale": "Gelenekselcilik, ezelî hikmet (philosophia perennis) kavramı uyarınca tüm semavi dinlerin ortak bir ilahi geleneğe dayandığını ve İslâm'ın bunun son halkası olduğunu savunur."
+        },
+        {
+          "text": "Tarihselci Modernizm",
+          "isCorrect": false,
+          "rationale": "Tarihselci modernizm metnin indiği dönemin şartlarına giderek rasyonel hüküm türetmeyi amaçlar; ezelî hikmet ve tasavvuf odaklı değildir."
+        },
+        {
+          "text": "Geleneksel Selefiyye",
+          "isCorrect": false,
+          "rationale": "Geleneksel Selefiyye hadis merkezli metinciliği esas alır, tasavvufu ve diğer dinlerle ortak hikmet zeminini kabul etmez."
+        },
+        {
+          "text": "Metinselci Modernizm",
+          "isCorrect": false,
+          "rationale": "Metinselci modernizm doğrudan metnin lafzını günümüze taşımayı hedefler; ezelî hikmet veya tasavvuf temelli bir yaklaşım değildir."
+        }
+      ],
+      "hint": "Bu ekol, kendilerini belirli bir mezhebe hapsetmek yerine 'ezelî hikmet' kavramı etrafında manevi bir birlik arayışındadır.",
+      "type": "multiple_choice"
+    },
+    {
+      "question": "Türkiye'de eserleri ve fikirleriyle Gelenekselcilik (Traditionalism) ekolünün tanınmasını sağlayan İranlı düşünür ve ilim adamı aşağıdakilerden hangisidir?",
+      "answerOptions": [
+        {
+          "text": "Seyyid Hüseyin Nasr",
+          "isCorrect": true,
+          "rationale": "Ders kitabında Gelenekselcilik ekolünün Türkiye'de daha çok İranlı düşünür Seyyid Hüseyin Nasr vasıtasıyla tanındığı ifade edilmektedir."
+        },
+        {
+          "text": "Mevdûdî",
+          "isCorrect": false,
+          "rationale": "Mevdûdî Hint alt kıtasında yetişmiş İslâmcı/ıslahatçı düşünürlerden biridir."
+        },
+        {
+          "text": "Seyyid Kutub",
+          "isCorrect": false,
+          "rationale": "Seyyid Kutub İhvân-ı Müslimîn çizgisinde eserler vermiş Mısırlı bir İslâmcı ideologdur."
+        },
+        {
+          "text": "Fazlurrahman",
+          "isCorrect": false,
+          "rationale": "Fazlurrahman Pakistan kökenli olup tarihselci İslâm modernizminin öncüsüdür."
+        }
+      ],
+      "hint": "Tasavvuf, ezelî hikmet ve modern bilimin eleştirisi üzerine Türkçe'ye çok sayıda eseri çevrilmiş ünlü İranlı akademisyendir.",
+      "type": "multiple_choice"
+    },
+    {
+      "question": "Ders kitabında verilen bilgilere göre, 1925–1950 yılları arasında Türkiye'deki İslâmcı aydınların fikri mesailerinin temel yönelimi aşağıdakilerden hangisidir?",
+      "answerOptions": [
+        {
+          "text": "Mesailerini daha çok İslâm'ın iman, ibadet ve ahlak konularına harcamış, alternatif bir siyaset ideolojisi üretme peşinde olmamışlardır.",
+          "isCorrect": true,
+          "rationale": "Kitaba göre 1925-1950 dönemi İslâmcıları mevcut sistem içinde dini kimliğin korunması ile iman/ahlak konularına odaklanmış, alternatif siyasal ideoloji üretmemişlerdir."
+        },
+        {
+          "text": "Siyasi iktidarı ele geçirmeyi hedefleyen uluslararası ihtilalci örgütlenmeler kurmuşlardır.",
+          "isCorrect": false,
+          "rationale": "Bu dönemde ihtilalci veya alternatif siyasal ideoloji üreten bir çizgi takip edilmemiştir."
+        },
+        {
+          "text": "Geleneksel inanç esaslarını reddederek tamamen Batılı tarzda sekülerizmi savunmuşlardır.",
+          "isCorrect": false,
+          "rationale": "İslâmcı aydınlar sekülerizmi benimsememiş, aksine dini kimliği ve ahlakı koruma çabası içinde olmuşlardır."
+        },
+        {
+          "text": "Metinselci ve tarihselci modernizmin akademik temellerini atmışlardır.",
+          "isCorrect": false,
+          "rationale": "1925-1950 arası dönem modernizm tartışmalarından ziyade temel iman, ibadet ve ahlak konularının işlendiği bir dönemdir."
+        }
+      ],
+      "hint": "Bu dönemdeki aydınlar siyasi ideoloji inşasından ziyade bireysel ve toplumsal dinî identity ve ahlakın korunmasına odaklanmışlardır.",
+      "type": "multiple_choice"
+    },
+    {
+      "question": "Vehhâbîlik hareketi ile ilgili aşağıda verilen bilgilerden hangisi ders kitabındaki ifadelere uygundur?",
+      "answerOptions": [
+        {
+          "text": "Tevhid inancını koruma gerekçesiyle tevessül ve kabir ziyaretini yasaklamakta, bid'at gerekçesiyle mezheplere ve tarikatlara karşı çıkmaktadır.",
+          "isCorrect": true,
+          "rationale": "Vehhâbîlik tevhid anlayışı çerçevesinde kabir ziyareti ve tevessülü yasaklar; bid'at olarak gördüğü tarikat ve mezheplere karşı tutum alır."
+        },
+        {
+          "text": "Tasavvufi oluşumları İslâm'ın manevi özünü temsil eden en temel kurumlar olarak kabul eder.",
+          "isCorrect": false,
+          "rationale": "Vehhâbîlik tarikatları ve tasavvufi uygulamaları bid'at kabul ederek kararlılıkla reddeder."
+        },
+        {
+          "text": "Dinî meselelerde nasslar yerine akılcı ve felsefi metotları merkeze alan modernist bir yapıdadır.",
+          "isCorrect": false,
+          "rationale": "Vehhâbîlik akılcı ya da felsefi metotları değil, katı metinci/hadis merkezli yaklaşımı esas alır."
+        },
+        {
+          "text": "Farklı din ve mezheplerle diyaloğu savunarak emr-i bi'l-marûf ilkesini tamamen terk etmiştir.",
+          "isCorrect": false,
+          "rationale": "Vehhâbîlik emr-i bi'l-marûf prensibini farz görerek uyarıları dikkate almayanlara karşı şiddet/cihat kullanımını onaylar."
+        }
+      ],
+      "hint": "Bu akım, tevhid ilkesini katı biçimde yorumlayarak türbe ziyaretlerini ve aracılık (tevessül) kavramını reddeder.",
+      "type": "multiple_choice"
+    },
+    {
+      "question": "1950 sonrası demokratik gelişmeler ve 1960'lardan itibaren yapılan tercüme faaliyetleri Türkiye'de İslâmcılığın siyasallaşmasını etkilemiştir. Ders kitabına göre bu dönemde eserleri Türkçe'ye çevrilen Hint coğrafyası bilgini aşağıdakilerden hangisidir?",
+      "answerOptions": [
+        {
+          "text": "Mevdûdî",
+          "isCorrect": true,
+          "rationale": "Ders kitabında 1960'lardan itibaren eserleri Türkçe'ye çevrilerek siyasallaşma sürecini etkileyen Hint bölgesi bilginleri arasında Ebû’l-Hasan Nedvî ve Mevdûdî sayılmaktadır."
+        },
+        {
+          "text": "Hasan el-Bennâ",
+          "isCorrect": false,
+          "rationale": "Hasan el-Bennâ Hint bölgesinden değil, Mısır'daki İhvân-ı Müslimîn hareketinin lideridir."
+        },
+        {
+          "text": "Frithjof Schuon",
+          "isCorrect": false,
+          "rationale": "Frithjof Schuon Batılı bir Gelenekselci (Traditionalist) düşünürdür."
+        },
+        {
+          "text": "Rene Guenon",
+          "isCorrect": false,
+          "rationale": "Rene Guenon (Abdülvâhid Yahya) Fransız asıllı Gelenekselcilik kurucusudur."
+        }
+      ],
+      "hint": "Cemaat-i İslâmî'nin kurucusu olan ve Hint alt kıtasında İslâmî devlet ve toplum düşüncesini kuramlaştıran isimdir.",
+      "type": "multiple_choice"
+    },
+    {
+      "question": "Tarihselci modernistlerin, \"metinselci modernizm\" anlayışına yönelttikleri en temel eleştiri aşağıdakilerden hangisidir?",
+      "answerOptions": [
+        {
+          "text": "Kur'ân'ın indiği tarihsel şartları görmezden gelerek doğrudan metne dayalı güncelleştirme yaptıkları için keyfilik ve anlamda tahrif riskini artırmaları",
+          "isCorrect": true,
+          "rationale": "Tarihselciler, metinselcileri Kur'ân'ın nüzul şartlarını göz ardı etmekle ve literal yaklaşımları nedeniyle anlam tahrifine yol açmakla eleştirirler."
+        },
+        {
+          "text": "Tasavvufi tecrübeyi ve ezelî hikmet anlayışını tamamen dışlayıp rasyonalizme kaymaları",
+          "isCorrect": false,
+          "rationale": "Ezelî hikmet ve tasavvuf eleştirisi Gelenekselcilerin konusudur; tarihselci modernistlerin metodolojik eleştirisi değildir."
+        },
+        {
+          "text": "Siyasi eylemliliğe ve katı örgütlenme modellerine aşırı öncelik vermeleri",
+          "isCorrect": false,
+          "rationale": "Modernist akımların genelinde katı örgütlenme zaten yaygın değildir; eleştiri örgütlenme üzerine değil nüzul ortamının göz ardı edilmesinedir."
+        },
+        {
+          "text": "Batı medeniyetini ve bilimi tamamen reddedip Orta Çağ gelenekçiliğine sığınmaları",
+          "isCorrect": false,
+          "rationale": "Metinselci modernistler de modernist kategoridedir, Batı'yı tamamen reddedip Orta Çağ gelenekçiliğine sığınmazlar."
+        }
+      ],
+      "hint": "Tarihselci yaklaşım, ayetlerin indiği dönemin toplumsal ve tarihsel bağlamı bilinmeden yapılan lafzî yorumları yetersiz görür.",
+      "type": "multiple_choice"
+    },
+    {
+      "question": "Gelenekselcilik (Traditionalism) akımının savunduğu \"dinlerin aşkın birliği\" tezi ile ilgili olarak ders kitabında yapılan değerlendirme aşağıdakilerden hangisidir?",
+      "answerOptions": [
+        {
+          "text": "İslâm'ın en son ve tek gerçek din olduğunu söyleyen geleneksel İslâmî düşünceyle bağdaşmamaktadır.",
+          "isCorrect": true,
+          "rationale": "Kitapta açıkça Gelenekselciliğin 'dinlerin aşkın birliği' tezinin, İslâm'ın son ve tek gerçek din olduğunu belirten geleneksel İslâm düşüncesiyle uyuşmadığı vurgulanır."
+        },
+        {
+          "text": "Geleneksel Ehl-i Sünnet kelâm âlimlerinin ittifakla benimsediği temel bir esastır.",
+          "isCorrect": false,
+          "rationale": "Ehl-i Sünnet kelâmı İslâm'ın nihai ve tek hak din olduğunu savunur; dinlerin aşkın birliği tezini benimsemez."
+        },
+        {
+          "text": "Vehhâbîliğin katı tevhid anlayışının zorunlu bir sonucu olarak ortaya çıkmıştır.",
+          "isCorrect": false,
+          "rationale": "Vehhâbîlik diğer dinleri ve bid'atları dışlayan son derece katı bir tutuma sahiptir, dinlerin birliği anlayışıyla çelişir."
+        },
+        {
+          "text": "Islahatçı akımların Batı sömürgeciliğine karşı geliştirdiği ortak siyasi söylemdir.",
+          "isCorrect": false,
+          "rationale": "Bu tez siyasi veya ıslahatçı bir söylem değil, tasavvufi-felsefi nitelikli Gelenekselcilik ekolüne ait bir iddiadır."
+        }
+      ],
+      "hint": "Tüm semavi dinleri aynı ilahi hakikatin eşit halkaları gören bu anlayış, İslâm'ın nesh edici ve son din olma vurgusuyla çelişir.",
+      "type": "multiple_choice"
+    },
+    {
+      "question": "Mustafa Kara'nın tanımına atıfla ders kitabında aktarılan İslâmcılık (İhya ve Islah) hareketinin genel nitelikleri arasında aşağıdakilerden hangisi *yer almaz*?",
+      "answerOptions": [
+        {
+          "text": "Geleneksel dinî birikimi ve mevcut yapıyı hiç sorgulamadan korumayı tek amaç sayan edilgen bir tutum olması",
+          "isCorrect": true,
+          "rationale": "İslâmcılık edilgen ve sorgulamadan korumacı bir yapı değil; taklit, hurafe ve müstebit idarelerden kurtulmayı hedefleyen aktivist ve modernist unsurlar taşıyan bir harekettir."
+        },
+        {
+          "text": "İslâm'ı inanç, ibadet, siyaset, hukuk ve eğitim dâhil bir bütün olarak yeniden hayata hâkim kılma gayesi taşıması",
+          "isCorrect": false,
+          "rationale": "Bu madde İslâmcılığın ders kitabındaki tanımında yer alan temel amaçlarından biridir."
+        },
+        {
+          "text": "Aktivist, modernist ve eklektik yönleri baskın siyasi, fikri ve ilmi arayışları içermesi",
+          "isCorrect": false,
+          "rationale": "Ders kitabında yapılan tanımda hareketin aktivist, modernist ve eklektik yönlerinin baskın olduğu ifade edilmektedir."
+        },
+        {
+          "text": "Müslümanları Batı sömürüsünden, esaretten ve taklitten kurtararak birleştirmeyi ve kalkındırmayı hedeflemesi",
+          "isCorrect": false,
+          "rationale": "Müslümanların Batı sömürüsünden ve taklitten kurtarılması İslâmcılık hareketinin ana hedefleri arasındadır."
+        }
+      ],
+      "hint": "İslâmcılık hareketi durağan ve taklitçi bir muhafazakârlık değil, toplumu yenilemeyi ve kalkındırmayı hedefleyen dinamik bir arayıştır.",
+      "type": "multiple_choice"
+    }
+  ]
+}

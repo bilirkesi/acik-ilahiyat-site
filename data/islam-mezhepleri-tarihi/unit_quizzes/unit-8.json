@@ -1,0 +1,331 @@
+{
+  "unit": 8,
+  "unitTitle": "Alevîlik ve Bektaşîlik",
+  "title": "Alevilik Bektaşilik Testi",
+  "questions": [
+    {
+      "question": "Alevîlik ve Bektaşîliğin tarihsel süreçte farklı adlarla anılmasında etkili olan etkenlerle ilgili olarak, aşağıdakilerden hangisinde mistik yapı/önder ile adlandırma eşleşmesi yanlış verilmiştir?",
+      "answerOptions": [
+        {
+          "text": "Baba İlyas'ın önderliği — Babaîlik",
+          "isCorrect": false,
+          "rationale": "13. yüzyılda Baba İlyas'ın önderliği etrafında gelişen hareket Babaîlik olarak adlandırılmıştır."
+        },
+        {
+          "text": "Hacı Bektaş Veli ile irtibatı — Bektaşîlik",
+          "isCorrect": false,
+          "rationale": "15. yüzyılın ardından Hacı Bektaş Veli geleneği etrafında şekillenen yapı Bektaşîlik adını almıştır."
+        },
+        {
+          "text": "Safevî tarikatı sonrasındaki süreç — Kızılbaşlık",
+          "isCorrect": false,
+          "rationale": "15. yüzyılın son çeyreğinden itibaren Safevî tarikatı etkisiyle bazı ocaklar Kızılbaşlık olarak anılmıştır."
+        },
+        {
+          "text": "Balım Sultan'ın önderliği — Yesevîlik",
+          "isCorrect": true,
+          "rationale": "Ahmet Yesevî geleneği ilk mistik aşamayı ifade eden Yesevîlik ile anılırken; Balım Sultan 15. yüzyıl sonunda Bektaşîlik erkânını düzenleyen kişidir."
+        }
+      ],
+      "hint": "Gelişen ilk mistik yapının adlandırılmasında Orta Asya kökenli silsilenin kurucusu dikkate alınmalıdır.",
+      "type": "multiple_choice"
+    },
+    {
+      "question": "1240 yılında Selçuklu Hükümdarı II. Gıyâseddin Keyhusrev döneminde gerçekleşen Babaî Ayaklanması ile ilgili aşağıdaki bilgilerden hangisi doğrudur?",
+      "answerOptions": [
+        {
+          "text": "İsyan doğrudan Hacı Bektaş Veli önderliğinde Sivas'ta başlatılmıştır.",
+          "isCorrect": false,
+          "rationale": "İsyan Hacı Bektaş Veli tarafından değil, Baba İlyas ve halifesi Baba İshak tarafından planlanıp yürütülmüştür."
+        },
+        {
+          "text": "İsyanın fikri önderi Amasya'daki Baba İlyâs-ı Horasânî olup sahadaki liderliğini halifesi Baba İshak yürütmüştür.",
+          "isCorrect": true,
+          "rationale": "Baba İlyas Amasya'daki dergâhında düşünsel hazırlığı yapmış, halifesi Baba İshak ise Kefersud bölgesinde isyanı fiilen başlatmıştır."
+        },
+        {
+          "text": "Ayaklanma Selçuklu ordusunun kesin yenilgisiyle sonuçlanmış ve Babaîler bağımsız bir devlet kurmuştur.",
+          "isCorrect": false,
+          "rationale": "İsyan hedefine ulaşamamış, Baba İlyas idam edilmiş ve Türkmenlerin çoğu Malya ovasında kılıçtan geçirilmiştir."
+        },
+        {
+          "text": "İsyan sonrasında kaçan Türkmenler dağılmış ve Babaîlik hareketi tamamen ortadan kalkmıştır.",
+          "isCorrect": false,
+          "rationale": "İsyan bastırılsa da kaçan Türkmenler dayanışma içine girerek Babaîlik hareketini sürdürmüşlerdir."
+        }
+      ],
+      "hint": "İsyanın planlayıcısı olan Amasya'daki şeyh ile sahadaki eylemi başlatan halifeyi ayırt etmeye odaklanın.",
+      "type": "multiple_choice"
+    },
+    {
+      "question": "Osmanlı Beyliği'nin kuruluş döneminde pratik destek sağlayan ve Babaî şeyhlerinin devamı sayılan Abdalân-ı Rum temsilcilerinden hangisi Bursa'nın fethine katılmasıyla öne çıkmaktadır?",
+      "answerOptions": [
+        {
+          "text": "Geyikli Baba",
+          "isCorrect": true,
+          "rationale": "Ders kitabında Bursa'nın fethine katılan ve Baba İlyas geleneğini temsil eden Abdalân-ı Rum önderi olarak Geyikli Baba zikredilmektedir."
+        },
+        {
+          "text": "Balım Sultan",
+          "isCorrect": false,
+          "rationale": "Balım Sultan 15. yüzyılın sonlarında Bektaşîlik teşkilatını ve erkânını yeniden düzenleyen figuresdir."
+        },
+        {
+          "text": "Sersem Ali Paşa",
+          "isCorrect": false,
+          "rationale": "Sersem Ali Paşa 1551 yılında Hacıbektaş Dergâhında posta oturan halifedir."
+        },
+        {
+          "text": "Baba İshak",
+          "isCorrect": false,
+          "rationale": "Baba İshak 1240 Selçuklu dönemindeki Babaî ayaklanmasının saha lideridir."
+        }
+      ],
+      "hint": "Osmanlı'nın erken dönem fetih hareketlerinde geyik sırtında savaştığı rivayet edilen sufi simayı hatırlayın.",
+      "type": "multiple_choice"
+    },
+    {
+      "question": "Bektaşîlik tarihinde 15. yüzyılın sonlarında tarikatın başına geçerek adâb ve erkânı yeniden düzenleyen, Kızılbaşlık ile Bektaşîlik arasındaki farkların belirginleşmesini sağlayan tarihsel şahsiyet aşağıdakilerden hangisidir?",
+      "answerOptions": [
+        {
+          "text": "Baba İlyâs-ı Horasânî",
+          "isCorrect": false,
+          "rationale": "Baba İlyas 13. yüzyılda Babaîlik hareketine yön veren isimdir."
+        },
+        {
+          "text": "Balım Sultan",
+          "isCorrect": true,
+          "rationale": "Balım Sultan 15. yüzyıl sonlarında Bektaşîliğin başına geçerek adâb-erkânı sistemleştirmiş ve tarikatın kurumsallaşmasını sağlamıştır."
+        },
+        {
+          "text": "Sersem Ali Paşa",
+          "isCorrect": false,
+          "rationale": "Sersem Ali Paşa, Kalender Çelebi ayaklanması sonrası boş kalan dergâha 1551'de postnişîn olmuştur."
+        },
+        {
+          "text": "Abdal Musa",
+          "isCorrect": false,
+          "rationale": "Abdal Musa 14. yüzyılda Hacı Bektaş geleneğini vurgulayan Rum Abdalları arasında yer alır."
+        }
+      ],
+      "hint": "Bektaşîliğin ikinci kurucusu (pîr-i sânî) kabul edilen ve erkânı kurumsallaştıran kişiyi düşünün.",
+      "type": "multiple_choice"
+    },
+    {
+      "question": "Erdebil merkezli Kızılbaş ocaklarında erkânın ve yola dair nizamnamenin kayıtlı olduğu, 16. yüzyılda son şeklini alan temel kaynak eser aşağıdakilerden hangisidir?",
+      "answerOptions": [
+        {
+          "text": "Makâlât",
+          "isCorrect": false,
+          "rationale": "Makâlât, Hacı Bektaş Veli'ye ait olup Dört Kapı Kırk Makam esaslarını anlatır."
+        },
+        {
+          "text": "Vilâyetnâme",
+          "isCorrect": false,
+          "rationale": "Vilâyetnâmeler, Alevî-Bektaşî ulularının hayatlarını ve kerametlerini anlatan biyografik menkıbelerdir."
+        },
+        {
+          "text": "Buyruk",
+          "isCorrect": true,
+          "rationale": "Buyruk, Kızılbaş Alevîliğinde temel erkân kitabı olup yolun tüm nizamnamesini içeren ana eserdir."
+        },
+        {
+          "text": "Erkânnâme",
+          "isCorrect": false,
+          "rationale": "Erkânnâmeler genel olarak Babalar tarafından Bektaşîlikteki uygulamaları açıklamak için yazılan metinlerdir."
+        }
+      ],
+      "hint": "Erdebil dergâhı geleneğini ve dedelerin yol nizamını içeren temel el kitabının adını hatırlayın.",
+      "type": "multiple_choice"
+    },
+    {
+      "question": "Alevîlik ve Bektaşîlik'te yıllık gelirin beşte birinin 'hakkullah' veya 'lokma' adıyla toplanarak taksim edildiği üç temel kısımdan hangisi darda kalan muhiplere dağıtılır?",
+      "answerOptions": [
+        {
+          "text": "Kara kazan hakkı",
+          "isCorrect": false,
+          "rationale": "Kara kazan hakkı doğrudan dergâhın genel giderleri için harcanmaktadır."
+        },
+        {
+          "text": "Mürşit hakkı",
+          "isCorrect": false,
+          "rationale": "Mürşit hakkı pirlere ve ocak liderlerine verilen kısımdır."
+        },
+        {
+          "text": "Çerağ hakkı",
+          "isCorrect": true,
+          "rationale": "Hakkullah taksiminde çerağ hakkı darda kalan muhiplere ve ihtiyaç sahiplerine dağıtılmak üzere ayrılır."
+        },
+        {
+          "text": "Niyaz hakkı",
+          "isCorrect": false,
+          "rationale": "Niyaz hakkı şeklinde ayrılan bir mali taksimat kategorisi bulunmamaktadır."
+        }
+      ],
+      "hint": "Aydınlanma ve yardım anlamı taşıyan, muhtaçların karanlığını gidermeyi simgeleyen pay kategorisini düşünün.",
+      "type": "multiple_choice"
+    },
+    {
+      "question": "Alevîlik ve Bektaşîlik'teki 'Dört Kapı Kırk Makam' öğretisinde yapılan alegorik benzetmelerde 'gavvâs (dalgıç)' ifadesi aşağıdaki kapılardan hangisine karşılık gelmektedir?",
+      "answerOptions": [
+        {
+          "text": "Şeriat",
+          "isCorrect": false,
+          "rationale": "Şeriat kapısı benzetmede 'gemi'ye denk gelmektedir."
+        },
+        {
+          "text": "Tarikat",
+          "isCorrect": false,
+          "rationale": "Tarikat kapısı benzetmede 'deniz'e denk gelmektedir."
+        },
+        {
+          "text": "Marifet",
+          "isCorrect": true,
+          "rationale": "Ders kitabındaki benzetmeye göre şeriat gemi, tarikat deniz, marifet gavvâs (dalgıç) ve hakikat ise incidir."
+        },
+        {
+          "text": "Hakikat",
+          "isCorrect": false,
+          "rationale": "Hakikat kapısı benzetmede derinlerden çıkarılan 'inci'ye denk gelmektedir."
+        }
+      ],
+      "hint": "Denize dalarak kıymetli mücevheri aramaya koyulan marifet sahibinin işlevini göz önüne getirin.",
+      "type": "multiple_choice"
+    },
+    {
+      "question": "Cem ritüelinin temeli sayılan 'Kırklar Meclisi' anlatısına göre, Hz. Peygamber'in getirdiği üzüm tanesini ezip şerbet yapabilmesi için cennetten nurdan tabağı getiren melek aşağıdakilerden hangisidir?",
+      "answerOptions": [
+        {
+          "text": "Cebrail",
+          "isCorrect": true,
+          "rationale": "Söylenceye göre Hz. Peygamber üzümü nasıl paylaştıracağını düşünürken Cebrail cennetten bir tabak getirerek 'şerbet eyle' demiştir."
+        },
+        {
+          "text": "Mikail",
+          "isCorrect": false,
+          "rationale": "Anlatıda tabak getirip yol gösteren melek Mikail değildir."
+        },
+        {
+          "text": "İsrafil",
+          "isCorrect": false,
+          "rationale": "İsrafil meclis anlatısında bu işle görevli olarak yer almaz."
+        },
+        {
+          "text": "Azrail",
+          "isCorrect": false,
+          "rationale": "Azrail meclis olayında üzümün şerbet yapılması sürecinde yer alan melek değildir."
+        }
+      ],
+      "hint": "Hz. Peygamber'e vahy getiren ve zor anlarında rehberlik eden baş meleği düşünün.",
+      "type": "multiple_choice"
+    },
+    {
+      "question": "Evli iki çiftin birbiriyle yol kardeşliği kurması esasına dayanan ve Hz. Peygamber'in hicret sonrası Muhacir ile Ensar arasında gerçekleştirdiği kardeşlik uygulamasına dayandırılan erkân aşağıdakilerden hangisidir?",
+      "answerOptions": [
+        {
+          "text": "Görgü Erkânı",
+          "isCorrect": false,
+          "rationale": "Görgü erkânı yılda bir kez yapılan toplumsal sorgulanma ve aklanma meclisidir."
+        },
+        {
+          "text": "Musahiplik Erkânı",
+          "isCorrect": true,
+          "rationale": "Musahiplik erkânı evli iki çiftin yol kardeşliği kurması amacı güden ve Mekke-Medine muâhâtına dayandırılan temel erkândır."
+        },
+        {
+          "text": "Düşkünlük Erkânı",
+          "isCorrect": false,
+          "rationale": "Düşkünlük erkânı ceza alan üyenin topluma yeniden kazandırılması aşamasıdır."
+        },
+        {
+          "text": "Muharrem Erkânı",
+          "isCorrect": false,
+          "rationale": "Muharrem erkânı Kerbelâ şehitlerinin anıldığı ve yas tutulduğu erkândır."
+        }
+      ],
+      "hint": "Alevîlikte 'yol kardeşliği' anlamına gelen kavramı hatırlayın.",
+      "type": "multiple_choice"
+    },
+    {
+      "question": "Yola giren canların yılda bir kez pîrin önderliğinde ve toplum huzurunda geçmiş yılın hesabını verip aklanması amacıyla gerçekleştirilen erkân aşağıdakilerden hangisidir?",
+      "answerOptions": [
+        {
+          "text": "İkrar Erkânı",
+          "isCorrect": false,
+          "rationale": "İkrar erkânı yola ilk giriş aşamasında nasip almak için düzenlenir."
+        },
+        {
+          "text": "Görgü Erkânı",
+          "isCorrect": true,
+          "rationale": "Görgü erkânı yılda bir kez 'dâr'a durularak' kul hakkından ve günahlardan arınmak/aklanmak üzere yapılan sorgulama erkânıdır."
+        },
+        {
+          "text": "Muharrem Erkânı",
+          "isCorrect": false,
+          "rationale": "Muharrem erkânı Kerbelâ matemi vesilesiyle icra edilir."
+        },
+        {
+          "text": "Düşkünlük Erkânı",
+          "isCorrect": false,
+          "rationale": "Düşkünlük erkânı suç işleyip düşkün ilan edilen kişinin ceza ve ıslah sürecidir."
+        }
+      ],
+      "hint": "'Ölmeden önce hesaba çekilmek' ilkesinin uygulandığı ve dâr'a durulduğu yıllık denetim toplantısını hatırlayın.",
+      "type": "multiple_choice"
+    },
+    {
+      "question": "Alevî-Bektaşî geleneğinde bir yol mensubunun işlediği suç sebebiyle toplumdan tecrit edilmesi, cezasını çekip pişmanlık duyması üzerine yeniden topluma kazandırılması amacıyla uygulanan erkân aşağıdakilerden hangisidir?",
+      "answerOptions": [
+        {
+          "text": "Düşkünlük erkânı",
+          "isCorrect": true,
+          "rationale": "Düşkünlük erkânı, yol kurallarını ihlal eden suçlunun cezasını çekmesi ve pişmanlık duyması halinde yeniden topluma döndürülmesi amacıyla uygulanır."
+        },
+        {
+          "text": "Musahiplik erkânı",
+          "isCorrect": false,
+          "rationale": "Musahiplik erkânı yol kardeşliği tesis etmek için icra edilir."
+        },
+        {
+          "text": "İkrar erkânı",
+          "isCorrect": false,
+          "rationale": "İkrar erkânı yola kabul edilme sözünün verildiği aşamadır."
+        },
+        {
+          "text": "Cenaze erkânı",
+          "isCorrect": false,
+          "rationale": "Cenaze erkânı vefat eden bir canın Hakk'a uğurlanması merasimidir."
+        }
+      ],
+      "hint": "Yol kuralını bozan kimseye verilen toplumsal ceza ve rehabilitasyon mekanizmasını adlandıran terimi düşünün.",
+      "type": "multiple_choice"
+    },
+    {
+      "question": "Alevîlik ve Bektaşîliğin yapısı ve niteliğine ilişkin aşağıdaki değerlendirmelerden hangisi ders kitabında ifade edilen temel karakterle doğrudan örtüşmektedir?",
+      "answerOptions": [
+        {
+          "text": "Fıkhi ve itikadi tartışmalar sonucunda kurulmuş sistematik bir kelam mezhebidir.",
+          "isCorrect": false,
+          "rationale": "Metin, Alevîlik ve Bektaşîliğin fıkhî veya itikadî tartışmalara bağlı bir mezhep olarak doğmadığını açıkça belirtir."
+        },
+        {
+          "text": "İtikadî veya fıkhî ihtilaflara bağlı olarak ortaya çıkmadığı için işlenip geliştirilmiş teolojik yahut fıkhî metodolojisi yoktur.",
+          "isCorrect": true,
+          "rationale": "Ders kitabında Alevîlik ve Bektaşîliğin itikadî/fıkhî tartışmalar sonucunda çıkmadığı, dolayısıyla işlenmiş teolojik veya fıkhî bir metodolojisinin bulunmadığı vurgulanır."
+        },
+        {
+          "text": "Yalnızca yazılı hukuki metinlere dayalı ve teorik yönü baskın bir akademik akımdır.",
+          "isCorrect": false,
+          "rationale": "Alevîlik-Bektaşîlik temelde sözel kültüre dayalı, tasavvufî ve pratik ritüeller içeren bir yapıdır."
+        },
+        {
+          "text": "Diğer İslam mezheplerinin fıkıh usulünü birebir uygulayan bir hukuk okuludur.",
+          "isCorrect": false,
+          "rationale": "Kendisine özgü bir fıkıh usulü ve metodolojik hukuk sistemi geliştirmemiştir."
+        }
+      ],
+      "hint": "Bu yapının fıkhî bir tartışmayla ortaya çıkmamış olmasının teolojik doktrin oluşturma üzerindeki etkisini düşünün.",
+      "type": "multiple_choice"
+    }
+  ]
+}

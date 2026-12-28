@@ -1,0 +1,331 @@
+{
+  "unit": 7,
+  "unitTitle": "Nusayrîlik, Dürzîlik ve Yezidîlik",
+  "title": "Batıni Mezhepler Testi",
+  "questions": [
+    {
+      "question": "Nusayrîlik fırkasının 9. yüzyılda kurucusu kabul edilen, Ali en-Nakî döneminde onun ilahlığını iddia eden ve Hasan Askerî'nin vefatından sonra kendisinin onun bâbı ve sefiri olduğunu ileri süren şahıs kimdir?",
+      "answerOptions": [
+        {
+          "text": "Ebû Şuayb Muhammed b. Nusayr en-Nemirî",
+          "isCorrect": true,
+          "rationale": "Nusayrîlik fırkası 9. yüzyılda Muhammed b. Nusayr en-Nemirî tarafından kurulmuş ve fırkaya adını veren temel şahsiyet olmuştur."
+        },
+        {
+          "text": "Hamza b. Ali",
+          "isCorrect": false,
+          "rationale": "Hamza b. Ali, Nusayrîlik fırkasının değil, Dürzîlik hareketinin kurucusu ve veziridir."
+        },
+        {
+          "text": "Anuş Tekin ed-Derezî",
+          "isCorrect": false,
+          "rationale": "Anuş Tekin ed-Derezî, Dürzîlik adının kaynağı olan ancak sonradan mürted kabul edilen bir dâidir."
+        },
+        {
+          "text": "Şeyh Adî b. Müsafir",
+          "isCorrect": false,
+          "rationale": "Şeyh Adî b. Müsafir, Yezidîlik tarihinin merkezinde yer alan tasavvufî şahsiyettir."
+        }
+      ],
+      "hint": "Nusayrîlik mezhebine adını veren ilk temsilciyi hatırlayınız.",
+      "type": "multiple_choice"
+    },
+    {
+      "question": "Nusayrîlik’teki ulûhiyet anlayışına göre Tanrı, tarih boyunca insan idrakine yaklaşmak için yedisi devir olmak üzere beşerî (nâsûtî) kalıba girmiştir. Bu anlayışa göre yedinci ve son tecelli hangi dönemde kimin şahsında gerçekleşmiştir?",
+      "answerOptions": [
+        {
+          "text": "Hz. Muhammed döneminde Hz. Ali'de",
+          "isCorrect": true,
+          "rationale": "Nusayrî ulûhiyet inancında yedi devrin sonuncusu Hz. Muhammed dönemidir ve Tanrı bu dönemde Hz. Ali şahsında tecelli etmiştir."
+        },
+        {
+          "text": "İsa döneminde Bâtıra (Petrus)'da",
+          "isCorrect": false,
+          "rationale": "İsa dönemi ve Bâtıra tecellisi yedinci değil, altı tecelliden önceki dönemlerden biridir."
+        },
+        {
+          "text": "Musa döneminde Yûşa'da",
+          "isCorrect": false,
+          "rationale": "Musa dönemi ve Yûşa tecellisi yedinci ve son devir değil, önceki tarihsel devirlerden biridir."
+        },
+        {
+          "text": "Süleyman döneminde Âsef'te",
+          "isCorrect": false,
+          "rationale": "Süleyman dönemi Âsef tecellisi, son tecelli olan Hz. Ali tecellisinden önceki devirler arasında yer alır."
+        }
+      ],
+      "hint": "Fırkanın temel karakteristiği olan Hz. Ali'ye atfedilen konumu düşününüz.",
+      "type": "multiple_choice"
+    },
+    {
+      "question": "Nusayrîlik’te \"bâtınî namaz\" veya \"namaz\" olarak adlandırılan ibadetin yerine getirilmesinde uyulması gereken özel şartlardan biri aşağıdakilerden hangisidir?",
+      "answerOptions": [
+        {
+          "text": "Abbasi rengi kabul edildiği için siyah takke giymemek",
+          "isCorrect": true,
+          "rationale": "Nusayrî namazının temel şartları arasında beş seçkini bilmek, dua esnasında konuşmamak/gülmemek, gizliliğe riayet etmek ve Abbasi rengi olduğu için siyah takke giymemek yer alır."
+        },
+        {
+          "text": "Namazı mutlaka camide cemaatle ve yüksek sesle eda etmek",
+          "isCorrect": false,
+          "rationale": "Nusayrîlik'te namaz Ali'ye açılan bir niyaz kabul edildiği için özel bir mekâna veya camiye ihtiyaç duyulmaz."
+        },
+        {
+          "text": "Günde beş vakit Kâbe yönüne dönerek kılmak",
+          "isCorrect": false,
+          "rationale": "Bâtınî namaz anlayışında herhangi bir tarafa yönelme veya özel duruş şartı bulunmamaktadır."
+        },
+        {
+          "text": "Sadece Ramazan ayına mahsus kılınan bir ibadet saymak",
+          "isCorrect": false,
+          "rationale": "Namaz Nusayrîlik'te ferdi veya kolektif kılınan temel ibadet olup sadece Ramazan ayıyla sınırlı değildir."
+        }
+      ],
+      "hint": "Tarihsel siyasi sembollerin ibadet kıyafetine yansıyan yasaklarını düşününüz.",
+      "type": "multiple_choice"
+    },
+    {
+      "question": "Dürzîlik hareketi Fatımî halifelerinden Hâkim-Biemrillah döneminde kurucusu Hamza b. Ali önderliğinde teşekkül etmiştir. Buna rağmen fırkanın yaygın olarak \"Dürzîlik\" adıyla anılmasına sebep olan şahıs kimdir?",
+      "answerOptions": [
+        {
+          "text": "Anuş Tekin (Neştekin) ed-Derezî",
+          "isCorrect": true,
+          "rationale": "Önceleri Hamza b. Ali'nin yakını ve dâisi iken sonradan mürted kabul edilen Anuş Tekin ed-Derezî'nin yoğun propagandaları sebebiyle fırka Dürzîlik olarak adlandırılmıştır."
+        },
+        {
+          "text": "Muhammed b. Nusayr en-Nemirî",
+          "isCorrect": false,
+          "rationale": "Muhammed b. Nusayr, Nusayrîlik mezhebinin kurucusudur."
+        },
+        {
+          "text": "Şeyh Adî b. Müsafir",
+          "isCorrect": false,
+          "rationale": "Şeyh Adî b. Müsafir, Yezidîlik geleneği ve Lâleş zaviyesi ile ilişkilendirilen isimdir."
+        },
+        {
+          "text": "Hasan b. Adî",
+          "isCorrect": false,
+          "rationale": "Hasan b. Adî, Şeyh Adî'nin soyundan gelen ve Yezidîliğin farklılaşma sürecinde rol oynayan şahsiyettir."
+        }
+      ],
+      "hint": "Sonradan Dürzîler tarafından mürted sayılan dâinin adına odaklanınız.",
+      "type": "multiple_choice"
+    },
+    {
+      "question": "Dürzîler, tevhidi tam anlamıyla gerçekleştirdiklerine inanmaları sebebiyle kendilerini öncelikli olarak hangi isimle adlandırmışlardır?",
+      "answerOptions": [
+        {
+          "text": "Muvahhidûn (Ehlü’t-tevhîd)",
+          "isCorrect": true,
+          "rationale": "Dürzîler \"Dürzî\" ismini zamanla kabullenseler de tevhidi tam gerçekleştirdikleri düşüncesiyle kendilerini Muvahhidûn veya Ehlü't-tevhîd olarak anmışlardır."
+        },
+        {
+          "text": "Adeviyye",
+          "isCorrect": false,
+          "rationale": "Adeviyye, Şeyh Adî b. Müsafir'in kurduğu Ehl-i Sünnet çizgısindeki tarikatın adıdır."
+        },
+        {
+          "text": "Nemiriyye",
+          "isCorrect": false,
+          "rationale": "Nemiriyye, Nusayrîliğin kurucusu İbn Nusayr en-Nemirî'ye nispetle kullanılan isimlerden biridir."
+        },
+        {
+          "text": "Ezdîler",
+          "isCorrect": false,
+          "rationale": "Ezdîler veya Ezidîler, Yezidî toplumunun kendileri için kullandıkları isimdir."
+        }
+      ],
+      "hint": "Kelime anlamı \"Allah'ın birliğini benimseyenler\" olan terimi arayınız.",
+      "type": "multiple_choice"
+    },
+    {
+      "question": "Dürzîlik inanç sisteminde Hâkim-Biemrillah’ın ilahlığından sonra en önemli konumda bulunan, eşyanın ilk illeti \"emr\" makamında görülen ve \"küllî akıl\" olarak adlandırılan şahsiyet kimdir?",
+      "answerOptions": [
+        {
+          "text": "Hamza b. Ali",
+          "isCorrect": true,
+          "rationale": "Dürzîlikte Hamza b. Ali, Hâkim'den sonra gelen \"emr\" makamındadır ve \"küllî akıl, imâmü'z-zaman, illetü'l-ilel\" gibi unvanlara sahiptir."
+        },
+        {
+          "text": "Anuş Tekin ed-Derezî",
+          "isCorrect": false,
+          "rationale": "Anuş Tekin ed-Derezî fırkada sapkın kabul edilen bir dâidir, küllî akıl makamında değildir."
+        },
+        {
+          "text": "Selman-ı Fârisî",
+          "isCorrect": false,
+          "rationale": "Selman-ı Fârisî Dürzî inancına göre Hamza b. Ali'nin Hz. Muhammed devrindeki zuhurudur, asıl emr makamındaki şahıs Hamza'dır."
+        },
+        {
+          "text": "Bâtıra",
+          "isCorrect": false,
+          "rationale": "Bâtıra (Petrus) İsa devrindeki zuhur olarak inanılır, sistemin doğrudan ikinci kurucu ilk illeti değildir."
+        }
+      ],
+      "hint": "Dürzîliğin temel doktrinini sistemleştiren kurucu veziri hatırlayınız.",
+      "type": "multiple_choice"
+    },
+    {
+      "question": "Dürzîlik'te ruhların beden değiştirmesi inancını ifade etmek için \"tenasüh\" kavramı yerine özellikle \"takammus\" kelimesinin tercih edilmesinin temel sebebi aşağıdakilerden hangisidir?",
+      "answerOptions": [
+        {
+          "text": "İnsan ruhunun hayvan ve bitkilere geçmeyip yalnızca başka bir insan bedenine girdiğine inanılması",
+          "isCorrect": true,
+          "rationale": "Dürzîler insan ruhunun bitki ve hayvanlara geçmesini reddederler; ruhun gömlek değiştirir gibi yalnızca insandan insana geçtiğine inandıkları için takammus terimini kullanırlar."
+        },
+        {
+          "text": "Ölen ruhların doğrudan cennete gidip bir daha yeryüzüne dönmediğinin savunulması",
+          "isCorrect": false,
+          "rationale": "Dürzîlik'te takammus âlemin sonuna kadar ruhların dünyada beden değiştirmesini ifade eder."
+        },
+        {
+          "text": "Ruhların beden değiştirmesinin sadece din adamlarına özgü bir ayrıcalık kabul edilmesi",
+          "isCorrect": false,
+          "rationale": "Takammus tüm insanların ruhları için geçerli genel bir süreçtir."
+        },
+        {
+          "text": "Beden değiştiren ruhun her defasında cinsiyet değiştirmek zorunda olması",
+          "isCorrect": false,
+          "rationale": "Dürzîlik'te takammus sürecinde erkeklik ve kadınlık aynen devam etmektedir."
+        }
+      ],
+      "hint": "Kelime anlamı \"gömlek giyme/değiştirme\" olan ve sadece insani bedenlerle sınırlı tutulan kavramı düşününüz.",
+      "type": "multiple_choice"
+    },
+    {
+      "question": "Dürzî toplumu içinde geçerli olan evlilik ve aile hukuku ilkeleri değerlendirildiğinde, aşağıdakilerden hangisi Dürzî inanç ve uygulamalarına aykırı bir durum oluşturur?",
+      "answerOptions": [
+        {
+          "text": "Bir erkeğin aynı anda birden fazla kadınla evlenmesi (poligami)",
+          "isCorrect": true,
+          "rationale": "Dürzîlik'te birden fazla kadınla evlenmek kesinlikle yasaklanmış olup böyle bir nikâh batıldır."
+        },
+        {
+          "text": "Dürzî toplum dışından biriyle evlenmenin yasak olması",
+          "isCorrect": false,
+          "rationale": "Dürzîlik'te toplum dışı evlilik kesin kurallarla yasaklanmıştır."
+        },
+        {
+          "text": "Mut'a nikâhının ve cariye edinmenin yasaklanmış olması",
+          "isCorrect": false,
+          "rationale": "Dürzî hukukunda mut'a nikâhı ve cariye edinmek yasaklar arasında yer alır."
+        },
+        {
+          "text": "Kadının da şartlar dâhilinde boşanma hakkının bulunması",
+          "isCorrect": false,
+          "rationale": "Dürzî hukuk anlayışında kadına da boşanma hakkı tanınmıştır."
+        }
+      ],
+      "hint": "Dürzîlik'te evlilik konusundaki tek eşlilik zorunluluğunu göz önüne alınız.",
+      "type": "multiple_choice"
+    },
+    {
+      "question": "Yezidîlik isminin menşei hakkında araştırmacıların ileri sürdüğü en güçlü görüşe göre \"Yezidî\" kelimesinin kökeni aşağıdakilerden hangisine dayanmaktadır?",
+      "answerOptions": [
+        {
+          "text": "Farsça melek anlamındaki \"İzed\" veya tanrı anlamındaki \"Yezdan\" sözcüğüne",
+          "isCorrect": true,
+          "rationale": "Güçlü görüşe göre kelime Yezid b. Muaviye veya Yezd şehriyle ilgili olmayıp Farsça melek (İzed) veya tanrı (Yezdan) sözcüğünden (Ezidî/İzidî) türemiştir."
+        },
+        {
+          "text": "Haricîlerin İbâdiyye kolundan ayrılan Yezid b. Ebî Uneyse'nin adına",
+          "isCorrect": false,
+          "rationale": "İbâdiyye kolundan ayrılan Yezid b. Ebî Uneyse tezi zayıf kabul edilen alternatif görüşlerden biridir."
+        },
+        {
+          "text": "Emevî halifesi Yezid b. Muaviye'nin bizzat kendisine",
+          "isCorrect": false,
+          "rationale": "Yezid b. Muaviye'ye nispet görüşü en güçlü filolojik görüş değildir."
+        },
+        {
+          "text": "İran'daki Yezd şehrinden göç eden kabilelerin isimlerine",
+          "isCorrect": false,
+          "rationale": "Yezd şehri nispeti de fonetik ve etimolojik açıdan en güçlü kabul edilen görüş değildir."
+        }
+      ],
+      "hint": "Kelimenin Ezdî/Ezidî biçimleriyle tanrı veya melek anlamına gelen Farsça kökenini arayınız.",
+      "type": "multiple_choice"
+    },
+    {
+      "question": "Yezidîlik mezkûr biçimine bürünmeden önce, fırkanın merkezinde yer alan ve Musul'un dağlık bölgesi Lâleş'te zaviye kuran Şeyh Adî b. Müsafir'in kendi eserlerinde (örneğin İtikâdu Ehli’s-Sünne ve’l-Cemâa) savunduğu temel dinî çizgi nedir?",
+      "answerOptions": [
+        {
+          "text": "Ehl-i Sünnet inancı",
+          "isCorrect": true,
+          "rationale": "Şeyh Adî'nin kendi kaleme aldığı eserlerinde açıkça Ehl-i Sünnet inancını benimsediği, imanda artma-eksilme olmadığını ve kurtuluşun Ehl-i Sünnet yolu olduğunu savunduğu bilinmektedir."
+        },
+        {
+          "text": "Bâtınî-İsmailî doktrini",
+          "isCorrect": false,
+          "rationale": "Şeyh Adî'nin eserlerindeki çizgi Bâtınîlik ile uyuşmaz, Ehl-i Sünnet çizgisindedir."
+        },
+        {
+          "text": "Ğâlî-Şiî imâmet nazariyesi",
+          "isCorrect": false,
+          "rationale": "Şeyh Adî eserlerinde Şîa ve diğer fırkaları mücadele edilmesi gereken gruplar olarak nitelendirmiştir."
+        },
+        {
+          "text": "Zerdüştî düalist ilah anlayışı",
+          "isCorrect": false,
+          "rationale": "Şeyh Adî tamamen İslami tasavvufi ve Sünni ilkeleri savunmuştur."
+        }
+      ],
+      "hint": "Şeyh Adî'nin bizzat yazdığı akaid kitabının ismindeki vurguyu düşününüz.",
+      "type": "multiple_choice"
+    },
+    {
+      "question": "Yezidîlik inancında en önemli sembol kabul edilen, kelime-i şehadetlerinde \"Emin Cebrâil\" olarak adlandırılan ve horoz şeklinde tersim (tasvir) edilen varlık aşağıdakilerden hangisidir?",
+      "answerOptions": [
+        {
+          "text": "Melek Tavus",
+          "isCorrect": true,
+          "rationale": "Melek Tavus Yezidîliğin temel figürü olup horoz şeklinde simgelenir ve inançlarında Emin Cebrâil olarak nitelendirilir."
+        },
+        {
+          "text": "Sultan Yezid",
+          "isCorrect": false,
+          "rationale": "Sultan Yezid inançta dünyanın nuru kabul edilen bir diğer figürdür ancak horozla simgelenen Melek Tavus değildir."
+        },
+        {
+          "text": "Şeyh Adî",
+          "isCorrect": false,
+          "rationale": "Şeyh Adî Yezidîler için mürşid ve melektir ancak horoz biçimindeki Melek Tavus sembolü farklıdır."
+        },
+        {
+          "text": "Şeyh Hasan",
+          "isCorrect": false,
+          "rationale": "Şeyh Hasan fırkanın dönüşüm evresindeki tarihsel lideridir."
+        }
+      ],
+      "hint": "Yezidîlik denilince akla gelen en kuşatıcı horoz biçimli melek figürünü arayınız.",
+      "type": "multiple_choice"
+    },
+    {
+      "question": "Yezidî toplumunun dinî hiyerarşisinde yer alan ruhanî sınıflardan biri olan; vaaz, nasihat ve telkinlerin yanında aileler arasındaki anlaşmazlıkları çözmekle yükümlü olan kesim aşağıdakilerden hangisidir?",
+      "answerOptions": [
+        {
+          "text": "Fakirler",
+          "isCorrect": true,
+          "rationale": "Yezidî ruhanî hiyerarşisinde Fakirlerin görevi vaaz, nasihat ve telkinde bulunmak, aile içi anlaşmazlıkları çözmektir."
+        },
+        {
+          "text": "Mîrler veya Emirler",
+          "isCorrect": false,
+          "rationale": "Mîrler dini ve dünyevi gücü elinde tutan en yüksek sınıftır."
+        },
+        {
+          "text": "Kavallar (Kavaçlar)",
+          "isCorrect": false,
+          "rationale": "Kavalların görevi emir ve şeyhlere hizmet etmek, bayramlarda ilahi söylemektir."
+        },
+        {
+          "text": "Köçekler",
+          "isCorrect": false,
+          "rationale": "Köçekler Kavallara yardımcı olan ve ilahilere uygun oynayıp toplumu eğlendiren kimselerdir."
+        }
+      ],
+      "hint": "Toplumda vaaz verme ve arabuluculuk yapma görevi üstlenen ruhanî gurubu hatırlayınız.",
+      "type": "multiple_choice"
+    }
+  ]
+}

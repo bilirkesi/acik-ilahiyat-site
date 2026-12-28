@@ -52,7 +52,7 @@ COURSES = {
     },
     "islam-mezhepleri-tarihi": {
         "nb": "ad4a99c9-cc96-4f29-92f5-ca8638bc42c2",
-        "units": 6,
+        "units": 10,
         "titles": {
             1: "Din, Mezhep İlişkisi ve Mezhepleşme Süreci",
             2: "Mezheplerin Ortaya Çıkış Nedenleri",
@@ -60,6 +60,10 @@ COURSES = {
             4: "Ehl-i Sünnet ve Sonraki Mezhepler",
             5: "Şîa Tarihi ve Çağdaş Akımlar",
             6: "Günümüz İslâm Mezhepleri",
+            7: "Nusayrîlik, Dürzîlik ve Yezidîlik",
+            8: "Alevîlik ve Bektaşîlik",
+            9: "Mehdilik İnancı ve Geç Dönem Mezhepler",
+            10: "Çağdaş İslâmî Akımlar",
         },
     },
     "osmanlica-1": {

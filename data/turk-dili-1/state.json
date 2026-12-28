@@ -155,6 +155,118 @@
       "type": "file",
       "status": "ready",
       "origin": "aof"
+    },
+    "55357558-1022-4c69-8a9c-c6b611050f9d": {
+      "id": "55357558-1022-4c69-8a9c-c6b611050f9d",
+      "title": "TÜRK DİLİ I - Çıkmış Sınav Soruları (1)",
+      "url": "",
+      "type": "file",
+      "status": "ready",
+      "origin": "aof"
+    },
+    "cefe1531-b88e-4078-bfb3-b477cf5dfdbf": {
+      "id": "cefe1531-b88e-4078-bfb3-b477cf5dfdbf",
+      "title": "TÜRK DİLİ I - Çıkmış Sınav Soruları (2)",
+      "url": "",
+      "type": "file",
+      "status": "ready",
+      "origin": "aof"
+    },
+    "4505e25a-7208-4182-9c23-0afec8972273": {
+      "id": "4505e25a-7208-4182-9c23-0afec8972273",
+      "title": "TÜRK DİLİ I - Çıkmış Sınav Soruları (3)",
+      "url": "",
+      "type": "file",
+      "status": "ready",
+      "origin": "aof"
+    },
+    "6a2b068a-e0be-48e2-b656-14d443ac34e0": {
+      "id": "6a2b068a-e0be-48e2-b656-14d443ac34e0",
+      "title": "TÜRK DİLİ I - Çıkmış Sınav Soruları (4)",
+      "url": "",
+      "type": "file",
+      "status": "ready",
+      "origin": "aof"
+    },
+    "bd7a6ea7-3b02-44c6-8231-ac202e641afc": {
+      "id": "bd7a6ea7-3b02-44c6-8231-ac202e641afc",
+      "title": "TÜRK DİLİ I - Çıkmış Sınav Soruları (5)",
+      "url": "",
+      "type": "file",
+      "status": "ready",
+      "origin": "aof"
+    },
+    "4966d6a7-9501-4a22-b262-c4357e745d63": {
+      "id": "4966d6a7-9501-4a22-b262-c4357e745d63",
+      "title": "TÜRK DİLİ I - Çıkmış Sınav Soruları",
+      "url": "",
+      "type": "file",
+      "status": "ready",
+      "origin": "aof"
+    },
+    "2c074063-4fe2-484e-aea8-4a4e30b53e1c": {
+      "id": "2c074063-4fe2-484e-aea8-4a4e30b53e1c",
+      "title": "TÜRK DİLİ I - İnfografik - Ünite 1",
+      "url": "",
+      "type": "file",
+      "status": "ready",
+      "origin": "aof"
+    },
+    "99fceecb-001a-4f6d-90b3-b2fc5f072bca": {
+      "id": "99fceecb-001a-4f6d-90b3-b2fc5f072bca",
+      "title": "TÜRK DİLİ I - İnfografik - Ünite 2",
+      "url": "",
+      "type": "file",
+      "status": "ready",
+      "origin": "aof"
+    },
+    "f34de7b4-1043-41f3-a88a-2f1add4881c7": {
+      "id": "f34de7b4-1043-41f3-a88a-2f1add4881c7",
+      "title": "TÜRK DİLİ I - İnfografik - Ünite 3",
+      "url": "",
+      "type": "file",
+      "status": "ready",
+      "origin": "aof"
+    },
+    "c8f84240-c61f-4e7a-910d-07aca9fb5c8c": {
+      "id": "c8f84240-c61f-4e7a-910d-07aca9fb5c8c",
+      "title": "TÜRK DİLİ I - İnfografik - Ünite 4",
+      "url": "",
+      "type": "file",
+      "status": "ready",
+      "origin": "aof"
+    },
+    "b8ee1c6c-ce4f-463a-b3c2-a3e56dde538d": {
+      "id": "b8ee1c6c-ce4f-463a-b3c2-a3e56dde538d",
+      "title": "TÜRK DİLİ I - İnfografik - Ünite 5",
+      "url": "",
+      "type": "file",
+      "status": "ready",
+      "origin": "aof"
+    },
+    "3a1295e9-800b-4608-8c4e-9b4565fe8c15": {
+      "id": "3a1295e9-800b-4608-8c4e-9b4565fe8c15",
+      "title": "TÜRK DİLİ I - İnfografik - Ünite 6",
+      "url": "",
+      "type": "file",
+      "status": "ready",
+      "origin": "aof"
+    },
+    "626b0787-40d5-404b-ab37-83053252b8f2": {
+      "id": "626b0787-40d5-404b-ab37-83053252b8f2",
+      "title": "TÜRK DİLİ I - İnfografik - Ünite 7",
+      "url": "",
+      "type": "file",
+      "status": "ready",
+      "origin": "aof"
+    },
+    "95e7de5b-0b0d-48a9-a34b-17d896b8e17f": {
+      "id": "95e7de5b-0b0d-48a9-a34b-17d896b8e17f",
+      "title": "TÜRK DİLİ I - İnfografik - Ünite 8",
+      "url": "",
+      "type": "file",
+      "status": "ready",
+      "origin": "aof"
     }
   },
   "order": [
@@ -179,7 +291,21 @@
     "b39debaa-7511-4b0a-a4c3-f9625763ab0e",
     "0473eb57-585b-48f9-8560-25c1bdf06c34",
     "c67d0580-7a24-4952-81cc-4020384610de",
-    "03e31490-de9b-40aa-8d64-76ad02d657ca"
+    "03e31490-de9b-40aa-8d64-76ad02d657ca",
+    "55357558-1022-4c69-8a9c-c6b611050f9d",
+    "cefe1531-b88e-4078-bfb3-b477cf5dfdbf",
+    "4505e25a-7208-4182-9c23-0afec8972273",
+    "6a2b068a-e0be-48e2-b656-14d443ac34e0",
+    "bd7a6ea7-3b02-44c6-8231-ac202e641afc",
+    "4966d6a7-9501-4a22-b262-c4357e745d63",
+    "2c074063-4fe2-484e-aea8-4a4e30b53e1c",
+    "99fceecb-001a-4f6d-90b3-b2fc5f072bca",
+    "f34de7b4-1043-41f3-a88a-2f1add4881c7",
+    "c8f84240-c61f-4e7a-910d-07aca9fb5c8c",
+    "b8ee1c6c-ce4f-463a-b3c2-a3e56dde538d",
+    "3a1295e9-800b-4608-8c4e-9b4565fe8c15",
+    "626b0787-40d5-404b-ab37-83053252b8f2",
+    "95e7de5b-0b0d-48a9-a34b-17d896b8e17f"
   ],
   "notebook_title": "Türk Dili I: TÜR201U (AÖF Açıköğretim)",
   "tries": {

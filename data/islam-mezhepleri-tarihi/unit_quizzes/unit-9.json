@@ -1,0 +1,331 @@
+{
+  "unit": 9,
+  "unitTitle": "Mehdilik İnancı ve Geç Dönem Mezhepler",
+  "title": "İslâm Mezhepleri Tarihi Testi",
+  "questions": [
+    {
+      "question": "İslâm Mezhepleri Tarihi ders kitabının 9. ünitesinde ifade edildiği üzere, \"mehdi\" kelimesinin sözlük anlamı aşağıdakilerden hangisidir?",
+      "answerOptions": [
+        {
+          "text": "Hidayete erdirilmiş ve kendisine doğru yol gösterilmiş kimse",
+          "isCorrect": true,
+          "rationale": "Ders kitabına göre mehdi sözlükte hidayete erdirilmiş ve kendisine doğru yol gösterilmiş kimse anlamına gelmektedir."
+        },
+        {
+          "text": "Allah tarafından masum kılınmış ve günahlardan arınmış önder",
+          "isCorrect": false,
+          "rationale": "Bu tanım mehdi kelimesinin sözlük anlamını değil, Şiîlikteki 'masum imam' ilkesini niteler."
+        },
+        {
+          "text": "Dinin gizli anlamlarını ortaya çıkaran ve açıklayan bilgin",
+          "isCorrect": false,
+          "rationale": "Bu tanım sözlük anlamından ziyade bâtınî yorumculuk işlevine işaret etmektedir."
+        },
+        {
+          "text": "Toplumda adaleti kılıç gücüyle yeniden sağlayan hükümdar",
+          "isCorrect": false,
+          "rationale": "Bu ifade kavramın kelime anlamını değil, mehdinin ahir zamanda üstleneceği düşünülen siyasi fonksiyonu tanımlar."
+        }
+      ],
+      "hint": "Kavramın kökenindeki 'hidayet' ve 'yol gösterilme' anlamlarını düşününüz.",
+      "type": "multiple_choice"
+    },
+    {
+      "question": "İslâm düşüncesinde mehdi rivayetlerinin içeriği Sünnî ve Şiî yaklaşımlarda birbirine oldukça benzemektedir. Ders kitabına göre, Sünnîlik ile Şiîlik arasındaki temel ayrılık noktası aşağıdakilerden hangisidir?",
+      "answerOptions": [
+        {
+          "text": "Mehdinin kıyametten önce yeryüzünde gerçekleştireceği faaliyetlerin biçimi",
+          "isCorrect": false,
+          "rationale": "Rivayetlerde her iki ekolün de mehdinin fitneyi kaldırıp adaleti tesis edeceği yönündeki tasvirleri benzerlik göstermektedir."
+        },
+        {
+          "text": "Mehdinin gelişinin habercisi olan fitne ve zulüm ortamının niteliği",
+          "isCorrect": false,
+          "rationale": "Kıyamet öncesi yaşanacak kaos ve bozulma belirtileri her iki gelenekte de ortak motifler içerir."
+        },
+        {
+          "text": "Mehdiye inanmanın temel bir inanç esası olup olmadığı meselesi",
+          "isCorrect": true,
+          "rationale": "Ders kitabında belirtildiği gibi Şîa mehdiye inanmayı temel bir inanç esası sayarken, Sünnî gelenekte bu durum temel bir akide maddesi niteliği taşımaz."
+        },
+        {
+          "text": "Mehdinin Hz. İsa ile birlikte hareket edeceğine inanılıp inanılmaması",
+          "isCorrect": false,
+          "rationale": "Hz. İsa'nın gelişi ve Mehdi ile ilişkisi rivayet düzeyinde her iki gelenekte de benzer biçimde yer alır."
+        }
+      ],
+      "hint": "Her iki ekolün de kurtarıcı fikrine bakışında 'akidevi zorunluluk' boyutunu göz önünde bulundurunuz.",
+      "type": "multiple_choice"
+    },
+    {
+      "question": "İmâmiyye (İsnâaşeriyye) Şîası'nda 12. İmam Muhammed b. Hasan el-Askerî’nin babasının vefat ettiği h. 260 yılı ile h. 318 yılı arasında imamla insanlar arasındaki irtibatın sefirler aracılığıyla sağlandığı evreye ne ad verilir?",
+      "answerOptions": [
+        {
+          "text": "Gaybet-i suğra (Küçük gaybet)",
+          "isCorrect": true,
+          "rationale": "Ders kitabına göre h. 260-318 yılları arasında imamın sefirler aracılığıyla toplumla ilişki kurduğu döneme gaybet-i suğra denir."
+        },
+        {
+          "text": "Gaybet-i kübra (Büyük gaybet)",
+          "isCorrect": false,
+          "rationale": "Gaybet-i kübra, dördüncü sefirin h. 318'deki ölümünden mehdinin dönüşüne kadar sürecek olan ikinci dönemi ifade eder."
+        },
+        {
+          "text": "Dönem-i setr (Gizlenme dönemi)",
+          "isCorrect": false,
+          "rationale": "Dönem-i setr kavramı daha çok Fâtımî/İsmâilî geleneğindeki gizlenme evresi için kullanılan genel bir terimdir."
+        },
+        {
+          "text": "Devr-i tevil (Yorumlama devri)",
+          "isCorrect": false,
+          "rationale": "Bu kavram mezhebin gaybet süreçlerini tanımlayan tarihsel evrelerden biri değildir."
+        }
+      ],
+      "hint": "Sefirlerin aracılık yaptığı ilk ve daha kısa olan gizlenme evresini hatırlayınız.",
+      "type": "multiple_choice"
+    },
+    {
+      "question": "İmâmiyye geleneğinde h. 318 yılında dördüncü sefirin ölümüyle başlayan ve aracıların ortadan kalktığı, mehdinin tekrar döneceği zamana kadar süreceği kabul edilen dönem aşağıdakilerden hangisidir?",
+      "answerOptions": [
+        {
+          "text": "Dönem-i hicâb",
+          "isCorrect": false,
+          "rationale": "Dönem-i hicâb veya setr, İsmâilîlik tarihindeki gizlenme aşamalarına verilen addır."
+        },
+        {
+          "text": "Gaybet-i kübra (Büyük gaybet)",
+          "isCorrect": true,
+          "rationale": "h. 318'de son sefirin vefatıyla sefirlerin ve aracıların ortadan kalktığı uzun süreç gaybet-i kübra olarak adlandırılır."
+        },
+        {
+          "text": "Gaybet-i suğra (Küçük gaybet)",
+          "isCorrect": false,
+          "rationale": "Gaybet-i suğra h. 260-318 arasında sefirlerin aktif olduğu ilk aşamadır."
+        },
+        {
+          "text": "Devr-i mektûm",
+          "isCorrect": false,
+          "rationale": "Bu terim İmâmiyye'nin 12. imamının büyük gizlilik dönemini tanımlayan resmî mezhep terimi değildir."
+        }
+      ],
+      "hint": "Aracıların ortadan kalktığı ve mehdinin kıyamet öncesi dönüşüne kadar devam edecek olan uzun süreci düşününüz.",
+      "type": "multiple_choice"
+    },
+    {
+      "question": "İslâm Mezhepleri Tarihi ders kitabında belirtildiğine göre, İslâm düşüncesindeki mehdilik kavramının içeriğinin şekillenmesinde ve isim kullanımında büyük ölçüde hangi dini geleneğin etkili olduğu kabul edilmektedir?",
+      "answerOptions": [
+        {
+          "text": "İsrâilî gelenek (Yahudilik ve \"mesih\" algısı)",
+          "isCorrect": true,
+          "rationale": "Metinde İslâm düşüncesindeki mehdilik kavramının içeriğinin şekillenmesinde büyük ölçüde İsrâilî geleneğin ve 'mesih' kavramının etkili olduğu tespit edilmiştir."
+        },
+        {
+          "text": "Zerdüştî gelenek ve Mazdaizm",
+          "isCorrect": false,
+          "rationale": "Ders kitabı mehdilik kavramının içeriğinin şekillenmesindeki ana etkileşim kaynağı olarak İsrâilî geleneği öne çıkarır."
+        },
+        {
+          "text": "Budizm ve Reenkarnasyon inancı",
+          "isCorrect": false,
+          "rationale": "Budizm veya reenkarnasyon mehdilik kavramının temel şekillendirici kaynağı olarak gösterilmemiştir."
+        },
+        {
+          "text": "Eski Yunan ve Helenistik felsefe",
+          "isCorrect": false,
+          "rationale": "Helenistik felsefe mehdilik algısından ziyade kelâm ve mantık tartışmalarında etkili olmuştur."
+        }
+      ],
+      "hint": "Beklenen kurtarıcı için 'mesih' isminin kullanıldığı kutsal metin geleneğini hatırlayınız.",
+      "type": "multiple_choice"
+    },
+    {
+      "question": "İslâm Mezhepleri Tarihi 9. üniteye göre, Şîa itikadında mehdi inancının kilit bir taş haline gelmesinin ve tarihsel süreçte belirginleşmesinin temel sosyo-politik nedeni aşağıdakilerden hangisidir?",
+      "answerOptions": [
+        {
+          "text": "Emevî ve Abbasî idarelerine karşı mücadelelerde yaşanan başarısızlıklar ve baskılar",
+          "isCorrect": true,
+          "rationale": "Ders kitabında Şiîlikteki mehdi algısının, Emevî ve Abbasî idarelerine karşı girişilen iktidar mücadelelerinde yaşanan başarısızlık ve hayal kırıklıklarının bir dışa vurumu olduğu vurgulanmaktadır."
+        },
+        {
+          "text": "Felsefi metinlerin Arapçaya tercüme edilmesiyle başlayan zihni dönüşüm",
+          "isCorrect": false,
+          "rationale": "Tercüme hareketleri felsefi ve kelami tartışmaları beslemiş, ancak mehdi inancının sosyo-politik kökenini oluşturmamıştır."
+        },
+        {
+          "text": "İslâm coğrafyasındaki ticari yolların denetiminin kaybedilmesi",
+          "isCorrect": false,
+          "rationale": "Ticari yolların denetimi mezhebin itikadi bir kurtarıcı doktrini geliştirmesinin ana nedeni değildir."
+        },
+        {
+          "text": "Ashâb-ı Hadis ile Ashâb-ı Rey arasındaki usul tartışmaları",
+          "isCorrect": false,
+          "rationale": "Bu usul tartışmaları Ehl-i Sünnet içi fıkhi ve kelami ekolleşmeyle ilgilidir."
+        }
+      ],
+      "hint": "Kerbelâ sonrası yaşanan hayal kırıklıklarını ve siyasi baskılara karşı sığınma mekanizmasını göz önüne alınız.",
+      "type": "multiple_choice"
+    },
+    {
+      "question": "İslâm Mezhepleri Tarihi ders kitabının 9. ünitesinde, kriz ve bunalım dönemlerinde beliren mehdilik fikri ekseninde teşekkül ettiği belirtilen geç dönem mezhepleri aşağıdakilerin hangisinde birlikte verilmiştir?",
+      "answerOptions": [
+        {
+          "text": "Ahmedîlik ve Bâbîlik-Bahâîlik",
+          "isCorrect": true,
+          "rationale": "Ders kitabının 9. ünitesinde geç dönemde mehdilik inancı temelinde oluşan mezhepler olarak Ahmedîlik ve Bâbîlik-Bahâîlik ele alınmaktadır."
+        },
+        {
+          "text": "Zeydiyye ve İsmailiyye",
+          "isCorrect": false,
+          "rationale": "Zeydiyye ve İsmailiyye ilk dönem Şiî fırkalarındandır, geç dönem mezhepleri değildir."
+        },
+        {
+          "text": "Mu'tezile ve Mürcie",
+          "isCorrect": false,
+          "rationale": "Mu'tezile ve Mürcie hicri birinci yüzyılda temelleri atılan klasik dönem mezhepleridir."
+        },
+        {
+          "text": "Nusayriyye ve Dürziyye",
+          "isCorrect": false,
+          "rationale": "Nusayriyye ve Dürziyye ders kitabının 7. ünitesinde ele alınan orta dönem bâtınî/gâlî fırkalardır."
+        }
+      ],
+      "hint": "19. yüzyılda Hindistan ve İran coğrafyasında mehdilik iddiasıyla ortaya çıkan hareketleri hatırlayınız.",
+      "type": "multiple_choice"
+    },
+    {
+      "question": "İslâm Mezhepleri Tarihi ders kitabına göre Bâbîlik-Bahâîlik mezhebinin temel görüşleri ve İslâm ile ilişkisi hakkında aşağıdakilerden hangisi doğrudur?",
+      "answerOptions": [
+        {
+          "text": "İslâm kültüründen kaynaklanmakla birlikte İslâm sınırlarını zorlayıp İslâm dairesinden çıkan bir mezhep olarak görülmüştür.",
+          "isCorrect": true,
+          "rationale": "Ders kitabında Bâbîlik-Bahâîliğin İslâm kültüründen kaynaklanan ancak İslâm dairesinden çıkan ve taraftarlarınca yeni bir din olarak temellendirilmeye çalışılan bir mezhep olduğu ifade edilir."
+        },
+        {
+          "text": "Ehl-i Sünnet’in Ashâb-ı Hadis kanadının katı bir devamı olarak ortaya çıkmıştır.",
+          "isCorrect": false,
+          "rationale": "Bâbîlik-Bahâîlik Hadis ekolünün devamı değil, Şiî-Şeyhî arka plandan türeyip İslâm dışına çıkan bir harekettir."
+        },
+        {
+          "text": "İbadetlerin tamamını lafzı üzere kabul eden ve tevil yapmayan bir yapıdadır.",
+          "isCorrect": false,
+          "rationale": "Aksine İslâmî hükümleri değiştiren ve bâtınî teviller içeren bir yapıya sahiptir."
+        },
+        {
+          "text": "Sadece Kur'an âyetlerinin zahirine dayanarak hiçbir dış dinî etkileşimi kabul etmemiştir.",
+          "isCorrect": false,
+          "rationale": "Esasları temelde İslâm'dan alınmış olsa da Yahudilik ve Hristiyanlık'tan izler taşımaktadır."
+        }
+      ],
+      "hint": "Taraftarlarının yeni bir din temellendirme çabası ile İslâm dairesi dışına çıkma niteliğini düşününüz.",
+      "type": "multiple_choice"
+    },
+    {
+      "question": "AÖF çıkmış sınav soruları ve ders kitabı içeriği incelendiğinde, Hindistan coğrafyasında ortaya çıkan Ahmedîlik mezhebinin doğuşuna zemin hazırlayan sosyo-kültürel koşullardan biri **değildir**?",
+      "answerOptions": [
+        {
+          "text": "Osmanlı İmparatorluğu’nun İngiltere ile kurduğu güçlü siyasî ittifak",
+          "isCorrect": true,
+          "rationale": "Çıkmış sınav sorusunda ve ders kitabında belirtildiği üzere Osmanlı'nın İngiltere ile siyasî ittifakı Ahmedîliğin Hindistan'da doğuşuna zemin hazırlayan faktörler arasında yer almaz."
+        },
+        {
+          "text": "Müslümanların sömürge yönetimi altında siyasi ve ekonomik baskı yaşamaları",
+          "isCorrect": false,
+          "rationale": "İngiliz sömürge yönetimi altındaki baskılar Ahmedîliğin ortaya çıktığı sosyo-politik ortamın temel unsurlarındandır."
+        },
+        {
+          "text": "İslâm ile Hinduizm arasında tarihsel olarak yaşanan mistik etkileşim",
+          "isCorrect": false,
+          "rationale": "Bölgedeki mistik ve kültürel etkileşim mezhebin doğuş zeminini etkileyen unsurlardandır."
+        },
+        {
+          "text": "Hindistan’da dinî çoğulculuğun ve kültürel çeşitliliğin fazla olması",
+          "isCorrect": false,
+          "rationale": "Hindistan'ın çok dinli ve çeşitli sosyal yapısı mezhebin teşekkül ettiği ortamın özelliklerindendir."
+        }
+      ],
+      "hint": "Seçeneklerdeki Osmanlı-İngiltere ilişkilerine dair iddianın Hindistan'daki yerel dini-sosyal yapıyla ilgisini değerlendiriniz.",
+      "type": "multiple_choice"
+    },
+    {
+      "question": "İmâmiyye Şîası itikadına göre, 12. İmam olan beklenen Mehdinin dönüşüyle birlikte peygamberlerden hangisinin yeryüzüne inip Mehdinin arkasında namaz kılacağına inanılmaktadır?",
+      "answerOptions": [
+        {
+          "text": "Hz. İsa",
+          "isCorrect": true,
+          "rationale": "Ders kitabında 12. imamın dönüşüyle birlikte Hz. İsa'nın da yeryüzüne ineceği ve Mehdinin arkasında namaz kılacağı belirtilmektedir."
+        },
+        {
+          "text": "Hz. Musa",
+          "isCorrect": false,
+          "rationale": "Şiî mehdi rivayetlerinde Mehdinin arkasında namaz kılmak üzere yeryüzüne ineceği belirtilen peygamber Hz. Musa değildir."
+        },
+        {
+          "text": "Hz. İbrahim",
+          "isCorrect": false,
+          "rationale": "Ahir zamanda yeryüzüne inişi rivayet edilen peygamber Hz. İbrahim değildir."
+        },
+        {
+          "text": "Hz. İdris",
+          "isCorrect": false,
+          "rationale": "Metinde Mehdinin gelişine eşlik edeceği açıkça ifade edilen figür Hz. İdris değildir."
+        }
+      ],
+      "hint": "Kıyamete yakın gökten inerek Mehdiyi destekleyeceğine inanılan peygamberi hatırlayınız.",
+      "type": "multiple_choice"
+    },
+    {
+      "question": "İslâm Mezhepleri Tarihi ders kitabında yer alan \"Mehdi telakkisi her toplumda yankı bulan bir sığınma mekanizmasıdır\" ifadesiyle açıklanan temel durum aşağıdakilerden hangisidir?",
+      "answerOptions": [
+        {
+          "text": "Sosyal şartların bozulup zulmün arttığı dönemlerde halkın bir kurtarıcı beklentisine girmesi ve bunun dini inanca bürünmesi",
+          "isCorrect": true,
+          "rationale": "Ders kitabında Yavuz (2003)'a atıfla mehdi telakkisinin sosyal şartlar bozulup zulüm arttığında kitlelerin girdikleri kurtarıcı beklentisinin dini bir inanca bürünmesi olduğu vurgulanır."
+        },
+        {
+          "text": "Toplumların ekonomik refah seviyesi yükseldikçe yeni dinî mezhepler icad etme eğilimi",
+          "isCorrect": false,
+          "rationale": "Sığınma mekanizması refah dönemlerinde değil, kriz ve bunalım dönemlerinde ortaya çıkar."
+        },
+        {
+          "text": "Siyasî liderlerin kendi otoritelerini korumak amacıyla mehdi unvanını resmî unvan yapması",
+          "isCorrect": false,
+          "rationale": "Sığınma mekanizması kavramı idarecilerden ziyade ezilen kitlelerin psiko-sosyal beklentisine yöneliktir."
+        },
+        {
+          "text": "Felsefi ekollerin mantıksal çıkmazları çözmek için soyut kavramlara başvurması",
+          "isCorrect": false,
+          "rationale": "Mehdi telakkisi felsefi bir teoriden çok toplumsal bunalımların doğurduğu sosyo-dini bir fenomendir."
+        }
+      ],
+      "hint": "Zulüm ve kaos dönemlerinde kitlelerin psiko-sosyal tepkisini göz önünde bulundurunuz.",
+      "type": "multiple_choice"
+    },
+    {
+      "question": "İslâm Mezhepleri Tarihi 9. ünitesinin özet/sonuç kısmında belirtildiği üzere, günümüz İslâmî akımlarından \"İslâm Modernistleri\"nin bozulma ve çöküşün sebebi olarak öne sürdükleri temel tez aşağıdakilerden hangisidir?",
+      "answerOptions": [
+        {
+          "text": "Asıl sorunun \"bugüne İslâm diye gelen din\" olduğu, bu yüzden dinin kaynaklarının ve geleneğin derin bir sorgulamaya tabi tutulması gerektiği",
+          "isCorrect": true,
+          "rationale": "Ders kitabında modernistlerin bozulmanın sebebini dış güçler veya müslümanlardan ziyade 'bugüne İslâm diye gelen din' olarak görüp geleneği sorguladıkları ifade edilir."
+        },
+        {
+          "text": "Bozulmanın tek sebebinin dış güçlerin askeri müdahaleleri ve sömürgecilik faaliyetleri olduğu",
+          "isCorrect": false,
+          "rationale": "Modernistler sorunun ana merkezini doğrudan dış güçlere değil, bugüne gelen din anlayışına ve geleneksel birikime bağlarlar."
+        },
+        {
+          "text": "Müslüman halkların siyasi teşkilatlanmaya ve eylemciliğe yeterince önem vermemesi",
+          "isCorrect": false,
+          "rationale": "Metinde İslâm modernizminde icraat yerine söz ve yazının ön planda olduğu, teşkilatçılığın yaygın olmadığı belirtilmiştir."
+        },
+        {
+          "text": "Geleneksel tasavvufi ekollerin tamamen ortadan kaldırılmamış olması",
+          "isCorrect": false,
+          "rationale": "Modernistlerin temel tezi tek başına tasavvuf değil, 'bugüne İslâm diye gelen din' ve geleneksel din anlama usulleridir."
+        }
+      ],
+      "hint": "Modernistlerin mevcut dini gelenek ve anlayışa yönelik eleştirel yaklaşımını düşününüz.",
+      "type": "multiple_choice"
+    }
+  ]
+}

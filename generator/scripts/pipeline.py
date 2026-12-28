@@ -482,8 +482,9 @@ _JSON_ESCAPE = re.compile(r'\\(?:["\\/bfnrtu]|u[0-9a-fA-F]{4})|\\.', re.S)
 
 
 def _plain(text):
-    """One line of model text: no runs of whitespace, no citation markers."""
-    return re.sub(r"\[\d+(?:\s*[-,]\s*\d+)*\]", "", " ".join(str(text or "").split())).strip()
+    """One line of model text: no runs of whitespace, no citation markers, no space before punctuation."""
+    s = re.sub(r"\[\d+(?:\s*[-,]\s*\d+)*\]", "", " ".join(str(text or "").split()))
+    return re.sub(r"\s+([.!?])", r"\1", s).strip()
 
 
 def parse_cards(text):
