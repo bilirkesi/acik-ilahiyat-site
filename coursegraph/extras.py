@@ -247,13 +247,14 @@ def add_comic_concepts(g: GraphBuilder, slug: str) -> None:
 
     Yalnız ünitenin bölümlerinde tanımlı, genel olmayan (`generic`) kavrama, terim panelin kanca ya
     da balon metninde aynen geçiyorsa kurulur. `generic` işareti `add_concept_questions`'tan gelir,
-    bu yüzden ondan sonra çağrılır.
+    bu yüzden ondan sonra çağrılır. Şeritte `kavramlar` listesi varsa başlıklarıyla eşleşen kavramlar
+    da eklenir (metin eşleşmesi kaçtığında açık bağ).
     """
     d = _read(ROOT / "data" / slug / "cizgi.json")
     if not d:
         return
-    concepts = [(nid, set(n.get("chapters") or []), term_tokens(n.get("title", ""))) for nid, n in g.nodes.items()
-                if n.get("type") == "concept" and n.get("course") == slug and not n.get("generic")]
+    concept_rows = [(nid, n, set(n.get("chapters") or []), term_tokens(n.get("title", ""))) for nid, n in g.nodes.items()
+                    if n.get("type") == "concept" and n.get("course") == slug and not n.get("generic")]
     for u in d.get("uniteler") or []:
         unit = int(u.get("unite") or 0)
         chs = set(_chapters_of_unit(slug, unit))
@@ -262,14 +263,20 @@ def add_comic_concepts(g: GraphBuilder, slug: str) -> None:
             panels = st.get("paneller") or []
             toks = [norm_tokens(_panel_text(p)) for p in panels]
             hooks = [norm_tokens(p.get("kanca", "")) for p in panels]
-            for kid, kchs, kt in concepts:
+            explicit = [norm_tokens(x) for x in (st.get("kavramlar") or []) if norm_tokens(x)]
+            for kid, n, kchs, kt in concept_rows:
                 if chs and kchs and not (chs & kchs):
                     continue
                 hit = [i + 1 for i, t in enumerate(toks) if contains_term(t, kt)]
+                if not hit and explicit:
+                    ctitle = norm_tokens(n.get("title", ""))
+                    if ctitle in explicit:
+                        hit = [1]
                 if not hit:
                     continue
                 if len(hit) > COMIC_PANEL_MAX:
-                    hit = [i for i in hit if contains_term(hooks[i - 1], kt)][:COMIC_PANEL_MAX] or hit[:1]
+                    hook_hit = [i for i in hit if contains_term(hooks[i - 1], kt)]
+                    hit = hook_hit[:COMIC_PANEL_MAX] or hit[:1]
                 g.edge(nid, kid, "depicts_concept", panels=hit)
 
 
