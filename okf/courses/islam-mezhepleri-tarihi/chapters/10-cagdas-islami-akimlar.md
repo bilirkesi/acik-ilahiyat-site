@@ -5,13 +5,17 @@ description: "Bu bölüm, 19. ve 20. yüzyılda sömürgecilik ve gerileme karş
 course: islam-mezhepleri-tarihi
 chapter: 10
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-20T09:52:27Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-28T20:45:04Z }
 notebook: "https://notebooklm.google.com/notebook/ad4a99c9-cc96-4f29-92f5-ca8638bc42c2"
 ---
 
 # Özet
 
 Bu bölüm, 19. ve 20. yüzyılda sömürgecilik ve gerileme karşısında doğan ihya (İslamcılık) hareketlerini ve günümüz İslam dünyasının üç ana dinî akımını ele alır: gelenekçilik, ıslahatçılık ve modernizm. Cemaleddin Afgani, Seyyid Ahmed Han, Muhammed Abduh, Hasan el-Bennâ ve Fazlurrahman gibi isimler; Vehhâbîlik, İhvân-ı Müslimîn, Cemaat-i Tebliğ ve siyasal İslamcı akımlar anlatılır.
+
+# Sesli Ders
+
+[Bölüm 10 sesli özeti](/audio/islam-mezhepleri-tarihi/chapter-10.mp3) (5:46 dk, MP3)
 
 # Ders Kitabı Ünite Özeti
 

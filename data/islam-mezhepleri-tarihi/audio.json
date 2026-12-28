@@ -2,7 +2,7 @@
   "format": "deep-dive",
   "length": "short",
   "language": "tr",
-  "bitrate": "48k",
+  "bitrate": "64k",
   "chapters": [
     {
       "chapter": 1,
@@ -45,6 +45,34 @@
       "duration": 406.7,
       "bytes": 2440842,
       "generated": "2026-10-15"
+    },
+    {
+      "chapter": 7,
+      "file": "chapter-7.mp3",
+      "duration": 395.3,
+      "bytes": 3163145,
+      "generated": "2026-12-28"
+    },
+    {
+      "chapter": 8,
+      "file": "chapter-8.mp3",
+      "duration": 423.6,
+      "bytes": 3389513,
+      "generated": "2026-12-28"
+    },
+    {
+      "chapter": 9,
+      "file": "chapter-9.mp3",
+      "duration": 405.6,
+      "bytes": 3245705,
+      "generated": "2026-12-28"
+    },
+    {
+      "chapter": 10,
+      "file": "chapter-10.mp3",
+      "duration": 346.0,
+      "bytes": 2769161,
+      "generated": "2026-12-28"
     }
   ]
 }

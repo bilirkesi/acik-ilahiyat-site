@@ -5,13 +5,17 @@ description: "Bu bölüm, inançlarını gizleyen ve İslam'ın temel inanç ve 
 course: islam-mezhepleri-tarihi
 chapter: 7
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-20T09:52:27Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-28T20:45:04Z }
 notebook: "https://notebooklm.google.com/notebook/ad4a99c9-cc96-4f29-92f5-ca8638bc42c2"
 ---
 
 # Özet
 
 Bu bölüm, inançlarını gizleyen ve İslam'ın temel inanç ve ibadetlerini bâtınî yorumla kendine özgü biçimde anlayan üç kapalı topluluğu ele alır: Hz. Ali'ye uluhiyet nispet eden Nusayrîlik, Fâtımî halifesi Hâkim-Biemrillah'ı ilah sayan Dürzîlik ve Melek Tâvus inancıyla bilinen Yezidîlik. Fırkaların kurucuları, kutsal metinleri, temel akideleri, bayramları ve bağdaştırmacı (senkretik) karakterleri anlatılır.
+
+# Sesli Ders
+
+[Bölüm 7 sesli özeti](/audio/islam-mezhepleri-tarihi/chapter-7.mp3) (6:35 dk, MP3)
 
 # Ders Kitabı Ünite Özeti
 

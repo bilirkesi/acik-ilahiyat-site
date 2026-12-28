@@ -5,13 +5,17 @@ description: Bu bölüm, göçebe ve yarı göçebe Türk topluluklarının önc
 course: islam-mezhepleri-tarihi
 chapter: 8
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-20T09:52:27Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-28T20:45:04Z }
 notebook: "https://notebooklm.google.com/notebook/ad4a99c9-cc96-4f29-92f5-ca8638bc42c2"
 ---
 
 # Özet
 
 Bu bölüm, göçebe ve yarı göçebe Türk topluluklarının önceki inançlarını İslam'la bağdaştırarak tasavvufi kalıplar içinde yaşattığı Alevîlik ve Bektaşîliği ele alır. Babaî isyanı, Hacı Bektaş Veli ve Rum Abdalları, Safevî etkisi ve Kızılbaşlık; Hak-Muhammed-Ali inancı, dört kapı kırk makam ve ikrar, musahiplik, görgü, düşkünlük, dârdan indirme gibi erkânlar anlatılır.
+
+# Sesli Ders
+
+[Bölüm 8 sesli özeti](/audio/islam-mezhepleri-tarihi/chapter-8.mp3) (7:04 dk, MP3)
 
 # Ders Kitabı Ünite Özeti
 

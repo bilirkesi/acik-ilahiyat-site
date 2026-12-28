@@ -5,13 +5,17 @@ description: "Bu bölüm, bunalım dönemlerinde öne çıkan kurtarıcı (mehdi
 course: islam-mezhepleri-tarihi
 chapter: 9
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-20T09:52:27Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-28T20:45:04Z }
 notebook: "https://notebooklm.google.com/notebook/ad4a99c9-cc96-4f29-92f5-ca8638bc42c2"
 ---
 
 # Özet
 
 Bu bölüm, bunalım dönemlerinde öne çıkan kurtarıcı (mehdi) fikrini Şiî ve Sünnî anlayışlarda karşılaştırır ve bu fikir etrafında doğan geç dönem hareketleri ele alır: Hint alt kıtasında Mirza Gulam Ahmed'in kurduğu Ahmedîlik ile 19. yüzyıl İran'ında Şeyhîlik zemininde doğan Bâbîlik ve onun devamı Bahâîlik.
+
+# Sesli Ders
+
+[Bölüm 9 sesli özeti](/audio/islam-mezhepleri-tarihi/chapter-9.mp3) (6:46 dk, MP3)
 
 # Ders Kitabı Ünite Özeti
 
