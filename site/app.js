@@ -534,6 +534,7 @@
             <a class="btn ghost" href="#/course/${c.slug}/exams">Çıkmış / sınavlar</a>
             <a class="btn ghost" href="#/oyunlar?ders=${c.slug}">Bulmaca ve oyunlar</a>
             ${c.okunus ? `<a class="btn ghost" href="#/harfler">Harf atölyesi</a>` : ""}
+            ${c.kavramSozluk ? `<a class="btn ghost" href="#/harfler?mod=kavramlar">Kavramlar sözlüğü (${(c.kavramSozluk.kavramlar || []).length})</a>` : ""}
             ${(c.okuma || []).length ? `<a class="btn ghost" href="#/okuma">Okuma parçaları (${c.okuma.length})</a>` : ""}
             ${(c.cizgi || []).map((u) => `<a class="btn ghost" href="#/course/${c.slug}/cizgi/${u.unite}">Çizgi roman: Ünite ${u.unite}</a>`).join("")}
             <a class="btn ghost" href="#/course/${c.slug}/sozluk">Sözlük destesi${glossDeck(c.slug).length ? ` (${glossDeck(c.slug).length})` : ""}</a>
@@ -10429,9 +10430,13 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
   function viewHarfler(query) {
     const c = harfCourse();
     if (!c) return viewNotFound();
-    const tab = ["tani", "oku", "iz", "sozluk"].includes(query.mod) && (query.mod !== "sozluk" || c.sozluk) ? query.mod : "tablo";
+    const okTab = ["tani", "oku", "iz", "sozluk", "kavramlar"].includes(query.mod)
+      && (query.mod !== "sozluk" || c.sozluk) && (query.mod !== "kavramlar" || c.kavramSozluk);
+    const tab = okTab ? query.mod : "tablo";
     const st = harfStat();
-    const tabs = [["tablo", "Harf tablosu"], ["tani", "Harfi tanı"], ["oku", "Kelime oku"], ["iz", "İz sür"]].concat(c.sozluk ? [["sozluk", "Sözlük"]] : [])
+    const tabs = [["tablo", "Harf tablosu"], ["tani", "Harfi tanı"], ["oku", "Kelime oku"], ["iz", "İz sür"]]
+      .concat(c.sozluk ? [["sozluk", "Sözlük"]] : [])
+      .concat(c.kavramSozluk ? [["kavramlar", "Kavramlar"]] : [])
       .map(([k, l]) => chipLink(`#/harfler${k === "tablo" ? "" : "?mod=" + k}`, tab === k, l)).join("")
       + (okCourse() ? `<a class="chip" href="#/okuma">Okuma parçaları</a>` : "");
     const head = `<p class="crumbs"><a href="#/">Katalog</a> / <a href="#/course/${c.slug}">${esc(c.subject)}</a> / Harf atölyesi</p>
@@ -10459,6 +10464,25 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       return `${head}<p class="muted">Kelime okuma alıştırmasındaki ${items.length} kelime: okunuşu, bugünkü Türkçe karşılığı ve kısa bir örnek. Arap harfli yazıya dokununca okunuşu sesli okunur. Kaynağı yazılı örnekler Ali Öztürk ve Reyhan Çorak'ın <i>Osmanlı Türkçesi</i> kitabından (İÜ AUZEF) alındı; diğer örnek cümleler alıştırma için yazıldı.</p>
         <label class="field hf-find"><span class="sr-only">Sözlükte ara</span><input type="search" placeholder="Kelime ya da anlam ara" data-hf-find></label>
         <ul class="hf-dict">${items.map((x) => `<li data-hf-key="${esc((x.r + " " + x.s.tr + " " + x.s.anlam).toLocaleLowerCase("tr"))}" data-hf-w="${esc(x.w)}">${harfInfo(x, true)}${okUsesHtml(x.w)}</li>`).join("")}</ul>`;
+    }
+    if (tab === "kavramlar") {
+      const ks = c.kavramSozluk || {};
+      const items = (ks.kavramlar || []).slice().sort((a, b) => (a.terim || "").localeCompare(b.terim || "", "tr"));
+      const refs = (ks.referanslar || []).map((u) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\//, ""))}</a>`).join(" · ");
+      return `${head}<p class="muted">Osmanlı Türkçesi I dersindeki ${items.length} kavramın kısa tanımı, kökeni ve etimolojik çözümlemesi. Arama kutusuyla kavram, köken ya da anlam içinde süzebilirsin.</p>
+        ${refs ? `<p class="small muted">Referans sözlükler: ${refs}</p>` : ""}
+        <label class="field hf-find"><span class="sr-only">Kavram ara</span><input type="search" placeholder="Kavram, köken ya da anlam ara" data-hf-find></label>
+        <ul class="hf-dict kavram-dict">${items.map((k) => {
+          const hay = [k.terim, k.osmanlica, k.koken, k.etimoloji, k.tanim, k.ornek].filter(Boolean).join(" ").toLocaleLowerCase("tr");
+          return `<li data-hf-key="${esc(hay)}">
+            <div class="hf-term"><b>${esc(k.terim || "")}</b>${k.osmanlica ? ` <span class="ota" lang="ota" dir="rtl">${esc(k.osmanlica)}</span>` : ""}</div>
+            ${k.tanim ? `<p class="hf-def">${esc(k.tanim)}</p>` : ""}
+            ${k.koken ? `<p class="small"><b>Köken:</b> ${esc(k.koken)}</p>` : ""}
+            ${k.etimoloji ? `<p class="small"><b>Etimoloji:</b> ${esc(k.etimoloji)}</p>` : ""}
+            ${k.ornek ? `<p class="small muted"><b>Örnek:</b> ${esc(k.ornek)}</p>` : ""}
+            ${k.kaynak ? `<p class="small muted">Kaynak: ${esc(k.kaynak)}</p>` : ""}
+          </li>`;
+        }).join("")}</ul>`;
     }
     if (tab === "iz") {
       return `${head}<p class="muted">Soluk harfin üzerinden parmağınla ya da fareyle geç. Arap yazısı sağdan sola ve çoğunlukla yukarıdan aşağıya yazılır; noktaları en sona bırak.</p>

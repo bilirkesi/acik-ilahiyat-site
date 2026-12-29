@@ -1,0 +1,604 @@
+{
+  "kaynak": "Osmanlı Türkçesi I dersi kavramları (AÖF/İÜ)",
+  "referanslar": [
+    "https://pauctle.com/osmtr/",
+    "https://lugatim.com/"
+  ],
+  "not": "Köken/etimoloji alanları ders terminolojisi ve başvurulan sözlük kaynaklarına göre kısa açıklama olarak verilmiştir.",
+  "kavramlar": [
+    {
+      "terim": "Arap Alfabesi Temeli",
+      "osmanlica": "اَلِفْبَا",
+      "koken": "Arapça",
+      "etimoloji": "“Elifbâ”, Arap alfabesinin ilk iki harfi elif (ا) ve bā (ب) adlarının birleşmesidir; ‘elif’ Sami dillerindeki öküz/baş anlamlı alef’ten, ‘bā’ ev anlamlı bet’ten gelir.",
+      "tanim": "Osmanlı Türkçesinin yazımında kullanılan 28 Arap harfinden oluşan temel dizge; Türkçe/Farsça sesler için sonradan ek harflerle genişletilmiştir.",
+      "ornek": "Osmanlı Türkçesi, Arap alfabesi temeli üzerine 31 harfli bir düzenle yazılır.",
+      "kaynak": "PAU CTLE Osmanlıca Sözlük; Osmanlı Türkçesi dersi (AÖF)"
+    },
+    {
+      "terim": "İlave Harfler",
+      "osmanlica": "پ چ ژ ڭ گ",
+      "koken": "Farsça/Türkçe uyarlama",
+      "etimoloji": "Arapça ‘ilāve’ (l-v-y, eklemek) sözünden; Arap asıllı alfabeye Farsça ve Türkçe sesler için sonradan eklenen harfleri belirtir. Pe/çe/je Fars, gef/nazal kef Türk kullanımında yerleşmiştir.",
+      "tanim": "Arap alfabesinde olmayıp Osmanlı Türkçesinde eklenen harfler: pe (پ), çe (چ), je (ژ), nazal nun/sağır kef (ڭ), gef (گ).",
+      "ornek": "‘Çiçek’ sözündeki ç sesi Arap asıllı harflerle değil çe (چ) harfiyle yazılır.",
+      "kaynak": "PAU CTLE; Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Bitişmeyen Harfler",
+      "osmanlica": "ا د ذ ر ز ژ و",
+      "koken": "Arapça yazı kuralı",
+      "etimoloji": "Terim Türkçe öğretim adıdır; karşılığı Arapça hurûf-ı munfasıla (f-s-l, ayrılmak) ‘ayrık harfler’dir. Bu harfler şekil gereği soldaki harfe bağlanmaz.",
+      "tanim": "Soldan kendinden sonraki harfe bağlanmayan yedi harf: elif, dal, zel, re, ze, je, vav.",
+      "ornek": "‘Dâr’ (دار) yazımında dâl bitişmediği için elif ayrı durur.",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Okutucu Harfler",
+      "osmanlica": "",
+      "koken": "Türkçe öğretim terimi",
+      "etimoloji": "Türkçe ‘okutmak’ fiilinden; Arap imlâsında yazılmayan kısa ünlülerin Türkçe kelimelerde okunmasını kolaylaştıran harfler için kullanılır (okuyucuyu yönlendiren harf).",
+      "tanim": "Özellikle Türkçe kelimelerde ünlüyü göstermeye yarayan yardımcı harfler; vav, ye, elif ve he kimi konumlarda okutucu görev görür.",
+      "ornek": "Türkçe ‘gel’ sözünün yazımında ye, e sesini okutan harf olarak işlev görür.",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Genizsi n (Sağır Kef)",
+      "osmanlica": "ڭ",
+      "koken": "Türkçe/Arapça",
+      "etimoloji": "‘Kef’ (ك) Arap harf adıdır. Sağır kef/ñef biçimi, Türkçedeki genizsi /ŋ/ sesini göstermek için kef harfine küçük kef/üç nokta eklenmesiyle oluşmuş Osmanlı imlâ çözümüdür.",
+      "tanim": "Nazal n (ñ, /ŋ/) sesini gösteren, kefin değişik biçimi; özellikle ‘ñ’ sesinin k/g öncesindeki değerini ayırt eder.",
+      "ornek": "‘Beñ’ gibi söylenişlerde genizsi n, düz n’den farklı bir değer taşır.",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Uzun Ünlüler (Hurûf-ı Med)",
+      "osmanlica": "حُرُوفِ مَدّ",
+      "koken": "Arapça",
+      "etimoloji": "Arapça ‘medd’ (m-d-d) uzatmak/çekmek kökündendir; ‘hurûf’ harfler demektir. Uzatılan ünlüyü taşıyan harflere hurûf-ı med denir.",
+      "tanim": "Uzun a, ı/i, u/û seslerini gösteren harfler: elif (ا) â için, ye (ی) î/ı için, vav (و) û/u için.",
+      "ornek": "‘Kitâb’ sözünde elif, â sesini uzatarak okutur.",
+      "kaynak": "PAU CTLE (med/uzatma); Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Üstün (Fetha)",
+      "osmanlica": "فَتْحَه",
+      "koken": "Arapça",
+      "etimoloji": "Arapça fetḥa/fetha (f-t-ḥ) ‘açmak’ kökündendir; ağzın açılmasıyla çıkan a/e sesini gösterir.",
+      "tanim": "Harf üstüne yazılan kısa a/e harekesi (َ).",
+      "ornek": "Be harfine üstün gelince ‘be/ba’ okunur.",
+      "kaynak": "PAU CTLE; Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Esre (Kesre)",
+      "osmanlica": "كَسْرَه",
+      "koken": "Arapça",
+      "etimoloji": "Arapça kesra (k-s-r) ‘kırmak, aşağı indirmek’ kökündendir; sesin ince/alt konumunu simgeler. Osmanlıcada alt yazıldığı için ‘esre’ adı da yaygındır.",
+      "tanim": "Harf altına yazılan kısa ı/i harekesi (ِ).",
+      "ornek": "Be harfine esre gelince ‘bi’ okunur.",
+      "kaynak": "PAU CTLE; Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Ötre (Damme)",
+      "osmanlica": "ضَمَّه",
+      "koken": "Arapça",
+      "etimoloji": "Arapça ḍamme (ḍ-m-m) ‘toplamak, bir araya getirmek’ kökündendir; dudakların yuvarlanıp toplanmasıyla çıkan u/ü sesini gösterir.",
+      "tanim": "Harf üstüne yazılan kısa u/ü harekesi (ُ).",
+      "ornek": "Be harfine ötre gelince ‘bu’ okunur.",
+      "kaynak": "PAU CTLE; Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Şedde",
+      "osmanlica": "شَدَّه",
+      "koken": "Arapça",
+      "etimoloji": "Arapça şedde (ş-d-d) ‘sıkmak, kuvvetlendirmek, bağlamak’ kökündendir; ünsüzün çiftlenerek pekişmesini gösterir.",
+      "tanim": "Bir ünsüzün iki kez (müşedded) okunacağını bildiren işaret (ّ).",
+      "ornek": "‘Hakk’ sözünde kaf şedde ile k-k şeklinde okunur.",
+      "kaynak": "PAU CTLE; Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Cezm (Sükun)",
+      "osmanlica": "جَزْم / سُكُون",
+      "koken": "Arapça",
+      "etimoloji": "‘Cezm’ (c-z-m) kesmek, ‘sükûn’ (s-k-n) durgunluk/sessizlik kökündendir; harfin harekesiz olduğunu gösterir.",
+      "tanim": "Harf üzerinde ünlü bulunmadığını gösteren işaret (ْ).",
+      "ornek": "‘Efkâr’ yazımında fâ cezmli okunur.",
+      "kaynak": "PAU CTLE; Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Kalın ve İnce Ünsüz Çiftleri",
+      "osmanlica": "",
+      "koken": "Türkçe dilbilim terimi",
+      "etimoloji": "Arapça kökenli bazı ünsüzlerin Türkçe söylenişte kalın/ince ünlüyle uyumlu çiftler oluşturması öğretim düzenlemesidir (örn. ت/ط, س/ص, ك/ق).",
+      "tanim": "Arapçadan gelen ve Türkçede ünlü uyumuna göre kalın/ince okunuş ayrımı gösteren ünsüz karşılıkları.",
+      "ornek": "‘Sâd’ (ص) kalın, ‘sin’ (س) ince ses ortamında tercih edilir.",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Kalın ve İnce l Sesi",
+      "osmanlica": "ل / لام",
+      "koken": "Arapça/Türkçe",
+      "etimoloji": "Lâm harfi Arapça addır; Türkçede aynı harf kalın (a,ı,o,u yanında) ve ince (e,i,ö,ü yanında) l olarak okunur. Osmanlı imlâsında bağlam bunu belirler.",
+      "tanim": "Lâm harfinin kalın ve ince ünlü ortamına göre değişen okunuşu.",
+      "ornek": "‘Lâle’ kelimesinde ilk lâm kalın, ikinci ince okunur.",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "a Ünlüsünün Yazılışı",
+      "osmanlica": "ا / ه",
+      "koken": "Türkçe imlâ kuralı",
+      "etimoloji": "Arap yazısında kısa a çoğu kez yazılmaz; Türkçe kelimelerde a sesi elif, hemze-elif veya he ile gösterilebilir. Terim Osmanlı Türkçesi imlâ öğretiminindir.",
+      "tanim": "Türkçe kelimelerde /a/ sesinin elif ve bazı durumlarda he ile yazım kuralları.",
+      "ornek": "‘Baba’ kelimesinin sonundaki a, he ile yazılabilir: بابا / بابه örüntülerine dikkat edilir.",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "e Ünlüsünün Yazılışı",
+      "osmanlica": "ا / ه / ې",
+      "koken": "Türkçe imlâ kuralı",
+      "etimoloji": "Türkçedeki e sesi Arapçada karşılığı olmayan bir ünlüdür; Osmanlıcada elif, he veya ye ile bağlama göre gösterilmiştir.",
+      "tanim": "Türkçe kelimelerde /e/ sesinin yazımda karşılanma biçimleri.",
+      "ornek": "‘Güzel’ gibi kelimelerde e sesi konuma göre farklı harflerle gösterilir.",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "ı ve i Ünlülerinin Yazılışı",
+      "osmanlica": "ی / ـی",
+      "koken": "Türkçe imlâ kuralı",
+      "etimoloji": "Arapçada ı sesi yoktur, i sesi için ye/kesre vardır. Osmanlı Türkçesi Türkçe ı/i ayrımını çoğu kez yazımda göstermez; bağlam belirler.",
+      "tanim": "Türkçe ı ve i ünlülerinin Osmanlı yazısında ye/okutucu ile gösterimi ve belirsizlik durumları.",
+      "ornek": "‘Kız’ ve ‘kiz’ yazımda aynı görünebilir; okunuş bağlama göre belirlenir.",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "o, ö, u, ü Ünlülerinin Yazılışı",
+      "osmanlica": "و / ۆ / وٗ",
+      "koken": "Türkçe imlâ kuralı",
+      "etimoloji": "Arapçada o/ö/ü yoktur; vav u/û ve o benzeri değerler için kullanılmıştır. Türkçe yuvarlak ünlüler vav ile yazılır, ayrım çoğu kez bağlama bırakılır.",
+      "tanim": "Türkçe yuvarlak ünlülerin (o, ö, u, ü) vav ve hareke/okutucu düzeniyle yazımı.",
+      "ornek": "‘Gül’ ve ‘gul’ yazımda aynı vav ile gösterilebilir.",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Büyük Ünlü Uyumu",
+      "osmanlica": "",
+      "koken": "Türkçe dilbilgisi",
+      "etimoloji": "Türkçe dilbilgisi terimidir; ‘ünlü’ sözü Türkçe, uyum kavramı Türkçenin ses düzenini açıklar. Osmanlı metinlerde eklerin seçimi bu kurala göre okunur.",
+      "tanim": "Türkçe bir sözcükte kalın ünlülerden sonra kalın, ince ünlülerden sonra ince ünlü gelmesi kuralı.",
+      "ornek": "‘Kitap-lar’ kalın uyum, ‘ev-ler’ ince uyum gösterir.",
+      "kaynak": "Osmanlı Türkçesi dersi (Türkçe ekler ünitesi)"
+    },
+    {
+      "terim": "Dilek ve Şart Kipi (-sa/-se)",
+      "osmanlica": "",
+      "koken": "Türkçe",
+      "etimoloji": "-sa/-se eki Eski Türkçeden gelen şart/dilek ekidir. Osmanlı Türkçesinde sin-elif/he ile yazılır.",
+      "tanim": "Türkçede şart ve dilek anlamı kuran ek; Osmanlıca yazımda س + ا/ه ile gösterilir.",
+      "ornek": "‘Gelse’ sözü Osmanlıca metinde se ekiyle yazılır.",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "İstek ve Emir Kipi",
+      "osmanlica": "",
+      "koken": "Türkçe",
+      "etimoloji": "Türkçe kiplik ekleri; Osmanlı imlâsında yazı çevrimiyle birlikte öğretilir.",
+      "tanim": "Türkçede istek (-e/-a) ve emir çekimlerinin Osmanlıca yazımı ve okunuşu.",
+      "ornek": "‘Gelsin’ emri Osmanlı metinde sin-nun ile biter.",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Gereklilik Kipi (-malı/-meli)",
+      "osmanlica": "",
+      "koken": "Türkçe",
+      "etimoloji": "Türkçe gereklilik eki -malı/-meli’nin Osmanlıca yazımı; genellikle ‘meli/malı’ hecesiyle gösterilir.",
+      "tanim": "Gereklilik bildiren kipin Osmanlı Türkçesi metinlerindeki yazımı.",
+      "ornek": "‘Gitmelidir’ sözü gereklilik ekiyle kurulur.",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Şimdiki Zaman Eki (-makta/-mekte)",
+      "osmanlica": "",
+      "koken": "Türkçe + Arapça ek kalıbı etkisi",
+      "etimoloji": "Eski/Osmanlı Türkçesinde -makta/-mekte biçimi Arapça mef‘ul/isim kalıplarının etkisiyle yaygınlaşmış yazı dilinde görülür; Türkiye Türkçesinde -yor baskındır.",
+      "tanim": "Osmanlı Türkçesi metinlerinde sık görülen şimdiki/geniş zaman anlatımı (-makta/-mekte).",
+      "ornek": "‘Yazmakta’ biçimi Osmanlıca metinlerde ‘yazıyor/yazmaktadır’ anlamında geçer.",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Ön Edatlar",
+      "osmanlica": "",
+      "koken": "Arapça/Farsça/Türkçe",
+      "etimoloji": "Edat Arapça ‘adad’ (saymak, araç) kökünden gelir; cümlede tek başına anlamı olmayan ama ilişki kuran sözlerdir. Osmanlıcada Arapça/Farsça edatlar sık kullanılır.",
+      "tanim": "İsimlerden önce gelip anlam ilişkisi kuran kelimeler (ile, gibi, için vb. ve Arapça/Farsça edatlar).",
+      "ornek": "Farsça ‘bâ’ (ile), ‘bî’ (siz) Osmanlı metinlerde ön edat olarak geçer.",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Tekrarlı Bağlaçlar",
+      "osmanlica": "",
+      "koken": "Arapça/Farsça/Türkçe",
+      "etimoloji": "Bağlaç Türkçe terimdir; Osmanlıcada özellikle Arapça ‘hem… hem…’, Farsça ‘gâh… gâh…’ gibi tekrarlı bağlaç kalıpları kullanılır.",
+      "tanim": "İkili/tekrarlı yapıyla kullanılan bağlaç kalıpları.",
+      "ornek": "‘Gâh… gâh…’ bazen… bazen anlamında tekrarlı bağlaçtır.",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Ünlemler",
+      "osmanlica": "",
+      "koken": "Türkçe/Arapça/Farsça",
+      "etimoloji": "Ünlem Türkçe sözdür; Osmanlı metinlerinde Türkçe ‘ey’, Arapça ‘yâ’, Farsça ünlemler birlikte görülür.",
+      "tanim": "Duygu, çağrı veya seslenme bildiren sözler.",
+      "ornek": "‘Yâ Rab!’ ifadesinde ‘yâ’ Arapça seslenme ünlemidir.",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Eklerde Yardımcı Ünlüler",
+      "osmanlica": "",
+      "koken": "Türkçe ses bilgisi",
+      "etimoloji": "Türkçe fonoloji terimi; ünsüzle biten köke ünsüzle başlayan ek geldiğinde araya giren ünlüyü açıklar.",
+      "tanim": "Türkçe eklerin Osmanlıca yazımında ünlü uyumuna göre giren yardımcı ünlüler.",
+      "ornek": "‘Ağız-ım’ örneğinde yardımcı ünlü söylenişi belirler.",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "İyelik Eklerinde Sağır Kef",
+      "osmanlica": "ڭ",
+      "koken": "Türkçe + Osmanlı imlâ",
+      "etimoloji": "Nazal ñ sesiyle ilgili imlâ ayrımı; iyelik/bağlantı durumlarında kef/sağır kef seçimi anlam ayırt edebilir.",
+      "tanim": "İyelik ekli sözcüklerde genizsi n (sağır kef) yazımı ve okunuşu.",
+      "ornek": "‘Beñim’ gibi örneklerde nazal n bağlamı görülür.",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "İlgi Hali Eki (-ın/-in)",
+      "osmanlica": "",
+      "koken": "Türkçe",
+      "etimoloji": "Türkçe ilgi (tamlama) eki; Osmanlı yazısında nun/ye/noktalama ile taşınır.",
+      "tanim": "Tamlayan eki (-ın/-in/-un/-ün) ve Osmanlıca yazımı.",
+      "ornek": "‘Kitabın kapağı’ tamlamasında -ın ilgi halidir.",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Şahıs Zamirleri",
+      "osmanlica": "",
+      "koken": "Türkçe/Arapça/Farsça",
+      "etimoloji": "Zamir Arapça ‘ḍamīr’ (içte olan, gizli) kökündendir; ismin yerini tutan sözcük. Osmanlı metinlerde üç dilin zamirleri görülebilir.",
+      "tanim": "Kişi adlarının yerine kullanılan zamirler (ben, sen, o; men, tu, û vb.).",
+      "ornek": "Farsça ‘men’ (ben), Osmanlı şiir dilinde sık geçer.",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Zamirlerde Yönelme Çekimi",
+      "osmanlica": "",
+      "koken": "Türkçe dilbilgisi",
+      "etimoloji": "Yönelme hali Türkçe -a/-e ekidir; Arapça/Farsça zamirlerde de yönelme karşılıkları farklı kurallarla gelir.",
+      "tanim": "Zamirlerin yönelme (-e) durumunda aldığı biçimler ve Osmanlıcadaki karşılıkları.",
+      "ornek": "‘Bana/sana’ Türkçe; Arapça metinlerde ‘liye/lake’ gibi biçimler görülür.",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Zarflar",
+      "osmanlica": "",
+      "koken": "Arapça zarf",
+      "etimoloji": "Arapça ‘ẓarf’ (z-r-f) kap/bağlam kökünden dilbilgisine geçmiştir; fiili zaman, yer, durum bakımından belirleyen sözcük.",
+      "tanim": "Fiili veya sıfatı zaman, yer, durum bakımından niteleyen sözcükler.",
+      "ornek": "‘Dün geldi’ cümlesinde ‘dün’ zaman zarfıdır.",
+      "kaynak": "PAU CTLE; Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Rakam Yönü",
+      "osmanlica": "",
+      "koken": "Arapça yazı geleneği",
+      "etimoloji": "Hindu-Arap rakam sistemi sağdan sola yazılan metinde bile soldan sağa okunur; bu kullanım Arap-İslam yazı geleneğinden gelir.",
+      "tanim": "Osmanlı metninde rakamların soldan sağa yazılıp okunması kuralı.",
+      "ornek": "Metin sağdan sola akar ama ١٢٣ sayısı 123 olarak soldan sağa okunur.",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Sayı İsimleri İmlası",
+      "osmanlica": "",
+      "koken": "Türkçe/Arapça",
+      "etimoloji": "Osmanlı metinlerinde sayıların hem rakamla hem yazıyla gösterimi; Arapça sayı adları ve Türkçe sayı adları birlikte yer alabilir.",
+      "tanim": "Sayıların Osmanlı Türkçesi metinlerinde yazıyla ve rakamla gösterim kuralları.",
+      "ornek": "‘Yirmi’ Türkçe sayı adı, ‘ışrîn’ Arapça sayı adı metinde görülebilir.",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Kısa Ünlüler",
+      "osmanlica": "حَرَكَات",
+      "koken": "Arapça",
+      "etimoloji": "Arapça ‘ḥareke’ (ḥ-r-k) hareket kökünden; ünsüzün seslendirilmesini sağlayan kısa ünlü işaretleridir. Üstün, esre, ötre buna girer.",
+      "tanim": "Yazıda çoğu zaman gösterilmeyen veya hareke ile gösterilen kısa a/e, ı/i, u/ü sesleri.",
+      "ornek": "‘Kalem’ sözcüğündeki kısa ünlüler harekesiz metinde bağlamdan çıkarılır.",
+      "kaynak": "PAU CTLE; Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Ayın (ع) Harfi",
+      "osmanlica": "عَيْن",
+      "koken": "Arapça/Sami",
+      "etimoloji": "‘Ayn’ Sami kökenli harf adıdır (göz anlamlı); boğazdan çıkan özgün bir Arapça sestir. Türkçede karşılığı olmadığı için kimi yerlerde kesme/uzatma gibi okunur.",
+      "tanim": "Arapça kökenli boğaz ünsüzü; Osmanlı Türkçesinde çoğu kez ses değeri kaybolur, ön/arka ünlüyü etkileyebilir.",
+      "ornek": "‘İlim’ (علم) sözcüğünde ayın yazılır ama Türkçe okunuşta ayrı ünsüz gibi duyulmaz.",
+      "kaynak": "PAU CTLE; Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Hemze (ء) Harfi",
+      "osmanlica": "هَمْزَه",
+      "koken": "Arapça",
+      "etimoloji": "Arapça ‘hemze’ (h-m-z) sıkmak/dürtmek kökünden; gırtlak kapanmasıyla oluşan kesme sesini gösterir.",
+      "tanim": "Gırtlaktan çıkan kesme sesi ve onu gösteren işaret (ء); elif, vav, ye üstünde veya tek başına yazılabilir.",
+      "ornek": "‘Me’mur’ sözünde hemze kesme sesi oluşturur.",
+      "kaynak": "PAU CTLE; Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Kalın Ünsüzler",
+      "osmanlica": "حُرُوفِ مُسْتَعْلِيَه",
+      "koken": "Arapça",
+      "etimoloji": "Arapça mustaʿliye ‘yükselen/kalın çıkan’ (ʿ-l-w) kökündendir; damak/boğaz bölgesinden kalın çıkarılan harfleri anlatır (sad, dad, tı, zı, gayn, hı, kaf).",
+      "tanim": "Söylenişi kalın olan ve çevresindeki ünlüyü kalınlaştıran Arapça ünsüzler.",
+      "ornek": "‘Sâd’ (ص) harfi yanındaki ünlüyü kalınlaştırır: ‘sabır’.",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Gurre ve Selh",
+      "osmanlica": "غُرَّه / سَلْخ",
+      "koken": "Arapça (takvim terimleri)",
+      "etimoloji": "‘Gurre’ (g-r-r) parıltı/ay başı beyazlığı, ayın ilk günü; ‘selh’ (s-l-ḫ) soyulmak/ay sonu kökünden gelir. Hicrî takvim terminolojisidir.",
+      "tanim": "Hicrî ayın birinci günü (gurre) ve son günü (selh) için kullanılan terimler.",
+      "ornek": "‘Gurre-i Ramazan’ Ramazan ayının ilk günü demektir.",
+      "kaynak": "PAU CTLE"
+    },
+    {
+      "terim": "Evâ'il, Evâsıt, Evâhir",
+      "osmanlica": "اَوَائِل / اَوَاسِط / اَوَاخِر",
+      "koken": "Arapça",
+      "etimoloji": "Arapça ‘evvel’ (ilk), ‘vasat’ (orta), ‘âhir’ (son) sözcüklerinin çoğul biçimleridir: evâʾil, evâsıt, evâhir.",
+      "tanim": "Bir ayın/ dönemin başı (evâil), ortası (evâsıt) ve sonu (evâhir) demek olan takvim terimleri.",
+      "ornek": "‘Evâsıt-ı Muharrem’ Muharrem ayının ortaları anlamına gelir.",
+      "kaynak": "PAU CTLE"
+    },
+    {
+      "terim": "Farsça Gün İsimleri",
+      "osmanlica": "شنبه، یکشنبه، دوشنبه...",
+      "koken": "Farsça",
+      "etimoloji": "Farsça ‘şenbe/şambe’ gün adının sayı adlarıyla birleşiminden oluşur: yek (1), dü (2), se (3), çehâr (4), penc (5). Cuma/Cumartesi Arapça kökenlidir.",
+      "tanim": "Osmanlı belgelerinde kullanılan Farsça gün adları dizisi.",
+      "ornek": "‘Düşenbe’ (du-şenbe) Pazartesi gününe karşılık gelir.",
+      "kaynak": "Osmanlı Türkçesi dersi; PAU CTLE"
+    },
+    {
+      "terim": "Aslî ve Zâid Harfler",
+      "osmanlica": "حُرُوفِ اَصْلِيَّه / حُرُوفِ زَائِدَه",
+      "koken": "Arapça",
+      "etimoloji": "'Aslî' Arapça 'aṣl' (kök, temel) kökünden; kelimenin kökünü kuran harfleri anlatır. 'Zâid' Arapça 'z-y-d' (artmak, eklenmek) kökünden; köke sonradan eklenen harfleri anlatır. Bu ayrım vezin çıkarma ve kelime türetme için temeldir.",
+      "tanim": "Bir Arapça kelimede kökü oluşturan harflere aslî, anlam/kalıp için sonradan eklenen harflere zâid harf denir. Vezin bulunurken kök harfler (ف-ع-ل) ile zâid harfler ayırt edilir.",
+      "ornek": "'Mekteb' (مكتب) sözünde k-t-b aslî, mim zâid harftir; vezni mef'al'dir.",
+      "kaynak": "PAU CTLE Osmanlıca Sözlük; Osmanlı Türkçesi dersi (AÖF)"
+    },
+    {
+      "terim": "Aslî Harfler",
+      "osmanlica": "حُرُوفِ اَصْلِيَّه",
+      "koken": "Arapça",
+      "etimoloji": "Arapça ‘asl’ (kök, temel) kökünden ‘aslî’ türemiştir. Kelimenin kökünü kuran harfleri ifade eder.",
+      "tanim": "Arapça kelime kökünü oluşturan temel harfler; vezin çıkarırken değişmeden kalan harfler.",
+      "ornek": "‘Ketebe’ kökünde k-t-b aslî harflerdir.",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Zâid Harfler",
+      "osmanlica": "حُرُوفِ زَائِدَه",
+      "koken": "Arapça",
+      "etimoloji": "Arapça ‘z-y-d’ (artmak, eklenmek) kökünden ‘zâid’ artmış/ek harf demektir.",
+      "tanim": "Kök harflere anlam/kalıp için eklenen harfler; vezin içinde aslî harflerin dışındaki harfler.",
+      "ornek": "‘Mekteb’ sözünde mim ve te zâid, k-t-b aslîdir.",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Vezin Çıkarma",
+      "osmanlica": "وَزْن",
+      "koken": "Arapça",
+      "etimoloji": "Arapça ‘vezn’ (v-z-n) tartmak kökündendir; kelimenin kalıbı tartı/ölçü gibi değerlendirilir. ‘Fe‘ale’ kalıbı standart ölçüdür.",
+      "tanim": "Bir Arapça kelimenin harflerini fe-ʿayn-lām (فعل) kalıbına göre ölçerek kök/kalıp bilgisini bulma işlemi.",
+      "ornek": "‘Kâtib’ kelimesi ‘fâʿil’ veznindedir.",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Vezin Sistematiği",
+      "osmanlica": "اَوْزَان",
+      "koken": "Arapça",
+      "etimoloji": "‘Evzân’, vezn’in çoğuludur (v-z-n). Arapça kelime türetme sisteminin kalıp düzenini anlatır.",
+      "tanim": "Arapça kelime kalıplarının (masdar, ism-i fail, ism-i meful vb.) oluşturduğu düzenli sistem.",
+      "ornek": "Sülâsî mücerred babları vezin sistematiğinin temelidir.",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Aksâm-ı Seb'a",
+      "osmanlica": "اَقْسَامِ سَبْعَه",
+      "koken": "Arapça",
+      "etimoloji": "Arapça ‘aksâm’ (kısım/ bölüm, çoğul) ve ‘sebʿa’ (yedi) sözcüklerinden; ‘yedi kısım’ demektir.",
+      "tanim": "Arapça fiil/kelime türetiminde sülâsî mücerredin yedi ana babı (kalıp grubu).",
+      "ornek": "‘Nasr, darb, fetḥ, şurb, semʿ, ḥisb, karîb’ aksâm-ı sebʿa ezber düzenidir.",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Sülâsî Mücerred Masdar",
+      "osmanlica": "ثُلاثِي مُجَرَّد مَصْدَر",
+      "koken": "Arapça",
+      "etimoloji": "‘Sülâsî’ (üçlü), ‘mücerred’ (c-r-d, soyulmuş/yalın) ve ‘masdar’ (s-d-r, çıkış yeri/kaynak) Arapça gramer terimleridir.",
+      "tanim": "Üç aslî harften oluşan, zâid harf içermeyen kökün temel mastarı.",
+      "ornek": "‘Naṣr’ (yardım etmek) sülâsî mücerred mastardır.",
+      "kaynak": "PAU CTLE; Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Mezîdünfih Masdar",
+      "osmanlica": "مَزِيد فيه",
+      "koken": "Arapça",
+      "etimoloji": "Arapça ‘mezîd’ (z-y-d, artırılmış) ve ‘fîh’ (onda/içinde) birleşimi; ‘içinde artırma olan’ demektir.",
+      "tanim": "Kök harflere ek harf(ler) eklenerek türetilmiş masdar türü.",
+      "ornek": "‘İkrâm’ kökü k-r-m olup mezîdünfih mastardır.",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Sahih Kelimeler",
+      "osmanlica": "صَحِيح",
+      "koken": "Arapça",
+      "etimoloji": "Arapça ‘ṣaḥīḥ’ (ṣ-ḥ-ḥ) sağlam, kusursuz, sağlıklı demektir.",
+      "tanim": "Kökünde illet harfi (vav, ye, elif) ve hemze bulunmayan sağlam Arapça kelimeler.",
+      "ornek": "‘Ketb’ kökü sahih bir köktür.",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "İlletli (Mu'tell) Kelimeler",
+      "osmanlica": "مُعْتَلّ",
+      "koken": "Arapça",
+      "etimoloji": "Arapça ‘muʿtell’ (ʿ-l-l) hastalıklı/illetli kökünden; illet harfi taşıdığı için çekimde değişime uğrayan kelimelerdir.",
+      "tanim": "Kökünde vav, ye veya elif (illet harfleri) bulunan kelimeler.",
+      "ornek": "‘Ḳavl’ kökünde vav illet harfidir.",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Mimli Masdar",
+      "osmanlica": "مَصْدَر مِيمِي",
+      "koken": "Arapça",
+      "etimoloji": "‘Mim’ harf adıdır; başına mim getirilen masdar kalıbına mimli masdar denir (mefʿal/mefʿil vb.).",
+      "tanim": "Başına mim eklenerek yapılan masdar/isim biçimi (mekteb, meclis gibi).",
+      "ornek": "‘Mekteb’ (k-t-b) mimli masdardır; yazma yeri/okul anlamı kazanmıştır.",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Mec'ûl Masdar",
+      "osmanlica": "مَصْدَر مَجْهُول",
+      "koken": "Arapça",
+      "etimoloji": "Arapça ‘mechûl’ (c-h-l) bilinmeyen, edilgen anlamındadır; failin değil nesnenin/fiilin edilgen anlamının öne çıktığı kullanım için söylenir (ders bağlamında özel kullanımına dikkat edilir).",
+      "tanim": "Ders terminolojisinde belirli kalıplarla anılan masdar/isim türü (bağlam: mec'ûl/meçhul kullanımları).",
+      "ornek": "Edilgen anlam taşıyan ‘maʿlûm/mechûl’ ayrımı Arapça fiil bilgisinde geçer.",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "İsm-i Fâil",
+      "osmanlica": "اِسْمِ فَاعِل",
+      "koken": "Arapça",
+      "etimoloji": "‘İsm’ ad, ‘fāʿil’ (f-ʿ-l) yapan/işleyen demektir. Fiili yapanı gösteren isim kalıbıdır.",
+      "tanim": "Fiili gerçekleştiren özneyi/işi yapanı bildiren türemiş isim (kâtib ‘yazan’).",
+      "ornek": "‘Kâtib’ (كاتب) yazan/katip anlamında ism-i faildir.",
+      "kaynak": "PAU CTLE; Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "İsm-i Mef'ûl",
+      "osmanlica": "اِسْمِ مَفْعُول",
+      "koken": "Arapça",
+      "etimoloji": "‘Mefʿûl’ (f-ʿ-l) yapılmış, kendisine iş yapılmış anlamındadır.",
+      "tanim": "Fiilin kendisine yapıldığı nesneyi/durumunu bildiren türemiş isim (mektûb ‘yazılmış’).",
+      "ornek": "‘Mektûb’ (مكتوب) yazılmış/mektup anlamında ism-i mefʿuldür.",
+      "kaynak": "PAU CTLE; Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "İf'âl Bâbı",
+      "osmanlica": "اِفْعَال",
+      "koken": "Arapça",
+      "etimoloji": "Arapça vezin adı; ‘ifʿâl’ kalıbı genellikle geçişlilik/kettirgenlik veya bir hâle sokma anlamı verir. ‘Bâb’ (kapı/bölüm) gramerde kalıp sınıfıdır.",
+      "tanim": "Dört harfli mezîdünfih kalıplardan biri; kökün başına hemze, ikinci aslîden sonra elif getirir (اَكْرَمَ/ikrâm).",
+      "ornek": "‘İkrâm’ (اكرام) k-r-m kökünden ifʿâl babında masdardır.",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Tef'îl Bâbı",
+      "osmanlica": "تَفْعِيل",
+      "koken": "Arapça",
+      "etimoloji": "Arapça ‘tefʿîl’ kalıbı; ikinci kök harfinin şeddeli olmasıyla tanınır. Ettirgenlik/yoğunluk anlamları yaygındır.",
+      "tanim": "Mezîdünfih bablardan biri; ikinci aslî harf şeddelidir (تَعْلِيم/taʿlîm).",
+      "ornek": "‘Ta‘lîm’ (تعليم) öğretme anlamında tefʿîl masdarıdır.",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Tefa''ul Bâbı",
+      "osmanlica": "تَفَعُّل",
+      "koken": "Arapça",
+      "etimoloji": "Arapça ‘tefaʿʿul’ kalıbı; tefʿîlin dönüşlü/etkilenme biçimi olarak görülür. ‘Bâb’ kalıp kapısıdır.",
+      "tanim": "Beş harfli mezîdünfih bab; başta te, ikinci aslî şeddeli (تَعَلُّم/taʿallüm).",
+      "ornek": "‘Taʿallüm’ (تعلم) öğrenme anlamında tefaʿʿul masdarıdır.",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Tefâ'ul Bâbı",
+      "osmanlica": "تَفَاعُل",
+      "koken": "Arapça",
+      "etimoloji": "Arapça ‘tefāʿul’ kalıbı; karşılıklılık/işteşlik anlamı yaygındır.",
+      "tanim": "Altı harfli mezîdünfih bab; te + elif uzatması ile kurulur (تَعَاوُن/teʿâvün).",
+      "ornek": "‘Teâvün’ (تعاون) yardımlaşma anlamında tefâʿul masdarıdır.",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Müfâ'ale Bâbı",
+      "osmanlica": "مُفَاعَلَه",
+      "koken": "Arapça",
+      "etimoloji": "Arapça ‘mufāʿale’ kalıbı; iki taraf arasında karşılıklı iş/ilişki bildirir.",
+      "tanim": "Mezîdünfih bab; fāʿale/mufāʿale kalıbında karşılıklılık bildirir (muhârebe, mükâtebe).",
+      "ornek": "‘Muhârebe’ (محاربه) karşılıklı savaşma anlamındadır.",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Kıyasî İsm-i Fâil",
+      "osmanlica": "اِسْمِ فَاعِلِ قِيَاسِي",
+      "koken": "Arapça",
+      "etimoloji": "‘Kıyâs’ (ḳ-y-s) ölçme/karşılaştırma kökündendir; kurala göre ölçülebilen düzenli türetim demektir.",
+      "tanim": "Belirli vezin kurallarına göre düzenli türetilen ism-i fail biçimleri.",
+      "ornek": "Sülâsî mücerredde ‘fâʿil’ vezni kıyasî ism-i faildir (kâtib).",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Kıyasî İsm-i Mef'ûl",
+      "osmanlica": "اِسْمِ مَفْعُولِ قِيَاسِي",
+      "koken": "Arapça",
+      "etimoloji": "‘Kıyâs’ ölçüt/kurala uygunluk; ism-i mefʿulün kurallı türetilişini belirtir.",
+      "tanim": "Kuralına göre düzenli türetilen ism-i mefʿul biçimleri.",
+      "ornek": "Sülâsî mücerredde ‘mefʿûl’ vezni kıyasî ism-i mefʿuldür (mektûb).",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Tâ-i Merbûte (Kapalı Te)",
+      "osmanlica": "ة / تَاء مَرْبُوطَه",
+      "koken": "Arapça",
+      "etimoloji": "Arapça ‘tāʾ marbûṭa’ (r-b-ṭ bağlamak) bağlı/düğümlü te demektir; yuvarlak biçimi heye benzer, harekelendiğinde t sesi verir.",
+      "tanim": "Kelime sonunda yazılan, duraklamada h, vasılda t okunan yuvarlak te (ة).",
+      "ornek": "‘Mektebe’ sözcüğünde kapalı te, durumda t sesi verir.",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Manevî ve Semâî Müennes",
+      "osmanlica": "مُؤَنَّث مَعْنَوِي / سَمَاعِي",
+      "koken": "Arapça",
+      "etimoloji": "‘Müennes’ (dişil) Arapça; ‘manevî’ (m-ʿ-n) anlamla ilgili, ‘semâʿî’ (s-m-ʿ) işitmeye/dayanıma (geleneğe) bağlı demektir.",
+      "tanim": "Biçimsel dişilik alameti taşımayıp anlamı veya işitilen gelenek gereği dişil sayılan Arapça isimler.",
+      "ornek": "‘Şems’ (güneş) semâî/manevî müennes sayılan kelimelerdendir.",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Tesniye (-eyn / -ân)",
+      "osmanlica": "تَثْنِيَه",
+      "koken": "Arapça",
+      "etimoloji": "Arapça ‘tesniye’ (th-n-y) ikiye katlamak/ikililemek kökündendir. -ân (merfu) ve -eyn (mansub/mec rur) ekleriyle yapılır.",
+      "tanim": "Arapçada iki varlığı bildiren ikil sayı biçimi.",
+      "ornek": "‘Müslimeyn’ iki Müslüman anlamı verir.",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Cem'-i Sâlim",
+      "osmanlica": "جَمْعِ سَالِم",
+      "koken": "Arapça",
+      "etimoloji": "Arapça ‘cemʿ’ toplama/çoğul, ‘sâlim’ sağlam demektir; tekil biçim kırılmadan sonek eklenerek çoğul yapılır.",
+      "tanim": "Tekilin yapısı bozulmadan düzenli ekle kurulan çoğul (müslimîn, müslimât).",
+      "ornek": "‘Muallim’ → ‘muallimîn’ düzenli çoğuldur.",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    },
+    {
+      "terim": "Cem'-i Mükesser (Kırık Çoğul)",
+      "osmanlica": "جَمْعِ مُكَسَّر",
+      "koken": "Arapça",
+      "etimoloji": "Arapça ‘mükesser’ (k-s-r) kırılmış demektir; tekilin iç kalıbı değiştiği için ‘kırık’ çoğul denir.",
+      "tanim": "Tekilin iç ünlü/kalıbı değiştirilerek yapılan düzensiz Arapça çoğul.",
+      "ornek": "‘Kitâb’ → ‘kütüb’ kırık çoğuldur.",
+      "kaynak": "Osmanlı Türkçesi dersi"
+    }
+  ]
+}

@@ -204,6 +204,10 @@ def course_data(proj, slug):
     sozluk = d / "sozluk.json"
     if sozluk.exists():
         course["sozluk"] = json.loads(sozluk.read_text(encoding="utf-8"))
+    # Kavram sözlüğü: ders kavramlarının kökeni, etimolojisi ve örneği.
+    kavram_sozluk = d / "kavram_sozlugu.json"
+    if kavram_sozluk.exists():
+        course["kavramSozluk"] = json.loads(kavram_sozluk.read_text(encoding="utf-8"))
     # Kök Ailesi (#/kok): kökler, türeyen kelimeler ve kalıpları.
     kokler = d / "kokler.json"
     if kokler.exists():

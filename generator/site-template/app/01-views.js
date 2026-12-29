@@ -102,6 +102,7 @@
             <a class="btn ghost" href="#/course/${c.slug}/exams">Çıkmış / sınavlar</a>
             <a class="btn ghost" href="#/oyunlar?ders=${c.slug}">Bulmaca ve oyunlar</a>
             ${c.okunus ? `<a class="btn ghost" href="#/harfler">Harf atölyesi</a>` : ""}
+            ${c.kavramSozluk ? `<a class="btn ghost" href="#/harfler?mod=kavramlar">Kavramlar sözlüğü (${(c.kavramSozluk.kavramlar || []).length})</a>` : ""}
             ${(c.okuma || []).length ? `<a class="btn ghost" href="#/okuma">Okuma parçaları (${c.okuma.length})</a>` : ""}
             ${(c.cizgi || []).map((u) => `<a class="btn ghost" href="#/course/${c.slug}/cizgi/${u.unite}">Çizgi roman: Ünite ${u.unite}</a>`).join("")}
             <a class="btn ghost" href="#/course/${c.slug}/sozluk">Sözlük destesi${glossDeck(c.slug).length ? ` (${glossDeck(c.slug).length})` : ""}</a>

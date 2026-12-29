@@ -2,7 +2,7 @@
 """Ders verisini OKF (Open Knowledge Format) v0.2 bundle'ına çevirir.
 
 Kaynak:
-  courses.json, data/<slug>/{study_plan,quiz,manifest,unit_infographics,sozluk,kokler,cizgi}.json,
+  courses.json, data/<slug>/{study_plan,quiz,manifest,unit_infographics,sozluk,kavram_sozlugu,kokler,cizgi}.json,
   site/interactive.js (window.INTERACTIVE), artifacts/catalog.json
 
 assets/ ve artifacts/ git'e girmez. Bulunmadıklarında (ör. temiz bir klon)
@@ -484,6 +484,8 @@ def main() -> int:
         book_units = load_book_units(slug)
         sozluk_path = ROOT / "data" / slug / "sozluk.json"
         sozluk = load_json(sozluk_path) if sozluk_path.exists() else {}
+        kavram_sozluk_path = ROOT / "data" / slug / "kavram_sozlugu.json"
+        kavram_sozluk = load_json(kavram_sozluk_path) if kavram_sozluk_path.exists() else {}
         kokler_path = ROOT / "data" / slug / "kokler.json"
         kokler = load_json(kokler_path) if kokler_path.exists() else {}
         cizgi_path = ROOT / "data" / slug / "cizgi.json"
@@ -539,6 +541,7 @@ def main() -> int:
             f"# Yapı\n\n* [Bölümler](/courses/{slug}/chapters/index.md) ({len(chapters)})\n"
             + (f"* [Ders kitabı üniteleri](/courses/{slug}/units.md) ({len(book_units)})\n" if book_units else "")
             + (f"* [Kelime sözlüğü](/courses/{slug}/sozluk.md) ({len(sozluk)})\n" if sozluk else "")
+            + (f"* [Kavram sözlüğü](/courses/{slug}/kavram-sozlugu.md) ({len((kavram_sozluk.get('kavramlar') or []))})\n" if kavram_sozluk else "")
             + (f"* [Kök aileleri](/courses/{slug}/kokler.md) ({len(kokler['aileler'])})\n" if kokler else "")
             + (f"* [Çizgi roman senaryoları](/courses/{slug}/cizgi.md) ({len(cizgi.get('uniteler', []))} ünite)\n" if cizgi else "")
             + f"* [Quiz](/courses/{slug}/quiz.md)\n"
@@ -731,6 +734,34 @@ def main() -> int:
                 ("generated", f"{{ by: {ACTOR}, at: {NOW} }}"),
             ]
             write(OKF / "courses" / slug / "sozluk.md", fm(s_fm) + "\n".join(s_lines) + "\n")
+
+        # Kavram sözlüğü (kavram_sozlugu.json): ders kavramlarının kökeni ve etimolojik analizi
+        if kavram_sozluk:
+            kavramlar = kavram_sozluk.get("kavramlar") or []
+            refs = kavram_sozluk.get("referanslar") or []
+            k_lines = [
+                f"# {meta.get('subject', slug)} Kavram Sözlüğü\n",
+                "Ders kavramlarının kısa tanımı, kökeni ve etimolojik çözümlemesi.\n",
+            ]
+            if refs:
+                k_lines.append("Referans sözlükler: " + ", ".join(f"[{r.replace('https://','').replace('http://','').rstrip('/')}]({r})" for r in refs) + "\n")
+            k_lines += [
+                "| Kavram | Osmanlıca | Köken | Etimoloji | Tanım | Örnek |",
+                "|---|---|---|---|---|---|",
+            ]
+            for e in kavramlar:
+                k_lines.append("| " + " | ".join(md_escape_cell(x) for x in (
+                    e.get("terim", ""), e.get("osmanlica", ""), e.get("koken", ""),
+                    e.get("etimoloji", ""), e.get("tanim", ""), e.get("ornek", ""))) + " |")
+            k_fm = [
+                ("type", "Glossary"),
+                ("title", f"{meta.get('subject', slug)} kavram sözlüğü"),
+                ("course", slug),
+                ("entry_count", str(len(kavramlar))),
+                ("status", "stable"),
+                ("generated", f"{{ by: {ACTOR}, at: {NOW} }}"),
+            ]
+            write(OKF / "courses" / slug / "kavram-sozlugu.md", fm(k_fm) + "\n".join(k_lines) + "\n")
 
         # Kök Ailesi (kokler.json): kök başına türeyen kelimeler ve kalıpları
         if kokler:
