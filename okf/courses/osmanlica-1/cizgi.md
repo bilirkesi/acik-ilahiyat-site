@@ -3,7 +3,7 @@ type: Guide
 title: Osmanlı Türkçesi I çizgi roman senaryoları
 course: osmanlica-1
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-28T11:57:09Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-30T10:42:25Z }
 ---
 
 # Osmanlı Türkçesi I çizgi roman senaryoları
@@ -177,6 +177,85 @@ Kitap s. 106-109.
 1. Aşağıdakilerden hangisi cem'-i mükesser bir kelime değildir? Cevap: şikâyât (s. 106-108)
 2. Kâtib – ketebe, tâlib – talebe, vâris – verese çoğulları hangi cem'-i mükesser veznindedir? Cevap: fa'ale (s. 107)
 3. Aşağıdaki kelimelerden hangisi cem'-i mükesser (kırık çokluk) grubundandır? Cevap: terâkîb (s. 108)
+
+## Ünite 7: Yedi Kapılı Han: Aksâm-ı Seb'a ve Masdarlar
+
+Kitap s. 119-133. Yedi kapılı bir Anadolu kervansarayında her kapı bir harf kusurunu, avludaki terazi masdarları, iki kantar da ism-i fâil ile ism-i mef'ulü tartar. Mavi taş aslî harf, amber tuğla zâid harf, çatlak taş illet harfidir.
+
+### Şerit 1: Yedi Kapı: Aksâm-ı Seb'a
+
+Kitap s. 119-120.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Bu handa yedi kapı var. Soldaki üçü sağlam: sahih kökler. Sağdaki dördü çatlak: mu'tell kökler. Defne: Yani üç harfli her kök, harflerinin durumuna göre bu yedi kapıdan birine giriyor. | Aksâm-ı seb'a = yedi sınıf. 3 sahih (sâlim, mehmûz, muzâaf) + 4 mu'tell (misâl, ecvef, nâkıs, lefîf). | 119 |
+| 2 | Nuri: Birinci kapı: sâlim. Üç aslî harfte hemze yok, şedde yok, illet harfi yok. Defne: Sapasağlam üç taş; kusuru yok. | Sâlim = kusursuz kök: hemze/şedde/illet harfi bulunmaz (ketb, nasr, hamd). | 120 |
+| 3 | Nuri: İkinci kapı: mehmûz. Harflerden biri hemzedir; hemze birinci, ikinci ya da üçüncü harfte olabilir. Defne: Kabara hangi taşa gelirse gelsin kapı aynı: mehmûz. | Mehmûz = kökte hemze (ء) bulunan sahih kök (emr, se'l, kara'). | 120 |
+| 4 | Defne: İkinci ve üçüncü taş aynı; bant onları tek taş gibi tutuyor. Nuri: Bu muzâaf: şeddeli kök. Sahih sayılır ama sâlim değildir. | Muzâaf = ikinci ve üçüncü harf aynı (şeddeli): medd, şedd. Sahih ama sâlim değil. | 120 |
+| 5 | Defne: Üç sağlam, dört çatlak kemer; toplam yedi kapı. Nuri: Bunlar aksâm-ı seb'adır: kökü tartmadan önce hangi kapıdan girdiğini bil. | Özet: sâlim, mehmûz, muzâaf, misâl, ecvef, nâkıs, lefîf = aksâm-ı seb'a. | 119 |
+
+1. A?a??dakilerden hangisi s?lim fiile ?rnektir? Cevap: ketebe (s. 120)
+2. ?kinci ve ???nc? harfi ayn? olan (?eddeli) k?k hangi s?n?fa girer? Cevap: Muz?af (s. 120)
+
+### Şerit 2: İllet Kapıları: Misâl, Ecvef, Nâkıs, Lefîf
+
+Kitap s. 120-121.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Dördüncü kapı misâl: illet harfi baştadır. Birinci harf vav ya da yâ olursa kök misâldir. Defne: Kusur başta; diğer iki taş sağlam. | Misâl = illet harfi (vav/yâ) birinci kök harfinde (va'd, ysr). | 120 |
+| 2 | Nuri: Beşinci kapı ecvef: illet harfi ortadadır. Ortası boş/oyuk olduğu için 'ecvef' denir. Defne: Baş ve son sağlam; oyuk ortada. | Ecvef = illet harfi ikinci (orta) kök harfinde (kavl, bey'). | 120 |
+| 3 | Defne: Son taş eksik; kökün sonu kırılmış. Nuri: Altıncı kapı nâkıs: illet harfi sondadır. | Nâkıs = illet harfi üçüncü (son) kök harfinde (gazv, ramy). | 121 |
+| 4 | Nuri: Yedinci kapı lefîf: iki illet harfi var. Ayrıysa lefîf-i mefrûk, bitişikse lefîf-i makrûn. Defne: Ayrıkta arada sağlam taş var; bitişikte iki çatlak yan yana. | Lefîf-i mefrûk: illetler ayrı (v-…-y). Lefîf-i makrûn: illetler bitişik (…-v-y). | 121 |
+| 5 | Defne: Misâl başta, ecvef ortada, nâkıs sonda, lefîfte iki tane. Nuri: İllet harfinin yeri kapıyı belirler. | Mu'tell dört kapı: illetin yeri = misâl (1.), ecvef (2.), nâkıs (3.), lefîf (iki illet). | 121 |
+
+1. ?llet harfi k?k?n ba??nda ise bu k?k hangisidir? Cevap: Mis?l (s. 120)
+2. ?ki illet harfi biti?ik olan (son iki harf) lef?f t?r? hangisidir? Cevap: Lef?f-i makr?n (s. 121)
+
+### Şerit 3: Masdar Terazisi: Sülâsî Mücerred Masdarlar
+
+Kitap s. 121-125.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Masdar, kökün adıdır. Sülâsî mücerredde sadece üç aslî harf vardır; zâid harf yoktur. Defne: Terazide yalnız kök taşları duruyor. | Sülâsî mücerred masdar = üç harfli yalın kökün adı; zâid harf almaz. | 121 |
+| 2 | Nuri: Mücerred masdarlar üç, dört ya da beş harfli olabilir; ama hepsi aslî harflerden oluşur. Defne: Sayı değişse de hepsi kök taşı; amber tuğla yok. | Sülâsî mücerred masdarlar 3-5 harfli gelebilir; ölçüsü semâîdir (işitmeye bağlı). | 122 |
+| 3 | Nuri: Başa mim getirirsek mimli masdar olur: mef'al, mef'il, mef'ale... Defne: Mim başa geldi; anlam hâlâ masdar. | Mimli masdar = başa mim + masdar vezni (mef'al/mef'il/mef'ûl...); semâîdir. | 123 |
+| 4 | Defne: Terazi dengede; mimli olan da masdar tartıyor. Nuri: Evet; ama başı mimli her kelime masdar değildir; anlamına bak. | Mimli masdar masdar anlamı taşır; ism-i mekân/âlet/zaman da benzer gelebilir. | 123 |
+| 5 | Nuri: Bunlar sun'î (mec'ûl) masdardır: sıfat ya da isme -iyyet gibi ekle yapılır. Defne: Kökten değil, sonradan eklenmiş tuğlalarla kurulmuş. | Mec'ûl (sun'î) masdar: insân -> insâniyyet, hür -> hürriyyet (-iyyet eki). | 124 |
+
+1. S?l?s? m?cerred masdarlar?n vezinleri nas?l belirlenir? Cevap: Sem??dir (s. 122)
+2. A?a??dakilerden hangisi mec'?l (sun'?) masdara ?rnektir? Cevap: ins?niyyet (s. 124)
+
+### Şerit 4: Fâil Kantarı: İsm-i Fâil
+
+Kitap s. 125-127.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Bu kantar fâil kantarıdır: işi yapanı tartar. Defne: Çekiç işi yapanın simgesi. | İsm-i fâil = işi yapan/işin faili (fail). | 125 |
+| 2 | Defne: Yazan, taşıyan, okuyan... hepsi işi yapan. Nuri: Arapçada bunlara ism-i fâil deriz: kâtib, hâdim, kârî. | Örnekler: kâtib (yazan), âlim (bilen), hâdim (hizmet eden). | 125 |
+| 3 | Nuri: Sülâsî mücerredde ism-i fâil fâ'il veznindedir: iki taşın arasına elif (uzatma) girer. Defne: Kök aynı; araya giren tuğla 'yapan' anlamını veriyor. | Sülâsî mücerred ism-i fâil kalıbı: fâ'il (k-t-b -> kâtib). | 125 |
+| 4 | Nuri: Ecvef kökte orta harf illetlidir; ism-i fâil yapılınca şekli değişebilir. Defne: Oyuğu dolduran parça kalıbı koruyor. | Ecvef köklerde ism-i fâil çekimi: kavl -> kâil (orta harfin durumu değişir). | 126 |
+| 5 | Nuri: Muzâafta şedde çözülür; nâkısta son harf duruma göre değişir. Defne: Demek kök kusuru fâil kalıbını da etkiliyor. | Muzâaf ve nâkıs köklerde ism-i fâil çıkarırken illet/şedde kuralları uygulanır. | 126 |
+
+1. S?l?s? m?cerredde ism-i f?il hangi vezindedir? Cevap: f?'il (s. 125)
+2. 'K?tib' kelimesi ne anlama gelir? Cevap: Yazan (s. 125)
+
+### Şerit 5: Mef'ul Kantarı: İsm-i Mef'ul
+
+Kitap s. 127-129.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Bu kantar mef'ul kantarıdır: işi yapılmış olanı tartar. Defne: Paket yapılmış, hazırlanmış; yapan değil, yapılan. | İsm-i mef'ul = işi yapılmış olan (nesne). | 127 |
+| 2 | Nuri: Sülâsî mücerredde ism-i mef'ul çoğunlukla mef'ûl kalıbındadır: mektûb, mansûr. Defne: Başa mim, sondan önce vav; kök taşları yerinde. | Sülâsî mücerred ism-i mef'ul kalıbı: mef'ûl (k-t-b -> mektûb). | 127 |
+| 3 | Defne: Mavi yapanı, altın yapılmış olanı tartıyor. Nuri: Aynı kökten: kâtib yazan, mektûb yazılmış. | Aynı kök, iki kalıp: fâ'il (yapan) vs mef'ûl (yapılan). | 128 |
+| 4 | Nuri: Ecvef ve nâkıs köklerde mef'ûl kalıbı da kökün illetine göre değişir. Defne: Oyuk taş kalıbı çekince sıra kısaldı. | İlletli köklerde ism-i mef'ul çekimi kurallıdır; kök harfiyle karışabilir, dikkat. | 128 |
+| 5 | Defne: Önce kapı (kök sınıfı), sonra terazi (masdar), sonra kantar (fâil/mef'ul). Nuri: Sıra hep aynı: kökü tanı, kalıbı tart. | Ünite özeti: aksâm-ı seb'a -> sülâsî mücerred masdarlar -> ism-i fâil -> ism-i mef'ul. | 129 |
+
+1. S?l?s? m?cerredde ism-i mef'ul ?o?unlukla hangi vezindedir? Cevap: mef'?l (s. 127)
+2. 'Mekt?b' kelimesi hangi anlamdad?r? Cevap: Yaz?lm?? (s. 127)
 
 ## Ünite 8: Beş Çeşmeli Su Yolu: Mezîdünfih Masdarlar (I)
 

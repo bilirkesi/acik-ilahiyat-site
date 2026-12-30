@@ -1812,6 +1812,689 @@
       ]
     },
     {
+      "unite": 7,
+      "baslik": "Yedi Kapılı Han: Aksâm-ı Seb'a ve Masdarlar",
+      "sayfalar": "119-133",
+      "hafizaEvi": "Yedi kapılı bir Anadolu kervansarayında her kapı bir harf kusurunu, avludaki terazi masdarları, iki kantar da ism-i fâil ile ism-i mef'ulü tartar. Mavi taş aslî harf, amber tuğla zâid harf, çatlak taş illet harfidir.",
+      "kural": {
+        "metin": "Üç harfli kökü önce yedi kapıdan geçir (aksâm-ı seb'a): sahih üç kapı (sâlim, mehmûz, muzâaf), mu'tell dört kapı (misâl, ecvef, nâkıs, lefîf). Sonra teraziye koy: masdar kökün adıdır (sülâsî mücerred masdarlar semâîdir); ism-i fâil işi yapan, ism-i mef'ul işi yapılmış olandır.",
+        "a": {
+          "etiket": "Aksâm-ı Seb'a",
+          "anlam": "Yedi kök sınıfı: sâlim, mehmûz, muzâaf, misâl, ecvef, nâkıs, lefîf"
+        },
+        "b": {
+          "etiket": "Masdar / Fâil / Mef'ul",
+          "anlam": "Masdar = ad; ism-i fâil = yapan (fâ'il); ism-i mef'ul = yapılan (mef'ûl)"
+        },
+        "sayfa": "119"
+      },
+      "tuzaklar": [
+        {
+          "kelime": "Sâlim hangisi?",
+          "soru": "Muzâaf (şeddeli) bir kök sâlim midir?",
+          "cevap": "Hayır. Sâlimde hemze, şedde ve illet harfi (vav, yâ, elif) bulunmaz. Muzâaf ikinci ve üçüncü harfi aynı (şeddeli) köktür; sahih sayılır ama sâlim değildir.",
+          "serit": 1,
+          "panel": 4,
+          "sayfa": "120",
+          "sinav": "final"
+        },
+        {
+          "kelime": "Aksâm-ı seb'a",
+          "soru": "Aksâm-ı seb'a masdar vezinlerinin adı mıdır?",
+          "cevap": "Hayır. Aksâm-ı seb'a, sülâsî mücerred köklerin illet/hemze/şedde durumuna göre yedi sınıfıdır; masdar vezinleri ayrı bir konudur.",
+          "serit": 1,
+          "panel": 5,
+          "sayfa": "119",
+          "sinav": "final"
+        },
+        {
+          "kelime": "Mimli masdar",
+          "soru": "Başı mimli her kelime mimli masdar mıdır?",
+          "cevap": "Hayır. Mimli masdar masdar anlamı taşır; ism-i mekân, ism-i âlet ve ism-i zaman da benzer vezinlerde gelebilir, anlamlarına göre ayrılırlar.",
+          "serit": 3,
+          "panel": 4,
+          "sayfa": "123",
+          "sinav": "final"
+        },
+        {
+          "kelime": "İsm-i fâil",
+          "soru": "İsm-i fâil, fiilin yapıldığı nesneyi mi gösterir?",
+          "cevap": "Hayır. İsm-i fâil işi yapanı gösterir (kâtib = yazan); fiilin yapıldığı nesne ism-i mef'uldür (mektûb = yazılmış).",
+          "serit": 4,
+          "panel": 4,
+          "sayfa": "126",
+          "sinav": "final"
+        },
+        {
+          "kelime": "Mef'ul vezni",
+          "soru": "Sülâsî mücerredde ism-i mef'ul hep fâil vezninde midir?",
+          "cevap": "Hayır. Sülâsî mücerredde ism-i mef'ul çoğunlukla mef'ûl veznine gelir (ketebe -> mektûb). İsm-i fâil ise fâ'il kalıbındadır (kâtib).",
+          "serit": 5,
+          "panel": 4,
+          "sayfa": "128",
+          "sinav": "final"
+        }
+      ],
+      "ozet": {
+        "baslik": "Yedi Kapılı Han Özeti",
+        "sutunlar": [
+          "Kapı / Kalıp",
+          "Kural",
+          "Örnek"
+        ],
+        "satirlar": [
+          [
+            "Sahih / S?lim",
+            "Hemze, ?edde, illet harfi yok",
+            "ketb, nasr, hamd"
+          ],
+          [
+            "Mehm?z / Muz?af",
+            "Hemzeli = mehm?z; ?eddeli = muz?af",
+            "emr, se'l; medd, ?edd"
+          ],
+          [
+            "Mis?l, Ecvef, N?k?s, Lef?f",
+            "?llet harfinin yeri (mu'tell 4)",
+            "va'd, kavl, gazv, vahy/riv?yet"
+          ],
+          [
+            "S?l?s? M?cerred Masdar",
+            "?? asl? harf, z?idsiz; vezni sem??dir",
+            "fa'l, fi'l, fu'l, fu'?l"
+          ],
+          [
+            "Mimli Masdar",
+            "Ba?? mim; sem??, masdar anlam?nda",
+            "mef'al, mef'il, mef'ale"
+          ],
+          [
+            "Mec'?l (Sun'?) Masdar",
+            "S?fat/isme -iyyet ekiyle yap?lan masdar",
+            "ins?niyyet, h?rriyyet"
+          ],
+          [
+            "F?il (??i Yapan)",
+            "??i yapan; m?cerredde f?'il vezni",
+            "k?tib, ?lim"
+          ],
+          [
+            "Mef'ul (??i Yap?lan)",
+            "??i yap?lan; m?cerredde mef'?l vezni",
+            "mekt?b, ma'l?m"
+          ]
+        ],
+        "sayfa": "121-129"
+      },
+      "seritler": [
+        {
+          "id": 1,
+          "baslik": "Yedi Kapı: Aksâm-ı Seb'a",
+          "sayfalar": "119-120",
+          "paneller": [
+            {
+              "gorsel": "assets/osmanlica-1/cizgi/u7-s1-p1.webp",
+              "sahne": "Yedi kemerli kapısı olan kervansaray avlusu; solda üç sağlam, sağda dört çatlak kemer. Ortada boş bakır terazi ve iki kantar. Defne ile Nuri Hoca girişte.",
+              "balon": [
+                {
+                  "kim": "Nuri",
+                  "metin": "Bu handa yedi kapı var. Soldaki üçü sağlam: sahih kökler. Sağdaki dördü çatlak: mu'tell kökler."
+                },
+                {
+                  "kim": "Defne",
+                  "metin": "Yani üç harfli her kök, harflerinin durumuna göre bu yedi kapıdan birine giriyor."
+                }
+              ],
+              "kanca": "Aksâm-ı seb'a = yedi sınıf. 3 sahih (sâlim, mehmûz, muzâaf) + 4 mu'tell (misâl, ecvef, nâkıs, lefîf).",
+              "sayfa": "119"
+            },
+            {
+              "gorsel": "assets/osmanlica-1/cizgi/u7-s1-p2.webp",
+              "sahne": "Birinci kapı önünde üç sağlam mavi taş sırada. Nuri Hoca taşları gösteriyor.",
+              "balon": [
+                {
+                  "kim": "Nuri",
+                  "metin": "Birinci kapı: sâlim. Üç aslî harfte hemze yok, şedde yok, illet harfi yok."
+                },
+                {
+                  "kim": "Defne",
+                  "metin": "Sapasağlam üç taş; kusuru yok."
+                }
+              ],
+              "kanca": "Sâlim = kusursuz kök: hemze/şedde/illet harfi bulunmaz (ketb, nasr, hamd).",
+              "sayfa": "120"
+            },
+            {
+              "gorsel": "assets/osmanlica-1/cizgi/u7-s1-p3.webp",
+              "sahne": "İkinci kapı önünde üç mavi taştan ilkinin üstünde bakır kabara; Nuri Hoca aynı kabarayı üçüncü taşın yanında tutuyor.",
+              "balon": [
+                {
+                  "kim": "Nuri",
+                  "metin": "İkinci kapı: mehmûz. Harflerden biri hemzedir; hemze birinci, ikinci ya da üçüncü harfte olabilir."
+                },
+                {
+                  "kim": "Defne",
+                  "metin": "Kabara hangi taşa gelirse gelsin kapı aynı: mehmûz."
+                }
+              ],
+              "kanca": "Mehmûz = kökte hemze (ء) bulunan sahih kök (emr, se'l, kara').",
+              "sayfa": "120"
+            },
+            {
+              "gorsel": "assets/osmanlica-1/cizgi/u7-s1-p4.webp",
+              "sahne": "Üçüncü kapı önünde ikinci ve üçüncü taş ikiz, çift bakır bantla sarılı.",
+              "balon": [
+                {
+                  "kim": "Defne",
+                  "metin": "İkinci ve üçüncü taş aynı; bant onları tek taş gibi tutuyor."
+                },
+                {
+                  "kim": "Nuri",
+                  "metin": "Bu muzâaf: şeddeli kök. Sahih sayılır ama sâlim değildir."
+                }
+              ],
+              "kanca": "Muzâaf = ikinci ve üçüncü harf aynı (şeddeli): medd, şedd. Sahih ama sâlim değil.",
+              "sayfa": "120"
+            },
+            {
+              "gorsel": "assets/osmanlica-1/cizgi/u7-s1-p5.webp",
+              "sahne": "Avlunun geniş görünümü: yedi kapı, her eşikte o kapının nesnesi; Defne parmakla sayıyor.",
+              "balon": [
+                {
+                  "kim": "Defne",
+                  "metin": "Üç sağlam, dört çatlak kemer; toplam yedi kapı."
+                },
+                {
+                  "kim": "Nuri",
+                  "metin": "Bunlar aksâm-ı seb'adır: kökü tartmadan önce hangi kapıdan girdiğini bil."
+                }
+              ],
+              "kanca": "Özet: sâlim, mehmûz, muzâaf, misâl, ecvef, nâkıs, lefîf = aksâm-ı seb'a.",
+              "sayfa": "119"
+            }
+          ],
+          "sorular": [
+            {
+              "soru": "A?a??dakilerden hangisi s?lim fiile ?rnektir?",
+              "secenekler": [
+                "ketebe",
+                "ve'ade",
+                "k?le",
+                "medde",
+                "reme"
+              ],
+              "cevap": 0,
+              "sayfa": "120"
+            },
+            {
+              "soru": "?kinci ve ???nc? harfi ayn? olan (?eddeli) k?k hangi s?n?fa girer?",
+              "secenekler": [
+                "S?lim",
+                "Mehm?z",
+                "Muz?af",
+                "Mis?l",
+                "Lef?f"
+              ],
+              "cevap": 2,
+              "sayfa": "120"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "baslik": "İllet Kapıları: Misâl, Ecvef, Nâkıs, Lefîf",
+          "sayfalar": "120-121",
+          "paneller": [
+            {
+              "gorsel": "assets/osmanlica-1/cizgi/u7-s2-p1.webp",
+              "sahne": "Dördüncü kapıda Defne kandille ilk taşı aydınlatıyor; ilk taş çatlak, diğer ikisi sağlam.",
+              "balon": [
+                {
+                  "kim": "Nuri",
+                  "metin": "Dördüncü kapı misâl: illet harfi baştadır. Birinci harf vav ya da yâ olursa kök misâldir."
+                },
+                {
+                  "kim": "Defne",
+                  "metin": "Kusur başta; diğer iki taş sağlam."
+                }
+              ],
+              "kanca": "Misâl = illet harfi (vav/yâ) birinci kök harfinde (va'd, ysr).",
+              "sayfa": "120"
+            },
+            {
+              "gorsel": "assets/osmanlica-1/cizgi/u7-s2-p2.webp",
+              "sahne": "Beşinci kapıda ortası oyuk mavi taş; Nuri oyuğu gösteriyor.",
+              "balon": [
+                {
+                  "kim": "Nuri",
+                  "metin": "Beşinci kapı ecvef: illet harfi ortadadır. Ortası boş/oyuk olduğu için 'ecvef' denir."
+                },
+                {
+                  "kim": "Defne",
+                  "metin": "Baş ve son sağlam; oyuk ortada."
+                }
+              ],
+              "kanca": "Ecvef = illet harfi ikinci (orta) kök harfinde (kavl, bey').",
+              "sayfa": "120"
+            },
+            {
+              "gorsel": "assets/osmanlica-1/cizgi/u7-s2-p3.webp",
+              "sahne": "Altıncı kapıda son taş kırık; Defne kırık parçayı yerden alıyor.",
+              "balon": [
+                {
+                  "kim": "Defne",
+                  "metin": "Son taş eksik; kökün sonu kırılmış."
+                },
+                {
+                  "kim": "Nuri",
+                  "metin": "Altıncı kapı nâkıs: illet harfi sondadır."
+                }
+              ],
+              "kanca": "Nâkıs = illet harfi üçüncü (son) kök harfinde (gazv, ramy).",
+              "sayfa": "121"
+            },
+            {
+              "gorsel": "assets/osmanlica-1/cizgi/u7-s2-p4.webp",
+              "sahne": "Yedinci kapıda iki sıra yan yana: solda ilk ve son taş çatlak, ortada sağlam taş var; sağda son iki taş çatlak bitişik.",
+              "balon": [
+                {
+                  "kim": "Nuri",
+                  "metin": "Yedinci kapı lefîf: iki illet harfi var. Ayrıysa lefîf-i mefrûk, bitişikse lefîf-i makrûn."
+                },
+                {
+                  "kim": "Defne",
+                  "metin": "Ayrıkta arada sağlam taş var; bitişikte iki çatlak yan yana."
+                }
+              ],
+              "kanca": "Lefîf-i mefrûk: illetler ayrı (v-…-y). Lefîf-i makrûn: illetler bitişik (…-v-y).",
+              "sayfa": "121"
+            },
+            {
+              "gorsel": "assets/osmanlica-1/cizgi/u7-s2-p5.webp",
+              "sahne": "Defne dört çatlak kemerli kapı boyunca yürüyüp her eşiğe sırayla bir nesne koyuyor; Nuri onaylıyor.",
+              "balon": [
+                {
+                  "kim": "Defne",
+                  "metin": "Misâl başta, ecvef ortada, nâkıs sonda, lefîfte iki tane."
+                },
+                {
+                  "kim": "Nuri",
+                  "metin": "İllet harfinin yeri kapıyı belirler."
+                }
+              ],
+              "kanca": "Mu'tell dört kapı: illetin yeri = misâl (1.), ecvef (2.), nâkıs (3.), lefîf (iki illet).",
+              "sayfa": "121"
+            }
+          ],
+          "sorular": [
+            {
+              "soru": "?llet harfi k?k?n ba??nda ise bu k?k hangisidir?",
+              "secenekler": [
+                "Ecvef",
+                "N?k?s",
+                "Mis?l",
+                "Muz?af",
+                "S?lim"
+              ],
+              "cevap": 2,
+              "sayfa": "120"
+            },
+            {
+              "soru": "?ki illet harfi biti?ik olan (son iki harf) lef?f t?r? hangisidir?",
+              "secenekler": [
+                "Lef?f-i mefr?k",
+                "Lef?f-i makr?n",
+                "Mis?l",
+                "Ecvef",
+                "N?k?s"
+              ],
+              "cevap": 1,
+              "sayfa": "121"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "baslik": "Masdar Terazisi: Sülâsî Mücerred Masdarlar",
+          "sayfalar": "121-125",
+          "paneller": [
+            {
+              "gorsel": "assets/osmanlica-1/cizgi/u7-s3-p1.webp",
+              "sahne": "Avluda büyük bakır terazi; sol kefede sadece üç mavi taş, amber tuğla yok.",
+              "balon": [
+                {
+                  "kim": "Nuri",
+                  "metin": "Masdar, kökün adıdır. Sülâsî mücerredde sadece üç aslî harf vardır; zâid harf yoktur."
+                },
+                {
+                  "kim": "Defne",
+                  "metin": "Terazide yalnız kök taşları duruyor."
+                }
+              ],
+              "kanca": "Sülâsî mücerred masdar = üç harfli yalın kökün adı; zâid harf almaz.",
+              "sayfa": "121"
+            },
+            {
+              "gorsel": "assets/osmanlica-1/cizgi/u7-s3-p2.webp",
+              "sahne": "Terazinin yanındaki sırada üçlü, dörtlü, beşli taş grupları; Nuri üçlüyü kaldırıyor.",
+              "balon": [
+                {
+                  "kim": "Nuri",
+                  "metin": "Mücerred masdarlar üç, dört ya da beş harfli olabilir; ama hepsi aslî harflerden oluşur."
+                },
+                {
+                  "kim": "Defne",
+                  "metin": "Sayı değişse de hepsi kök taşı; amber tuğla yok."
+                }
+              ],
+              "kanca": "Sülâsî mücerred masdarlar 3-5 harfli gelebilir; ölçüsü semâîdir (işitmeye bağlı).",
+              "sayfa": "122"
+            },
+            {
+              "gorsel": "assets/osmanlica-1/cizgi/u7-s3-p3.webp",
+              "sahne": "Nuri, üç mavi taşın başına yuvarlak demir halkalı bir amber tuğla koyuyor.",
+              "balon": [
+                {
+                  "kim": "Nuri",
+                  "metin": "Başa mim getirirsek mimli masdar olur: mef'al, mef'il, mef'ale..."
+                },
+                {
+                  "kim": "Defne",
+                  "metin": "Mim başa geldi; anlam hâlâ masdar."
+                }
+              ],
+              "kanca": "Mimli masdar = başa mim + masdar vezni (mef'al/mef'il/mef'ûl...); semâîdir.",
+              "sayfa": "123"
+            },
+            {
+              "gorsel": "assets/osmanlica-1/cizgi/u7-s3-p4.webp",
+              "sahne": "Terazi dengede: bir kefede üç mavi taş, diğerinde aynı üç taş + başta halkalı amber tuğla.",
+              "balon": [
+                {
+                  "kim": "Defne",
+                  "metin": "Terazi dengede; mimli olan da masdar tartıyor."
+                },
+                {
+                  "kim": "Nuri",
+                  "metin": "Evet; ama başı mimli her kelime masdar değildir; anlamına bak."
+                }
+              ],
+              "kanca": "Mimli masdar masdar anlamı taşır; ism-i mekân/âlet/zaman da benzer gelebilir.",
+              "sayfa": "123"
+            },
+            {
+              "gorsel": "assets/osmanlica-1/cizgi/u7-s3-p5.webp",
+              "sahne": "Defne satır sonuna iki amber tuğla ekliyor: biri çift bakır bantlı, diğeri düz kapatıcı.",
+              "balon": [
+                {
+                  "kim": "Nuri",
+                  "metin": "Bunlar sun'î (mec'ûl) masdardır: sıfat ya da isme -iyyet gibi ekle yapılır."
+                },
+                {
+                  "kim": "Defne",
+                  "metin": "Kökten değil, sonradan eklenmiş tuğlalarla kurulmuş."
+                }
+              ],
+              "kanca": "Mec'ûl (sun'î) masdar: insân -> insâniyyet, hür -> hürriyyet (-iyyet eki).",
+              "sayfa": "124"
+            }
+          ],
+          "sorular": [
+            {
+              "soru": "S?l?s? m?cerred masdarlar?n vezinleri nas?l belirlenir?",
+              "secenekler": [
+                "K?yast?r",
+                "Sem??dir",
+                "Her ikisi",
+                "Sadece sarf ile",
+                "Sadece nahiv ile"
+              ],
+              "cevap": 1,
+              "sayfa": "122"
+            },
+            {
+              "soru": "A?a??dakilerden hangisi mec'?l (sun'?) masdara ?rnektir?",
+              "secenekler": [
+                "nasr",
+                "ketb",
+                "ins?niyyet",
+                "zarb",
+                "ilm"
+              ],
+              "cevap": 2,
+              "sayfa": "124"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "baslik": "Fâil Kantarı: İsm-i Fâil",
+          "sayfalar": "125-127",
+          "paneller": [
+            {
+              "gorsel": "assets/osmanlica-1/cizgi/u7-s4-p1.webp",
+              "sahne": "Sağdaki mavi bakır kantar; üstünde çekiç tutan bir el simgesi. Defne ve Nuri yanında.",
+              "balon": [
+                {
+                  "kim": "Nuri",
+                  "metin": "Bu kantar fâil kantarıdır: işi yapanı tartar."
+                },
+                {
+                  "kim": "Defne",
+                  "metin": "Çekiç işi yapanın simgesi."
+                }
+              ],
+              "kanca": "İsm-i fâil = işi yapan/işin faili (fail).",
+              "sayfa": "125"
+            },
+            {
+              "gorsel": "assets/osmanlica-1/cizgi/u7-s4-p2.webp",
+              "sahne": "Avluda kâtip, hizmetçi ve okuyucu; Defne onları izliyor.",
+              "balon": [
+                {
+                  "kim": "Defne",
+                  "metin": "Yazan, taşıyan, okuyan... hepsi işi yapan."
+                },
+                {
+                  "kim": "Nuri",
+                  "metin": "Arapçada bunlara ism-i fâil deriz: kâtib, hâdim, kârî."
+                }
+              ],
+              "kanca": "Örnekler: kâtib (yazan), âlim (bilen), hâdim (hizmet eden).",
+              "sayfa": "125"
+            },
+            {
+              "gorsel": "assets/osmanlica-1/cizgi/u7-s4-p3.webp",
+              "sahne": "Mavi kantarda üç mavi taşın birinci ile ikincisi arasına bir amber tuğla sıkıştırılıyor.",
+              "balon": [
+                {
+                  "kim": "Nuri",
+                  "metin": "Sülâsî mücerredde ism-i fâil fâ'il veznindedir: iki taşın arasına elif (uzatma) girer."
+                },
+                {
+                  "kim": "Defne",
+                  "metin": "Kök aynı; araya giren tuğla 'yapan' anlamını veriyor."
+                }
+              ],
+              "kanca": "Sülâsî mücerred ism-i fâil kalıbı: fâ'il (k-t-b -> kâtib).",
+              "sayfa": "125"
+            },
+            {
+              "gorsel": "assets/osmanlica-1/cizgi/u7-s4-p4.webp",
+              "sahne": "Mavi kantarda ortası oyuk taşın oyuğuna küçük amber kama yerleştiriliyor; Defne boş sayfaya not alıyor.",
+              "balon": [
+                {
+                  "kim": "Nuri",
+                  "metin": "Ecvef kökte orta harf illetlidir; ism-i fâil yapılınca şekli değişebilir."
+                },
+                {
+                  "kim": "Defne",
+                  "metin": "Oyuğu dolduran parça kalıbı koruyor."
+                }
+              ],
+              "kanca": "Ecvef köklerde ism-i fâil çekimi: kavl -> kâil (orta harfin durumu değişir).",
+              "sayfa": "126"
+            },
+            {
+              "gorsel": "assets/osmanlica-1/cizgi/u7-s4-p5.webp",
+              "sahne": "Mavi kantarda iki sıra: birinde ikiz taşlar çift bantlı, diğerinde son taş kırık ve amber boncuk boşluğu kapatıyor.",
+              "balon": [
+                {
+                  "kim": "Nuri",
+                  "metin": "Muzâafta şedde çözülür; nâkısta son harf duruma göre değişir."
+                },
+                {
+                  "kim": "Defne",
+                  "metin": "Demek kök kusuru fâil kalıbını da etkiliyor."
+                }
+              ],
+              "kanca": "Muzâaf ve nâkıs köklerde ism-i fâil çıkarırken illet/şedde kuralları uygulanır.",
+              "sayfa": "126"
+            }
+          ],
+          "sorular": [
+            {
+              "soru": "S?l?s? m?cerredde ism-i f?il hangi vezindedir?",
+              "secenekler": [
+                "mef'?l",
+                "f?'il",
+                "if'?l",
+                "tef'?l",
+                "mif'?l"
+              ],
+              "cevap": 1,
+              "sayfa": "125"
+            },
+            {
+              "soru": "'K?tib' kelimesi ne anlama gelir?",
+              "secenekler": [
+                "Yaz?lm??",
+                "Yazan",
+                "Yaz?",
+                "Yazd?ran",
+                "Yaz?lacak"
+              ],
+              "cevap": 1,
+              "sayfa": "125"
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "baslik": "Mef'ul Kantarı: İsm-i Mef'ul",
+          "sayfalar": "127-129",
+          "paneller": [
+            {
+              "gorsel": "assets/osmanlica-1/cizgi/u7-s5-p1.webp",
+              "sahne": "Soldaki altın bakır kantar; kefesinde mühürlü kapalı paket. Defne ve Nuri pakete bakıyor.",
+              "balon": [
+                {
+                  "kim": "Nuri",
+                  "metin": "Bu kantar mef'ul kantarıdır: işi yapılmış olanı tartar."
+                },
+                {
+                  "kim": "Defne",
+                  "metin": "Paket yapılmış, hazırlanmış; yapan değil, yapılan."
+                }
+              ],
+              "kanca": "İsm-i mef'ul = işi yapılmış olan (nesne).",
+              "sayfa": "127"
+            },
+            {
+              "gorsel": "assets/osmanlica-1/cizgi/u7-s5-p2.webp",
+              "sahne": "Altın kantarda Defne sıra diziyor: başta halkalı amber tuğla, iki mavi taş, küçük amber tuğla, üçüncü mavi taş.",
+              "balon": [
+                {
+                  "kim": "Nuri",
+                  "metin": "Sülâsî mücerredde ism-i mef'ul çoğunlukla mef'ûl kalıbındadır: mektûb, mansûr."
+                },
+                {
+                  "kim": "Defne",
+                  "metin": "Başa mim, sondan önce vav; kök taşları yerinde."
+                }
+              ],
+              "kanca": "Sülâsî mücerred ism-i mef'ul kalıbı: mef'ûl (k-t-b -> mektûb).",
+              "sayfa": "127"
+            },
+            {
+              "gorsel": "assets/osmanlica-1/cizgi/u7-s5-p3.webp",
+              "sahne": "İki kantar yan yana: mavi kantarda çekiç, altın kantarda mühürlü paket; Defne ikisinin arasında.",
+              "balon": [
+                {
+                  "kim": "Defne",
+                  "metin": "Mavi yapanı, altın yapılmış olanı tartıyor."
+                },
+                {
+                  "kim": "Nuri",
+                  "metin": "Aynı kökten: kâtib yazan, mektûb yazılmış."
+                }
+              ],
+              "kanca": "Aynı kök, iki kalıp: fâ'il (yapan) vs mef'ûl (yapılan).",
+              "sayfa": "128"
+            },
+            {
+              "gorsel": "assets/osmanlica-1/cizgi/u7-s5-p4.webp",
+              "sahne": "Altın kantarda ortası oyuk taş ile yanındaki amber tuğla birleşip sıra kısalıyor; Defne şaşırıyor.",
+              "balon": [
+                {
+                  "kim": "Nuri",
+                  "metin": "Ecvef ve nâkıs köklerde mef'ûl kalıbı da kökün illetine göre değişir."
+                },
+                {
+                  "kim": "Defne",
+                  "metin": "Oyuk taş kalıbı çekince sıra kısaldı."
+                }
+              ],
+              "kanca": "İlletli köklerde ism-i mef'ul çekimi kurallıdır; kök harfiyle karışabilir, dikkat.",
+              "sayfa": "128"
+            },
+            {
+              "gorsel": "assets/osmanlica-1/cizgi/u7-s5-p5.webp",
+              "sahne": "Geç öğleden sonra Defne ve Nuri avludan çıkıyor; arkada yedi kapı ve iki kantar görünüyor.",
+              "balon": [
+                {
+                  "kim": "Defne",
+                  "metin": "Önce kapı (kök sınıfı), sonra terazi (masdar), sonra kantar (fâil/mef'ul)."
+                },
+                {
+                  "kim": "Nuri",
+                  "metin": "Sıra hep aynı: kökü tanı, kalıbı tart."
+                }
+              ],
+              "kanca": "Ünite özeti: aksâm-ı seb'a -> sülâsî mücerred masdarlar -> ism-i fâil -> ism-i mef'ul.",
+              "sayfa": "129"
+            }
+          ],
+          "sorular": [
+            {
+              "soru": "S?l?s? m?cerredde ism-i mef'ul ?o?unlukla hangi vezindedir?",
+              "secenekler": [
+                "f?'il",
+                "fa'?l",
+                "mef'?l",
+                "if'?l",
+                "f?'?l"
+              ],
+              "cevap": 2,
+              "sayfa": "127"
+            },
+            {
+              "soru": "'Mekt?b' kelimesi hangi anlamdad?r?",
+              "secenekler": [
+                "Yazan",
+                "Yaz?",
+                "Yaz?lm??",
+                "Yazd?ran",
+                "Yaz?c?"
+              ],
+              "cevap": 2,
+              "sayfa": "127"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "unite": 8,
       "baslik": "Beş Çeşmeli Su Yolu: Mezîdünfih Masdarlar (I)",
       "sayfalar": "141-153",
