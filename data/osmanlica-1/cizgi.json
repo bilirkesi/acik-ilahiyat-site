@@ -2015,11 +2015,11 @@
           ],
           "sorular": [
             {
-              "soru": "A?a??dakilerden hangisi s?lim fiile ?rnektir?",
+              "soru": "Aşağıdakilerden hangisi sâlim fiile örnektir?",
               "secenekler": [
                 "ketebe",
                 "ve'ade",
-                "k?le",
+                "ḳāle",
                 "medde",
                 "reme"
               ],
@@ -2027,13 +2027,13 @@
               "sayfa": "120"
             },
             {
-              "soru": "?kinci ve ???nc? harfi ayn? olan (?eddeli) k?k hangi s?n?fa girer?",
+              "soru": "İkinci ve üçüncü harfi aynı olan (şeddeli) kök hangi sınıfa girer?",
               "secenekler": [
-                "S?lim",
-                "Mehm?z",
-                "Muz?af",
-                "Mis?l",
-                "Lef?f"
+                "Sâlim",
+                "Mehmûz",
+                "Muzâaf",
+                "Misâl",
+                "Lefîf"
               ],
               "cevap": 2,
               "sayfa": "120"
@@ -2128,25 +2128,25 @@
           ],
           "sorular": [
             {
-              "soru": "?llet harfi k?k?n ba??nda ise bu k?k hangisidir?",
+              "soru": "İllet harfi kökün başında ise bu kök hangisidir?",
               "secenekler": [
                 "Ecvef",
-                "N?k?s",
-                "Mis?l",
-                "Muz?af",
-                "S?lim"
+                "Nâkıs",
+                "Misâl",
+                "Muzâaf",
+                "Sâlim"
               ],
               "cevap": 2,
               "sayfa": "120"
             },
             {
-              "soru": "?ki illet harfi biti?ik olan (son iki harf) lef?f t?r? hangisidir?",
+              "soru": "İki illet harfi bitişik olan (son iki harf) lefîf türü hangisidir?",
               "secenekler": [
-                "Lef?f-i mefr?k",
-                "Lef?f-i makr?n",
-                "Mis?l",
+                "Lefîf-i mefrûk",
+                "Lefîf-i makrûn",
+                "Misâl",
                 "Ecvef",
-                "N?k?s"
+                "Nâkıs"
               ],
               "cevap": 1,
               "sayfa": "121"
@@ -2241,10 +2241,10 @@
           ],
           "sorular": [
             {
-              "soru": "S?l?s? m?cerred masdarlar?n vezinleri nas?l belirlenir?",
+              "soru": "Sülâsî mücerred masdarların vezinleri nasıl belirlenir?",
               "secenekler": [
-                "K?yast?r",
-                "Sem??dir",
+                "Kıyastır",
+                "Semâîdir",
                 "Her ikisi",
                 "Sadece sarf ile",
                 "Sadece nahiv ile"
@@ -2253,11 +2253,11 @@
               "sayfa": "122"
             },
             {
-              "soru": "A?a??dakilerden hangisi mec'?l (sun'?) masdara ?rnektir?",
+              "soru": "Aşağıdakilerden hangisi mec'ûl (sun'î) masdara örnektir?",
               "secenekler": [
                 "nasr",
                 "ketb",
-                "ins?niyyet",
+                "insâniyyet",
                 "zarb",
                 "ilm"
               ],
@@ -2354,25 +2354,25 @@
           ],
           "sorular": [
             {
-              "soru": "S?l?s? m?cerredde ism-i f?il hangi vezindedir?",
+              "soru": "Sülâsî mücerredde ism-i fâil hangi vezindedir?",
               "secenekler": [
-                "mef'?l",
-                "f?'il",
-                "if'?l",
-                "tef'?l",
-                "mif'?l"
+                "mef'ûl",
+                "fâ'il",
+                "if'âl",
+                "tef'îl",
+                "mif'âl"
               ],
               "cevap": 1,
               "sayfa": "125"
             },
             {
-              "soru": "'K?tib' kelimesi ne anlama gelir?",
+              "soru": "'Kâtib' kelimesi ne anlama gelir?",
               "secenekler": [
-                "Yaz?lm??",
+                "Yazılmış",
                 "Yazan",
-                "Yaz?",
-                "Yazd?ran",
-                "Yaz?lacak"
+                "Yazı",
+                "Yazdıran",
+                "Yazılacak"
               ],
               "cevap": 1,
               "sayfa": "125"
@@ -2467,25 +2467,25 @@
           ],
           "sorular": [
             {
-              "soru": "S?l?s? m?cerredde ism-i mef'ul ?o?unlukla hangi vezindedir?",
+              "soru": "Sülâsî mücerredde ism-i mef'ul çoğunlukla hangi vezindedir?",
               "secenekler": [
-                "f?'il",
-                "fa'?l",
-                "mef'?l",
-                "if'?l",
-                "f?'?l"
+                "fâ'il",
+                "fa'îl",
+                "mef'ûl",
+                "if'âl",
+                "fü'ûl"
               ],
               "cevap": 2,
               "sayfa": "127"
             },
             {
-              "soru": "'Mekt?b' kelimesi hangi anlamdad?r?",
+              "soru": "'Mektûb' kelimesi hangi anlamdadır?",
               "secenekler": [
                 "Yazan",
-                "Yaz?",
-                "Yaz?lm??",
-                "Yazd?ran",
-                "Yaz?c?"
+                "Yazı",
+                "Yazılmış",
+                "Yazdıran",
+                "Yazıcı"
               ],
               "cevap": 2,
               "sayfa": "127"
