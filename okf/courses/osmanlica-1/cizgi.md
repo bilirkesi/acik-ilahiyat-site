@@ -3,7 +3,7 @@ type: Guide
 title: Osmanlı Türkçesi I çizgi roman senaryoları
 course: osmanlica-1
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-30T11:04:44Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-30T11:22:08Z }
 ---
 
 # Osmanlı Türkçesi I çizgi roman senaryoları
@@ -190,7 +190,7 @@ Kitap s. 119-120.
 |---|---|---|---|
 | 1 | Nuri: Bu handa yedi kapı var. Soldaki üçü sağlam: sahih kökler. Sağdaki dördü çatlak: mu'tell kökler. Defne: Yani üç harfli her kök, harflerinin durumuna göre bu yedi kapıdan birine giriyor. | Aksâm-ı seb'a = yedi sınıf. 3 sahih (sâlim, mehmûz, muzâaf) + 4 mu'tell (misâl, ecvef, nâkıs, lefîf). | 119 |
 | 2 | Nuri: Birinci kapı: sâlim. Üç aslî harfte hemze yok, şedde yok, illet harfi yok. Defne: Sapasağlam üç taş; kusuru yok. | Sâlim = kusursuz kök: hemze/şedde/illet harfi bulunmaz (ketb, nasr, hamd). | 120 |
-| 3 | Nuri: İkinci kapı: mehmûz. Harflerden biri hemzedir; hemze birinci, ikinci ya da üçüncü harfte olabilir. Defne: Kabara hangi taşa gelirse gelsin kapı aynı: mehmûz. | Mehmûz = kökte hemze (ء) bulunan sahih kök (emr, se'l, kara'). | 120 |
+| 3 | Nuri: İkinci kapı: mehmûz. Harflerden biri hemzedir; hemze birinci, ikinci ya da üçüncü harfte olabilir. Defne: Kabara hangi taşa gelirse gelsin kapı aynı: mehmûz. | Mehmûz = kökte hemze (ء) bulunan sahih kök (emr, se'l, ḳara'). | 120 |
 | 4 | Defne: İkinci ve üçüncü taş aynı; bant onları tek taş gibi tutuyor. Nuri: Bu muzâaf: şeddeli kök. Sahih sayılır ama sâlim değildir. | Muzâaf = ikinci ve üçüncü harf aynı (şeddeli): medd, şedd. Sahih ama sâlim değil. | 120 |
 | 5 | Defne: Üç sağlam, dört çatlak kemer; toplam yedi kapı. Nuri: Bunlar aksâm-ı seb'adır: kökü tartmadan önce hangi kapıdan girdiğini bil. | Özet: sâlim, mehmûz, muzâaf, misâl, ecvef, nâkıs, lefîf = aksâm-ı seb'a. | 119 |
 
