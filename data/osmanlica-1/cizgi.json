@@ -2041,13 +2041,13 @@
      ],
      "ses": {
       "dosya": "audio/osmanlica-1/cizgi-u7-s1.mp3",
-      "sure": 58.5,
+      "sure": 60.2,
       "paneller": [
        0.0,
-       14.47,
-       24.78,
-       36.33,
-       48.24
+       15.11,
+       25.5,
+       37.01,
+       49.36
       ],
       "kaynak": "Chatterbox açık kaynak TTS"
      }
