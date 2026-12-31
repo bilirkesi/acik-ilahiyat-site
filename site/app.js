@@ -7891,8 +7891,10 @@
   // Hangi derslerde açık olduğu university.json "ai.courses" ile seçilir.
   const AI_COURSES = new Set(((U.ai || {}).courses || []).filter((s) => bySlug[s]));
   const AI_MODELS = [
-    { id: "Qwen3.5-0.8B", label: "Hafif: Qwen3.5 0.8B (yaklaşık 450 MB)" },
-    { id: "Qwen3.5-2B", label: "Daha iyi: Qwen3.5 2B (yaklaşık 1,1 GB)" },
+    // İş bilgisayarında (Intel Xe-LPG) denendi: 2B kaynaklı, düzgün Türkçe cevap verdi; 0.8B aynı
+    // cümleyi tekrarlayan döngülere girdi. Varsayılan 2B, 0.8B yalnız zayıf cihazlar için.
+    { id: "Qwen3.5-2B", label: "Önerilen: Qwen3.5 2B (yaklaşık 1,1 GB)" },
+    { id: "Qwen3.5-0.8B", label: "Hafif: Qwen3.5 0.8B (yaklaşık 450 MB, daha zayıf)" },
   ];
   const AI_KEY = CONFIG.storageKey + ".yz";
   const AI_CTX = 3;
@@ -7968,6 +7970,16 @@
 
   // Motor bir kez yüklenir; model değişince yeniden yüklenir.
   let aiLib = null, aiEngine = null, aiLoaded = "", aiBusy = false;
+  // Motoru ve worker'ını tamamen bırakır. Model değişince reload() eski modeli ekran kartında tutup
+  // "device lost" verdi; hata sonrası da motor bozuk kalıyordu ("Object has already been disposed").
+  // Bu yüzden her iki durumda motor kapatılır ve sonraki soru yenisini açar.
+  async function aiDrop() {
+    const eng = aiEngine;
+    aiEngine = null; aiLoaded = "";
+    if (!eng) return;
+    try { await Promise.race([eng.unload(), new Promise((r) => setTimeout(r, 3000))]); } catch (e) { /* zaten ölü */ }
+    try { if (eng.__worker) eng.__worker.terminate(); } catch (e) { /* yok */ }
+  }
   async function aiImport() {
     if (!aiLib) aiLib = import(`./vendor/webllm/web-llm.js${VERSION ? "?v=" + VERSION : ""}`).catch((e) => { aiLib = null; throw e; });
     return aiLib;
@@ -7992,7 +8004,9 @@
       if (e.data && e.data.kind === "yz-fail") reject(new Error(e.data.content));
     }));
     try {
-      return await Promise.race([lib.CreateWebWorkerMLCEngine(worker, id, { initProgressCallback: progress }), failed]);
+      const eng = await Promise.race([lib.CreateWebWorkerMLCEngine(worker, id, { initProgressCallback: progress }), failed]);
+      eng.__worker = worker;
+      return eng;
     } catch (e) { worker.terminate(); throw e; }
   }
   // WebLLM ilerlemeyi yalnız bir parça (~35 MB) bitince artırır; arada süre ve inen MB gösterilir ki
@@ -8028,7 +8042,7 @@
       const base = sel.value;
       try {
         const lib = await aiImport();
-        if (aiEngine && aiLoaded.startsWith(base)) { await aiEngine.unload(); aiEngine = null; aiLoaded = ""; }
+        if (aiEngine && aiLoaded.startsWith(base)) await aiDrop();
         for (const suf of ["-q4f16_1-MLC", "-q4f32_1-MLC"]) await lib.deleteModelAllInfoInCache(base + suf);
       } catch (e) { /* önbellek zaten boş */ }
       const st = aiState(); delete st.ready[base]; aiSave(st);
@@ -8058,8 +8072,10 @@
           const timer = setInterval(tick, 1000);
           try {
             const lib = await aiImport();
-            const progress = (r) => { last = r; tick(); };
-            if (aiEngine) { aiEngine.setInitProgressCallback(progress); await aiEngine.reload(id); } else aiEngine = await aiCreateEngine(lib, id, progress);
+            // Yüzde geri gitmesin: WebLLM bitişte bir an daha küçük bir değer bildirebiliyor.
+            const progress = (r) => { if (!last || (r.progress || 0) >= (last.progress || 0)) last = r; tick(); };
+            await aiDrop();
+            aiEngine = await aiCreateEngine(lib, id, progress);
           } finally { clearInterval(timer); }
           aiLoaded = id;
           st.ready[base] = 1; aiSave(st);
@@ -8071,7 +8087,8 @@
         stop.hidden = false;
         let text = "";
         const stream = await aiEngine.chat.completions.create({
-          messages: aiMessages(q, docs), temperature: 0.2, max_tokens: 320, stream: true,
+          // repetition_penalty: küçük model aynı cümleyi/kelimeyi döngüyle tekrarlıyordu.
+          messages: aiMessages(q, docs), temperature: 0.2, max_tokens: 320, stream: true, repetition_penalty: 1.15,
           extra_body: { enable_thinking: false },
         });
         for await (const chunk of stream) {
@@ -8082,8 +8099,8 @@
         out.innerHTML = (answered ? aiAnswerHtml(text, docs) : esc(AI_NONE)) + aiSourcesHtml(docs);
         say("Bu cevap bu cihazda üretildi. Numaralar hazır cevaplara gider.");
       } catch (e) {
-        say("Model çalıştırılamadı: " + (e && e.message ? e.message : e) + ". Daha hafif modeli dene ya da sayfayı yenile.");
-        if (aiEngine && /lost|memory|device/i.test(String(e && e.message))) { aiEngine = null; aiLoaded = ""; }
+        say("Model çalıştırılamadı: " + (e && e.message ? e.message : e) + ". Tekrar Cevapla'ya bas; yine olmazsa hafif modeli dene ya da sayfayı yenile.");
+        await aiDrop();
       } finally {
         aiBusy = false; go.disabled = false; sel.disabled = false; stop.hidden = true;
       }

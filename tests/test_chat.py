@@ -448,6 +448,16 @@ class TestOnDeviceAnswer(unittest.TestCase):
         self.assertIn('TEMPLATE_DIR / "yz-worker.js", site / "yz-worker.js"', build)
         self.assertNotIn("yz-worker", build.split("SHELL_FILES = ", 1)[1].split("]", 1)[0])
 
+    def test_engine_is_dropped_on_error_and_model_switch(self) -> None:
+        """reload() eski modeli GPU'da tutup "device lost" verdi; hata sonrası motor ölü kalıyordu."""
+        src = app_source()
+        body = src.split("go.onclick = async () => {", 1)[1].split("\n    };\n", 1)[0]
+        self.assertNotIn(".reload(", body)
+        self.assertIn("await aiDrop();\n            aiEngine = await aiCreateEngine(", body)
+        self.assertIn("} catch (e) {", body)
+        self.assertIn("await aiDrop();", body.split("} catch (e) {", 1)[1])
+        self.assertIn("repetition_penalty:", body)
+
     def test_no_model_call_without_sources(self) -> None:
         src = app_source()
         body = src.split("go.onclick = async () => {", 1)[1]
