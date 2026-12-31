@@ -2041,15 +2041,15 @@
      ],
      "ses": {
       "dosya": "audio/osmanlica-1/cizgi-u7-s1.mp3",
-      "sure": 66.4,
+      "sure": 58.5,
       "paneller": [
        0.0,
-       16.91,
-       28.8,
-       43.19,
-       55.4
+       14.47,
+       24.78,
+       36.33,
+       48.24
       ],
-      "kaynak": "Edge TTS (Defne: EmelNeural, Nuri: AhmetNeural)"
+      "kaynak": "Chatterbox açık kaynak TTS"
      }
     },
     {
@@ -2166,15 +2166,15 @@
      ],
      "ses": {
       "dosya": "audio/osmanlica-1/cizgi-u7-s2.mp3",
-      "sure": 57.0,
+      "sure": 56.7,
       "paneller": [
        0.0,
-       12.59,
-       25.16,
-       33.62,
-       47.65
+       11.59,
+       22.74,
+       31.53,
+       45.84
       ],
-      "kaynak": "Edge TTS (Defne: EmelNeural, Nuri: AhmetNeural)"
+      "kaynak": "Chatterbox açık kaynak TTS"
      }
     },
     {
@@ -2291,15 +2291,15 @@
      ],
      "ses": {
       "dosya": "audio/osmanlica-1/cizgi-u7-s3.mp3",
-      "sure": 57.1,
+      "sure": 57.2,
       "paneller": [
        0.0,
-       12.81,
-       25.01,
-       35.23,
-       45.49
+       11.07,
+       24.18,
+       33.77,
+       43.48
       ],
-      "kaynak": "Edge TTS (Defne: EmelNeural, Nuri: AhmetNeural)"
+      "kaynak": "Chatterbox açık kaynak TTS"
      }
     },
     {
@@ -2416,15 +2416,15 @@
      ],
      "ses": {
       "dosya": "audio/osmanlica-1/cizgi-u7-s4.mp3",
-      "sure": 51.5,
+      "sure": 51.4,
       "paneller": [
        0.0,
-       8.1,
-       18.34,
-       31.24,
-       41.72
+       8.39,
+       17.98,
+       31.61,
+       41.56
       ],
-      "kaynak": "Edge TTS (Defne: EmelNeural, Nuri: AhmetNeural)"
+      "kaynak": "Chatterbox açık kaynak TTS"
      }
     },
     {
@@ -2541,15 +2541,15 @@
      ],
      "ses": {
       "dosya": "audio/osmanlica-1/cizgi-u7-s5.mp3",
-      "sure": 51.3,
+      "sure": 54.3,
       "paneller": [
        0.0,
-       9.88,
-       21.53,
-       30.59,
-       40.26
+       10.87,
+       23.06,
+       32.13,
+       42.28
       ],
-      "kaynak": "Edge TTS (Defne: EmelNeural, Nuri: AhmetNeural)"
+      "kaynak": "Chatterbox açık kaynak TTS"
      }
     }
    ]
