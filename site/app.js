@@ -7706,10 +7706,12 @@
     return chatIndex;
   }
 
-  function chatSearch(q, limit, slug) {
+  // Korpustaki her kaydi soruya gore puanlar. chatSearch (hazir cevap) ve aiContext (cihaz ici
+  // modelin dayanacagi kaynaklar) ayni puani kullanir, yalniz esikleri farklidir.
+  function chatScore(q, slug) {
     const idx = chatBuildIndex();
     const query = chatTokens(q);
-    if (!query.length) return [];
+    if (!query.length) return { floor: 0, scored: [] };
     // Bir jetonun butun korpusta yaygin olmasi zayif kanittir: "ne", "nasil" gibi kelimeler
     // her yerde gecer. Iki kural birlikte calisir:
     //  - taban (floor): en iyi olasi toplam puanin altinda kalan eslesmeler reddedilir.
@@ -7717,7 +7719,6 @@
     //    hic bulunmayan bir kelime (yazim hatasi ya da alakasiz kelime) kapsami dusurur,
     //    boylece alakasiz bir soruya zayif bir karsilik gosterilmez.
     const totalIdf = query.reduce((s, t) => s + Math.log(1 + idx.n / (idx.df.get(t) || 1)), 0);
-    const floor = totalIdf * 0.34;
     const docs = slug ? idx.docs.filter((d) => d.slug === slug) : idx.docs;
     const scored = [];
     for (const d of docs) {
@@ -7729,12 +7730,17 @@
         if (d.qTokens.has(t)) { score += 3 * idf; hitIdf += idf; qIdf += idf; }   // soru basliginda gecmesi guclu bir isaret
         else if (d.aTokens.has(t)) { score += 1 * idf; hitIdf += idf; }  // cevap icinde gecmesi zayif bir isaret
       }
-      if (score >= floor && hitIdf / totalIdf >= 0.4) scored.push({ score, qIdf, doc: d });
+      if (score > 0) scored.push({ score, qIdf, cov: hitIdf / totalIdf, doc: d });
     }
     // Esit puanda soru basliginda gecen kayit one cikar: anahtar kelimeyi soruda gecen kayit
     // yalnizca cevabinda gecen kayittan daha ilgili.
     scored.sort((a, b) => (b.score - a.score) || (b.qIdf - a.qIdf));
-    return scored.slice(0, limit || 5);
+    return { floor: totalIdf * 0.34, scored };
+  }
+
+  function chatSearch(q, limit, slug) {
+    const { floor, scored } = chatScore(q, slug);
+    return scored.filter((h) => h.score >= floor && h.cov >= 0.4).slice(0, limit || 5);
   }
 
   // Cevap metnindeki [1] atif isaretlerini kaynak listesine baglayan ust bilgiye cevirir.
@@ -7822,6 +7828,7 @@
           return `<button class="chat-chip${slug === s ? " on" : ""}" type="button" data-chat-course="${esc(s)}">${esc(c ? c.subject : s)}</button>`;
         }).join("")}</div>` : ""}
       <div id="chat-results">${body}</div>
+      ${aiCardHtml(slug)}
       ${q ? "" : chatSuggestionsHtml(slug)}`;
   }
 
@@ -7871,7 +7878,187 @@
         input.focus();
       };
     });
+    bindAi(slug, input);
     if (!input.value) input.focus();
+  }
+
+  // ---- cihaz içi yapay zekâ cevabı (#/soru, deneme) ---------------------------
+  // Site statik kalır: soru hiçbir sunucuya gitmez. Küçük bir dil modeli öğrencinin kendi
+  // tarayıcısında WebGPU ile çalışır (WebLLM, vendor/webllm/, yalnız düğmeye basınca import()).
+  // Model ağırlıkları ilk kullanımda Hugging Face'ten bir kez iner ve tarayıcının önbelleğinde
+  // kalır; sonra internetsiz çalışır. Model yalnız chat.js'ten bulunan kaynak cevaplara dayanır
+  // (aiContext) ve her cümlede [n] ile hangisine dayandığını yazar; kaynak yoksa model çağrılmaz.
+  // Hangi derslerde açık olduğu university.json "ai.courses" ile seçilir.
+  const AI_COURSES = new Set(((U.ai || {}).courses || []).filter((s) => bySlug[s]));
+  const AI_MODELS = [
+    { id: "Qwen3.5-0.8B", label: "Hafif: Qwen3.5 0.8B (yaklaşık 450 MB)" },
+    { id: "Qwen3.5-2B", label: "Daha iyi: Qwen3.5 2B (yaklaşık 1,1 GB)" },
+  ];
+  const AI_KEY = CONFIG.storageKey + ".yz";
+  const AI_CTX = 4;
+  const AI_NONE = "Kaynaklarda bu sorunun cevabı yok.";
+  const aiOn = (slug) => !!slug && AI_COURSES.has(slug);
+  function aiState() {
+    try {
+      const s = JSON.parse(localStorage.getItem(AI_KEY) || "{}");
+      return { model: AI_MODELS.some((m) => m.id === s.model) ? s.model : AI_MODELS[0].id, ready: s.ready && typeof s.ready === "object" ? s.ready : {} };
+    } catch (e) { return { model: AI_MODELS[0].id, ready: {} }; }
+  }
+  function aiSave(st) { try { localStorage.setItem(AI_KEY, JSON.stringify(st)); } catch (e) { /* özel mod */ } }
+
+  // Modelin dayanacağı kaynaklar: hazır cevaptan gevşek eşik (kapsam %25), en çok AI_CTX kayıt.
+  function aiContext(q, slug) {
+    return chatScore(q, slug).scored.filter((h) => h.cov >= 0.25).slice(0, AI_CTX).map((h) => h.doc);
+  }
+  // İstem: numaralı kaynaklar + soru. Kaynak cevaplardaki [n] işaretleri (asıl kaynak listesine
+  // gider) atılır; model yalnız kendi numaralarını görsün.
+  function aiMessages(q, docs) {
+    const ctx = docs.map((d, i) => `[${i + 1}] Soru: ${d.item.q}\nCevap: ${String(d.item.a || "").replace(/\s*\[\d+(?:\s*,\s*\d+)*\]/g, "")}`).join("\n\n");
+    return [
+      { role: "system", content: "Sen bir ders asistanısın. Yalnızca kullanıcının verdiği numaralı kaynaklara dayanarak Türkçe cevap ver. "
+        + "2-4 kısa cümle yaz. Her cümlenin sonuna dayandığın kaynağın numarasını [1] biçiminde yaz. "
+        + "Kaynaklarda olmayan bilgi ekleme. Cevap kaynaklarda yoksa yalnızca \"" + AI_NONE + "\" yaz." },
+      { role: "user", content: "Kaynaklar:\n" + ctx + "\n\nSoru: " + String(q).slice(0, 500) },
+    ];
+  }
+  // Modelin düşünme bloğu (<think>…</think>, kapanmamışı da) cevaba girmez.
+  const aiClean = (t) => String(t || "").replace(/<think>[\s\S]*?(<\/think>|$)/g, "").trim();
+  // Cevap metni kaçışlanır; [n] işaretleri kaynağın bölümüne bağlanır. Aralık dışı numara düz kalır.
+  function aiAnswerHtml(text, docs) {
+    return esc(aiClean(text)).replace(/\[(\d+(?:\s*,\s*\d+)*)\]/g, (m, nums) => {
+      const parts = nums.split(/\s*,\s*/).map(Number).filter((n) => n >= 1 && docs[n - 1]);
+      if (!parts.length) return m;
+      return "[" + parts.map((n) => {
+        const d = docs[n - 1];
+        return `<a class="chat-ref" href="#/course/${esc(d.slug)}/chapter/${esc(d.item.chapter)}" title="${esc(d.item.q)}">${n}</a>`;
+      }).join(", ") + "]";
+    });
+  }
+  function aiSourcesHtml(docs) {
+    return `<details class="chat-srcs"><summary>Dayandığı cevaplar (${docs.length})</summary><ol>${docs.map((d, i) =>
+      `<li><span class="chat-src-n">${i + 1}</span><a href="#/course/${esc(d.slug)}/chapter/${esc(d.item.chapter)}">${esc(d.item.q)}</a> <span class="muted">· ${esc(d.item.chapter)}. bölüm</span></li>`).join("")}</ol></details>`;
+  }
+
+  function aiCardHtml(slug) {
+    if (!AI_COURSES.size) return "";
+    if (!aiOn(slug)) {
+      const first = [...AI_COURSES][0];
+      return `<p class="muted yz-hint">Deneme: <a href="#/soru?ders=${esc(first)}">${esc(bySlug[first].subject)}</a> dersinde soruyu bu cihazda çalışan bir yapay zekâ da cevaplayabilir.</p>`;
+    }
+    const st = aiState();
+    return `<section class="chat-card yz-card" id="yz-card">
+      <h3>Yapay zekâyla cevapla <span class="chip">deneme</span></h3>
+      <p class="muted">Küçük bir dil modeli bu cihazda çalışır; sorun hiçbir yere gönderilmez. Model ilk kullanımda
+      bir kez indirilir (Wi-Fi önerilir), sonra internetsiz çalışır. Cevabı yalnız bu dersin hazır cevaplarından kurar
+      ve dayandığı cevabı numarayla gösterir. Küçük model yanılabilir: önemli bir bilgide numaraya tıklayıp kaynağa bak.</p>
+      <div class="btn-row">
+        <select id="yz-model" aria-label="Model">${AI_MODELS.map((m) =>
+          `<option value="${esc(m.id)}"${m.id === st.model ? " selected" : ""}>${esc(m.label)}${st.ready[m.id] ? " · indirildi" : ""}</option>`).join("")}</select>
+        <button class="btn" type="button" id="yz-go">Cevapla</button>
+        <button class="btn ghost" type="button" id="yz-stop" hidden>Durdur</button>
+        <button class="btn ghost" type="button" id="yz-del"${st.ready[st.model] ? "" : " hidden"}>Modeli sil</button>
+      </div>
+      <p class="muted yz-status" id="yz-status" aria-live="polite"></p>
+      <div class="chat-a" id="yz-out"></div>
+    </section>`;
+  }
+
+  // Motor bir kez yüklenir; model değişince yeniden yüklenir.
+  let aiLib = null, aiEngine = null, aiLoaded = "", aiBusy = false;
+  async function aiImport() {
+    if (!aiLib) aiLib = import(`./vendor/webllm/web-llm.js${VERSION ? "?v=" + VERSION : ""}`).catch((e) => { aiLib = null; throw e; });
+    return aiLib;
+  }
+  // Ekran kartı yarı duyarlıklı sayıyı (shader-f16) destekliyorsa daha küçük q4f16 sürümü seçilir.
+  async function aiModelId(base) {
+    let f16 = false;
+    try { const ad = await navigator.gpu.requestAdapter(); f16 = !!(ad && ad.features.has("shader-f16")); } catch (e) { /* yok */ }
+    return base + (f16 ? "-q4f16_1-MLC" : "-q4f32_1-MLC");
+  }
+  // İndirilen kütüphane çevrimdışı da açılsın: sw.js "pu-pack-" önbelleklerine bakar.
+  function aiKeepLibOffline() {
+    if (!("caches" in window)) return;
+    caches.open("pu-pack-yz").then((c) => c.add(new URL("vendor/webllm/web-llm.js", location.href).href)).catch(() => null);
+  }
+
+  function bindAi(slug, input) {
+    const card = document.getElementById("yz-card");
+    if (!card || !input) return;
+    const go = document.getElementById("yz-go");
+    const stop = document.getElementById("yz-stop");
+    const del = document.getElementById("yz-del");
+    const sel = document.getElementById("yz-model");
+    const status = document.getElementById("yz-status");
+    const out = document.getElementById("yz-out");
+    const say = (t) => { status.textContent = t; };
+    if (!navigator.gpu) {
+      go.disabled = true;
+      say("Bu tarayıcı cihaz içi modeli çalıştıramıyor (WebGPU yok). Android'de güncel Chrome, iPhone'da iOS 26 Safari ya da bilgisayarda güncel Chrome/Edge gerekir.");
+      return;
+    }
+    sel.onchange = () => {
+      const st = aiState(); st.model = sel.value; aiSave(st);
+      del.hidden = !st.ready[sel.value];
+    };
+    stop.onclick = () => { if (aiEngine) aiEngine.interruptGenerate(); };
+    del.onclick = async () => {
+      if (aiBusy) return;
+      const base = sel.value;
+      try {
+        const lib = await aiImport();
+        if (aiEngine && aiLoaded.startsWith(base)) { await aiEngine.unload(); aiEngine = null; aiLoaded = ""; }
+        for (const suf of ["-q4f16_1-MLC", "-q4f32_1-MLC"]) await lib.deleteModelAllInfoInCache(base + suf);
+      } catch (e) { /* önbellek zaten boş */ }
+      const st = aiState(); delete st.ready[base]; aiSave(st);
+      del.hidden = true;
+      sel.querySelector(`option[value="${base}"]`).textContent = AI_MODELS.find((m) => m.id === base).label;
+      say("Model bu cihazdan silindi.");
+    };
+    go.onclick = async () => {
+      if (aiBusy) return;
+      const q = input.value.trim();
+      if (!q) { say("Önce sorunu yaz."); input.focus(); return; }
+      const docs = aiContext(q, slug);
+      out.innerHTML = "";
+      if (!docs.length) { say("Bu derste soruna yakın bir hazır cevap yok; model uydurmasın diye cevaplamıyorum."); return; }
+      const base = sel.value;
+      const st = aiState();
+      if (navigator.onLine === false && !st.ready[base]) { say("İnternet yok ve bu model bu cihaza henüz inmedi. İnternete bağlanınca bir kez indir."); return; }
+      aiBusy = true; go.disabled = true; sel.disabled = true;
+      try {
+        const id = await aiModelId(base);
+        if (!aiEngine || aiLoaded !== id) {
+          say(st.ready[base] ? "Model açılıyor…" : "Model indiriliyor… Bu yalnız ilk seferde olur.");
+          const lib = await aiImport();
+          const progress = (r) => say((st.ready[base] ? "Model açılıyor: " : "Model indiriliyor: ") + Math.round((r.progress || 0) * 100) + "%");
+          if (aiEngine) await aiEngine.reload(id); else aiEngine = await lib.CreateMLCEngine(id, { initProgressCallback: progress });
+          aiLoaded = id;
+          st.ready[base] = 1; aiSave(st);
+          del.hidden = false;
+          sel.querySelector(`option[value="${base}"]`).textContent = AI_MODELS.find((m) => m.id === base).label + " · indirildi";
+          aiKeepLibOffline();
+        }
+        say("Cevap yazılıyor…");
+        stop.hidden = false;
+        let text = "";
+        const stream = await aiEngine.chat.completions.create({
+          messages: aiMessages(q, docs), temperature: 0.2, max_tokens: 320, stream: true,
+          extra_body: { enable_thinking: false },
+        });
+        for await (const chunk of stream) {
+          text += (chunk.choices[0] && chunk.choices[0].delta && chunk.choices[0].delta.content) || "";
+          out.innerHTML = aiAnswerHtml(text, docs);
+        }
+        const answered = aiClean(text);
+        out.innerHTML = (answered ? aiAnswerHtml(text, docs) : esc(AI_NONE)) + aiSourcesHtml(docs);
+        say("Bu cevap bu cihazda üretildi. Numaralar hazır cevaplara gider.");
+      } catch (e) {
+        say("Model çalıştırılamadı: " + (e && e.message ? e.message : e) + ". Daha hafif modeli dene ya da sayfayı yenile.");
+        if (aiEngine && /lost|memory|device/i.test(String(e && e.message))) { aiEngine = null; aiLoaded = ""; }
+      } finally {
+        aiBusy = false; go.disabled = false; sel.disabled = false; stop.hidden = true;
+      }
+    };
   }
 
   // ---- CourseGraph arama sayfası (#/ara) ------------------------------------

@@ -38,9 +38,10 @@ Export (`data/` → site/bundle):
 - `export_okf.py` — course data → `okf/`; reads every input before wiping, so a broken input leaves the old bundle.
 
 Release (`site/` → host):
-- `verify_site.py` — artifact contract run by `.github/workflows/static.yml` before and after publishing (shell files, CSP, `pu-version` = `sw.js` `VERSION`, size limits, WebP listed in `data.js`); `--deploy` fails on a leaked `AGENTS.md`, `--url` polls the live version.
+- `verify_site.py` — artifact contract run by `.github/workflows/static.yml` before and after publishing (shell files, CSP: `script-src` is `'self'` or `'self' 'wasm-unsafe-eval'`, `pu-version` = `sw.js` `VERSION`, size limits, WebP listed in `data.js`); `--deploy` fails on a leaked `AGENTS.md`, `--url` polls the live version.
 - `smoke_live.py [BASE_URL] [--sitemap] [--wait SN]` — post-publish content check: the live `app.js` carries the shipped fix markers (page-intersection panel lookup, bank-filtered counts, unit-filter empty state, stale `?p=` fallback, `UNREVIEWABLE`), `cizgi.js` the book-page fix, `data.js` `window.UNREVIEWABLE`, `index.html` CSP + `pu-version`, and (with `--sitemap`) every sitemap URL answers 200. `--wait` retries while markers are missing — GitHub Pages propagates files per edge, so a single-shot check races the CDN (deploy #246); `static.yml`'s last step runs it with `--wait 240`. `tests/test_smoke_live.py` keeps its markers in sync with the source, so tests never hit the network.
 - `vendor_katex.py` — downloads KaTeX 0.16.9 into `generator/site-template/vendor/katex/` against pinned SHA-256s; `--check` verifies offline. Bump `VERSION`, `BASE`, `FILES` together.
+- `vendor_webllm.py` — extracts WebLLM 0.2.89 (`lib/index.js` → `web-llm.js`, `LICENSE`) from the npm tarball into `generator/site-template/vendor/webllm/` against pinned SHA-256s; `--check` verifies offline. On a bump, also check that every `AI_MODELS` id still exists in the new model list (`tests/test_chat.py` does).
 
 Infographic QA/repair: `compare_nlm_infographics.py`, `fix_infographic_text.py`, `generate_nlm_infographics.py`, `ocr_infographics.ps1`, `recreate_*.py` (rebuild infographic HTML/PNG from a structure manifest).
 
@@ -69,7 +70,7 @@ Validation:
 - Stdlib only; Pillow only where noted for image work.
 
 ## Verification
-- `py -3 scripts/check_quiz_answers.py`, `py -3 scripts/verify_site.py site`, `py -3 scripts/vendor_katex.py --check` exit 0.
+- `py -3 scripts/check_quiz_answers.py`, `py -3 scripts/verify_site.py site`, `py -3 scripts/vendor_katex.py --check`, `py -3 scripts/vendor_webllm.py --check` exit 0.
 - `py -3 scripts/audit_sources.py` before regenerating a course's content.
 - `py -3 -m unittest discover -s tests`.
 

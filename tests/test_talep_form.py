@@ -3,6 +3,7 @@ anahtar university.json'dan gelir ve gönderilemeyen mesaj cihazda kuyrukta bekl
 from __future__ import annotations
 
 import json
+import re
 import sys
 import unittest
 from pathlib import Path
@@ -16,7 +17,11 @@ sys.path.insert(0, str(ROOT / "generator" / "scripts"))
 class TalepFormTest(unittest.TestCase):
     def test_csp_allows_only_web3forms_for_connect(self):
         html = (TEMPLATE / "index.html").read_text(encoding="utf-8")
-        self.assertIn("connect-src 'self' https://api.web3forms.com;", html)
+        # connect-src: form (Web3Forms) + #/soru cihaz içi modelinin indirme adresleri; başka yer yok.
+        m = re.search(r"connect-src ([^;]+);", html)
+        self.assertIsNotNone(m)
+        self.assertEqual(m.group(1).split(), ["'self'", "https://api.web3forms.com", "https://huggingface.co",
+                                              "https://*.huggingface.co", "https://*.hf.co", "https://raw.githubusercontent.com"])
         self.assertIn('href="#/talep"', html)
 
     def test_route_and_offline_queue(self):

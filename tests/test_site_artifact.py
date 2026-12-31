@@ -54,6 +54,8 @@ def make_tree(root: Path, *, script_src: str = "'self'", inline: bool = False,
     (vendor_dir / "contrib").mkdir(parents=True)
     for rel in ("katex.min.js", "katex.min.css", "contrib/auto-render.min.js"):
         (vendor_dir / rel).write_text("/* x */\n", encoding="utf-8")
+    (site / "vendor" / "webllm").mkdir(parents=True)
+    (site / "vendor" / "webllm" / "web-llm.js").write_text("/* x */\n", encoding="utf-8")
     inline_tag = "<script>var a = 1;</script>" if inline else ""
     (site / "index.html").write_text(
         "<!doctype html><html><head>"
@@ -79,7 +81,8 @@ class TestTemplateCsp(unittest.TestCase):
         """KaTeX depoda: CSP artık dış betik kaynağına izin vermez."""
         page = verify.parse_page((TEMPLATE / "index.html").read_text(encoding="utf-8"))
         src = verify.directive(verify.csp_of(page), "script-src")
-        self.assertEqual(src, ["'self'"])
+        # Tek ek izin WebAssembly derlemesidir (cihaz içi model); dış adres ya da JS eval yok.
+        self.assertEqual(src, ["'self'", "'wasm-unsafe-eval'"])
 
     def test_the_template_has_no_inline_script(self) -> None:
         page = verify.parse_page((TEMPLATE / "index.html").read_text(encoding="utf-8"))
@@ -130,6 +133,16 @@ class TestVerifySite(unittest.TestCase):
     def test_an_external_script_source_is_rejected(self) -> None:
         site = make_tree(self.tmp, script_src="'self' https://cdnjs.cloudflare.com")
         code, output = self.run_verify(site)
+        self.assertEqual(code, 1)
+        self.assertIn("script-src", output)
+
+    def test_wasm_compilation_is_the_only_extra_script_permission(self) -> None:
+        """'wasm-unsafe-eval' (cihaz içi model) geçer; JS eval açan 'unsafe-eval' geçmez."""
+        ok = make_tree(self.tmp / "ok", script_src="'self' 'wasm-unsafe-eval'")
+        code, output = self.run_verify(ok)
+        self.assertEqual(code, 0, output)
+        bad = make_tree(self.tmp / "bad", script_src="'self' 'unsafe-eval'")
+        code, output = self.run_verify(bad)
         self.assertEqual(code, 1)
         self.assertIn("script-src", output)
 
