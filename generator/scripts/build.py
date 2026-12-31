@@ -438,7 +438,7 @@ def golden_exam(root):
 
 def public_config(u):
     keys = ["name", "shortName", "tagline", "headline", "issuer", "issuerUrl", "passMark", "codePrefix", "colors",
-            "showNotebookLinks", "plannedCourses", "storageKey", "exams", "grading", "repoUrl", "forecast", "talep"]
+            "showNotebookLinks", "ai", "plannedCourses", "storageKey", "exams", "grading", "repoUrl", "forecast", "talep"]
     return {k: u[k] for k in keys if k in u}
 
 
@@ -1014,6 +1014,7 @@ if __name__ == "__main__":
     write_cizgi(proj.root, site, order)
     (site / "app.js").write_bytes(app_source().encode("utf-8"))  # site-template/app/NN-*.js birleşir
     shutil.copy2(TEMPLATE_DIR / "boot.js", site / "boot.js")
+    shutil.copy2(TEMPLATE_DIR / "yz-worker.js", site / "yz-worker.js")  # #/soru cihaz içi model; kabukta değil
     shutil.copy2(TEMPLATE_DIR / "styles.css", site / "styles.css")
     shutil.copy2(TEMPLATE_DIR / "favicon.svg", site / "favicon.svg")
     for d in SHELL_DIRS:  # fontlar ve ikonlar: dış sunucuya gerek kalmasın

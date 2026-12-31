@@ -6,7 +6,8 @@
 
 Kontroller:
 - kabuk dosyaları ve yerel KaTeX dosyaları var mı
-- CSP `script-src` yalnızca `'self'` mi (dış betik kaynağı yok)
+- CSP `script-src` yalnızca `'self'` mi (dış betik kaynağı yok; tek ek izin `'wasm-unsafe-eval'`:
+  WebAssembly derlemesi, cihaz içi model için, JS eval değil)
 - satır içi `<script>` var mı (CSP onu engeller, sessiz kırılma üretir)
 - `pu-version` ile `sw.js` sürümü aynı mı; kabuktaki her yol diskte var mı
 - toplam boyut ve tek dosya sınırı (Pages artefaktı 1 GiB, tek dosya 100 MiB)
@@ -39,10 +40,15 @@ REQUIRED = [
     "manifest.webmanifest", "favicon.svg",
 ]
 # CSP `script-src 'self'` diyorsa bu dosyalar kendi kaynağımızdan gelmek zorunda.
+# script-src'de izin verilen tek değerler: kendi kaynağımız ve WebAssembly derlemesi
+# (`#/soru`daki cihaz içi model, vendor/webllm/). Dış adres, 'unsafe-eval', 'unsafe-inline' yok.
+SCRIPT_SRC_OK = (["'self'"], ["'self'", "'wasm-unsafe-eval'"])
+
 VENDOR_REQUIRED = [
     "vendor/katex/katex.min.js",
     "vendor/katex/katex.min.css",
     "vendor/katex/contrib/auto-render.min.js",
+    "vendor/webllm/web-llm.js",
 ]
 
 
@@ -98,8 +104,8 @@ def check_page(html: str, where: str, problems: list[str]) -> str:
         src = directive(csp, "script-src")
         if src is None:
             problems.append(f"{where}: CSP'de script-src yok (default-src'e düşer)")
-        elif src != ["'self'"]:
-            problems.append(f"{where}: script-src yalnızca 'self' olmalı, bulunan: {' '.join(src)}")
+        elif src not in SCRIPT_SRC_OK:
+            problems.append(f"{where}: script-src yalnızca 'self' (ve 'wasm-unsafe-eval') olmalı, bulunan: {' '.join(src)}")
         default = directive(csp, "default-src")
         if default is None or "'self'" not in default:
             problems.append(f"{where}: CSP default-src 'self' değil")
@@ -205,7 +211,7 @@ def check_live(base: str, want: str, attempts: int, delay: float, problems: list
             if got == want:
                 live_csp = csp_of(page)
                 src = directive(live_csp, "script-src")
-                if src != ["'self'"]:
+                if src not in SCRIPT_SRC_OK:
                     problems.append(f"canlı CSP script-src 'self' değil: {' '.join(src or []) or '(yok)'}")
                 print(f"canlı sürüm doğrulandı: {want} ({url})")
                 return

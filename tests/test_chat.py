@@ -5,6 +5,7 @@ import importlib.util
 import json
 import math
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -94,10 +95,10 @@ class TestChatRetrieval(unittest.TestCase):
         m = re.search(r"const CHAT_STOP = new Set\(\[(.*?)\]\)", src, re.S)
         assert m, "CHAT_STOP bulunamadi"
         cls.stop = set(re.findall(r'"([^"]+)"', m.group(1)))
-        f = re.search(r"const floor = totalIdf \* ([0-9.]+);", src)
+        f = re.search(r"floor: totalIdf \* ([0-9.]+)", src)
         assert f, "esik sabiti bulunamadi"
         cls.floor = float(f.group(1))
-        c = re.search(r"hitIdf / totalIdf >= ([0-9.]+)", src)
+        c = re.search(r"h\.score >= floor && h\.cov >= ([0-9.]+)", src)
         assert c, "kapsam sabiti bulunamadi"
         cls.coverage = float(c.group(1))
 
@@ -410,3 +411,86 @@ class TestChatOkf(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestOnDeviceAnswer(unittest.TestCase):
+    """#/soru "Yapay zekâyla cevapla": cihaz içi model yalnız korpustaki cevaplara dayanır."""
+
+    def test_vendored_webllm_matches_its_pinned_hash(self) -> None:
+        vendor = _load("scripts/vendor_webllm.py", "vendor_webllm")
+        self.assertEqual(vendor.main(["--check"]), 0)
+
+    def test_model_ids_exist_in_the_vendored_library(self) -> None:
+        src = app_source()
+        lib = (ROOT / "generator" / "site-template" / "vendor" / "webllm" / "web-llm.js").read_text(encoding="utf-8")
+        bases = re.findall(r'\{ id: "([^"]+)", label:', src.split("const AI_MODELS = [", 1)[1].split("];", 1)[0])
+        self.assertTrue(bases)
+        for base in bases:
+            for suffix in ("-q4f16_1-MLC", "-q4f32_1-MLC"):
+                self.assertIn(f'model_id: "{base}{suffix}"', lib)
+
+    def test_config_names_real_courses_and_reaches_the_page(self) -> None:
+        uni = json.loads((ROOT / "university.json").read_text(encoding="utf-8"))
+        slugs = set(json.loads((ROOT / "courses.json").read_text(encoding="utf-8")))
+        self.assertTrue(set(uni["ai"]["courses"]) <= slugs)
+        build = (ROOT / "generator" / "scripts" / "build.py").read_text(encoding="utf-8")
+        self.assertIn('"ai"', build.split("def public_config", 1)[1].split("return", 1)[0])
+
+    def test_engine_runs_in_a_module_worker(self) -> None:
+        """Ana iş parçacığında motor sekmeyi donduruyordu: motor yz-worker.js'te çalışır."""
+        src = app_source()
+        self.assertIn("lib.CreateWebWorkerMLCEngine(worker, id,", src)
+        self.assertNotIn("lib.CreateMLCEngine(", src)
+        worker = (ROOT / "generator" / "site-template" / "yz-worker.js").read_text(encoding="utf-8")
+        self.assertIn('import("./vendor/webllm/web-llm.js" + self.location.search)', worker)
+        self.assertIn("WebWorkerMLCEngineHandler", worker)
+        build = (ROOT / "generator" / "scripts" / "build.py").read_text(encoding="utf-8")
+        self.assertIn('TEMPLATE_DIR / "yz-worker.js", site / "yz-worker.js"', build)
+        self.assertNotIn("yz-worker", build.split("SHELL_FILES = ", 1)[1].split("]", 1)[0])
+
+    def test_engine_is_dropped_on_error_and_model_switch(self) -> None:
+        """reload() eski modeli GPU'da tutup "device lost" verdi; hata sonrası motor ölü kalıyordu."""
+        src = app_source()
+        body = src.split("go.onclick = async () => {", 1)[1].split("\n    };\n", 1)[0]
+        self.assertNotIn(".reload(", body)
+        self.assertIn("await aiDrop();\n            aiEngine = await aiCreateEngine(", body)
+        self.assertIn("} catch (e) {", body)
+        self.assertIn("await aiDrop();", body.split("} catch (e) {", 1)[1])
+        self.assertIn("repetition_penalty:", body)
+
+    def test_no_model_call_without_sources(self) -> None:
+        src = app_source()
+        body = src.split("go.onclick = async () => {", 1)[1]
+        self.assertLess(body.index("if (!docs.length)"), body.index("aiModelId(base)"))
+
+    @unittest.skipUnless(shutil.which("node"), "node yok")
+    def test_prompt_and_answer_rendering_in_node(self) -> None:
+        src = app_source()
+        start = src.index("  const AI_NONE = ")
+        start2 = src.index("  // İstem: numaralı bilgiler")
+        end = src.index("  function aiSourcesHtml(")
+        block = src[start:src.index("\n", start) + 1] + src[start2:end]
+        js = (
+            'const esc = (s) => String(s ?? "").replace(/[&<>"\']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", \'"\': "&quot;", "\'": "&#39;" }[ch]));\n'
+            + block +
+            "const docs = [{ slug: 'x', item: { chapter: 3, q: 'Soru bir?', a: 'Cevap bir [1, 2].' } },"
+            " { slug: 'x', item: { chapter: 5, q: 'Soru iki?', a: 'Cevap iki [3].' } }];\n"
+            "const m = aiMessages('Ne oldu?', docs);\n"
+            "const html = aiAnswerHtml('<think>uzun</think><img src=x onerror=alert(1)> Birinci [1]. Uydurma [9]. İkisi [1, 2].', docs);\n"
+            "console.log(JSON.stringify({ m, html, open: aiClean('<think>yarım kaldı'), none: AI_NONE }));\n"
+        )
+        out = subprocess.run(["node", "-e", js], capture_output=True, text=True, encoding="utf-8", timeout=30)
+        self.assertEqual(out.returncode, 0, out.stderr)
+        res = json.loads(out.stdout)
+        user = res["m"][1]["content"]
+        self.assertIn("[1] Cevap bir.\n[2] Cevap iki.", user)   # yalnız cevaplar; kendi [n] işaretleri atılır
+        self.assertNotIn("Soru bir?", user)                          # soru başlıkları kopyalanmasın diye verilmez
+        self.assertTrue(user.endswith("Soru: Ne oldu?"))
+        self.assertIn(res["none"], user)
+        html = res["html"]
+        self.assertNotIn("<img", html)                                    # model çıktısı kaçışlanır
+        self.assertNotIn("uzun", html)                                    # düşünme bloğu atılır
+        self.assertIn('href="#/course/x/chapter/3"', html)
+        self.assertIn('href="#/course/x/chapter/5"', html)
+        self.assertIn("Uydurma [9]", html)                                # aralık dışı numara bağlanmaz
+        self.assertEqual(res["open"], "")

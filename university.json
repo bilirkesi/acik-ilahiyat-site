@@ -40,6 +40,7 @@
     ]
   },
   "showNotebookLinks": true,
+  "ai": {"courses": ["islam-mezhepleri-tarihi"]},
   "plannedCourses": 0,
   "storageKey": "a-k-i-lahiyat-niversitesi",
   "exams": [
