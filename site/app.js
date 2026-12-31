@@ -7895,7 +7895,7 @@
     { id: "Qwen3.5-2B", label: "Daha iyi: Qwen3.5 2B (yaklaşık 1,1 GB)" },
   ];
   const AI_KEY = CONFIG.storageKey + ".yz";
-  const AI_CTX = 4;
+  const AI_CTX = 3;
   const AI_NONE = "Kaynaklarda bu sorunun cevabı yok.";
   const aiOn = (slug) => !!slug && AI_COURSES.has(slug);
   function aiState() {
@@ -7910,15 +7910,18 @@
   function aiContext(q, slug) {
     return chatScore(q, slug).scored.filter((h) => h.cov >= 0.25).slice(0, AI_CTX).map((h) => h.doc);
   }
-  // İstem: numaralı kaynaklar + soru. Kaynak cevaplardaki [n] işaretleri (asıl kaynak listesine
-  // gider) atılır; model yalnız kendi numaralarını görsün.
+  // İstem: numaralı bilgiler + soru. Küçük model "Soru:/Cevap:" biçimini görünce onu kopyalıyordu
+  // (iş bilgisayarında denendi), bu yüzden yalnız cevap metinleri verilir, kendi [n] işaretleri atılır
+  // ve talimat kullanıcı mesajında, soru en sonda tekrarlanır.
   function aiMessages(q, docs) {
-    const ctx = docs.map((d, i) => `[${i + 1}] Soru: ${d.item.q}\nCevap: ${String(d.item.a || "").replace(/\s*\[\d+(?:\s*,\s*\d+)*\]/g, "")}`).join("\n\n");
+    const qq = String(q).slice(0, 500);
+    const facts = docs.map((d, i) => `[${i + 1}] ${String(d.item.a || "").replace(/\s*\[\d+(?:\s*,\s*\d+)*\]/g, "")}`).join("\n");
     return [
-      { role: "system", content: "Sen bir ders asistanısın. Yalnızca kullanıcının verdiği numaralı kaynaklara dayanarak Türkçe cevap ver. "
-        + "2-4 kısa cümle yaz. Her cümlenin sonuna dayandığın kaynağın numarasını [1] biçiminde yaz. "
-        + "Kaynaklarda olmayan bilgi ekleme. Cevap kaynaklarda yoksa yalnızca \"" + AI_NONE + "\" yaz." },
-      { role: "user", content: "Kaynaklar:\n" + ctx + "\n\nSoru: " + String(q).slice(0, 500) },
+      { role: "system", content: "Sen Türkçe konuşan bir ders asistanısın. Kısa, doğru ve düzgün Türkçe cevap verirsin." },
+      { role: "user", content: "Aşağıdaki bilgileri kullanarak soruyu 2-3 cümleyle cevapla. Bilgileri aynen kopyalama, kendi cümlelerinle anlat. "
+        + "Her cümlenin sonuna kullandığın bilginin numarasını köşeli parantezle yaz, örneğin [1]. "
+        + "Bilgilerde cevap yoksa yalnızca \"" + AI_NONE + "\" yaz.\n\n"
+        + "Soru: " + qq + "\n\nBilgiler:\n" + facts + "\n\nSoru: " + qq },
     ];
   }
   // Modelin düşünme bloğu (<think>…</think>, kapanmamışı da) cevaba girmez.
@@ -7978,7 +7981,26 @@
   // İndirilen kütüphane çevrimdışı da açılsın: sw.js "pu-pack-" önbelleklerine bakar.
   function aiKeepLibOffline() {
     if (!("caches" in window)) return;
-    caches.open("pu-pack-yz").then((c) => c.add(new URL("vendor/webllm/web-llm.js", location.href).href)).catch(() => null);
+    caches.open("pu-pack-yz").then((c) => c.addAll(["vendor/webllm/web-llm.js", "yz-worker.js"]
+      .map((f) => new URL(f, location.href).href))).catch(() => null);
+  }
+  // Motor Web Worker'da çalışır (yz-worker.js): ana iş parçacığında model açılırken ve cevap yazarken
+  // sekme dondu. Worker kütüphaneyi yükleyemezse "yz-fail" der ve bekleme hata ile biter.
+  async function aiCreateEngine(lib, id, progress) {
+    const worker = new Worker(`yz-worker.js${VERSION ? "?v=" + VERSION : ""}`, { type: "module" });
+    const failed = new Promise((_, reject) => worker.addEventListener("message", (e) => {
+      if (e.data && e.data.kind === "yz-fail") reject(new Error(e.data.content));
+    }));
+    try {
+      return await Promise.race([lib.CreateWebWorkerMLCEngine(worker, id, { initProgressCallback: progress }), failed]);
+    } catch (e) { worker.terminate(); throw e; }
+  }
+  // WebLLM ilerlemeyi yalnız bir parça (~35 MB) bitince artırır; arada süre ve inen MB gösterilir ki
+  // "%0" donmuş gibi görünmesin.
+  function aiProgressText(r, first, secs) {
+    const mb = /(\d+)MB (?:fetched|loaded)/.exec((r && r.text) || "");
+    return (first ? "Model indiriliyor (yalnız ilk sefer): " : "Model açılıyor: ")
+      + Math.round(((r && r.progress) || 0) * 100) + "%" + (mb ? ` · ${mb[1]} MB` : "") + ` · ${secs} sn`;
   }
 
   function bindAi(slug, input) {
@@ -8028,10 +8050,17 @@
       try {
         const id = await aiModelId(base);
         if (!aiEngine || aiLoaded !== id) {
-          say(st.ready[base] ? "Model açılıyor…" : "Model indiriliyor… Bu yalnız ilk seferde olur.");
-          const lib = await aiImport();
-          const progress = (r) => say((st.ready[base] ? "Model açılıyor: " : "Model indiriliyor: ") + Math.round((r.progress || 0) * 100) + "%");
-          if (aiEngine) await aiEngine.reload(id); else aiEngine = await lib.CreateMLCEngine(id, { initProgressCallback: progress });
+          const first = !st.ready[base];
+          const t0 = Date.now();
+          let last = null;
+          const tick = () => say(aiProgressText(last, first, Math.round((Date.now() - t0) / 1000)));
+          tick();
+          const timer = setInterval(tick, 1000);
+          try {
+            const lib = await aiImport();
+            const progress = (r) => { last = r; tick(); };
+            if (aiEngine) { aiEngine.setInitProgressCallback(progress); await aiEngine.reload(id); } else aiEngine = await aiCreateEngine(lib, id, progress);
+          } finally { clearInterval(timer); }
           aiLoaded = id;
           st.ready[base] = 1; aiSave(st);
           del.hidden = false;

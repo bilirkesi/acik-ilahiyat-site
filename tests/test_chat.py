@@ -436,6 +436,18 @@ class TestOnDeviceAnswer(unittest.TestCase):
         build = (ROOT / "generator" / "scripts" / "build.py").read_text(encoding="utf-8")
         self.assertIn('"ai"', build.split("def public_config", 1)[1].split("return", 1)[0])
 
+    def test_engine_runs_in_a_module_worker(self) -> None:
+        """Ana iş parçacığında motor sekmeyi donduruyordu: motor yz-worker.js'te çalışır."""
+        src = app_source()
+        self.assertIn("lib.CreateWebWorkerMLCEngine(worker, id,", src)
+        self.assertNotIn("lib.CreateMLCEngine(", src)
+        worker = (ROOT / "generator" / "site-template" / "yz-worker.js").read_text(encoding="utf-8")
+        self.assertIn('import("./vendor/webllm/web-llm.js" + self.location.search)', worker)
+        self.assertIn("WebWorkerMLCEngineHandler", worker)
+        build = (ROOT / "generator" / "scripts" / "build.py").read_text(encoding="utf-8")
+        self.assertIn('TEMPLATE_DIR / "yz-worker.js", site / "yz-worker.js"', build)
+        self.assertNotIn("yz-worker", build.split("SHELL_FILES = ", 1)[1].split("]", 1)[0])
+
     def test_no_model_call_without_sources(self) -> None:
         src = app_source()
         body = src.split("go.onclick = async () => {", 1)[1]
@@ -445,7 +457,7 @@ class TestOnDeviceAnswer(unittest.TestCase):
     def test_prompt_and_answer_rendering_in_node(self) -> None:
         src = app_source()
         start = src.index("  const AI_NONE = ")
-        start2 = src.index("  // İstem: numaralı kaynaklar")
+        start2 = src.index("  // İstem: numaralı bilgiler")
         end = src.index("  function aiSourcesHtml(")
         block = src[start:src.index("\n", start) + 1] + src[start2:end]
         js = (
@@ -461,10 +473,10 @@ class TestOnDeviceAnswer(unittest.TestCase):
         self.assertEqual(out.returncode, 0, out.stderr)
         res = json.loads(out.stdout)
         user = res["m"][1]["content"]
-        self.assertIn("[1] Soru: Soru bir?\nCevap: Cevap bir.", user)   # korpusun kendi [n] işaretleri atılır
-        self.assertIn("[2] Soru: Soru iki?", user)
+        self.assertIn("[1] Cevap bir.\n[2] Cevap iki.", user)   # yalnız cevaplar; kendi [n] işaretleri atılır
+        self.assertNotIn("Soru bir?", user)                          # soru başlıkları kopyalanmasın diye verilmez
         self.assertTrue(user.endswith("Soru: Ne oldu?"))
-        self.assertIn(res["none"], res["m"][0]["content"])
+        self.assertIn(res["none"], user)
         html = res["html"]
         self.assertNotIn("<img", html)                                    # model çıktısı kaçışlanır
         self.assertNotIn("uzun", html)                                    # düşünme bloğu atılır
