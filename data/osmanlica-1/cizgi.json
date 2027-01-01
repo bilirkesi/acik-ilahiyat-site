@@ -2041,13 +2041,13 @@
      ],
      "ses": {
       "dosya": "audio/osmanlica-1/cizgi-u7-s1.mp3",
-      "sure": 60.2,
+      "sure": 58.3,
       "paneller": [
        0.0,
        15.11,
-       25.5,
-       37.01,
-       49.36
+       24.93,
+       36.13,
+       47.83
       ],
       "kaynak": "Chatterbox açık kaynak TTS"
      }
@@ -2166,13 +2166,13 @@
      ],
      "ses": {
       "dosya": "audio/osmanlica-1/cizgi-u7-s2.mp3",
-      "sure": 56.7,
+      "sure": 52.5,
       "paneller": [
        0.0,
-       11.59,
-       22.74,
-       31.53,
-       45.84
+       11.35,
+       21.46,
+       29.06,
+       43.49
       ],
       "kaynak": "Chatterbox açık kaynak TTS"
      }
@@ -2291,13 +2291,13 @@
      ],
      "ses": {
       "dosya": "audio/osmanlica-1/cizgi-u7-s3.mp3",
-      "sure": 57.2,
+      "sure": 55.6,
       "paneller": [
        0.0,
-       11.07,
-       24.18,
-       33.77,
-       43.48
+       11.54,
+       24.29,
+       34.63,
+       43.47
       ],
       "kaynak": "Chatterbox açık kaynak TTS"
      }
@@ -2416,13 +2416,13 @@
      ],
      "ses": {
       "dosya": "audio/osmanlica-1/cizgi-u7-s4.mp3",
-      "sure": 51.4,
+      "sure": 52.5,
       "paneller": [
        0.0,
-       8.39,
-       17.98,
-       31.61,
-       41.56
+       8.83,
+       18.61,
+       31.8,
+       42.22
       ],
       "kaynak": "Chatterbox açık kaynak TTS"
      }
@@ -2541,13 +2541,13 @@
      ],
      "ses": {
       "dosya": "audio/osmanlica-1/cizgi-u7-s5.mp3",
-      "sure": 54.3,
+      "sure": 51.5,
       "paneller": [
        0.0,
-       10.87,
-       23.06,
-       32.13,
-       42.28
+       9.24,
+       22.0,
+       29.92,
+       39.35
       ],
       "kaynak": "Chatterbox açık kaynak TTS"
      }
