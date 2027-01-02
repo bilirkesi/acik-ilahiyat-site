@@ -275,7 +275,10 @@ class TestContentCounts(unittest.TestCase):
             (d / "unit_quizzes").mkdir()
             (d / "unit_quizzes" / "unit-1.json").write_text(json.dumps({"questions": [{}, {}, {}]}), encoding="utf-8")
             (d / "unit_quizzes" / "unit-2.json").write_text("{bozuk", encoding="utf-8")
-            self.assertEqual(build_mod.content_counts(d), {"cikmis": 2, "cikmisSoru": 3, "uniteSoru": 3})
+            self.assertEqual(build_mod.content_counts(d), {
+                "cikmis": 2, "cikmisSoru": 3, "uniteSoru": 3,
+                "kitapciklar": [{"id": "a", "year": "", "term": "", "group": "", "soru": 2},
+                                {"id": "b", "year": "", "term": "", "group": "", "soru": 1}]})
 
     def test_data_js_carries_the_osmanlica_counts(self) -> None:
         data = (ROOT / "site" / "data.js").read_text(encoding="utf-8")

@@ -98,7 +98,7 @@
             <dt>Durum</dt><dd><span class="badge ${s.cls}">${s.label}</span></dd>
           </dl>
           <div class="btn-row">
-            ${notebookButton(c)}
+            ${vitrin ? "" : notebookButton(c)}
             ${vids.length ? `<a class="btn ghost" href="#/course/${c.slug}/videolar">Ders videoları (${vids.length})</a>` : ""}
             ${c.audio ? `<a class="btn ghost" href="#/course/${c.slug}/chapter/${Object.keys(c.audio).map(Number).sort((a, b) => a - b)[0]}">Sesli dersler (${Object.keys(c.audio).length})</a>` : ""}
             <a class="btn ghost" href="#/ozet">Ders özeti</a>

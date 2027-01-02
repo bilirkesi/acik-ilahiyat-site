@@ -243,7 +243,7 @@ def course_data(proj, slug):
 
 
 def content_counts(d):
-    """Dersin tembel paketlerdeki içerik sayıları: ders vitrini (#/course/<slug>) 8 MB'lık past_exams.js'i
+    """Dersin tembel paketlerdeki içerik sayıları ve çıkmış kitapçık listesi: ders vitrini (#/course/<slug>) 8 MB'lık past_exams.js'i
     yüklemeden gösterebilsin diye data.js'e yalnız sayılar girer. Dosya yoksa ya da bozuksa o sayı atlanır."""
     out = {}
     try:
@@ -255,6 +255,10 @@ def content_counts(d):
         if sessions:
             out["cikmis"] = len(sessions)
             out["cikmisSoru"] = sum(len(s["questions"]) for s in sessions)
+            # Kitapçık listesi: vitrin her sınavın kitapçığına doğrudan link verir (past_exams.js yüklenmeden).
+            out["kitapciklar"] = [{"id": s["exam_id"], "year": s.get("year", ""), "term": s.get("term", ""),
+                                   "group": s.get("group", ""), "soru": len(s["questions"])}
+                                  for s in sessions if s.get("exam_id")]
     unit_q = 0
     for f in sorted((d / "unit_quizzes").glob("unit-*.json")):
         try:
