@@ -230,6 +230,9 @@ def course_data(proj, slug):
                             "gorseller": ([u["harita"]["gorsel"]] if u.get("harita") else []) + [p["gorsel"] for s in u["seritler"] for p in s["paneller"]],
                             "sesler": [s["ses"]["dosya"] for s in u["seritler"] if s.get("ses")]}
                            for u in cz.get("uniteler", [])]
+    counts = content_counts(d)
+    if counts:
+        course["sayilar"] = counts
     audio = chapter_audio(proj, slug)
     if audio:
         course["audio"] = audio
@@ -237,6 +240,30 @@ def course_data(proj, slug):
     if (proj.root / "site" / "apps" / f"{slug}.html").exists():
         course["app"] = f"apps/{slug}.html"
     return course
+
+
+def content_counts(d):
+    """Dersin tembel paketlerdeki içerik sayıları: ders vitrini (#/course/<slug>) 8 MB'lık past_exams.js'i
+    yüklemeden gösterebilsin diye data.js'e yalnız sayılar girer. Dosya yoksa ya da bozuksa o sayı atlanır."""
+    out = {}
+    try:
+        sessions = json.loads((d / "past_exams.json").read_text(encoding="utf-8-sig"))
+    except (OSError, ValueError):
+        sessions = None
+    if isinstance(sessions, list):
+        sessions = [s for s in sessions if isinstance(s, dict) and s.get("questions")]
+        if sessions:
+            out["cikmis"] = len(sessions)
+            out["cikmisSoru"] = sum(len(s["questions"]) for s in sessions)
+    unit_q = 0
+    for f in sorted((d / "unit_quizzes").glob("unit-*.json")):
+        try:
+            unit_q += len(json.loads(f.read_text(encoding="utf-8-sig")).get("questions") or [])
+        except (OSError, ValueError, AttributeError):
+            continue
+    if unit_q:
+        out["uniteSoru"] = unit_q
+    return out
 
 
 def write_okuma(root, site, order):

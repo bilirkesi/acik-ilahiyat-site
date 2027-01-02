@@ -77,11 +77,15 @@
     const credit = c.playlist
       ? `<p class="muted" style="font-size:.82rem;margin:.9rem 0 0">${c.kind === "sources" ? "Kaynaklar" : "Dersler"}: <a href="${esc(c.playlist)}" target="_blank" rel="noopener">özgün kaynak</a>.${byline(c) ? ` Tüm hakları ${esc(byline(c))}ye aittir.` : " Tüm hakları özgün sahiplerine aittir."}</p>`
       : `<p class="muted" style="font-size:.82rem;margin:.9rem 0 0">Bu ${nounForm(c, "plGen", 2)} tüm hakları özgün sahiplerine aittir.</p>`;
+    // Osmanlıca vitrini sayfanın başlığını (h1) taşır; altındaki ders planı başlığı h2 olur.
+    const vitrin = osmVitrinHtml(c);
+    const hTag = vitrin ? "h2" : "h1";
     return `<p class="crumbs"><a href="#/">Katalog</a> / ${esc(c.subject)}</p>
+      ${vitrin}
       <section class="course-head">
         <div>
           <p class="eyebrow">${esc(c.subject)} · Ders planı</p>
-          <h1>${esc(c.course)}</h1>
+          <${hTag}>${esc(c.course)}</${hTag}>
           <p class="lead muted">${courseLead(c)}</p>
           ${c.note ? `<p class="muted"><em>${esc(c.note)}</em></p>` : ""}
         </div>

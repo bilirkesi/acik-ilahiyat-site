@@ -16,6 +16,7 @@
   writes `data/<slug>/{state,study_plan,manifest}.json` so `build.py` lists a hand-written course before
   any NotebookLM run.
 - `build.py` sets `course.app` only when `site/apps/<slug>.html` exists and never writes or deletes `site/apps/`. It copies `courses.json[slug].vize_chapters` to `course.vizeChapters`; `defaultUnits()` in `app.js` uses it as the default vize scope.
+- `content_counts()` in `build.py` writes `course.sayilar` (`cikmis` sessions, `cikmisSoru`, `uniteSoru`) from `data/<slug>/past_exams.json` and `unit_quizzes/`, so the course page can show counts without loading the 8 MB `past_exams.js`; a missing or broken file is skipped.
 - `chapter_audio()` in `build.py` reads `data/<slug>/audio.json` and adds `course.audio` for MP3s that exist under `site/audio/<slug>/`; `offline_packs()` exposes them as the separate `<slug>-ses` pack.
 - `scripts/link_skill.py` — replaces an installed skill folder's copy with a pointer `SKILL.md` to this folder. Stops if a file there matches neither `generator/` now nor any git-history version (or `PRE_IMPORT_BLOBS`, the pre-PR #2 copy); moves the old copy to `.opencode/skill-backups/`, keeps `Install/`. `tests/test_link_skill.py`.
 - `scripts/okunus.py` — builds `data/<slug>/okunus.json` (Arabic-script → Latin reading) for tap-to-pronounce.
