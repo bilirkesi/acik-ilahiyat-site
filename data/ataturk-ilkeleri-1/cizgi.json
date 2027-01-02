@@ -1068,6 +1068,41 @@
     "b": 2,
     "sayfa": "207-210"
    },
+   "harita": {
+    "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u6-harita.webp",
+    "duraklar": [
+     {
+      "serit": 1,
+      "x": 70,
+      "y": 90
+     },
+     {
+      "serit": 2,
+      "x": 22,
+      "y": 73
+     },
+     {
+      "serit": 3,
+      "x": 52,
+      "y": 68
+     },
+     {
+      "serit": 4,
+      "x": 58,
+      "y": 50
+     },
+     {
+      "serit": 5,
+      "x": 45,
+      "y": 35
+     },
+     {
+      "serit": 6,
+      "x": 40,
+      "y": 19
+     }
+    ]
+   },
    "seritler": [
     {
      "id": 1,
