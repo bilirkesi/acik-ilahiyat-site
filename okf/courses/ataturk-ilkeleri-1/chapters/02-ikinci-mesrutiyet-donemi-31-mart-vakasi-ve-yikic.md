@@ -5,7 +5,7 @@ description: İkinci Meşrutiyet'in ilanı sonrasında İttihat ve Terakki Cemiy
 course: ataturk-ilkeleri-1
 chapter: 2
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2027-01-02T13:11:16Z }
 notebook: "https://notebooklm.google.com/notebook/436f4e9d-25d4-4441-98f1-ed97d01b9b7f"
 ---
 
@@ -21,9 +21,15 @@ notebook: "https://notebooklm.google.com/notebook/436f4e9d-25d4-4441-98f1-ed97d0
 
 Ünite 2 infoğrafik sayfaları:
 
-![İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar AÖF infoğrafik sayfa 1/2](/assets/ataturk-ilkeleri-1/aof-infographic-2-p1.jpg)
+![İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar AÖF infoğrafik sayfa 1/5](/assets/ataturk-ilkeleri-1/aof-infographic-2-p1.jpg)
 
-![İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar AÖF infoğrafik sayfa 2/2](/assets/ataturk-ilkeleri-1/aof-infographic-2-p2.jpg)
+![İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar AÖF infoğrafik sayfa 2/5](/assets/ataturk-ilkeleri-1/aof-infographic-2-p2.jpg)
+
+![İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar AÖF infoğrafik sayfa 3/5](/assets/ataturk-ilkeleri-1/aof-infographic-2-p3.jpg)
+
+![İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar AÖF infoğrafik sayfa 4/5](/assets/ataturk-ilkeleri-1/aof-infographic-2-p4.jpg)
+
+![İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar AÖF infoğrafik sayfa 5/5](/assets/ataturk-ilkeleri-1/aof-infographic-2-p5.jpg)
 
 Kaynak PDF: `assets/ataturk-ilkeleri-1/aof/` (Anadolu Üniversitesi ünite infoğrafikleri).
 

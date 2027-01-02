@@ -5,7 +5,7 @@ description: Lozan sonrası dönemde Türkiye, barışçı ve millî bir dış p
 course: ataturk-ilkeleri-1
 chapter: 8
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2027-01-02T13:11:16Z }
 notebook: "https://notebooklm.google.com/notebook/436f4e9d-25d4-4441-98f1-ed97d01b9b7f"
 ---
 
@@ -21,9 +21,15 @@ Lozan sonrası dönemde Türkiye, barışçı ve millî bir dış politika izley
 
 Ünite 8 infoğrafik sayfaları:
 
-![Atatürk Dönemi Türk Dış Politikası (1923-1938) AÖF infoğrafik sayfa 1/2](/assets/ataturk-ilkeleri-1/aof-infographic-8-p1.jpg)
+![Atatürk Dönemi Türk Dış Politikası (1923-1938) AÖF infoğrafik sayfa 1/5](/assets/ataturk-ilkeleri-1/aof-infographic-8-p1.jpg)
 
-![Atatürk Dönemi Türk Dış Politikası (1923-1938) AÖF infoğrafik sayfa 2/2](/assets/ataturk-ilkeleri-1/aof-infographic-8-p2.jpg)
+![Atatürk Dönemi Türk Dış Politikası (1923-1938) AÖF infoğrafik sayfa 2/5](/assets/ataturk-ilkeleri-1/aof-infographic-8-p2.jpg)
+
+![Atatürk Dönemi Türk Dış Politikası (1923-1938) AÖF infoğrafik sayfa 3/5](/assets/ataturk-ilkeleri-1/aof-infographic-8-p3.jpg)
+
+![Atatürk Dönemi Türk Dış Politikası (1923-1938) AÖF infoğrafik sayfa 4/5](/assets/ataturk-ilkeleri-1/aof-infographic-8-p4.jpg)
+
+![Atatürk Dönemi Türk Dış Politikası (1923-1938) AÖF infoğrafik sayfa 5/5](/assets/ataturk-ilkeleri-1/aof-infographic-8-p5.jpg)
 
 Kaynak PDF: `assets/ataturk-ilkeleri-1/aof/` (Anadolu Üniversitesi ünite infoğrafikleri).
 
