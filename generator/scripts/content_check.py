@@ -270,6 +270,24 @@ def semantic_hareke(where: str, u: dict) -> list[str]:
     return out
 
 
+# Bozuk kodlama izleri: cp1252/latin-1 konsolundan geçen Türkçe harf "?" olur ("A?a??dakilerden"), UTF-8 iki kez
+# çözülünce "Ã§/ÅŸ/Ä±" olur, çözülemeyen bayt U+FFFD olur. Harfler arasındaki "?" meşru metinde yoktur; adres
+# (`watch?v=`) içeren dizeler atlanır.
+GARBLED = re.compile(r"[^\W\d_]\?+[^\W\d_]|[ÃÄÅ][\x80-\xbf\u0152\u0153\u0160\u0161\u0178\u017d\u017e\u0192\u02c6\u02dc"
+                     r"\u2013\u2014\u2018-\u201e\u2020-\u2022\u2026\u2030\u2039\u203a\u20ac\u2122]|\ufffd")
+
+
+def garbled_text(rel: str, data, path: str = "") -> list[str]:
+    """Bozuk Türkçe karakter: her dize alanında GARBLED izi (Osmanlıca Ü7, 877ddec: "A?a??dakilerden")."""
+    if isinstance(data, str):
+        if "://" in data:
+            return []
+        m = GARBLED.search(data)
+        return [f"{rel} {path or '/'}: bozuk karakter '{m.group(0)}' (kodlama bozulmuş): {data[:60]}"] if m else []
+    items = data.items() if isinstance(data, dict) else enumerate(data) if isinstance(data, list) else ()
+    return [e for k, v in items for e in garbled_text(rel, v, f"{path}/{k}")]
+
+
 def semantic_cizgi(root: Path, rel: str, data: dict) -> list[str]:
     """Çizgi roman: cevap seçeneklerin içinde, panel/harita görseli ve şerit kaydı site/ altında var, harita durakları ve tuzaklar var olan şerit/panel, özet satırları sütun sayısında, sorunun kitap sayfalarından en az biri o şeridin panellerinde."""
     out = []
@@ -364,6 +382,7 @@ def check_project(root: Path, interactive="auto") -> tuple[list[str], list[str]]
             problems.append(f"{rel}: JSON okunamadı ({e})")
             return None
         problems.extend(f"{rel} {e}" for e in v.errors(data, v.resolve(f"#/$defs/{defn}")))
+        problems.extend(garbled_text(rel, data)[:20])
         return data
 
     for d in sorted(p for p in (root / "data").iterdir() if (p / "manifest.json").exists()):

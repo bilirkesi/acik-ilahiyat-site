@@ -7,7 +7,7 @@ description: Bu depoya yeni bir AÖF İlahiyat dersi ekler ya da var olan bir de
 
 Bu depo AÖF İlahiyat derslerini yayınlar (`islam-mezhepleri-tarihi`, `turk-dili-1`, `ataturk-ilkeleri-1`, `osmanlica-1`). Yeni ders bu deponun kapsamına girer; Oracle/IFS (`acik-akademi`) başka depodur, buraya karışmaz.
 
-Amaç: yeni bir dersi uçtan uca kurmak; "yarım ders" bırakmamak. Her adım mevcut sözleşmelere uyar (veri şekli `data/AGENTS.md`, üretim `generator/AGENTS.md`, scriptler `scripts/AGENTS.md`).
+Amaç: yeni bir dersi uçtan uca kurmak; "yarım ders" bırakmamak. Her adım mevcut sözleşmelere uyar (veri şekli `data/AGENTS.md`, üretim `generator/AGENTS.md`, scriptler `scripts/AGENTS.md`). Komutlar Windows'ta `py -3` ile yazıldı (`python` PATH'te yok); bulut/Linux oturumunda aynı komutu `python3` ile çalıştır.
 
 ## Kırmızı çizgiler
 - **Slug sabittir.** Bir kez seçilen `slug` (küçük harf, tire) değişmez; `courses.json` anahtarı, `data/<slug>/`, `site/` paket adları ve yerel ilerleme anahtarları ona bağlıdır.
@@ -16,6 +16,8 @@ Amaç: yeni bir dersi uçtan uca kurmak; "yarım ders" bırakmamak. Her adım me
 - **Stdlib-only Python.** Bağımlılık ekleme (Pillow yalnızca görsel işleyen mevcut betiklerde; yeni betik stdlib ile yazılır).
 - **DOX ve OKF geçişi zorunlu.** İçerik/ders yapısı değiştiyse iş bitmeden `export_okf.py` + gereksiz timestamp/log temizliği ve etkilenen AGENTS zinciri güncellenir.
 - **Push öncesi test.** Dokunulan yüzeye ait testleri çalıştır; CI kırmızıysa yayın kırılır.
+- **Sitede NotebookLM ya da başka araç bağlantısı yok** (kullanıcı kararı, 2027-01): ders sayfasındaki her bilgi sitenin kendi sayfasına gider (`#/` rotası ya da `assets/<slug>/...`). NotebookLM yalnız üretimde kullanılır; Osmanlıca vitrini bunu `TestOsmanlicaVitrin` ile zorlar.
+- **Site arama motorlarına açık kalır** (`university.json`'a `noindex` eklenmez): yeni dersin sayfaları `build.py`'nin yazdığı `site/sitemap.xml`'de çıkmalı.
 
 ## Adımlar
 
@@ -41,14 +43,16 @@ Amaç: yeni bir dersi uçtan uca kurmak; "yarım ders" bırakmamak. Her adım me
 
 5. **Soru ve sınav içeriği.**
    - Geçmiş sınav: AÖF PDF'lerinden `py -3 scripts/import_aof_exams.py <slug> <pdf>...` (bir PDF birden çok oturum/grup taşıyabilir; `--clean` ile yalnız başlık temizliği). Gerekirse ders-özel çıkarıcı (`extract_*_exams.py`) kullanılır; mevcut çıkarıcılar yıkıcı değildir (`merge_exams`/`carry_annotations`).
-   - Ünite quizleri: `py -3 scripts/generate_unit_quizzes.py ...` (AÖF) veya `py -3 scripts/generate_assessments.py ...` (ünite=bölüm). Çıktı şeması `data/_exam_schema.md` ve `data/AGENTS.md` ile uyumlu olmalı (tek doğru seçenek, `answerOptions[].isCorrect`, tipler `quiz_types.py`).
+   - Ünite quizleri: `py -3 scripts/generate_unit_quizzes.py ...` (AÖF) veya `py -3 scripts/generate_assessments.py ...` (ünite=bölüm). Çıktı şeması `data/_exam_schema.md` ve `data/AGENTS.md` ile uyumlu olmalı (tek doğru seçenek, `answerOptions[].isCorrect`, tipler `generator/scripts/quiz_types.py`).
    - Final/deneme quiz: `data/<slug>/quiz.json`. `py -3 scripts/check_quiz_answers.py` temiz dönmeli.
 
 6. **Öğrenme destekleri (isteğe bağlı ama değerli).**
    - Soru-cevap: `py -3 scripts/generate_chat.py . <slug>` → `data/<slug>/chat.json`; `py -3 scripts/check_chat_corpus.py --slug <slug>` (gerekirse `--strict`).
    - Bölüm sesi: `py -3 scripts/generate_chapter_audio.py <slug> ...` (ffmpeg gerekir) → `site/audio/<slug>/` + `data/<slug>/audio.json`.
    - Kartlar: `py -3 generator/scripts/pipeline.py . <slug> flashcards` → `data/<slug>/flashcards.json`.
-   - Ders-özel: Osmanlıca gibi dersler için `okunus.json`/`sozluk.json`/`kokler.json`; çizgi roman `skills/cizgi-roman/` ile.
+   - Ders-özel: Osmanlıca gibi dersler için `okunus.json`/`sozluk.json`/`kokler.json`.
+   - Çizgi roman: `skills/cizgi-roman/` ile. Önce kitabın ön sayfa sayısını ölç (basılı sayfa = PDF sayfası − ön sayfa) ve `courses.json` `kitap_on_sayfa`'ya yaz; sonra sırayı `py -3 scripts/content_coverage.py <slug> --cizgi-sira` verir (final sorularındaki paya göre).
+   - Ders vitrini (`#/course/<slug>` üstündeki tanıtım paneli, `osmVitrinHtml`): şimdilik yalnız harf atölyesi olan derste çıkar. Yeni derse açmak şablon değişikliğidir (`generator/site-template/`); sayılar `build.py` `content_counts`'tan gelir, fiyat/sepet öğesi ve dış bağlantı taşımaz (`tests/test_site_copy.py` `TestOsmanlicaVitrin` kuralları).
 
 7. **Derle, dışa aktar, doğrula.**
    - Site: `py -3 generator/scripts/build.py .` (içerik kapısından geçer; `site/` yeniden yazılır). `course.app` yalnız `site/apps/<slug>.html` varsa açılır (`build_study_app.py --slug <slug>`).
@@ -62,6 +66,12 @@ Amaç: yeni bir dersi uçtan uca kurmak; "yarım ders" bırakmamak. Her adım me
    - Yalnız ilgili dosyaları stage et; üretilmiş `site/` çıktısı bu depoda CI tarafından da üretilir ama yerel derleme sonucu commit akışına dahil ediliyorsa repodaki mevcut uygulamayı izle (değişen şablon/veri ile tutarlı olsun).
    - Kısa rapor: slug, eklenen içerik (bölüm/soru/ünite), çalışan kontroller, kalan boşluklar.
 
+## Sınav sonrası (her vize/final/yaz oturumundan sonra)
+- Yeni sorular: AÖF PDF'i yayımlanınca `py -3 scripts/import_aof_exams.py <slug> <pdf>...`; ünite etiketleri `py -3 scripts/unit_report.py <slug> --strict` temiz dönene kadar (kitaptan pin).
+- Tahmin karşılaştırması: sınavdan önce `py -3 scripts/exam_forecast.py snapshot <exam-id>` alınmış olmalı; sonra `add <slug> <dosya> --exam <exam-id>` ile gerçek sınavı ekle, `compare <exam-id>` ile puanla (`university.json` `forecast.results`).
+- Çizgi roman sırası: `content_coverage.py --cizgi-sira` yeni paylarla yeniden çalıştır; sıra değiştiyse kullanıcıya söyle.
+- Dönem geçişi: bahar dönemi dersi ayrı bir derstir ve kendi `slug`'ını alır (ör. `turk-dili-2`, bu skill'le baştan kurulur); güz dersinin `slug`'ı, verisi ve öğrenci ilerlemesi olduğu gibi kalır.
+
 ## Kontrol listesi
 - [ ] `courses.json` kaydı tam (slug, kimlik, dönem/kredi, `vize_chapters` gerekiyorsa).
 - [ ] `data/<slug>/manifest.json`, `state.json`, `study_plan.json` var ve tutarlı.
@@ -70,4 +80,6 @@ Amaç: yeni bir dersi uçtan uca kurmak; "yarım ders" bırakmamak. Her adım me
 - [ ] `build.py` temiz; `verify_site.py` ve ilgili testler geçiyor.
 - [ ] `past_exams`/`unit_quizzes`/`chat` site paketleri ve graph/OKF güncel.
 - [ ] DOX ve OKF geçişi yapıldı; timestamp-only OKF/log bırakılmadı.
+- [ ] Ders sayfasında NotebookLM ya da dış araç bağlantısı yok; yeni sayfalar `site/sitemap.xml`'de.
+- [ ] Çizgi roman planlanacaksa `kitap_on_sayfa` yazıldı.
 - [ ] Push/PR öncesi dokunulan yüzey testleri koşuldu.

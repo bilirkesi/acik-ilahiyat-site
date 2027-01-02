@@ -102,6 +102,22 @@ class TestCizgiQuestionPages(unittest.TestCase):
         self.assertIn("kesişmiyor", out[0])
 
 
+class TestGarbledText(unittest.TestCase):
+    """Bozuk kodlama izi olan dize kapıda durur (Osmanlıca Ü7 soruları "A?a??dakilerden" olarak yazılmıştı)."""
+
+    def test_lost_letters_and_double_decoding_are_flagged(self) -> None:
+        for bad in ("A?a??dakilerden hangisi", "Ã§ok", "Ä±şık", "ÅŸehir", "k\ufffdle"):
+            self.assertEqual(len(cc.garbled_text("q.json", {"a": [{"soru": bad}]})), 1, bad)
+
+    def test_questions_marks_and_links_pass(self) -> None:
+        for ok in ("Aşağıdakilerden hangisi?", "Neden? Çünkü", "ÇAĞ mı?", "https://www.youtube.com/watch?v=abc"):
+            self.assertEqual(cc.garbled_text("q.json", ok), [], ok)
+
+    def test_the_path_names_the_field(self) -> None:
+        out = cc.garbled_text("q.json", {"uniteler": [{"seritler": [{"baslik": "S?n?f"}]}]})
+        self.assertIn("/uniteler/0/seritler/0/baslik", out[0])
+
+
 class TestProject(unittest.TestCase):
     def test_real_data_passes(self) -> None:
         problems, _ = cc.check_project(ROOT)

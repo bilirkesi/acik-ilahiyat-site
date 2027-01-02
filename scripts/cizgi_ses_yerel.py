@@ -11,7 +11,8 @@ Kurulum (ayrı sanal ortam önerilir; CPU yeter, 4 çekirdekte gerçek sürenin 
 Kullanım:
     python scripts/cizgi_ses_yerel.py <slug> <ünite[,ünite]> <çıktı klasörü> --ref Defne=a.wav --ref Nuri=b.wav [--kontrol]
 Yarıda kalırsa aynı komut, ses.json'da olan şeritleri atlayarak devam eder. --kontrol her şeridi faster-whisper ile
-yazıya döker ve metinle karşılaştırır (benzerlik < 0,8 ya da uzunluk farkı > %15 ise UYARI).
+yazıya döker ve metinle karşılaştırır (benzerlik < 0,8 ya da uzunluk farkı > %15 ise UYARI); sessizliklerdeki gürültü
+tabanını ve konuşma sonundaki mırıltı kuyruğunu da ölçer (ses_sorunlari). Herhangi bir UYARI'da çıkış kodu 1'dir.
 """
 from __future__ import annotations
 
@@ -191,6 +192,36 @@ def uret(slug: str, units: set[str], out: Path, refs: dict[str, str]) -> None:
             print(base, "bitti:", round(n / SR, 1), "sn ses,", round(time.time() - t0), "sn", flush=True)
 
 
+# Gürültü denetimi (Osmanlıca Ü7'de beş düzeltme turu gerektiren iki sorun). 10 ms'lik çerçeve dBFS değerleri üzerinde:
+# - Üretimin koyduğu tam sessizlikler (balonlar arası 0,35, paneller arası 0,6 sn) temiz kayıtta -90 dB civarındadır;
+#   gürültülü kayıtta -75 dB civarına çıkar. -60 dB altındaki bütün çerçevelerin ortancası GURULTU_TABAN'dan yüksekse UYARI.
+# - Konuşma bitip sessizlik başlamadan önce -60..-38 dB bandında 0,3 sn'den uzun kalan kısım modelin mırıltı kuyruğudur
+#   (temiz kayıtlarda en çok 0,2 sn). Eşikler Ü7 şerit 1-5'in ilk (gürültülü) ve son (temiz) kayıtlarıyla ayarlandı.
+SESSIZ_DB, KUYRUK_UST_DB, GURULTU_TABAN, KUYRUK_CERCEVE = -60.0, -38.0, -85.0, 30
+
+
+def ses_sorunlari(db: list[float]) -> list[str]:
+    """10 ms çerçeve dBFS listesinden gürültü tabanı ve mırıltı kuyruğu uyarıları (boş liste = temiz)."""
+    out, runs, start = [], [], None
+    for i, v in enumerate(list(db) + [0.0]):
+        if v < SESSIZ_DB and start is None:
+            start = i
+        elif v >= SESSIZ_DB and start is not None:
+            if i - start >= 30:
+                runs.append((start, i))
+            start = None
+    quiet = sorted(v for v in db if v < SESSIZ_DB)
+    if quiet and quiet[len(quiet) // 2] > GURULTU_TABAN:
+        out.append(f"sessiz aralıklarda gürültü: taban {quiet[len(quiet) // 2]:.0f} dB (temiz kayıt ≤ {GURULTU_TABAN:.0f})")
+    for a, _ in runs:
+        j = a
+        while j > 0 and SESSIZ_DB <= db[j - 1] < KUYRUK_UST_DB:
+            j -= 1
+        if a - j >= KUYRUK_CERCEVE:
+            out.append(f"{j / 100:.1f}. saniyede {(a - j) / 100:.1f} sn mırıltı kuyruğu")
+    return out
+
+
 def kelimeler(t: str) -> list[str]:
     t = t.lower().replace("â", "a").replace("î", "i").replace("û", "u")
     return re.findall(r"\w+", t)
@@ -202,6 +233,7 @@ def kontrol(slug: str, units: set[str], out: Path) -> None:
 
     src = json.loads((ROOT / "data" / slug / "cizgi.json").read_text(encoding="utf-8"))
     model = WhisperModel("medium", device="cpu", compute_type="int8")
+    kotu = 0
     for u in src["uniteler"]:
         if str(u["unite"]) not in units:
             continue
@@ -214,8 +246,18 @@ def kontrol(slug: str, units: set[str], out: Path) -> None:
             exp = " ".join(okunus(b["metin"]) for p in s["paneller"] for b in p["balon"])
             sim = difflib.SequenceMatcher(None, kelimeler(exp), kelimeler(got), autojunk=False).ratio()
             off = abs(len(got) - len(exp)) / max(len(exp), 1)
-            print(base, "benzerlik", round(sim, 2), "uzunluk", len(exp), "->", len(got),
-                  "UYARI" if sim < 0.8 or off > 0.15 else "tamam", flush=True)
+            f = SR // 100
+            x = np.frombuffer(subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(out / f"{base}.mp3"), "-f", "s16le",
+                                              "-ac", "1", "-ar", str(SR), "-"], capture_output=True, check=True).stdout,
+                              np.int16).astype(np.float32) / 32768
+            n = len(x) // f
+            gur = ses_sorunlari((20 * np.log10(np.sqrt(np.mean(x[: n * f].reshape(n, f) ** 2, axis=1)) + 1e-9)).tolist())
+            bad = sim < 0.8 or off > 0.15 or gur
+            kotu += bool(bad)
+            print(base, "benzerlik", round(sim, 2), "uzunluk", len(exp), "->", len(got), *gur,
+                  "UYARI" if bad else "tamam", flush=True)
+    if kotu:
+        raise SystemExit(f"{kotu} şeritte UYARI: yayınlamadan önce düzelt (cizgi_ses_duzelt.py ya da şeridi yeniden üret)")
 
 
 def main() -> None:

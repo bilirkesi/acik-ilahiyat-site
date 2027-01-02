@@ -1,6 +1,7 @@
 {
   "islam-mezhepleri-tarihi": {
     "mode": "lectures",
+    "kitap_on_sayfa": 10,
     "subject": "İslam Mezhepleri Tarihi",
     "course": "İLH207U - İslam Mezhepleri Tarihi",
     "vize_chapters": [1, 2, 3, 4, 5, 6],
@@ -64,6 +65,7 @@
   },
   "turk-dili-1": {
     "mode": "own",
+    "kitap_on_sayfa": 12,
     "notebook_id": "c702ed26-fe17-463d-b217-202acd0c3d26",
     "subject": "Türk Dili",
     "course": "TÜR201U - Türk Dili I",
@@ -102,6 +104,7 @@
   },
   "osmanlica-1": {
     "mode": "sources",
+    "kitap_on_sayfa": 8,
     "subject": "Osmanlı Türkçesi I",
     "course": "TAR111U - Osmanlı Türkçesi I",
     "professor": "Prof. Dr. Nihat Öztoprak, Doç. Dr. Recep Ahıshalı",
