@@ -5,7 +5,7 @@ description: Birinci Dünya Savaşı sonrasında imzalanan Mondros Mütarekesi, 
 course: ataturk-ilkeleri-1
 chapter: 3
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2027-01-02T13:11:16Z }
 notebook: "https://notebooklm.google.com/notebook/436f4e9d-25d4-4441-98f1-ed97d01b9b7f"
 ---
 
@@ -19,7 +19,19 @@ Birinci Dünya Savaşı sonrasında imzalanan Mondros Mütarekesi, İtilaf Devle
 
 # AÖF Ünite İnfoğrafik
 
-![Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu AÖF infoğrafik](/assets/ataturk-ilkeleri-1/aof-infographic-3.jpg)
+Ünite 3 infoğrafik sayfaları:
+
+![Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu AÖF infoğrafik sayfa 1/6](/assets/ataturk-ilkeleri-1/aof-infographic-3-p1.jpg)
+
+![Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu AÖF infoğrafik sayfa 2/6](/assets/ataturk-ilkeleri-1/aof-infographic-3-p2.jpg)
+
+![Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu AÖF infoğrafik sayfa 3/6](/assets/ataturk-ilkeleri-1/aof-infographic-3-p3.jpg)
+
+![Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu AÖF infoğrafik sayfa 4/6](/assets/ataturk-ilkeleri-1/aof-infographic-3-p4.jpg)
+
+![Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu AÖF infoğrafik sayfa 5/6](/assets/ataturk-ilkeleri-1/aof-infographic-3-p5.jpg)
+
+![Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu AÖF infoğrafik sayfa 6/6](/assets/ataturk-ilkeleri-1/aof-infographic-3-p6.jpg)
 
 Kaynak PDF: `assets/ataturk-ilkeleri-1/aof/` (Anadolu Üniversitesi ünite infoğrafikleri).
 

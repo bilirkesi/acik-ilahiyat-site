@@ -5,7 +5,7 @@ description: Mudanya Mütarekesi sonrası toplanan Lozan Barış Konferansı ön
 course: ataturk-ilkeleri-1
 chapter: 6
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2027-01-02T13:11:16Z }
 notebook: "https://notebooklm.google.com/notebook/436f4e9d-25d4-4441-98f1-ed97d01b9b7f"
 ---
 
@@ -19,7 +19,15 @@ Mudanya Mütarekesi sonrası toplanan Lozan Barış Konferansı öncesinde Salta
 
 # AÖF Ünite İnfoğrafik
 
-![Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi AÖF infoğrafik](/assets/ataturk-ilkeleri-1/aof-infographic-6.jpg)
+Ünite 6 infoğrafik sayfaları:
+
+![Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi AÖF infoğrafik sayfa 1/4](/assets/ataturk-ilkeleri-1/aof-infographic-6-p1.jpg)
+
+![Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi AÖF infoğrafik sayfa 2/4](/assets/ataturk-ilkeleri-1/aof-infographic-6-p2.jpg)
+
+![Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi AÖF infoğrafik sayfa 3/4](/assets/ataturk-ilkeleri-1/aof-infographic-6-p3.jpg)
+
+![Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi AÖF infoğrafik sayfa 4/4](/assets/ataturk-ilkeleri-1/aof-infographic-6-p4.jpg)
 
 Kaynak PDF: `assets/ataturk-ilkeleri-1/aof/` (Anadolu Üniversitesi ünite infoğrafikleri).
 

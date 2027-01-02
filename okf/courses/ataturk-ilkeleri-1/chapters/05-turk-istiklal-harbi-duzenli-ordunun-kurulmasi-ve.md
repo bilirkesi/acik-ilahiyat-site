@@ -5,7 +5,7 @@ description: Kuvayı Milliye birliklerinin düşman ilerleyişini durdurmada yet
 course: ataturk-ilkeleri-1
 chapter: 5
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2027-01-02T13:11:16Z }
 notebook: "https://notebooklm.google.com/notebook/436f4e9d-25d4-4441-98f1-ed97d01b9b7f"
 ---
 
@@ -19,7 +19,15 @@ Kuvayı Milliye birliklerinin düşman ilerleyişini durdurmada yetersiz kalmas�
 
 # AÖF Ünite İnfoğrafik
 
-![Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler AÖF infoğrafik](/assets/ataturk-ilkeleri-1/aof-infographic-5.jpg)
+Ünite 5 infoğrafik sayfaları:
+
+![Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler AÖF infoğrafik sayfa 1/4](/assets/ataturk-ilkeleri-1/aof-infographic-5-p1.jpg)
+
+![Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler AÖF infoğrafik sayfa 2/4](/assets/ataturk-ilkeleri-1/aof-infographic-5-p2.jpg)
+
+![Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler AÖF infoğrafik sayfa 3/4](/assets/ataturk-ilkeleri-1/aof-infographic-5-p3.jpg)
+
+![Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler AÖF infoğrafik sayfa 4/4](/assets/ataturk-ilkeleri-1/aof-infographic-5-p4.jpg)
 
 Kaynak PDF: `assets/ataturk-ilkeleri-1/aof/` (Anadolu Üniversitesi ünite infoğrafikleri).
 

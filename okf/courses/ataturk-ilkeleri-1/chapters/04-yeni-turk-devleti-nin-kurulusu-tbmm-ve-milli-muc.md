@@ -5,7 +5,7 @@ description: "Ankara'da 23 Nisan 1920'de Türkiye Büyük Millet Meclisi'nin aç
 course: ataturk-ilkeleri-1
 chapter: 4
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-08T17:41:16Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2027-01-02T13:11:16Z }
 notebook: "https://notebooklm.google.com/notebook/436f4e9d-25d4-4441-98f1-ed97d01b9b7f"
 ---
 
@@ -21,9 +21,19 @@ Ankara'da 23 Nisan 1920'de Türkiye Büyük Millet Meclisi'nin açılmasıyla ye
 
 Ünite 4 infoğrafik sayfaları:
 
-![Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri AÖF infoğrafik sayfa 1/2](/assets/ataturk-ilkeleri-1/aof-infographic-4-p1.jpg)
+![Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri AÖF infoğrafik sayfa 1/7](/assets/ataturk-ilkeleri-1/aof-infographic-4-p1.jpg)
 
-![Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri AÖF infoğrafik sayfa 2/2](/assets/ataturk-ilkeleri-1/aof-infographic-4-p2.jpg)
+![Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri AÖF infoğrafik sayfa 2/7](/assets/ataturk-ilkeleri-1/aof-infographic-4-p2.jpg)
+
+![Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri AÖF infoğrafik sayfa 3/7](/assets/ataturk-ilkeleri-1/aof-infographic-4-p3.jpg)
+
+![Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri AÖF infoğrafik sayfa 4/7](/assets/ataturk-ilkeleri-1/aof-infographic-4-p4.jpg)
+
+![Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri AÖF infoğrafik sayfa 5/7](/assets/ataturk-ilkeleri-1/aof-infographic-4-p5.jpg)
+
+![Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri AÖF infoğrafik sayfa 6/7](/assets/ataturk-ilkeleri-1/aof-infographic-4-p6.jpg)
+
+![Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri AÖF infoğrafik sayfa 7/7](/assets/ataturk-ilkeleri-1/aof-infographic-4-p7.jpg)
 
 Kaynak PDF: `assets/ataturk-ilkeleri-1/aof/` (Anadolu Üniversitesi ünite infoğrafikleri).
 
