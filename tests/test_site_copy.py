@@ -757,8 +757,13 @@ class TestOsmanlicaVitrin(unittest.TestCase):
     def test_counts_and_booklet_links_come_from_the_course_data(self) -> None:
         sessions = json.loads((ROOT / "data" / "osmanlica-1" / "past_exams.json").read_text(encoding="utf-8-sig"))
         sessions = [x for x in sessions if x.get("questions")]
-        past_q = sum(len(x["questions"]) for x in sessions)
-        exams = {re.sub(r"-[a-z]$", "", x["exam_id"]) if x.get("group") else x["exam_id"] for x in sessions}
+        per_exam = {}
+        for x in sessions:
+            key = re.sub(r"-[a-z]$", "", x["exam_id"]) if x.get("group") else x["exam_id"]
+            per_exam[key] = max(per_exam.get(key, 0), len(x["questions"]))
+        exams = set(per_exam)
+        past_q = sum(per_exam.values())  # aynı sınavın kitapçıkları tekrar sayılmaz
+        self.assertLess(past_q, sum(len(x["questions"]) for x in sessions))
         unit_q = sum(len(json.loads(f.read_text(encoding="utf-8-sig")).get("questions") or [])
                      for f in (ROOT / "data" / "osmanlica-1" / "unit_quizzes").glob("unit-*.json"))
         cz = json.loads((ROOT / "data" / "osmanlica-1" / "cizgi.json").read_text(encoding="utf-8"))["uniteler"]
@@ -788,7 +793,7 @@ console.log(JSON.stringify(out));
         self.assertEqual(stats["Ünite sorusu"], str(unit_q))
         self.assertEqual(stats["Çizgi roman"], str(strips))
         self.assertEqual(stats["Ünite"], "8")
-        self.assertIn(f"{len(sessions)} kitapçık · {past_q} soru", page)
+        self.assertIn(f"{len(sessions)} kitapçık · {past_q} farklı soru", page)
         links = re.findall(r'href="#/course/osmanlica-1/past/([^"]+)"', page)
         self.assertEqual(sorted(links), sorted(x["exam_id"] for x in sessions))
         self.assertEqual(page.count("<li><span>"), len(exams))

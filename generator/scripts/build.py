@@ -253,8 +253,15 @@ def content_counts(d):
     if isinstance(sessions, list):
         sessions = [s for s in sessions if isinstance(s, dict) and s.get("questions")]
         if sessions:
+            # Aynı sınavın kitapçıkları (A-D) aynı soruları karışık sırayla sorar: soru sayısı sınav başına
+            # bir kez, en uzun kitapçığından sayılır. Sınav = kimliğin "-<grup>" eki atılmış hâli.
+            per_exam = {}
+            for s in sessions:
+                key = re.sub(r"-[a-z]$", "", str(s.get("exam_id", ""))) if s.get("group") else str(s.get("exam_id", ""))
+                per_exam[key] = max(per_exam.get(key, 0), len(s["questions"]))
             out["cikmis"] = len(sessions)
-            out["cikmisSoru"] = sum(len(s["questions"]) for s in sessions)
+            out["cikmisSinav"] = len(per_exam)
+            out["cikmisSoru"] = sum(per_exam.values())
             # Kitapçık listesi: vitrin her sınavın kitapçığına doğrudan link verir (past_exams.js yüklenmeden).
             out["kitapciklar"] = [{"id": s["exam_id"], "year": s.get("year", ""), "term": s.get("term", ""),
                                    "group": s.get("group", ""), "soru": len(s["questions"])}
