@@ -509,11 +509,15 @@
     const credit = c.playlist
       ? `<p class="muted" style="font-size:.82rem;margin:.9rem 0 0">${c.kind === "sources" ? "Kaynaklar" : "Dersler"}: <a href="${esc(c.playlist)}" target="_blank" rel="noopener">özgün kaynak</a>.${byline(c) ? ` Tüm hakları ${esc(byline(c))}ye aittir.` : " Tüm hakları özgün sahiplerine aittir."}</p>`
       : `<p class="muted" style="font-size:.82rem;margin:.9rem 0 0">Bu ${nounForm(c, "plGen", 2)} tüm hakları özgün sahiplerine aittir.</p>`;
+    // Osmanlıca vitrini sayfanın başlığını (h1) taşır; altındaki ders planı başlığı h2 olur.
+    const vitrin = osmVitrinHtml(c);
+    const hTag = vitrin ? "h2" : "h1";
     return `<p class="crumbs"><a href="#/">Katalog</a> / ${esc(c.subject)}</p>
+      ${vitrin}
       <section class="course-head">
         <div>
           <p class="eyebrow">${esc(c.subject)} · Ders planı</p>
-          <h1>${esc(c.course)}</h1>
+          <${hTag}>${esc(c.course)}</${hTag}>
           <p class="lead muted">${courseLead(c)}</p>
           ${c.note ? `<p class="muted"><em>${esc(c.note)}</em></p>` : ""}
         </div>
@@ -10967,6 +10971,78 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       paint();
       sonturTick = setInterval(paint, 1000);
     };
+  }
+
+  // ---- ders vitrini: Osmanlıca ders sayfasının başındaki tanıtım paneli --------------------------
+  // Harf atölyesi olan (c.okunus) derslerde ders sayfası bu panelle açılır: kapak, hızlı düğmeler,
+  // "Bu derste neler var" sayıları ve sitenin Osmanlıca bölümlerine giden kartlar. Sayılar yalnız
+  // data.js'ten gelir (c.sayilar build.py content_counts()); tembel paket yüklenmez. Site ücretsizdir:
+  // fiyat, sepet ya da ödeme öğesi yoktur.
+  function osmVitrinHtml(c) {
+    if (!c.okunus) return "";
+    const n = c.sayilar || {};
+    const cz = c.cizgi || [];
+    const czStrips = cz.reduce((t, u) => t + (u.seritler || 0), 0);
+    const audio = c.audio ? Object.keys(c.audio).map(Number).sort((a, b) => a - b) : [];
+    const words = c.sozluk ? Object.keys(c.sozluk).length : 0;
+    const okuma = (c.okuma || []).length;
+    const code = String(c.course || "").split(" - ")[0].trim();
+    const exam = nextPreset();
+    const days = exam ? daysUntil(exam.date) : -1;
+    const tag = exam ? (exam.scope === "final" ? "Final hazırlığı" : "Vize hazırlığı") : "Ders paketi";
+    const when = exam ? `${esc(exam.name)} · ${fmtDate(exam.date)}${days > 0 ? ` · <b>${days} gün kaldı</b>` : days === 0 ? " · <b>bugün</b>" : ""}` : "";
+    const base = `#/course/${c.slug}`;
+    const stats = [
+      ["Ünite", c.chapters.length, "ders notu ve özet"],
+      n.cikmisSoru ? ["Çıkmış soru", n.cikmisSoru, `${n.cikmis} kitapçık`] : null,
+      n.uniteSoru ? ["Ünite sorusu", n.uniteSoru, "ünite sonu testleri"] : null,
+      czStrips ? ["Çizgi roman", czStrips, `şerit · ${cz.length} ünite`] : null,
+      okuma ? ["Okuma parçası", okuma, "Arap harfli ve çeviriyazılı"] : null,
+      audio.length ? ["Sesli ders", audio.length, "ünite anlatımı"] : null,
+    ].filter(Boolean);
+    const cards = [
+      { t: "Ünite notları ve özetleri", h: `${base}/chapter/1`, d: `${c.chapters.length} ünitenin çalışma notu ve kitap özetinden hazırlanmış ünite infografiği.` },
+      { t: "Harf atölyesi", h: "#/harfler", d: "Harflerin başta, ortada, sonda yazılışı; harfi tanı, kelime oku, parmağınla iz sür." },
+      n.cikmisSoru ? { t: "Çıkmış sorular", h: `${base}/exams`, d: `${n.cikmis} kitapçıkta ${n.cikmisSoru} soru; ünitesine göre etiketli, çözüm rehberi ve çeviriyazısıyla.` } : null,
+      n.uniteSoru ? { t: "Ünite soruları", h: `${base}/unit-quiz`, d: `Her ünitenin sonunda kendini dene: toplam ${n.uniteSoru} soru.` } : null,
+      cz.length ? { t: "Çizgi roman", h: `${base}/cizgi/${cz[0].unite}`, d: `${cz.length} ünite, ${czStrips} şerit: şeritler sesli dinlenir, sorular ve sınav tuzaklarıyla biter.` } : null,
+      okuma ? { t: "Okuma parçaları", h: "#/okuma", d: `${okuma} metin; Arap harfli hâli ile çeviriyazısı yan yana, dokununca sesli okunur.` } : null,
+      words ? { t: "Kelime sözlüğü", h: "#/harfler?mod=sozluk", d: `${words} kelime, güncel karşılığı ve örnek cümlesiyle.` } : null,
+      n.cikmisSoru ? { t: "Deneme sınavı", h: "#/deneme", d: "Sınav düzeninde süreli deneme; puanın not hesaplayıcıya yazılır." } : null,
+    ].filter(Boolean);
+    return `<section class="osm-vitrin" aria-labelledby="osm-v-title">
+      <div class="osm-v-head">
+        <div class="osm-v-cover" aria-hidden="true">
+          <span class="osm-v-tag">${tag}</span>
+          <span class="osm-v-script ota" lang="ota" dir="rtl">لسان عثمانی</span>
+          <span class="osm-v-read">lisân-ı Osmânî</span>
+          <span class="osm-v-name">${esc(c.subject)}</span>
+        </div>
+        <div class="osm-v-main">
+          <p class="eyebrow">Ücretsiz ders paketi</p>
+          <h1 id="osm-v-title">${esc(c.subject)}</h1>
+          <p class="muted osm-v-sub">${esc(c.school || "")}${c.school ? " · " : ""}İlahiyat Önlisans${code ? ` · ${esc(code)}` : ""}</p>
+          ${when ? `<p class="osm-v-exam">${when}</p>` : ""}
+          <div class="osm-v-btns">
+            <a class="btn" href="${base}/chapter/1">Derse başla</a>
+            ${cz.length ? `<a class="btn ghost" href="${base}/cizgi/${cz[0].unite}">Örnek çizgi romanı incele</a>` : ""}
+            <a class="btn ghost" href="#/harfler">Harf atölyesi</a>
+          </div>
+          <ul class="osm-v-ticks">
+            <li>Tamamen ücretsiz, üyelik yok</li>
+            <li>Telefonda ve bilgisayarda açılır</li>
+            <li>İndirip internetsiz çalışabilirsin</li>
+          </ul>
+        </div>
+      </div>
+      <div class="osm-v-links">
+        <a class="btn ghost" href="#/soru?ders=${c.slug}">Derse soru sor</a>
+        <a class="btn ghost" href="#/talep">Hata bildir, öneri yaz</a>
+      </div>
+      <h2 class="osm-v-h">Bu derste neler var</h2>
+      <dl class="osm-v-stats">${stats.map(([k, v, s]) => `<div><dt>${k}</dt><dd><b>${v}</b><span>${s}</span></dd></div>`).join("")}</dl>
+      <div class="osm-v-cards">${cards.map((x) => `<article class="osm-v-card"><h3><a class="card-link" href="${x.h}">${x.t}</a></h3><p>${x.d}</p></article>`).join("")}</div>
+    </section>`;
   }
   // ---- oyun merkezi ----
   function viewGames(query) {

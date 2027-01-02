@@ -260,3 +260,23 @@ class TestUnreviewableExport(unittest.TestCase):
         m = re.search(r"window\.UNREVIEWABLE = (\[.*?\]);", built.read_text(encoding="utf-8"))
         self.assertIsNotNone(m, "data.js window.UNREVIEWABLE taşımıyor")
         self.assertEqual(json.loads(m.group(1)), self.expected())
+
+
+class TestContentCounts(unittest.TestCase):
+    """content_counts(): ders vitrini için çıkmış oturum/soru ve ünite sorusu sayıları; eksik ya da bozuk dosya atlanır."""
+
+    def test_counts_and_broken_files(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            d = Path(tmp)
+            self.assertEqual(build_mod.content_counts(d), {})
+            (d / "past_exams.json").write_text(json.dumps([
+                {"exam_id": "a", "questions": [{}, {}]}, {"exam_id": "b", "questions": [{}]}, {"exam_id": "bos", "questions": []},
+            ]), encoding="utf-8")
+            (d / "unit_quizzes").mkdir()
+            (d / "unit_quizzes" / "unit-1.json").write_text(json.dumps({"questions": [{}, {}, {}]}), encoding="utf-8")
+            (d / "unit_quizzes" / "unit-2.json").write_text("{bozuk", encoding="utf-8")
+            self.assertEqual(build_mod.content_counts(d), {"cikmis": 2, "cikmisSoru": 3, "uniteSoru": 3})
+
+    def test_data_js_carries_the_osmanlica_counts(self) -> None:
+        data = (ROOT / "site" / "data.js").read_text(encoding="utf-8")
+        self.assertIn('"sayilar"', data)

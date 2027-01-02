@@ -725,3 +725,54 @@ class TestOsmanlicaFinalUnits(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestOsmanlicaVitrin(unittest.TestCase):
+    """Osmanlıca ders vitrini (osmVitrinHtml): yalnız harf atölyesi olan derste çıkar, sayıları data.js'ten
+    (build.py content_counts) alır, ücretsiz sitede fiyat/sepet/ödeme öğesi taşımaz, sayfanın tek h1'i olur."""
+
+    def vitrin_source(self) -> str:
+        src = template_source()
+        start = src.index("function osmVitrinHtml")
+        end = src.index("\n  }\n", start) + 4
+        return src[start:end]
+
+    def test_no_price_cart_or_payment(self) -> None:
+        body = self.vitrin_source().lower()
+        for word in ("sepet", "ödeme", "₺", "satın", "whatsapp", "fiyat"):
+            self.assertNotIn(word, body)
+
+    def test_course_heading_steps_down_under_the_vitrin(self) -> None:
+        src = template_source()
+        self.assertIn('const hTag = vitrin ? "h2" : "h1";', src)
+        self.assertIn('<h1 id="osm-v-title">', self.vitrin_source())
+
+    @unittest.skipUnless(shutil.which("node"), "node yok")
+    def test_counts_come_from_the_course_data(self) -> None:
+        sessions = json.loads((ROOT / "data" / "osmanlica-1" / "past_exams.json").read_text(encoding="utf-8-sig"))
+        past_q = sum(len(s["questions"]) for s in sessions if s.get("questions"))
+        unit_q = sum(len(json.loads(f.read_text(encoding="utf-8-sig")).get("questions") or [])
+                     for f in (ROOT / "data" / "osmanlica-1" / "unit_quizzes").glob("unit-*.json"))
+        cz = json.loads((ROOT / "data" / "osmanlica-1" / "cizgi.json").read_text(encoding="utf-8"))["uniteler"]
+        strips = sum(len(u["seritler"]) for u in cz)
+        script = """
+const window = {}; %s
+const esc = (s) => String(s).replace(/[&<>"]/g, (ch) => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[ch]));
+const nextPreset = () => ({ name: "Final", date: "2027-01-16", scope: "final" });
+const daysUntil = () => 14, fmtDate = () => "16 Ocak 2027";
+%s
+const out = {};
+for (const c of window.COURSES) out[c.slug] = osmVitrinHtml(c);
+console.log(JSON.stringify(out));
+""" % ((ROOT / "site" / "data.js").read_text(encoding="utf-8"), self.vitrin_source())
+        res = subprocess.run(["node", "-"], input=script, capture_output=True, text=True, encoding="utf-8", check=True)
+        html = json.loads(res.stdout)
+        self.assertEqual({k for k, v in html.items() if v}, {"osmanlica-1"})
+        page = html["osmanlica-1"]
+        stats = dict(re.findall(r"<dt>([^<]+)</dt><dd><b>(\d+)</b>", page))
+        self.assertEqual(stats["Çıkmış soru"], str(past_q))
+        self.assertEqual(stats["Ünite sorusu"], str(unit_q))
+        self.assertEqual(stats["Çizgi roman"], str(strips))
+        self.assertEqual(stats["Ünite"], "8")
+        self.assertIn(f"{len(sessions)} kitapçık", page)
+        self.assertIn("14 gün kaldı", page)
