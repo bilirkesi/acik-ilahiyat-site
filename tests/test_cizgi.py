@@ -305,6 +305,42 @@ class TestCizgiPrintSummary(unittest.TestCase):
         self.assertIn('kind === "cizgi" ? printCizgiHtml(t.cizgi, prefs)', APP)
 
 
+class TestCizgiCompleteness(unittest.TestCase):
+    """Her ünite kural, en az 5 tuzak ve özetle gelir (SKILL.md adım 4); bilinen eksikler aşağıda, tamamlanınca silinir."""
+
+    EKSIK_OZET = {("turk-dili-1", 6)}
+    ON_SAYFA_YOK = {"ataturk-ilkeleri-1"}  # kitabın ön sayfa sayısı henüz ölçülmedi
+
+    def units(self):
+        for f in ALL:
+            for u in json.loads(f.read_text(encoding="utf-8"))["uniteler"]:
+                yield f.parent.name, u
+
+    def test_every_unit_has_rule_traps_and_summary(self) -> None:
+        for slug, u in self.units():
+            with self.subTest(slug=slug, unite=u["unite"]):
+                self.assertIsInstance(u.get("kural"), dict)
+                self.assertGreaterEqual(len(u.get("tuzaklar") or []), 5)
+                if (slug, u["unite"]) not in self.EKSIK_OZET:
+                    self.assertTrue((u.get("ozet") or {}).get("satirlar"), "özet yok")
+
+    def test_known_gaps_are_still_gaps(self) -> None:
+        have = {(slug, u["unite"]) for slug, u in self.units() if (u.get("ozet") or {}).get("satirlar")}
+        self.assertEqual(self.EKSIK_OZET & have, set(), "özet eklendi: EKSIK_OZET'ten sil")
+
+    def test_comic_courses_record_the_book_front_matter(self) -> None:
+        courses = json.loads((ROOT / "courses.json").read_text(encoding="utf-8"))
+        for f in ALL:
+            slug = f.parent.name
+            n = courses[slug].get("kitap_on_sayfa")
+            with self.subTest(slug=slug):
+                if slug in self.ON_SAYFA_YOK:
+                    self.assertIsNone(n, "ölçüldü: ON_SAYFA_YOK'tan sil")
+                else:
+                    self.assertIsInstance(n, int)
+                    self.assertGreaterEqual(n, 0)
+
+
 class TestCizgiStyleRules(unittest.TestCase):
     """content_check.style_cizgi: SKILL.md adım 4'teki yazım kuralları her derste ve yeni ünitede otomatik denetlenir."""
 
@@ -704,6 +740,19 @@ class TestCizgiSesYerel(unittest.TestCase):
                     for p in s["paneller"]:
                         for b in p["balon"]:
                             self.assertNotRegex(self.mod.okunus(b["metin"]), r"\d", (f.parent.name, u["unite"], s["id"]))
+
+    def test_noise_check_passes_a_gated_recording(self) -> None:
+        # konuşma -20 dB, üretimin koyduğu tam sessizlik, gate sonrası taban -95 dB civarı, konuşma hemen söner
+        clean = ([-20.0] * 150 + [-45.0] * 10 + [-95.0] * 60) * 5
+        self.assertEqual(self.mod.ses_sorunlari(clean), [])
+
+    def test_noise_check_flags_a_raised_floor_and_a_murmur_tail(self) -> None:
+        noisy = ([-20.0] * 150 + [-76.0] * 60) * 5
+        self.assertEqual(len(self.mod.ses_sorunlari(noisy)), 1)
+        self.assertIn("gürültü", self.mod.ses_sorunlari(noisy)[0])
+        tail = [-20.0] * 150 + [-50.0] * 40 + [-95.0] * 60 + [-20.0] * 150 + [-95.0] * 60
+        out = self.mod.ses_sorunlari(tail)
+        self.assertEqual(out, ["1.5. saniyede 0.4 sn mırıltı kuyruğu"])
 
     def test_long_balloons_split_at_sentence_ends(self) -> None:
         t = "Birinci cümle burada biter. " * 6
