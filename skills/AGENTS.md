@@ -5,6 +5,7 @@ Agent skills (Claude Code / opencode `SKILL.md` format) for content workflows th
 
 ## Ownership
 - `cizgi-roman/` — turns a textbook unit into comic strips (`data/<slug>/cizgi.json` with `kural`/`tuzaklar`/`ozet` + textless WebP panels, optional Gemini TTS audio) shown at `#/course/<slug>/cizgi/<unit>`. Data contract: `data/AGENTS.md`; scripts: `scripts/cizgi_flow_prompts.py` (image prompts, `--video` for Flow/Veo clips), `scripts/cizgi_panel_ekle.py`, `scripts/cizgi_ses_colab.py`, `scripts/cizgi_ses_yerel.py` (no-API local TTS), `scripts/cizgi_ses_duzelt.py` (re-voice one balloon), `scripts/cizgi_ses_ekle.py`, `scripts/cizgi_video.py` (strips → 9:16 MP4 with their MP3).
+- `ders-olustur/` — end-to-end workflow for adding a new AÖF İlahiyat course (or scaffolding one): `courses.json` entry, `data/<slug>/` skeleton (`manifest/state/study_plan`), NotebookLM source/grounding setup, content generation (notes/chat/audio/quizzes/past exams), build/export/graph/OKF, and verification. Data contracts: `data/AGENTS.md`, `generator/AGENTS.md`; scaffolder: `generator/scripts/add_course.py`.
 
 ## Local Contracts
 - Registered in `opencode.json` (`"skills": ["./skills"]`), so the agent loads each skill by its directory-name ID through the `skill` tool (`cizgi-roman`) instead of reading `SKILL.md` manually; config reloads live, no restart needed.
