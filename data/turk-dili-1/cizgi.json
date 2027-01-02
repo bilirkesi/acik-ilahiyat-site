@@ -3293,6 +3293,64 @@
      "sinav": "2024-2025 güz finali"
     }
    ],
+   "ozet": {
+    "baslik": "Söz Hanı Tek Bakışta",
+    "sutunlar": [
+     "Durak",
+     "Mavi Çini: Bilinen",
+     "Amber Taş: Karıştırılan"
+    ],
+    "satirlar": [
+     [
+      "Han Kapısı: Söz Varlığı",
+      "dil içi dünya görüşü; anlatım gücü; mecaz",
+      "sözcük sayısı"
+     ],
+     [
+      "Deyim Odası",
+      "deyim; tasvir; mastar; gönül",
+      "atasözü; birleşik sözcük"
+     ],
+     [
+      "Atasözü Çeşmesi",
+      "yargı; öğüt; iki kısım; kafiye",
+      "dişinden tırnağından artırmak"
+     ],
+     [
+      "İkileme Köprüsü",
+      "ikileme; yansıma; salına salına",
+      "deste deste"
+     ],
+     [
+      "Alıntı İskelesi",
+      "ödünçleme; Rumca balık adları; İtalyanca denizcilik",
+      "—"
+     ],
+     [
+      "Ağız Pazarı",
+      "ağız; iç alıntı; göbelek",
+      "dış alıntı"
+     ],
+     [
+      "Kahve Ocağı: Argo",
+      "argo; tüymek; toz olmak",
+      "sövgü"
+     ],
+     [
+      "Mahalle Kapısı: İlişki Sözleri",
+      "gözün aydın; güle güle; geçmiş olsun",
+      "—"
+     ],
+     [
+      "Alkış, Kargış ve Türetme",
+      "alkış; kargış; ilenç; türetme",
+      "—"
+     ]
+    ],
+    "a": 1,
+    "b": 2,
+    "sayfa": "159-178"
+   },
    "harita": {
     "gorsel": "assets/turk-dili-1/cizgi/u6-harita.webp",
     "duraklar": [

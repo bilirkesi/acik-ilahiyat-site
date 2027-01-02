@@ -2282,6 +2282,41 @@
     "b": 2,
     "sayfa": "129-142"
    },
+   "harita": {
+    "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u7-harita.webp",
+    "duraklar": [
+     {
+      "serit": 1,
+      "x": 34,
+      "y": 86
+     },
+     {
+      "serit": 2,
+      "x": 46,
+      "y": 68
+     },
+     {
+      "serit": 3,
+      "x": 74,
+      "y": 62
+     },
+     {
+      "serit": 4,
+      "x": 28,
+      "y": 44
+     },
+     {
+      "serit": 5,
+      "x": 73,
+      "y": 32
+     },
+     {
+      "serit": 6,
+      "x": 46,
+      "y": 10
+     }
+    ]
+   },
    "seritler": [
     {
      "id": 1,
@@ -4165,6 +4200,41 @@
     "a": 1,
     "b": 2,
     "sayfa": "167-176"
+   },
+   "harita": {
+    "gorsel": "assets/islam-mezhepleri-tarihi/cizgi/u9-harita.webp",
+    "duraklar": [
+     {
+      "serit": 1,
+      "x": 51,
+      "y": 82
+     },
+     {
+      "serit": 2,
+      "x": 72,
+      "y": 62
+     },
+     {
+      "serit": 3,
+      "x": 56,
+      "y": 44
+     },
+     {
+      "serit": 4,
+      "x": 28,
+      "y": 36
+     },
+     {
+      "serit": 5,
+      "x": 63,
+      "y": 29
+     },
+     {
+      "serit": 6,
+      "x": 42,
+      "y": 15
+     }
+    ]
    },
    "seritler": [
     {
