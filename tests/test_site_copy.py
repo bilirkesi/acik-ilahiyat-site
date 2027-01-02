@@ -798,5 +798,9 @@ console.log(JSON.stringify(out));
         self.assertEqual(sorted(links), sorted(x["exam_id"] for x in sessions))
         self.assertEqual(page.count("<li><span>"), len(exams))
         self.assertIn("14 gün kaldı", page)
-        # Her bağlantı sitenin kendi rotasıdır: dış adres ya da sayfa içi çapa yok.
-        self.assertFalse([h for h in re.findall(r'href="([^"]+)"', page) if not h.startswith("#/")])
+        # Her bağlantı sitede kalır: bir rota (#/...) ya da sitenin kendi dosyası (assets/...); dış adres
+        # (şema ya da //) ve hash yönlendiriciyi bozan sayfa içi çapa (#id) yok.
+        links = re.findall(r'href="([^"]+)"', page)
+        self.assertFalse([h for h in links if not (h.startswith("#/") or h.startswith(f"assets/osmanlica-1/"))])
+        for src in re.findall(r'src="([^"]+)"', page):
+            self.assertTrue((ROOT / "site" / src).is_file(), src)
