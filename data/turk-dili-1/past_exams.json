@@ -20957,6 +20957,12 @@
     "correct": "D"
    },
    {
+    "n": 5,
+    "stem": "Bu soru iptal edilmiştir.",
+    "options": [],
+    "correct": null
+   },
+   {
     "n": 6,
     "stem": "Aşağıdakilerden hangisi Türkçenin yazıyla izlenemeyen dönemleri için kullanılan ifadelerdendir?",
     "options": [
@@ -38327,6 +38333,12 @@
     "unit": 1
    },
    {
+    "n": 2,
+    "stem": "Bu soru iptal edilmiştir.",
+    "options": [],
+    "correct": null
+   },
+   {
     "n": 3,
     "stem": "Türkiye Türkçesi, Azerice, Gagauzca ve Türkmencenin içinde yer aldığı Türk yazı dil grubu aşağıdakilerden hangisidir?",
     "options": [
@@ -39003,6 +39015,12 @@
     ],
     "correct": "B",
     "unit": 1
+   },
+   {
+    "n": 3,
+    "stem": "Bu soru iptal edilmiştir.",
+    "options": [],
+    "correct": null
    },
    {
     "n": 4,

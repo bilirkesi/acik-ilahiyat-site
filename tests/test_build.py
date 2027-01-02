@@ -259,7 +259,8 @@ class TestUnreviewableExport(unittest.TestCase):
         self.assertTrue(built.exists(), "site/data.js yok")
         m = re.search(r"window\.UNREVIEWABLE = (\[.*?\]);", built.read_text(encoding="utf-8"))
         self.assertIsNotNone(m, "data.js window.UNREVIEWABLE taşımıyor")
-        self.assertEqual(json.loads(m.group(1)), self.expected())
+        # build.py ders sırasıyla (courses.json), bu test dosya adıyla dolaşır; site listeyi küme gibi okur.
+        self.assertEqual(sorted(json.loads(m.group(1))), sorted(self.expected()))
 
 
 class TestContentCounts(unittest.TestCase):

@@ -7,16 +7,16 @@ exam_id: 20232024-guz-final-a
 exam_window: 2023-2024
 exam_type: vize
 term: guz
-question_count: 59
+question_count: 60
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-22T17:13:23Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2027-01-02T12:50:29Z }
 resource: /courses/ataturk-ilkeleri-1/exams/past/20232024-guz-final-a.md
 ---
 
 # Çıkmış Vize 2023-2024 Güz
 
-Ders: Atatürk İlkeleri ve İnkılap Tarihi · AÖF. 59 soru. Cevap anahtarı var (PDF son sayfa).
+Ders: Atatürk İlkeleri ve İnkılap Tarihi · AÖF. 60 soru. Cevap anahtarı var (PDF son sayfa).
 
 ## 1. Mısır meselesi ile itibarı zedelenen Osmanlı Devleti'nin yapılacak reformlar ile itibarının yerine geleceği, yapılacak reformlarla ömrünün uzatılmasını kendi çıkarları açısından önemli gören İngiltere nezdinde iyi karşılık bulacağı düşüncesi ile yayımlanan belge aşağıdakilerden hangisidir?
 
@@ -216,7 +216,12 @@ E) Takrir-i Sükûn Kanunu *
 
 **Çözüm:** Doğru cevap E) Takrir-i Sükûn Kanunu; konu ünitesi Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler; ilgili ders bölümleri 5. bölüm.
 
-## 12. I. Balkan Savaşı sonrasında Balkan Devletleri ile Osmanlı Devleti arasında imzalanan antlaşma aşağıdakilerden hangisidir?
+## 12. Bu soru iptal edilmiştir.
+
+*Ünite:* Bilinmiyor
+
+
+## 13. I. Balkan Savaşı sonrasında Balkan Devletleri ile Osmanlı Devleti arasında imzalanan antlaşma aşağıdakilerden hangisidir?
 
 *Ünite:* İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar
 
@@ -234,7 +239,7 @@ E) Bükreş Antlaşması
 
 **Çözüm:** Doğru cevap A) Londra Barış Antlaşması; konu ünitesi İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar; ilgili ders bölümleri 2. bölüm.
 
-## 13. Aşağıdakilerden hangisi İstanbul'da kurulan ve İstanbul'dan Anadoluya silah, para ve adam geçirmek konusunda fedarkarca Milli Mücadeleye destek sağlayan cemiyetlerden biri değildir?
+## 14. Aşağıdakilerden hangisi İstanbul'da kurulan ve İstanbul'dan Anadoluya silah, para ve adam geçirmek konusunda fedarkarca Milli Mücadeleye destek sağlayan cemiyetlerden biri değildir?
 
 *Ünite:* Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu
 
@@ -252,7 +257,7 @@ E) Mim Mim Grubu
 
 **Çözüm:** Doğru cevap D) Hürriyet ve İtilaf Fırkası; konu ünitesi Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu; ilgili ders bölümleri 3. bölüm.
 
-## 14. Sovyet Rusya -------- 20 Mart’ta, TBMM Hükûmeti ise 21 Temmuz 1921’de onaylamıştır. Bu antlaşma TBMM için büyük bir diplomatik başarı olmuştur. Ankara ilk kez büyük bir devletle eşit şartlarda bir antlaşma yapmış ve bu devlete Misak-ı Milli’yi kabul ettirmiştir. Yukarıdaki parçada boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+## 15. Sovyet Rusya -------- 20 Mart’ta, TBMM Hükûmeti ise 21 Temmuz 1921’de onaylamıştır. Bu antlaşma TBMM için büyük bir diplomatik başarı olmuştur. Ankara ilk kez büyük bir devletle eşit şartlarda bir antlaşma yapmış ve bu devlete Misak-ı Milli’yi kabul ettirmiştir. Yukarıdaki parçada boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
 
 *Ünite:* Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri
 
@@ -270,7 +275,7 @@ E) Nahcivan Antlaşması'nı
 
 **Çözüm:** Doğru cevap D) Moskova Antlaşması'nı; konu ünitesi Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri; ilgili ders bölümleri 4. bölüm.
 
-## 15. Güz Dönemi Bu soru iptal edilmiştir. Aşağıdakilerden hangisi Lozan Konferansı'na katılacak heyete taviz verilmemesi için talimat verilen konulardan biri değildir?
+## 16. Güz Dönemi Bu soru iptal edilmiştir. Aşağıdakilerden hangisi Lozan Konferansı'na katılacak heyete taviz verilmemesi için talimat verilen konulardan biri değildir?
 
 *Ünite:* Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi
 
@@ -288,7 +293,7 @@ E) Azınlıklar
 
 **Çözüm:** Doğru cevap D) Osmanlı Bankası; konu ünitesi Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi; ilgili ders bölümleri 6. bölüm.
 
-## 16.  Resmî kuruluş tarihi 12 Ağustos 1930'dur.  Parti yönetimimin ilk merkezi istanbul/Taksim’dedir.  Parti başkanı Ali Fethi Okyar'dır. Yukarıda verilen bilgiler aşağıdaki siyasi patilerden hangisine aittir?
+## 17.  Resmî kuruluş tarihi 12 Ağustos 1930'dur.  Parti yönetimimin ilk merkezi istanbul/Taksim’dedir.  Parti başkanı Ali Fethi Okyar'dır. Yukarıda verilen bilgiler aşağıdaki siyasi patilerden hangisine aittir?
 
 *Ünite:* Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler
 
@@ -306,7 +311,7 @@ E) Terakkiperver Cumhuriyet Fırkası
 
 **Çözüm:** Doğru cevap A) Serbest Cumhuriyet Fırkası; konu ünitesi Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler; ilgili ders bölümleri 7. bölüm.
 
-## 17. Mustafa Kemal Atatürk, Kubilay’ın şehit edilmesini Cumhuriyet’e karşı bir suikast olarak nitelemiş ve orduya yayımladığı başsağlığı mesajında şöyle demiştir. "Bütün ordunun kahraman genç subayı ve Cumhuriyetin ülkücü öğretmen topluluğunun kıymetli üyesi Kubilay’ın temiz kanı ile Cumhuriyet, canlılığını tazelemiş ve kuvvetlendirmiş olacaktır." Buna göre, Asteğmen Kubilay'ın şehit edildiği olay aşağıdakilerden hangisidir?
+## 18. Mustafa Kemal Atatürk, Kubilay’ın şehit edilmesini Cumhuriyet’e karşı bir suikast olarak nitelemiş ve orduya yayımladığı başsağlığı mesajında şöyle demiştir. "Bütün ordunun kahraman genç subayı ve Cumhuriyetin ülkücü öğretmen topluluğunun kıymetli üyesi Kubilay’ın temiz kanı ile Cumhuriyet, canlılığını tazelemiş ve kuvvetlendirmiş olacaktır." Buna göre, Asteğmen Kubilay'ın şehit edildiği olay aşağıdakilerden hangisidir?
 
 *Ünite:* Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler
 
@@ -324,7 +329,7 @@ E) İzmir Suikastı
 
 **Çözüm:** Doğru cevap C) Menemen Olayı; konu ünitesi Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler; ilgili ders bölümleri 7. bölüm.
 
-## 18. 26 Haziran 1920 tarihli bir kararname ile Fırat Nehri ile İran sınırı arasında yeni bir ordu kurulmuş ve bu bölgedeki faaliyetlerin düzenlenmesi için cephe komutanlığına Nihat Paşa atanmıştır. Yukarıdaki parçada sözü edilen Türk İstiklal Harbi cephesi aşağıdakilerden hangisidir?
+## 19. 26 Haziran 1920 tarihli bir kararname ile Fırat Nehri ile İran sınırı arasında yeni bir ordu kurulmuş ve bu bölgedeki faaliyetlerin düzenlenmesi için cephe komutanlığına Nihat Paşa atanmıştır. Yukarıdaki parçada sözü edilen Türk İstiklal Harbi cephesi aşağıdakilerden hangisidir?
 
 *Ünite:* Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler
 
@@ -342,7 +347,7 @@ E) Güney Cephesi
 
 **Çözüm:** Doğru cevap B) Elcezire Cephesi; konu ünitesi Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler; ilgili ders bölümleri 5. bölüm.
 
-## 19. Başkomutan Mustafa Kemal Paşa’nın yönetiminde Türk ordusunun büyük bir destan yazdığı, dünya harp tarihine “en uzun meydan muharebesi”, Türk İstiklal Harbi tarihine ise “subay muharebesi” şeklinde geçen muharebe aşağıdakilerden hangisidir?
+## 20. Başkomutan Mustafa Kemal Paşa’nın yönetiminde Türk ordusunun büyük bir destan yazdığı, dünya harp tarihine “en uzun meydan muharebesi”, Türk İstiklal Harbi tarihine ise “subay muharebesi” şeklinde geçen muharebe aşağıdakilerden hangisidir?
 
 *Ünite:* Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler
 
@@ -360,7 +365,7 @@ E) Aslıhanlar-Dumlupınar Muharebesi
 
 **Çözüm:** Doğru cevap B) Sakarya Meydan Muharebesi; konu ünitesi Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler; ilgili ders bölümleri 5. bölüm.
 
-## 20. I. Balkan Savaşı sonunda Osmanlı Devleti’nden koparak bağımsızlığını ilan eden devlet aşağıdakilerden hangisidir?
+## 21. I. Balkan Savaşı sonunda Osmanlı Devleti’nden koparak bağımsızlığını ilan eden devlet aşağıdakilerden hangisidir?
 
 *Ünite:* İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar
 
@@ -378,7 +383,7 @@ E) Romanya
 
 **Çözüm:** Doğru cevap C) Arnavutluk; konu ünitesi İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar; ilgili ders bölümleri 2. bölüm.
 
-## 21. Aşağıdakilerden hangisi Milli Mücadele'ye destek veren gazetelerden biri değildir?
+## 22. Aşağıdakilerden hangisi Milli Mücadele'ye destek veren gazetelerden biri değildir?
 
 *Ünite:* Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu
 
@@ -396,7 +401,7 @@ E) İrade-i Milliye
 
 **Çözüm:** Doğru cevap D) Alemdar; konu ünitesi Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu; ilgili ders bölümleri 3. bölüm.
 
-## 22. TBMM Hükûmeti'nin daha Cumhuriyet ilan edilmeden ve rejim sorunu çözülmeden önce, yeni Türk Devleti'nin ekonomik politikasını belirlemek ve izlenecek ekonomik modeli belirlemek amacıyla topladığı kongre aşağıdakilerden hangisidir?
+## 23. TBMM Hükûmeti'nin daha Cumhuriyet ilan edilmeden ve rejim sorunu çözülmeden önce, yeni Türk Devleti'nin ekonomik politikasını belirlemek ve izlenecek ekonomik modeli belirlemek amacıyla topladığı kongre aşağıdakilerden hangisidir?
 
 *Ünite:* Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri
 
@@ -414,7 +419,7 @@ E) Lüleburgaz Kongresi
 
 **Çözüm:** Doğru cevap D) Türkiye (İzmir) İktisat Kongresi; konu ünitesi Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri; ilgili ders bölümleri 4. bölüm.
 
-## 23. Aşağıdakilerden hangisi Atatürk döneminde (1923-1938) Türk dış politikasında uygulanan ilkelerden biri değildir?
+## 24. Aşağıdakilerden hangisi Atatürk döneminde (1923-1938) Türk dış politikasında uygulanan ilkelerden biri değildir?
 
 *Ünite:* Atatürk Dönemi Türk Dış Politikası (1923-1938)
 
@@ -432,7 +437,7 @@ E) Güvenlikçilik
 
 **Çözüm:** Doğru cevap B) Gelenekçilik; konu ünitesi Atatürk Dönemi Türk Dış Politikası (1923-1938); ilgili ders bölümleri 8. bölüm.
 
-## 24. I. Türkiye'nin, ülkesindeki komünistlere karşı bazı önlemler alması II. Türkiye'nin Batılı devletlerle Osmanlı'dan kalan borçlar konusunda bazı anlaşmalar yapması III. Rusya'nın, Türkiye'nin Milletler Cemiyetine girmesine engellemek istemesi IV. Rusya'nın Boğazlarda üs talep etmesi Yukarıdakilerden hangisi/hangileri 1923-1932 yılları arasında Türkiye-Sovyet Rusya arasında yaşanan anlaşmazlıklardandır?
+## 25. I. Türkiye'nin, ülkesindeki komünistlere karşı bazı önlemler alması II. Türkiye'nin Batılı devletlerle Osmanlı'dan kalan borçlar konusunda bazı anlaşmalar yapması III. Rusya'nın, Türkiye'nin Milletler Cemiyetine girmesine engellemek istemesi IV. Rusya'nın Boğazlarda üs talep etmesi Yukarıdakilerden hangisi/hangileri 1923-1932 yılları arasında Türkiye-Sovyet Rusya arasında yaşanan anlaşmazlıklardandır?
 
 *Ünite:* Atatürk Dönemi Türk Dış Politikası (1923-1938)
 
@@ -450,7 +455,7 @@ E) II, III ve IV
 
 **Çözüm:** Doğru cevap D) I, II, ve III; konu ünitesi Atatürk Dönemi Türk Dış Politikası (1923-1938); ilgili ders bölümleri 8. bölüm.
 
-## 25. 1936 yılında yirmi yıl süreliğine imzalanıp süresinin bitiminden en az iki yıl önce taraflardan hiç birinin sözleşmenin feshini istememesi üzerine 1956 yılında sürenin dolmasına rağmen günümüzde geçerliğini koruyan ve Türkiye'ye Boğazlar konusunda stratejik yararlar sağlamaya devam eden antlaşma aşağıdakilerden hangisidir?
+## 26. 1936 yılında yirmi yıl süreliğine imzalanıp süresinin bitiminden en az iki yıl önce taraflardan hiç birinin sözleşmenin feshini istememesi üzerine 1956 yılında sürenin dolmasına rağmen günümüzde geçerliğini koruyan ve Türkiye'ye Boğazlar konusunda stratejik yararlar sağlamaya devam eden antlaşma aşağıdakilerden hangisidir?
 
 *Ünite:* Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi
 
@@ -468,7 +473,7 @@ E) Genel Deniz Seferleri Antlaşması
 
 **Çözüm:** Doğru cevap A) Montrö Boğazlar Sözleşmesi; konu ünitesi Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi; ilgili ders bölümleri 6. bölüm.
 
-## 26. Antlaşmayı imzalayan devletler arasında karşılıklı olarak birbirlerinin sınırlarını korumayı ve Balkanlardaki mevcut durumu değiştirmek isteyen devletlere karşı önlem almayı öngören antlaşma aşağıdakilerden hangisidir?
+## 27. Antlaşmayı imzalayan devletler arasında karşılıklı olarak birbirlerinin sınırlarını korumayı ve Balkanlardaki mevcut durumu değiştirmek isteyen devletlere karşı önlem almayı öngören antlaşma aşağıdakilerden hangisidir?
 
 *Ünite:* Atatürk Dönemi Türk Dış Politikası (1923-1938)
 
@@ -486,7 +491,7 @@ E) Güvenlik ve Dostluk Antlaşması
 
 **Çözüm:** Doğru cevap A) Balkan Antantı; konu ünitesi Atatürk Dönemi Türk Dış Politikası (1923-1938); ilgili ders bölümleri 8. bölüm.
 
-## 27. Mustafa Kemal Paşa 1 Nisan 1923 tarihinde seçimlerin yenilenmesi kararını aldığında, seçim bildirisinde açıkladığı üzere Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyetinin dönüşeği siyasal parti aşağıdakilerden hangisidir?
+## 28. Mustafa Kemal Paşa 1 Nisan 1923 tarihinde seçimlerin yenilenmesi kararını aldığında, seçim bildirisinde açıkladığı üzere Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyetinin dönüşeği siyasal parti aşağıdakilerden hangisidir?
 
 *Ünite:* Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler
 
@@ -504,7 +509,7 @@ E) Terakkiperver Cumhuriyet Fırkası
 
 **Çözüm:** Doğru cevap B) Halk Fırkası; konu ünitesi Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler; ilgili ders bölümleri 7. bölüm.
 
-## 28. I. Dönem Lozan Barış Konferansı 'nda Boğazlar rejimi konusu görüşülürken Boğazların tümüyle Türkiye’nin egemenliğine bırakılması gerektiğini savunan ülke aşağıdakilerden hangisidir?
+## 29. I. Dönem Lozan Barış Konferansı 'nda Boğazlar rejimi konusu görüşülürken Boğazların tümüyle Türkiye’nin egemenliğine bırakılması gerektiğini savunan ülke aşağıdakilerden hangisidir?
 
 *Ünite:* Atatürk Dönemi Türk Dış Politikası (1923-1938)
 
@@ -522,7 +527,7 @@ E) Bulgaristan
 
 **Çözüm:** Doğru cevap A) Sovyet Rusya; konu ünitesi Atatürk Dönemi Türk Dış Politikası (1923-1938); ilgili ders bölümleri 8. bölüm.
 
-## 29.  Fransızlar TBMM Hükûmeti ile ilişki kurma zemini aramaya başlamıştır.  İngiltere Maltada'ki Türk tutuklulardan 40 kişiyi serbest bırakmıştır.  İngilizlerin Yunanlılara olan güveni sarsılmıştır.  Batı basınında Türk ordusunu öven yazılar çıkmaya başlamıştır. Yukarıdaki gelişmeler Kurtuluş Savaşı'nın hangi muharebesinin zaferle sonuçlanmasından sonra yaşanmıştır?
+## 30.  Fransızlar TBMM Hükûmeti ile ilişki kurma zemini aramaya başlamıştır.  İngiltere Maltada'ki Türk tutuklulardan 40 kişiyi serbest bırakmıştır.  İngilizlerin Yunanlılara olan güveni sarsılmıştır.  Batı basınında Türk ordusunu öven yazılar çıkmaya başlamıştır. Yukarıdaki gelişmeler Kurtuluş Savaşı'nın hangi muharebesinin zaferle sonuçlanmasından sonra yaşanmıştır?
 
 *Ünite:* Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler
 
@@ -540,7 +545,7 @@ E) Aslıhanlar Muharebesi
 
 **Çözüm:** Doğru cevap B) II. İnönü Muharebesi; konu ünitesi Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler; ilgili ders bölümleri 5. bölüm.
 
-## 30. Aşağıdakilerden hangisi Mustafa Kemal Paşa tarafından açıklanan "Dokuz Umde "nin içeriğinde yer almaz?
+## 31. Aşağıdakilerden hangisi Mustafa Kemal Paşa tarafından açıklanan "Dokuz Umde "nin içeriğinde yer almaz?
 
 *Ünite:* Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler
 
@@ -558,7 +563,7 @@ E) Egemenliğin kayıtsız şartsız ulusa ait olması
 
 **Çözüm:** Doğru cevap C) Aşar vergisinin olduğu gibi korunup devletin gelirinin artırılması; konu ünitesi Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler; ilgili ders bölümleri 5. bölüm.
 
-## 31. Başta İzmir olmak üzere bütün Anadolu'da İzmir’in Yunanistan’a katılmasını kabul etmeyenler tarafından kurulan cemiyet aşağıdakilerden hangisidir?
+## 32. Başta İzmir olmak üzere bütün Anadolu'da İzmir’in Yunanistan’a katılmasını kabul etmeyenler tarafından kurulan cemiyet aşağıdakilerden hangisidir?
 
 *Ünite:* Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu
 
@@ -576,7 +581,7 @@ E) Redd-i İlhak Cemiyeti *
 
 **Çözüm:** Doğru cevap E) Redd-i İlhak Cemiyeti; konu ünitesi Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu; ilgili ders bölümleri 3. bölüm.
 
-## 32. Mudanya Mütarekesi'nin önemi ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+## 33. Mudanya Mütarekesi'nin önemi ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?
 
 *Ünite:* Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu
 
@@ -594,7 +599,7 @@ E) İstanbul ve Boğazlar üzerinde tam bir denetim sağlanmış olması *
 
 **Çözüm:** Doğru cevap E) İstanbul ve Boğazlar üzerinde tam bir denetim sağlanmış olması; konu ünitesi Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu; ilgili ders bölümleri 3. bölüm.
 
-## 33. 29 Nisan 1920 tarihinde çıkartılan ------- ile düşman istilasından kurtulmak için kurulmuş olan Meclisin meşruiyetini yazılı, sözlü ya da fiili olarak reddedenler ile halkı isyana teşvik edenlerin vatana ihanet ettiği belirtilerek bu suçu işleyenlerin idamla cezalandırılacağı kararı alınmıştır. Yukarıdaki parçada boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+## 34. 29 Nisan 1920 tarihinde çıkartılan ------- ile düşman istilasından kurtulmak için kurulmuş olan Meclisin meşruiyetini yazılı, sözlü ya da fiili olarak reddedenler ile halkı isyana teşvik edenlerin vatana ihanet ettiği belirtilerek bu suçu işleyenlerin idamla cezalandırılacağı kararı alınmıştır. Yukarıdaki parçada boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
 
 *Ünite:* Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler
 
@@ -612,7 +617,7 @@ E) Hıyanet-i Vataniye Kanunu *
 
 **Çözüm:** Doğru cevap E) Hıyanet-i Vataniye Kanunu; konu ünitesi Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler; ilgili ders bölümleri 7. bölüm.
 
-## 34. 1926 yılında Bursa Öğretmen Okulundan mezun olan ve askerlik görevini yapan Asteğmen Mustafa Fehmi Kubilay'ın 23 Aralık 1930'da silahlı asilere karşı koyması sonucu şehit düştüğü olay aşağıdakilerden hangisidir?
+## 35. 1926 yılında Bursa Öğretmen Okulundan mezun olan ve askerlik görevini yapan Asteğmen Mustafa Fehmi Kubilay'ın 23 Aralık 1930'da silahlı asilere karşı koyması sonucu şehit düştüğü olay aşağıdakilerden hangisidir?
 
 *Ünite:* Atatürk Dönemi Türk Dış Politikası (1923-1938)
 
@@ -630,7 +635,7 @@ E) Düzce Ayaklanması
 
 **Çözüm:** Doğru cevap D) Menemen Olayı; konu ünitesi Atatürk Dönemi Türk Dış Politikası (1923-1938); ilgili ders bölümleri 8. bölüm.
 
-## 35. Osmanlı Devleti'nde eşit vatandaş prensibine dayanan bir iç düzen girişimi olmakla beraber Paris Antlaşması'nda yer almasıyla siyasi bir niteliğe de sahip olan belge aşağıdakilerden hangisidir?
+## 36. Osmanlı Devleti'nde eşit vatandaş prensibine dayanan bir iç düzen girişimi olmakla beraber Paris Antlaşması'nda yer almasıyla siyasi bir niteliğe de sahip olan belge aşağıdakilerden hangisidir?
 
 *Ünite:* Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu
 
@@ -648,7 +653,7 @@ E) Nizam-ı Cedit
 
 **Çözüm:** Doğru cevap A) Islahat Fermanı; konu ünitesi Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu; ilgili ders bölümleri 1. bölüm.
 
-## 36. Maraş, Urfa, antep ve Adana savunmalarının gerçekleştiği Türk İstiklal Harbi cephesi aşağıdakilerden hangisidir?
+## 37. Maraş, Urfa, antep ve Adana savunmalarının gerçekleştiği Türk İstiklal Harbi cephesi aşağıdakilerden hangisidir?
 
 *Ünite:* Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler
 
@@ -666,7 +671,7 @@ E) Doğu Cephesi
 
 **Çözüm:** Doğru cevap C) Güney Cephesi; konu ünitesi Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler; ilgili ders bölümleri 5. bölüm.
 
-## 37. İlk kez “Türkiye” adı geçen ve TBMM Hükûmeti’nin imzaladığı ilk siyasi antlaşma olan ------- ile doğu sınırı büyük ölçüde güvence altına alınmıştır. Bu antlaşmayla Ermeniler Türk topraklarındaki taleplerinden vazgeçmiştir. Bu durum Sevr’e de büyük bir darbe vurulmuştur. Yukarıdaki parçada boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+## 38. İlk kez “Türkiye” adı geçen ve TBMM Hükûmeti’nin imzaladığı ilk siyasi antlaşma olan ------- ile doğu sınırı büyük ölçüde güvence altına alınmıştır. Bu antlaşmayla Ermeniler Türk topraklarındaki taleplerinden vazgeçmiştir. Bu durum Sevr’e de büyük bir darbe vurulmuştur. Yukarıdaki parçada boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
 
 *Ünite:* Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri
 
@@ -684,7 +689,7 @@ E) Lozan Antlaşması
 
 **Çözüm:** Doğru cevap C) Gümrü Antlaşması; konu ünitesi Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri; ilgili ders bölümleri 4. bölüm.
 
-## 38. Aşağıdakilerden hangisi 20 Ocak 1921 tarihli Teşkilat-ı Esasiye Kanunu'nun maddelerinden biri değildir?
+## 39. Aşağıdakilerden hangisi 20 Ocak 1921 tarihli Teşkilat-ı Esasiye Kanunu'nun maddelerinden biri değildir?
 
 *Ünite:* Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler
 
@@ -702,7 +707,7 @@ E) Büyük Millet Meclisinin seçimleri 5 yılda bir yapılır. *
 
 **Çözüm:** Doğru cevap E) Büyük Millet Meclisinin seçimleri 5 yılda bir yapılır.; konu ünitesi Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler; ilgili ders bölümleri 7. bölüm.
 
-## 39. Büyük ölçüde borçlar ve kapitülasyonlar konusunda bir uzlaşma sağlanamaması yüzünden 4 Şubat-23 Nisan 1923 tarihleri arasında görüşmeleri kesilen konferans aşağıdakilerden hangisidir?
+## 40. Büyük ölçüde borçlar ve kapitülasyonlar konusunda bir uzlaşma sağlanamaması yüzünden 4 Şubat-23 Nisan 1923 tarihleri arasında görüşmeleri kesilen konferans aşağıdakilerden hangisidir?
 
 *Ünite:* Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi
 
@@ -720,7 +725,7 @@ E) Paris Konferansı
 
 **Çözüm:** Doğru cevap B) Lozan Barış Konferansı; konu ünitesi Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi; ilgili ders bölümleri 6. bölüm.
 
-## 40. Balkan Savaşları sonrası Meriç Nehrini Osmanlı Devleti ile Bulgaristan arasında sınır olarak belirleyen antlaşma aşağıdakilerden hangisidir?
+## 41. Balkan Savaşları sonrası Meriç Nehrini Osmanlı Devleti ile Bulgaristan arasında sınır olarak belirleyen antlaşma aşağıdakilerden hangisidir?
 
 *Ünite:* İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar
 
@@ -738,7 +743,7 @@ E) Brest-Litowsk Barış Antlaşması
 
 **Çözüm:** Doğru cevap B) İstanbul Barış Antlaşması; konu ünitesi İkinci Meşrutiyet Dönemi, 31 Mart Vakası ve Yıkıcı Savaşlar; ilgili ders bölümleri 2. bölüm.
 
-## 41. Mustafa Kemal Paşa “Siyasal ve askerî zaferler ne kadar büyük olurlarsa olsunlar, ekonomik zaferlerle taçlandırılmazlarsa, meydana gelen zaferler kalıcı olmaz, kısa zamanda söner.” sözünü aşağıdakilerin hangisinde dile getirmiştir?
+## 42. Mustafa Kemal Paşa “Siyasal ve askerî zaferler ne kadar büyük olurlarsa olsunlar, ekonomik zaferlerle taçlandırılmazlarsa, meydana gelen zaferler kalıcı olmaz, kısa zamanda söner.” sözünü aşağıdakilerin hangisinde dile getirmiştir?
 
 *Ünite:* Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler
 
@@ -756,7 +761,7 @@ E) Onuncu yıl törenlerinde
 
 **Çözüm:** Doğru cevap A) Türkiye (İzmir) İktisat Kongresi’nde; konu ünitesi Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler; ilgili ders bölümleri 5. bölüm.
 
-## 42. Aşağıdakilerden hangisi Ermeniler tarafından kurularak Millî Mücadele süresince Osmanlı Devleti’ne ve Millî Mücadele hareketine karşı çalışan cemiyetlerden biridir?
+## 43. Aşağıdakilerden hangisi Ermeniler tarafından kurularak Millî Mücadele süresince Osmanlı Devleti’ne ve Millî Mücadele hareketine karşı çalışan cemiyetlerden biridir?
 
 *Ünite:* Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu
 
@@ -774,7 +779,7 @@ E) Vilayat-ı Şarkiye Müdafaa-i Hukuk Cemiyeti
 
 **Çözüm:** Doğru cevap C) Hınçak Cemiyeti; konu ünitesi Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu; ilgili ders bölümleri 3. bölüm.
 
-## 43. Sivas Kongresi sonrasında alınan kararların halka duyurulması ve millî birli ğin sağlanması için çıkarılan ve Milli Mücadele’nin ilk resmî yayın organı da sayılabilecek gazete aşağıdakilerden hangisidir?
+## 44. Sivas Kongresi sonrasında alınan kararların halka duyurulması ve millî birli ğin sağlanması için çıkarılan ve Milli Mücadele’nin ilk resmî yayın organı da sayılabilecek gazete aşağıdakilerden hangisidir?
 
 *Ünite:* Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri
 
@@ -792,7 +797,7 @@ E) İrade-i Milliye *
 
 **Çözüm:** Doğru cevap E) İrade-i Milliye; konu ünitesi Yeni Türk Devleti'nin Kuruluşu, TBMM ve Millî Mücadelenin Temelleri; ilgili ders bölümleri 4. bölüm.
 
-## 44. 15 Mayıs 1919'da Yunan ordusunun İzmir'i işgali ile başlayan Türk-Yunan çatışmasını sona erdiren antlaşma aşağıdakilerden hangisidir?
+## 45. 15 Mayıs 1919'da Yunan ordusunun İzmir'i işgali ile başlayan Türk-Yunan çatışmasını sona erdiren antlaşma aşağıdakilerden hangisidir?
 
 *Ünite:* Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu
 
@@ -810,7 +815,7 @@ E) Montrö Antlaşması
 
 **Çözüm:** Doğru cevap B) Mudanya Mütarekesi; konu ünitesi Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu; ilgili ders bölümleri 3. bölüm.
 
-## 45. Milletler Cemiyetinin güvenlik sistemini başarı ile gerçekleştiremediği dönemde dünya barışını tehlikeye sokacak gelişmeler, silahtan arındırılmış ve uluslararası bir komisyonunun yönettiği Boğazlar konusunda Türkiye'yi endişeye düşürmüştür. Bunun üzerine Türkiye mevcut sözleşmenin değiştirilmesini talep etmiş ve 1936 yılında yapılan sözleşme ile Boğazlar komisyonu ve Boğazların askerden arındırılması ilkesi kaldırılmış, askerî hale getirilebileceği hükme bağlanmıştır. Yukarıda sözü edilen antlaşma/sözleşme aşağıdakilerden hangisidir?
+## 46. Milletler Cemiyetinin güvenlik sistemini başarı ile gerçekleştiremediği dönemde dünya barışını tehlikeye sokacak gelişmeler, silahtan arındırılmış ve uluslararası bir komisyonunun yönettiği Boğazlar konusunda Türkiye'yi endişeye düşürmüştür. Bunun üzerine Türkiye mevcut sözleşmenin değiştirilmesini talep etmiş ve 1936 yılında yapılan sözleşme ile Boğazlar komisyonu ve Boğazların askerden arındırılması ilkesi kaldırılmış, askerî hale getirilebileceği hükme bağlanmıştır. Yukarıda sözü edilen antlaşma/sözleşme aşağıdakilerden hangisidir?
 
 *Ünite:* Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi
 
@@ -828,7 +833,7 @@ E) Lozan Barış Antlaşması
 
 **Çözüm:** Doğru cevap B) Montrö Boğazlar Sözleşmesi; konu ünitesi Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi; ilgili ders bölümleri 6. bölüm.
 
-## 46. Aşağıdakilerden hangisi Balkan Antantı'na imza atan devletlerden biri değildir?
+## 47. Aşağıdakilerden hangisi Balkan Antantı'na imza atan devletlerden biri değildir?
 
 *Ünite:* Atatürk Dönemi Türk Dış Politikası (1923-1938)
 
@@ -846,7 +851,7 @@ E) Romanya
 
 **Çözüm:** Doğru cevap D) Arnavutluk; konu ünitesi Atatürk Dönemi Türk Dış Politikası (1923-1938); ilgili ders bölümleri 8. bölüm.
 
-## 47. Terakkiperver Cumhuriyet Fırkası'nın kapatılma gerekçesi aşağıdakilerden hangisidir?
+## 48. Terakkiperver Cumhuriyet Fırkası'nın kapatılma gerekçesi aşağıdakilerden hangisidir?
 
 *Ünite:* Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler
 
@@ -864,7 +869,7 @@ E) Kurucularının askeri hizmetten gelmiş olması
 
 **Çözüm:** Doğru cevap D) Şeyh Sait İsyanı ile bağlantısının olması; konu ünitesi Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler; ilgili ders bölümleri 7. bölüm.
 
-## 48. Aşağıdakilerden hangisi Milli Umdeler Beyannamesi'nde (Dokuz Umde'de) yer almaz?
+## 49. Aşağıdakilerden hangisi Milli Umdeler Beyannamesi'nde (Dokuz Umde'de) yer almaz?
 
 *Ünite:* Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler
 
@@ -882,7 +887,7 @@ E) Genel sağlık ve sosyal yardımla ilgili kurumların düzenlenip çoğaltıl
 
 **Çözüm:** Doğru cevap D) Orduda okuma yazmasını bilenlerin ve orduda okuyup yazmasını öğrenenlerin görev sürelerinin uzatılması; konu ünitesi Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler; ilgili ders bölümleri 7. bölüm.
 
-## 49. Fransızların Antep'te iki yıl boyunca süren işgaline son veren antlaşma aşağıdakilerden hangisidir?
+## 50. Fransızların Antep'te iki yıl boyunca süren işgaline son veren antlaşma aşağıdakilerden hangisidir?
 
 *Ünite:* Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu
 
@@ -900,7 +905,7 @@ E) İstanbul Antlaşması
 
 **Çözüm:** Doğru cevap A) Ankara Antlaşması; konu ünitesi Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu; ilgili ders bölümleri 3. bölüm.
 
-## 50. Aşağıdakilerden hangisi I. İnönü Muharebesi'nin sonuçlarından biri değildir?
+## 51. Aşağıdakilerden hangisi I. İnönü Muharebesi'nin sonuçlarından biri değildir?
 
 *Ünite:* Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler
 
@@ -918,7 +923,7 @@ E) TBMM otoritesini güçlendirmiştir.
 
 **Çözüm:** Doğru cevap A) Sovyet Rusya’nın TBMM Hükûmeti’ne yaklaşımı daha sert bir hâle gelmiştir.; konu ünitesi Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler; ilgili ders bölümleri 5. bölüm.
 
-## 51. Aşağıdakilerden hangisi Lozan Barış Konferansı'nda sadece ticaret sözleşmelerine katılan devletlerden biridir?
+## 52. Aşağıdakilerden hangisi Lozan Barış Konferansı'nda sadece ticaret sözleşmelerine katılan devletlerden biridir?
 
 *Ünite:* Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi
 
@@ -936,7 +941,7 @@ E) Bulgaristan
 
 **Çözüm:** Doğru cevap D) Belçika; konu ünitesi Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi; ilgili ders bölümleri 6. bölüm.
 
-## 52. Aşağıdakilerden hangisi Atatürk dönemi (1923-1938) dış politika ilkelerinden biri değildir?
+## 53. Aşağıdakilerden hangisi Atatürk dönemi (1923-1938) dış politika ilkelerinden biri değildir?
 
 *Ünite:* Atatürk Dönemi Türk Dış Politikası (1923-1938)
 
@@ -954,7 +959,7 @@ E) Akılcılık
 
 **Çözüm:** Doğru cevap C) Bölgeselcilik; konu ünitesi Atatürk Dönemi Türk Dış Politikası (1923-1938); ilgili ders bölümleri 8. bölüm.
 
-## 53. Taraflar arasında karşılıklı sadakat ve güveni sağlamaya yönelik sözleşme olup, padişah ve ayanın yetki ve sorumlulukarını sınırlayan ve tanımlayan, tarafların görev ve yükümlülüklerinin yeminle kuvvetlenmesini sağlayan belge aşağıdakilerden hangisidir?
+## 54. Taraflar arasında karşılıklı sadakat ve güveni sağlamaya yönelik sözleşme olup, padişah ve ayanın yetki ve sorumlulukarını sınırlayan ve tanımlayan, tarafların görev ve yükümlülüklerinin yeminle kuvvetlenmesini sağlayan belge aşağıdakilerden hangisidir?
 
 *Ünite:* Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu
 
@@ -972,7 +977,7 @@ E) Sened-i İttifak *
 
 **Çözüm:** Doğru cevap E) Sened-i İttifak; konu ünitesi Türk İnkılabını Hazırlayan Sebepler ve Doğu Sorunu; ilgili ders bölümleri 1. bölüm.
 
-## 54. 23 Nisan 1920’de açılan TBMM bir meclis hükûmeti kurması ve birçok kararlar almasına ve uygulamasına karşın, kendisi anayasa temeline sahip değildi. Nitekim Mecliste yapılan konuşmalarda bir anayasanın yapılması gerekliliği sık sık dile getiriliyordu. Meclis bünyesinde kurulan Encümen-i Mahsusa (Özel Komisyon) 24 madde ve bir geçici maddeden oluşan Anayasa taslağını hazırlayarak Meclise sundu. Taslak üzerinde yapılan görüşmelerden sonra 20 Ocak 1921’de TBMM’nin çıkardığı 85. Kanun olarak kabul edildi. Yukarıdaki parçada sözü edilen kanun aşağıdakilerden hangisidir?
+## 55. 23 Nisan 1920’de açılan TBMM bir meclis hükûmeti kurması ve birçok kararlar almasına ve uygulamasına karşın, kendisi anayasa temeline sahip değildi. Nitekim Mecliste yapılan konuşmalarda bir anayasanın yapılması gerekliliği sık sık dile getiriliyordu. Meclis bünyesinde kurulan Encümen-i Mahsusa (Özel Komisyon) 24 madde ve bir geçici maddeden oluşan Anayasa taslağını hazırlayarak Meclise sundu. Taslak üzerinde yapılan görüşmelerden sonra 20 Ocak 1921’de TBMM’nin çıkardığı 85. Kanun olarak kabul edildi. Yukarıdaki parçada sözü edilen kanun aşağıdakilerden hangisidir?
 
 *Ünite:* Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi
 
@@ -990,7 +995,7 @@ E) Teşkilat-ı Maarif Kanunu
 
 **Çözüm:** Doğru cevap C) Teşkilat-ı Esasiye Kanunu; konu ünitesi Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi; ilgili ders bölümleri 6. bölüm.
 
-## 55. üç ayrı dönem görev yapmış, 1927 yılından itibaren faaliyetlerini bitirmiştir. Ancak kanun yürürlükte kalmış, nihayet 4 Mayıs 1949 yılında yürürlükten kaldırılmıştır. Yukarıdaki parçada boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+## 56. üç ayrı dönem görev yapmış, 1927 yılından itibaren faaliyetlerini bitirmiştir. Ancak kanun yürürlükte kalmış, nihayet 4 Mayıs 1949 yılında yürürlükten kaldırılmıştır. Yukarıdaki parçada boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
 
 *Ünite:* Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler
 
@@ -1008,7 +1013,7 @@ E) İstiklal Mahkemeleri *
 
 **Çözüm:** Doğru cevap E) İstiklal Mahkemeleri; konu ünitesi Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler; ilgili ders bölümleri 7. bölüm.
 
-## 56. 1923-1932 Türk-Yunan ilişkilerinde Milletler Cemiyeti'nin tavsiyesi ile La Haye Daimi Adalet Divanı'na götürülen konu aşağıdakilerden hangisidir?
+## 57. 1923-1932 Türk-Yunan ilişkilerinde Milletler Cemiyeti'nin tavsiyesi ile La Haye Daimi Adalet Divanı'na götürülen konu aşağıdakilerden hangisidir?
 
 *Ünite:* Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu
 
@@ -1026,7 +1031,7 @@ E) Etabli (yerleşmiş) meselesi *
 
 **Çözüm:** Doğru cevap E) Etabli (yerleşmiş) meselesi; konu ünitesi Mondros Mütarekesi, İlk İşgaller ve Millî Mücadelenin Doğuşu; ilgili ders bölümleri 3. bölüm.
 
-## 57. Rusya ve İngiltere başta olmak üzere bir çok ülkenin kışkırtmaları sonucu bağımsız bir devlet kurma düşüncesi ile şiddet faailiyetlerini artıran Ermenilere karşı mücadele verilen ve Ermenilerin Gümrü Antlaşması'nı imzalamak zorunda kalmalarıyla sonuçlanan Türk İstiklal Harbi cephesi aşağıdakilerden hangisidir?
+## 58. Rusya ve İngiltere başta olmak üzere bir çok ülkenin kışkırtmaları sonucu bağımsız bir devlet kurma düşüncesi ile şiddet faailiyetlerini artıran Ermenilere karşı mücadele verilen ve Ermenilerin Gümrü Antlaşması'nı imzalamak zorunda kalmalarıyla sonuçlanan Türk İstiklal Harbi cephesi aşağıdakilerden hangisidir?
 
 *Ünite:* Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler
 
@@ -1044,7 +1049,7 @@ E) Çanakkale Cephesi
 
 **Çözüm:** Doğru cevap A) Doğu Cephesi; konu ünitesi Türk İstiklal Harbi, Düzenli Ordunun Kurulması ve Cepheler; ilgili ders bölümleri 5. bölüm.
 
-## 58. TBMM Hükûmeti, aşağıdaki görüşmelerin hangisi öncesinde Müttefik devletlerin İstanbul Hükûmeti’ni görüşmelere davet etmesini ve çıkabilecek ikiliği önlemek amacıyla Saltanat’ı, Hilafet’ten ayırarak kaldırma kararı almıştır?
+## 59. TBMM Hükûmeti, aşağıdaki görüşmelerin hangisi öncesinde Müttefik devletlerin İstanbul Hükûmeti’ni görüşmelere davet etmesini ve çıkabilecek ikiliği önlemek amacıyla Saltanat’ı, Hilafet’ten ayırarak kaldırma kararı almıştır?
 
 *Ünite:* Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi
 
@@ -1062,7 +1067,7 @@ E) Paris Konferansı
 
 **Çözüm:** Doğru cevap B) Lozan Barış Konferansı; konu ünitesi Lozan Barış Konferansı ve Türkiye Cumhuriyeti'nin Kuruluş Belgesi; ilgili ders bölümleri 6. bölüm.
 
-## 59. Menemen Olayı'nda şehit edilen Asteğmen Mustafa Fehmi Kubilay'ın mesleği aşağıdakilerden hangisidir?
+## 60. Menemen Olayı'nda şehit edilen Asteğmen Mustafa Fehmi Kubilay'ın mesleği aşağıdakilerden hangisidir?
 
 *Ünite:* Atatürk Dönemi İç Politika ve Siyasi Hayattaki Gelişmeler
 

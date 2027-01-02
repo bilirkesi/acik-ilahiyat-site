@@ -19578,7 +19578,7 @@
    "4": "D",
    "5": "B",
    "6": "D",
-   "7": "B",
+   "7": "E",
    "8": "E",
    "9": "C",
    "10": "B",
@@ -19592,6 +19592,7 @@
    "19": "C",
    "20": "D"
   },
+  "key_note": "7. sorunun cevabı E: PDF'in anahtar tablosu B gösteriyor, altındaki AÖF notu cevabı 15.09.2021'de E olarak güncelliyor.",
   "questions": [
    {
     "n": 1,
@@ -19798,7 +19799,7 @@
      {
       "key": "B",
       "text": "Eş'as b. Kays",
-      "isCorrect": true
+      "isCorrect": false
      },
      {
       "key": "C",
@@ -19813,10 +19814,10 @@
      {
       "key": "E",
       "text": "Amr b. el-Âs",
-      "isCorrect": false
+      "isCorrect": true
      }
     ],
-    "correct": "B"
+    "correct": "E"
    },
    {
     "n": 8,
@@ -20042,6 +20043,12 @@
      }
     ],
     "correct": "E"
+   },
+   {
+    "n": 15,
+    "stem": "Bu soru iptal edilmiştir.",
+    "options": [],
+    "correct": null
    },
    {
     "n": 16,
