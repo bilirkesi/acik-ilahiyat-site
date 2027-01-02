@@ -728,13 +728,14 @@ if __name__ == "__main__":
 
 
 class TestOsmanlicaVitrin(unittest.TestCase):
-    """Osmanlıca ders vitrini (osmVitrinHtml): yalnız harf atölyesi olan derste çıkar, sayıları data.js'ten
-    (build.py content_counts) alır, ücretsiz sitede fiyat/sepet/ödeme öğesi taşımaz, sayfanın tek h1'i olur."""
+    """Osmanlıca ders vitrini (osmVitrinHtml): yalnız harf atölyesi olan derste çıkar, sayıları ve kitapçık
+    listesini data.js'ten (build.py content_counts) alır, her bilgi sitenin kendi sayfasına doğrudan gider
+    (NotebookLM ya da başka bir araç araya girmez), ücretsiz sitede fiyat/sepet/ödeme öğesi taşımaz."""
 
     def vitrin_source(self) -> str:
         src = template_source()
         start = src.index("function osmVitrinHtml")
-        end = src.index("\n  }\n", start) + 4
+        end = src.index("\n  }\n", src.index("function osmVitrinExams")) + 4
         return src[start:end]
 
     def test_no_price_cart_or_payment(self) -> None:
@@ -742,37 +743,60 @@ class TestOsmanlicaVitrin(unittest.TestCase):
         for word in ("sepet", "ödeme", "₺", "satın", "whatsapp", "fiyat"):
             self.assertNotIn(word, body)
 
+    def test_no_notebooklm_on_the_vitrin_page(self) -> None:
+        src = template_source()
+        self.assertNotIn("notebook", self.vitrin_source().lower())
+        self.assertIn('${vitrin ? "" : notebookButton(c)}', src)
+
     def test_course_heading_steps_down_under_the_vitrin(self) -> None:
         src = template_source()
         self.assertIn('const hTag = vitrin ? "h2" : "h1";', src)
         self.assertIn('<h1 id="osm-v-title">', self.vitrin_source())
 
     @unittest.skipUnless(shutil.which("node"), "node yok")
-    def test_counts_come_from_the_course_data(self) -> None:
+    def test_counts_and_booklet_links_come_from_the_course_data(self) -> None:
         sessions = json.loads((ROOT / "data" / "osmanlica-1" / "past_exams.json").read_text(encoding="utf-8-sig"))
-        past_q = sum(len(s["questions"]) for s in sessions if s.get("questions"))
+        sessions = [x for x in sessions if x.get("questions")]
+        per_exam = {}
+        for x in sessions:
+            key = re.sub(r"-[a-z]$", "", x["exam_id"]) if x.get("group") else x["exam_id"]
+            per_exam[key] = max(per_exam.get(key, 0), len(x["questions"]))
+        exams = set(per_exam)
+        past_q = sum(per_exam.values())  # aynı sınavın kitapçıkları tekrar sayılmaz
+        self.assertLess(past_q, sum(len(x["questions"]) for x in sessions))
         unit_q = sum(len(json.loads(f.read_text(encoding="utf-8-sig")).get("questions") or [])
                      for f in (ROOT / "data" / "osmanlica-1" / "unit_quizzes").glob("unit-*.json"))
         cz = json.loads((ROOT / "data" / "osmanlica-1" / "cizgi.json").read_text(encoding="utf-8"))["uniteler"]
         strips = sum(len(u["seritler"]) for u in cz)
+        src = template_source()
+        consts = [re.search(r"^  const %s = .*$" % name, src, re.M).group(0)
+                  for name in ("termName", "isPastYaz", "pastKindName", "pastSessionName")]
+        kind = re.search(r"^  function pastKind\(e\) \{\n.*?\n  \}$", src, re.M | re.S).group(0)
+        helpers = "\n".join(consts[:2] + [kind] + consts[2:])
         script = """
 const window = {}; %s
 const esc = (s) => String(s).replace(/[&<>"]/g, (ch) => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[ch]));
 const nextPreset = () => ({ name: "Final", date: "2027-01-16", scope: "final" });
 const daysUntil = () => 14, fmtDate = () => "16 Ocak 2027";
 %s
+%s
 const out = {};
 for (const c of window.COURSES) out[c.slug] = osmVitrinHtml(c);
 console.log(JSON.stringify(out));
-""" % ((ROOT / "site" / "data.js").read_text(encoding="utf-8"), self.vitrin_source())
+""" % ((ROOT / "site" / "data.js").read_text(encoding="utf-8"), helpers, self.vitrin_source())
         res = subprocess.run(["node", "-"], input=script, capture_output=True, text=True, encoding="utf-8", check=True)
         html = json.loads(res.stdout)
         self.assertEqual({k for k, v in html.items() if v}, {"osmanlica-1"})
         page = html["osmanlica-1"]
-        stats = dict(re.findall(r"<dt>([^<]+)</dt><dd><b>(\d+)</b>", page))
-        self.assertEqual(stats["Çıkmış soru"], str(past_q))
+        stats = dict(re.findall(r"<dt>([^<]+)</dt><dd><a href=\"#/[^\"]+\"><b>(\d+)</b>", page))
+        self.assertEqual(stats["Çıkmış sınav"], str(len(exams)))
         self.assertEqual(stats["Ünite sorusu"], str(unit_q))
         self.assertEqual(stats["Çizgi roman"], str(strips))
         self.assertEqual(stats["Ünite"], "8")
-        self.assertIn(f"{len(sessions)} kitapçık", page)
+        self.assertIn(f"{len(sessions)} kitapçık · {past_q} farklı soru", page)
+        links = re.findall(r'href="#/course/osmanlica-1/past/([^"]+)"', page)
+        self.assertEqual(sorted(links), sorted(x["exam_id"] for x in sessions))
+        self.assertEqual(page.count("<li><span>"), len(exams))
         self.assertIn("14 gün kaldı", page)
+        # Her bağlantı sitenin kendi rotasıdır: dış adres ya da sayfa içi çapa yok.
+        self.assertFalse([h for h in re.findall(r'href="([^"]+)"', page) if not h.startswith("#/")])

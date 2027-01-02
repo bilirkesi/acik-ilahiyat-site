@@ -184,7 +184,9 @@ main { max-width: 1120px; margin: 0 auto; padding: clamp(24px, 5vw, 56px) clamp(
 .osm-v-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr)); margin: 0; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
 .osm-v-stats > div { padding: .7rem .6rem; text-align: center; border: solid var(--line); border-width: 0 1px 1px 0; margin: 0 -1px -1px 0; }
 .osm-v-stats dt { font: 500 .78rem/1.2 var(--sans); color: var(--muted); margin-bottom: .3rem; }
-.osm-v-stats dd { margin: 0; display: flex; flex-direction: column; gap: .15rem; }
+.osm-v-stats dd { margin: 0; }
+.osm-v-stats dd a { display: flex; flex-direction: column; gap: .15rem; text-decoration: none; color: inherit; }
+.osm-v-stats dd a:hover b, .osm-v-stats dd a:focus-visible b { text-decoration: underline; }
 .osm-v-stats dd b { font: 600 1.35rem/1 var(--sans); color: var(--navy); }
 .osm-v-stats dd span { font-size: .75rem; color: var(--muted); }
 .osm-v-cards { display: grid; gap: .7rem; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); margin-top: .9rem; }
@@ -195,6 +197,11 @@ main { max-width: 1120px; margin: 0 auto; padding: clamp(24px, 5vw, 56px) clamp(
 .osm-v-card h3 a::before { content: "☑"; color: var(--gold-text); margin-right: .4rem; }
 .osm-v-card a.card-link::after { content: ""; position: absolute; inset: 0; }
 .osm-v-card p { margin: 0; font-size: .86rem; color: var(--muted); }
+.osm-v-note { text-align: center; font-size: .86rem; margin: -.3rem 0 .8rem; }
+.osm-v-exams { list-style: none; padding: 0; margin: 0; display: grid; gap: .45rem 1.2rem; grid-template-columns: repeat(auto-fill, minmax(19rem, 1fr)); }
+.osm-v-exams li { display: flex; align-items: center; justify-content: space-between; gap: .6rem; padding: .35rem 0; border-bottom: 1px solid var(--line); font-size: .9rem; }
+.osm-v-kit { display: flex; gap: .3rem; flex-wrap: wrap; justify-content: flex-end; }
+.osm-v-kit .btn { padding: .45rem .7rem; min-width: 2.6rem; font-size: .82rem; }
 @media print { .osm-vitrin { display: none; } }
 .panel { background: var(--paper); border: 1px solid var(--line); padding: 1.3rem; }
 .panel dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: .45rem 1rem; font-size: .9rem; }

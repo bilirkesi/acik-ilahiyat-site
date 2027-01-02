@@ -1227,18 +1227,19 @@
     const tag = exam ? (exam.scope === "final" ? "Final hazırlığı" : "Vize hazırlığı") : "Ders paketi";
     const when = exam ? `${esc(exam.name)} · ${fmtDate(exam.date)}${days > 0 ? ` · <b>${days} gün kaldı</b>` : days === 0 ? " · <b>bugün</b>" : ""}` : "";
     const base = `#/course/${c.slug}`;
+    const exams = osmVitrinExams(n.kitapciklar);
     const stats = [
-      ["Ünite", c.chapters.length, "ders notu ve özet"],
-      n.cikmisSoru ? ["Çıkmış soru", n.cikmisSoru, `${n.cikmis} kitapçık`] : null,
-      n.uniteSoru ? ["Ünite sorusu", n.uniteSoru, "ünite sonu testleri"] : null,
-      czStrips ? ["Çizgi roman", czStrips, `şerit · ${cz.length} ünite`] : null,
-      okuma ? ["Okuma parçası", okuma, "Arap harfli ve çeviriyazılı"] : null,
-      audio.length ? ["Sesli ders", audio.length, "ünite anlatımı"] : null,
+      ["Ünite", c.chapters.length, "ders notu ve özet", `${base}/chapter/1`],
+      exams.length ? ["Çıkmış sınav", exams.length, `${n.cikmis} kitapçık · ${n.cikmisSoru} farklı soru`, `${base}/exams`] : null,
+      n.uniteSoru ? ["Ünite sorusu", n.uniteSoru, "ünite sonu testleri", `${base}/unit-quiz`] : null,
+      czStrips ? ["Çizgi roman", czStrips, `şerit · ${cz.length} ünite`, `${base}/cizgi/${cz[0].unite}`] : null,
+      okuma ? ["Okuma parçası", okuma, "Arap harfli ve çeviriyazılı", "#/okuma"] : null,
+      audio.length ? ["Sesli ders", audio.length, "ünite anlatımı", `${base}/chapter/${audio[0]}`] : null,
     ].filter(Boolean);
     const cards = [
       { t: "Ünite notları ve özetleri", h: `${base}/chapter/1`, d: `${c.chapters.length} ünitenin çalışma notu ve kitap özetinden hazırlanmış ünite infografiği.` },
       { t: "Harf atölyesi", h: "#/harfler", d: "Harflerin başta, ortada, sonda yazılışı; harfi tanı, kelime oku, parmağınla iz sür." },
-      n.cikmisSoru ? { t: "Çıkmış sorular", h: `${base}/exams`, d: `${n.cikmis} kitapçıkta ${n.cikmisSoru} soru; ünitesine göre etiketli, çözüm rehberi ve çeviriyazısıyla.` } : null,
+      n.cikmisSoru ? { t: "Çıkmış sorular", h: `${base}/exams`, d: `${exams.length || n.cikmis} sınavın ${n.cikmis} kitapçığı, ${n.cikmisSoru} farklı soru; ünitesine göre etiketli, çözüm rehberi ve çeviriyazısıyla.` } : null,
       n.uniteSoru ? { t: "Ünite soruları", h: `${base}/unit-quiz`, d: `Her ünitenin sonunda kendini dene: toplam ${n.uniteSoru} soru.` } : null,
       cz.length ? { t: "Çizgi roman", h: `${base}/cizgi/${cz[0].unite}`, d: `${cz.length} ünite, ${czStrips} şerit: şeritler sesli dinlenir, sorular ve sınav tuzaklarıyla biter.` } : null,
       okuma ? { t: "Okuma parçaları", h: "#/okuma", d: `${okuma} metin; Arap harfli hâli ile çeviriyazısı yan yana, dokununca sesli okunur.` } : null,
@@ -1275,7 +1276,24 @@
         <a class="btn ghost" href="#/talep">Hata bildir, öneri yaz</a>
       </div>
       <h2 class="osm-v-h">Bu derste neler var</h2>
-      <dl class="osm-v-stats">${stats.map(([k, v, s]) => `<div><dt>${k}</dt><dd><b>${v}</b><span>${s}</span></dd></div>`).join("")}</dl>
+      <dl class="osm-v-stats">${stats.map(([k, v, s, h]) => `<div><dt>${k}</dt><dd><a href="${h}"><b>${v}</b><span>${s}</span></a></dd></div>`).join("")}</dl>
       <div class="osm-v-cards">${cards.map((x) => `<article class="osm-v-card"><h3><a class="card-link" href="${x.h}">${x.t}</a></h3><p>${x.d}</p></article>`).join("")}</div>
+      ${exams.length ? `<h2 class="osm-v-h">Çıkmış sınavlar</h2>
+      <p class="muted osm-v-note">${exams.length} sınav, ${n.cikmis} kitapçık, ${n.cikmisSoru} farklı soru. Aynı sınavın kitapçıkları aynı soruları farklı sırayla sorar, bu yüzden her sınavın soruları bir kez sayılır. Kitapçığa dokununca sorular bu sitede açılır.</p>
+      <ul class="osm-v-exams">${exams.map((e) => `<li><span>${esc(e.ad)} <small class="muted">${Math.max(...e.kit.map((k) => k.soru || 0))} soru</small></span><span class="osm-v-kit">${e.kit.map((k) => `<a class="btn ghost" href="${base}/past/${encodeURIComponent(k.id)}" aria-label="${esc(e.ad)} ${esc(k.group || "tek")} kitapçığı, ${k.soru} soru">${esc(k.group || "Aç")}</a>`).join("")}</span></li>`).join("")}</ul>` : ""}
     </section>`;
+  }
+
+  // Kitapçıkları sınavlarına toplar (kimliğin son "-<grup>" eki atılır), en yeni sınav başta, kitapçıklar A-D sırasında.
+  function osmVitrinExams(list) {
+    const map = new Map();
+    for (const k of Array.isArray(list) ? list : []) {
+      if (!k || !k.id) continue;
+      const key = k.group ? String(k.id).replace(/-[a-z]$/i, "") : String(k.id);
+      if (!map.has(key)) map.set(key, { key, year: k.year || "", ad: `${k.year ? k.year + " " : ""}${pastSessionName({ exam_id: k.id, term: k.term })}`, kit: [] });
+      map.get(key).kit.push(k);
+    }
+    const out = [...map.values()];
+    out.forEach((e) => e.kit.sort((a, b) => String(a.group).localeCompare(String(b.group))));
+    return out.sort((a, b) => String(b.year).localeCompare(String(a.year)) || a.key.localeCompare(b.key));
   }

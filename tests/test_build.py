@@ -271,11 +271,19 @@ class TestContentCounts(unittest.TestCase):
             self.assertEqual(build_mod.content_counts(d), {})
             (d / "past_exams.json").write_text(json.dumps([
                 {"exam_id": "a", "questions": [{}, {}]}, {"exam_id": "b", "questions": [{}]}, {"exam_id": "bos", "questions": []},
+                {"exam_id": "x-vize-a", "group": "A", "questions": [{}, {}]},
+                {"exam_id": "x-vize-b", "group": "B", "questions": [{}, {}]},
             ]), encoding="utf-8")
             (d / "unit_quizzes").mkdir()
             (d / "unit_quizzes" / "unit-1.json").write_text(json.dumps({"questions": [{}, {}, {}]}), encoding="utf-8")
             (d / "unit_quizzes" / "unit-2.json").write_text("{bozuk", encoding="utf-8")
-            self.assertEqual(build_mod.content_counts(d), {"cikmis": 2, "cikmisSoru": 3, "uniteSoru": 3})
+            self.assertEqual(build_mod.content_counts(d), {
+                # A ve B kitapçığı aynı sınav: 4 kitapçık, 3 sınav, 2 + 1 + 2 farklı soru.
+                "cikmis": 4, "cikmisSinav": 3, "cikmisSoru": 5, "uniteSoru": 3,
+                "kitapciklar": [{"id": "a", "year": "", "term": "", "group": "", "soru": 2},
+                                {"id": "b", "year": "", "term": "", "group": "", "soru": 1},
+                                {"id": "x-vize-a", "year": "", "term": "", "group": "A", "soru": 2},
+                                {"id": "x-vize-b", "year": "", "term": "", "group": "B", "soru": 2}]})
 
     def test_data_js_carries_the_osmanlica_counts(self) -> None:
         data = (ROOT / "site" / "data.js").read_text(encoding="utf-8")
