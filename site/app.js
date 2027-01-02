@@ -11043,6 +11043,11 @@ img{max-width:none;transform-origin:top center;transition:transform .12s ease;bo
       <h2 class="osm-v-h">Bu derste neler var</h2>
       <dl class="osm-v-stats">${stats.map(([k, v, s, h]) => `<div><dt>${k}</dt><dd><a href="${h}"><b>${v}</b><span>${s}</span></a></dd></div>`).join("")}</dl>
       <div class="osm-v-cards">${cards.map((x) => `<article class="osm-v-card"><h3><a class="card-link" href="${x.h}">${x.t}</a></h3><p>${x.d}</p></article>`).join("")}</div>
+      <h2 class="osm-v-h">Alfabe şekil özeti</h2>
+      <figure class="osm-v-fig">
+        <img src="assets/osmanlica-1/alfabe-sekiller-unite-1.webp" alt="Osmanlı Türkçesi alfabesi: harflerin 4 konum şekli, bitişmeyen 7 harf, lam-elif, harekeler, tenvin, şedde, cezm, med ve Türkçeye özgü harfler özet görseli" loading="lazy" width="1400" height="788" />
+        <figcaption class="muted">Ünite 1 alfabe ve yazım özeti (kaynak: AÖF Osmanlı Türkçesi I ders kitabı). <a href="assets/osmanlica-1/alfabe-sekiller-unite-1.webp" target="_blank" rel="noopener">Görseli büyüt</a></figcaption>
+      </figure>
       ${exams.length ? `<h2 class="osm-v-h">Çıkmış sınavlar</h2>
       <p class="muted osm-v-note">${exams.length} sınav, ${n.cikmis} kitapçık, ${n.cikmisSoru} farklı soru. Aynı sınavın kitapçıkları aynı soruları farklı sırayla sorar, bu yüzden her sınavın soruları bir kez sayılır. Kitapçığa dokununca sorular bu sitede açılır.</p>
       <ul class="osm-v-exams">${exams.map((e) => `<li><span>${esc(e.ad)} <small class="muted">${Math.max(...e.kit.map((k) => k.soru || 0))} soru</small></span><span class="osm-v-kit">${e.kit.map((k) => `<a class="btn ghost" href="${base}/past/${encodeURIComponent(k.id)}" aria-label="${esc(e.ad)} ${esc(k.group || "tek")} kitapçığı, ${k.soru} soru">${esc(k.group || "Aç")}</a>`).join("")}</span></li>`).join("")}</ul>` : ""}
