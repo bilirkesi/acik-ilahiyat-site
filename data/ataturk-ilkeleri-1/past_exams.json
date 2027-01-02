@@ -8145,6 +8145,12 @@
   },
   "questions": [
    {
+    "n": 1,
+    "stem": "Bu soru iptal edilmiştir.",
+    "options": [],
+    "correct": null
+   },
+   {
     "n": 2,
     "stem": "Mustafa Kemal Paşa’nın 9. Ordu Müfettişliği’ne tayin emri 5 Mayıs 1919 tarihli ve 3540 sayılı ------- gazetesinin ilk sayfasında ilk karar olarak yer almıştır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
     "options": [
@@ -8990,6 +8996,12 @@
     "correct": "E"
    },
    {
+    "n": 7,
+    "stem": "Bu soru iptal edilmiştir.",
+    "options": [],
+    "correct": null
+   },
+   {
     "n": 8,
     "stem": "Mustafa Kemal Paşa, Şişli’deki evinde Ali Fuat Paşa, Kâzım Karabekir Paşa ve İsmet Beyler ile görüşmelerde bulunarak memleketin geleceği konusunda sık sık görüş alışverişinde bulunmuştur. Yirminci Kolordu Komutanı olan ve izinli olarak İstanbul’da bulunan Ali Fuat Paşa ile Mustafa Kemal Paşa arasında yapılan görüşmelerden sonra bir hareket tarzı belirlenmiştir. Buna göre, aşağıdakilerden hangisi izlenecek hareket tarzlarından biri değildir?",
     "options": [
@@ -9572,6 +9584,12 @@
     "unit": 3
    },
    {
+    "n": 5,
+    "stem": "Bu soru iptal edilmiştir.",
+    "options": [],
+    "correct": null
+   },
+   {
     "n": 6,
     "stem": "Mustafa Kemal Paşa, Şişli’deki evinde Ali Fuat Paşa, Kâzım Karabekir Paşa ve İsmet Beyler ile görüşmelerde bulunarak memleketin geleceği konusunda sık sık görüş alışverişinde bulunmuştur. Yirminci Kolordu Komutanı olan ve izinli olarak İstanbul’da bulunan Ali Fuat Paşa ile Mustafa Kemal Paşa arasında yapılan görüşmelerden sonra bir hareket tarzı belirlenmiştir. Buna göre, aşağıdakilerden hangisi izlenecek hareket tarzlarından biri değildir?",
     "options": [
@@ -10088,6 +10106,12 @@
    "20": "C"
   },
   "questions": [
+   {
+    "n": 1,
+    "stem": "Bu soru iptal edilmiştir.",
+    "options": [],
+    "correct": null
+   },
    {
     "n": 2,
     "stem": "Rusların IV. Kolordusunu 6 Ağustos’ta 1916'da yenerek Muş’u, bir gün sonra da Bitlis’i kurtaran XVI. Kolordu birliklerinin komutanı aşağıdakilerden hangisidir?",
@@ -26395,6 +26419,12 @@
      }
     ],
     "correct": "E"
+   },
+   {
+    "n": 12,
+    "stem": "Bu soru iptal edilmiştir.",
+    "options": [],
+    "correct": null
    },
    {
     "n": 13,

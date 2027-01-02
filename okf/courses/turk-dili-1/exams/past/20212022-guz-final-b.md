@@ -7,16 +7,16 @@ exam_id: 20212022-guz-final-b
 exam_window: 2021-2022
 exam_type: vize
 term: guz
-question_count: 19
+question_count: 20
 has_answer_key: true
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-22T17:13:23Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2027-01-02T12:50:29Z }
 resource: /courses/turk-dili-1/exams/past/20212022-guz-final-b.md
 ---
 
 # Çıkmış Vize 2021-2022 Güz
 
-Ders: Türk Dili · AÖF. 19 soru. Cevap anahtarı var (PDF son sayfa).
+Ders: Türk Dili · AÖF. 20 soru. Cevap anahtarı var (PDF son sayfa).
 
 ## 1. Aşağıdakilerin hangisinde bükünlü (çekimli) diller birlikte ve doğru verilmiştir?
 
@@ -34,7 +34,12 @@ E) Tibetçe-Macarca-İngilizce
 
 **Çözüm:** Doğru cevap A) Yunanca-Latince-Arapça; konu ünitesi Dil ve Kültür; ilgili ders bölümleri 1. bölüm.
 
-## 2. Türkiye Türkçesi, Azerice, Gagauzca ve Türkmencenin içinde yer aldığı Türk yazı dil grubu aşağıdakilerden hangisidir?
+## 2. Bu soru iptal edilmiştir.
+
+*Ünite:* Bilinmiyor
+
+
+## 3. Türkiye Türkçesi, Azerice, Gagauzca ve Türkmencenin içinde yer aldığı Türk yazı dil grubu aşağıdakilerden hangisidir?
 
 *Ünite:* Dil ve Kültür
 
@@ -52,7 +57,7 @@ E) Oğuz Türkçesi *
 
 **Çözüm:** Doğru cevap E) Oğuz Türkçesi; konu ünitesi Dil ve Kültür; ilgili ders bölümleri 1. bölüm.
 
-## 3. “Yeni Lisan” hareketinin öncüleri aşağıdakilerden hangisinde birlikte ve doğru verilmiştir?
+## 4. “Yeni Lisan” hareketinin öncüleri aşağıdakilerden hangisinde birlikte ve doğru verilmiştir?
 
 *Ünite:* Türkçenin Gelişimi ve Tarihsel Dönemleri
 
@@ -70,7 +75,7 @@ E) Namık Kemal ve Şinasi
 
 **Çözüm:** Doğru cevap D) Ömer Seyfettin ve Ali Canip; konu ünitesi Türkçenin Gelişimi ve Tarihsel Dönemleri; ilgili ders bölümleri 2. bölüm.
 
-## 4. ekşi > eşki / kir > gir örneklerinde görülen ses olayları sırasıyla aşağıdakilerden hangisinde doğru verilmiştir?
+## 5. ekşi > eşki / kir > gir örneklerinde görülen ses olayları sırasıyla aşağıdakilerden hangisinde doğru verilmiştir?
 
 *Ünite:* Ses Bilgisi
 
@@ -86,7 +91,7 @@ E) Benzeşme- göçüşme
 
 **Çözüm:** Doğru cevap A) Göçüşme- ötümlüleşme; konu ünitesi Ses Bilgisi; ilgili ders bölümleri 3. bölüm.
 
-## 5. Türkçenin ses özellikleri dikkate alındığında, aşağıdakilerden hangisi Türkçe kökenli bir sözcüktür?
+## 6. Türkçenin ses özellikleri dikkate alındığında, aşağıdakilerden hangisi Türkçe kökenli bir sözcüktür?
 
 *Ünite:* Ses Bilgisi
 
@@ -104,7 +109,7 @@ E) Jandarma
 
 **Çözüm:** Doğru cevap D) Ardıç; konu ünitesi Ses Bilgisi; ilgili ders bölümleri 3. bölüm.
 
-## 6. Aşağıdaki cümlelerin hangisinde vurgu yer belirten sözcükte daha belirgindir?
+## 7. Aşağıdaki cümlelerin hangisinde vurgu yer belirten sözcükte daha belirgindir?
 
 *Ünite:* Ses Bilgisi
 
@@ -120,7 +125,7 @@ E) Ailece tatil için Antalya'ya haftaya biz gideceğiz.
 
 **Çözüm:** Doğru cevap C) Haftaya biz ailece tatil için Antalya'ya gideceğiz.; konu ünitesi Ses Bilgisi; ilgili ders bölümleri 3. bölüm.
 
-## 7. Aşağıdakilerin hangisi ‘birleştirme’ yoluyla üretilmiş bir sözcüktür?
+## 8. Aşağıdakilerin hangisi ‘birleştirme’ yoluyla üretilmiş bir sözcüktür?
 
 *Ünite:* Biçim Bilgisi
 
@@ -136,7 +141,7 @@ E) boyut
 
 **Çözüm:** Doğru cevap B) hanımeli; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
 
-## 8. Aşağıdaki cümlelerin hangisinde altı çizili eylemsi diğerlerinden farklı türdedir?
+## 9. Aşağıdaki cümlelerin hangisinde altı çizili eylemsi diğerlerinden farklı türdedir?
 
 *Ünite:* Biçim Bilgisi
 
@@ -152,7 +157,7 @@ E) Şu an konuşmamayı en iyi çözüm olarak görüyorum.
 
 **Çözüm:** Doğru cevap C) Devrilmiş geceden sabaha, bir rüya gibi aktım.; konu ünitesi Biçim Bilgisi; ilgili ders bölümleri 4. bölüm.
 
-## 9. Aşağıdaki cümlelerin hangisinde ögelere ayırmada bir yanlışlık yapılmıştır?
+## 10. Aşağıdaki cümlelerin hangisinde ögelere ayırmada bir yanlışlık yapılmıştır?
 
 *Ünite:* Cümle Bilgisi
 
@@ -168,7 +173,7 @@ E) Halit Fahri/ o tarihlerde/ Son Posta'da /yazıyordu.
 
 **Çözüm:** Doğru cevap B) Hamit Bey,/ etraftan gelen sesleri /duymaya çalışarak /köşedeki koltuğunda /oturuyordu.; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
 
-## 10. "Üniversiteye beş yıl önce Muğla'dan gelmişti." cümlesinde altı çizili öge aşağıdakilerin hangisinde doğru verilmiştir?
+## 11. "Üniversiteye beş yıl önce Muğla'dan gelmişti." cümlesinde altı çizili öge aşağıdakilerin hangisinde doğru verilmiştir?
 
 *Ünite:* Cümle Bilgisi
 
@@ -186,7 +191,7 @@ E) Cümle dışı öge
 
 **Çözüm:** Doğru cevap D) Dolaylı tümleç; konu ünitesi Cümle Bilgisi; ilgili ders bölümleri 5. bölüm.
 
-## 11. Atasözleriyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+## 12. Atasözleriyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?
 
 *Ünite:* Türkçenin Söz Varlığı
 
@@ -204,7 +209,7 @@ E) Atasözleri genellikle bir ya da iki cümledir.
 
 **Çözüm:** Doğru cevap B) Atasözlerinde bazı sözcükler değiştirilebilir.; konu ünitesi Türkçenin Söz Varlığı; ilgili ders bölümleri 6. bölüm.
 
-## 12. Aşağıdaki cümlelerden hangisinde argo sözcük kullanılmıştır?
+## 13. Aşağıdaki cümlelerden hangisinde argo sözcük kullanılmıştır?
 
 *Ünite:* Türkçenin Söz Varlığı
 
@@ -220,7 +225,7 @@ E) Babadan kalan her şeyi bitince, buralardan tüydü gitti. *
 
 **Çözüm:** Doğru cevap E) Babadan kalan her şeyi bitince, buralardan tüydü gitti.; konu ünitesi Türkçenin Söz Varlığı; ilgili ders bölümleri 6. bölüm.
 
-## 13. Dillerin zenginliğinin başta gelen ölçüsü aşağıdakilerden hangisidir?
+## 14. Dillerin zenginliğinin başta gelen ölçüsü aşağıdakilerden hangisidir?
 
 *Ünite:* Türkçenin Söz Varlığı
 
@@ -238,7 +243,7 @@ E) Dilin bilim dili olarak kullanılması
 
 **Çözüm:** Doğru cevap C) Çeşitli duygu, düşünce ve kavramları anlatabilme gücü; konu ünitesi Türkçenin Söz Varlığı; ilgili ders bölümleri 6. bölüm.
 
-## 14. Tanzimat Fermanı ile birlikte Batı’ya yöneliş, Türkçenin söz varlığında hangi dilin etkisini başlatmıştır?
+## 15. Tanzimat Fermanı ile birlikte Batı’ya yöneliş, Türkçenin söz varlığında hangi dilin etkisini başlatmıştır?
 
 *Ünite:* Diller Arası Etkileşim ve Türkçe
 
@@ -256,7 +261,7 @@ E) Fransızca *
 
 **Çözüm:** Doğru cevap E) Fransızca; konu ünitesi Diller Arası Etkileşim ve Türkçe; ilgili ders bölümleri 7. bölüm.
 
-## 15. Aşağıdakilerden hangisi Türkçe üzerinde İngilizcenin etkisinin artmasına neden olan temel olaylardan biridir?
+## 16. Aşağıdakilerden hangisi Türkçe üzerinde İngilizcenin etkisinin artmasına neden olan temel olaylardan biridir?
 
 *Ünite:* Türkçenin Güncel Sorunları
 
@@ -274,7 +279,7 @@ E) Türklerin İslamiyet ile karşılaşması
 
 **Çözüm:** Doğru cevap B) İkinci Dünya Savaşı’ndan sonra Anglosakson kültürün egemenlik alanının artması; konu ünitesi Türkçenin Güncel Sorunları; ilgili ders bölümleri 8. bölüm.
 
-## 16. Seslerden oluşan dilin belli kurallarla yazıya geçirilmesine ne ad verilir?
+## 17. Seslerden oluşan dilin belli kurallarla yazıya geçirilmesine ne ad verilir?
 
 *Ünite:* Türkçenin Güncel Sorunları
 
@@ -292,7 +297,7 @@ E) söyleniş
 
 **Çözüm:** Doğru cevap A) yazım; konu ünitesi Türkçenin Güncel Sorunları; ilgili ders bölümleri 8. bölüm.
 
-## 17. Ülkemizde yazım kurallarını belirleme ve yazım kılavuzu hazırlama görevi yasa ile aşağıdakilerden hangi kuruma verilmiştir?
+## 18. Ülkemizde yazım kurallarını belirleme ve yazım kılavuzu hazırlama görevi yasa ile aşağıdakilerden hangi kuruma verilmiştir?
 
 *Ünite:* Türkçenin Güncel Sorunları
 
@@ -308,7 +313,7 @@ E) Kültür Bakanlığı
 
 **Çözüm:** Doğru cevap D) Türk Dil Kurumu; konu ünitesi Türkçenin Güncel Sorunları; ilgili ders bölümleri 8. bölüm.
 
-## 18. Türk Dil Kurumu'nun kuruluş tarihi aşağıdakilerden hangisidir?
+## 19. Türk Dil Kurumu'nun kuruluş tarihi aşağıdakilerden hangisidir?
 
 *Ünite:* Türkçenin Gelişimi ve Tarihsel Dönemleri
 
@@ -326,7 +331,7 @@ E) 15 Haziran 1936
 
 **Çözüm:** Doğru cevap C) 12 Temmuz 1932; konu ünitesi Türkçenin Gelişimi ve Tarihsel Dönemleri; ilgili ders bölümleri 2. bölüm.
 
-## 19. Aşağıdakilerden hangisi Anadolu'da yaşayan Rumlardan Türkçeye geçmiş bir sözcüktür?
+## 20. Aşağıdakilerden hangisi Anadolu'da yaşayan Rumlardan Türkçeye geçmiş bir sözcüktür?
 
 *Ünite:* Diller Arası Etkileşim ve Türkçe
 

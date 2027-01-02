@@ -55,6 +55,9 @@ _IMT_DURZI = {"stem": "Aşağıdakilerden hangisi Dürzîliğin inanç esasları
               "correct": "E"}
 MANUAL[("islam-mezhepleri-tarihi", "20222023-guz-final-a")] = [dict(_IMT_DURZI, n=9)]
 MANUAL[("islam-mezhepleri-tarihi", "20222023-guz-final-b")] = [dict(_IMT_DURZI, n=10)]
+# PDF'in anahtar tablosu eski cevabı gösterip altına düzeltme notu düşüyor ("7. Sorunun cevabı E olarak
+# güncellenmiştir."). Çıkarıcı yalnız tabloyu okur; yeniden içe aktarmada da düzeltme uygulanır.
+KEY_FIX = {("islam-mezhepleri-tarihi", "20202021-yaz-a"): {7: "E"}}
 
 HEAD = re.compile(r"(20\d{2}(?:-20\d{2})?)\s+(?:GÜZ\s+)?(ARA|DÖNEM\s+SONU|YAZ\s+OKULU)\s*-\s*([A-E])")
 
@@ -189,6 +192,13 @@ def main() -> int:
                 eid = f"{y1}{y2}-yaz-{grp.lower()}" if kind == "yaz" else f"{y1}{y2}-guz-{kind}-{grp.lower()}"
                 have = {q["n"] for q in s["questions"]}
                 s["questions"] += [json.loads(json.dumps(q)) for q in MANUAL.get((args.slug, eid), []) if q["n"] not in have]
+                for q in s["questions"]:
+                    fix = KEY_FIX.get((args.slug, eid), {}).get(q["n"])
+                    if fix:
+                        q["correct"] = fix
+                        for o in q.get("options") or []:
+                            if "isCorrect" in o:
+                                o["isCorrect"] = o["key"] == fix
                 qs = sorted(s["questions"], key=lambda q: q["n"])
                 sess = {"exam_id": eid, "year": year, "term": term, "group": grp, "file": pdf.name}
                 if kind in ("final", "yaz"):

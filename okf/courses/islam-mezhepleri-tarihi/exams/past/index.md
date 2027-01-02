@@ -31,4 +31,4 @@ Sorular PDF OCR'dan; cevap anahtarı PDF'in son sayfasındandır. Ünite etiketi
 * [2021-2022](20212022-guz-final-a.md) - 20 soru
 * [2021-2022](20212022-guz-vize-b.md) - 20 soru
 * [2021-2022](20212022-guz-vize-a.md) - 20 soru
-* [2020-2021](20202021-yaz-a.md) - 19 soru
+* [2020-2021](20202021-yaz-a.md) - 20 soru
