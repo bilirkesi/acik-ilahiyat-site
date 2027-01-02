@@ -85,6 +85,7 @@
   },
   "ataturk-ilkeleri-1": {
     "mode": "own",
+    "kitap_on_sayfa": 10,
     "notebook_id": "436f4e9d-25d4-4441-98f1-ed97d01b9b7f",
     "subject": "Atatürk İlkeleri ve İnkılap Tarihi",
     "course": "TAR201U - Atatürk İlkeleri ve İnkılap Tarihi I",

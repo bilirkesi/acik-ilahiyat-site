@@ -309,7 +309,7 @@ class TestCizgiCompleteness(unittest.TestCase):
     """Her ünite kural, en az 5 tuzak ve özetle gelir (SKILL.md adım 4); bilinen eksikler aşağıda, tamamlanınca silinir."""
 
     EKSIK_OZET: set = set()
-    ON_SAYFA_YOK = {"ataturk-ilkeleri-1"}  # kitabın ön sayfa sayısı henüz ölçülmedi
+    ON_SAYFA_YOK: set = set()  # kitabın ön sayfa sayısı henüz ölçülmemiş dersler
 
     def units(self):
         for f in ALL:
