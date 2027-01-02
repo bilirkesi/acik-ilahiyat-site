@@ -2012,6 +2012,1066 @@
      }
     }
    ]
+  },
+  {
+   "unite": 7,
+   "baslik": "Atatürk Dönemi'nde İç Politikada Yaşananlar",
+   "sayfalar": "220-246",
+   "hafizaEvi": "Taş Konak: Nuri Hoca'nın Ankara'daki eski taş konağı. Masadaki mavi çini ile amber mum ünitenin kuralıdır (mavi çini = yeni rejimin kalıcı taşları, amber mum = denenip sönen ya da süreli olan). Duraklar ünite sırasıdır: telgrafhane (saltanatın kaldırılması), Müdafaa-i Hukuk odası (Dokuz Umde ve Halk Fırkası), kule (Ankara ve Cumhuriyet), sarık odası (halifeliğin kaldırılması), mahkeme avlusu (Terakkiperver, Şeyh Sait, İstiklal Mahkemeleri), Yalova köşkü (Serbest Fırka ve Menemen), bayram bahçesi (kurultaylar, seçimler, bayramlar, toprak reformu, Atatürk-İnönü ayrılığı).",
+   "kural": {
+    "metin": "Nuri Hoca'nın taş konağında iki işaret var. Mavi çini yeni rejimin kalıcı taşlarıdır: saltanatın kaldırılması, Ankara, Cumhuriyet, halifeliğin kaldırılması ve kadınların siyasi hakları. Amber mum denenip sönen ya da süreli olandır: iki muhalefet partisi, Takrir-i Sükûn ve İstiklal Mahkemeleri.",
+    "a": {
+     "etiket": "Mavi Çini · Kalıcı Kurulan",
+     "anlam": "Saltanatın kaldırılması (1 Kasım 1922); Ankara başkent (13 Ekim 1923); Cumhuriyet (29 Ekim 1923); halifeliğin kaldırılması (3 Mart 1924); kadınlara seçme ve seçilme hakkı"
+    },
+    "b": {
+     "etiket": "Amber Mum · Denenip Sönen ya da Süreli",
+     "anlam": "Terakkiperver (altı buçuk ay); Serbest Cumhuriyet Fırkası (98 gün); Takrir-i Sükûn (iki yıl); İstiklal Mahkemeleri (1927'de bitti); 1 Kasım bayramı (1935'e kadar)"
+    },
+    "sayfa": "221-239"
+   },
+   "tuzaklar": [
+    {
+     "kelime": "Başbakan",
+     "soru": "Cumhuriyet önergesine göre Başbakan Meclis dışından, bürokratlar arasından mı seçilir?",
+     "cevap": "Hayır. Cumhurbaşkanı Başbakanı Meclis üyeleri arasından seçer; devleti Başbakan değil TBMM yönetir.",
+     "serit": 3,
+     "panel": 4,
+     "sayfa": "225-226",
+     "sinav": "2021-2022, 2024-2025 güz finali"
+    },
+    {
+     "kelime": "Okuryazar Asker",
+     "soru": "Dokuz Umde'ye göre okuryazar askerlerin hizmet süresi uzatılacak mı?",
+     "cevap": "Hayır, kısaltılacak. Askerlik süresi genel olarak kısalır; okuryazarlar ve orduda okuma yazma öğrenenler bir derece daha az hizmet eder.",
+     "serit": 2,
+     "panel": 4,
+     "sayfa": "223",
+     "sinav": "2023-2024 güz finali"
+    },
+    {
+     "kelime": "Terakkiperver'in Sonu",
+     "soru": "Terakkiperver Cumhuriyet Fırkası İzmir Suikastı yüzünden mi kapatıldı?",
+     "cevap": "Hayır. Şeyh Sait İsyanı ile bağlantısı gerekçesiyle 5 Haziran 1925'te kapatıldı; İzmir Suikastı girişimi 1926'dadır.",
+     "serit": 5,
+     "panel": 4,
+     "sayfa": "232",
+     "sinav": "2022-2023, 2023-2024, 2025-2026 güz finali"
+    },
+    {
+     "kelime": "Menemen",
+     "soru": "Menemen Olayı hükûmetin sağlık ve kültür politikalarına tepki mi?",
+     "cevap": "Hayır. Derviş Mehmet 'şeriat isteriz' diye ayaklandı; olay laik uygulamaların toplumda benimsenmesinin önemini gösterdi.",
+     "serit": 6,
+     "panel": 5,
+     "sayfa": "236",
+     "sinav": "2025-2026 güz finali"
+    },
+    {
+     "kelime": "23 Nisan'ın Adı",
+     "soru": "23 Nisan 1920'den beri 'Ulusal Egemenlik ve Çocuk Bayramı' adıyla mı kutlanıyor?",
+     "cevap": "Hayır. 1921'de millî bayram oldu, 1927'de Çocuk Bayramı, 1935'te Ulusal Egemenlik Bayramı; bugünkü ad 1983'ten.",
+     "serit": 7,
+     "panel": 3,
+     "sayfa": "240",
+     "sinav": "2025-2026 güz finali"
+    },
+    {
+     "kelime": "Devletçilik",
+     "soru": "Devletçilik 1927 kurultayında Cumhuriyet Halk Fırkası'nın ilkeleri arasında mı?",
+     "cevap": "Hayır. 1927'de Cumhuriyetçi, Laik, Halkçı, Milliyetçi; Devletçi ve İnkılapçı 1931 kurultayında eklendi.",
+     "serit": 7,
+     "panel": 1,
+     "sayfa": "238",
+     "sinav": "2021-2022 güz finali"
+    }
+   ],
+   "ozet": {
+    "baslik": "Taş Konak Tek Bakışta",
+    "sutunlar": [
+     "Durak",
+     "Mavi Çini: Kalıcı Kurulan",
+     "Amber Mum: Denenip Sönen ya da Süreli"
+    ],
+    "satirlar": [
+     [
+      "Saltanat",
+      "saltanat kaldırıldı (1 Kasım 1922)",
+      "Hâkimiyet-i Milliye Bayramı (1935'e dek)"
+     ],
+     [
+      "Dokuz Umde",
+      "Halk Fırkası (9 Eylül 1923)",
+      "Müdafaa-i Hukuk Grubu"
+     ],
+     [
+      "Başkent ve Rejim",
+      "Ankara (13 Ekim 1923); Cumhuriyet (29 Ekim 1923)",
+      "—"
+     ],
+     [
+      "Halifelik",
+      "halifelik kaldırıldı (3 Mart 1924); Diyanet İşleri Başkanlığı",
+      "—"
+     ],
+     [
+      "İlk Muhalefet",
+      "—",
+      "Terakkiperver (altı buçuk ay); Takrir-i Sükûn (iki yıl)"
+     ],
+     [
+      "Mahkemeler",
+      "—",
+      "İstiklal Mahkemeleri (1927'de bitti)"
+     ],
+     [
+      "İkinci Deneme",
+      "—",
+      "Serbest Cumhuriyet Fırkası (98 gün)"
+     ],
+     [
+      "Seçimler",
+      "kadına oy (1930 yerel); 18 kadın vekil (1935)",
+      "—"
+     ],
+     [
+      "Bayramlar",
+      "23 Nisan Çocuk Bayramı (1927); 29 Ekim Cumhuriyet Bayramı",
+      "—"
+     ]
+    ],
+    "a": 1,
+    "b": 2,
+    "sayfa": "221-240"
+   },
+   "seritler": [
+    {
+     "id": 1,
+     "baslik": "Telgrafhane: Saltanat Kalkıyor",
+     "sayfalar": "221-222",
+     "paneller": [
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u7-s1-p1.webp",
+       "sahne": "Nuri Hoca'nın Ankara'daki eski taş konağında ahşap bir çalışma odası; masada parlak mavi bir çini levha ve yanında yanan amber renkli bir mum. Defne defterini açmış, Nuri Hoca çini ile mumu gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Bu konakta iki işaret var. Mavi çini yeni rejimin kalıcı taşları; amber mum ise denenip sönen ya da süreli olanlar."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Yani 1922'den 1938'e iç politikayı bu ikisiyle ayıracağız."
+        }
+       ],
+       "kanca": "Taş konak = Ünite 7. MAVİ ÇİNİ = kalıcı kurulan (saltanatın kaldırılması, Ankara, Cumhuriyet, halifeliğin kaldırılması). AMBER MUM = denenip sönen ya da süreli (Terakkiperver, Serbest Fırka, Takrir-i Sükûn, İstiklal Mahkemeleri).",
+       "sayfa": "221"
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u7-s1-p2.webp",
+       "sahne": "Eski bir Osmanlı telgrafhanesi; tezgâhta pirinç bir telgraf makinesi ve yan yana duran iki mühürlü zarf, biri Ankara'ya biri İstanbul'a gidecek gibi iki ayrı rafın önünde. Defne iki zarfı eline almış, Nuri Hoca makinenin başında.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "28 Ekim 1922'de İtilaf devletleri Lozan'a hem Ankara'yı hem İstanbul'u ayrı ayrı davet etti."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Mustafa Kemal Paşa'nın cevabı netti: Türkiye devleti yalnız TBMM hükûmeti tarafından temsil olunur."
+        }
+       ],
+       "kanca": "İKİ ZARF = çift davet. Çift davetin sonucu SALTANATIN kaldırılmasıdır, Cumhuriyet'in ilanı değil.",
+       "sayfa": "221"
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u7-s1-p3.webp",
+       "sahne": "Konağın ahşap salonunda iki mermer kaide; birinin üzerindeki sade bir taç kaldırılmış ve yerine mavi bir çini konmuş, diğer kaidede bir sarık duruyor. Nuri Hoca boşalan kaideyi, Defne sarığı gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "1 Kasım 1922'de saltanat ile hilafet birbirinden ayrıldı ve saltanat kaldırıldı; hilafet Osmanlı hanedanında kaldı."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Kaldırılış 16 Mart 1920'den geçerli sayıldı; o gün İstanbul işgal edilmişti."
+        }
+       ],
+       "kanca": "Kaideden inen taç = SALTANAT gitti; yerinde kalan sarık = HİLAFET bir süre daha. Karar 1 Kasım 1922, geçerlilik 16 Mart 1920.",
+       "sayfa": "221-222"
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u7-s1-p4.webp",
+       "sahne": "Çalışma masasında sıraya dizilmiş beş küçük dere taşı; Defne parmağıyla taşları tek tek sayıyor, Nuri Hoca yanında başını sallıyor. Pencereden arnavut kaldırımlı bir sokak görünüyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Nedenler: Lozan'a İstanbul'un da çağrılması, padişahın Millî Mücadele'ye karşı olması, iki hükûmetin bir arada olamaması."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Saltanat millî egemenlikle de bağdaşmıyordu; Osmanlı zaten 16 Mart 1920'de son bulmuştu."
+        }
+       ],
+       "kanca": "Beş taş = beş neden. Sonuç: Lozan'a TEK heyet gitti; TBMM tek yasal güç oldu, halifelik sembolik hâle geldi.",
+       "sayfa": "222"
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u7-s1-p5.webp",
+       "sahne": "Sabah sisinde bir iskele; denizde uzaklaşan gri bir savaş gemisi silueti. İskelede Defne ile Nuri Hoca; Nuri Hoca elindeki amber mumu yakıyor, Defne ufka bakıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "17 Kasım 1922'de Vahdettin bir İngiliz zırhlısıyla Malta'ya gitti; 19 Kasım'da Abdülmecit Efendi halife ilan edildi."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Rauf Orbay'ın önerisiyle o gün bayram sayıldı: 24 Ekim 1923 yasasıyla Hâkimiyet-i Milliye Bayramı, 1935'e kadar."
+        }
+       ],
+       "kanca": "AMBER MUM: 1 Kasım Hâkimiyet-i Milliye Bayramı süreliydi, 1935'e kadar kutlandı. Öneri Rauf Orbay'dan, yasa 24 Ekim 1923.",
+       "sayfa": "222",
+       "cikmis": [
+        {
+         "konu": "Rauf Orbay'ın önerisiyle 24 Ekim 1923'te yasalaşan bayram: Hâkimiyet-i Milliye Bayramı",
+         "sinav": "2025-2026 güz finali",
+         "sayfa": "222"
+        }
+       ]
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Saltanatın kaldırılması yasasının kabulünden sonra Bakanlar Kurulu Başkanı Rauf Orbay'ın önerisiyle 24 Ekim 1923'te yasalaşarak 1935 yılına kadar kutlanan bayram hangisidir?",
+       "secenekler": [
+        "Cumhuriyet Bayramı",
+        "Hâkimiyet-i Milliye Bayramı",
+        "Gençlik ve Spor Bayramı",
+        "Çocuk Bayramı",
+        "Zafer Bayramı"
+       ],
+       "cevap": 1,
+       "sayfa": "222",
+       "cikmis": "2025-2026 güz finali"
+      },
+      {
+       "soru": "Aşağıdakilerden hangisi saltanatın kaldırılma nedenlerinden biri değildir?",
+       "secenekler": [
+        "Lozan Barış Konferansı'na İstanbul Hükûmeti'nin de davet edilmesi",
+        "Ülke yönetiminde iki ayrı hükûmet bulunmasının mümkün olmaması",
+        "Saltanat sisteminin millî egemenlik kavramı ile bağdaşmaması",
+        "Halifeliğin Cumhurbaşkanlığı ile birleştirilmek istenmesi",
+        "Padişahın Kurtuluş Savaşı sırasında Millî Mücadele'ye karşı olması"
+       ],
+       "cevap": 3,
+       "sayfa": "222"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "baslik": "Müdafaa-i Hukuk Odası: Dokuz Umde",
+     "sayfalar": "222-224",
+     "paneller": [
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u7-s2-p1.webp",
+       "sahne": "Konağın toplantı odası; uzun ahşap masada dokuz iri taneli bir kehribar tespih yayılmış. Nuri Hoca tespihi gösteriyor, Defne defterine dokuz çizgi çekiyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "1 Nisan 1923'te TBMM yeniden seçim kararı aldı; Müdafaa-i Hukuk Grubu görevini tamamlamıştı."
+        },
+        {
+         "kim": "Defne",
+         "metin": "8 Nisan'da Mustafa Kemal Paşa dokuz maddelik Millî Umdeler Beyannamesi'ni açıkladı."
+        }
+       ],
+       "kanca": "DOKUZ TANELİ TESPİH = Dokuz Umde. Sıra: 1 Nisan seçim kararı → 8 Nisan Millî Umdeler Beyannamesi. Hem seçim bildirisi hem Halk Fırkası'nın temel ilkeleri.",
+       "sayfa": "222",
+       "cikmis": [
+        {
+         "konu": "8 Nisan'da Müdafaa-i Hukuk Grubu'na açıklanan beyanname: Millî Umdeler Beyannamesi",
+         "sinav": "2021-2022, 2022-2023 güz finali; 2025-2026 yaz okulu",
+         "sayfa": "222"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u7-s2-p2.webp",
+       "sahne": "Tespihin ilk tanesi büyük ve parlak mavi; Nuri Hoca o taneyi iki parmağıyla tutuyor. Arkada açık duran oymalı ahşap bir meclis kapısı, içeride boş sıralar.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "İlk umde: egemenlik kayıtsız şartsız ulusundur; ulusun gerçek ve tek temsilcisi TBMM'dir."
+        },
+        {
+         "kim": "Defne",
+         "metin": "İkincisi 1 Kasım 1922 kararı: saltanatın kaldırılması değişmez bir ilkedir. Üçüncüsü güven ve asayiş."
+        }
+       ],
+       "kanca": "İlk iki tane = egemenlik ulusun + saltanatın kaldırılması değişmez. Üçüncü tane: güven ve asayiş.",
+       "sayfa": "222"
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u7-s2-p3.webp",
+       "sahne": "Bir Anadolu köyünün meydanı; arkadan görülen bir çiftçi yeni bir tarım makinesinin yanında, ileride yeni döşenmiş bir demiryolu rayı. Defne notlarına bakıyor, Nuri Hoca rayı gösteriyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Beşinci umde ekonomi: aşar düzeltilecek, Ziraat Bankası'nın sermayesi artacak, tarım makineleri gelecek, demiryolu yapılacak."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Dördüncü umde de adalet: mahkemeler gecikmeden adalet işlerini yapabilecek."
+        }
+       ],
+       "kanca": "Tarım makinesi ve ray = 5. umde (aşar, Ziraat Bankası, demiryolu, sağlık ve sosyal yardım kurumları). 4. umde: mahkemeler gecikmeden.",
+       "sayfa": "223"
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u7-s2-p4.webp",
+       "sahne": "Bir kışla avlusunda ahşap sıralar; arkadan görülen bir er boş bir defterde kalemle çalışıyor. Yanında iki kısa kayış asılı. Defne kayışları gösteriyor, Nuri Hoca parmağını kaldırmış.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Altıncı umde: askerlik süresi kısaltılacak; okuryazarların ve orduda okuma yazma öğrenenlerin süresi bir derece daha azalacak."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Sekizinci umdede memurlar denetlenecek, yurt aydınlarından devlet hizmetinde yararlanılacak."
+        }
+       ],
+       "kanca": "SINAVDA tuzak: okuryazar askerin süresi UZATILMAZ, KISALTILIR (6. umde). 8. umde: memurlar ve yurt aydınları.",
+       "sayfa": "223",
+       "cikmis": [
+        {
+         "konu": "Dokuz Umde'de yer almayan: okuryazar askerin süresinin uzatılması",
+         "sinav": "2023-2024 güz finali",
+         "sayfa": "223"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u7-s2-p5.webp",
+       "sahne": "Taş bir binanın sade ahşap kapısı; Defne kapının yanındaki eski bir bakır levhayı sökerken Nuri Hoca yeni, parlak bir bakır levha uzatıyor. İkisi de yazısız.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "9 Eylül 1923'te Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti, Halk Fırkası'na dönüştü; başkanı Mustafa Kemal Paşa."
+        },
+        {
+         "kim": "Defne",
+         "metin": "10 Kasım 1924'te Cumhuriyet Halk Fırkası, 1935'te Cumhuriyet Halk Partisi adını aldı."
+        }
+       ],
+       "kanca": "Eski levha yerine yenisi = Müdafaa-i Hukuk Cemiyeti → HALK FIRKASI (9 Eylül 1923). Seçim bildirisi: Dokuz Umde.",
+       "sayfa": "223-224",
+       "cikmis": [
+        {
+         "konu": "Müdafaa-i Hukuk Cemiyeti'nin dönüştüğü parti: Halk Fırkası",
+         "sinav": "2023-2024 güz finali",
+         "sayfa": "223"
+        }
+       ]
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Mustafa Kemal Paşa'nın 1 Nisan 1923'te TBMM'de seçim kararı alındıktan sonra 8 Nisan'da Müdafaa-i Hukuk Grubu'na açıkladığı dokuz maddelik beyanname hangisidir?",
+       "secenekler": [
+        "Amasya Genelgesi",
+        "Misak-ı Millî",
+        "Millî Umdeler Beyannamesi",
+        "Halkçılık Programı",
+        "Teşkilat-ı Esasiye Kanunu"
+       ],
+       "cevap": 2,
+       "sayfa": "222",
+       "cikmis": "2021-2022, 2022-2023 güz finali; 2025-2026 yaz okulu"
+      },
+      {
+       "soru": "Aşağıdakilerden hangisi Dokuz Umde'de yer almaz?",
+       "secenekler": [
+        "Mahkemelerin gecikmeden adalet işlerini yapabilmesi",
+        "Aşar usulünde halkın zarar gördüğü noktaların düzeltilmesi",
+        "Orduda okuma yazma öğrenenlerin hizmet süresinin uzatılması",
+        "Genel sağlık ve sosyal yardım kurumlarının düzeltilip çoğaltılması",
+        "Yurt aydınlarından devlet hizmetinde yararlanılması"
+       ],
+       "cevap": 2,
+       "sayfa": "223",
+       "cikmis": "2023-2024 güz finali"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "baslik": "Kule: Ankara ve Cumhuriyet",
+     "sayfalar": "224-227",
+     "paneller": [
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u7-s3-p1.webp",
+       "sahne": "Konağın taş kulesinin penceresinden bozkır, uzakta bir tepe üzerinde eski bir kale ve kubbeli bir cami. Nuri Hoca masadaki haritanın tam ortasına bir pirinç pusula koyuyor, Defne eğilmiş bakıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Ankara'nın başkent seçilmesinde jeopolitik önemi kadar Millî Mücadele'nin merkezi olması en önemli etkendi."
+        },
+        {
+         "kim": "Defne",
+         "metin": "27 Aralık 1919'dan beri merkezdi; 1920'de TBMM açılınca hükûmet merkezi de oldu."
+        }
+       ],
+       "kanca": "Haritanın ORTASINDAKİ pusula = yurdun ortasında, korunan merkez. En önemli etken: Millî Mücadele'nin merkezi olması. SINAVDA tuzak: 'kentleşme politikasını göstermek' bir neden değil.",
+       "sayfa": "224",
+       "cikmis": [
+        {
+         "konu": "Ankara'nın başkent seçilmesinde en önemli etken",
+         "sinav": "2022-2023, 2024-2025 güz finali",
+         "sayfa": "224"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u7-s3-p2.webp",
+       "sahne": "Masada bir harita ve üzerinde ince iplikle kurulmuş bir üçgen; üçgenin köşelerinde üç küçük ahşap şehir maketi. Defne bir köşedeki maketi gösteriyor, Nuri Hoca elinde mavi bir çini tutuyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Mustafa Kemal Paşa'ya göre merkez Ankara-Kayseri-Sivas üçgeninde olmalıydı; Ankara bu üçgenin bir köşesindeydi."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "13 Ekim 1923'te İsmet Paşa ve 14 arkadaşının önerisiyle Ankara başkent kabul edildi."
+        }
+       ],
+       "kanca": "İplik üçgen = Ankara-Kayseri-Sivas. MAVİ ÇİNİ: başkent Ankara, 13 Ekim 1923. 31 Ocak 1920'de 'merkez-i merasim' tasarısı reddedilmişti.",
+       "sayfa": "224-225"
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u7-s3-p3.webp",
+       "sahne": "Gece, bir köşkün salonu; uzun masanın etrafında boş sandalyeler, sandalyelerin arkasına asılı paltolar, masada tek bir gaz lambası ve dağınık boş kâğıtlar. Defne ile Nuri Hoca aralık kapıdan bakıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "27 Ekim 1923'te Fethi Bey'in istifasıyla hükûmet bunalımı çıktı; Meclis hükûmeti sistemi yeni kabineyi kuramadı."
+        },
+        {
+         "kim": "Defne",
+         "metin": "28 Ekim akşamı Çankaya'da karar açıklandı: Yarın Cumhuriyet'i ilan edeceğiz."
+        }
+       ],
+       "kanca": "Boş sandalyeli masa = hükûmet bunalımı. Vekiller tek tek seçilemedi → kabine sistemine geçiş → Cumhuriyet.",
+       "sayfa": "225"
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u7-s3-p4.webp",
+       "sahne": "Masada açık duran boş sayfalı deri bir defter ve önünde altı küçük balmumu mühür sıralı; en sondaki mühür mavi. Defne mühürleri sayıyor, Nuri Hoca defteri tutuyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Önerge: hâkimiyet milletindir, hükûmet şekli cumhuriyettir, din İslam, dil Türkçe, başkent Ankara; devlet TBMM tarafından yönetilir."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Cumhurbaşkanı Meclis üyeleri arasından seçilir; Başbakanı da Cumhurbaşkanı Meclis üyeleri arasından seçer."
+        }
+       ],
+       "kanca": "Altı mühür = önergenin maddeleri. SINAVDA tuzak: Başbakan Meclis DIŞINDAN seçilmez; devleti Başbakan değil TBMM yönetir. İlan: 29 Ekim 1923, saat 20.30.",
+       "sayfa": "225-226",
+       "cikmis": [
+        {
+         "konu": "Cumhuriyet önergesinde yer almayan madde",
+         "sinav": "2021-2022, 2024-2025 güz finali",
+         "sayfa": "225-226"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u7-s3-p5.webp",
+       "sahne": "Gece, kırmızı kumaş flamalarla süslü bir cadde; uzakta top atışının dumanı ve fişek ışıkları, arkadan görülen kalabalık. Bir köşede yazısız bir gazete yığını. Defne ile Nuri Hoca kaldırımda.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Cumhuriyet 101 pare topla kutlandı; ama bazı gazeteler ve yakın arkadaşlardan Rauf, Kazım, Ali Fuat, Refet aceleye getirildiğini söyledi."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Rauf Orbay ilanı top seslerinden duyduğunu söyleyip halifeye verilecek yetkiyi sordu."
+        }
+       ],
+       "kanca": "Top dumanı = 101 pare. Eleştiri: 'erken ve aceleye getirildi'. Eleştiren gazeteler Tanin, Tevhid-i Efkâr, Vatan.",
+       "sayfa": "226-227"
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Aşağıdakilerden hangisi Cumhuriyet'in ilanıyla 1921 Anayasası'nda yapılan değişikliklerden biri değildir?",
+       "secenekler": [
+        "Devletin hükûmet şekli cumhuriyettir.",
+        "Türkiye Devleti başbakan tarafından yönetilir.",
+        "Hâkimiyet kayıtsız şartsız milletindir.",
+        "Başbakan, Cumhurbaşkanı tarafından Meclis üyeleri arasından seçilir.",
+        "Türkiye Devleti'nin dini İslam dinidir, resmî dili Türkçedir, başkenti Ankara'dır."
+       ],
+       "cevap": 1,
+       "sayfa": "225-226",
+       "cikmis": "2021-2022, 2024-2025 güz finali"
+      },
+      {
+       "soru": "Ankara'nın Türkiye Cumhuriyeti'nin başkenti seçilmesinde en önemli etken hangisidir?",
+       "secenekler": [
+        "Cumhuriyetin kentleşme politikasını göstermek",
+        "Millî Mücadele'nin merkezi olması",
+        "Demiryolu ağının merkezinde bulunması",
+        "Osmanlı'nın eski başkentlerinden biri olması",
+        "Yabancı elçiliklerin orada bulunması"
+       ],
+       "cevap": 1,
+       "sayfa": "224",
+       "cikmis": "2022-2023, 2024-2025 güz finali"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "baslik": "Sarık Odası: Halifelik Kalkıyor",
+     "sayfalar": "227-229",
+     "paneller": [
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u7-s4-p1.webp",
+       "sahne": "Konağın loş bir odasında camlı ahşap bir vitrin; içinde boş bir kaftan ve bir sarık duruyor, insan yok. Nuri Hoca vitrinin önünde, Defne defterini açmış.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Halife aslında dünyevi bir unvandı, devlet başkanı demekti. Yavuz Sultan Selim 1517'de halifelik makamını İstanbul'a getirdi."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Kurtuluş Savaşı'nda ise halife, millî kuvvetlerin üzerine halife ordusunu göndermişti."
+        }
+       ],
+       "kanca": "Vitrindeki sarık = halifelik. 1517 Mısır → İstanbul. Millî Mücadele'de halife millî davaya cephe aldı.",
+       "sayfa": "227"
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u7-s4-p2.webp",
+       "sahne": "Masada süslü, ağır bir mühür, birkaç mühürlü zarf ve kapağı açık, içi boş bir hazine sandığı. Defne zarfları gösteriyor, Nuri Hoca boş sandığa bakıyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Abdülmecit kendisine verilen direktife aykırı unvanlar kullandı, yabancı temsilciliklerle görüştü."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "22 Ocak 1924'te İnönü'ye yazıp ziyaret edilmediğinden yakındı ve halifelik hazinesi istedi."
+        }
+       ],
+       "kanca": "Boş hazine sandığı = halifelik hazinesi talebi (22 Ocak 1924). Ağa Han ve Emir Ali'nin mektubu Meclis'e ulaşmadan gazetelerde çıktı.",
+       "sayfa": "227-228"
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u7-s4-p3.webp",
+       "sahne": "İzmir'de kıyıya yakın bir çadır; önündeki masada kabartma bir harita ve küçük ahşap asker figürleri dizili (harp oyunu). Defne ile Nuri Hoca uzaktan izliyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "15 Şubat 1924'te İzmir'deki harp oyunları sırasında halifeliğin kaldırılmasına karar verildi."
+        },
+        {
+         "kim": "Defne",
+         "metin": "3 Mart 1924'te Urfa mebusu Şeyh Saffet Efendi ve 53 arkadaşının teklifiyle halifelik kaldırıldı."
+        }
+       ],
+       "kanca": "Harp oyunu masası = İzmir, 15 Şubat 1924 kararı. MAVİ ÇİNİ: 3 Mart 1924, teklif Şeyh Saffet Efendi ve 53 arkadaşı.",
+       "sayfa": "228"
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u7-s4-p4.webp",
+       "sahne": "Bir koridorda iki kapı: ağır, eski ahşap bir kapı kapanıyor; karşısında yeni, açık renkli bir kapı aralanıyor. Defne kapanan kapıyı, Nuri Hoca açılanı gösteriyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Aynı gün Şer'iye ve Evkaf Vekâleti kaldırıldı; din işleri Başbakanlığa bağlı Diyanet İşleri Başkanlığına verildi."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Evkaf yerine genel müdürlük kuruldu; Osmanlı hanedanı üyeleri yurt dışına çıkarıldı."
+        }
+       ],
+       "kanca": "Kapanan kapı = Şer'iye ve Evkaf Vekâleti. Açılan kapı = Diyanet İşleri Başkanlığı; devlet işlerine karışma yetkisi yok.",
+       "sayfa": "228"
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u7-s4-p5.webp",
+       "sahne": "Duvarda yan yana altı mavi çini; Defne merdivende altıncı çiniyi yerine oturtuyor, Nuri Hoca aşağıdan merdiveni tutuyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Nedenler: TBMM otoriteyi paylaşmadı, halifelik millî egemenlikle bağdaşmadı, saltanat ve Cumhuriyet'ten sonra zaten sembolikti."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Cumhurbaşkanı ile halife birlikte olamazdı, TBMM milletin tek temsilcisiydi, çağdaş reformlar eski kurumla yürümezdi."
+        }
+       ],
+       "kanca": "Altı mavi çini = altı neden. SINAVDA tuzak: 'Cumhurbaşkanı halifenin yetkilerini taşısın' bir neden DEĞİL; tam tersi, ikisi birlikte olamaz.",
+       "sayfa": "229",
+       "cikmis": [
+        {
+         "konu": "Halifeliğin kaldırılma nedenlerinden biri olmayan",
+         "sinav": "2022-2023 güz finali",
+         "sayfa": "229"
+        }
+       ]
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Aşağıdakilerden hangisi halifeliğin kaldırılmasının nedenlerinden biri değildir?",
+       "secenekler": [
+        "TBMM'nin halifelik makamı ile otorite paylaşımını reddetmesi",
+        "Devlet başkanı olarak Cumhurbaşkanının halifenin yetkilerini taşıması",
+        "Saltanatın kaldırılması ve Cumhuriyet'in ilanı sonrası halifeliğin sembolik hâle gelmesi",
+        "Halifeliğin milletin kayıtsız şartsız egemenliği ile bağdaşmaması",
+        "TBMM'nin milletin tek temsilcisi olması"
+       ],
+       "cevap": 1,
+       "sayfa": "229",
+       "cikmis": "2022-2023 güz finali"
+      },
+      {
+       "soru": "3 Mart 1924'te halifelikle birlikte kaldırılan ve din işleri Diyanet İşleri Başkanlığına bırakılan kurum hangisidir?",
+       "secenekler": [
+        "Meclis-i Vükelâ",
+        "Şer'iye ve Evkaf Vekâleti",
+        "Harbiye Nezareti",
+        "Divan-ı Hümayun",
+        "Maarif Nezareti"
+       ],
+       "cevap": 1,
+       "sayfa": "228"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "baslik": "Mahkeme Avlusu: İlk Muhalefet ve Sert Yıllar",
+     "sayfalar": "229-233",
+     "paneller": [
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u7-s5-p1.webp",
+       "sahne": "Konağın avlusunda bir askılıkta asılı eski askerî ceketler; yanındaki masada çıkarılmış pirinç apoletler. Nuri Hoca bir apoleti kaldırmış, Defne not alıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Mustafa Kemal Paşa ordu ile siyasetin ayrılmasını istedi; ilk olarak Fevzi Çakmak milletvekilliğinden ayrıldı."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Kazım Karabekir ile Ali Fuat ise ordudaki görevlerinden istifa edip Meclis'te kaldı."
+        }
+       ],
+       "kanca": "Masadaki apoletler = ordu ile siyaset ayrılıyor. Karabekir 26 Ekim 1924'te ordu kumandanlığından istifa etti; Musul sorunu sürüyordu.",
+       "sayfa": "229"
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u7-s5-p2.webp",
+       "sahne": "Yeni yakılmış amber bir mum; yanında bir parti masası, üzerinde dengede duran pirinç bir terazi ve kapağı açık yabancı işi bir sandık. Defne mumu gösteriyor, Nuri Hoca sandığı.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "17 Kasım 1924'te Terakkiperver Cumhuriyet Fırkası kuruldu; başkanı Kazım Karabekir."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Programı: dinî inançlara saygı, serbest ekonomi, tek dereceli seçim, devletin toplum üzerindeki baskısının azaltılması ve yabancı sermayenin teşviki."
+        }
+       ],
+       "kanca": "AMBER MUM = Terakkiperver. Açık yabancı sandık: yabancı sermayeyi REDDETMEDİ, teşvik etti. Kitap 'baskının azaltılması'nı da programda sayar.",
+       "sayfa": "229-230"
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u7-s5-p3.webp",
+       "sahne": "Doğuda dağlık bir köy; taş bir cami avlusunda arkadan görülen kalabalık, ufukta ince bir duman. Defne ile Nuri Hoca uzak bir tepeden bakıyor; Nuri Hoca'nın elinde iki çentikli bir değnek.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "13 Şubat 1925'te Piran'da Şeyh Sait ayaklanması başladı; halifenin oğlu Selim'i tahta çıkarmak ve bir Kürt devleti kurmak da amaçlandı."
+        },
+        {
+         "kim": "Defne",
+         "metin": "İsmet Paşa Takrir-i Sükûn Kanunu'nu çıkardı; hükûmet iki yıl süreyle örgüt ve yayınları yasaklayabilecekti."
+        }
+       ],
+       "kanca": "İki çentikli değnek = Takrir-i Sükûn İKİ YIL süreli (amber mum). Şeyh Sait: Piran, 13 Şubat 1925; İngiliz bağlantısı, Musul.",
+       "sayfa": "231-232"
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u7-s5-p4.webp",
+       "sahne": "Amber mum sönmüş, ince bir duman yükseliyor; parti masası boşalmış, sandalyeler geri itilmiş. Defne sönen mumu, Nuri Hoca boş masayı gösteriyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "İstiklal Mahkemesi soruşturması isyanla bağlantı buldu; Terakkiperver 5 Haziran 1925'te kapatıldı."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Altı buçuk ay kadar yaşadı; milletvekilleri ise 1927'ye kadar Meclis'te kaldı."
+        }
+       ],
+       "kanca": "Sönen mum = Terakkiperver altı buçuk ay. SINAVDA tuzak: kapatılma nedeni Şeyh Sait İsyanı ile bağlantısı, İzmir Suikastı değil.",
+       "sayfa": "230, 232",
+       "cikmis": [
+        {
+         "konu": "Terakkiperver Cumhuriyet Fırkası'nın kapatılma nedeni: Şeyh Sait İsyanı ile bağlantısı",
+         "sinav": "2022-2023, 2023-2024, 2025-2026 güz finali",
+         "sayfa": "230, 232"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u7-s5-p5.webp",
+       "sahne": "Sade bir mahkeme salonu; boş ahşap kürsünün önünde yan yana üç boş sandalye ve masada pirinç bir terazi. Defne üç sandalyeyi sayıyor, Nuri Hoca kapıda duruyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Önce 29 Nisan 1920'de Hıyanet-i Vataniye Kanunu çıktı; yetmeyince İstiklal Mahkemeleri kuruldu ve üç dönem çalıştı."
+        },
+        {
+         "kim": "Defne",
+         "metin": "1927'de çalışmaları bitti, kanunu 4 Mayıs 1949'da kalktı. 1926 İzmir Suikastı davası da bu mahkemelerde görüldü."
+        }
+       ],
+       "kanca": "Üç sandalye = ÜÇ DÖNEM. Faaliyet 1927'de bitti, kanun 1949'da kalktı (amber mum). Önce Hıyanet-i Vataniye Kanunu (29 Nisan 1920).",
+       "sayfa": "230-233",
+       "cikmis": [
+        {
+         "konu": "Üç dönem görev yapıp 1927'de biten, kanunu 1949'da kalkan mahkemeler: İstiklal Mahkemeleri",
+         "sinav": "2023-2024 güz finali; 2025-2026 yaz okulu",
+         "sayfa": "231"
+        },
+        {
+         "konu": "Meclisin meşruiyetini reddedenleri vatan haini sayan kanun: Hıyanet-i Vataniye Kanunu",
+         "sinav": "2023-2024 güz finali",
+         "sayfa": "230"
+        }
+       ]
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Terakkiperver Cumhuriyet Fırkası'nın kapatılma gerekçesi hangisidir?",
+       "secenekler": [
+        "İzmir Suikastı'na katılması",
+        "Şeyh Sait İsyanı ile bağlantısının olması",
+        "Menemen Olayı'nı desteklemesi",
+        "Saltanatın geri getirilmesini istemesi",
+        "Seçimlere katılmaması"
+       ],
+       "cevap": 1,
+       "sayfa": "232",
+       "cikmis": "2022-2023, 2023-2024, 2025-2026 güz finali"
+      },
+      {
+       "soru": "29 Nisan 1920'de çıkarılan ve Meclisin meşruiyetini yazılı, sözlü ya da fiilî olarak reddedenlerin vatana ihanet etmiş sayılacağını belirten kanun hangisidir?",
+       "secenekler": [
+        "Takrir-i Sükûn Kanunu",
+        "Firariler Hakkında Kanun",
+        "Hıyanet-i Vataniye Kanunu",
+        "Teşkilat-ı Esasiye Kanunu",
+        "İstiklal Mehakimi Kanunu"
+       ],
+       "cevap": 2,
+       "sayfa": "230",
+       "cikmis": "2023-2024 güz finali"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "baslik": "Yalova Köşkü: Serbest Fırka ve Menemen",
+     "sayfalar": "233-236",
+     "paneller": [
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u7-s6-p1.webp",
+       "sahne": "Deniz kıyısında ahşap bir köşkün terası; masada üç ince belli çay bardağı ve üç sandalye, ikisi karşılıklı, biri ortada. Defne ile Nuri Hoca kıyıdan terasa bakıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "1929 bunalımından sonra Mustafa Kemal hükûmeti denetleyecek ikinci bir parti istedi ve Yalova'da Ali Fethi Bey'le konuştu."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Fethi Bey tam Cumhuriyetçi ve laik, ama CHP'nin maliye ve ekonomi siyasetine karşı bir parti kurmak istediğini söyledi."
+        }
+       ],
+       "kanca": "Ortadaki sandalye = 'Ben babayım, ikiniz evladımsınız': İnönü ile Okyar arasında tarafsız. Okyar'ın sözü 'tam ve gerçek Cumhuriyetçi… laik' = SERBEST Cumhuriyet Fırkası.",
+       "sayfa": "233-234",
+       "cikmis": [
+        {
+         "konu": "Fethi Okyar'ın 'tam ve gerçek Cumhuriyetçi' sözüyle kurduğu parti",
+         "sinav": "2024-2025 güz finali",
+         "sayfa": "234"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u7-s6-p2.webp",
+       "sahne": "Yeni yakılmış ikinci bir amber mum; İstanbul'da bir yokuşta sade kapılı taş bir bina. Kapının önünde Nuri Hoca bir anahtar uzatıyor, Defne alıyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Partiye güven versin diye çocukluk arkadaşı Nuri Conker, Tahsin Uzer ve kız kardeşi Makbule Atadan görev aldı."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Resmî kuruluşu 12 Ağustos 1930, ilk merkezi İstanbul Taksim, başkanı Ali Fethi Okyar."
+        }
+       ],
+       "kanca": "AMBER MUM 2 = Serbest Cumhuriyet Fırkası. Güven için: Nuri Conker (genel sekreter), Makbule Atadan. Kuruluş 12 Ağustos 1930, Taksim.",
+       "sayfa": "234",
+       "cikmis": [
+        {
+         "konu": "Nuri Conker ve Makbule Atadan'ın görev aldığı parti",
+         "sinav": "2025-2026 güz finali",
+         "sayfa": "234"
+        },
+        {
+         "konu": "12 Ağustos 1930, Taksim, Ali Fethi Okyar: Serbest Cumhuriyet Fırkası",
+         "sinav": "2023-2024 güz finali",
+         "sayfa": "234"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u7-s6-p3.webp",
+       "sahne": "Masada hafif, yarı boş bir para kesesi, kapağı açık yabancı işi bir sandık ve limanı gösteren küçük bir gemi maketi. Defne nesneleri tek tek sayıyor, Nuri Hoca dinliyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Programda vergilerin hafiflemesi, yabancı sermayeye yol açılması, liman inhisarlarının kalkması ve Türk kadınına siyasi hak vardı."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "On iki günde 130 bin üyeye ulaştı; demiryolu ve vergi politikası yüzünden İnönü ile tartıştı."
+        }
+       ],
+       "kanca": "Hafif kese = Serbest Fırka ekonomide hükûmeti eleştirir (vergi, demiryolu, yabancı sermaye). Programda tek dereceli seçim ve kadına siyasi hak.",
+       "sayfa": "235"
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u7-s6-p4.webp",
+       "sahne": "Kalabalık bir kıyı meydanı, arkadan görülen insanlar; yere bırakılmış birkaç şapka. Masadaki ikinci amber mum sönmek üzere. Defne ile Nuri Hoca kenarda.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "İzmir gezisi ve olaylı miting gerginliği artırdı; 1930 yerel seçiminde 502 belediyeden 22'sini kazandı."
+        },
+        {
+         "kim": "Defne",
+         "metin": "17 Kasım 1930'da Fethi Bey partiyi kendisi feshetti; bu ikinci deneme 98 gün sürdü."
+        }
+       ],
+       "kanca": "Yerdeki şapkalar = olaylı İzmir mitingi. Sönen mum = 98 gün. Partiyi hükûmet kapatmadı; Fethi Bey'in dilekçesiyle fesih.",
+       "sayfa": "235-236"
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u7-s6-p5.webp",
+       "sahne": "Bir kasabanın çarşısı ve cami avlusu; meydanda düz yeşil bir kumaş, bir köşede küçük bir okul sırası ve üzerinde tebeşir. Defne ile Nuri Hoca saygıyla duruyor, kalabalık arkadan.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "23 Aralık 1930'da Derviş Mehmet ve müritleri Menemen'de 'şeriat isteriz' diye ayaklandı; Asteğmen Kubilay'ı şehit ettiler."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Kubilay öğretmendi; Atatürk bunu Cumhuriyet'e karşı bir suikast saydı."
+        }
+       ],
+       "kanca": "Okul sırası ve tebeşir = Kubilay, yedek subay ve ÖĞRETMEN. SINAVDA tuzak: Menemen sağlık ve kültür politikasına tepki DEĞİL; laik uygulamaların toplumda benimsenmesinin önemini gösterdi.",
+       "sayfa": "236",
+       "cikmis": [
+        {
+         "konu": "Menemen Olayı ile ilgili yanlış ifade",
+         "sinav": "2025-2026 güz finali",
+         "sayfa": "236"
+        },
+        {
+         "konu": "Kubilay'ın şehit edilmesini Cumhuriyet'e suikast sayan olay: Menemen",
+         "sinav": "2023-2024, 2025-2026 güz finali; 2024-2025 yaz okulu",
+         "sayfa": "236"
+        },
+        {
+         "konu": "Kubilay'ın mesleği: öğretmen",
+         "sinav": "2023-2024 güz finali",
+         "sayfa": "236"
+        }
+       ]
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "Mustafa Kemal'in yeni partiye güven vermek için çocukluk arkadaşı Nuri Conker ile kız kardeşi Makbule Atadan'ın da görev almasını istediği parti hangisidir?",
+       "secenekler": [
+        "Terakkiperver Cumhuriyet Fırkası",
+        "Serbest Cumhuriyet Fırkası",
+        "Hürriyet ve İtilaf Fırkası",
+        "Millî Kalkınma Partisi",
+        "Radikal Avam Fırkası"
+       ],
+       "cevap": 1,
+       "sayfa": "234",
+       "cikmis": "2025-2026 güz finali"
+      },
+      {
+       "soru": "Menemen Olayı ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+       "secenekler": [
+        "Giritli Derviş Mehmet ve müritlerinin başlattığı bir ayaklanmadır.",
+        "Hükûmetin sağlık ve kültür politikalarına tepki olarak ortaya çıkmıştır.",
+        "Şeyh Sait İsyanı'ndan sonra Cumhuriyet'e yönelik en önemli olaylardan biridir.",
+        "Kubilay'ın şehit edilmesi Cumhuriyet'e karşı bir suikast olarak nitelendirilmiştir.",
+        "Laik uygulamaların toplumda benimsenmesinin önemini göstermiştir."
+       ],
+       "cevap": 1,
+       "sayfa": "236",
+       "cikmis": "2025-2026 güz finali"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "baslik": "Bayram Bahçesi: Kurultaylar, Seçimler ve Son Yıllar",
+     "sayfalar": "237-244",
+     "paneller": [
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u7-s7-p1.webp",
+       "sahne": "Konağın kütüphanesinde ahşap raflar; ilk rafta dört kalın cilt, ikinci rafta iki ince cilt, hepsi sade kapaklı. Nuri Hoca ilk rafı, Defne ikinci rafı gösteriyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "1927 kurultayında Sivas Kongresi partinin ilk kurultayı sayıldı; bu yüzden 1927 ikinci kurultaydır ve Nutuk orada okundu."
+        },
+        {
+         "kim": "Defne",
+         "metin": "1927'de Cumhuriyetçi, Laik, Halkçı, Milliyetçi; 1931'de Devletçi ve İnkılapçı eklendi."
+        }
+       ],
+       "kanca": "Dört cilt 1927'de, iki ince cilt 1931'de. SINAVDA tuzak: DEVLETÇİLİK 1927'de yok, 1931'de eklendi. 1935'te Fırka adı Parti oldu.",
+       "sayfa": "238",
+       "cikmis": [
+        {
+         "konu": "1927 kurultayında partinin tanımına girmeyen: Devletçilik",
+         "sinav": "2021-2022 güz finali",
+         "sayfa": "238"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u7-s7-p2.webp",
+       "sahne": "Bir okul salonunda ahşap bir oy sandığı; önünde arkadan görülen, sırada bekleyen kadınlar ve erkekler. Defne sandığı gösteriyor, Nuri Hoca elinde mavi bir çini tutuyor.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "1923 seçimleri iki dereceliydi: her 200 erkek bir ikinci seçmen seçti. 1927'de gayrimüslimler ve bağımsızlar da aday olabildi."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "Kadınlar ilk kez 1930 yerel seçiminde oy verdi; 1935'te 18 kadın milletvekili Meclis'e girdi."
+        }
+       ],
+       "kanca": "MAVİ ÇİNİ: kadınların siyasi hakları kalıcı. Sıra: 1930 yerel seçimde oy → Anayasa değişikliği (22 yaş seçmen, 30 yaş aday) → 1935'te 18 kadın vekil.",
+       "sayfa": "238-239"
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u7-s7-p3.webp",
+       "sahne": "Baharda bir bahçe; arkadan görülen çocuklar renkli uçurtmalar uçuruyor, bir masada çiçekler ve bir tepsi lokum. Defne ile Nuri Hoca gülümseyerek izliyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "23 Nisan 1921'de kabul edilen kanunla 23 Nisan millî bayram sayıldı."
+        },
+        {
+         "kim": "Defne",
+         "metin": "1927'de Himaye-i Etfal Cemiyeti 23 Nisan'ı Çocuk Bayramı kabul etti; 1929'da kutlamalar Çocuk Haftası oldu."
+        }
+       ],
+       "kanca": "Uçurtma = Himaye-i Etfal, 1927 Çocuk Bayramı. SINAVDA tuzak: 'Ulusal Egemenlik ve Çocuk Bayramı' adı 1920'den değil, 1983'ten.",
+       "sayfa": "239-240",
+       "cikmis": [
+        {
+         "konu": "1927'den itibaren 23 Nisan'ı çocuk bayramı olarak kutlayan cemiyet: Himaye-i Etfal",
+         "sinav": "2023-2024, 2025-2026 yaz okulu",
+         "sayfa": "240"
+        },
+        {
+         "konu": "23 Nisan'ın millî bayram olmasıyla ilgili yanlış ifade",
+         "sinav": "2025-2026 güz finali",
+         "sayfa": "240"
+        }
+       ]
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u7-s7-p4.webp",
+       "sahne": "Geniş bir tarla, sıra sıra taşlarla parsellere bölünmüş; arkadan görülen bir çiftçi ailesi yeni parsellerine bakıyor. Uzakta dağlık bir bölge ve bir nehir üzerinde yeni taş bir köprü. Defne ile Nuri Hoca tarla kenarında.",
+       "balon": [
+        {
+         "kim": "Defne",
+         "metin": "Aşar kaldırıldı, topraksız köylüye devlet arazisi dağıtıldı; ama ağalık düzeni kırılamadı."
+        },
+        {
+         "kim": "Nuri",
+         "metin": "1937'de Atatürk büyük çiftliklerin sınırlandırılmasını istedi. Dersim İsyanı bu çalışmaları hızlandırdı; ardından Singeç Köprüsü açıldı."
+        }
+       ],
+       "kanca": "Sınır taşları = toprak reformu, amaç ağalığı kaldırmak. 1935 kurultayı 'köylüyü topraklandırmak'; Dersim 1937, Seyit Rıza 10 Eylül 1937'de teslim oldu.",
+       "sayfa": "240-243"
+      },
+      {
+       "gorsel": "assets/ataturk-ilkeleri-1/cizgi/u7-s7-p5.webp",
+       "sahne": "Konağın kapısında iki sandalye, birinin üzerinde bırakılmış bir palto; masada parlayan mavi çini ve yanında sönmüş amber mum. Defne ile Nuri Hoca kapıda vedalaşıyor.",
+       "balon": [
+        {
+         "kim": "Nuri",
+         "metin": "Nyon, bira fabrikası ve Hatay konusundaki görüş ayrılıklarından sonra İnönü 1937'de Başbakanlıktan istifa etti."
+        },
+        {
+         "kim": "Defne",
+         "metin": "Atatürk döneminin son Başbakanı Celal Bayar oldu; ataması 1 Kasım 1937'de Meclis'e duyuruldu."
+        }
+       ],
+       "kanca": "Paltosu bırakılan sandalye = Atatürk-İnönü ayrılığı (Nyon, Bomonti, Dizbağı Nişanı, Hatay). Son Başbakan: CELAL BAYAR.",
+       "sayfa": "243-244"
+      }
+     ],
+     "sorular": [
+      {
+       "soru": "1927 yılından itibaren 23 Nisan'ı çocuk bayramı olarak kabul edip kutlayan cemiyet hangisidir?",
+       "secenekler": [
+        "Türk Ocakları",
+        "Himaye-i Etfal Cemiyeti",
+        "Hilal-i Ahmer Cemiyeti",
+        "Türk Kadınlar Birliği",
+        "Teali-i İslam Cemiyeti"
+       ],
+       "cevap": 1,
+       "sayfa": "240",
+       "cikmis": "2023-2024, 2025-2026 yaz okulu"
+      },
+      {
+       "soru": "Aşağıdakilerden hangisi 1927 kurultayında Cumhuriyet Halk Fırkası'nın tanımına giren ilkelerden biri değildir?",
+       "secenekler": [
+        "Cumhuriyetçilik",
+        "Laiklik",
+        "Halkçılık",
+        "Milliyetçilik",
+        "Devletçilik"
+       ],
+       "cevap": 4,
+       "sayfa": "238",
+       "cikmis": "2021-2022 güz finali"
+      }
+     ]
+    }
+   ]
   }
  ]
 }

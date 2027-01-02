@@ -7,6 +7,8 @@ Proje `https://flow.google.com/project/9813be43-8acd-46f2-b75a-28d8b0b3b425` (ka
 - İlk mesaj tam stil: ligne-claire, siyah kontur, düz sıcak renk, 3:4, üst üçte boşluk, yazı yok, gerçek kişi yok, Türk-Osmanlı mekân, "same character reference sheet as the earlier u5 panels", "Name each image with its code", sonra `[u6-s1-p1] sahne …`.
 - Sonrakiler kısa: "Same style, same characters, same rules (no text, no real people). Name each image with its code." + sahneler.
 - Her mesaj 45-70 sn; bitince sıradakini gönder. Sahne metinleri: `python3 scripts/cizgi_flow_prompts.py <slug> <ünite>`.
+- Referans olarak odalı bir sahne görseli verme: Flow arka planı da kopyalar. Düz zeminli, yalnız iki karakterin ayakta durduğu bir karakter sayfası üret ("[u7-karakter]" gibi) ve her istemde onu ekle; istem "Scene (Turkish): <sahne> -- <stil> Medium or wide shot ... look exactly like the character sheet." sırasıyla yazılır (Atatürk Ü7). Referans her gönderimden sonra temizlenir, her seferinde yeniden ekle.
+- Kota dolunca başka bir Google hesabı açılabilir (hesap değiştirme kullanıcının adımı). Karakter sayfası o hesapta yoksa iki karakteri yazıyla tarif et; küçük resim adresine `?authuser=<n>` eklemeden görsel açılmaz.
 - İsteğe bağlı harita: yazısız, insansız kuşbakışı yol, `u<ü>-harita`; `harita{gorsel, duraklar[{serit,x,y}]}`.
 
 ## Flow kotası bittiyse (açık model, API anahtarsız)

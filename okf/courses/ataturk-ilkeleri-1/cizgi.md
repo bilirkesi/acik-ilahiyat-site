@@ -3,7 +3,7 @@ type: Guide
 title: Atatürk İlkeleri ve İnkılap Tarihi çizgi roman senaryoları
 course: ataturk-ilkeleri-1
 status: stable
-generated: { by: acik-ilahiyat-exporter/1.0, at: 2026-12-20T09:52:27Z }
+generated: { by: acik-ilahiyat-exporter/1.0, at: 2027-01-02T18:04:57Z }
 ---
 
 # Atatürk İlkeleri ve İnkılap Tarihi çizgi roman senaryoları
@@ -189,4 +189,113 @@ Kitap s. 207-211.
 
 1. Aşağıdakilerden hangisi Lozan Barış Antlaşması'nda çözüme kavuşturulamayan konulardan biridir? Cevap: Musul (s. 209)
 2. Lozan'da çözülemeyen Musul meselesi için Türk ve İngiliz heyetleri arasında 19 Mayıs-5 Haziran 1924 tarihlerinde yapılan görüşme hangisidir? Cevap: Haliç Konferansı (s. 209-210)
+
+## Ünite 7: Atatürk Dönemi'nde İç Politikada Yaşananlar
+
+Kitap s. 220-246. Taş Konak: Nuri Hoca'nın Ankara'daki eski taş konağı. Masadaki mavi çini ile amber mum ünitenin kuralıdır (mavi çini = yeni rejimin kalıcı taşları, amber mum = denenip sönen ya da süreli olan). Duraklar ünite sırasıdır: telgrafhane (saltanatın kaldırılması), Müdafaa-i Hukuk odası (Dokuz Umde ve Halk Fırkası), kule (Ankara ve Cumhuriyet), sarık odası (halifeliğin kaldırılması), mahkeme avlusu (Terakkiperver, Şeyh Sait, İstiklal Mahkemeleri), Yalova köşkü (Serbest Fırka ve Menemen), bayram bahçesi (kurultaylar, seçimler, bayramlar, toprak reformu, Atatürk-İnönü ayrılığı).
+
+### Şerit 1: Telgrafhane: Saltanat Kalkıyor
+
+Kitap s. 221-222.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Bu konakta iki işaret var. Mavi çini yeni rejimin kalıcı taşları; amber mum ise denenip sönen ya da süreli olanlar. Defne: Yani 1922'den 1938'e iç politikayı bu ikisiyle ayıracağız. | Taş konak = Ünite 7. MAVİ ÇİNİ = kalıcı kurulan (saltanatın kaldırılması, Ankara, Cumhuriyet, halifeliğin kaldırılması). AMBER MUM = denenip sönen ya da süreli (Terakkiperver, Serbest Fırka, Takrir-i Sükûn, İstiklal Mahkemeleri). | 221 |
+| 2 | Nuri: 28 Ekim 1922'de İtilaf devletleri Lozan'a hem Ankara'yı hem İstanbul'u ayrı ayrı davet etti. Defne: Mustafa Kemal Paşa'nın cevabı netti: Türkiye devleti yalnız TBMM hükûmeti tarafından temsil olunur. | İKİ ZARF = çift davet. Çift davetin sonucu SALTANATIN kaldırılmasıdır, Cumhuriyet'in ilanı değil. | 221 |
+| 3 | Nuri: 1 Kasım 1922'de saltanat ile hilafet birbirinden ayrıldı ve saltanat kaldırıldı; hilafet Osmanlı hanedanında kaldı. Defne: Kaldırılış 16 Mart 1920'den geçerli sayıldı; o gün İstanbul işgal edilmişti. | Kaideden inen taç = SALTANAT gitti; yerinde kalan sarık = HİLAFET bir süre daha. Karar 1 Kasım 1922, geçerlilik 16 Mart 1920. | 221-222 |
+| 4 | Defne: Nedenler: Lozan'a İstanbul'un da çağrılması, padişahın Millî Mücadele'ye karşı olması, iki hükûmetin bir arada olamaması. Nuri: Saltanat millî egemenlikle de bağdaşmıyordu; Osmanlı zaten 16 Mart 1920'de son bulmuştu. | Beş taş = beş neden. Sonuç: Lozan'a TEK heyet gitti; TBMM tek yasal güç oldu, halifelik sembolik hâle geldi. | 222 |
+| 5 | Nuri: 17 Kasım 1922'de Vahdettin bir İngiliz zırhlısıyla Malta'ya gitti; 19 Kasım'da Abdülmecit Efendi halife ilan edildi. Defne: Rauf Orbay'ın önerisiyle o gün bayram sayıldı: 24 Ekim 1923 yasasıyla Hâkimiyet-i Milliye Bayramı, 1935'e kadar. | AMBER MUM: 1 Kasım Hâkimiyet-i Milliye Bayramı süreliydi, 1935'e kadar kutlandı. Öneri Rauf Orbay'dan, yasa 24 Ekim 1923. | 222 |
+
+1. Saltanatın kaldırılması yasasının kabulünden sonra Bakanlar Kurulu Başkanı Rauf Orbay'ın önerisiyle 24 Ekim 1923'te yasalaşarak 1935 yılına kadar kutlanan bayram hangisidir? Cevap: Hâkimiyet-i Milliye Bayramı (s. 222)
+2. Aşağıdakilerden hangisi saltanatın kaldırılma nedenlerinden biri değildir? Cevap: Halifeliğin Cumhurbaşkanlığı ile birleştirilmek istenmesi (s. 222)
+
+### Şerit 2: Müdafaa-i Hukuk Odası: Dokuz Umde
+
+Kitap s. 222-224.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: 1 Nisan 1923'te TBMM yeniden seçim kararı aldı; Müdafaa-i Hukuk Grubu görevini tamamlamıştı. Defne: 8 Nisan'da Mustafa Kemal Paşa dokuz maddelik Millî Umdeler Beyannamesi'ni açıkladı. | DOKUZ TANELİ TESPİH = Dokuz Umde. Sıra: 1 Nisan seçim kararı → 8 Nisan Millî Umdeler Beyannamesi. Hem seçim bildirisi hem Halk Fırkası'nın temel ilkeleri. | 222 |
+| 2 | Nuri: İlk umde: egemenlik kayıtsız şartsız ulusundur; ulusun gerçek ve tek temsilcisi TBMM'dir. Defne: İkincisi 1 Kasım 1922 kararı: saltanatın kaldırılması değişmez bir ilkedir. Üçüncüsü güven ve asayiş. | İlk iki tane = egemenlik ulusun + saltanatın kaldırılması değişmez. Üçüncü tane: güven ve asayiş. | 222 |
+| 3 | Defne: Beşinci umde ekonomi: aşar düzeltilecek, Ziraat Bankası'nın sermayesi artacak, tarım makineleri gelecek, demiryolu yapılacak. Nuri: Dördüncü umde de adalet: mahkemeler gecikmeden adalet işlerini yapabilecek. | Tarım makinesi ve ray = 5. umde (aşar, Ziraat Bankası, demiryolu, sağlık ve sosyal yardım kurumları). 4. umde: mahkemeler gecikmeden. | 223 |
+| 4 | Defne: Altıncı umde: askerlik süresi kısaltılacak; okuryazarların ve orduda okuma yazma öğrenenlerin süresi bir derece daha azalacak. Nuri: Sekizinci umdede memurlar denetlenecek, yurt aydınlarından devlet hizmetinde yararlanılacak. | SINAVDA tuzak: okuryazar askerin süresi UZATILMAZ, KISALTILIR (6. umde). 8. umde: memurlar ve yurt aydınları. | 223 |
+| 5 | Nuri: 9 Eylül 1923'te Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti, Halk Fırkası'na dönüştü; başkanı Mustafa Kemal Paşa. Defne: 10 Kasım 1924'te Cumhuriyet Halk Fırkası, 1935'te Cumhuriyet Halk Partisi adını aldı. | Eski levha yerine yenisi = Müdafaa-i Hukuk Cemiyeti → HALK FIRKASI (9 Eylül 1923). Seçim bildirisi: Dokuz Umde. | 223-224 |
+
+1. Mustafa Kemal Paşa'nın 1 Nisan 1923'te TBMM'de seçim kararı alındıktan sonra 8 Nisan'da Müdafaa-i Hukuk Grubu'na açıkladığı dokuz maddelik beyanname hangisidir? Cevap: Millî Umdeler Beyannamesi (s. 222)
+2. Aşağıdakilerden hangisi Dokuz Umde'de yer almaz? Cevap: Orduda okuma yazma öğrenenlerin hizmet süresinin uzatılması (s. 223)
+
+### Şerit 3: Kule: Ankara ve Cumhuriyet
+
+Kitap s. 224-227.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Ankara'nın başkent seçilmesinde jeopolitik önemi kadar Millî Mücadele'nin merkezi olması en önemli etkendi. Defne: 27 Aralık 1919'dan beri merkezdi; 1920'de TBMM açılınca hükûmet merkezi de oldu. | Haritanın ORTASINDAKİ pusula = yurdun ortasında, korunan merkez. En önemli etken: Millî Mücadele'nin merkezi olması. SINAVDA tuzak: 'kentleşme politikasını göstermek' bir neden değil. | 224 |
+| 2 | Defne: Mustafa Kemal Paşa'ya göre merkez Ankara-Kayseri-Sivas üçgeninde olmalıydı; Ankara bu üçgenin bir köşesindeydi. Nuri: 13 Ekim 1923'te İsmet Paşa ve 14 arkadaşının önerisiyle Ankara başkent kabul edildi. | İplik üçgen = Ankara-Kayseri-Sivas. MAVİ ÇİNİ: başkent Ankara, 13 Ekim 1923. 31 Ocak 1920'de 'merkez-i merasim' tasarısı reddedilmişti. | 224-225 |
+| 3 | Nuri: 27 Ekim 1923'te Fethi Bey'in istifasıyla hükûmet bunalımı çıktı; Meclis hükûmeti sistemi yeni kabineyi kuramadı. Defne: 28 Ekim akşamı Çankaya'da karar açıklandı: Yarın Cumhuriyet'i ilan edeceğiz. | Boş sandalyeli masa = hükûmet bunalımı. Vekiller tek tek seçilemedi → kabine sistemine geçiş → Cumhuriyet. | 225 |
+| 4 | Defne: Önerge: hâkimiyet milletindir, hükûmet şekli cumhuriyettir, din İslam, dil Türkçe, başkent Ankara; devlet TBMM tarafından yönetilir. Nuri: Cumhurbaşkanı Meclis üyeleri arasından seçilir; Başbakanı da Cumhurbaşkanı Meclis üyeleri arasından seçer. | Altı mühür = önergenin maddeleri. SINAVDA tuzak: Başbakan Meclis DIŞINDAN seçilmez; devleti Başbakan değil TBMM yönetir. İlan: 29 Ekim 1923, saat 20.30. | 225-226 |
+| 5 | Nuri: Cumhuriyet 101 pare topla kutlandı; ama bazı gazeteler ve yakın arkadaşlardan Rauf, Kazım, Ali Fuat, Refet aceleye getirildiğini söyledi. Defne: Rauf Orbay ilanı top seslerinden duyduğunu söyleyip halifeye verilecek yetkiyi sordu. | Top dumanı = 101 pare. Eleştiri: 'erken ve aceleye getirildi'. Eleştiren gazeteler Tanin, Tevhid-i Efkâr, Vatan. | 226-227 |
+
+1. Aşağıdakilerden hangisi Cumhuriyet'in ilanıyla 1921 Anayasası'nda yapılan değişikliklerden biri değildir? Cevap: Türkiye Devleti başbakan tarafından yönetilir. (s. 225-226)
+2. Ankara'nın Türkiye Cumhuriyeti'nin başkenti seçilmesinde en önemli etken hangisidir? Cevap: Millî Mücadele'nin merkezi olması (s. 224)
+
+### Şerit 4: Sarık Odası: Halifelik Kalkıyor
+
+Kitap s. 227-229.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Halife aslında dünyevi bir unvandı, devlet başkanı demekti. Yavuz Sultan Selim 1517'de halifelik makamını İstanbul'a getirdi. Defne: Kurtuluş Savaşı'nda ise halife, millî kuvvetlerin üzerine halife ordusunu göndermişti. | Vitrindeki sarık = halifelik. 1517 Mısır → İstanbul. Millî Mücadele'de halife millî davaya cephe aldı. | 227 |
+| 2 | Defne: Abdülmecit kendisine verilen direktife aykırı unvanlar kullandı, yabancı temsilciliklerle görüştü. Nuri: 22 Ocak 1924'te İnönü'ye yazıp ziyaret edilmediğinden yakındı ve halifelik hazinesi istedi. | Boş hazine sandığı = halifelik hazinesi talebi (22 Ocak 1924). Ağa Han ve Emir Ali'nin mektubu Meclis'e ulaşmadan gazetelerde çıktı. | 227-228 |
+| 3 | Nuri: 15 Şubat 1924'te İzmir'deki harp oyunları sırasında halifeliğin kaldırılmasına karar verildi. Defne: 3 Mart 1924'te Urfa mebusu Şeyh Saffet Efendi ve 53 arkadaşının teklifiyle halifelik kaldırıldı. | Harp oyunu masası = İzmir, 15 Şubat 1924 kararı. MAVİ ÇİNİ: 3 Mart 1924, teklif Şeyh Saffet Efendi ve 53 arkadaşı. | 228 |
+| 4 | Defne: Aynı gün Şer'iye ve Evkaf Vekâleti kaldırıldı; din işleri Başbakanlığa bağlı Diyanet İşleri Başkanlığına verildi. Nuri: Evkaf yerine genel müdürlük kuruldu; Osmanlı hanedanı üyeleri yurt dışına çıkarıldı. | Kapanan kapı = Şer'iye ve Evkaf Vekâleti. Açılan kapı = Diyanet İşleri Başkanlığı; devlet işlerine karışma yetkisi yok. | 228 |
+| 5 | Nuri: Nedenler: TBMM otoriteyi paylaşmadı, halifelik millî egemenlikle bağdaşmadı, saltanat ve Cumhuriyet'ten sonra zaten sembolikti. Defne: Cumhurbaşkanı ile halife birlikte olamazdı, TBMM milletin tek temsilcisiydi, çağdaş reformlar eski kurumla yürümezdi. | Altı mavi çini = altı neden. SINAVDA tuzak: 'Cumhurbaşkanı halifenin yetkilerini taşısın' bir neden DEĞİL; tam tersi, ikisi birlikte olamaz. | 229 |
+
+1. Aşağıdakilerden hangisi halifeliğin kaldırılmasının nedenlerinden biri değildir? Cevap: Devlet başkanı olarak Cumhurbaşkanının halifenin yetkilerini taşıması (s. 229)
+2. 3 Mart 1924'te halifelikle birlikte kaldırılan ve din işleri Diyanet İşleri Başkanlığına bırakılan kurum hangisidir? Cevap: Şer'iye ve Evkaf Vekâleti (s. 228)
+
+### Şerit 5: Mahkeme Avlusu: İlk Muhalefet ve Sert Yıllar
+
+Kitap s. 229-233.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: Mustafa Kemal Paşa ordu ile siyasetin ayrılmasını istedi; ilk olarak Fevzi Çakmak milletvekilliğinden ayrıldı. Defne: Kazım Karabekir ile Ali Fuat ise ordudaki görevlerinden istifa edip Meclis'te kaldı. | Masadaki apoletler = ordu ile siyaset ayrılıyor. Karabekir 26 Ekim 1924'te ordu kumandanlığından istifa etti; Musul sorunu sürüyordu. | 229 |
+| 2 | Defne: 17 Kasım 1924'te Terakkiperver Cumhuriyet Fırkası kuruldu; başkanı Kazım Karabekir. Nuri: Programı: dinî inançlara saygı, serbest ekonomi, tek dereceli seçim, devletin toplum üzerindeki baskısının azaltılması ve yabancı sermayenin teşviki. | AMBER MUM = Terakkiperver. Açık yabancı sandık: yabancı sermayeyi REDDETMEDİ, teşvik etti. Kitap 'baskının azaltılması'nı da programda sayar. | 229-230 |
+| 3 | Nuri: 13 Şubat 1925'te Piran'da Şeyh Sait ayaklanması başladı; halifenin oğlu Selim'i tahta çıkarmak ve bir Kürt devleti kurmak da amaçlandı. Defne: İsmet Paşa Takrir-i Sükûn Kanunu'nu çıkardı; hükûmet iki yıl süreyle örgüt ve yayınları yasaklayabilecekti. | İki çentikli değnek = Takrir-i Sükûn İKİ YIL süreli (amber mum). Şeyh Sait: Piran, 13 Şubat 1925; İngiliz bağlantısı, Musul. | 231-232 |
+| 4 | Defne: İstiklal Mahkemesi soruşturması isyanla bağlantı buldu; Terakkiperver 5 Haziran 1925'te kapatıldı. Nuri: Altı buçuk ay kadar yaşadı; milletvekilleri ise 1927'ye kadar Meclis'te kaldı. | Sönen mum = Terakkiperver altı buçuk ay. SINAVDA tuzak: kapatılma nedeni Şeyh Sait İsyanı ile bağlantısı, İzmir Suikastı değil. | 230, 232 |
+| 5 | Nuri: Önce 29 Nisan 1920'de Hıyanet-i Vataniye Kanunu çıktı; yetmeyince İstiklal Mahkemeleri kuruldu ve üç dönem çalıştı. Defne: 1927'de çalışmaları bitti, kanunu 4 Mayıs 1949'da kalktı. 1926 İzmir Suikastı davası da bu mahkemelerde görüldü. | Üç sandalye = ÜÇ DÖNEM. Faaliyet 1927'de bitti, kanun 1949'da kalktı (amber mum). Önce Hıyanet-i Vataniye Kanunu (29 Nisan 1920). | 230-233 |
+
+1. Terakkiperver Cumhuriyet Fırkası'nın kapatılma gerekçesi hangisidir? Cevap: Şeyh Sait İsyanı ile bağlantısının olması (s. 232)
+2. 29 Nisan 1920'de çıkarılan ve Meclisin meşruiyetini yazılı, sözlü ya da fiilî olarak reddedenlerin vatana ihanet etmiş sayılacağını belirten kanun hangisidir? Cevap: Hıyanet-i Vataniye Kanunu (s. 230)
+
+### Şerit 6: Yalova Köşkü: Serbest Fırka ve Menemen
+
+Kitap s. 233-236.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: 1929 bunalımından sonra Mustafa Kemal hükûmeti denetleyecek ikinci bir parti istedi ve Yalova'da Ali Fethi Bey'le konuştu. Defne: Fethi Bey tam Cumhuriyetçi ve laik, ama CHP'nin maliye ve ekonomi siyasetine karşı bir parti kurmak istediğini söyledi. | Ortadaki sandalye = 'Ben babayım, ikiniz evladımsınız': İnönü ile Okyar arasında tarafsız. Okyar'ın sözü 'tam ve gerçek Cumhuriyetçi… laik' = SERBEST Cumhuriyet Fırkası. | 233-234 |
+| 2 | Defne: Partiye güven versin diye çocukluk arkadaşı Nuri Conker, Tahsin Uzer ve kız kardeşi Makbule Atadan görev aldı. Nuri: Resmî kuruluşu 12 Ağustos 1930, ilk merkezi İstanbul Taksim, başkanı Ali Fethi Okyar. | AMBER MUM 2 = Serbest Cumhuriyet Fırkası. Güven için: Nuri Conker (genel sekreter), Makbule Atadan. Kuruluş 12 Ağustos 1930, Taksim. | 234 |
+| 3 | Defne: Programda vergilerin hafiflemesi, yabancı sermayeye yol açılması, liman inhisarlarının kalkması ve Türk kadınına siyasi hak vardı. Nuri: On iki günde 130 bin üyeye ulaştı; demiryolu ve vergi politikası yüzünden İnönü ile tartıştı. | Hafif kese = Serbest Fırka ekonomide hükûmeti eleştirir (vergi, demiryolu, yabancı sermaye). Programda tek dereceli seçim ve kadına siyasi hak. | 235 |
+| 4 | Nuri: İzmir gezisi ve olaylı miting gerginliği artırdı; 1930 yerel seçiminde 502 belediyeden 22'sini kazandı. Defne: 17 Kasım 1930'da Fethi Bey partiyi kendisi feshetti; bu ikinci deneme 98 gün sürdü. | Yerdeki şapkalar = olaylı İzmir mitingi. Sönen mum = 98 gün. Partiyi hükûmet kapatmadı; Fethi Bey'in dilekçesiyle fesih. | 235-236 |
+| 5 | Nuri: 23 Aralık 1930'da Derviş Mehmet ve müritleri Menemen'de 'şeriat isteriz' diye ayaklandı; Asteğmen Kubilay'ı şehit ettiler. Defne: Kubilay öğretmendi; Atatürk bunu Cumhuriyet'e karşı bir suikast saydı. | Okul sırası ve tebeşir = Kubilay, yedek subay ve ÖĞRETMEN. SINAVDA tuzak: Menemen sağlık ve kültür politikasına tepki DEĞİL; laik uygulamaların toplumda benimsenmesinin önemini gösterdi. | 236 |
+
+1. Mustafa Kemal'in yeni partiye güven vermek için çocukluk arkadaşı Nuri Conker ile kız kardeşi Makbule Atadan'ın da görev almasını istediği parti hangisidir? Cevap: Serbest Cumhuriyet Fırkası (s. 234)
+2. Menemen Olayı ile ilgili aşağıdaki ifadelerden hangisi yanlıştır? Cevap: Hükûmetin sağlık ve kültür politikalarına tepki olarak ortaya çıkmıştır. (s. 236)
+
+### Şerit 7: Bayram Bahçesi: Kurultaylar, Seçimler ve Son Yıllar
+
+Kitap s. 237-244.
+
+| # | Balon | Hafıza kancası | Sayfa |
+|---|---|---|---|
+| 1 | Nuri: 1927 kurultayında Sivas Kongresi partinin ilk kurultayı sayıldı; bu yüzden 1927 ikinci kurultaydır ve Nutuk orada okundu. Defne: 1927'de Cumhuriyetçi, Laik, Halkçı, Milliyetçi; 1931'de Devletçi ve İnkılapçı eklendi. | Dört cilt 1927'de, iki ince cilt 1931'de. SINAVDA tuzak: DEVLETÇİLİK 1927'de yok, 1931'de eklendi. 1935'te Fırka adı Parti oldu. | 238 |
+| 2 | Defne: 1923 seçimleri iki dereceliydi: her 200 erkek bir ikinci seçmen seçti. 1927'de gayrimüslimler ve bağımsızlar da aday olabildi. Nuri: Kadınlar ilk kez 1930 yerel seçiminde oy verdi; 1935'te 18 kadın milletvekili Meclis'e girdi. | MAVİ ÇİNİ: kadınların siyasi hakları kalıcı. Sıra: 1930 yerel seçimde oy → Anayasa değişikliği (22 yaş seçmen, 30 yaş aday) → 1935'te 18 kadın vekil. | 238-239 |
+| 3 | Nuri: 23 Nisan 1921'de kabul edilen kanunla 23 Nisan millî bayram sayıldı. Defne: 1927'de Himaye-i Etfal Cemiyeti 23 Nisan'ı Çocuk Bayramı kabul etti; 1929'da kutlamalar Çocuk Haftası oldu. | Uçurtma = Himaye-i Etfal, 1927 Çocuk Bayramı. SINAVDA tuzak: 'Ulusal Egemenlik ve Çocuk Bayramı' adı 1920'den değil, 1983'ten. | 239-240 |
+| 4 | Defne: Aşar kaldırıldı, topraksız köylüye devlet arazisi dağıtıldı; ama ağalık düzeni kırılamadı. Nuri: 1937'de Atatürk büyük çiftliklerin sınırlandırılmasını istedi. Dersim İsyanı bu çalışmaları hızlandırdı; ardından Singeç Köprüsü açıldı. | Sınır taşları = toprak reformu, amaç ağalığı kaldırmak. 1935 kurultayı 'köylüyü topraklandırmak'; Dersim 1937, Seyit Rıza 10 Eylül 1937'de teslim oldu. | 240-243 |
+| 5 | Nuri: Nyon, bira fabrikası ve Hatay konusundaki görüş ayrılıklarından sonra İnönü 1937'de Başbakanlıktan istifa etti. Defne: Atatürk döneminin son Başbakanı Celal Bayar oldu; ataması 1 Kasım 1937'de Meclis'e duyuruldu. | Paltosu bırakılan sandalye = Atatürk-İnönü ayrılığı (Nyon, Bomonti, Dizbağı Nişanı, Hatay). Son Başbakan: CELAL BAYAR. | 243-244 |
+
+1. 1927 yılından itibaren 23 Nisan'ı çocuk bayramı olarak kabul edip kutlayan cemiyet hangisidir? Cevap: Himaye-i Etfal Cemiyeti (s. 240)
+2. Aşağıdakilerden hangisi 1927 kurultayında Cumhuriyet Halk Fırkası'nın tanımına giren ilkelerden biri değildir? Cevap: Devletçilik (s. 238)
 
